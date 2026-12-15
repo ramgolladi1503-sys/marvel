@@ -206,7 +206,7 @@ no proposed staging. These records do not generate artwork or authorize release.
 
 ### Private motion studies
 
-The atlas and director's desk link to `motion.html`. Four six-second
+The atlas and director's desk link to `motion.html`. Eleven six-second
 H.264/AAC clips use existing held stills, a centered 2D zoom and proposed
 original score. They remain unapproved and do not demonstrate 3D geometry.
 Playback is opt-in.
@@ -217,6 +217,6 @@ Playback is opt-in.
 ../.venv/bin/python cinematic/test_motion_browser.py
 ```
 
-Rendering requires ffmpeg and ffprobe. Re-rendering replaces the four private
+Rendering requires ffmpeg and ffprobe. Re-rendering replaces the eight private
 clips and their hash manifest. Review source fidelity and sound before any
 further use. The original source images remain on hold.

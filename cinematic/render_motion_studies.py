@@ -11,9 +11,23 @@ import subprocess
 ROOT = Path(__file__).resolve().parents[1]
 PRE = ROOT / "docs/preproduction"
 OUT = PRE / "cinematic-motion"
-IDS = ("w39.1-1", "w39.2-1", "w42.4-s1", "w15-s5")
+IDS = ("w39.1-1", "w39.2-1", "w42.4-s1", "w15-s5", "w44.3-s1", "w45.6-s1", "w53.5-7", "w79.2-2", "w51.4-3", "w53.1-s1", "w39.3-2")
 DURATION = 6
 WIDTH, HEIGHT = 1280, 720
+# Bias is bounded inside the padded canvas. Each move settles for the final 2 s.
+CAMERAS = {
+    "w39.1-1": (1.00, 1.04, 0.24, -0.24, "Push toward the marked calendar, then hold"),
+    "w39.2-1": (1.00, 1.04, 0.20, 0.24, "Push toward the toy on the lawn, then hold"),
+    "w42.4-s1": (1.00, 1.04, -0.05, -0.10, "Push toward the coin between the figures, then hold"),
+    "w15-s5": (1.04, 1.00, 0.00, 0.00, "Pull back to the two figures, then hold"),
+    "w44.3-s1": (1.00, 1.04, 0.00, -0.05, "Push toward the central dancers, then hold"),
+    "w45.6-s1": (1.04, 1.00, 0.00, -0.04, "Pull back to the dance floor, then hold"),
+    "w53.5-7": (1.00, 1.04, 0.00, 0.06, "Push toward the offered plate, then hold"),
+    "w79.2-2": (1.00, 1.04, 0.03, 0.04, "Push toward the pages and coaching gesture, then hold"),
+    "w51.4-3": (1.00, 1.04, -0.03, 0.06, "Push toward the family photographs, then hold"),
+    "w53.1-s1": (1.00, 1.04, 0.00, -0.02, "Push toward the raised glasses, then hold"),
+    "w39.3-2": (1.00, 1.04, 0.22, -0.18, "Push toward the floating utensils, then hold"),
+}
 
 
 def digest(path):
@@ -41,13 +55,16 @@ def probe(path):
          "-of", "json", str(path)], text=True))
 
 
-def render(image, score, output):
-    # Preserve the complete source composition on a dark 16:9 canvas.
-    # The slight center move is a 2D crop, with no simulated 3D geometry.
+def render(image, score, output, event):
+    # Ease a 2D crop over four seconds, then hold the complete composition.
+    start, end, bx, by, _ = CAMERAS[event]
+    ease = "(min(on/96,1)*min(on/96,1)*(3-2*min(on/96,1)))"
+    zoom = f"{start}+({end-start})*{ease}"
+    x = f"(iw-iw/zoom)*(0.5+({bx}))"
+    y = f"(ih-ih/zoom)*(0.5+({by}))"
     vf = ("scale=1320:880:force_original_aspect_ratio=decrease:flags=lanczos,"
           "pad=1706:960:(ow-iw)/2:(oh-ih)/2:color=0x050811,"
-          "zoompan=z='1+0.025*on/143':x='iw/2-iw/zoom/2':"
-          "y='ih/2-ih/zoom/2':d=144:s=1280x720:fps=24,format=yuv420p")
+          f"zoompan=z='{zoom}':x='{x}':y='{y}':d=144:s=1280x720:fps=24,format=yuv420p")
     subprocess.run([
         "ffmpeg", "-hide_banner", "-loglevel", "error", "-y",
         "-i", str(image), "-i", str(score), "-filter_threads", "2",
@@ -61,7 +78,7 @@ def render(image, score, output):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--render", action="store_true",
-                        help="Write or replace the four private study clips and manifest")
+                        help="Write or replace the private study clips and manifest")
     args = parser.parse_args()
     if not args.render:
         parser.error("Use --render to explicitly write the study outputs")
@@ -88,7 +105,7 @@ def main():
         target = OUT / (event + ".mp4")
         temporary = OUT / (event + ".tmp.mp4")
         try:
-            render(image, score, temporary)
+            render(image, score, temporary, event)
             info = probe(temporary)
             video = next(s for s in info["streams"] if s["codec_type"] == "video")
             audio = next(s for s in info["streams"] if s["codec_type"] == "audio")
@@ -106,7 +123,7 @@ def main():
             "clip": "cinematic-motion/" + target.name, "clipSha256": digest(target),
             "durationSeconds": DURATION, "width": WIDTH, "height": HEIGHT,
             "status": "HOLD_SOURCE_FIDELITY_REVIEW",
-            "motion": "2D centered 2.5% crop/zoom over six seconds",
+            "motion": "2D 4% crop/zoom · " + CAMERAS[event][4],
             "audio": "Proposed source score, 65% gain with fades",
         })
         print(event, video["codec_name"], audio["codec_name"], duration, flush=True)
