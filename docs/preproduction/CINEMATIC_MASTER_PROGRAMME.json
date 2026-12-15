@@ -1,0 +1,1946 @@
+{
+  "status": "PROPOSED",
+  "opening": [
+    "Asgard",
+    "Wakanda",
+    "Manhattan \u00b7 2012"
+  ],
+  "openingDirection": "Dissolve through three world studies, then wait at the atlas.",
+  "openingSound": "Sound remains off until enabled. Use the wonder, arrival and discovery studies in order.",
+  "journey": "The visitor chooses a world or story. Request title permission before revealing a scene.",
+  "ending": "Hold the final permitted recap beat, fade the score and offer the atlas or a chosen related title.",
+  "continuity": "The atlas branches by visitor choice. Title histories and separate observations remain distinct.",
+  "screens": [
+    {
+      "id": "01",
+      "title": "Out of darkness",
+      "direction": "0\u20134s, fade in; no compulsory camera sweep.",
+      "desktop": "screens/01/desktop.png",
+      "mobile": "screens/01/mobile.png",
+      "board": "screens/01/index.html",
+      "approval": "PENDING"
+    },
+    {
+      "id": "02",
+      "title": "The universe takes shape",
+      "direction": "4\u20138s, slow pullback to a stable wide shot.",
+      "desktop": "screens/02/desktop.png",
+      "mobile": "screens/02/mobile.png",
+      "board": "screens/02/index.html",
+      "approval": "PENDING"
+    },
+    {
+      "id": "03",
+      "title": "Where did you leave off?",
+      "direction": "Camera stops; no movement while deciding.",
+      "desktop": "screens/03/desktop.png",
+      "mobile": "screens/03/mobile.png",
+      "board": "screens/03/index.html",
+      "approval": "PENDING"
+    },
+    {
+      "id": "04",
+      "title": "Title permissions",
+      "direction": "Hold neutral background.",
+      "desktop": "screens/04/desktop.png",
+      "mobile": "screens/04/mobile.png",
+      "board": "screens/04/index.html",
+      "approval": "PENDING"
+    },
+    {
+      "id": "05",
+      "title": "Resume your journey",
+      "direction": "Hold; restore only after visitor chooses.",
+      "desktop": "screens/05/desktop.png",
+      "mobile": "screens/05/mobile.png",
+      "board": "screens/05/index.html",
+      "approval": "PENDING"
+    },
+    {
+      "id": "06",
+      "title": "The atlas hub",
+      "direction": "Slow orbit only on request; focus on selection.",
+      "desktop": "screens/06/desktop.png",
+      "mobile": "screens/06/mobile.png",
+      "board": "screens/06/index.html",
+      "approval": "PENDING"
+    },
+    {
+      "id": "07",
+      "title": "Choose a cosmic realm",
+      "direction": "Ease to selected node, then wait.",
+      "desktop": "screens/07/desktop.png",
+      "mobile": "screens/07/mobile.png",
+      "board": "screens/07/index.html",
+      "approval": "PENDING"
+    },
+    {
+      "id": "08",
+      "title": "Earth and its regions",
+      "direction": "Approach planet; stable overview with optional orbit.",
+      "desktop": "screens/08/desktop.png",
+      "mobile": "screens/08/mobile.png",
+      "board": "screens/08/index.html",
+      "approval": "PENDING"
+    },
+    {
+      "id": "09",
+      "title": "A world before entering",
+      "direction": "Orbit slowly, focus landmark on selection.",
+      "desktop": "screens/09/desktop.png",
+      "mobile": "screens/09/mobile.png",
+      "board": "screens/09/index.html",
+      "approval": "PENDING"
+    },
+    {
+      "id": "10",
+      "title": "Threshold crossing",
+      "direction": "3\u20136s proposed; use cut-after-ready if transforms are unverified.",
+      "desktop": "screens/10/desktop.png",
+      "mobile": "screens/10/mobile.png",
+      "board": "screens/10/index.html",
+      "approval": "PENDING"
+    },
+    {
+      "id": "11",
+      "title": "Arrival: explore the place",
+      "direction": "Stop at safe anchor; drag to inspect.",
+      "desktop": "screens/11/desktop.png",
+      "mobile": "screens/11/mobile.png",
+      "board": "screens/11/index.html",
+      "approval": "PENDING"
+    },
+    {
+      "id": "12",
+      "title": "The source story library",
+      "direction": "Static UI with subdued stage.",
+      "desktop": "screens/12/desktop.png",
+      "mobile": "screens/12/mobile.png",
+      "board": "screens/12/index.html",
+      "approval": "PENDING"
+    },
+    {
+      "id": "13",
+      "title": "Story route preview",
+      "direction": "No camera motion until Start.",
+      "desktop": "screens/13/desktop.png",
+      "mobile": "screens/13/mobile.png",
+      "board": "screens/13/index.html",
+      "approval": "PENDING"
+    },
+    {
+      "id": "14",
+      "title": "Spoiler gate",
+      "direction": "Freeze outgoing scene and suppress destination preview.",
+      "desktop": "screens/14/desktop.png",
+      "mobile": "screens/14/mobile.png",
+      "board": "screens/14/index.html",
+      "approval": "PENDING"
+    },
+    {
+      "id": "15",
+      "title": "Establish the scene",
+      "direction": "Execute reviewed establish frame; otherwise show neutral slate.",
+      "desktop": "screens/15/desktop.png",
+      "mobile": "screens/15/mobile.png",
+      "board": "screens/15/index.html",
+      "approval": "PENDING"
+    },
+    {
+      "id": "16",
+      "title": "Directed scene movement",
+      "direction": "Execute R9 rail; allow skip and reduced-motion end frame.",
+      "desktop": "screens/16/desktop.png",
+      "mobile": "screens/16/mobile.png",
+      "board": "screens/16/index.html",
+      "approval": "PENDING"
+    },
+    {
+      "id": "17",
+      "title": "Inspect an object",
+      "direction": "Small local dolly or turntable; never through geometry.",
+      "desktop": "screens/17/desktop.png",
+      "mobile": "screens/17/mobile.png",
+      "board": "screens/17/index.html",
+      "approval": "PENDING"
+    },
+    {
+      "id": "18",
+      "title": "Historical consequence",
+      "direction": "Lock comparable camera pose; cut between verified states.",
+      "desktop": "screens/18/desktop.png",
+      "mobile": "screens/18/mobile.png",
+      "board": "screens/18/index.html",
+      "approval": "PENDING"
+    },
+    {
+      "id": "19",
+      "title": "Advance the story",
+      "direction": "Hold until next choice, then same-set rail or intentional cut.",
+      "desktop": "screens/19/desktop.png",
+      "mobile": "screens/19/mobile.png",
+      "board": "screens/19/index.html",
+      "approval": "PENDING"
+    },
+    {
+      "id": "20",
+      "title": "Follow a relationship",
+      "direction": "Pull out to an editorial node view; not a geographic flight.",
+      "desktop": "screens/20/desktop.png",
+      "mobile": "screens/20/mobile.png",
+      "board": "screens/20/index.html",
+      "approval": "PENDING"
+    },
+    {
+      "id": "21",
+      "title": "Companion observations",
+      "direction": "Hold, then intentional cut to selected observation.",
+      "desktop": "screens/21/desktop.png",
+      "mobile": "screens/21/mobile.png",
+      "board": "screens/21/index.html",
+      "approval": "PENDING"
+    },
+    {
+      "id": "22",
+      "title": "Choose a character",
+      "direction": "Static browse; focus selected record.",
+      "desktop": "screens/22/desktop.png",
+      "mobile": "screens/22/mobile.png",
+      "board": "screens/22/index.html",
+      "approval": "PENDING"
+    },
+    {
+      "id": "23",
+      "title": "Character journey & variants",
+      "direction": "Zoom into selected variant; retain original timeline context.",
+      "desktop": "screens/23/desktop.png",
+      "mobile": "screens/23/mobile.png",
+      "board": "screens/23/index.html",
+      "approval": "PENDING"
+    },
+    {
+      "id": "24",
+      "title": "The artifact atlas",
+      "direction": "Local 360\u00b0 inspection; optional focus on history node.",
+      "desktop": "screens/24/desktop.png",
+      "mobile": "screens/24/mobile.png",
+      "board": "screens/24/index.html",
+      "approval": "PENDING"
+    },
+    {
+      "id": "25",
+      "title": "Parallel histories",
+      "direction": "Move laterally between timeline lanes, then intentional transition.",
+      "desktop": "screens/25/desktop.png",
+      "mobile": "screens/25/mobile.png",
+      "board": "screens/25/index.html",
+      "approval": "PENDING"
+    },
+    {
+      "id": "26",
+      "title": "Universal search",
+      "direction": "Freeze and dim current scene.",
+      "desktop": "screens/26/desktop.png",
+      "mobile": "screens/26/mobile.png",
+      "board": "screens/26/index.html",
+      "approval": "PENDING"
+    },
+    {
+      "id": "27",
+      "title": "Curated routes",
+      "direction": "Neutral stage; no automatic travel.",
+      "desktop": "screens/27/desktop.png",
+      "mobile": "screens/27/mobile.png",
+      "board": "screens/27/index.html",
+      "approval": "PENDING"
+    },
+    {
+      "id": "28",
+      "title": "Source and evidence",
+      "direction": "Pause camera; no visual distraction.",
+      "desktop": "screens/28/desktop.png",
+      "mobile": "screens/28/mobile.png",
+      "board": "screens/28/index.html",
+      "approval": "PENDING"
+    },
+    {
+      "id": "29",
+      "title": "Chapter completion",
+      "direction": "Hold; fade only on choice.",
+      "desktop": "screens/29/desktop.png",
+      "mobile": "screens/29/mobile.png",
+      "board": "screens/29/index.html",
+      "approval": "PENDING"
+    },
+    {
+      "id": "30",
+      "title": "Journey journal",
+      "direction": "Static panel; no scene fetch until chosen.",
+      "desktop": "screens/30/desktop.png",
+      "mobile": "screens/30/mobile.png",
+      "board": "screens/30/index.html",
+      "approval": "PENDING"
+    },
+    {
+      "id": "31",
+      "title": "Loading and recovery",
+      "direction": "Hold last safe camera; cancel pending request.",
+      "desktop": "screens/31/desktop.png",
+      "mobile": "screens/31/mobile.png",
+      "board": "screens/31/index.html",
+      "approval": "PENDING"
+    },
+    {
+      "id": "32",
+      "title": "Unbuilt or unverified scene",
+      "direction": "No fake fly-through or generic model presented as exact set.",
+      "desktop": "screens/32/desktop.png",
+      "mobile": "screens/32/mobile.png",
+      "board": "screens/32/index.html",
+      "approval": "PENDING"
+    },
+    {
+      "id": "33",
+      "title": "Backtrack with continuity",
+      "direction": "Return to exact saved camera if valid; otherwise labelled safe cut.",
+      "desktop": "screens/33/desktop.png",
+      "mobile": "screens/33/mobile.png",
+      "board": "screens/33/index.html",
+      "approval": "PENDING"
+    },
+    {
+      "id": "34",
+      "title": "Still / low-motion mode",
+      "direction": "No forced motion.",
+      "desktop": "screens/34/desktop.png",
+      "mobile": "screens/34/mobile.png",
+      "board": "screens/34/index.html",
+      "approval": "PENDING"
+    },
+    {
+      "id": "35",
+      "title": "Mobile exploration",
+      "direction": "Shorter optional motion; drag orbit, pinch zoom; no gesture-only actions.",
+      "desktop": "screens/35/desktop.png",
+      "mobile": "screens/35/mobile.png",
+      "board": "screens/35/index.html",
+      "approval": "PENDING"
+    },
+    {
+      "id": "36",
+      "title": "Settings and end of visit",
+      "direction": "Static, return to previous position on close.",
+      "desktop": "screens/36/desktop.png",
+      "mobile": "screens/36/mobile.png",
+      "board": "screens/36/index.html",
+      "approval": "PENDING"
+    }
+  ],
+  "transitions": [
+    {
+      "id": "01-01",
+      "source": "01",
+      "destination": "02",
+      "action": "Enter",
+      "mode": "rail",
+      "durationMs": 2800,
+      "direction": "Hold outgoing view until destination is ready. Play the authored rail only after explicit action.",
+      "sound": {
+        "track": "transition",
+        "file": "cinematic-audio/transition.wav",
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "01-02",
+      "source": "01",
+      "destination": "03",
+      "action": "Skip intro",
+      "mode": "cut",
+      "durationMs": 0,
+      "direction": "Cut to the ready destination and retain the source in history.",
+      "sound": {
+        "track": null,
+        "file": null,
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "02-01",
+      "source": "02",
+      "destination": "03",
+      "action": "Continue",
+      "mode": "consent",
+      "durationMs": 160,
+      "direction": "Show the permission sheet or commit the explicitly permitted destination. Keep other titles locked.",
+      "sound": {
+        "track": "transition",
+        "file": "cinematic-audio/transition.wav",
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "02-02",
+      "source": "02",
+      "destination": "03",
+      "action": "Skip",
+      "mode": "cut",
+      "durationMs": 0,
+      "direction": "Cut to the ready destination and retain the source in history.",
+      "sound": {
+        "track": null,
+        "file": null,
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "03-01",
+      "source": "03",
+      "destination": "06",
+      "action": "Start fresh",
+      "mode": "cut",
+      "durationMs": 0,
+      "direction": "Cut to the ready destination and retain the source in history.",
+      "sound": {
+        "track": null,
+        "file": null,
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "03-02",
+      "source": "03",
+      "destination": "04",
+      "action": "After Endgame",
+      "mode": "cut",
+      "durationMs": 0,
+      "direction": "Cut to the ready destination and retain the source in history.",
+      "sound": {
+        "track": null,
+        "file": null,
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "03-03",
+      "source": "03",
+      "destination": "04",
+      "action": "Select watched titles",
+      "mode": "consent",
+      "durationMs": 160,
+      "direction": "Show the permission sheet or commit the explicitly permitted destination. Keep other titles locked.",
+      "sound": {
+        "track": "transition",
+        "file": "cinematic-audio/transition.wav",
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "03-04",
+      "source": "03",
+      "destination": "06",
+      "action": "Explore safely",
+      "mode": "cut",
+      "durationMs": 0,
+      "direction": "Cut to the ready destination and retain the source in history.",
+      "sound": {
+        "track": null,
+        "file": null,
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "04-01",
+      "source": "04",
+      "destination": "06",
+      "action": "Apply",
+      "mode": "consent",
+      "durationMs": 160,
+      "direction": "Show the permission sheet or commit the explicitly permitted destination. Keep other titles locked.",
+      "sound": {
+        "track": "transition",
+        "file": "cinematic-audio/transition.wav",
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "04-02",
+      "source": "04",
+      "destination": "03",
+      "action": "Cancel",
+      "mode": "restore",
+      "durationMs": 0,
+      "direction": "Restore saved selection, camera and focus; discard pending navigation.",
+      "sound": {
+        "track": null,
+        "file": null,
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "05-01",
+      "source": "05",
+      "destination": "16",
+      "action": "Resume",
+      "mode": "cut",
+      "durationMs": 0,
+      "direction": "Cut to the ready destination and retain the source in history.",
+      "sound": {
+        "track": null,
+        "file": null,
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "05-02",
+      "source": "05",
+      "destination": "03",
+      "action": "Start over",
+      "mode": "cut",
+      "durationMs": 0,
+      "direction": "Cut to the ready destination and retain the source in history.",
+      "sound": {
+        "track": null,
+        "file": null,
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "05-03",
+      "source": "05",
+      "destination": "36",
+      "action": "Clear progress",
+      "mode": "cut",
+      "durationMs": 0,
+      "direction": "Cut to the ready destination and retain the source in history.",
+      "sound": {
+        "track": null,
+        "file": null,
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "06-01",
+      "source": "06",
+      "destination": "08",
+      "action": "Earth",
+      "mode": "cut",
+      "durationMs": 0,
+      "direction": "Cut to the ready destination and retain the source in history.",
+      "sound": {
+        "track": null,
+        "file": null,
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "06-02",
+      "source": "06",
+      "destination": "07",
+      "action": "Other realms",
+      "mode": "cut",
+      "durationMs": 0,
+      "direction": "Cut to the ready destination and retain the source in history.",
+      "sound": {
+        "track": null,
+        "file": null,
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "06-03",
+      "source": "06",
+      "destination": "12",
+      "action": "Stories",
+      "mode": "panel",
+      "durationMs": 180,
+      "direction": "Open contextual panel; preserve scene pose and move keyboard focus to the panel.",
+      "sound": {
+        "track": "transition",
+        "file": "cinematic-audio/transition.wav",
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "06-04",
+      "source": "06",
+      "destination": "22",
+      "action": "Characters",
+      "mode": "panel",
+      "durationMs": 180,
+      "direction": "Open contextual panel; preserve scene pose and move keyboard focus to the panel.",
+      "sound": {
+        "track": "transition",
+        "file": "cinematic-audio/transition.wav",
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "06-05",
+      "source": "06",
+      "destination": "24",
+      "action": "Artifacts",
+      "mode": "panel",
+      "durationMs": 180,
+      "direction": "Open contextual panel; preserve scene pose and move keyboard focus to the panel.",
+      "sound": {
+        "track": "transition",
+        "file": "cinematic-audio/transition.wav",
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "06-06",
+      "source": "06",
+      "destination": "26",
+      "action": "Search",
+      "mode": "panel",
+      "durationMs": 180,
+      "direction": "Open contextual panel; preserve scene pose and move keyboard focus to the panel.",
+      "sound": {
+        "track": "transition",
+        "file": "cinematic-audio/transition.wav",
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "06-07",
+      "source": "06",
+      "destination": "05",
+      "action": "Resume",
+      "mode": "cut",
+      "durationMs": 0,
+      "direction": "Cut to the ready destination and retain the source in history.",
+      "sound": {
+        "track": null,
+        "file": null,
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "07-01",
+      "source": "07",
+      "destination": "09",
+      "action": "Enter realm",
+      "mode": "rail",
+      "durationMs": 2800,
+      "direction": "Hold outgoing view until destination is ready. Play the authored rail only after explicit action.",
+      "sound": {
+        "track": "transition",
+        "file": "cinematic-audio/transition.wav",
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "07-02",
+      "source": "07",
+      "destination": "25",
+      "action": "TVA / timelines",
+      "mode": "cut",
+      "durationMs": 0,
+      "direction": "Cut to the ready destination and retain the source in history.",
+      "sound": {
+        "track": null,
+        "file": null,
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "07-03",
+      "source": "07",
+      "destination": "06",
+      "action": "Back to map",
+      "mode": "restore",
+      "durationMs": 0,
+      "direction": "Restore saved selection, camera and focus; discard pending navigation.",
+      "sound": {
+        "track": null,
+        "file": null,
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "08-01",
+      "source": "08",
+      "destination": "09",
+      "action": "Malibu / New York / Wakanda",
+      "mode": "cut",
+      "durationMs": 0,
+      "direction": "Cut to the ready destination and retain the source in history.",
+      "sound": {
+        "track": null,
+        "file": null,
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "08-02",
+      "source": "08",
+      "destination": "06",
+      "action": "Back",
+      "mode": "restore",
+      "durationMs": 0,
+      "direction": "Restore saved selection, camera and focus; discard pending navigation.",
+      "sound": {
+        "track": null,
+        "file": null,
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "09-01",
+      "source": "09",
+      "destination": "10",
+      "action": "Enter",
+      "mode": "rail",
+      "durationMs": 2800,
+      "direction": "Hold outgoing view until destination is ready. Play the authored rail only after explicit action.",
+      "sound": {
+        "track": "transition",
+        "file": "cinematic-audio/transition.wav",
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "09-02",
+      "source": "09",
+      "destination": "12",
+      "action": "Choose history",
+      "mode": "cut",
+      "durationMs": 0,
+      "direction": "Cut to the ready destination and retain the source in history.",
+      "sound": {
+        "track": null,
+        "file": null,
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "09-03",
+      "source": "09",
+      "destination": "06",
+      "action": "Back",
+      "mode": "restore",
+      "durationMs": 0,
+      "direction": "Restore saved selection, camera and focus; discard pending navigation.",
+      "sound": {
+        "track": null,
+        "file": null,
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "10-01",
+      "source": "10",
+      "destination": "11",
+      "action": "Arrive",
+      "mode": "rail",
+      "durationMs": 2800,
+      "direction": "Hold outgoing view until destination is ready. Play the authored rail only after explicit action.",
+      "sound": {
+        "track": "transition",
+        "file": "cinematic-audio/transition.wav",
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "10-02",
+      "source": "10",
+      "destination": "09",
+      "action": "Cancel",
+      "mode": "restore",
+      "durationMs": 0,
+      "direction": "Restore saved selection, camera and focus; discard pending navigation.",
+      "sound": {
+        "track": null,
+        "file": null,
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "10-03",
+      "source": "10",
+      "destination": "31",
+      "action": "Loading / error",
+      "mode": "recovery",
+      "durationMs": 0,
+      "direction": "Preserve current scene until ready; expose retry and text fallback on failure.",
+      "sound": {
+        "track": null,
+        "file": null,
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "11-01",
+      "source": "11",
+      "destination": "17",
+      "action": "Inspect object",
+      "mode": "panel",
+      "durationMs": 180,
+      "direction": "Open contextual panel; preserve scene pose and move keyboard focus to the panel.",
+      "sound": {
+        "track": "transition",
+        "file": "cinematic-audio/transition.wav",
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "11-02",
+      "source": "11",
+      "destination": "13",
+      "action": "Start story",
+      "mode": "cut",
+      "durationMs": 0,
+      "direction": "Cut to the ready destination and retain the source in history.",
+      "sound": {
+        "track": null,
+        "file": null,
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "11-03",
+      "source": "11",
+      "destination": "15",
+      "action": "Interior / room",
+      "mode": "cut",
+      "durationMs": 0,
+      "direction": "Cut to the ready destination and retain the source in history.",
+      "sound": {
+        "track": null,
+        "file": null,
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "11-04",
+      "source": "11",
+      "destination": "06",
+      "action": "Map",
+      "mode": "panel",
+      "durationMs": 180,
+      "direction": "Open contextual panel; preserve scene pose and move keyboard focus to the panel.",
+      "sound": {
+        "track": "transition",
+        "file": "cinematic-audio/transition.wav",
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "12-01",
+      "source": "12",
+      "destination": "13",
+      "action": "Select title",
+      "mode": "cut",
+      "durationMs": 0,
+      "direction": "Cut to the ready destination and retain the source in history.",
+      "sound": {
+        "track": null,
+        "file": null,
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "12-02",
+      "source": "12",
+      "destination": "26",
+      "action": "Search",
+      "mode": "panel",
+      "durationMs": 180,
+      "direction": "Open contextual panel; preserve scene pose and move keyboard focus to the panel.",
+      "sound": {
+        "track": "transition",
+        "file": "cinematic-audio/transition.wav",
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "12-03",
+      "source": "12",
+      "destination": "06",
+      "action": "Back",
+      "mode": "restore",
+      "durationMs": 0,
+      "direction": "Restore saved selection, camera and focus; discard pending navigation.",
+      "sound": {
+        "track": null,
+        "file": null,
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "13-01",
+      "source": "13",
+      "destination": "14",
+      "action": "Start / resume",
+      "mode": "cut",
+      "durationMs": 0,
+      "direction": "Cut to the ready destination and retain the source in history.",
+      "sound": {
+        "track": null,
+        "file": null,
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "13-02",
+      "source": "13",
+      "destination": "21",
+      "action": "Companion observations",
+      "mode": "cut",
+      "durationMs": 0,
+      "direction": "Cut to the ready destination and retain the source in history.",
+      "sound": {
+        "track": null,
+        "file": null,
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "13-03",
+      "source": "13",
+      "destination": "12",
+      "action": "Back",
+      "mode": "restore",
+      "durationMs": 0,
+      "direction": "Restore saved selection, camera and focus; discard pending navigation.",
+      "sound": {
+        "track": null,
+        "file": null,
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "14-01",
+      "source": "14",
+      "destination": "15",
+      "action": "Allow",
+      "mode": "consent",
+      "durationMs": 160,
+      "direction": "Show the permission sheet or commit the explicitly permitted destination. Keep other titles locked.",
+      "sound": {
+        "track": "transition",
+        "file": "cinematic-audio/transition.wav",
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "14-02",
+      "source": "14",
+      "destination": "13",
+      "action": "Cancel / restore",
+      "mode": "restore",
+      "durationMs": 0,
+      "direction": "Restore saved selection, camera and focus; discard pending navigation.",
+      "sound": {
+        "track": null,
+        "file": null,
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "15-01",
+      "source": "15",
+      "destination": "16",
+      "action": "Play shot",
+      "mode": "rail",
+      "durationMs": 2800,
+      "direction": "Hold outgoing view until destination is ready. Play the authored rail only after explicit action.",
+      "sound": {
+        "track": "transition",
+        "file": "cinematic-audio/transition.wav",
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "15-02",
+      "source": "15",
+      "destination": "17",
+      "action": "Inspect",
+      "mode": "panel",
+      "durationMs": 180,
+      "direction": "Open contextual panel; preserve scene pose and move keyboard focus to the panel.",
+      "sound": {
+        "track": "transition",
+        "file": "cinematic-audio/transition.wav",
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "15-03",
+      "source": "15",
+      "destination": "32",
+      "action": "Unavailable geometry",
+      "mode": "recovery",
+      "durationMs": 0,
+      "direction": "Preserve current scene until ready; expose retry and text fallback on failure.",
+      "sound": {
+        "track": null,
+        "file": null,
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "16-01",
+      "source": "16",
+      "destination": "17",
+      "action": "Discover",
+      "mode": "cut",
+      "durationMs": 0,
+      "direction": "Cut to the ready destination and retain the source in history.",
+      "sound": {
+        "track": null,
+        "file": null,
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "16-02",
+      "source": "16",
+      "destination": "19",
+      "action": "Next story beat",
+      "mode": "rail",
+      "durationMs": 2800,
+      "direction": "Hold outgoing view until destination is ready. Play the authored rail only after explicit action.",
+      "sound": {
+        "track": "transition",
+        "file": "cinematic-audio/transition.wav",
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "16-03",
+      "source": "16",
+      "destination": "33",
+      "action": "Back",
+      "mode": "restore",
+      "durationMs": 0,
+      "direction": "Restore saved selection, camera and focus; discard pending navigation.",
+      "sound": {
+        "track": null,
+        "file": null,
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "17-01",
+      "source": "17",
+      "destination": "18",
+      "action": "Reveal significance",
+      "mode": "consent",
+      "durationMs": 160,
+      "direction": "Show the permission sheet or commit the explicitly permitted destination. Keep other titles locked.",
+      "sound": {
+        "track": "transition",
+        "file": "cinematic-audio/transition.wav",
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "17-02",
+      "source": "17",
+      "destination": "24",
+      "action": "Artifact history",
+      "mode": "cut",
+      "durationMs": 0,
+      "direction": "Cut to the ready destination and retain the source in history.",
+      "sound": {
+        "track": null,
+        "file": null,
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "17-03",
+      "source": "17",
+      "destination": "28",
+      "action": "Evidence",
+      "mode": "panel",
+      "durationMs": 180,
+      "direction": "Open contextual panel; preserve scene pose and move keyboard focus to the panel.",
+      "sound": {
+        "track": "transition",
+        "file": "cinematic-audio/transition.wav",
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "17-04",
+      "source": "17",
+      "destination": "16",
+      "action": "Close",
+      "mode": "restore",
+      "durationMs": 0,
+      "direction": "Restore saved selection, camera and focus; discard pending navigation.",
+      "sound": {
+        "track": null,
+        "file": null,
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "18-01",
+      "source": "18",
+      "destination": "19",
+      "action": "Next",
+      "mode": "rail",
+      "durationMs": 2800,
+      "direction": "Hold outgoing view until destination is ready. Play the authored rail only after explicit action.",
+      "sound": {
+        "track": "transition",
+        "file": "cinematic-audio/transition.wav",
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "18-02",
+      "source": "18",
+      "destination": "25",
+      "action": "Related timeline",
+      "mode": "cut",
+      "durationMs": 0,
+      "direction": "Cut to the ready destination and retain the source in history.",
+      "sound": {
+        "track": null,
+        "file": null,
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "18-03",
+      "source": "18",
+      "destination": "17",
+      "action": "Back",
+      "mode": "restore",
+      "durationMs": 0,
+      "direction": "Restore saved selection, camera and focus; discard pending navigation.",
+      "sound": {
+        "track": null,
+        "file": null,
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "19-01",
+      "source": "19",
+      "destination": "15",
+      "action": "Next scene",
+      "mode": "rail",
+      "durationMs": 2800,
+      "direction": "Hold outgoing view until destination is ready. Play the authored rail only after explicit action.",
+      "sound": {
+        "track": "transition",
+        "file": "cinematic-audio/transition.wav",
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "19-02",
+      "source": "19",
+      "destination": "20",
+      "action": "Related story",
+      "mode": "cut",
+      "durationMs": 0,
+      "direction": "Cut to the ready destination and retain the source in history.",
+      "sound": {
+        "track": null,
+        "file": null,
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "19-03",
+      "source": "19",
+      "destination": "33",
+      "action": "Previous",
+      "mode": "restore",
+      "durationMs": 0,
+      "direction": "Restore saved selection, camera and focus; discard pending navigation.",
+      "sound": {
+        "track": null,
+        "file": null,
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "19-04",
+      "source": "19",
+      "destination": "29",
+      "action": "Finish chapter",
+      "mode": "cut",
+      "durationMs": 0,
+      "direction": "Cut to the ready destination and retain the source in history.",
+      "sound": {
+        "track": null,
+        "file": null,
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "20-01",
+      "source": "20",
+      "destination": "14",
+      "action": "Follow connection",
+      "mode": "cut",
+      "durationMs": 0,
+      "direction": "Cut to the ready destination and retain the source in history.",
+      "sound": {
+        "track": null,
+        "file": null,
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "20-02",
+      "source": "20",
+      "destination": "19",
+      "action": "Stay",
+      "mode": "restore",
+      "durationMs": 0,
+      "direction": "Restore saved selection, camera and focus; discard pending navigation.",
+      "sound": {
+        "track": null,
+        "file": null,
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "21-01",
+      "source": "21",
+      "destination": "15",
+      "action": "Open observation",
+      "mode": "cut",
+      "durationMs": 0,
+      "direction": "Cut to the ready destination and retain the source in history.",
+      "sound": {
+        "track": null,
+        "file": null,
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "21-02",
+      "source": "21",
+      "destination": "13",
+      "action": "Back to story",
+      "mode": "restore",
+      "durationMs": 0,
+      "direction": "Restore saved selection, camera and focus; discard pending navigation.",
+      "sound": {
+        "track": null,
+        "file": null,
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "22-01",
+      "source": "22",
+      "destination": "23",
+      "action": "Choose character",
+      "mode": "cut",
+      "durationMs": 0,
+      "direction": "Cut to the ready destination and retain the source in history.",
+      "sound": {
+        "track": null,
+        "file": null,
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "22-02",
+      "source": "22",
+      "destination": "06",
+      "action": "Back",
+      "mode": "restore",
+      "durationMs": 0,
+      "direction": "Restore saved selection, camera and focus; discard pending navigation.",
+      "sound": {
+        "track": null,
+        "file": null,
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "23-01",
+      "source": "23",
+      "destination": "14",
+      "action": "Visit event",
+      "mode": "cut",
+      "durationMs": 0,
+      "direction": "Cut to the ready destination and retain the source in history.",
+      "sound": {
+        "track": null,
+        "file": null,
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "23-02",
+      "source": "23",
+      "destination": "22",
+      "action": "Related person",
+      "mode": "cut",
+      "durationMs": 0,
+      "direction": "Cut to the ready destination and retain the source in history.",
+      "sound": {
+        "track": null,
+        "file": null,
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "23-03",
+      "source": "23",
+      "destination": "06",
+      "action": "Back",
+      "mode": "restore",
+      "durationMs": 0,
+      "direction": "Restore saved selection, camera and focus; discard pending navigation.",
+      "sound": {
+        "track": null,
+        "file": null,
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "24-01",
+      "source": "24",
+      "destination": "14",
+      "action": "Follow history",
+      "mode": "cut",
+      "durationMs": 0,
+      "direction": "Cut to the ready destination and retain the source in history.",
+      "sound": {
+        "track": null,
+        "file": null,
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "24-02",
+      "source": "24",
+      "destination": "25",
+      "action": "Compare timelines",
+      "mode": "cut",
+      "durationMs": 0,
+      "direction": "Cut to the ready destination and retain the source in history.",
+      "sound": {
+        "track": null,
+        "file": null,
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "24-03",
+      "source": "24",
+      "destination": "06",
+      "action": "Back",
+      "mode": "restore",
+      "durationMs": 0,
+      "direction": "Restore saved selection, camera and focus; discard pending navigation.",
+      "sound": {
+        "track": null,
+        "file": null,
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "25-01",
+      "source": "25",
+      "destination": "14",
+      "action": "Enter branch",
+      "mode": "rail",
+      "durationMs": 2800,
+      "direction": "Hold outgoing view until destination is ready. Play the authored rail only after explicit action.",
+      "sound": {
+        "track": "transition",
+        "file": "cinematic-audio/transition.wav",
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "25-02",
+      "source": "25",
+      "destination": "06",
+      "action": "Back",
+      "mode": "restore",
+      "durationMs": 0,
+      "direction": "Restore saved selection, camera and focus; discard pending navigation.",
+      "sound": {
+        "track": null,
+        "file": null,
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "26-01",
+      "source": "26",
+      "destination": "13",
+      "action": "Story result",
+      "mode": "cut",
+      "durationMs": 0,
+      "direction": "Cut to the ready destination and retain the source in history.",
+      "sound": {
+        "track": null,
+        "file": null,
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "26-02",
+      "source": "26",
+      "destination": "09",
+      "action": "Place result",
+      "mode": "cut",
+      "durationMs": 0,
+      "direction": "Cut to the ready destination and retain the source in history.",
+      "sound": {
+        "track": null,
+        "file": null,
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "26-03",
+      "source": "26",
+      "destination": "23",
+      "action": "Character result",
+      "mode": "cut",
+      "durationMs": 0,
+      "direction": "Cut to the ready destination and retain the source in history.",
+      "sound": {
+        "track": null,
+        "file": null,
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "26-04",
+      "source": "26",
+      "destination": "24",
+      "action": "Artifact result",
+      "mode": "cut",
+      "durationMs": 0,
+      "direction": "Cut to the ready destination and retain the source in history.",
+      "sound": {
+        "track": null,
+        "file": null,
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "26-05",
+      "source": "26",
+      "destination": "33",
+      "action": "Close",
+      "mode": "restore",
+      "durationMs": 0,
+      "direction": "Restore saved selection, camera and focus; discard pending navigation.",
+      "sound": {
+        "track": null,
+        "file": null,
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "27-01",
+      "source": "27",
+      "destination": "13",
+      "action": "Start route",
+      "mode": "cut",
+      "durationMs": 0,
+      "direction": "Cut to the ready destination and retain the source in history.",
+      "sound": {
+        "track": null,
+        "file": null,
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "27-02",
+      "source": "27",
+      "destination": "06",
+      "action": "Back",
+      "mode": "restore",
+      "durationMs": 0,
+      "direction": "Restore saved selection, camera and focus; discard pending navigation.",
+      "sound": {
+        "track": null,
+        "file": null,
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "28-01",
+      "source": "28",
+      "destination": "17",
+      "action": "Close",
+      "mode": "restore",
+      "durationMs": 0,
+      "direction": "Restore saved selection, camera and focus; discard pending navigation.",
+      "sound": {
+        "track": null,
+        "file": null,
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "28-02",
+      "source": "28",
+      "destination": "16",
+      "action": "Back to scene",
+      "mode": "restore",
+      "durationMs": 0,
+      "direction": "Restore saved selection, camera and focus; discard pending navigation.",
+      "sound": {
+        "track": null,
+        "file": null,
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "29-01",
+      "source": "29",
+      "destination": "27",
+      "action": "Related route",
+      "mode": "cut",
+      "durationMs": 0,
+      "direction": "Cut to the ready destination and retain the source in history.",
+      "sound": {
+        "track": null,
+        "file": null,
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "29-02",
+      "source": "29",
+      "destination": "06",
+      "action": "Atlas",
+      "mode": "panel",
+      "durationMs": 180,
+      "direction": "Open contextual panel; preserve scene pose and move keyboard focus to the panel.",
+      "sound": {
+        "track": "transition",
+        "file": "cinematic-audio/transition.wav",
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "29-03",
+      "source": "29",
+      "destination": "13",
+      "action": "Replay",
+      "mode": "rail",
+      "durationMs": 2800,
+      "direction": "Hold outgoing view until destination is ready. Play the authored rail only after explicit action.",
+      "sound": {
+        "track": "transition",
+        "file": "cinematic-audio/transition.wav",
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "30-01",
+      "source": "30",
+      "destination": "05",
+      "action": "Resume",
+      "mode": "cut",
+      "durationMs": 0,
+      "direction": "Cut to the ready destination and retain the source in history.",
+      "sound": {
+        "track": null,
+        "file": null,
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "30-02",
+      "source": "30",
+      "destination": "06",
+      "action": "Map",
+      "mode": "panel",
+      "durationMs": 180,
+      "direction": "Open contextual panel; preserve scene pose and move keyboard focus to the panel.",
+      "sound": {
+        "track": "transition",
+        "file": "cinematic-audio/transition.wav",
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "30-03",
+      "source": "30",
+      "destination": "36",
+      "action": "Settings",
+      "mode": "panel",
+      "durationMs": 180,
+      "direction": "Open contextual panel; preserve scene pose and move keyboard focus to the panel.",
+      "sound": {
+        "track": "transition",
+        "file": "cinematic-audio/transition.wav",
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "31-01",
+      "source": "31",
+      "destination": "10",
+      "action": "Retry",
+      "mode": "recovery",
+      "durationMs": 0,
+      "direction": "Preserve current scene until ready; expose retry and text fallback on failure.",
+      "sound": {
+        "track": null,
+        "file": null,
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "31-02",
+      "source": "31",
+      "destination": "33",
+      "action": "Cancel",
+      "mode": "restore",
+      "durationMs": 0,
+      "direction": "Restore saved selection, camera and focus; discard pending navigation.",
+      "sound": {
+        "track": null,
+        "file": null,
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "31-03",
+      "source": "31",
+      "destination": "34",
+      "action": "Low detail / fallback",
+      "mode": "restore",
+      "durationMs": 0,
+      "direction": "Restore saved selection, camera and focus; discard pending navigation.",
+      "sound": {
+        "track": null,
+        "file": null,
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "32-01",
+      "source": "32",
+      "destination": "28",
+      "action": "Evidence",
+      "mode": "panel",
+      "durationMs": 180,
+      "direction": "Open contextual panel; preserve scene pose and move keyboard focus to the panel.",
+      "sound": {
+        "track": "transition",
+        "file": "cinematic-audio/transition.wav",
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "32-02",
+      "source": "32",
+      "destination": "19",
+      "action": "Next",
+      "mode": "rail",
+      "durationMs": 2800,
+      "direction": "Hold outgoing view until destination is ready. Play the authored rail only after explicit action.",
+      "sound": {
+        "track": "transition",
+        "file": "cinematic-audio/transition.wav",
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "32-03",
+      "source": "32",
+      "destination": "33",
+      "action": "Back",
+      "mode": "restore",
+      "durationMs": 0,
+      "direction": "Restore saved selection, camera and focus; discard pending navigation.",
+      "sound": {
+        "track": null,
+        "file": null,
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "33-01",
+      "source": "33",
+      "destination": "16",
+      "action": "Restored scene",
+      "mode": "restore",
+      "durationMs": 0,
+      "direction": "Restore saved selection, camera and focus; discard pending navigation.",
+      "sound": {
+        "track": null,
+        "file": null,
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "33-02",
+      "source": "33",
+      "destination": "06",
+      "action": "Atlas",
+      "mode": "panel",
+      "durationMs": 180,
+      "direction": "Open contextual panel; preserve scene pose and move keyboard focus to the panel.",
+      "sound": {
+        "track": "transition",
+        "file": "cinematic-audio/transition.wav",
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "33-03",
+      "source": "33",
+      "destination": "30",
+      "action": "Journal",
+      "mode": "panel",
+      "durationMs": 180,
+      "direction": "Open contextual panel; preserve scene pose and move keyboard focus to the panel.",
+      "sound": {
+        "track": "transition",
+        "file": "cinematic-audio/transition.wav",
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "34-01",
+      "source": "34",
+      "destination": "15",
+      "action": "Continue",
+      "mode": "consent",
+      "durationMs": 160,
+      "direction": "Show the permission sheet or commit the explicitly permitted destination. Keep other titles locked.",
+      "sound": {
+        "track": "transition",
+        "file": "cinematic-audio/transition.wav",
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "34-02",
+      "source": "34",
+      "destination": "31",
+      "action": "Try 3D",
+      "mode": "recovery",
+      "durationMs": 0,
+      "direction": "Preserve current scene until ready; expose retry and text fallback on failure.",
+      "sound": {
+        "track": null,
+        "file": null,
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "34-03",
+      "source": "34",
+      "destination": "36",
+      "action": "Settings",
+      "mode": "panel",
+      "durationMs": 180,
+      "direction": "Open contextual panel; preserve scene pose and move keyboard focus to the panel.",
+      "sound": {
+        "track": "transition",
+        "file": "cinematic-audio/transition.wav",
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "35-01",
+      "source": "35",
+      "destination": "17",
+      "action": "Inspect",
+      "mode": "panel",
+      "durationMs": 180,
+      "direction": "Open contextual panel; preserve scene pose and move keyboard focus to the panel.",
+      "sound": {
+        "track": "transition",
+        "file": "cinematic-audio/transition.wav",
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "35-02",
+      "source": "35",
+      "destination": "19",
+      "action": "Next",
+      "mode": "rail",
+      "durationMs": 2800,
+      "direction": "Hold outgoing view until destination is ready. Play the authored rail only after explicit action.",
+      "sound": {
+        "track": "transition",
+        "file": "cinematic-audio/transition.wav",
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "35-03",
+      "source": "35",
+      "destination": "06",
+      "action": "Map",
+      "mode": "panel",
+      "durationMs": 180,
+      "direction": "Open contextual panel; preserve scene pose and move keyboard focus to the panel.",
+      "sound": {
+        "track": "transition",
+        "file": "cinematic-audio/transition.wav",
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "36-01",
+      "source": "36",
+      "destination": "33",
+      "action": "Save / close",
+      "mode": "restore",
+      "durationMs": 0,
+      "direction": "Restore saved selection, camera and focus; discard pending navigation.",
+      "sound": {
+        "track": null,
+        "file": null,
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "36-02",
+      "source": "36",
+      "destination": "03",
+      "action": "Return to entry",
+      "mode": "restore",
+      "durationMs": 0,
+      "direction": "Restore saved selection, camera and focus; discard pending navigation.",
+      "sound": {
+        "track": null,
+        "file": null,
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "36-03",
+      "source": "36",
+      "destination": "06",
+      "action": "Map",
+      "mode": "panel",
+      "durationMs": 180,
+      "direction": "Open contextual panel; preserve scene pose and move keyboard focus to the panel.",
+      "sound": {
+        "track": "transition",
+        "file": "cinematic-audio/transition.wav",
+        "default": "OFF"
+      },
+      "status": "PROPOSED_REVIEW_REQUIRED"
+    }
+  ]
+}
