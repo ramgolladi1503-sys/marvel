@@ -25,6 +25,13 @@ def build(root=ROOT):
             if key in events:
                 raise ValueError(f'Duplicate brief across batches: {key}')
             events[key] = row
+    holds_file = root / 'cinematic/visual_brief_qa_holds.json'
+    if holds_file.exists():
+        holds = json.loads(holds_file.read_text())['holds']
+        for hold in holds:
+            row = events.get(hold['eventId'])
+            if not row or row['status'] != 'MANUAL_REVIEW':
+                raise ValueError(f"Unresolved semantic QA hold: {hold['eventId']}")
     ordered_ids = [job['eventId'] for job in queue['jobs']]
     if len(ordered_ids) != len(set(ordered_ids)):
         raise ValueError('Duplicate queue IDs')
@@ -34,7 +41,10 @@ def build(root=ROOT):
     if missing:
         raise ValueError(f'Brief coverage has gaps before queue position {last}: {missing[:5]}')
     ordered = {key: events[key] for key in ordered_ids if key in events}
-    return {'version': 1, 'approval': 'PRIVATE_PROPOSALS_ONLY', 'events': ordered}
+    counts = {'queue': len(ordered_ids), 'covered': len(ordered),
+              'directionProposals': sum(r['status'] == 'DIRECTION_PROPOSAL' for r in ordered.values()),
+              'manualReview': sum(r['status'] == 'MANUAL_REVIEW' for r in ordered.values())}
+    return {'version': 1, 'approval': 'PRIVATE_PROPOSALS_ONLY', 'counts': counts, 'events': ordered}
 
 
 def main():

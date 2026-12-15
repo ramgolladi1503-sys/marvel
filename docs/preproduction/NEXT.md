@@ -40,3 +40,16 @@ below remains preserved as historical, incomplete evidence.
    complete package for founder approval. Final website production remains held.
 
 Run commands and limitations are in [the diorama guide](../../diorama/README.md).
+
+### Current executable step
+
+When image capacity returns, inspect the source contract and private visual
+brief for `w39.4-6`. Generate one horizontal circular cutaway with neutral
+civilian observation staging, no flags or national symbols. Inspect the
+actual output for source fidelity and flags before recording its hash and
+provenance. Keep the image held for founder review. Do not generate from
+manual-review rows until their staging has been resolved.
+
+Run `../.venv/bin/python cinematic/build_visual_brief_index.py --check` and
+`../.venv/bin/python cinematic/coverage_audit.py --verify-hash` from the
+production directory after any index change.

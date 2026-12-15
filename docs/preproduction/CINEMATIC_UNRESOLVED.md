@@ -46,3 +46,20 @@ off and shows source-held candidates with a visible warning after opt-in.
 Flag-review and hash checks remain in force. Held candidates have no authored
 focal marker and cannot be promoted by this control. Screen boards continue to
 exclude held images.
+
+### Direction queue and review
+
+The private visual brief index covers the 1,686 events without indexed artwork.
+Its direction proposals are drafts and need source, composition, flag and
+rights review before any image generation or release. Manual-review entries
+have no proposed staging. Counts are in
+`CINEMATIC_VISUAL_BRIEFS.json` under `counts`.
+
+Sampled semantic QA found unsupported staging and location conflicts.
+The affected proposals were held in `cinematic/visual_brief_qa_holds.json`.
+The index enforces those holds. Source hash checks establish linkage only.
+The remaining proposals have no independent founder approval.
+
+The artwork release gate currently authorizes no production release.
+The scene effects are silent by default. The director's desk offers an
+explicit opt-in sound control. Audio and framing remain review proposals.
