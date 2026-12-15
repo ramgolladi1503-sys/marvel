@@ -1,0 +1,1504 @@
+[
+  {
+    "id": "01",
+    "title": "Out of darkness",
+    "board": "screens/01/index.html",
+    "desktop": "screens/01/desktop.png",
+    "mobile": "screens/01/mobile.png",
+    "study_asset": null,
+    "visual_approval": "PENDING",
+    "edges": [
+      {
+        "id": "01-01",
+        "source": "01",
+        "target": "02",
+        "action": "Enter",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      },
+      {
+        "id": "01-02",
+        "source": "01",
+        "target": "03",
+        "action": "Skip intro",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      }
+    ],
+    "camera_brief": "0\u20134s, fade in; no compulsory camera sweep."
+  },
+  {
+    "id": "02",
+    "title": "The universe takes shape",
+    "board": "screens/02/index.html",
+    "desktop": "screens/02/desktop.png",
+    "mobile": "screens/02/mobile.png",
+    "study_asset": "universe_stage",
+    "visual_approval": "PENDING",
+    "edges": [
+      {
+        "id": "02-01",
+        "source": "02",
+        "target": "03",
+        "action": "Continue",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      },
+      {
+        "id": "02-02",
+        "source": "02",
+        "target": "03",
+        "action": "Skip",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      }
+    ],
+    "camera_brief": "4\u20138s, slow pullback to a stable wide shot."
+  },
+  {
+    "id": "03",
+    "title": "Where did you leave off?",
+    "board": "screens/03/index.html",
+    "desktop": "screens/03/desktop.png",
+    "mobile": "screens/03/mobile.png",
+    "study_asset": null,
+    "visual_approval": "PENDING",
+    "edges": [
+      {
+        "id": "03-01",
+        "source": "03",
+        "target": "06",
+        "action": "Start fresh",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      },
+      {
+        "id": "03-02",
+        "source": "03",
+        "target": "04",
+        "action": "After Endgame",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      },
+      {
+        "id": "03-03",
+        "source": "03",
+        "target": "04",
+        "action": "Select watched titles",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      },
+      {
+        "id": "03-04",
+        "source": "03",
+        "target": "06",
+        "action": "Explore safely",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      }
+    ],
+    "camera_brief": "Camera stops; no movement while deciding."
+  },
+  {
+    "id": "04",
+    "title": "Title permissions",
+    "board": "screens/04/index.html",
+    "desktop": "screens/04/desktop.png",
+    "mobile": "screens/04/mobile.png",
+    "study_asset": null,
+    "visual_approval": "PENDING",
+    "edges": [
+      {
+        "id": "04-01",
+        "source": "04",
+        "target": "06",
+        "action": "Apply",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      },
+      {
+        "id": "04-02",
+        "source": "04",
+        "target": "03",
+        "action": "Cancel",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      }
+    ],
+    "camera_brief": "Hold neutral background."
+  },
+  {
+    "id": "05",
+    "title": "Resume your journey",
+    "board": "screens/05/index.html",
+    "desktop": "screens/05/desktop.png",
+    "mobile": "screens/05/mobile.png",
+    "study_asset": null,
+    "visual_approval": "PENDING",
+    "edges": [
+      {
+        "id": "05-01",
+        "source": "05",
+        "target": "16",
+        "action": "Resume",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      },
+      {
+        "id": "05-02",
+        "source": "05",
+        "target": "03",
+        "action": "Start over",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      },
+      {
+        "id": "05-03",
+        "source": "05",
+        "target": "36",
+        "action": "Clear progress",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      }
+    ],
+    "camera_brief": "Hold; restore only after visitor chooses."
+  },
+  {
+    "id": "06",
+    "title": "The atlas hub",
+    "board": "screens/06/index.html",
+    "desktop": "screens/06/desktop.png",
+    "mobile": "screens/06/mobile.png",
+    "study_asset": "universe_stage",
+    "visual_approval": "PENDING",
+    "edges": [
+      {
+        "id": "06-01",
+        "source": "06",
+        "target": "08",
+        "action": "Earth",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      },
+      {
+        "id": "06-02",
+        "source": "06",
+        "target": "07",
+        "action": "Other realms",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      },
+      {
+        "id": "06-03",
+        "source": "06",
+        "target": "12",
+        "action": "Stories",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      },
+      {
+        "id": "06-04",
+        "source": "06",
+        "target": "22",
+        "action": "Characters",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      },
+      {
+        "id": "06-05",
+        "source": "06",
+        "target": "24",
+        "action": "Artifacts",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      },
+      {
+        "id": "06-06",
+        "source": "06",
+        "target": "26",
+        "action": "Search",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      },
+      {
+        "id": "06-07",
+        "source": "06",
+        "target": "05",
+        "action": "Resume",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      }
+    ],
+    "camera_brief": "Slow orbit only on request; focus on selection."
+  },
+  {
+    "id": "07",
+    "title": "Choose a cosmic realm",
+    "board": "screens/07/index.html",
+    "desktop": "screens/07/desktop.png",
+    "mobile": "screens/07/mobile.png",
+    "study_asset": "asgard",
+    "visual_approval": "PENDING",
+    "edges": [
+      {
+        "id": "07-01",
+        "source": "07",
+        "target": "09",
+        "action": "Enter realm",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      },
+      {
+        "id": "07-02",
+        "source": "07",
+        "target": "25",
+        "action": "TVA / timelines",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      },
+      {
+        "id": "07-03",
+        "source": "07",
+        "target": "06",
+        "action": "Back to map",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      }
+    ],
+    "camera_brief": "Ease to selected node, then wait."
+  },
+  {
+    "id": "08",
+    "title": "Earth and its regions",
+    "board": "screens/08/index.html",
+    "desktop": "screens/08/desktop.png",
+    "mobile": "screens/08/mobile.png",
+    "study_asset": "earth_828",
+    "visual_approval": "PENDING",
+    "edges": [
+      {
+        "id": "08-01",
+        "source": "08",
+        "target": "09",
+        "action": "Malibu / New York / Wakanda",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      },
+      {
+        "id": "08-02",
+        "source": "08",
+        "target": "06",
+        "action": "Back",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      }
+    ],
+    "camera_brief": "Approach planet; stable overview with optional orbit."
+  },
+  {
+    "id": "09",
+    "title": "A world before entering",
+    "board": "screens/09/index.html",
+    "desktop": "screens/09/desktop.png",
+    "mobile": "screens/09/mobile.png",
+    "study_asset": "asgard",
+    "visual_approval": "PENDING",
+    "edges": [
+      {
+        "id": "09-01",
+        "source": "09",
+        "target": "10",
+        "action": "Enter",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      },
+      {
+        "id": "09-02",
+        "source": "09",
+        "target": "12",
+        "action": "Choose history",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      },
+      {
+        "id": "09-03",
+        "source": "09",
+        "target": "06",
+        "action": "Back",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      }
+    ],
+    "camera_brief": "Orbit slowly, focus landmark on selection."
+  },
+  {
+    "id": "10",
+    "title": "Threshold crossing",
+    "board": "screens/10/index.html",
+    "desktop": "screens/10/desktop.png",
+    "mobile": "screens/10/mobile.png",
+    "study_asset": "bifrost_observatory",
+    "visual_approval": "PENDING",
+    "edges": [
+      {
+        "id": "10-01",
+        "source": "10",
+        "target": "11",
+        "action": "Arrive",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      },
+      {
+        "id": "10-02",
+        "source": "10",
+        "target": "09",
+        "action": "Cancel",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      },
+      {
+        "id": "10-03",
+        "source": "10",
+        "target": "31",
+        "action": "Loading / error",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      }
+    ],
+    "camera_brief": "3\u20136s proposed; use cut-after-ready if transforms are unverified."
+  },
+  {
+    "id": "11",
+    "title": "Arrival: explore the place",
+    "board": "screens/11/index.html",
+    "desktop": "screens/11/desktop.png",
+    "mobile": "screens/11/mobile.png",
+    "study_asset": "asgard",
+    "visual_approval": "PENDING",
+    "edges": [
+      {
+        "id": "11-01",
+        "source": "11",
+        "target": "17",
+        "action": "Inspect object",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      },
+      {
+        "id": "11-02",
+        "source": "11",
+        "target": "13",
+        "action": "Start story",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      },
+      {
+        "id": "11-03",
+        "source": "11",
+        "target": "15",
+        "action": "Interior / room",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      },
+      {
+        "id": "11-04",
+        "source": "11",
+        "target": "06",
+        "action": "Map",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      }
+    ],
+    "camera_brief": "Stop at safe anchor; drag to inspect."
+  },
+  {
+    "id": "12",
+    "title": "The source story library",
+    "board": "screens/12/index.html",
+    "desktop": "screens/12/desktop.png",
+    "mobile": "screens/12/mobile.png",
+    "study_asset": null,
+    "visual_approval": "PENDING",
+    "edges": [
+      {
+        "id": "12-01",
+        "source": "12",
+        "target": "13",
+        "action": "Select title",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      },
+      {
+        "id": "12-02",
+        "source": "12",
+        "target": "26",
+        "action": "Search",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      },
+      {
+        "id": "12-03",
+        "source": "12",
+        "target": "06",
+        "action": "Back",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      }
+    ],
+    "camera_brief": "Static UI with subdued stage."
+  },
+  {
+    "id": "13",
+    "title": "Story route preview",
+    "board": "screens/13/index.html",
+    "desktop": "screens/13/desktop.png",
+    "mobile": "screens/13/mobile.png",
+    "study_asset": null,
+    "visual_approval": "PENDING",
+    "edges": [
+      {
+        "id": "13-01",
+        "source": "13",
+        "target": "14",
+        "action": "Start / resume",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      },
+      {
+        "id": "13-02",
+        "source": "13",
+        "target": "21",
+        "action": "Companion observations",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      },
+      {
+        "id": "13-03",
+        "source": "13",
+        "target": "12",
+        "action": "Back",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      }
+    ],
+    "camera_brief": "No camera motion until Start."
+  },
+  {
+    "id": "14",
+    "title": "Spoiler gate",
+    "board": "screens/14/index.html",
+    "desktop": "screens/14/desktop.png",
+    "mobile": "screens/14/mobile.png",
+    "study_asset": null,
+    "visual_approval": "PENDING",
+    "edges": [
+      {
+        "id": "14-01",
+        "source": "14",
+        "target": "15",
+        "action": "Allow",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      },
+      {
+        "id": "14-02",
+        "source": "14",
+        "target": "13",
+        "action": "Cancel / restore",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      }
+    ],
+    "camera_brief": "Freeze outgoing scene and suppress destination preview."
+  },
+  {
+    "id": "15",
+    "title": "Establish the scene",
+    "board": "screens/15/index.html",
+    "desktop": "screens/15/desktop.png",
+    "mobile": "screens/15/mobile.png",
+    "study_asset": "afghanistan_cave",
+    "visual_approval": "PENDING",
+    "edges": [
+      {
+        "id": "15-01",
+        "source": "15",
+        "target": "16",
+        "action": "Play shot",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      },
+      {
+        "id": "15-02",
+        "source": "15",
+        "target": "17",
+        "action": "Inspect",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      },
+      {
+        "id": "15-03",
+        "source": "15",
+        "target": "32",
+        "action": "Unavailable geometry",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      }
+    ],
+    "camera_brief": "Execute reviewed establish frame; otherwise show neutral slate."
+  },
+  {
+    "id": "16",
+    "title": "Directed scene movement",
+    "board": "screens/16/index.html",
+    "desktop": "screens/16/desktop.png",
+    "mobile": "screens/16/mobile.png",
+    "study_asset": "stark_workshop",
+    "visual_approval": "PENDING",
+    "edges": [
+      {
+        "id": "16-01",
+        "source": "16",
+        "target": "17",
+        "action": "Discover",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      },
+      {
+        "id": "16-02",
+        "source": "16",
+        "target": "19",
+        "action": "Next story beat",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      },
+      {
+        "id": "16-03",
+        "source": "16",
+        "target": "33",
+        "action": "Back",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      }
+    ],
+    "camera_brief": "Execute R9 rail; allow skip and reduced-motion end frame."
+  },
+  {
+    "id": "17",
+    "title": "Inspect an object",
+    "board": "screens/17/index.html",
+    "desktop": "screens/17/desktop.png",
+    "mobile": "screens/17/mobile.png",
+    "study_asset": "arc_reactor",
+    "visual_approval": "PENDING",
+    "edges": [
+      {
+        "id": "17-01",
+        "source": "17",
+        "target": "18",
+        "action": "Reveal significance",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      },
+      {
+        "id": "17-02",
+        "source": "17",
+        "target": "24",
+        "action": "Artifact history",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      },
+      {
+        "id": "17-03",
+        "source": "17",
+        "target": "28",
+        "action": "Evidence",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      },
+      {
+        "id": "17-04",
+        "source": "17",
+        "target": "16",
+        "action": "Close",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      }
+    ],
+    "camera_brief": "Small local dolly or turntable; never through geometry."
+  },
+  {
+    "id": "18",
+    "title": "Historical consequence",
+    "board": "screens/18/index.html",
+    "desktop": "screens/18/desktop.png",
+    "mobile": "screens/18/mobile.png",
+    "study_asset": "new_york_portal_off",
+    "visual_approval": "PENDING",
+    "edges": [
+      {
+        "id": "18-01",
+        "source": "18",
+        "target": "19",
+        "action": "Next",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      },
+      {
+        "id": "18-02",
+        "source": "18",
+        "target": "25",
+        "action": "Related timeline",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      },
+      {
+        "id": "18-03",
+        "source": "18",
+        "target": "17",
+        "action": "Back",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      }
+    ],
+    "camera_brief": "Lock comparable camera pose; cut between verified states."
+  },
+  {
+    "id": "19",
+    "title": "Advance the story",
+    "board": "screens/19/index.html",
+    "desktop": "screens/19/desktop.png",
+    "mobile": "screens/19/mobile.png",
+    "study_asset": "stark_workshop",
+    "visual_approval": "PENDING",
+    "edges": [
+      {
+        "id": "19-01",
+        "source": "19",
+        "target": "15",
+        "action": "Next scene",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      },
+      {
+        "id": "19-02",
+        "source": "19",
+        "target": "20",
+        "action": "Related story",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      },
+      {
+        "id": "19-03",
+        "source": "19",
+        "target": "33",
+        "action": "Previous",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      },
+      {
+        "id": "19-04",
+        "source": "19",
+        "target": "29",
+        "action": "Finish chapter",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      }
+    ],
+    "camera_brief": "Hold until next choice, then same-set rail or intentional cut."
+  },
+  {
+    "id": "20",
+    "title": "Follow a relationship",
+    "board": "screens/20/index.html",
+    "desktop": "screens/20/desktop.png",
+    "mobile": "screens/20/mobile.png",
+    "study_asset": "timeline_tree",
+    "visual_approval": "PENDING",
+    "edges": [
+      {
+        "id": "20-01",
+        "source": "20",
+        "target": "14",
+        "action": "Follow connection",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      },
+      {
+        "id": "20-02",
+        "source": "20",
+        "target": "19",
+        "action": "Stay",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      }
+    ],
+    "camera_brief": "Pull out to an editorial node view; not a geographic flight."
+  },
+  {
+    "id": "21",
+    "title": "Companion observations",
+    "board": "screens/21/index.html",
+    "desktop": "screens/21/desktop.png",
+    "mobile": "screens/21/mobile.png",
+    "study_asset": null,
+    "visual_approval": "PENDING",
+    "edges": [
+      {
+        "id": "21-01",
+        "source": "21",
+        "target": "15",
+        "action": "Open observation",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      },
+      {
+        "id": "21-02",
+        "source": "21",
+        "target": "13",
+        "action": "Back to story",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      }
+    ],
+    "camera_brief": "Hold, then intentional cut to selected observation."
+  },
+  {
+    "id": "22",
+    "title": "Choose a character",
+    "board": "screens/22/index.html",
+    "desktop": "screens/22/desktop.png",
+    "mobile": "screens/22/mobile.png",
+    "study_asset": null,
+    "visual_approval": "PENDING",
+    "edges": [
+      {
+        "id": "22-01",
+        "source": "22",
+        "target": "23",
+        "action": "Choose character",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      },
+      {
+        "id": "22-02",
+        "source": "22",
+        "target": "06",
+        "action": "Back",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      }
+    ],
+    "camera_brief": "Static browse; focus selected record."
+  },
+  {
+    "id": "23",
+    "title": "Character journey & variants",
+    "board": "screens/23/index.html",
+    "desktop": "screens/23/desktop.png",
+    "mobile": "screens/23/mobile.png",
+    "study_asset": "timeline_tree",
+    "visual_approval": "PENDING",
+    "edges": [
+      {
+        "id": "23-01",
+        "source": "23",
+        "target": "14",
+        "action": "Visit event",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      },
+      {
+        "id": "23-02",
+        "source": "23",
+        "target": "22",
+        "action": "Related person",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      },
+      {
+        "id": "23-03",
+        "source": "23",
+        "target": "06",
+        "action": "Back",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      }
+    ],
+    "camera_brief": "Zoom into selected variant; retain original timeline context."
+  },
+  {
+    "id": "24",
+    "title": "The artifact atlas",
+    "board": "screens/24/index.html",
+    "desktop": "screens/24/desktop.png",
+    "mobile": "screens/24/mobile.png",
+    "study_asset": "arc_reactor",
+    "visual_approval": "PENDING",
+    "edges": [
+      {
+        "id": "24-01",
+        "source": "24",
+        "target": "14",
+        "action": "Follow history",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      },
+      {
+        "id": "24-02",
+        "source": "24",
+        "target": "25",
+        "action": "Compare timelines",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      },
+      {
+        "id": "24-03",
+        "source": "24",
+        "target": "06",
+        "action": "Back",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      }
+    ],
+    "camera_brief": "Local 360\u00b0 inspection; optional focus on history node."
+  },
+  {
+    "id": "25",
+    "title": "Parallel histories",
+    "board": "screens/25/index.html",
+    "desktop": "screens/25/desktop.png",
+    "mobile": "screens/25/mobile.png",
+    "study_asset": "timeline_tree",
+    "visual_approval": "PENDING",
+    "edges": [
+      {
+        "id": "25-01",
+        "source": "25",
+        "target": "14",
+        "action": "Enter branch",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      },
+      {
+        "id": "25-02",
+        "source": "25",
+        "target": "06",
+        "action": "Back",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      }
+    ],
+    "camera_brief": "Move laterally between timeline lanes, then intentional transition."
+  },
+  {
+    "id": "26",
+    "title": "Universal search",
+    "board": "screens/26/index.html",
+    "desktop": "screens/26/desktop.png",
+    "mobile": "screens/26/mobile.png",
+    "study_asset": null,
+    "visual_approval": "PENDING",
+    "edges": [
+      {
+        "id": "26-01",
+        "source": "26",
+        "target": "13",
+        "action": "Story result",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      },
+      {
+        "id": "26-02",
+        "source": "26",
+        "target": "09",
+        "action": "Place result",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      },
+      {
+        "id": "26-03",
+        "source": "26",
+        "target": "23",
+        "action": "Character result",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      },
+      {
+        "id": "26-04",
+        "source": "26",
+        "target": "24",
+        "action": "Artifact result",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      },
+      {
+        "id": "26-05",
+        "source": "26",
+        "target": "33",
+        "action": "Close",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      }
+    ],
+    "camera_brief": "Freeze and dim current scene."
+  },
+  {
+    "id": "27",
+    "title": "Curated routes",
+    "board": "screens/27/index.html",
+    "desktop": "screens/27/desktop.png",
+    "mobile": "screens/27/mobile.png",
+    "study_asset": null,
+    "visual_approval": "PENDING",
+    "edges": [
+      {
+        "id": "27-01",
+        "source": "27",
+        "target": "13",
+        "action": "Start route",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      },
+      {
+        "id": "27-02",
+        "source": "27",
+        "target": "06",
+        "action": "Back",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      }
+    ],
+    "camera_brief": "Neutral stage; no automatic travel."
+  },
+  {
+    "id": "28",
+    "title": "Source and evidence",
+    "board": "screens/28/index.html",
+    "desktop": "screens/28/desktop.png",
+    "mobile": "screens/28/mobile.png",
+    "study_asset": "stark_workshop",
+    "visual_approval": "PENDING",
+    "edges": [
+      {
+        "id": "28-01",
+        "source": "28",
+        "target": "17",
+        "action": "Close",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      },
+      {
+        "id": "28-02",
+        "source": "28",
+        "target": "16",
+        "action": "Back to scene",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      }
+    ],
+    "camera_brief": "Pause camera; no visual distraction."
+  },
+  {
+    "id": "29",
+    "title": "Chapter completion",
+    "board": "screens/29/index.html",
+    "desktop": "screens/29/desktop.png",
+    "mobile": "screens/29/mobile.png",
+    "study_asset": null,
+    "visual_approval": "PENDING",
+    "edges": [
+      {
+        "id": "29-01",
+        "source": "29",
+        "target": "27",
+        "action": "Related route",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      },
+      {
+        "id": "29-02",
+        "source": "29",
+        "target": "06",
+        "action": "Atlas",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      },
+      {
+        "id": "29-03",
+        "source": "29",
+        "target": "13",
+        "action": "Replay",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      }
+    ],
+    "camera_brief": "Hold; fade only on choice."
+  },
+  {
+    "id": "30",
+    "title": "Journey journal",
+    "board": "screens/30/index.html",
+    "desktop": "screens/30/desktop.png",
+    "mobile": "screens/30/mobile.png",
+    "study_asset": null,
+    "visual_approval": "PENDING",
+    "edges": [
+      {
+        "id": "30-01",
+        "source": "30",
+        "target": "05",
+        "action": "Resume",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      },
+      {
+        "id": "30-02",
+        "source": "30",
+        "target": "06",
+        "action": "Map",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      },
+      {
+        "id": "30-03",
+        "source": "30",
+        "target": "36",
+        "action": "Settings",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      }
+    ],
+    "camera_brief": "Static panel; no scene fetch until chosen."
+  },
+  {
+    "id": "31",
+    "title": "Loading and recovery",
+    "board": "screens/31/index.html",
+    "desktop": "screens/31/desktop.png",
+    "mobile": "screens/31/mobile.png",
+    "study_asset": null,
+    "visual_approval": "PENDING",
+    "edges": [
+      {
+        "id": "31-01",
+        "source": "31",
+        "target": "10",
+        "action": "Retry",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      },
+      {
+        "id": "31-02",
+        "source": "31",
+        "target": "33",
+        "action": "Cancel",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      },
+      {
+        "id": "31-03",
+        "source": "31",
+        "target": "34",
+        "action": "Low detail / fallback",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      }
+    ],
+    "camera_brief": "Hold last safe camera; cancel pending request."
+  },
+  {
+    "id": "32",
+    "title": "Unbuilt or unverified scene",
+    "board": "screens/32/index.html",
+    "desktop": "screens/32/desktop.png",
+    "mobile": "screens/32/mobile.png",
+    "study_asset": null,
+    "visual_approval": "PENDING",
+    "edges": [
+      {
+        "id": "32-01",
+        "source": "32",
+        "target": "28",
+        "action": "Evidence",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      },
+      {
+        "id": "32-02",
+        "source": "32",
+        "target": "19",
+        "action": "Next",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      },
+      {
+        "id": "32-03",
+        "source": "32",
+        "target": "33",
+        "action": "Back",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      }
+    ],
+    "camera_brief": "No fake fly-through or generic model presented as exact set."
+  },
+  {
+    "id": "33",
+    "title": "Backtrack with continuity",
+    "board": "screens/33/index.html",
+    "desktop": "screens/33/desktop.png",
+    "mobile": "screens/33/mobile.png",
+    "study_asset": "asgard",
+    "visual_approval": "PENDING",
+    "edges": [
+      {
+        "id": "33-01",
+        "source": "33",
+        "target": "16",
+        "action": "Restored scene",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      },
+      {
+        "id": "33-02",
+        "source": "33",
+        "target": "06",
+        "action": "Atlas",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      },
+      {
+        "id": "33-03",
+        "source": "33",
+        "target": "30",
+        "action": "Journal",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      }
+    ],
+    "camera_brief": "Return to exact saved camera if valid; otherwise labelled safe cut."
+  },
+  {
+    "id": "34",
+    "title": "Still / low-motion mode",
+    "board": "screens/34/index.html",
+    "desktop": "screens/34/desktop.png",
+    "mobile": "screens/34/mobile.png",
+    "study_asset": "asgard",
+    "visual_approval": "PENDING",
+    "edges": [
+      {
+        "id": "34-01",
+        "source": "34",
+        "target": "15",
+        "action": "Continue",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      },
+      {
+        "id": "34-02",
+        "source": "34",
+        "target": "31",
+        "action": "Try 3D",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      },
+      {
+        "id": "34-03",
+        "source": "34",
+        "target": "36",
+        "action": "Settings",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      }
+    ],
+    "camera_brief": "No forced motion."
+  },
+  {
+    "id": "35",
+    "title": "Mobile exploration",
+    "board": "screens/35/index.html",
+    "desktop": "screens/35/desktop.png",
+    "mobile": "screens/35/mobile.png",
+    "study_asset": "asgard",
+    "visual_approval": "PENDING",
+    "edges": [
+      {
+        "id": "35-01",
+        "source": "35",
+        "target": "17",
+        "action": "Inspect",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      },
+      {
+        "id": "35-02",
+        "source": "35",
+        "target": "19",
+        "action": "Next",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      },
+      {
+        "id": "35-03",
+        "source": "35",
+        "target": "06",
+        "action": "Map",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      }
+    ],
+    "camera_brief": "Shorter optional motion; drag orbit, pinch zoom; no gesture-only actions."
+  },
+  {
+    "id": "36",
+    "title": "Settings and end of visit",
+    "board": "screens/36/index.html",
+    "desktop": "screens/36/desktop.png",
+    "mobile": "screens/36/mobile.png",
+    "study_asset": null,
+    "visual_approval": "PENDING",
+    "edges": [
+      {
+        "id": "36-01",
+        "source": "36",
+        "target": "33",
+        "action": "Save / close",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      },
+      {
+        "id": "36-02",
+        "source": "36",
+        "target": "03",
+        "action": "Return to entry",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      },
+      {
+        "id": "36-03",
+        "source": "36",
+        "target": "06",
+        "action": "Map",
+        "motion": "cut after destination ready; preserve source until ready",
+        "timing_ms": 0,
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "return": "restore saved context where applicable"
+      }
+    ],
+    "camera_brief": "Static, return to previous position on close."
+  }
+]

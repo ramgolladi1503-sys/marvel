@@ -1,0 +1,45 @@
+{
+  "id": "stark_workshop_study_v1",
+  "file": "assets/preproduction/workshop/stark-workshop-study.glb",
+  "sha256": "118a6bb34b0825c9e4ff8dda88814e51b2b9574ec6a509d3b6889375b4df8345",
+  "bounds": [
+    [
+      -6.5,
+      -0.44,
+      -8.5
+    ],
+    [
+      6.5,
+      4.57,
+      8.5
+    ]
+  ],
+  "up_axis": "Y",
+  "approach_axis": "+Z",
+  "units": "study metres, non-canonical",
+  "status": "ORIGINAL_INTERIOR_STUDY_REVIEW_REQUIRED",
+  "provenance": "Original procedural geometry and texture; franchise rights unresolved",
+  "locators": {
+    "residence_door": [
+      0,
+      1.6,
+      8.2
+    ],
+    "reactor": [
+      0,
+      1.31,
+      -2.6
+    ],
+    "robot_left": [
+      -4.7,
+      1.5,
+      -2.8
+    ]
+  },
+  "limitations": [
+    "Residence exterior connection not built",
+    "No animated arms",
+    "Not approved for location fidelity"
+  ],
+  "source": "previs/build_workshop.py"
+}

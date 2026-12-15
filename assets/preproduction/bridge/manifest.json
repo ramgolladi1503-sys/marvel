@@ -1,0 +1,45 @@
+{
+  "id": "severed_causeway_v1",
+  "file": "assets/preproduction/bridge/severed-causeway.glb",
+  "sha256": "9cfe224abadef9d2fb8406c203b4782376367dbcccff6e56e9c3d6d527d36e88",
+  "bounds": [
+    [
+      -3.64,
+      -2.6696426549064114,
+      -22.19
+    ],
+    [
+      3.730027073289939,
+      1.49,
+      27.19
+    ]
+  ],
+  "up_axis": "Y",
+  "approach_axis": "+Z",
+  "units": "study metres, non-canonical",
+  "status": "ORIGINAL_ARCHITECTURE_STUDY_REVIEW_REQUIRED",
+  "provenance": "Original procedural geometry and mineral texture; franchise rights unresolved",
+  "locators": {
+    "entry": [
+      0,
+      0,
+      24
+    ],
+    "near_break": [
+      0,
+      0,
+      10
+    ],
+    "far_break": [
+      0,
+      0,
+      -1.3
+    ]
+  },
+  "limitations": [
+    "No navigation collider",
+    "No approved location fidelity",
+    "No animated destruction"
+  ],
+  "source": "previs/build_bridge.py"
+}

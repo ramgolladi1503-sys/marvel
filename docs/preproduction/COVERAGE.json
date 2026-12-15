@@ -1,0 +1,51 @@
+{
+  "disposition": "HOLD",
+  "founder_approval": "PENDING",
+  "screens": {
+    "indexed": 36,
+    "editable_proposals": 36,
+    "desktop_captures": 36,
+    "mobile_captures": 36,
+    "high_fidelity_approved": 0
+  },
+  "navigation": {
+    "declared": 107,
+    "proposed_specs": 107,
+    "verified_live_edges": 0
+  },
+  "stories": {
+    "indexed": 205,
+    "events": 2139,
+    "recap": 1588,
+    "observations": 551,
+    "individually_reviewed": 0
+  },
+  "panels": {
+    "required": 6417,
+    "approved_actual": 0,
+    "unbuilt": 6417
+  },
+  "assets": {
+    "inherited_inventoried": 86,
+    "inherited_browser_views_pass": 172,
+    "original_studies": 2,
+    "cinematic_approved": 0
+  },
+  "event_webgl_evidence": {
+    "certified": 0,
+    "reason": "Geometry study captures do not certify event-specific scene fidelity."
+  },
+  "tests": [
+    "qa/REVIEW_TESTS.json",
+    "qa/PILOT_LOCAL_TESTS.json",
+    "qa/GEOMETRY_BROWSER.json",
+    "qa/BRIDGE_BROWSER.json",
+    "qa/WORKSHOP_BROWSER.json",
+    "qa/BOARD_CAPTURES.json"
+  ],
+  "limitations": [
+    "No independent visual sign-off",
+    "No complete event-level visual coverage",
+    "No physical-device performance certification"
+  ]
+}

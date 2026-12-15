@@ -1,0 +1,120 @@
+[WebServer] 127.0.0.1 - - [15/Dec/2026 12:01:34] "GET / HTTP/1.1" 200 -
+
+Running 10 tests using 1 worker
+
+(node:97526) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] 127.0.0.1 - - [15/Dec/2026 12:01:39] "GET / HTTP/1.1" 200 -
+[WebServer] 127.0.0.1 - - [15/Dec/2026 12:01:39] "GET /assets/index-Bn-NDg2A.js HTTP/1.1" 200 -
+[WebServer] 127.0.0.1 - - [15/Dec/2026 12:01:39] "GET /assets/index-BLKRY8GT.css HTTP/1.1" 200 -
+[WebServer] 127.0.0.1 - - [15/Dec/2026 12:01:39] code 404, message File not found
+[WebServer] 127.0.0.1 - - [15/Dec/2026 12:01:39] "GET /favicon.ico HTTP/1.1" 404 -
+[WebServer] 127.0.0.1 - - [15/Dec/2026 12:01:39] "GET /models/loreverse-r3/universe_stage.glb HTTP/1.1" 200 -
+[WebServer] 127.0.0.1 - - [15/Dec/2026 12:01:39] "GET /models/loreverse-r3/asgard.glb HTTP/1.1" 200 -
+[WebServer] 127.0.0.1 - - [15/Dec/2026 12:01:39] "GET /models/loreverse-r3/wakanda.glb HTTP/1.1" 200 -
+[WebServer] 127.0.0.1 - - [15/Dec/2026 12:01:39] "GET /models/loreverse-r3/new_york_2012.glb HTTP/1.1" 200 -
+  ✓   1 e2e/milestone1.spec.ts:12:3 › Milestone 1 · Spatial Overview › desktop 1440x900: three distinct reachable destinations and keyboard focus (5.4s)
+[WebServer] 127.0.0.1 - - [15/Dec/2026 12:01:44] "GET / HTTP/1.1" 200 -
+[WebServer] 127.0.0.1 - - [15/Dec/2026 12:01:44] "GET /assets/index-BLKRY8GT.css HTTP/1.1" 200 -
+[WebServer] 127.0.0.1 - - [15/Dec/2026 12:01:44] "GET /assets/index-Bn-NDg2A.js HTTP/1.1" 200 -
+[WebServer] 127.0.0.1 - - [15/Dec/2026 12:01:44] "GET /models/loreverse-r3/universe_stage.glb HTTP/1.1" 200 -
+[WebServer] 127.0.0.1 - - [15/Dec/2026 12:01:44] "GET /models/loreverse-r3/wakanda.glb HTTP/1.1" 200 -
+[WebServer] 127.0.0.1 - - [15/Dec/2026 12:01:44] "GET /models/loreverse-r3/asgard.glb HTTP/1.1" 200 -
+[WebServer] 127.0.0.1 - - [15/Dec/2026 12:01:44] "GET /models/loreverse-r3/new_york_2012.glb HTTP/1.1" 200 -
+  ✓   2 e2e/milestone1.spec.ts:57:3 › Milestone 1 · Spatial Overview › phone 390x844: single focal world with previous/next and bottom safe area (2.1s)
+[WebServer] 127.0.0.1 - - [15/Dec/2026 12:01:45] "GET /?nowebgl=1 HTTP/1.1" 200 -
+[WebServer] 127.0.0.1 - - [15/Dec/2026 12:01:45] "GET /assets/index-BLKRY8GT.css HTTP/1.1" 200 -
+[WebServer] 127.0.0.1 - - [15/Dec/2026 12:01:45] "GET /assets/index-Bn-NDg2A.js HTTP/1.1" 200 -
+  ✓   3 e2e/milestone1.spec.ts:79:3 › Milestone 1 · Spatial Overview › no-WebGL fallback reaches all worlds (329ms)
+[WebServer] 127.0.0.1 - - [15/Dec/2026 12:01:46] "GET / HTTP/1.1" 200 -
+[WebServer] 127.0.0.1 - - [15/Dec/2026 12:01:46] "GET /assets/index-Bn-NDg2A.js HTTP/1.1" 200 -
+[WebServer] 127.0.0.1 - - [15/Dec/2026 12:01:46] "GET /assets/index-BLKRY8GT.css HTTP/1.1" 200 -
+[WebServer] 127.0.0.1 - - [15/Dec/2026 12:01:46] "GET /models/loreverse-r3/universe_stage.glb HTTP/1.1" 200 -
+[WebServer] 127.0.0.1 - - [15/Dec/2026 12:01:46] "GET /models/loreverse-r3/asgard.glb HTTP/1.1" 200 -
+[WebServer] 127.0.0.1 - - [15/Dec/2026 12:01:46] "GET /models/loreverse-r3/new_york_2012.glb HTTP/1.1" 200 -
+[WebServer] 127.0.0.1 - - [15/Dec/2026 12:01:46] "GET /models/loreverse-r3/wakanda.glb HTTP/1.1" 200 -
+[WebServer] 127.0.0.1 - - [15/Dec/2026 12:01:46] "GET /assets/asgardContent-BfQRis80.js HTTP/1.1" 200 -
+[WebServer] 127.0.0.1 - - [15/Dec/2026 12:01:46] "GET /models/loreverse-r3/bifrost_observatory.glb HTTP/1.1" 200 -
+[WebServer] 127.0.0.1 - - [15/Dec/2026 12:01:46] "GET /models/loreverse-r3/mjolnir.glb HTTP/1.1" 200 -
+[WebServer] 127.0.0.1 - - [15/Dec/2026 12:01:47] "GET /models/loreverse-r3/statesman.glb HTTP/1.1" 200 -
+  ✓   4 e2e/milestone2.spec.ts:12:3 › Milestone 2 · Asgard Journey › desktop 1440x900: Asgard arrival, permissioned bridge & evacuation, and return (4.0s)
+[WebServer] 127.0.0.1 - - [15/Dec/2026 12:01:50] "GET / HTTP/1.1" 200 -
+[WebServer] 127.0.0.1 - - [15/Dec/2026 12:01:50] "GET /assets/index-BLKRY8GT.css HTTP/1.1" 200 -
+[WebServer] 127.0.0.1 - - [15/Dec/2026 12:01:50] "GET /assets/index-Bn-NDg2A.js HTTP/1.1" 200 -
+[WebServer] 127.0.0.1 - - [15/Dec/2026 12:01:51] "GET /models/loreverse-r3/universe_stage.glb HTTP/1.1" 200 -
+[WebServer] 127.0.0.1 - - [15/Dec/2026 12:01:51] "GET /models/loreverse-r3/asgard.glb HTTP/1.1" 200 -
+[WebServer] 127.0.0.1 - - [15/Dec/2026 12:01:51] "GET /models/loreverse-r3/wakanda.glb HTTP/1.1" 200 -
+[WebServer] 127.0.0.1 - - [15/Dec/2026 12:01:51] "GET /models/loreverse-r3/new_york_2012.glb HTTP/1.1" 200 -
+[WebServer] 127.0.0.1 - - [15/Dec/2026 12:01:51] "GET /assets/asgardContent-BfQRis80.js HTTP/1.1" 200 -
+[WebServer] 127.0.0.1 - - [15/Dec/2026 12:01:52] "GET /models/loreverse-r3/bifrost_observatory.glb HTTP/1.1" 200 -
+[WebServer] 127.0.0.1 - - [15/Dec/2026 12:01:52] "GET /models/loreverse-r3/mjolnir.glb HTTP/1.1" 200 -
+  ✓   5 e2e/milestone2.spec.ts:73:3 › Milestone 2 · Asgard Journey › phone 390x844: Asgard arrival and return (3.2s)
+[WebServer] 127.0.0.1 - - [15/Dec/2026 12:01:53] "GET / HTTP/1.1" 200 -
+[WebServer] 127.0.0.1 - - [15/Dec/2026 12:01:53] "GET /assets/index-BLKRY8GT.css HTTP/1.1" 200 -
+[WebServer] 127.0.0.1 - - [15/Dec/2026 12:01:53] "GET /assets/index-Bn-NDg2A.js HTTP/1.1" 200 -
+[WebServer] 127.0.0.1 - - [15/Dec/2026 12:01:53] "GET /models/loreverse-r3/universe_stage.glb HTTP/1.1" 200 -
+[WebServer] 127.0.0.1 - - [15/Dec/2026 12:01:53] "GET /models/loreverse-r3/wakanda.glb HTTP/1.1" 200 -
+[WebServer] 127.0.0.1 - - [15/Dec/2026 12:01:53] "GET /models/loreverse-r3/asgard.glb HTTP/1.1" 200 -
+[WebServer] 127.0.0.1 - - [15/Dec/2026 12:01:53] "GET /models/loreverse-r3/new_york_2012.glb HTTP/1.1" 200 -
+[WebServer] 127.0.0.1 - - [15/Dec/2026 12:01:53] "GET /assets/asgardContent-BfQRis80.js HTTP/1.1" 200 -
+  ✓   6 e2e/milestone2.spec.ts:91:3 › Milestone 2 · Asgard Journey › interrupted transition: Back mid-threshold returns to focus cleanly (1.8s)
+[WebServer] 127.0.0.1 - - [15/Dec/2026 12:01:55] "GET / HTTP/1.1" 200 -
+[WebServer] 127.0.0.1 - - [15/Dec/2026 12:01:55] "GET /assets/index-BLKRY8GT.css HTTP/1.1" 200 -
+[WebServer] 127.0.0.1 - - [15/Dec/2026 12:01:55] "GET /assets/index-Bn-NDg2A.js HTTP/1.1" 200 -
+[WebServer] 127.0.0.1 - - [15/Dec/2026 12:01:55] "GET /models/loreverse-r3/universe_stage.glb HTTP/1.1" 200 -
+[WebServer] 127.0.0.1 - - [15/Dec/2026 12:01:55] "GET /models/loreverse-r3/asgard.glb HTTP/1.1" 200 -
+[WebServer] 127.0.0.1 - - [15/Dec/2026 12:01:55] "GET /models/loreverse-r3/wakanda.glb HTTP/1.1" 200 -
+[WebServer] 127.0.0.1 - - [15/Dec/2026 12:01:55] "GET /models/loreverse-r3/new_york_2012.glb HTTP/1.1" 200 -
+[WebServer] 127.0.0.1 - - [15/Dec/2026 12:01:55] "GET /assets/wakandaContent-lfAvjFJp.js HTTP/1.1" 200 -
+[WebServer] 127.0.0.1 - - [15/Dec/2026 12:01:56] "GET /models/loreverse-r3/wakanda_coast.glb HTTP/1.1" 200 -
+  ✓   7 e2e/milestone3.spec.ts:12:3 › Milestone 3 · Complete Opening Trio › Wakanda valley and waterline comparison route with map exit (2.1s)
+[WebServer] 127.0.0.1 - - [15/Dec/2026 12:01:57] "GET / HTTP/1.1" 200 -
+[WebServer] 127.0.0.1 - - [15/Dec/2026 12:01:57] "GET /assets/index-BLKRY8GT.css HTTP/1.1" 200 -
+[WebServer] 127.0.0.1 - - [15/Dec/2026 12:01:57] "GET /assets/index-Bn-NDg2A.js HTTP/1.1" 200 -
+[WebServer] 127.0.0.1 - - [15/Dec/2026 12:01:57] "GET /models/loreverse-r3/universe_stage.glb HTTP/1.1" 200 -
+[WebServer] 127.0.0.1 - - [15/Dec/2026 12:01:57] "GET /models/loreverse-r3/asgard.glb HTTP/1.1" 200 -
+[WebServer] 127.0.0.1 - - [15/Dec/2026 12:01:57] "GET /models/loreverse-r3/new_york_2012.glb HTTP/1.1" 200 -
+[WebServer] 127.0.0.1 - - [15/Dec/2026 12:01:57] "GET /models/loreverse-r3/wakanda.glb HTTP/1.1" 200 -
+[WebServer] 127.0.0.1 - - [15/Dec/2026 12:01:57] "GET /assets/newYorkContent-DPtpMKlp.js HTTP/1.1" 200 -
+[WebServer] 127.0.0.1 - - [15/Dec/2026 12:01:58] "GET /models/loreverse-r3/portal_ring.glb HTTP/1.1" 200 -
+[WebServer] 127.0.0.1 - - [15/Dec/2026 12:01:58] "GET /models/loreverse-r3/statesman.glb HTTP/1.1" 200 -
+[WebServer] 127.0.0.1 - - [15/Dec/2026 12:01:58] "GET /models/loreverse-r3/tesseract.glb HTTP/1.1" 200 -
+[WebServer] 127.0.0.1 - - [15/Dec/2026 12:01:59] "GET /models/loreverse-r3/tva.glb HTTP/1.1" 200 -
+[WebServer] 127.0.0.1 - - [15/Dec/2026 12:01:59] "GET /models/loreverse-r3/timeline_tree.glb HTTP/1.1" 200 -
+[WebServer] 127.0.0.1 - - [15/Dec/2026 12:01:59] "GET /models/loreverse-r3/temporal_loom.glb HTTP/1.1" 200 -
+  ✓   8 e2e/milestone3.spec.ts:50:3 › Milestone 3 · Complete Opening Trio › New York 2012 skyline forks cleanly into Original history and Second visit / Loom (2.3s)
+[WebServer] 127.0.0.1 - - [15/Dec/2026 12:02:00] "GET / HTTP/1.1" 200 -
+[WebServer] 127.0.0.1 - - [15/Dec/2026 12:02:00] "GET /assets/index-BLKRY8GT.css HTTP/1.1" 200 -
+[WebServer] 127.0.0.1 - - [15/Dec/2026 12:02:00] "GET /assets/index-Bn-NDg2A.js HTTP/1.1" 200 -
+[WebServer] 127.0.0.1 - - [15/Dec/2026 12:02:00] "GET /models/loreverse-r3/universe_stage.glb HTTP/1.1" 200 -
+[WebServer] 127.0.0.1 - - [15/Dec/2026 12:02:00] "GET /models/loreverse-r3/asgard.glb HTTP/1.1" 200 -
+[WebServer] 127.0.0.1 - - [15/Dec/2026 12:02:00] "GET /models/loreverse-r3/wakanda.glb HTTP/1.1" 200 -
+[WebServer] 127.0.0.1 - - [15/Dec/2026 12:02:00] "GET /models/loreverse-r3/new_york_2012.glb HTTP/1.1" 200 -
+[WebServer] 127.0.0.1 - - [15/Dec/2026 12:02:05] "GET /assets/asgardContent-BfQRis80.js HTTP/1.1" 200 -
+[WebServer] 127.0.0.1 - - [15/Dec/2026 12:02:05] "GET /models/loreverse-r3/bifrost_observatory.glb HTTP/1.1" 200 -
+[WebServer] 127.0.0.1 - - [15/Dec/2026 12:02:05] "GET /models/loreverse-r3/mjolnir.glb HTTP/1.1" 200 -
+[WebServer] 127.0.0.1 - - [15/Dec/2026 12:02:06] "GET /models/loreverse-r3/malibu_house.glb HTTP/1.1" 200 -
+[WebServer] 127.0.0.1 - - [15/Dec/2026 12:02:06] "GET /models/loreverse-r3/avengers_compound_ruined.glb HTTP/1.1" 200 -
+[WebServer] 127.0.0.1 - - [15/Dec/2026 12:02:06] "GET /models/loreverse-r3/titan.glb HTTP/1.1" 200 -
+[WebServer] 127.0.0.1 - - [15/Dec/2026 12:02:07] "GET /assets/r3StoryContent-jiXF9F9k.js HTTP/1.1" 200 -
+[WebServer] 127.0.0.1 - - [15/Dec/2026 12:02:07] "GET /models/loreverse-r3/arc_reactor.glb HTTP/1.1" 200 -
+[WebServer] 127.0.0.1 - - [15/Dec/2026 12:02:07] "GET /models/loreverse-r3/stark_workshop.glb HTTP/1.1" 200 -
+[WebServer] 127.0.0.1 - - [15/Dec/2026 12:02:07] "GET /models/loreverse-r3/jarvis_interface.glb HTTP/1.1" 200 -
+[WebServer] 127.0.0.1 - - [15/Dec/2026 12:02:07] "GET /models/loreverse-r3/iron_armor_display.glb HTTP/1.1" 200 -
+[WebServer] 127.0.0.1 - - [15/Dec/2026 12:02:08] "GET /models/loreverse-r3/benatar.glb HTTP/1.1" 200 -
+[WebServer] 127.0.0.1 - - [15/Dec/2026 12:02:08] "GET /models/loreverse-r3/infinity_gauntlet.glb HTTP/1.1" 200 -
+[WebServer] 127.0.0.1 - - [15/Dec/2026 12:02:09] "GET /models/loreverse-r3/portal_ring.glb HTTP/1.1" 200 -
+[WebServer] 127.0.0.1 - - [15/Dec/2026 12:02:09] "GET /models/loreverse-r3/sanctuary_ii.glb HTTP/1.1" 200 -
+[WebServer] 127.0.0.1 - - [15/Dec/2026 12:02:09] "GET /models/loreverse-r3/captain_shield.glb HTTP/1.1" 200 -
+[WebServer] 127.0.0.1 - - [15/Dec/2026 12:02:09] "GET /models/loreverse-r3/quantum_platform.glb HTTP/1.1" 200 -
+  ✓   9 e2e/r3_integration.spec.ts:12:3 › R3 GLB Integration · Hardware WebGL Validation › loads R3 GLBs progressively, orbits 360°, visits opening trio & expanded realms, and records hardware WebGL metrics (10.8s)
+[WebServer] 127.0.0.1 - - [15/Dec/2026 12:02:11] "GET / HTTP/1.1" 200 -
+[WebServer] 127.0.0.1 - - [15/Dec/2026 12:02:11] "GET /assets/index-Bn-NDg2A.js HTTP/1.1" 200 -
+[WebServer] 127.0.0.1 - - [15/Dec/2026 12:02:11] "GET /assets/index-BLKRY8GT.css HTTP/1.1" 200 -
+[WebServer] 127.0.0.1 - - [15/Dec/2026 12:02:11] "GET /models/loreverse-r3/universe_stage.glb HTTP/1.1" 200 -
+[WebServer] 127.0.0.1 - - [15/Dec/2026 12:02:11] "GET /models/loreverse-r3/asgard.glb HTTP/1.1" 200 -
+[WebServer] 127.0.0.1 - - [15/Dec/2026 12:02:11] "GET /models/loreverse-r3/wakanda.glb HTTP/1.1" 200 -
+[WebServer] 127.0.0.1 - - [15/Dec/2026 12:02:11] "GET /models/loreverse-r3/new_york_2012.glb HTTP/1.1" 200 -
+  ✓  10 e2e/r3_integration.spec.ts:199:3 › R3 GLB Integration · Hardware WebGL Validation › phone 390x844: R3 GLB overview (1.9s)
+
+  10 passed (38.6s)
