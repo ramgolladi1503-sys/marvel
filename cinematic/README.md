@@ -206,7 +206,7 @@ no proposed staging. These records do not generate artwork or authorize release.
 
 ### Private motion studies
 
-The atlas and director's desk link to `motion.html`. Eleven six-second
+The atlas and director's desk link to `motion.html`. Fifteen six-second
 H.264/AAC clips use existing held stills, a centered 2D zoom and proposed
 original score. They remain unapproved and do not demonstrate 3D geometry.
 Playback is opt-in.

@@ -22,6 +22,10 @@ POINTS = {
     'w51.4-3': (710, 530, 'Family photographs'),
     'w53.1-s1': (880, 370, 'Raised glasses'),
     'w39.3-2': (1130, 200, 'Floating utensils'),
+    'w42.6-8': (850, 420, 'Welcoming doorway'),
+    'w79.1-3': (760, 310, 'Greeting'),
+    'w79.1-5': (710, 370, 'Phone'),
+    'w45.7-s1': (820, 300, 'Phone'),
 }
 
 

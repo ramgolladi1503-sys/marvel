@@ -11,7 +11,7 @@ import subprocess
 ROOT = Path(__file__).resolve().parents[1]
 PRE = ROOT / "docs/preproduction"
 OUT = PRE / "cinematic-motion"
-IDS = ("w39.1-1", "w39.2-1", "w42.4-s1", "w15-s5", "w44.3-s1", "w45.6-s1", "w53.5-7", "w79.2-2", "w51.4-3", "w53.1-s1", "w39.3-2")
+IDS = ("w39.1-1", "w39.2-1", "w42.4-s1", "w15-s5", "w44.3-s1", "w45.6-s1", "w53.5-7", "w79.2-2", "w51.4-3", "w53.1-s1", "w39.3-2", "w42.6-8", "w79.1-3", "w79.1-5", "w45.7-s1")
 DURATION = 6
 WIDTH, HEIGHT = 1280, 720
 # Bias is bounded inside the padded canvas. Each move settles for the final 2 s.
@@ -27,6 +27,10 @@ CAMERAS = {
     "w51.4-3": (1.00, 1.04, -0.03, 0.06, "Push toward the family photographs, then hold"),
     "w53.1-s1": (1.00, 1.04, 0.00, -0.02, "Push toward the raised glasses, then hold"),
     "w39.3-2": (1.00, 1.04, 0.22, -0.18, "Push toward the floating utensils, then hold"),
+    "w42.6-8": (1.00, 1.04, 0.05, -0.05, "Push toward the welcoming doorway, then hold"),
+    "w79.1-3": (1.00, 1.04, 0.00, -0.10, "Push toward the greeting, then hold"),
+    "w79.1-5": (1.00, 1.04, -0.05, -0.12, "Push toward the phone conversation, then hold"),
+    "w45.7-s1": (1.00, 1.04, 0.03, -0.15, "Push toward the phone, then hold"),
 }
 
 
@@ -79,6 +83,8 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--render", action="store_true",
                         help="Write or replace the private study clips and manifest")
+    parser.add_argument("--events", nargs="+", choices=IDS,
+                        help="Render only these events and retain verified existing clips")
     args = parser.parse_args()
     if not args.render:
         parser.error("Use --render to explicitly write the study outputs")
@@ -100,8 +106,23 @@ def main():
         score = local_path(PRE, score_rel)
         inputs.append((event, spot, image, score_rel, score))
     OUT.mkdir(parents=True, exist_ok=True)
+    previous = {}
+    if args.events:
+        manifest_path = OUT / "manifest.json"
+        if manifest_path.exists():
+            previous = {r["eventId"]: r for r in read(manifest_path)["rows"]}
     rows = []
     for event, spot, image, score_rel, score in inputs:
+        if args.events and event not in args.events and event in previous:
+            row = previous[event]
+            clip = local_path(PRE, row["clip"])
+            if (digest(clip) != row["clipSha256"] or row["sha256"] != spot["sha256"]
+                    or row["sourceScore"] != score_rel or digest(score) != row["sourceScoreSha256"]):
+                raise ValueError("Existing study is stale: " + event)
+            rows.append(row)
+            continue
+        if args.events and event not in args.events and event not in previous:
+            raise ValueError("Missing existing study, include in --events: " + event)
         target = OUT / (event + ".mp4")
         temporary = OUT / (event + ".tmp.mp4")
         try:

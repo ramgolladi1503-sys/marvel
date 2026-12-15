@@ -66,7 +66,7 @@ explicit opt-in sound control. Audio and framing remain review proposals.
 
 ### Private motion studies
 
-Eleven held stills have six-second 2D motion previews with proposed score.
+Fifteen held stills have six-second 2D motion previews with proposed score.
 The clips are linked from the motion study viewer and remain unapproved.
 The validation checks verify file hashes and stream metadata. Browser playback
 checks verify the controls and dimensions. Source fidelity and listening
