@@ -25,7 +25,8 @@ window.studyReady=false;
  const campus=await (await fetch('../assets/preproduction/campus-recognition/manifest.json')).json();
  const storm=await (await fetch('../assets/preproduction/storm-shelter/manifest.json')).json();
  const bar=await (await fetch('../assets/preproduction/bar-observation/manifest.json')).json();
- const a=[...manifest.assets,extra,workshop,asgard,wakanda,manhattan,cave,severed,armor,framed,press,road,replacement,sculpt,awards,evidenceTable,sealed,apartment,factory,campus,storm,bar].find(x=>x.id===id);
+ const batch=await Promise.all(['expo-kitchen','diner-encounter','radio-bedroom','westview-dinner','restored-school'].map(async n=>(await fetch('../assets/preproduction/'+n+'/manifest.json')).json()));
+ const a=[...manifest.assets,extra,workshop,asgard,wakanda,manhattan,cave,severed,armor,framed,press,road,replacement,sculpt,awards,evidenceTable,sealed,apartment,factory,campus,storm,bar,...batch].find(x=>x.id===id);
  if(!a||!Number.isFinite(angle))throw Error('Unknown asset or invalid angle');
  let calls=0;
  const original=WebGL2RenderingContext.prototype.drawElements;
@@ -44,6 +45,8 @@ window.studyReady=false;
  if(id==='framed_reactor_v1'){r.lampPos=M.sub([0,3.1,-2.8],c);r.lampPower=4}
  if(['stark_cave_device_v1','stark_cave_armor_v1'].includes(id)){r.lampPos=M.sub(id==='stark_cave_armor_v1'?[-2.9,2.6,-6.5]:[-2.1,2.6,.0],c);r.lampPower=5;document.body.style.background='#1d1712'}
  if(id==='stark_roadside_v1'){r.fogDensity=.004;r.fogColor=[.76,.66,.54];document.body.style.background='linear-gradient(#607d98,#dbc5a8 68%,#b09a7d)'}
+ const batchLamps={expo_kitchen_v1:[0,3,-.7],diner_encounter_v1:[0,3.2,0],radio_bedroom_v1:[0,2.8,-1.9],westview_dinner_v1:[0,2.9,-1],restored_school_v1:[0,3.5,-2]};
+ if(batchLamps[id]){r.lampPos=M.sub(batchLamps[id],c);r.lampPower=5;document.body.style.background='#241a13'}
  if(id==='bar_observation_v1'){r.lampPos=M.sub([0,3.3,-3],c);r.lampPower=6;document.body.style.background='#21160f'}
  if(id==='storm_shelter_v1'){r.lampPos=M.sub([0,4,8],c);r.lampColor=[.53,.72,1];r.lampPower=16;r.fogDensity=.012;r.fogColor=[.50,.60,.68];document.body.style.background='linear-gradient(#52677b,#a4b0b5)'}
  if(id==='campus_recognition_v1'){r.fogDensity=.008;r.fogColor=[.68,.74,.76];document.body.style.background='linear-gradient(#7895aa,#d6c9ae)'}

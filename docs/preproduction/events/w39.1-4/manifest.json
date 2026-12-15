@@ -1,0 +1,190 @@
+{
+  "eventId": "w39.1-4",
+  "kind": "recap",
+  "sourceDetail": "Wanda improvises dinner",
+  "sourcePage": 49,
+  "sourceUrl": "https://en.wikipedia.org/wiki/WandaVision#Episodes",
+  "sceneId": "study-w39.1-4",
+  "asset": {
+    "id": "westview_dinner_v1",
+    "file": "assets/preproduction/westview-dinner/westview-dinner.glb",
+    "sha256": "dcf5ae8cb93d686185a8af8bb976488cb3227f3b440f4014dc18b39ffabe3395",
+    "bounds": [
+      [
+        -3.84,
+        -0.31,
+        -4.34
+      ],
+      [
+        3.84,
+        3.31,
+        4.34
+      ]
+    ],
+    "up_axis": "Y",
+    "approach_axis": "+Z",
+    "units": "study metres, non-canonical",
+    "status": "SOURCE_LINKED_STUDY_REVIEW_REQUIRED",
+    "provenance": "Original procedural geometry and textures; underlying franchise rights unresolved",
+    "locators": {
+      "focus": [
+        0,
+        1,
+        0.4
+      ]
+    },
+    "limitations": [
+      "Set and figures interpretive",
+      "Performance static",
+      "Venue and likeness unverified"
+    ],
+    "source": "previs/build_scene_batch.py",
+    "candidateEvents": [
+      "w39.1-4"
+    ]
+  },
+  "cameraContract": "previs/scenes.json",
+  "referenceArt": null,
+  "interaction": {
+    "label": "Inspect the dinner setting",
+    "eye": [
+      1.5,
+      1.8,
+      2.4
+    ],
+    "target": [
+      -0.6,
+      1.05,
+      -2.3
+    ]
+  },
+  "limitations": [
+    "Architecture, figure and staging interpretive; source does not establish exact layout",
+    "Visual approval pending"
+  ],
+  "panels": [
+    {
+      "slot": 1,
+      "phase": "establish",
+      "camera": {
+        "time": 0,
+        "eye": [
+          2.7,
+          2.0,
+          3.3
+        ],
+        "target": [
+          0,
+          1,
+          -1.2
+        ]
+      },
+      "evidence": {
+        "id": "westview_dinner_v1",
+        "eye": [
+          2.7,
+          0.5,
+          3.3
+        ],
+        "width": 1440,
+        "height": 900,
+        "drawElements": 12,
+        "nonclearPixels": 1296000,
+        "glError": 0,
+        "triangles": 34358,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)"
+      },
+      "frame": "1.png",
+      "sha256": "a60514d7374a63c7f86719ab812c5824929cd9470ebf3141f7a5dec91abbeaf4",
+      "browser": "159.0.8154.59",
+      "viewport": [
+        1440,
+        900
+      ],
+      "dpr": 1,
+      "status": "CAPTURED_REVIEW_REQUIRED"
+    },
+    {
+      "slot": 2,
+      "phase": "approach",
+      "camera": {
+        "time": 2.8,
+        "eye": [
+          1.5,
+          1.8,
+          2.4
+        ],
+        "target": [
+          -0.6,
+          1.05,
+          -2.3
+        ]
+      },
+      "evidence": {
+        "id": "westview_dinner_v1",
+        "eye": [
+          1.5,
+          0.30000000000000004,
+          2.4
+        ],
+        "width": 1440,
+        "height": 900,
+        "drawElements": 12,
+        "nonclearPixels": 1296000,
+        "glError": 0,
+        "triangles": 34358,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)"
+      },
+      "frame": "2.png",
+      "sha256": "2b7ff4cfd0e65018c2be170483617c38cfbc84a5d03e513eb1a3a981c36a648a",
+      "browser": "159.0.8154.59",
+      "viewport": [
+        1440,
+        900
+      ],
+      "dpr": 1,
+      "status": "CAPTURED_REVIEW_REQUIRED"
+    },
+    {
+      "slot": 3,
+      "phase": "hold",
+      "camera": {
+        "time": 4.3,
+        "eye": [
+          1.5,
+          1.8,
+          2.4
+        ],
+        "target": [
+          -0.6,
+          1.05,
+          -2.3
+        ]
+      },
+      "evidence": {
+        "id": "westview_dinner_v1",
+        "eye": [
+          1.5,
+          0.30000000000000004,
+          2.4
+        ],
+        "width": 1440,
+        "height": 900,
+        "drawElements": 12,
+        "nonclearPixels": 1296000,
+        "glError": 0,
+        "triangles": 34358,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)"
+      },
+      "frame": "3.png",
+      "sha256": "2b7ff4cfd0e65018c2be170483617c38cfbc84a5d03e513eb1a3a981c36a648a",
+      "browser": "159.0.8154.59",
+      "viewport": [
+        1440,
+        900
+      ],
+      "dpr": 1,
+      "status": "CAPTURED_REVIEW_REQUIRED"
+    }
+  ]
+}

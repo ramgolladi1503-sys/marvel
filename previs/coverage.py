@@ -17,4 +17,12 @@ data={
  'tests':['qa/REVIEW_TESTS.json','qa/PILOT_LOCAL_TESTS.json','qa/GEOMETRY_BROWSER.json','qa/STUDY_GLBS.json','qa/JOURNEY_V2_TESTS.json','qa/BOARD_CAPTURES.json','qa/EVIDENCE_REVEAL_TEST.json','qa/BREATHING_MORPH_TEST.json','qa/STORM_MOTION_TEST.json'],
  'limitations':['No independent visual sign-off','Incomplete event-level visual coverage','No physical-device performance certification']
 }
+dioramas=read(O/'DIORAMA_INDEX.json') if (O/'DIORAMA_INDEX.json').exists() else {}
+webgl=read(O/'qa/DIORAMA_WEBGL.json') if (O/'qa/DIORAMA_WEBGL.json').exists() else {}
+nav=read(O/'qa/NAVIGATION_REVIEW_TEST.json') if (O/'qa/NAVIGATION_REVIEW_TEST.json').exists() else {}
+data['dioramas']={'cyclesStudies':len(dioramas),'full8kViews':sum(bool(x.get('full')) for x in dioramas.values()),
+ 'overviewFrames':sum(len(x.get('shots',[])) for x in dioramas.values()),
+ 'webglStudies':len(webgl),'webglFrames':sum(len(x['frames']) for x in webgl.values()),
+ 'octaneRenders':0,'artisticApproval':0}
+data['navigation']['reduced_motion_review_edges']=len(nav.get('edges',[]))
 (O/'COVERAGE.json').write_text(json.dumps(data,indent=2))

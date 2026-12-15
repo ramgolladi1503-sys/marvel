@@ -1,821 +1,648 @@
-# Changed files
+# Changed files and purpose
 
-Files changed in this checkpoint, with their purpose. Editable contents are in the files themselves.
+Complete editable contents reside at the listed paths. Binary files are rendered assets or evidence.
 
-- `.gitignore` — Project configuration or renderer support.
-- `assets/preproduction/asgard-severed/asgard-severed.glb` — Editable study export, texture or provenance.
-- `assets/preproduction/asgard-severed/basalt-albedo.png` — Editable study export, texture or provenance.
-- `assets/preproduction/asgard-severed/basalt-normal.png` — Editable study export, texture or provenance.
-- `assets/preproduction/asgard-severed/manifest.json` — Editable study export, texture or provenance.
-- `assets/preproduction/asgard-severed/metal-albedo.png` — Editable study export, texture or provenance.
-- `assets/preproduction/asgard-severed/metal-normal.png` — Editable study export, texture or provenance.
-- `assets/preproduction/asgard-severed/moss-albedo.png` — Editable study export, texture or provenance.
-- `assets/preproduction/asgard-severed/moss-normal.png` — Editable study export, texture or provenance.
-- `assets/preproduction/asgard-severed/sandstone-albedo.png` — Editable study export, texture or provenance.
-- `assets/preproduction/asgard-severed/sandstone-normal.png` — Editable study export, texture or provenance.
-- `assets/preproduction/asgard-severed/water-albedo.png` — Editable study export, texture or provenance.
-- `assets/preproduction/asgard-severed/water-normal.png` — Editable study export, texture or provenance.
-- `assets/preproduction/asgard/asgard-arrival.glb` — Editable study export, texture or provenance.
-- `assets/preproduction/asgard/basalt-albedo.png` — Editable study export, texture or provenance.
-- `assets/preproduction/asgard/basalt-normal.png` — Editable study export, texture or provenance.
-- `assets/preproduction/asgard/manifest.json` — Editable study export, texture or provenance.
-- `assets/preproduction/asgard/metal-albedo.png` — Editable study export, texture or provenance.
-- `assets/preproduction/asgard/metal-normal.png` — Editable study export, texture or provenance.
-- `assets/preproduction/asgard/mineral.png` — Editable study export, texture or provenance.
-- `assets/preproduction/asgard/moss-albedo.png` — Editable study export, texture or provenance.
-- `assets/preproduction/asgard/moss-normal.png` — Editable study export, texture or provenance.
-- `assets/preproduction/asgard/sandstone-albedo.png` — Editable study export, texture or provenance.
-- `assets/preproduction/asgard/sandstone-normal.png` — Editable study export, texture or provenance.
-- `assets/preproduction/asgard/water-albedo.png` — Editable study export, texture or provenance.
-- `assets/preproduction/asgard/water-normal.png` — Editable study export, texture or provenance.
-- `assets/preproduction/cave-armor/basalt-albedo.png` — Editable study export, texture or provenance.
-- `assets/preproduction/cave-armor/basalt-normal.png` — Editable study export, texture or provenance.
-- `assets/preproduction/cave-armor/cave-armor.glb` — Editable study export, texture or provenance.
-- `assets/preproduction/cave-armor/manifest.json` — Editable study export, texture or provenance.
-- `assets/preproduction/cave-armor/metal-albedo.png` — Editable study export, texture or provenance.
-- `assets/preproduction/cave-armor/metal-normal.png` — Editable study export, texture or provenance.
-- `assets/preproduction/cave-armor/moss-albedo.png` — Editable study export, texture or provenance.
-- `assets/preproduction/cave-armor/moss-normal.png` — Editable study export, texture or provenance.
-- `assets/preproduction/cave-armor/sandstone-albedo.png` — Editable study export, texture or provenance.
-- `assets/preproduction/cave-armor/sandstone-normal.png` — Editable study export, texture or provenance.
-- `assets/preproduction/cave-armor/water-albedo.png` — Editable study export, texture or provenance.
-- `assets/preproduction/cave-armor/water-normal.png` — Editable study export, texture or provenance.
-- `assets/preproduction/cave/basalt-albedo.png` — Editable study export, texture or provenance.
-- `assets/preproduction/cave/basalt-normal.png` — Editable study export, texture or provenance.
-- `assets/preproduction/cave/cave-device.glb` — Editable study export, texture or provenance.
-- `assets/preproduction/cave/manifest.json` — Editable study export, texture or provenance.
-- `assets/preproduction/cave/metal-albedo.png` — Editable study export, texture or provenance.
-- `assets/preproduction/cave/metal-normal.png` — Editable study export, texture or provenance.
-- `assets/preproduction/cave/moss-albedo.png` — Editable study export, texture or provenance.
-- `assets/preproduction/cave/moss-normal.png` — Editable study export, texture or provenance.
-- `assets/preproduction/cave/sandstone-albedo.png` — Editable study export, texture or provenance.
-- `assets/preproduction/cave/sandstone-normal.png` — Editable study export, texture or provenance.
-- `assets/preproduction/cave/water-albedo.png` — Editable study export, texture or provenance.
-- `assets/preproduction/cave/water-normal.png` — Editable study export, texture or provenance.
-- `assets/preproduction/framed-reactor/basalt-albedo.png` — Editable study export, texture or provenance.
-- `assets/preproduction/framed-reactor/basalt-normal.png` — Editable study export, texture or provenance.
-- `assets/preproduction/framed-reactor/framed-reactor.glb` — Editable study export, texture or provenance.
-- `assets/preproduction/framed-reactor/manifest.json` — Editable study export, texture or provenance.
-- `assets/preproduction/framed-reactor/metal-albedo.png` — Editable study export, texture or provenance.
-- `assets/preproduction/framed-reactor/metal-normal.png` — Editable study export, texture or provenance.
-- `assets/preproduction/framed-reactor/moss-albedo.png` — Editable study export, texture or provenance.
-- `assets/preproduction/framed-reactor/moss-normal.png` — Editable study export, texture or provenance.
-- `assets/preproduction/framed-reactor/sandstone-albedo.png` — Editable study export, texture or provenance.
-- `assets/preproduction/framed-reactor/sandstone-normal.png` — Editable study export, texture or provenance.
-- `assets/preproduction/framed-reactor/water-albedo.png` — Editable study export, texture or provenance.
-- `assets/preproduction/framed-reactor/water-normal.png` — Editable study export, texture or provenance.
-- `assets/preproduction/manhattan/basalt-albedo.png` — Editable study export, texture or provenance.
-- `assets/preproduction/manhattan/basalt-normal.png` — Editable study export, texture or provenance.
-- `assets/preproduction/manhattan/manhattan-2012.glb` — Editable study export, texture or provenance.
-- `assets/preproduction/manhattan/manifest.json` — Editable study export, texture or provenance.
-- `assets/preproduction/manhattan/metal-albedo.png` — Editable study export, texture or provenance.
-- `assets/preproduction/manhattan/metal-normal.png` — Editable study export, texture or provenance.
-- `assets/preproduction/manhattan/moss-albedo.png` — Editable study export, texture or provenance.
-- `assets/preproduction/manhattan/moss-normal.png` — Editable study export, texture or provenance.
-- `assets/preproduction/manhattan/sandstone-albedo.png` — Editable study export, texture or provenance.
-- `assets/preproduction/manhattan/sandstone-normal.png` — Editable study export, texture or provenance.
-- `assets/preproduction/manhattan/water-albedo.png` — Editable study export, texture or provenance.
-- `assets/preproduction/manhattan/water-normal.png` — Editable study export, texture or provenance.
-- `assets/preproduction/press-room/basalt-albedo.png` — Editable study export, texture or provenance.
-- `assets/preproduction/press-room/basalt-normal.png` — Editable study export, texture or provenance.
-- `assets/preproduction/press-room/manifest.json` — Editable study export, texture or provenance.
-- `assets/preproduction/press-room/metal-albedo.png` — Editable study export, texture or provenance.
-- `assets/preproduction/press-room/metal-normal.png` — Editable study export, texture or provenance.
-- `assets/preproduction/press-room/moss-albedo.png` — Editable study export, texture or provenance.
-- `assets/preproduction/press-room/moss-normal.png` — Editable study export, texture or provenance.
-- `assets/preproduction/press-room/press-room.glb` — Editable study export, texture or provenance.
-- `assets/preproduction/press-room/sandstone-albedo.png` — Editable study export, texture or provenance.
-- `assets/preproduction/press-room/sandstone-normal.png` — Editable study export, texture or provenance.
-- `assets/preproduction/press-room/water-albedo.png` — Editable study export, texture or provenance.
-- `assets/preproduction/press-room/water-normal.png` — Editable study export, texture or provenance.
-- `assets/preproduction/roadside/basalt-albedo.png` — Editable study export, texture or provenance.
-- `assets/preproduction/roadside/basalt-normal.png` — Editable study export, texture or provenance.
-- `assets/preproduction/roadside/manifest.json` — Editable study export, texture or provenance.
-- `assets/preproduction/roadside/metal-albedo.png` — Editable study export, texture or provenance.
-- `assets/preproduction/roadside/metal-normal.png` — Editable study export, texture or provenance.
-- `assets/preproduction/roadside/moss-albedo.png` — Editable study export, texture or provenance.
-- `assets/preproduction/roadside/moss-normal.png` — Editable study export, texture or provenance.
-- `assets/preproduction/roadside/roadside.glb` — Editable study export, texture or provenance.
-- `assets/preproduction/roadside/sandstone-albedo.png` — Editable study export, texture or provenance.
-- `assets/preproduction/roadside/sandstone-normal.png` — Editable study export, texture or provenance.
-- `assets/preproduction/roadside/water-albedo.png` — Editable study export, texture or provenance.
-- `assets/preproduction/roadside/water-normal.png` — Editable study export, texture or provenance.
-- `assets/preproduction/wakanda/basalt-albedo.png` — Editable study export, texture or provenance.
-- `assets/preproduction/wakanda/basalt-normal.png` — Editable study export, texture or provenance.
-- `assets/preproduction/wakanda/manifest.json` — Editable study export, texture or provenance.
-- `assets/preproduction/wakanda/metal-albedo.png` — Editable study export, texture or provenance.
-- `assets/preproduction/wakanda/metal-normal.png` — Editable study export, texture or provenance.
-- `assets/preproduction/wakanda/moss-albedo.png` — Editable study export, texture or provenance.
-- `assets/preproduction/wakanda/moss-normal.png` — Editable study export, texture or provenance.
-- `assets/preproduction/wakanda/sandstone-albedo.png` — Editable study export, texture or provenance.
-- `assets/preproduction/wakanda/sandstone-normal.png` — Editable study export, texture or provenance.
-- `assets/preproduction/wakanda/wakanda-valley.glb` — Editable study export, texture or provenance.
-- `assets/preproduction/wakanda/water-albedo.png` — Editable study export, texture or provenance.
-- `assets/preproduction/wakanda/water-normal.png` — Editable study export, texture or provenance.
-- `assets/preproduction/workshop-replacement/basalt-albedo.png` — Editable study export, texture or provenance.
-- `assets/preproduction/workshop-replacement/basalt-normal.png` — Editable study export, texture or provenance.
-- `assets/preproduction/workshop-replacement/manifest.json` — Editable study export, texture or provenance.
-- `assets/preproduction/workshop-replacement/metal-albedo.png` — Editable study export, texture or provenance.
-- `assets/preproduction/workshop-replacement/metal-normal.png` — Editable study export, texture or provenance.
-- `assets/preproduction/workshop-replacement/moss-albedo.png` — Editable study export, texture or provenance.
-- `assets/preproduction/workshop-replacement/moss-normal.png` — Editable study export, texture or provenance.
-- `assets/preproduction/workshop-replacement/sandstone-albedo.png` — Editable study export, texture or provenance.
-- `assets/preproduction/workshop-replacement/sandstone-normal.png` — Editable study export, texture or provenance.
-- `assets/preproduction/workshop-replacement/water-albedo.png` — Editable study export, texture or provenance.
-- `assets/preproduction/workshop-replacement/water-normal.png` — Editable study export, texture or provenance.
-- `assets/preproduction/workshop-replacement/workshop-replacement.glb` — Editable study export, texture or provenance.
-- `docs/preproduction/ACCEPTANCE.json` — Review interface, source mapping or checkpoint documentation.
-- `docs/preproduction/ASSET_REVIEW_QUEUE.json` — Review interface, source mapping or checkpoint documentation.
-- `docs/preproduction/COVERAGE.json` — Review interface, source mapping or checkpoint documentation.
-- `docs/preproduction/EVENT_QUEUE.json` — Review interface, source mapping or checkpoint documentation.
-- `docs/preproduction/FINAL_REVIEW.md` — Review interface, source mapping or checkpoint documentation.
-- `docs/preproduction/ISSUES.md` — Review interface, source mapping or checkpoint documentation.
-- `docs/preproduction/NEXT.md` — Review interface, source mapping or checkpoint documentation.
-- `docs/preproduction/SCREEN_CONTACT_SHEET.png` — Review interface, source mapping or checkpoint documentation.
-- `docs/preproduction/SCREEN_MANIFEST.json` — Review interface, source mapping or checkpoint documentation.
-- `docs/preproduction/STATUS.md` — Review interface, source mapping or checkpoint documentation.
-- `docs/preproduction/TRANSITIONS.json` — Review interface, source mapping or checkpoint documentation.
-- `docs/preproduction/asset-review/sheet-01.png` — Review interface, source mapping or checkpoint documentation.
-- `docs/preproduction/asset-review/sheet-02.png` — Review interface, source mapping or checkpoint documentation.
-- `docs/preproduction/asset-review/sheet-03.png` — Review interface, source mapping or checkpoint documentation.
-- `docs/preproduction/asset-review/sheet-04.png` — Review interface, source mapping or checkpoint documentation.
-- `docs/preproduction/asset-review/sheet-05.png` — Review interface, source mapping or checkpoint documentation.
-- `docs/preproduction/asset-review/sheet-06.png` — Review interface, source mapping or checkpoint documentation.
-- `docs/preproduction/asset-review/sheet-07.png` — Review interface, source mapping or checkpoint documentation.
-- `docs/preproduction/asset-review/sheet-08.png` — Review interface, source mapping or checkpoint documentation.
-- `docs/preproduction/book-data.js` — Review interface, source mapping or checkpoint documentation.
-- `docs/preproduction/book.js` — Review interface, source mapping or checkpoint documentation.
-- `docs/preproduction/captures/asgard-v2-0.png` — Review interface, source mapping or checkpoint documentation.
-- `docs/preproduction/captures/asgard-v2-1.35.png` — Review interface, source mapping or checkpoint documentation.
-- `docs/preproduction/captures/cave-w1-2-0.png` — Review interface, source mapping or checkpoint documentation.
-- `docs/preproduction/captures/cave-w1-2-1.35.png` — Review interface, source mapping or checkpoint documentation.
-- `docs/preproduction/captures/manhattan-v2-0.png` — Review interface, source mapping or checkpoint documentation.
-- `docs/preproduction/captures/manhattan-v2-1.35.png` — Review interface, source mapping or checkpoint documentation.
-- `docs/preproduction/captures/wakanda-v2-0.png` — Review interface, source mapping or checkpoint documentation.
-- `docs/preproduction/captures/wakanda-v2-1.35.png` — Review interface, source mapping or checkpoint documentation.
-- `docs/preproduction/cutouts/v2/asgard_arrival_v2.png` — Review interface, source mapping or checkpoint documentation.
-- `docs/preproduction/cutouts/v2/manhattan_2012_v2.png` — Review interface, source mapping or checkpoint documentation.
-- `docs/preproduction/cutouts/v2/wakanda_valley_v2.png` — Review interface, source mapping or checkpoint documentation.
-- `docs/preproduction/events/w1-1/1.png` — Source-linked browser frame or capture manifest.
-- `docs/preproduction/events/w1-1/2.png` — Source-linked browser frame or capture manifest.
-- `docs/preproduction/events/w1-1/3.png` — Source-linked browser frame or capture manifest.
-- `docs/preproduction/events/w1-1/manifest.json` — Source-linked browser frame or capture manifest.
-- `docs/preproduction/events/w1-11/1.png` — Source-linked browser frame or capture manifest.
-- `docs/preproduction/events/w1-11/2.png` — Source-linked browser frame or capture manifest.
-- `docs/preproduction/events/w1-11/3.png` — Source-linked browser frame or capture manifest.
-- `docs/preproduction/events/w1-11/manifest.json` — Source-linked browser frame or capture manifest.
-- `docs/preproduction/events/w1-2/1.png` — Source-linked browser frame or capture manifest.
-- `docs/preproduction/events/w1-2/2.png` — Source-linked browser frame or capture manifest.
-- `docs/preproduction/events/w1-2/3.png` — Source-linked browser frame or capture manifest.
-- `docs/preproduction/events/w1-2/manifest.json` — Source-linked browser frame or capture manifest.
-- `docs/preproduction/events/w1-4/1.png` — Source-linked browser frame or capture manifest.
-- `docs/preproduction/events/w1-4/2.png` — Source-linked browser frame or capture manifest.
-- `docs/preproduction/events/w1-4/3.png` — Source-linked browser frame or capture manifest.
-- `docs/preproduction/events/w1-4/manifest.json` — Source-linked browser frame or capture manifest.
-- `docs/preproduction/events/w1-7/1.png` — Source-linked browser frame or capture manifest.
-- `docs/preproduction/events/w1-7/2.png` — Source-linked browser frame or capture manifest.
-- `docs/preproduction/events/w1-7/3.png` — Source-linked browser frame or capture manifest.
-- `docs/preproduction/events/w1-7/manifest.json` — Source-linked browser frame or capture manifest.
-- `docs/preproduction/events/w1-s2/1.png` — Source-linked browser frame or capture manifest.
-- `docs/preproduction/events/w1-s2/2.png` — Source-linked browser frame or capture manifest.
-- `docs/preproduction/events/w1-s2/3.png` — Source-linked browser frame or capture manifest.
-- `docs/preproduction/events/w1-s2/manifest.json` — Source-linked browser frame or capture manifest.
-- `docs/preproduction/events/w1-s7/1.png` — Source-linked browser frame or capture manifest.
-- `docs/preproduction/events/w1-s7/2.png` — Source-linked browser frame or capture manifest.
-- `docs/preproduction/events/w1-s7/3.png` — Source-linked browser frame or capture manifest.
-- `docs/preproduction/events/w1-s7/manifest.json` — Source-linked browser frame or capture manifest.
-- `docs/preproduction/events/w4-9/1.png` — Source-linked browser frame or capture manifest.
-- `docs/preproduction/events/w4-9/2.png` — Source-linked browser frame or capture manifest.
-- `docs/preproduction/events/w4-9/3.png` — Source-linked browser frame or capture manifest.
-- `docs/preproduction/events/w4-9/manifest.json` — Source-linked browser frame or capture manifest.
-- `docs/preproduction/index.html` — Review interface, source mapping or checkpoint documentation.
-- `docs/preproduction/qa/ASGARD_V2_BROWSER.json` — Validation evidence or review record.
-- `docs/preproduction/qa/BOARD_CAPTURES.json` — Validation evidence or review record.
-- `docs/preproduction/qa/CAVE_W1_2_BROWSER.json` — Validation evidence or review record.
-- `docs/preproduction/qa/CUTOUTS_V2.json` — Validation evidence or review record.
-- `docs/preproduction/qa/JOURNEY_V2_TESTS.json` — Validation evidence or review record.
-- `docs/preproduction/qa/MANHATTAN_V2_BROWSER.json` — Validation evidence or review record.
-- `docs/preproduction/qa/STUDY_GLBS.json` — Validation evidence or review record.
-- `docs/preproduction/qa/WAKANDA_V2_BROWSER.json` — Validation evidence or review record.
-- `docs/preproduction/reference-art/asgard-break.png` — Creative target or provenance.
-- `docs/preproduction/reference-art/bridge-provenance.json` — Creative target or provenance.
-- `docs/preproduction/reference-art/press-provenance.json` — Creative target or provenance.
-- `docs/preproduction/reference-art/press-room.png` — Creative target or provenance.
-- `docs/preproduction/reference-art/provenance.json` — Creative target or provenance.
-- `docs/preproduction/reference-art/roadside-provenance.json` — Creative target or provenance.
-- `docs/preproduction/reference-art/roadside.png` — Creative target or provenance.
-- `docs/preproduction/reference-art/stark-provenance.json` — Creative target or provenance.
-- `docs/preproduction/reference-art/stark-triptych.png` — Creative target or provenance.
-- `docs/preproduction/reference-art/w1-2.png` — Creative target or provenance.
-- `docs/preproduction/reference-art/w1-4.png` — Creative target or provenance.
-- `docs/preproduction/reference-art/w1-s2.png` — Creative target or provenance.
-- `docs/preproduction/reference-art/w1-s7.png` — Creative target or provenance.
-- `docs/preproduction/screens/02/desktop.png` — Desktop/mobile screen composition and review page.
-- `docs/preproduction/screens/02/index.html` — Desktop/mobile screen composition and review page.
-- `docs/preproduction/screens/02/mobile.png` — Desktop/mobile screen composition and review page.
-- `docs/preproduction/screens/06/desktop.png` — Desktop/mobile screen composition and review page.
-- `docs/preproduction/screens/06/index.html` — Desktop/mobile screen composition and review page.
-- `docs/preproduction/screens/06/mobile.png` — Desktop/mobile screen composition and review page.
-- `docs/preproduction/screens/07/desktop.png` — Desktop/mobile screen composition and review page.
-- `docs/preproduction/screens/07/index.html` — Desktop/mobile screen composition and review page.
-- `docs/preproduction/screens/07/mobile.png` — Desktop/mobile screen composition and review page.
-- `docs/preproduction/screens/08/mobile.png` — Desktop/mobile screen composition and review page.
-- `docs/preproduction/screens/09/desktop.png` — Desktop/mobile screen composition and review page.
-- `docs/preproduction/screens/09/index.html` — Desktop/mobile screen composition and review page.
-- `docs/preproduction/screens/09/mobile.png` — Desktop/mobile screen composition and review page.
-- `docs/preproduction/screens/10/desktop.png` — Desktop/mobile screen composition and review page.
-- `docs/preproduction/screens/10/index.html` — Desktop/mobile screen composition and review page.
-- `docs/preproduction/screens/10/mobile.png` — Desktop/mobile screen composition and review page.
-- `docs/preproduction/screens/11/desktop.png` — Desktop/mobile screen composition and review page.
-- `docs/preproduction/screens/11/index.html` — Desktop/mobile screen composition and review page.
-- `docs/preproduction/screens/11/mobile.png` — Desktop/mobile screen composition and review page.
-- `docs/preproduction/screens/15/desktop.png` — Desktop/mobile screen composition and review page.
-- `docs/preproduction/screens/15/index.html` — Desktop/mobile screen composition and review page.
-- `docs/preproduction/screens/15/mobile.png` — Desktop/mobile screen composition and review page.
-- `docs/preproduction/screens/16/desktop.png` — Desktop/mobile screen composition and review page.
-- `docs/preproduction/screens/16/index.html` — Desktop/mobile screen composition and review page.
-- `docs/preproduction/screens/16/mobile.png` — Desktop/mobile screen composition and review page.
-- `docs/preproduction/screens/17/desktop.png` — Desktop/mobile screen composition and review page.
-- `docs/preproduction/screens/17/index.html` — Desktop/mobile screen composition and review page.
-- `docs/preproduction/screens/17/mobile.png` — Desktop/mobile screen composition and review page.
-- `docs/preproduction/screens/18/mobile.png` — Desktop/mobile screen composition and review page.
-- `docs/preproduction/screens/24/mobile.png` — Desktop/mobile screen composition and review page.
-- `docs/preproduction/screens/board.css` — Desktop/mobile screen composition and review page.
-- `docs/preproduction/transitions/01-01-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/01-01-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/01-02-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/01-02-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/02-01-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/02-01-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/02-02-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/02-02-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/03-01-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/03-01-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/03-02-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/03-02-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/03-03-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/03-03-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/03-04-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/03-04-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/04-01-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/04-01-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/04-02-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/04-02-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/05-01-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/05-01-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/05-02-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/05-02-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/05-03-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/05-03-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/06-01-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/06-01-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/06-02-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/06-02-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/06-03-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/06-03-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/06-04-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/06-04-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/06-05-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/06-05-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/06-06-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/06-06-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/06-07-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/06-07-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/07-01-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/07-01-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/07-02-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/07-02-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/07-03-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/07-03-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/08-01-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/08-01-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/08-02-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/08-02-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/09-01-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/09-01-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/09-02-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/09-02-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/09-03-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/09-03-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/10-01-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/10-01-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/10-02-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/10-02-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/10-03-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/10-03-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/11-01-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/11-01-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/11-02-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/11-02-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/11-03-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/11-03-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/11-04-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/11-04-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/12-01-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/12-01-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/12-02-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/12-02-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/12-03-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/12-03-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/13-01-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/13-01-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/13-02-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/13-02-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/13-03-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/13-03-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/14-01-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/14-01-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/14-02-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/14-02-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/15-01-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/15-01-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/15-02-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/15-02-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/15-03-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/15-03-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/16-01-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/16-01-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/16-02-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/16-02-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/16-03-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/16-03-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/17-01-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/17-01-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/17-02-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/17-02-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/17-03-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/17-03-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/17-04-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/17-04-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/18-01-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/18-01-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/18-02-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/18-02-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/18-03-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/18-03-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/19-01-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/19-01-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/19-02-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/19-02-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/19-03-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/19-03-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/19-04-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/19-04-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/20-01-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/20-01-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/20-02-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/20-02-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/21-01-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/21-01-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/21-02-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/21-02-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/22-01-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/22-01-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/22-02-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/22-02-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/23-01-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/23-01-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/23-02-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/23-02-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/23-03-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/23-03-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/24-01-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/24-01-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/24-02-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/24-02-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/24-03-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/24-03-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/25-01-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/25-01-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/25-02-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/25-02-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/26-01-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/26-01-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/26-02-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/26-02-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/26-03-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/26-03-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/26-04-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/26-04-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/26-05-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/26-05-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/27-01-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/27-01-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/27-02-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/27-02-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/28-01-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/28-01-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/28-02-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/28-02-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/29-01-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/29-01-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/29-02-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/29-02-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/29-03-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/29-03-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/30-01-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/30-01-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/30-02-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/30-02-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/30-03-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/30-03-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/31-01-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/31-01-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/31-02-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/31-02-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/31-03-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/31-03-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/32-01-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/32-01-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/32-02-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/32-02-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/32-03-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/32-03-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/33-01-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/33-01-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/33-02-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/33-02-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/33-03-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/33-03-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/34-01-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/34-01-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/34-02-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/34-02-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/34-03-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/34-03-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/35-01-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/35-01-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/35-02-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/35-02-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/35-03-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/35-03-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/36-01-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/36-01-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/36-02-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/36-02-mobile.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/36-03-desktop.png` — Proposed navigation transition comparison.
-- `docs/preproduction/transitions/36-03-mobile.png` — Proposed navigation transition comparison.
-- `previs/asset_review.py` — Editable previsualization, capture or validation tooling.
-- `previs/audit.py` — Editable previsualization, capture or validation tooling.
-- `previs/boards.py` — Editable previsualization, capture or validation tooling.
-- `previs/book.py` — Editable previsualization, capture or validation tooling.
-- `previs/build_asgard.py` — Editable previsualization, capture or validation tooling.
-- `previs/build_asgard_severed.py` — Editable previsualization, capture or validation tooling.
-- `previs/build_cave.py` — Editable previsualization, capture or validation tooling.
-- `previs/build_cave_armor.py` — Editable previsualization, capture or validation tooling.
-- `previs/build_framed_reactor.py` — Editable previsualization, capture or validation tooling.
-- `previs/build_manhattan.py` — Editable previsualization, capture or validation tooling.
-- `previs/build_press_room.py` — Editable previsualization, capture or validation tooling.
-- `previs/build_roadside.py` — Editable previsualization, capture or validation tooling.
-- `previs/build_wakanda.py` — Editable previsualization, capture or validation tooling.
-- `previs/build_workshop_replacement.py` — Editable previsualization, capture or validation tooling.
-- `previs/capture_armor_event.py` — Editable previsualization, capture or validation tooling.
-- `previs/capture_asgard.py` — Editable previsualization, capture or validation tooling.
-- `previs/capture_bridge_event.py` — Editable previsualization, capture or validation tooling.
-- `previs/capture_cave.py` — Editable previsualization, capture or validation tooling.
-- `previs/capture_cutouts_v2.py` — Editable previsualization, capture or validation tooling.
-- `previs/capture_event.py` — Editable previsualization, capture or validation tooling.
-- `previs/capture_manhattan.py` — Editable previsualization, capture or validation tooling.
-- `previs/capture_press_event.py` — Editable previsualization, capture or validation tooling.
-- `previs/capture_reactor_event.py` — Editable previsualization, capture or validation tooling.
-- `previs/capture_replacement_event.py` — Editable previsualization, capture or validation tooling.
-- `previs/capture_roadside_event.py` — Editable previsualization, capture or validation tooling.
-- `previs/capture_wakanda.py` — Editable previsualization, capture or validation tooling.
-- `previs/character_mesh.py` — Editable previsualization, capture or validation tooling.
-- `previs/coverage.py` — Editable previsualization, capture or validation tooling.
-- `previs/journey.html` — Editable previsualization, capture or validation tooling.
-- `previs/scenes.json` — Editable previsualization, capture or validation tooling.
-- `previs/stage.js` — Editable previsualization, capture or validation tooling.
-- `previs/transition_strips.py` — Editable previsualization, capture or validation tooling.
-- `previs/tube_geometry.py` — Editable previsualization, capture or validation tooling.
-- `previs/validate_studies.py` — Editable previsualization, capture or validation tooling.
-- `previs/verify_journey_v2.py` — Editable previsualization, capture or validation tooling.
-- `renderer.js` — Project configuration or renderer support.
-- `docs/preproduction/FILE_INDEX.md` — Changed-file inventory.
-
-## Sculpt and awards checkpoint
-
-- `assets/preproduction/awards-hall/awards-hall.glb` — Editable geometry, texture or provenance.
-- `assets/preproduction/awards-hall/basalt-albedo.png` — Editable geometry, texture or provenance.
-- `assets/preproduction/awards-hall/basalt-normal.png` — Editable geometry, texture or provenance.
-- `assets/preproduction/awards-hall/manifest.json` — Editable geometry, texture or provenance.
-- `assets/preproduction/awards-hall/metal-albedo.png` — Editable geometry, texture or provenance.
-- `assets/preproduction/awards-hall/metal-normal.png` — Editable geometry, texture or provenance.
-- `assets/preproduction/awards-hall/moss-albedo.png` — Editable geometry, texture or provenance.
-- `assets/preproduction/awards-hall/moss-normal.png` — Editable geometry, texture or provenance.
-- `assets/preproduction/awards-hall/sandstone-albedo.png` — Editable geometry, texture or provenance.
-- `assets/preproduction/awards-hall/sandstone-normal.png` — Editable geometry, texture or provenance.
-- `assets/preproduction/awards-hall/water-albedo.png` — Editable geometry, texture or provenance.
-- `assets/preproduction/awards-hall/water-normal.png` — Editable geometry, texture or provenance.
-- `assets/preproduction/workshop-sculpt/basalt-albedo.png` — Editable geometry, texture or provenance.
-- `assets/preproduction/workshop-sculpt/basalt-normal.png` — Editable geometry, texture or provenance.
-- `assets/preproduction/workshop-sculpt/manifest.json` — Editable geometry, texture or provenance.
-- `assets/preproduction/workshop-sculpt/metal-albedo.png` — Editable geometry, texture or provenance.
-- `assets/preproduction/workshop-sculpt/metal-normal.png` — Editable geometry, texture or provenance.
-- `assets/preproduction/workshop-sculpt/moss-albedo.png` — Editable geometry, texture or provenance.
-- `assets/preproduction/workshop-sculpt/moss-normal.png` — Editable geometry, texture or provenance.
-- `assets/preproduction/workshop-sculpt/sandstone-albedo.png` — Editable geometry, texture or provenance.
-- `assets/preproduction/workshop-sculpt/sandstone-normal.png` — Editable geometry, texture or provenance.
-- `assets/preproduction/workshop-sculpt/skin-grain-albedo.png` — Editable geometry, texture or provenance.
-- `assets/preproduction/workshop-sculpt/skin-grain-normal.png` — Editable geometry, texture or provenance.
-- `assets/preproduction/workshop-sculpt/water-albedo.png` — Editable geometry, texture or provenance.
-- `assets/preproduction/workshop-sculpt/water-normal.png` — Editable geometry, texture or provenance.
-- `assets/preproduction/workshop-sculpt/workshop-sculpt.glb` — Editable geometry, texture or provenance.
-- `assets/preproduction/workshop-sculpt/woven-workwear-albedo.png` — Editable geometry, texture or provenance.
-- `assets/preproduction/workshop-sculpt/woven-workwear-normal.png` — Editable geometry, texture or provenance.
-- `docs/preproduction/ACCEPTANCE.json` — Review evidence, mapping or documentation.
-- `docs/preproduction/COVERAGE.json` — Review evidence, mapping or documentation.
-- `docs/preproduction/EVENT_QUEUE.json` — Review evidence, mapping or documentation.
-- `docs/preproduction/ISSUES.md` — Review evidence, mapping or documentation.
-- `docs/preproduction/NEXT.md` — Review evidence, mapping or documentation.
-- `docs/preproduction/STATUS.md` — Review evidence, mapping or documentation.
-- `docs/preproduction/book-data.js` — Review evidence, mapping or documentation.
-- `docs/preproduction/book.js` — Review evidence, mapping or documentation.
-- `docs/preproduction/events/w1-s1/1.png` — Review evidence, mapping or documentation.
-- `docs/preproduction/events/w1-s1/2.png` — Review evidence, mapping or documentation.
-- `docs/preproduction/events/w1-s1/3.png` — Review evidence, mapping or documentation.
-- `docs/preproduction/events/w1-s1/manifest.json` — Review evidence, mapping or documentation.
-- `docs/preproduction/qa/JOURNEY_V2_TESTS.json` — Review evidence, mapping or documentation.
-- `docs/preproduction/qa/STUDY_GLBS.json` — Review evidence, mapping or documentation.
-- `docs/preproduction/reference-art/awards-hall.png` — Review evidence, mapping or documentation.
-- `docs/preproduction/reference-art/provenance.json` — Review evidence, mapping or documentation.
-- `docs/preproduction/studies/workshop-sculpt/1.png` — Review evidence, mapping or documentation.
-- `docs/preproduction/studies/workshop-sculpt/2.png` — Review evidence, mapping or documentation.
-- `docs/preproduction/studies/workshop-sculpt/3.png` — Review evidence, mapping or documentation.
-- `docs/preproduction/studies/workshop-sculpt/manifest.json` — Review evidence, mapping or documentation.
-- `previs/book.py` — Modeling or browser tooling.
-- `previs/build_awards_hall.py` — Modeling or browser tooling.
-- `previs/build_workshop_sculpt.py` — Modeling or browser tooling.
-- `previs/capture_awards_event.py` — Modeling or browser tooling.
-- `previs/capture_workshop_sculpt.py` — Modeling or browser tooling.
-- `previs/character_mesh_sculpt.py` — Modeling or browser tooling.
-- `previs/scenes.json` — Modeling or browser tooling.
-- `previs/stage.js` — Modeling or browser tooling.
-- `previs/verify_journey_v2.py` — Modeling or browser tooling.
-
-## Evidence and sealed prop checkpoint
-
-- `assets/preproduction/evidence-table/basalt-albedo.png` — Editable study, texture or provenance.
-- `assets/preproduction/evidence-table/basalt-normal.png` — Editable study, texture or provenance.
-- `assets/preproduction/evidence-table/evidence-table.glb` — Editable study, texture or provenance.
-- `assets/preproduction/evidence-table/manifest.json` — Editable study, texture or provenance.
-- `assets/preproduction/evidence-table/metal-albedo.png` — Editable study, texture or provenance.
-- `assets/preproduction/evidence-table/metal-normal.png` — Editable study, texture or provenance.
-- `assets/preproduction/evidence-table/moss-albedo.png` — Editable study, texture or provenance.
-- `assets/preproduction/evidence-table/moss-normal.png` — Editable study, texture or provenance.
-- `assets/preproduction/evidence-table/paper-fibre-albedo.png` — Editable study, texture or provenance.
-- `assets/preproduction/evidence-table/paper-fibre-normal.png` — Editable study, texture or provenance.
-- `assets/preproduction/evidence-table/sandstone-albedo.png` — Editable study, texture or provenance.
-- `assets/preproduction/evidence-table/sandstone-normal.png` — Editable study, texture or provenance.
-- `assets/preproduction/evidence-table/walnut-albedo.png` — Editable study, texture or provenance.
-- `assets/preproduction/evidence-table/walnut-normal.png` — Editable study, texture or provenance.
-- `assets/preproduction/evidence-table/water-albedo.png` — Editable study, texture or provenance.
-- `assets/preproduction/evidence-table/water-normal.png` — Editable study, texture or provenance.
-- `assets/preproduction/sealed-prop/basalt-albedo.png` — Editable study, texture or provenance.
-- `assets/preproduction/sealed-prop/basalt-normal.png` — Editable study, texture or provenance.
-- `assets/preproduction/sealed-prop/manifest.json` — Editable study, texture or provenance.
-- `assets/preproduction/sealed-prop/metal-albedo.png` — Editable study, texture or provenance.
-- `assets/preproduction/sealed-prop/metal-normal.png` — Editable study, texture or provenance.
-- `assets/preproduction/sealed-prop/moss-albedo.png` — Editable study, texture or provenance.
-- `assets/preproduction/sealed-prop/moss-normal.png` — Editable study, texture or provenance.
-- `assets/preproduction/sealed-prop/paper-fibre-albedo.png` — Editable study, texture or provenance.
-- `assets/preproduction/sealed-prop/paper-fibre-normal.png` — Editable study, texture or provenance.
-- `assets/preproduction/sealed-prop/sandstone-albedo.png` — Editable study, texture or provenance.
-- `assets/preproduction/sealed-prop/sandstone-normal.png` — Editable study, texture or provenance.
-- `assets/preproduction/sealed-prop/sealed-prop.glb` — Editable study, texture or provenance.
-- `assets/preproduction/sealed-prop/walnut-albedo.png` — Editable study, texture or provenance.
-- `assets/preproduction/sealed-prop/walnut-normal.png` — Editable study, texture or provenance.
-- `assets/preproduction/sealed-prop/water-albedo.png` — Editable study, texture or provenance.
-- `assets/preproduction/sealed-prop/water-normal.png` — Editable study, texture or provenance.
-- `docs/preproduction/ACCEPTANCE.json` — Review evidence, mapping or documentation.
-- `docs/preproduction/COVERAGE.json` — Review evidence, mapping or documentation.
-- `docs/preproduction/EVENT_QUEUE.json` — Review evidence, mapping or documentation.
-- `docs/preproduction/ISSUES.md` — Review evidence, mapping or documentation.
-- `docs/preproduction/NEXT.md` — Review evidence, mapping or documentation.
-- `docs/preproduction/STATUS.md` — Review evidence, mapping or documentation.
-- `docs/preproduction/book-data.js` — Review evidence, mapping or documentation.
-- `docs/preproduction/book.js` — Review evidence, mapping or documentation.
-- `docs/preproduction/events/w1-8/1.png` — Review evidence, mapping or documentation.
-- `docs/preproduction/events/w1-8/2.png` — Review evidence, mapping or documentation.
-- `docs/preproduction/events/w1-8/3.png` — Review evidence, mapping or documentation.
-- `docs/preproduction/events/w1-8/manifest.json` — Review evidence, mapping or documentation.
-- `docs/preproduction/events/w1-9/1.png` — Review evidence, mapping or documentation.
-- `docs/preproduction/events/w1-9/2.png` — Review evidence, mapping or documentation.
-- `docs/preproduction/events/w1-9/3.png` — Review evidence, mapping or documentation.
-- `docs/preproduction/events/w1-9/manifest.json` — Review evidence, mapping or documentation.
-- `docs/preproduction/qa/EVIDENCE_REVEAL_TEST.json` — Review evidence, mapping or documentation.
-- `docs/preproduction/qa/JOURNEY_V2_TESTS.json` — Review evidence, mapping or documentation.
-- `docs/preproduction/qa/STUDY_GLBS.json` — Review evidence, mapping or documentation.
-- `docs/preproduction/reference-art/evidence-table.png` — Review evidence, mapping or documentation.
-- `docs/preproduction/reference-art/provenance.json` — Review evidence, mapping or documentation.
-- `docs/preproduction/reference-art/sealed-prop.png` — Review evidence, mapping or documentation.
-- `previs/book.py` — Modeling or browser tooling.
-- `previs/build_evidence_table.py` — Modeling or browser tooling.
-- `previs/build_sealed_prop.py` — Modeling or browser tooling.
-- `previs/capture_evidence_event.py` — Modeling or browser tooling.
-- `previs/capture_sealed_event.py` — Modeling or browser tooling.
-- `previs/coverage.py` — Modeling or browser tooling.
-- `previs/scenes.json` — Modeling or browser tooling.
-- `previs/stage.js` — Modeling or browser tooling.
-- `previs/verify_evidence_reveal.py` — Modeling or browser tooling.
-- `previs/verify_journey_v2.py` — Modeling or browser tooling.
-
-## Apartment and breathing checkpoint
-
-- `assets/preproduction/breathing-apartment/basalt-albedo.png` — Editable study, texture or provenance.
-- `assets/preproduction/breathing-apartment/basalt-normal.png` — Editable study, texture or provenance.
-- `assets/preproduction/breathing-apartment/breathing-apartment.glb` — Editable study, texture or provenance.
-- `assets/preproduction/breathing-apartment/manifest.json` — Editable study, texture or provenance.
-- `assets/preproduction/breathing-apartment/metal-albedo.png` — Editable study, texture or provenance.
-- `assets/preproduction/breathing-apartment/metal-normal.png` — Editable study, texture or provenance.
-- `assets/preproduction/breathing-apartment/moss-albedo.png` — Editable study, texture or provenance.
-- `assets/preproduction/breathing-apartment/moss-normal.png` — Editable study, texture or provenance.
-- `assets/preproduction/breathing-apartment/sandstone-albedo.png` — Editable study, texture or provenance.
-- `assets/preproduction/breathing-apartment/sandstone-normal.png` — Editable study, texture or provenance.
-- `assets/preproduction/breathing-apartment/water-albedo.png` — Editable study, texture or provenance.
-- `assets/preproduction/breathing-apartment/water-normal.png` — Editable study, texture or provenance.
-- `docs/preproduction/ACCEPTANCE.json` — Review evidence, mapping or documentation.
-- `docs/preproduction/COVERAGE.json` — Review evidence, mapping or documentation.
-- `docs/preproduction/ISSUES.md` — Review evidence, mapping or documentation.
-- `docs/preproduction/NEXT.md` — Review evidence, mapping or documentation.
-- `docs/preproduction/STATUS.md` — Review evidence, mapping or documentation.
-- `docs/preproduction/book-data.js` — Review evidence, mapping or documentation.
-- `docs/preproduction/book.js` — Review evidence, mapping or documentation.
-- `docs/preproduction/events/w2-s2/1.png` — Review evidence, mapping or documentation.
-- `docs/preproduction/events/w2-s2/2.png` — Review evidence, mapping or documentation.
-- `docs/preproduction/events/w2-s2/3.png` — Review evidence, mapping or documentation.
-- `docs/preproduction/events/w2-s2/manifest.json` — Review evidence, mapping or documentation.
-- `docs/preproduction/qa/BREATHING_MORPH_TEST.json` — Review evidence, mapping or documentation.
-- `docs/preproduction/qa/JOURNEY_V2_TESTS.json` — Review evidence, mapping or documentation.
-- `docs/preproduction/qa/STUDY_GLBS.json` — Review evidence, mapping or documentation.
-- `docs/preproduction/reference-art/breathing-apartment.png` — Review evidence, mapping or documentation.
-- `docs/preproduction/reference-art/provenance.json` — Review evidence, mapping or documentation.
-- `docs/preproduction/studies/breathing-motion/inhaled.png` — Review evidence, mapping or documentation.
-- `docs/preproduction/studies/breathing-motion/manifest.json` — Review evidence, mapping or documentation.
-- `docs/preproduction/studies/breathing-motion/neutral.png` — Review evidence, mapping or documentation.
-- `previs/book.py` — Modeling, rendering or browser tooling.
-- `previs/build_breathing_apartment.py` — Modeling, rendering or browser tooling.
-- `previs/capture_apartment_event.py` — Modeling, rendering or browser tooling.
-- `previs/character_mesh_sculpt.py` — Modeling, rendering or browser tooling.
-- `previs/coverage.py` — Modeling, rendering or browser tooling.
-- `previs/scenes.json` — Modeling, rendering or browser tooling.
-- `previs/stage.js` — Modeling, rendering or browser tooling.
-- `previs/verify_breathing.py` — Modeling, rendering or browser tooling.
-- `previs/verify_journey_v2.py` — Modeling, rendering or browser tooling.
-- `renderer.js` — Modeling, rendering or browser tooling.
-
-## Factory observation checkpoint
-
-- `assets/preproduction/factory-observation/basalt-albedo.png` — Editable factory geometry, materials or provenance.
-- `assets/preproduction/factory-observation/basalt-normal.png` — Editable factory geometry, materials or provenance.
-- `assets/preproduction/factory-observation/factory-observation.glb` — Editable factory geometry, materials or provenance.
-- `assets/preproduction/factory-observation/manifest.json` — Editable factory geometry, materials or provenance.
-- `assets/preproduction/factory-observation/metal-albedo.png` — Editable factory geometry, materials or provenance.
-- `assets/preproduction/factory-observation/metal-normal.png` — Editable factory geometry, materials or provenance.
-- `assets/preproduction/factory-observation/moss-albedo.png` — Editable factory geometry, materials or provenance.
-- `assets/preproduction/factory-observation/moss-normal.png` — Editable factory geometry, materials or provenance.
-- `assets/preproduction/factory-observation/sandstone-albedo.png` — Editable factory geometry, materials or provenance.
-- `assets/preproduction/factory-observation/sandstone-normal.png` — Editable factory geometry, materials or provenance.
-- `assets/preproduction/factory-observation/water-albedo.png` — Editable factory geometry, materials or provenance.
-- `assets/preproduction/factory-observation/water-normal.png` — Editable factory geometry, materials or provenance.
-- `docs/preproduction/ACCEPTANCE.json` — Factory modeling, capture or review evidence.
-- `docs/preproduction/COVERAGE.json` — Factory modeling, capture or review evidence.
-- `docs/preproduction/ISSUES.md` — Factory modeling, capture or review evidence.
-- `docs/preproduction/NEXT.md` — Factory modeling, capture or review evidence.
-- `docs/preproduction/STATUS.md` — Factory modeling, capture or review evidence.
-- `docs/preproduction/book-data.js` — Factory modeling, capture or review evidence.
-- `docs/preproduction/book.js` — Factory modeling, capture or review evidence.
-- `docs/preproduction/events/w2-s1/1.png` — Factory modeling, capture or review evidence.
-- `docs/preproduction/events/w2-s1/2.png` — Factory modeling, capture or review evidence.
-- `docs/preproduction/events/w2-s1/3.png` — Factory modeling, capture or review evidence.
-- `docs/preproduction/events/w2-s1/manifest.json` — Factory modeling, capture or review evidence.
-- `docs/preproduction/qa/JOURNEY_V2_TESTS.json` — Factory modeling, capture or review evidence.
-- `docs/preproduction/qa/STUDY_GLBS.json` — Factory modeling, capture or review evidence.
-- `docs/preproduction/reference-art/factory-observation.png` — Factory modeling, capture or review evidence.
-- `docs/preproduction/reference-art/provenance.json` — Factory modeling, capture or review evidence.
-- `previs/book.py` — Factory modeling, capture or review evidence.
-- `previs/build_factory_observation.py` — Factory modeling, capture or review evidence.
-- `previs/capture_factory_event.py` — Factory modeling, capture or review evidence.
-- `previs/scenes.json` — Factory modeling, capture or review evidence.
-- `previs/stage.js` — Factory modeling, capture or review evidence.
-- `previs/verify_journey_v2.py` — Factory modeling, capture or review evidence.
-
-## Campus recognition checkpoint
-
-- `assets/preproduction/campus-recognition/basalt-albedo.png` — Editable campus geometry, texture or provenance.
-- `assets/preproduction/campus-recognition/basalt-normal.png` — Editable campus geometry, texture or provenance.
-- `assets/preproduction/campus-recognition/brick-albedo.png` — Editable campus geometry, texture or provenance.
-- `assets/preproduction/campus-recognition/brick-normal.png` — Editable campus geometry, texture or provenance.
-- `assets/preproduction/campus-recognition/campus-recognition.glb` — Editable campus geometry, texture or provenance.
-- `assets/preproduction/campus-recognition/manifest.json` — Editable campus geometry, texture or provenance.
-- `assets/preproduction/campus-recognition/metal-albedo.png` — Editable campus geometry, texture or provenance.
-- `assets/preproduction/campus-recognition/metal-normal.png` — Editable campus geometry, texture or provenance.
-- `assets/preproduction/campus-recognition/moss-albedo.png` — Editable campus geometry, texture or provenance.
-- `assets/preproduction/campus-recognition/moss-normal.png` — Editable campus geometry, texture or provenance.
-- `assets/preproduction/campus-recognition/sandstone-albedo.png` — Editable campus geometry, texture or provenance.
-- `assets/preproduction/campus-recognition/sandstone-normal.png` — Editable campus geometry, texture or provenance.
-- `assets/preproduction/campus-recognition/water-albedo.png` — Editable campus geometry, texture or provenance.
-- `assets/preproduction/campus-recognition/water-normal.png` — Editable campus geometry, texture or provenance.
-- `docs/preproduction/ACCEPTANCE.json` — Campus modeling, capture or review evidence.
-- `docs/preproduction/COVERAGE.json` — Campus modeling, capture or review evidence.
-- `docs/preproduction/ISSUES.md` — Campus modeling, capture or review evidence.
-- `docs/preproduction/NEXT.md` — Campus modeling, capture or review evidence.
-- `docs/preproduction/STATUS.md` — Campus modeling, capture or review evidence.
-- `docs/preproduction/book-data.js` — Campus modeling, capture or review evidence.
-- `docs/preproduction/book.js` — Campus modeling, capture or review evidence.
-- `docs/preproduction/events/w2-s3/1.png` — Campus modeling, capture or review evidence.
-- `docs/preproduction/events/w2-s3/2.png` — Campus modeling, capture or review evidence.
-- `docs/preproduction/events/w2-s3/3.png` — Campus modeling, capture or review evidence.
-- `docs/preproduction/events/w2-s3/manifest.json` — Campus modeling, capture or review evidence.
-- `docs/preproduction/qa/BREATHING_MORPH_TEST.json` — Campus modeling, capture or review evidence.
-- `docs/preproduction/qa/JOURNEY_V2_TESTS.json` — Campus modeling, capture or review evidence.
-- `docs/preproduction/qa/STUDY_GLBS.json` — Campus modeling, capture or review evidence.
-- `docs/preproduction/reference-art/campus-recognition.png` — Campus modeling, capture or review evidence.
-- `docs/preproduction/reference-art/provenance.json` — Campus modeling, capture or review evidence.
-- `previs/book.py` — Campus modeling, capture or review evidence.
-- `previs/build_campus_recognition.py` — Campus modeling, capture or review evidence.
-- `previs/capture_campus_event.py` — Campus modeling, capture or review evidence.
-- `previs/character_mesh_sculpt.py` — Campus modeling, capture or review evidence.
-- `previs/scenes.json` — Campus modeling, capture or review evidence.
-- `previs/stage.js` — Campus modeling, capture or review evidence.
-- `previs/verify_journey_v2.py` — Campus modeling, capture or review evidence.
-
-## Storm shelter checkpoint
-
-- `assets/preproduction/storm-shelter/basalt-albedo.png` — Editable cave geometry, texture or provenance.
-- `assets/preproduction/storm-shelter/basalt-normal.png` — Editable cave geometry, texture or provenance.
-- `assets/preproduction/storm-shelter/manifest.json` — Editable cave geometry, texture or provenance.
-- `assets/preproduction/storm-shelter/metal-albedo.png` — Editable cave geometry, texture or provenance.
-- `assets/preproduction/storm-shelter/metal-normal.png` — Editable cave geometry, texture or provenance.
-- `assets/preproduction/storm-shelter/moss-albedo.png` — Editable cave geometry, texture or provenance.
-- `assets/preproduction/storm-shelter/moss-normal.png` — Editable cave geometry, texture or provenance.
-- `assets/preproduction/storm-shelter/sandstone-albedo.png` — Editable cave geometry, texture or provenance.
-- `assets/preproduction/storm-shelter/sandstone-normal.png` — Editable cave geometry, texture or provenance.
-- `assets/preproduction/storm-shelter/storm-shelter.glb` — Editable cave geometry, texture or provenance.
-- `assets/preproduction/storm-shelter/water-albedo.png` — Editable cave geometry, texture or provenance.
-- `assets/preproduction/storm-shelter/water-normal.png` — Editable cave geometry, texture or provenance.
-- `docs/preproduction/ACCEPTANCE.json` — Storm modeling, rendering or review evidence.
-- `docs/preproduction/COVERAGE.json` — Storm modeling, rendering or review evidence.
-- `docs/preproduction/ISSUES.md` — Storm modeling, rendering or review evidence.
-- `docs/preproduction/NEXT.md` — Storm modeling, rendering or review evidence.
-- `docs/preproduction/STATUS.md` — Storm modeling, rendering or review evidence.
-- `docs/preproduction/book-data.js` — Storm modeling, rendering or review evidence.
-- `docs/preproduction/book.js` — Storm modeling, rendering or review evidence.
-- `docs/preproduction/events/w2-s4/1.png` — Storm modeling, rendering or review evidence.
-- `docs/preproduction/events/w2-s4/2.png` — Storm modeling, rendering or review evidence.
-- `docs/preproduction/events/w2-s4/3.png` — Storm modeling, rendering or review evidence.
-- `docs/preproduction/events/w2-s4/manifest.json` — Storm modeling, rendering or review evidence.
-- `docs/preproduction/qa/BREATHING_MORPH_TEST.json` — Storm modeling, rendering or review evidence.
-- `docs/preproduction/qa/JOURNEY_V2_TESTS.json` — Storm modeling, rendering or review evidence.
-- `docs/preproduction/qa/STORM_MOTION_TEST.json` — Storm modeling, rendering or review evidence.
-- `docs/preproduction/qa/STUDY_GLBS.json` — Storm modeling, rendering or review evidence.
-- `docs/preproduction/reference-art/provenance.json` — Storm modeling, rendering or review evidence.
-- `docs/preproduction/reference-art/storm-shelter.png` — Storm modeling, rendering or review evidence.
-- `previs/book.py` — Storm modeling, rendering or review evidence.
-- `previs/build_storm_shelter.py` — Storm modeling, rendering or review evidence.
-- `previs/capture_storm_event.py` — Storm modeling, rendering or review evidence.
-- `previs/character_mesh_sculpt.py` — Storm modeling, rendering or review evidence.
-- `previs/coverage.py` — Storm modeling, rendering or review evidence.
-- `previs/scenes.json` — Storm modeling, rendering or review evidence.
-- `previs/stage.js` — Storm modeling, rendering or review evidence.
-- `previs/verify_journey_v2.py` — Storm modeling, rendering or review evidence.
-- `previs/verify_storm.py` — Storm modeling, rendering or review evidence.
-- `renderer.js` — Storm modeling, rendering or review evidence.
-
-## Bar observation checkpoint
-
-- `assets/preproduction/bar-observation/bar-observation.glb` — Editable bar geometry, texture or provenance.
-- `assets/preproduction/bar-observation/basalt-albedo.png` — Editable bar geometry, texture or provenance.
-- `assets/preproduction/bar-observation/basalt-normal.png` — Editable bar geometry, texture or provenance.
-- `assets/preproduction/bar-observation/manifest.json` — Editable bar geometry, texture or provenance.
-- `assets/preproduction/bar-observation/metal-albedo.png` — Editable bar geometry, texture or provenance.
-- `assets/preproduction/bar-observation/metal-normal.png` — Editable bar geometry, texture or provenance.
-- `assets/preproduction/bar-observation/moss-albedo.png` — Editable bar geometry, texture or provenance.
-- `assets/preproduction/bar-observation/moss-normal.png` — Editable bar geometry, texture or provenance.
-- `assets/preproduction/bar-observation/sandstone-albedo.png` — Editable bar geometry, texture or provenance.
-- `assets/preproduction/bar-observation/sandstone-normal.png` — Editable bar geometry, texture or provenance.
-- `assets/preproduction/bar-observation/walnut-albedo.png` — Editable bar geometry, texture or provenance.
-- `assets/preproduction/bar-observation/walnut-normal.png` — Editable bar geometry, texture or provenance.
-- `assets/preproduction/bar-observation/water-albedo.png` — Editable bar geometry, texture or provenance.
-- `assets/preproduction/bar-observation/water-normal.png` — Editable bar geometry, texture or provenance.
-- `docs/preproduction/ACCEPTANCE.json` — Bar modeling, capture or review evidence.
-- `docs/preproduction/COVERAGE.json` — Bar modeling, capture or review evidence.
-- `docs/preproduction/ISSUES.md` — Bar modeling, capture or review evidence.
-- `docs/preproduction/NEXT.md` — Bar modeling, capture or review evidence.
-- `docs/preproduction/STATUS.md` — Bar modeling, capture or review evidence.
-- `docs/preproduction/book-data.js` — Bar modeling, capture or review evidence.
-- `docs/preproduction/book.js` — Bar modeling, capture or review evidence.
-- `docs/preproduction/events/w2-s7/1.png` — Bar modeling, capture or review evidence.
-- `docs/preproduction/events/w2-s7/2.png` — Bar modeling, capture or review evidence.
-- `docs/preproduction/events/w2-s7/3.png` — Bar modeling, capture or review evidence.
-- `docs/preproduction/events/w2-s7/manifest.json` — Bar modeling, capture or review evidence.
-- `docs/preproduction/qa/JOURNEY_V2_TESTS.json` — Bar modeling, capture or review evidence.
-- `docs/preproduction/qa/STUDY_GLBS.json` — Bar modeling, capture or review evidence.
-- `docs/preproduction/reference-art/bar-observation.png` — Bar modeling, capture or review evidence.
-- `docs/preproduction/reference-art/provenance.json` — Bar modeling, capture or review evidence.
-- `previs/book.py` — Bar modeling, capture or review evidence.
-- `previs/build_bar_observation.py` — Bar modeling, capture or review evidence.
-- `previs/capture_bar_event.py` — Bar modeling, capture or review evidence.
-- `previs/scenes.json` — Bar modeling, capture or review evidence.
-- `previs/stage.js` — Bar modeling, capture or review evidence.
-- `previs/verify_journey_v2.py` — Bar modeling, capture or review evidence.
+- `.gitignore` — Project configuration.
+- `assets/dioramas/asgard-severed/diorama-8k.png` — Rendered Cycles view.
+- `assets/dioramas/asgard-severed/diorama.blend` — Editable Blender scene.
+- `assets/dioramas/asgard-severed/diorama.glb` — Transform-baked WebGL geometry.
+- `assets/dioramas/asgard-severed/diorama.json` — Render, camera or geometry provenance.
+- `assets/dioramas/asgard-severed/preview.png` — Rendered Cycles view.
+- `assets/dioramas/asgard-severed/render-status.json` — Render, camera or geometry provenance.
+- `assets/dioramas/asgard-severed/shot-1.png` — Rendered Cycles view.
+- `assets/dioramas/asgard-severed/shot-2.png` — Rendered Cycles view.
+- `assets/dioramas/asgard-severed/shot-3.png` — Rendered Cycles view.
+- `assets/dioramas/asgard-severed/shot-manifest.json` — Render, camera or geometry provenance.
+- `assets/dioramas/asgard/diorama-8k.png` — Rendered Cycles view.
+- `assets/dioramas/asgard/diorama.blend` — Editable Blender scene.
+- `assets/dioramas/asgard/diorama.glb` — Transform-baked WebGL geometry.
+- `assets/dioramas/asgard/diorama.json` — Render, camera or geometry provenance.
+- `assets/dioramas/asgard/preview.png` — Rendered Cycles view.
+- `assets/dioramas/asgard/render-status.json` — Render, camera or geometry provenance.
+- `assets/dioramas/asgard/shot-1.png` — Rendered Cycles view.
+- `assets/dioramas/asgard/shot-2.png` — Rendered Cycles view.
+- `assets/dioramas/asgard/shot-3.png` — Rendered Cycles view.
+- `assets/dioramas/asgard/shot-manifest.json` — Render, camera or geometry provenance.
+- `assets/dioramas/awards-hall/diorama-8k.png` — Rendered Cycles view.
+- `assets/dioramas/awards-hall/diorama.blend` — Editable Blender scene.
+- `assets/dioramas/awards-hall/diorama.glb` — Transform-baked WebGL geometry.
+- `assets/dioramas/awards-hall/diorama.json` — Render, camera or geometry provenance.
+- `assets/dioramas/awards-hall/preview.png` — Rendered Cycles view.
+- `assets/dioramas/awards-hall/render-status.json` — Render, camera or geometry provenance.
+- `assets/dioramas/awards-hall/shot-1.png` — Rendered Cycles view.
+- `assets/dioramas/awards-hall/shot-2.png` — Rendered Cycles view.
+- `assets/dioramas/awards-hall/shot-3.png` — Rendered Cycles view.
+- `assets/dioramas/awards-hall/shot-manifest.json` — Render, camera or geometry provenance.
+- `assets/dioramas/bar-observation/diorama-8k.png` — Rendered Cycles view.
+- `assets/dioramas/bar-observation/diorama.blend` — Editable Blender scene.
+- `assets/dioramas/bar-observation/diorama.glb` — Transform-baked WebGL geometry.
+- `assets/dioramas/bar-observation/diorama.json` — Render, camera or geometry provenance.
+- `assets/dioramas/bar-observation/preview.png` — Rendered Cycles view.
+- `assets/dioramas/bar-observation/render-status.json` — Render, camera or geometry provenance.
+- `assets/dioramas/bar-observation/shot-1.png` — Rendered Cycles view.
+- `assets/dioramas/bar-observation/shot-2.png` — Rendered Cycles view.
+- `assets/dioramas/bar-observation/shot-3.png` — Rendered Cycles view.
+- `assets/dioramas/bar-observation/shot-manifest.json` — Render, camera or geometry provenance.
+- `assets/dioramas/breathing-apartment/diorama.blend` — Editable Blender scene.
+- `assets/dioramas/breathing-apartment/diorama.glb` — Transform-baked WebGL geometry.
+- `assets/dioramas/breathing-apartment/diorama.json` — Render, camera or geometry provenance.
+- `assets/dioramas/breathing-apartment/preview.png` — Rendered Cycles view.
+- `assets/dioramas/breathing-apartment/render-status.json` — Render, camera or geometry provenance.
+- `assets/dioramas/breathing-apartment/shot-1.png` — Rendered Cycles view.
+- `assets/dioramas/breathing-apartment/shot-2.png` — Rendered Cycles view.
+- `assets/dioramas/breathing-apartment/shot-3.png` — Rendered Cycles view.
+- `assets/dioramas/breathing-apartment/shot-manifest.json` — Render, camera or geometry provenance.
+- `assets/dioramas/bridge/diorama.blend` — Editable Blender scene.
+- `assets/dioramas/bridge/diorama.glb` — Transform-baked WebGL geometry.
+- `assets/dioramas/bridge/diorama.json` — Render, camera or geometry provenance.
+- `assets/dioramas/bridge/preview.png` — Rendered Cycles view.
+- `assets/dioramas/bridge/render-status.json` — Render, camera or geometry provenance.
+- `assets/dioramas/bridge/shot-1.png` — Rendered Cycles view.
+- `assets/dioramas/bridge/shot-2.png` — Rendered Cycles view.
+- `assets/dioramas/bridge/shot-3.png` — Rendered Cycles view.
+- `assets/dioramas/bridge/shot-manifest.json` — Render, camera or geometry provenance.
+- `assets/dioramas/campus-recognition/diorama.blend` — Editable Blender scene.
+- `assets/dioramas/campus-recognition/diorama.glb` — Transform-baked WebGL geometry.
+- `assets/dioramas/campus-recognition/diorama.json` — Render, camera or geometry provenance.
+- `assets/dioramas/campus-recognition/preview.png` — Rendered Cycles view.
+- `assets/dioramas/campus-recognition/render-status.json` — Render, camera or geometry provenance.
+- `assets/dioramas/campus-recognition/shot-1.png` — Rendered Cycles view.
+- `assets/dioramas/campus-recognition/shot-2.png` — Rendered Cycles view.
+- `assets/dioramas/campus-recognition/shot-3.png` — Rendered Cycles view.
+- `assets/dioramas/campus-recognition/shot-manifest.json` — Render, camera or geometry provenance.
+- `assets/dioramas/diner-encounter/diorama.blend` — Editable Blender scene.
+- `assets/dioramas/diner-encounter/diorama.glb` — Transform-baked WebGL geometry.
+- `assets/dioramas/diner-encounter/diorama.json` — Render, camera or geometry provenance.
+- `assets/dioramas/diner-encounter/preview.png` — Rendered Cycles view.
+- `assets/dioramas/diner-encounter/render-status.json` — Render, camera or geometry provenance.
+- `assets/dioramas/diner-encounter/shot-1.png` — Rendered Cycles view.
+- `assets/dioramas/diner-encounter/shot-2.png` — Rendered Cycles view.
+- `assets/dioramas/diner-encounter/shot-3.png` — Rendered Cycles view.
+- `assets/dioramas/diner-encounter/shot-manifest.json` — Render, camera or geometry provenance.
+- `assets/dioramas/expo-kitchen/diorama.blend` — Editable Blender scene.
+- `assets/dioramas/expo-kitchen/diorama.glb` — Transform-baked WebGL geometry.
+- `assets/dioramas/expo-kitchen/diorama.json` — Render, camera or geometry provenance.
+- `assets/dioramas/expo-kitchen/preview.png` — Rendered Cycles view.
+- `assets/dioramas/expo-kitchen/render-status.json` — Render, camera or geometry provenance.
+- `assets/dioramas/expo-kitchen/shot-1.png` — Rendered Cycles view.
+- `assets/dioramas/expo-kitchen/shot-2.png` — Rendered Cycles view.
+- `assets/dioramas/expo-kitchen/shot-3.png` — Rendered Cycles view.
+- `assets/dioramas/expo-kitchen/shot-manifest.json` — Render, camera or geometry provenance.
+- `assets/dioramas/manhattan/diorama.blend` — Editable Blender scene.
+- `assets/dioramas/manhattan/diorama.glb` — Transform-baked WebGL geometry.
+- `assets/dioramas/manhattan/diorama.json` — Render, camera or geometry provenance.
+- `assets/dioramas/manhattan/preview.png` — Rendered Cycles view.
+- `assets/dioramas/manhattan/render-status.json` — Render, camera or geometry provenance.
+- `assets/dioramas/manhattan/shot-1.png` — Rendered Cycles view.
+- `assets/dioramas/manhattan/shot-2.png` — Rendered Cycles view.
+- `assets/dioramas/manhattan/shot-3.png` — Rendered Cycles view.
+- `assets/dioramas/manhattan/shot-manifest.json` — Render, camera or geometry provenance.
+- `assets/dioramas/press-room/diorama.blend` — Editable Blender scene.
+- `assets/dioramas/press-room/diorama.glb` — Transform-baked WebGL geometry.
+- `assets/dioramas/press-room/diorama.json` — Render, camera or geometry provenance.
+- `assets/dioramas/press-room/preview.png` — Rendered Cycles view.
+- `assets/dioramas/press-room/render-status.json` — Render, camera or geometry provenance.
+- `assets/dioramas/press-room/shot-1.png` — Rendered Cycles view.
+- `assets/dioramas/press-room/shot-2.png` — Rendered Cycles view.
+- `assets/dioramas/press-room/shot-3.png` — Rendered Cycles view.
+- `assets/dioramas/press-room/shot-manifest.json` — Render, camera or geometry provenance.
+- `assets/dioramas/radio-bedroom/diorama.blend` — Editable Blender scene.
+- `assets/dioramas/radio-bedroom/diorama.glb` — Transform-baked WebGL geometry.
+- `assets/dioramas/radio-bedroom/diorama.json` — Render, camera or geometry provenance.
+- `assets/dioramas/radio-bedroom/preview.png` — Rendered Cycles view.
+- `assets/dioramas/radio-bedroom/render-status.json` — Render, camera or geometry provenance.
+- `assets/dioramas/radio-bedroom/shot-1.png` — Rendered Cycles view.
+- `assets/dioramas/radio-bedroom/shot-2.png` — Rendered Cycles view.
+- `assets/dioramas/radio-bedroom/shot-3.png` — Rendered Cycles view.
+- `assets/dioramas/radio-bedroom/shot-manifest.json` — Render, camera or geometry provenance.
+- `assets/dioramas/restored-school/diorama.blend` — Editable Blender scene.
+- `assets/dioramas/restored-school/diorama.glb` — Transform-baked WebGL geometry.
+- `assets/dioramas/restored-school/diorama.json` — Render, camera or geometry provenance.
+- `assets/dioramas/restored-school/preview.png` — Rendered Cycles view.
+- `assets/dioramas/restored-school/render-status.json` — Render, camera or geometry provenance.
+- `assets/dioramas/restored-school/shot-1.png` — Rendered Cycles view.
+- `assets/dioramas/restored-school/shot-2.png` — Rendered Cycles view.
+- `assets/dioramas/restored-school/shot-3.png` — Rendered Cycles view.
+- `assets/dioramas/restored-school/shot-manifest.json` — Render, camera or geometry provenance.
+- `assets/dioramas/storm-shelter/diorama.blend` — Editable Blender scene.
+- `assets/dioramas/storm-shelter/diorama.glb` — Transform-baked WebGL geometry.
+- `assets/dioramas/storm-shelter/diorama.json` — Render, camera or geometry provenance.
+- `assets/dioramas/storm-shelter/preview.png` — Rendered Cycles view.
+- `assets/dioramas/storm-shelter/render-status.json` — Render, camera or geometry provenance.
+- `assets/dioramas/storm-shelter/shot-1.png` — Rendered Cycles view.
+- `assets/dioramas/storm-shelter/shot-2.png` — Rendered Cycles view.
+- `assets/dioramas/storm-shelter/shot-3.png` — Rendered Cycles view.
+- `assets/dioramas/storm-shelter/shot-manifest.json` — Render, camera or geometry provenance.
+- `assets/dioramas/wakanda/diorama.blend` — Editable Blender scene.
+- `assets/dioramas/wakanda/diorama.glb` — Transform-baked WebGL geometry.
+- `assets/dioramas/wakanda/diorama.json` — Render, camera or geometry provenance.
+- `assets/dioramas/wakanda/preview.png` — Rendered Cycles view.
+- `assets/dioramas/wakanda/render-status.json` — Render, camera or geometry provenance.
+- `assets/dioramas/wakanda/shot-1.png` — Rendered Cycles view.
+- `assets/dioramas/wakanda/shot-2.png` — Rendered Cycles view.
+- `assets/dioramas/wakanda/shot-3.png` — Rendered Cycles view.
+- `assets/dioramas/wakanda/shot-manifest.json` — Render, camera or geometry provenance.
+- `assets/dioramas/westview-dinner/diorama.blend` — Editable Blender scene.
+- `assets/dioramas/westview-dinner/diorama.glb` — Transform-baked WebGL geometry.
+- `assets/dioramas/westview-dinner/diorama.json` — Render, camera or geometry provenance.
+- `assets/dioramas/westview-dinner/preview.png` — Rendered Cycles view.
+- `assets/dioramas/westview-dinner/render-status.json` — Render, camera or geometry provenance.
+- `assets/dioramas/westview-dinner/shot-1.png` — Rendered Cycles view.
+- `assets/dioramas/westview-dinner/shot-2.png` — Rendered Cycles view.
+- `assets/dioramas/westview-dinner/shot-3.png` — Rendered Cycles view.
+- `assets/dioramas/westview-dinner/shot-manifest.json` — Render, camera or geometry provenance.
+- `assets/preproduction/diner-encounter/basalt-albedo.png` — Original source-linked study geometry or material.
+- `assets/preproduction/diner-encounter/basalt-normal.png` — Original source-linked study geometry or material.
+- `assets/preproduction/diner-encounter/diner-encounter.glb` — Original source-linked study geometry or material.
+- `assets/preproduction/diner-encounter/manifest.json` — Original source-linked study geometry or material.
+- `assets/preproduction/diner-encounter/metal-albedo.png` — Original source-linked study geometry or material.
+- `assets/preproduction/diner-encounter/metal-normal.png` — Original source-linked study geometry or material.
+- `assets/preproduction/diner-encounter/moss-albedo.png` — Original source-linked study geometry or material.
+- `assets/preproduction/diner-encounter/moss-normal.png` — Original source-linked study geometry or material.
+- `assets/preproduction/diner-encounter/sandstone-albedo.png` — Original source-linked study geometry or material.
+- `assets/preproduction/diner-encounter/sandstone-normal.png` — Original source-linked study geometry or material.
+- `assets/preproduction/diner-encounter/water-albedo.png` — Original source-linked study geometry or material.
+- `assets/preproduction/diner-encounter/water-normal.png` — Original source-linked study geometry or material.
+- `assets/preproduction/expo-kitchen/basalt-albedo.png` — Original source-linked study geometry or material.
+- `assets/preproduction/expo-kitchen/basalt-normal.png` — Original source-linked study geometry or material.
+- `assets/preproduction/expo-kitchen/expo-kitchen.glb` — Original source-linked study geometry or material.
+- `assets/preproduction/expo-kitchen/manifest.json` — Original source-linked study geometry or material.
+- `assets/preproduction/expo-kitchen/metal-albedo.png` — Original source-linked study geometry or material.
+- `assets/preproduction/expo-kitchen/metal-normal.png` — Original source-linked study geometry or material.
+- `assets/preproduction/expo-kitchen/moss-albedo.png` — Original source-linked study geometry or material.
+- `assets/preproduction/expo-kitchen/moss-normal.png` — Original source-linked study geometry or material.
+- `assets/preproduction/expo-kitchen/sandstone-albedo.png` — Original source-linked study geometry or material.
+- `assets/preproduction/expo-kitchen/sandstone-normal.png` — Original source-linked study geometry or material.
+- `assets/preproduction/expo-kitchen/water-albedo.png` — Original source-linked study geometry or material.
+- `assets/preproduction/expo-kitchen/water-normal.png` — Original source-linked study geometry or material.
+- `assets/preproduction/radio-bedroom/basalt-albedo.png` — Original source-linked study geometry or material.
+- `assets/preproduction/radio-bedroom/basalt-normal.png` — Original source-linked study geometry or material.
+- `assets/preproduction/radio-bedroom/manifest.json` — Original source-linked study geometry or material.
+- `assets/preproduction/radio-bedroom/metal-albedo.png` — Original source-linked study geometry or material.
+- `assets/preproduction/radio-bedroom/metal-normal.png` — Original source-linked study geometry or material.
+- `assets/preproduction/radio-bedroom/moss-albedo.png` — Original source-linked study geometry or material.
+- `assets/preproduction/radio-bedroom/moss-normal.png` — Original source-linked study geometry or material.
+- `assets/preproduction/radio-bedroom/radio-bedroom.glb` — Original source-linked study geometry or material.
+- `assets/preproduction/radio-bedroom/sandstone-albedo.png` — Original source-linked study geometry or material.
+- `assets/preproduction/radio-bedroom/sandstone-normal.png` — Original source-linked study geometry or material.
+- `assets/preproduction/radio-bedroom/water-albedo.png` — Original source-linked study geometry or material.
+- `assets/preproduction/radio-bedroom/water-normal.png` — Original source-linked study geometry or material.
+- `assets/preproduction/restored-school/basalt-albedo.png` — Original source-linked study geometry or material.
+- `assets/preproduction/restored-school/basalt-normal.png` — Original source-linked study geometry or material.
+- `assets/preproduction/restored-school/manifest.json` — Original source-linked study geometry or material.
+- `assets/preproduction/restored-school/metal-albedo.png` — Original source-linked study geometry or material.
+- `assets/preproduction/restored-school/metal-normal.png` — Original source-linked study geometry or material.
+- `assets/preproduction/restored-school/moss-albedo.png` — Original source-linked study geometry or material.
+- `assets/preproduction/restored-school/moss-normal.png` — Original source-linked study geometry or material.
+- `assets/preproduction/restored-school/restored-school.glb` — Original source-linked study geometry or material.
+- `assets/preproduction/restored-school/sandstone-albedo.png` — Original source-linked study geometry or material.
+- `assets/preproduction/restored-school/sandstone-normal.png` — Original source-linked study geometry or material.
+- `assets/preproduction/restored-school/water-albedo.png` — Original source-linked study geometry or material.
+- `assets/preproduction/restored-school/water-normal.png` — Original source-linked study geometry or material.
+- `assets/preproduction/westview-dinner/basalt-albedo.png` — Original source-linked study geometry or material.
+- `assets/preproduction/westview-dinner/basalt-normal.png` — Original source-linked study geometry or material.
+- `assets/preproduction/westview-dinner/manifest.json` — Original source-linked study geometry or material.
+- `assets/preproduction/westview-dinner/metal-albedo.png` — Original source-linked study geometry or material.
+- `assets/preproduction/westview-dinner/metal-normal.png` — Original source-linked study geometry or material.
+- `assets/preproduction/westview-dinner/moss-albedo.png` — Original source-linked study geometry or material.
+- `assets/preproduction/westview-dinner/moss-normal.png` — Original source-linked study geometry or material.
+- `assets/preproduction/westview-dinner/sandstone-albedo.png` — Original source-linked study geometry or material.
+- `assets/preproduction/westview-dinner/sandstone-normal.png` — Original source-linked study geometry or material.
+- `assets/preproduction/westview-dinner/water-albedo.png` — Original source-linked study geometry or material.
+- `assets/preproduction/westview-dinner/water-normal.png` — Original source-linked study geometry or material.
+- `assets/preproduction/westview-dinner/westview-dinner.glb` — Original source-linked study geometry or material.
+- `diorama/README.md` — Diorama production, export, validation or instructions.
+- `diorama/batch.py` — Diorama production, export, validation or instructions.
+- `diorama/capture.py` — Diorama production, export, validation or instructions.
+- `diorama/export_webgl.py` — Diorama production, export, validation or instructions.
+- `diorama/file_index.py` — Diorama production, export, validation or instructions.
+- `diorama/index.py` — Diorama production, export, validation or instructions.
+- `diorama/render.py` — Diorama production, export, validation or instructions.
+- `diorama/render_shots.py` — Diorama production, export, validation or instructions.
+- `diorama/review_legacy.py` — Diorama production, export, validation or instructions.
+- `diorama/shots.py` — Diorama production, export, validation or instructions.
+- `diorama/view.html` — Diorama production, export, validation or instructions.
+- `diorama/view.js` — Diorama production, export, validation or instructions.
+- `docs/preproduction/COVERAGE.json` — Review index, coverage or gate status.
+- `docs/preproduction/DIORAMA_INDEX.json` — Review index, coverage or gate status.
+- `docs/preproduction/EVENT_QUEUE.json` — Review index, coverage or gate status.
+- `docs/preproduction/NEXT.md` — Review index, coverage or gate status.
+- `docs/preproduction/SCREEN_MANIFEST.json` — Review index, coverage or gate status.
+- `docs/preproduction/STATUS.md` — Review index, coverage or gate status.
+- `docs/preproduction/book-data.js` — Review index, coverage or gate status.
+- `docs/preproduction/book.js` — Review index, coverage or gate status.
+- `docs/preproduction/diorama-data.js` — Review index, coverage or gate status.
+- `docs/preproduction/events/w3-s5/1.png` — Source-event camera evidence.
+- `docs/preproduction/events/w3-s5/2.png` — Source-event camera evidence.
+- `docs/preproduction/events/w3-s5/3.png` — Source-event camera evidence.
+- `docs/preproduction/events/w3-s5/manifest.json` — Source-event camera evidence.
+- `docs/preproduction/events/w3-s7/1.png` — Source-event camera evidence.
+- `docs/preproduction/events/w3-s7/2.png` — Source-event camera evidence.
+- `docs/preproduction/events/w3-s7/3.png` — Source-event camera evidence.
+- `docs/preproduction/events/w3-s7/manifest.json` — Source-event camera evidence.
+- `docs/preproduction/events/w39.1-4/1.png` — Source-event camera evidence.
+- `docs/preproduction/events/w39.1-4/2.png` — Source-event camera evidence.
+- `docs/preproduction/events/w39.1-4/3.png` — Source-event camera evidence.
+- `docs/preproduction/events/w39.1-4/manifest.json` — Source-event camera evidence.
+- `docs/preproduction/events/w5-s7/1.png` — Source-event camera evidence.
+- `docs/preproduction/events/w5-s7/2.png` — Source-event camera evidence.
+- `docs/preproduction/events/w5-s7/3.png` — Source-event camera evidence.
+- `docs/preproduction/events/w5-s7/manifest.json` — Source-event camera evidence.
+- `docs/preproduction/events/w68-8/1.png` — Source-event camera evidence.
+- `docs/preproduction/events/w68-8/2.png` — Source-event camera evidence.
+- `docs/preproduction/events/w68-8/3.png` — Source-event camera evidence.
+- `docs/preproduction/events/w68-8/manifest.json` — Source-event camera evidence.
+- `docs/preproduction/index.html` — Review index, coverage or gate status.
+- `docs/preproduction/qa/ASGARD_DIORAMA_WEBGL.png` — Validation evidence or review inventory.
+- `docs/preproduction/qa/BOARD_CAPTURES.json` — Validation evidence or review inventory.
+- `docs/preproduction/qa/DIORAMA_WEBGL.json` — Validation evidence or review inventory.
+- `docs/preproduction/qa/LEGACY_REVIEW.json` — Validation evidence or review inventory.
+- `docs/preproduction/qa/NAVIGATION_REVIEW_TEST.json` — Validation evidence or review inventory.
+- `docs/preproduction/qa/STUDY_GLBS.json` — Validation evidence or review inventory.
+- `docs/preproduction/qa/diorama/asgard-severed/1.png` — Validation evidence or review inventory.
+- `docs/preproduction/qa/diorama/asgard-severed/2.png` — Validation evidence or review inventory.
+- `docs/preproduction/qa/diorama/asgard-severed/3.png` — Validation evidence or review inventory.
+- `docs/preproduction/qa/diorama/asgard/1.png` — Validation evidence or review inventory.
+- `docs/preproduction/qa/diorama/asgard/2.png` — Validation evidence or review inventory.
+- `docs/preproduction/qa/diorama/asgard/3.png` — Validation evidence or review inventory.
+- `docs/preproduction/qa/diorama/awards-hall/1.png` — Validation evidence or review inventory.
+- `docs/preproduction/qa/diorama/awards-hall/2.png` — Validation evidence or review inventory.
+- `docs/preproduction/qa/diorama/awards-hall/3.png` — Validation evidence or review inventory.
+- `docs/preproduction/qa/diorama/bar-observation/1.png` — Validation evidence or review inventory.
+- `docs/preproduction/qa/diorama/bar-observation/2.png` — Validation evidence or review inventory.
+- `docs/preproduction/qa/diorama/bar-observation/3.png` — Validation evidence or review inventory.
+- `docs/preproduction/qa/diorama/breathing-apartment/1.png` — Validation evidence or review inventory.
+- `docs/preproduction/qa/diorama/breathing-apartment/2.png` — Validation evidence or review inventory.
+- `docs/preproduction/qa/diorama/breathing-apartment/3.png` — Validation evidence or review inventory.
+- `docs/preproduction/qa/diorama/bridge/1.png` — Validation evidence or review inventory.
+- `docs/preproduction/qa/diorama/bridge/2.png` — Validation evidence or review inventory.
+- `docs/preproduction/qa/diorama/bridge/3.png` — Validation evidence or review inventory.
+- `docs/preproduction/qa/diorama/campus-recognition/1.png` — Validation evidence or review inventory.
+- `docs/preproduction/qa/diorama/campus-recognition/2.png` — Validation evidence or review inventory.
+- `docs/preproduction/qa/diorama/campus-recognition/3.png` — Validation evidence or review inventory.
+- `docs/preproduction/qa/diorama/diner-encounter/1.png` — Validation evidence or review inventory.
+- `docs/preproduction/qa/diorama/diner-encounter/2.png` — Validation evidence or review inventory.
+- `docs/preproduction/qa/diorama/diner-encounter/3.png` — Validation evidence or review inventory.
+- `docs/preproduction/qa/diorama/expo-kitchen/1.png` — Validation evidence or review inventory.
+- `docs/preproduction/qa/diorama/expo-kitchen/2.png` — Validation evidence or review inventory.
+- `docs/preproduction/qa/diorama/expo-kitchen/3.png` — Validation evidence or review inventory.
+- `docs/preproduction/qa/diorama/manhattan/1.png` — Validation evidence or review inventory.
+- `docs/preproduction/qa/diorama/manhattan/2.png` — Validation evidence or review inventory.
+- `docs/preproduction/qa/diorama/manhattan/3.png` — Validation evidence or review inventory.
+- `docs/preproduction/qa/diorama/press-room/1.png` — Validation evidence or review inventory.
+- `docs/preproduction/qa/diorama/press-room/2.png` — Validation evidence or review inventory.
+- `docs/preproduction/qa/diorama/press-room/3.png` — Validation evidence or review inventory.
+- `docs/preproduction/qa/diorama/radio-bedroom/1.png` — Validation evidence or review inventory.
+- `docs/preproduction/qa/diorama/radio-bedroom/2.png` — Validation evidence or review inventory.
+- `docs/preproduction/qa/diorama/radio-bedroom/3.png` — Validation evidence or review inventory.
+- `docs/preproduction/qa/diorama/restored-school/1.png` — Validation evidence or review inventory.
+- `docs/preproduction/qa/diorama/restored-school/2.png` — Validation evidence or review inventory.
+- `docs/preproduction/qa/diorama/restored-school/3.png` — Validation evidence or review inventory.
+- `docs/preproduction/qa/diorama/storm-shelter/1.png` — Validation evidence or review inventory.
+- `docs/preproduction/qa/diorama/storm-shelter/2.png` — Validation evidence or review inventory.
+- `docs/preproduction/qa/diorama/storm-shelter/3.png` — Validation evidence or review inventory.
+- `docs/preproduction/qa/diorama/wakanda/1.png` — Validation evidence or review inventory.
+- `docs/preproduction/qa/diorama/wakanda/2.png` — Validation evidence or review inventory.
+- `docs/preproduction/qa/diorama/wakanda/3.png` — Validation evidence or review inventory.
+- `docs/preproduction/qa/diorama/westview-dinner/1.png` — Validation evidence or review inventory.
+- `docs/preproduction/qa/diorama/westview-dinner/2.png` — Validation evidence or review inventory.
+- `docs/preproduction/qa/diorama/westview-dinner/3.png` — Validation evidence or review inventory.
+- `docs/preproduction/reference-art/diner_encounter_v1.png` — Creative reference or provenance.
+- `docs/preproduction/reference-art/expo_kitchen_v1.png` — Creative reference or provenance.
+- `docs/preproduction/reference-art/provenance.json` — Creative reference or provenance.
+- `docs/preproduction/reference-art/radio_bedroom_v1.png` — Creative reference or provenance.
+- `docs/preproduction/screens/01/desktop.png` — Screen composition or browser capture.
+- `docs/preproduction/screens/01/index.html` — Screen composition or browser capture.
+- `docs/preproduction/screens/01/mobile.png` — Screen composition or browser capture.
+- `docs/preproduction/screens/02/desktop.png` — Screen composition or browser capture.
+- `docs/preproduction/screens/02/index.html` — Screen composition or browser capture.
+- `docs/preproduction/screens/02/mobile.png` — Screen composition or browser capture.
+- `docs/preproduction/screens/03/desktop.png` — Screen composition or browser capture.
+- `docs/preproduction/screens/03/index.html` — Screen composition or browser capture.
+- `docs/preproduction/screens/03/mobile.png` — Screen composition or browser capture.
+- `docs/preproduction/screens/04/desktop.png` — Screen composition or browser capture.
+- `docs/preproduction/screens/04/index.html` — Screen composition or browser capture.
+- `docs/preproduction/screens/04/mobile.png` — Screen composition or browser capture.
+- `docs/preproduction/screens/05/desktop.png` — Screen composition or browser capture.
+- `docs/preproduction/screens/05/index.html` — Screen composition or browser capture.
+- `docs/preproduction/screens/05/mobile.png` — Screen composition or browser capture.
+- `docs/preproduction/screens/06/desktop.png` — Screen composition or browser capture.
+- `docs/preproduction/screens/06/index.html` — Screen composition or browser capture.
+- `docs/preproduction/screens/06/mobile.png` — Screen composition or browser capture.
+- `docs/preproduction/screens/07/desktop.png` — Screen composition or browser capture.
+- `docs/preproduction/screens/07/index.html` — Screen composition or browser capture.
+- `docs/preproduction/screens/07/mobile.png` — Screen composition or browser capture.
+- `docs/preproduction/screens/08/desktop.png` — Screen composition or browser capture.
+- `docs/preproduction/screens/08/index.html` — Screen composition or browser capture.
+- `docs/preproduction/screens/08/mobile.png` — Screen composition or browser capture.
+- `docs/preproduction/screens/09/desktop.png` — Screen composition or browser capture.
+- `docs/preproduction/screens/09/index.html` — Screen composition or browser capture.
+- `docs/preproduction/screens/09/mobile.png` — Screen composition or browser capture.
+- `docs/preproduction/screens/10/desktop.png` — Screen composition or browser capture.
+- `docs/preproduction/screens/10/index.html` — Screen composition or browser capture.
+- `docs/preproduction/screens/10/mobile.png` — Screen composition or browser capture.
+- `docs/preproduction/screens/11/desktop.png` — Screen composition or browser capture.
+- `docs/preproduction/screens/11/index.html` — Screen composition or browser capture.
+- `docs/preproduction/screens/11/mobile.png` — Screen composition or browser capture.
+- `docs/preproduction/screens/12/desktop.png` — Screen composition or browser capture.
+- `docs/preproduction/screens/12/index.html` — Screen composition or browser capture.
+- `docs/preproduction/screens/12/mobile.png` — Screen composition or browser capture.
+- `docs/preproduction/screens/13/desktop.png` — Screen composition or browser capture.
+- `docs/preproduction/screens/13/index.html` — Screen composition or browser capture.
+- `docs/preproduction/screens/13/mobile.png` — Screen composition or browser capture.
+- `docs/preproduction/screens/14/desktop.png` — Screen composition or browser capture.
+- `docs/preproduction/screens/14/index.html` — Screen composition or browser capture.
+- `docs/preproduction/screens/14/mobile.png` — Screen composition or browser capture.
+- `docs/preproduction/screens/15/desktop.png` — Screen composition or browser capture.
+- `docs/preproduction/screens/15/index.html` — Screen composition or browser capture.
+- `docs/preproduction/screens/15/mobile.png` — Screen composition or browser capture.
+- `docs/preproduction/screens/16/desktop.png` — Screen composition or browser capture.
+- `docs/preproduction/screens/16/index.html` — Screen composition or browser capture.
+- `docs/preproduction/screens/16/mobile.png` — Screen composition or browser capture.
+- `docs/preproduction/screens/17/desktop.png` — Screen composition or browser capture.
+- `docs/preproduction/screens/17/index.html` — Screen composition or browser capture.
+- `docs/preproduction/screens/17/mobile.png` — Screen composition or browser capture.
+- `docs/preproduction/screens/18/desktop.png` — Screen composition or browser capture.
+- `docs/preproduction/screens/18/index.html` — Screen composition or browser capture.
+- `docs/preproduction/screens/18/mobile.png` — Screen composition or browser capture.
+- `docs/preproduction/screens/19/desktop.png` — Screen composition or browser capture.
+- `docs/preproduction/screens/19/index.html` — Screen composition or browser capture.
+- `docs/preproduction/screens/19/mobile.png` — Screen composition or browser capture.
+- `docs/preproduction/screens/20/desktop.png` — Screen composition or browser capture.
+- `docs/preproduction/screens/20/index.html` — Screen composition or browser capture.
+- `docs/preproduction/screens/20/mobile.png` — Screen composition or browser capture.
+- `docs/preproduction/screens/21/desktop.png` — Screen composition or browser capture.
+- `docs/preproduction/screens/21/index.html` — Screen composition or browser capture.
+- `docs/preproduction/screens/21/mobile.png` — Screen composition or browser capture.
+- `docs/preproduction/screens/22/desktop.png` — Screen composition or browser capture.
+- `docs/preproduction/screens/22/index.html` — Screen composition or browser capture.
+- `docs/preproduction/screens/22/mobile.png` — Screen composition or browser capture.
+- `docs/preproduction/screens/23/desktop.png` — Screen composition or browser capture.
+- `docs/preproduction/screens/23/index.html` — Screen composition or browser capture.
+- `docs/preproduction/screens/23/mobile.png` — Screen composition or browser capture.
+- `docs/preproduction/screens/24/desktop.png` — Screen composition or browser capture.
+- `docs/preproduction/screens/24/index.html` — Screen composition or browser capture.
+- `docs/preproduction/screens/24/mobile.png` — Screen composition or browser capture.
+- `docs/preproduction/screens/25/desktop.png` — Screen composition or browser capture.
+- `docs/preproduction/screens/25/index.html` — Screen composition or browser capture.
+- `docs/preproduction/screens/25/mobile.png` — Screen composition or browser capture.
+- `docs/preproduction/screens/26/desktop.png` — Screen composition or browser capture.
+- `docs/preproduction/screens/26/index.html` — Screen composition or browser capture.
+- `docs/preproduction/screens/26/mobile.png` — Screen composition or browser capture.
+- `docs/preproduction/screens/27/desktop.png` — Screen composition or browser capture.
+- `docs/preproduction/screens/27/index.html` — Screen composition or browser capture.
+- `docs/preproduction/screens/27/mobile.png` — Screen composition or browser capture.
+- `docs/preproduction/screens/28/desktop.png` — Screen composition or browser capture.
+- `docs/preproduction/screens/28/index.html` — Screen composition or browser capture.
+- `docs/preproduction/screens/28/mobile.png` — Screen composition or browser capture.
+- `docs/preproduction/screens/29/desktop.png` — Screen composition or browser capture.
+- `docs/preproduction/screens/29/index.html` — Screen composition or browser capture.
+- `docs/preproduction/screens/29/mobile.png` — Screen composition or browser capture.
+- `docs/preproduction/screens/30/desktop.png` — Screen composition or browser capture.
+- `docs/preproduction/screens/30/index.html` — Screen composition or browser capture.
+- `docs/preproduction/screens/30/mobile.png` — Screen composition or browser capture.
+- `docs/preproduction/screens/31/desktop.png` — Screen composition or browser capture.
+- `docs/preproduction/screens/31/index.html` — Screen composition or browser capture.
+- `docs/preproduction/screens/31/mobile.png` — Screen composition or browser capture.
+- `docs/preproduction/screens/32/desktop.png` — Screen composition or browser capture.
+- `docs/preproduction/screens/32/index.html` — Screen composition or browser capture.
+- `docs/preproduction/screens/32/mobile.png` — Screen composition or browser capture.
+- `docs/preproduction/screens/33/desktop.png` — Screen composition or browser capture.
+- `docs/preproduction/screens/33/index.html` — Screen composition or browser capture.
+- `docs/preproduction/screens/33/mobile.png` — Screen composition or browser capture.
+- `docs/preproduction/screens/34/desktop.png` — Screen composition or browser capture.
+- `docs/preproduction/screens/34/index.html` — Screen composition or browser capture.
+- `docs/preproduction/screens/34/mobile.png` — Screen composition or browser capture.
+- `docs/preproduction/screens/35/desktop.png` — Screen composition or browser capture.
+- `docs/preproduction/screens/35/index.html` — Screen composition or browser capture.
+- `docs/preproduction/screens/35/mobile.png` — Screen composition or browser capture.
+- `docs/preproduction/screens/36/desktop.png` — Screen composition or browser capture.
+- `docs/preproduction/screens/36/index.html` — Screen composition or browser capture.
+- `docs/preproduction/screens/36/mobile.png` — Screen composition or browser capture.
+- `docs/preproduction/screens/board.css` — Screen composition or browser capture.
+- `docs/preproduction/transitions/01-01-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/01-01-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/01-02-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/01-02-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/02-01-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/02-01-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/02-02-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/02-02-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/03-01-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/03-01-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/03-02-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/03-02-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/03-03-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/03-03-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/03-04-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/03-04-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/04-01-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/04-01-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/04-02-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/04-02-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/05-01-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/05-01-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/05-02-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/05-02-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/05-03-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/05-03-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/06-01-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/06-01-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/06-02-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/06-02-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/06-03-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/06-03-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/06-04-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/06-04-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/06-05-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/06-05-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/06-06-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/06-06-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/06-07-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/06-07-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/07-01-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/07-01-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/07-02-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/07-02-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/07-03-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/07-03-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/08-01-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/08-01-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/08-02-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/08-02-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/09-01-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/09-01-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/09-02-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/09-02-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/09-03-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/09-03-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/10-01-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/10-01-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/10-02-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/10-02-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/10-03-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/10-03-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/11-01-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/11-01-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/11-02-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/11-02-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/11-03-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/11-03-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/11-04-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/11-04-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/12-01-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/12-01-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/12-02-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/12-02-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/12-03-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/12-03-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/13-01-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/13-01-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/13-02-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/13-02-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/13-03-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/13-03-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/14-01-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/14-01-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/14-02-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/14-02-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/15-01-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/15-01-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/15-02-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/15-02-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/15-03-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/15-03-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/16-01-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/16-01-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/16-02-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/16-02-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/16-03-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/16-03-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/17-01-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/17-01-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/17-02-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/17-02-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/17-03-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/17-03-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/17-04-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/17-04-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/18-01-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/18-01-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/18-02-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/18-02-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/18-03-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/18-03-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/19-01-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/19-01-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/19-02-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/19-02-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/19-03-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/19-03-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/19-04-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/19-04-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/20-01-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/20-01-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/20-02-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/20-02-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/21-01-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/21-01-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/21-02-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/21-02-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/22-01-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/22-01-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/22-02-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/22-02-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/23-01-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/23-01-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/23-02-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/23-02-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/23-03-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/23-03-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/24-01-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/24-01-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/24-02-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/24-02-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/24-03-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/24-03-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/25-01-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/25-01-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/25-02-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/25-02-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/26-01-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/26-01-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/26-02-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/26-02-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/26-03-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/26-03-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/26-04-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/26-04-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/26-05-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/26-05-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/27-01-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/27-01-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/27-02-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/27-02-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/28-01-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/28-01-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/28-02-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/28-02-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/29-01-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/29-01-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/29-02-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/29-02-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/29-03-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/29-03-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/30-01-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/30-01-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/30-02-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/30-02-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/30-03-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/30-03-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/31-01-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/31-01-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/31-02-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/31-02-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/31-03-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/31-03-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/32-01-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/32-01-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/32-02-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/32-02-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/32-03-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/32-03-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/33-01-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/33-01-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/33-02-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/33-02-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/33-03-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/33-03-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/34-01-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/34-01-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/34-02-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/34-02-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/34-03-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/34-03-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/35-01-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/35-01-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/35-02-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/35-02-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/35-03-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/35-03-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/36-01-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/36-01-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/36-02-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/36-02-mobile.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/36-03-desktop.png` — Proposed navigation strip.
+- `docs/preproduction/transitions/36-03-mobile.png` — Proposed navigation strip.
+- `previs/boards.py` — Source-linked scene or review pipeline.
+- `previs/book.py` — Source-linked scene or review pipeline.
+- `previs/build_scene_batch.py` — Source-linked scene or review pipeline.
+- `previs/capture_new_studies.py` — Source-linked scene or review pipeline.
+- `previs/capture_scene_batch.py` — Source-linked scene or review pipeline.
+- `previs/coverage.py` — Source-linked scene or review pipeline.
+- `previs/navigation-review.html` — Source-linked scene or review pipeline.
+- `previs/navigation-review.js` — Source-linked scene or review pipeline.
+- `previs/scenes.json` — Source-linked scene or review pipeline.
+- `previs/stage.js` — Source-linked scene or review pipeline.
+- `previs/test_navigation_review.py` — Source-linked scene or review pipeline.
+- `previs/verify_journey_v2.py` — Source-linked scene or review pipeline.

@@ -1,5 +1,6 @@
 'use strict';
 const $=id=>document.getElementById(id), B=window.BOOK;
+const D=window.DIORAMAS||{};
 let mode='screens',selected='',eventId='';
 const el=(tag,txt,cls)=>{let e=document.createElement(tag);if(txt!==undefined)e.textContent=txt;if(cls)e.className=cls;return e};
 function button(label,fn){let b=el('button',label);b.onclick=fn;return b}
@@ -38,12 +39,26 @@ function render(){
   if(eventId)showEvent(d,eventId);
  }else{
   d.append(el('p','Inherited model study · '+x.status),el('p',x.meshes+' meshes · '+x.materials+' materials · '+x.images+' images'),el('pre',x.sha256),link('Open playable geometry study','../../previs/stage.html?id='+encodeURIComponent(x.id)+'&ui=1'));
+  if(D[x.id])showDiorama(d,D[x.id]);
   if(B.captures[x.id])d.append(img(B.captures[x.id],'Actual WebGL geometry study'));
   d.append(el('h3','Source associations · unverified'));
   for(const id of x.event_ids||[])d.append(button(id,()=>goEvent(id)));
  }
 }
 function goEvent(id){let s=B.scenes[id];if(!s)return;mode='stories';pick(s.unit,id)}
+function showDiorama(d,v){
+ d.append(el('h3','Cycles diorama · review required'),img('../../'+v.preview,'Cycles geometry render'),
+  link('Explore spatial diorama',v.viewer),el('br'),link('Editable Blender scene','../../'+v.blend));
+ if(v.full)d.append(el('br'),link('8K Cycles render','../../'+v.full));
+ if(v.shots?.length){d.append(el('h3','Diorama camera studies'));
+  let strip=el('div',undefined,'images');
+  for(const s of v.shots)strip.append(img('../../'+s.preview,'Cycles overview '+s.slot));
+  d.append(strip,el('small','Overview directions derived from source keys. Immersive framing remains separate.'));
+ }
+ if(v.webglEvidence){d.append(el('h3','WebGL framebuffer evidence'));
+  for(const f of v.webglEvidence.frames)d.append(link('View '+f.slot,'../../'+f.frame),el('br'));
+ }
+}
 function showEvent(d,id){
  let s=B.scenes[id];if(!s)return;
  let old=document.getElementById('event-detail');if(old)old.remove();
@@ -53,14 +68,15 @@ function showEvent(d,id){
  c.append(el('p','Candidate geometry is not verified for this event.'));
  if(s.primary_asset){c.append(button('Inspect candidate '+s.primary_asset,()=>{mode='assets';pick(s.primary_asset)}));if(B.captures[s.primary_asset])c.append(img(B.captures[s.primary_asset],'Candidate geometry study'))}
  if(id==='w4-9'){c.append(link('Proposed severed bridge study · unverified','../../previs/stage.html?id=severed_causeway_v1&ui=1'))}
- if(['w1-1','w1-2','w1-4','w1-s7','w4-9','w1-7','w1-11','w1-s2','w1-s1','w1-8','w1-9','w2-s2','w2-s1','w2-s3','w2-s4','w2-s7'].includes(id)){
+ if(['w1-1','w1-2','w1-4','w1-s7','w4-9','w1-7','w1-11','w1-s2','w1-s1','w1-8','w1-9','w2-s2','w2-s1','w2-s3','w2-s4','w2-s7','w3-s5','w3-s7','w5-s7'].includes(id)){
   c.append(el('h3','Proposed browser frames · review required'));
   let frames=el('div',undefined,'images');
   for(let n=1;n<=3;n++)frames.append(img('events/'+id+'/'+n+'.png','Proposed frame '+n));
-  const studyIds={'w2-s7':'bar_observation_v1','w2-s4':'storm_shelter_v1','w2-s3':'campus_recognition_v1','w2-s1':'bruce_factory_v1','w2-s2':'bruce_apartment_v1','w1-9':'stark_sealed_prop_v1','w1-8':'stark_evidence_table_v1','w1-s1':'stark_awards_hall_v1','w1-s2':'workshop_replacement_v1','w1-1':'stark_roadside_v1','w1-2':'stark_cave_device_v1','w1-4':'stark_cave_armor_v1','w1-s7':'framed_reactor_v1','w4-9':'asgard_severed_v1','w1-7':'stark_press_room_v1','w1-11':'stark_press_room_v1'};
-  const ref=id==='w2-s7'?'bar-observation':id==='w2-s4'?'storm-shelter':id==='w2-s3'?'campus-recognition':id==='w2-s1'?'factory-observation':id==='w2-s2'?'breathing-apartment':id==='w1-9'?'sealed-prop':id==='w1-8'?'evidence-table':id==='w1-s1'?'awards-hall':id==='w1-1'?'roadside':id==='w4-9'?'asgard-break':['w1-7','w1-11'].includes(id)?'press-room':id;
-  c.append(el('h3','Creative reference · AI-generated'),img('reference-art/'+ref+'.png','Reference art, not a render'));
-  c.append(frames,link('Frame manifest','events/'+id+'/manifest.json'),el('br'),link('Play camera study','../../previs/stage.html?id='+studyIds[id]+'&ui=1'+(id==='w1-11'?'&scene=press-public':'')));
+  const studyIds={'w39.1-4':'westview_dinner_v1','w68-8':'restored_school_v1','w3-s5':'expo_kitchen_v1','w3-s7':'diner_encounter_v1','w5-s7':'radio_bedroom_v1','w2-s7':'bar_observation_v1','w2-s4':'storm_shelter_v1','w2-s3':'campus_recognition_v1','w2-s1':'bruce_factory_v1','w2-s2':'bruce_apartment_v1','w1-9':'stark_sealed_prop_v1','w1-8':'stark_evidence_table_v1','w1-s1':'stark_awards_hall_v1','w1-s2':'workshop_replacement_v1','w1-1':'stark_roadside_v1','w1-2':'stark_cave_device_v1','w1-4':'stark_cave_armor_v1','w1-s7':'framed_reactor_v1','w4-9':'asgard_severed_v1','w1-7':'stark_press_room_v1','w1-11':'stark_press_room_v1'};
+  if(D[studyIds[id]])showDiorama(c,D[studyIds[id]]);
+  const ref=['w3-s5','w3-s7','w5-s7'].includes(id)?studyIds[id]:id==='w2-s7'?'bar-observation':id==='w2-s4'?'storm-shelter':id==='w2-s3'?'campus-recognition':id==='w2-s1'?'factory-observation':id==='w2-s2'?'breathing-apartment':id==='w1-9'?'sealed-prop':id==='w1-8'?'evidence-table':id==='w1-s1'?'awards-hall':id==='w1-1'?'roadside':id==='w4-9'?'asgard-break':['w1-7','w1-11'].includes(id)?'press-room':id;
+  let archive=el('details');archive.append(el('summary','Source reference and original camera frames'));if(!['w39.1-4','w68-8'].includes(id))archive.append(img('reference-art/'+ref+'.png','Creative reference'));archive.append(frames,link('Frame manifest','events/'+id+'/manifest.json'));c.append(archive);
+  c.append(el('br'),link('Play camera study','../../previs/stage.html?id='+studyIds[id]+'&ui=1'+(id==='w1-11'?'&scene=press-public':'')));
  }
  if(id==='w2-s2'){
   c.append(el('h3','Breathing morph · browser evidence'),img('studies/breathing-motion/neutral.png','Neutral pose'),img('studies/breathing-motion/inhaled.png','Inhaled pose'),link('Motion evidence','studies/breathing-motion/manifest.json'));

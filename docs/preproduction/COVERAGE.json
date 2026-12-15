@@ -12,30 +12,31 @@
     "declared": 107,
     "proposed_specs": 107,
     "proposed_strips": 214,
-    "verified_live_edges": 0
+    "verified_live_edges": 0,
+    "reduced_motion_review_edges": 107
   },
   "stories": {
     "indexed": 205,
     "events": 2139,
     "recap": 1588,
     "observations": 551,
-    "events_with_proposed_frames": 16,
+    "events_with_proposed_frames": 21,
     "individually_reviewed": 0
   },
   "panels": {
     "required": 6417,
-    "captured_proposals": 48,
+    "captured_proposals": 63,
     "approved_actual": 0,
-    "unbuilt": 6369
+    "unbuilt": 6354
   },
   "assets": {
     "inherited_inventoried": 86,
     "inherited_browser_views_pass": 172,
-    "original_studies": 21,
+    "original_studies": 26,
     "cinematic_approved": 0
   },
   "event_webgl_evidence": {
-    "proposed": 16,
+    "proposed": 21,
     "certified": 0,
     "reason": "Captured geometry remains subject to source, artistic and technical review."
   },
@@ -54,5 +55,14 @@
     "No independent visual sign-off",
     "Incomplete event-level visual coverage",
     "No physical-device performance certification"
-  ]
+  ],
+  "dioramas": {
+    "cyclesStudies": 16,
+    "full8kViews": 4,
+    "overviewFrames": 48,
+    "webglStudies": 16,
+    "webglFrames": 48,
+    "octaneRenders": 0,
+    "artisticApproval": 0
+  }
 }

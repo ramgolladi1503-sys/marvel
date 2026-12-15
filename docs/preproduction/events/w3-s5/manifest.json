@@ -1,0 +1,197 @@
+{
+  "eventId": "w3-s5",
+  "kind": "observation",
+  "sourceDetail": "Tony studies the Expo model",
+  "sourcePage": 13,
+  "sourceUrl": "https://en.wikipedia.org/wiki/Iron_Man_2#Plot",
+  "sceneId": "study-w3-s5",
+  "asset": {
+    "id": "expo_kitchen_v1",
+    "file": "assets/preproduction/expo-kitchen/expo-kitchen.glb",
+    "sha256": "57120bc30ef94edcce58ab47fbd4228be18f12aca52f978ac3b923d7c7639818",
+    "bounds": [
+      [
+        -4.09,
+        -0.31,
+        -4.59
+      ],
+      [
+        4.09,
+        3.3600000000000003,
+        4.59
+      ]
+    ],
+    "up_axis": "Y",
+    "approach_axis": "+Z",
+    "units": "study metres, non-canonical",
+    "status": "SOURCE_LINKED_STUDY_REVIEW_REQUIRED",
+    "provenance": "Original procedural geometry and textures; underlying franchise rights unresolved",
+    "locators": {
+      "focus": [
+        -0.2,
+        1.4,
+        -0.7
+      ]
+    },
+    "limitations": [
+      "Set and figures interpretive",
+      "Performance static",
+      "Venue and likeness unverified"
+    ],
+    "source": "previs/build_scene_batch.py",
+    "candidateEvents": [
+      "w3-s5"
+    ]
+  },
+  "cameraContract": "previs/scenes.json",
+  "referenceArt": "reference-art/expo_kitchen_v1.png",
+  "interaction": {
+    "label": "Reveal observation",
+    "locator": [
+      0,
+      1.25,
+      -0.7
+    ],
+    "eye": [
+      1.4,
+      1.75,
+      1.3
+    ],
+    "target": [
+      0,
+      1.25,
+      -0.7
+    ],
+    "reveal": "Tony studies the Expo model."
+  },
+  "limitations": [
+    "Set and figures interpretive",
+    "Performance static",
+    "Venue and likeness unverified"
+  ],
+  "panels": [
+    {
+      "slot": 1,
+      "phase": "establish",
+      "camera": {
+        "time": 0,
+        "eye": [
+          3,
+          1.9,
+          2.4
+        ],
+        "target": [
+          0,
+          1.25,
+          -0.7
+        ]
+      },
+      "evidence": {
+        "id": "expo_kitchen_v1",
+        "eye": [
+          3,
+          0.3749999999999998,
+          2.4
+        ],
+        "width": 1440,
+        "height": 900,
+        "drawElements": 10,
+        "nonclearPixels": 1296000,
+        "glError": 0,
+        "triangles": 33500,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)"
+      },
+      "frame": "1.png",
+      "sha256": "e05477fcf11ba1316e3a420ad8de65619e45bbf5a846851dcdfc0785d1bbbaa1",
+      "browser": "159.0.8154.59",
+      "viewport": [
+        1440,
+        900
+      ],
+      "dpr": 1,
+      "status": "CAPTURED_REVIEW_REQUIRED"
+    },
+    {
+      "slot": 2,
+      "phase": "approach",
+      "camera": {
+        "time": 2.93,
+        "eye": [
+          2.2,
+          1.825,
+          1.85
+        ],
+        "target": [
+          0,
+          1.25,
+          -0.7
+        ]
+      },
+      "evidence": {
+        "id": "expo_kitchen_v1",
+        "eye": [
+          2.2,
+          0.2999999999999998,
+          1.85
+        ],
+        "width": 1440,
+        "height": 900,
+        "drawElements": 10,
+        "nonclearPixels": 1296000,
+        "glError": 0,
+        "triangles": 33500,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)"
+      },
+      "frame": "2.png",
+      "sha256": "598e3871503caaba266f86b045f26073354f7f6b3bec2c3e105ab14f39e51193",
+      "browser": "159.0.8154.59",
+      "viewport": [
+        1440,
+        900
+      ],
+      "dpr": 1,
+      "status": "CAPTURED_REVIEW_REQUIRED"
+    },
+    {
+      "slot": 3,
+      "phase": "hold",
+      "camera": {
+        "time": 4.5,
+        "eye": [
+          1.4,
+          1.75,
+          1.3
+        ],
+        "target": [
+          0,
+          1.25,
+          -0.7
+        ]
+      },
+      "evidence": {
+        "id": "expo_kitchen_v1",
+        "eye": [
+          1.4,
+          0.22499999999999987,
+          1.3
+        ],
+        "width": 1440,
+        "height": 900,
+        "drawElements": 10,
+        "nonclearPixels": 1296000,
+        "glError": 0,
+        "triangles": 33500,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)"
+      },
+      "frame": "3.png",
+      "sha256": "310de014f0dd7a31b2158da4e35064b8c7c5c233eb4b03e4a03cebfb4acb5ed3",
+      "browser": "159.0.8154.59",
+      "viewport": [
+        1440,
+        900
+      ],
+      "dpr": 1,
+      "status": "CAPTURED_REVIEW_REQUIRED"
+    }
+  ]
+}

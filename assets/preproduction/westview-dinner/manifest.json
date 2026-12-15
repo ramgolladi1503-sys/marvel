@@ -1,0 +1,38 @@
+{
+  "id": "westview_dinner_v1",
+  "file": "assets/preproduction/westview-dinner/westview-dinner.glb",
+  "sha256": "dcf5ae8cb93d686185a8af8bb976488cb3227f3b440f4014dc18b39ffabe3395",
+  "bounds": [
+    [
+      -3.84,
+      -0.31,
+      -4.34
+    ],
+    [
+      3.84,
+      3.31,
+      4.34
+    ]
+  ],
+  "up_axis": "Y",
+  "approach_axis": "+Z",
+  "units": "study metres, non-canonical",
+  "status": "SOURCE_LINKED_STUDY_REVIEW_REQUIRED",
+  "provenance": "Original procedural geometry and textures; underlying franchise rights unresolved",
+  "locators": {
+    "focus": [
+      0,
+      1,
+      0.4
+    ]
+  },
+  "limitations": [
+    "Set and figures interpretive",
+    "Performance static",
+    "Venue and likeness unverified"
+  ],
+  "source": "previs/build_scene_batch.py",
+  "candidateEvents": [
+    "w39.1-4"
+  ]
+}

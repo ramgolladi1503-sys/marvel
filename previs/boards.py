@@ -84,25 +84,33 @@ descriptions={
 esc=lambda x:html.escape(str(x),quote=True)
 css="""*{box-sizing:border-box}html,body{margin:0;background:#07111e;color:#f4f0e6;font-family:Arial,sans-serif}body{height:100vh;overflow:hidden}.board{height:100%;position:relative;overflow:hidden;background:radial-gradient(ellipse at 70% 36%,#263b50,#07111e 72%)}.world.hero{top:0;right:0;width:76%;height:100%;object-fit:cover;mask-image:linear-gradient(90deg,transparent,#000 20%)}.world{position:absolute;right:0;top:10%;width:72%;height:78%;object-fit:contain;mix-blend-mode:lighten}.controlpanel{position:absolute;right:6%;top:23%;width:37%;padding:24px;background:linear-gradient(135deg,#1a3045f2,#0b1728f5);border:1px solid #a8884e77;box-shadow:0 18px 65px #0005}.controlrow{padding:15px 8px;border-bottom:1px solid #7890a438;font-size:clamp(15px,1.4vw,22px)}.controlrow:last-child{color:#e2b867}.realms{position:absolute;right:3%;top:23%;width:55%;height:53%;display:flex;align-items:center;gap:4px}.realms figure{flex:1;min-width:0;margin:0;text-align:center}.realms img{width:100%;height:190px;object-fit:contain}.realms figcaption{color:#e2b867;font:15px Georgia,serif}.veil{position:absolute;inset:0;background:linear-gradient(90deg,#07111ef2 0%,#07111e99 24%,transparent 60%),linear-gradient(0deg,#07111e 0%,transparent 20%);pointer-events:none}header,footer,section{position:absolute}header{top:0;left:0;right:0;height:70px;border-bottom:1px solid #e2b86735;display:flex;align-items:center;justify-content:space-between;padding:0 5%;letter-spacing:.2em;font-size:12px;color:#e2b867}.brand{font-family:Georgia,serif;font-size:24px;letter-spacing:.24em}section{left:6%;top:24%;width:40%}.eyebrow{color:#e2b867;letter-spacing:.23em;font-size:12px;text-transform:uppercase}h1{font:normal clamp(38px,5.5vw,82px)/1.05 Georgia,serif;margin:20px 0 24px;letter-spacing:-.035em}.rule{height:2px;width:52px;background:#e2b867;margin:20px 0}.desc{font-size:clamp(16px,1.45vw,22px);line-height:1.55;color:#dddcd7;max-width:560px}.chips{display:flex;gap:10px;flex-wrap:wrap;margin-top:25px}.chip{border:1px solid #a9b6c255;padding:12px 16px;font-size:14px;background:#142335b8;border-radius:3px}.chip:first-child{background:#e2b867;color:#07111e;border-color:#e2b867;font-weight:bold}.sheet section{top:20%;width:52%;padding:30px;background:#102033ef;border:1px solid #e2b86755;box-shadow:0 18px 70px #0006}.sheet h1,.list h1{font-size:clamp(32px,3.8vw,60px)}.list section{width:52%;top:17%}.list .chip{display:block;width:100%;margin:0}.list .chips{display:grid;gap:8px}.rail section{top:auto;bottom:13%;width:75%}.rail h1{font-size:clamp(32px,4vw,60px)}footer{bottom:0;left:0;right:0;height:48px;padding:0 5%;border-top:1px solid #e2b86735;display:flex;align-items:center;justify-content:space-between;color:#b6c3ce;font-size:11px;letter-spacing:.12em}.study{position:absolute;right:5%;bottom:10%;font-size:10px;color:#96e7ce;letter-spacing:.16em}.line{position:absolute;left:10%;right:10%;top:50%;height:1px;background:linear-gradient(90deg,transparent,#e2b867,transparent)}@media(max-width:600px){header{height:56px;padding:0 18px;font-size:9px}.brand{font-size:17px}header span:last-child{display:none}.world,.world.hero{top:8%;width:100%;height:43%;mask-image:none;object-fit:cover}.realms{top:12%;left:3%;width:94%;height:33%}.controlpanel{top:9%;right:6%;width:88%;padding:12px}.controlrow{padding:6px;font-size:14px}.board:has(.controlpanel) section{bottom:7%}.board:has(.controlpanel) .world{display:none}.realms img{height:110px}.realms figcaption{font-size:12px}.veil{background:linear-gradient(0deg,#07111e 0%,#07111e 43%,transparent 65%)}section,.sheet section,.list section,.rail section{left:6%;top:auto;bottom:9%;width:88%;padding:0;background:none;border:0;box-shadow:none}h1,.sheet h1,.list h1,.rail h1{font-size:38px;margin:12px 0}.desc{font-size:16px;line-height:1.4}.chips{margin-top:14px;gap:6px}.chip{font-size:13px;padding:10px 12px}footer{height:34px;font-size:8px}.study{top:50%;bottom:auto;font-size:8px}.rule{margin:12px 0}}"""
 (S/'board.css').write_text(css)
+css += """
+html,body,.board{background:#050811}
+.world,.world.hero{object-fit:contain;mix-blend-mode:normal;mask-image:none}
+.veil{background:linear-gradient(90deg,#050811f5 0%,#05081199 24%,transparent 60%),linear-gradient(0deg,#050811 0%,transparent 20%)}
+@media(max-width:600px){.veil{background:linear-gradient(0deg,#050811 0%,#050811 43%,transparent 65%)}}
+"""
+(S/'board.css').write_text(css)
+diromap=read_dioramas=json.loads((O/'DIORAMA_INDEX.json').read_text()) if (O/'DIORAMA_INDEX.json').exists() else {}
+screen_art={'02':'asgard_arrival_v2','06':'asgard_arrival_v2','07':'asgard_arrival_v2',
+ '08':'manhattan_2012_v2','09':'asgard_arrival_v2','10':'asgard_severed_v1',
+ '11':'asgard_arrival_v2','18':'asgard_severed_v1','33':'asgard_arrival_v2',
+ '34':'asgard_arrival_v2','35':'wakanda_valley_v2'}
 sheet={'03','04','05','14','28','31','32','36'}; lists={'12','21','22','26','27','30'}; rails={'19','25','29','33'}
 manifest=[]
 for s in screens:
  i=s['id']; d=S/i;d.mkdir(exist_ok=True)
- aid=art.get(i); img=f'../../cutouts/{aid}.png' if aid else None
+ aid=art.get(i); img=None
  # references are explicitly geometry studies, not approved scene visuals
- if img and not (O/'cutouts'/f'{aid}.png').exists():img=None
+ if screen_art.get(i) in diromap:
+  img='../../../../'+diromap[screen_art[i]]['preview']
  hero={'07':('asgard_arrival_v2','asgard-v2-0'),'09':('asgard_arrival_v2','asgard-v2-0'),'10':('asgard_severed_v1','events/w4-9/1'),'11':('asgard_arrival_v2','asgard-v2-1.35'),'15':('stark_cave_device_v1','events/w1-2/1'),'16':('stark_cave_device_v1','events/w1-2/2'),'17':('stark_cave_device_v1','events/w1-2/3'),'33':('asgard_arrival_v2','asgard-v2-0'),'34':('asgard_arrival_v2','asgard-v2-0')}
  cls='sheet' if i in sheet else 'list' if i in lists else 'rail' if i in rails else ''
  items=copy[i]; chips=''.join(f'<span class="chip">{esc(x)}</span>' for x in items[1:])
  world=f'<img class="world" src="{img}" alt="Inherited geometry study">' if img else '<div class="line"></div>'
- if i in hero:
-  aid,frame=hero[i]
-  path=f'../../{frame}.png' if frame.startswith('events/') else f'../../captures/{frame}.png'
-  world=f'<img class="world hero" src="{path}" alt="Actual WebGL study frame">'
-  img=path
- if i in ('02','06'):
-  world='<div class="realms">'+''.join(f'<figure><img src="../../cutouts/v2/{a}.png" alt="{n} study"><figcaption>{n}</figcaption></figure>' for a,n in [('asgard_arrival_v2','Asgard'),('wakanda_valley_v2','Wakanda'),('manhattan_2012_v2','New York · 2012')])+'</div>'
- label='GEOMETRY STUDY · REVIEW REQUIRED' if img else 'EDITORIAL BACKDROP · PROPOSED'
+ if i in ('02','06') and all(a in diromap for a in ('asgard_arrival_v2','wakanda_valley_v2','manhattan_2012_v2')):
+  world='<div class="realms">'+''.join(f'<figure><img src="../../../../{diromap[a]["preview"]}" alt="{n} diorama"><figcaption>{n}</figcaption></figure>' for a,n in [('asgard_arrival_v2','Asgard'),('wakanda_valley_v2','Wakanda'),('manhattan_2012_v2','New York · 2012')])+'</div>'
+ label='CYCLES DIORAMA · REVIEW REQUIRED' if img else 'EDITORIAL COMPOSITION · PROPOSED'
  panel=component(i)
  if panel:world=''
  body=f'''<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{esc(s['title'])}</title><link rel="stylesheet" href="../board.css"><body><main class="board {cls}">{world}<div class="veil"></div>{panel}<header><span class="brand">LOREVERSE</span><span>THE VISITOR’S ODYSSEY</span></header><section><div class="eyebrow">{esc(s['act'])} · {i}</div><div class="rule"></div><h1>{esc(items[0])}</h1><p class="desc">{esc(descriptions[i])}</p><div class="chips">{chips}</div></section><div class="study">{label}</div><footer><span>PRIVATE DESIGN BOARD</span><span>STATE {i} · REV 1</span></footer></main></body></html>'''

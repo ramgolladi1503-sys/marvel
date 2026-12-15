@@ -1,0 +1,38 @@
+{
+  "id": "radio_bedroom_v1",
+  "file": "assets/preproduction/radio-bedroom/radio-bedroom.glb",
+  "sha256": "b99f8b1661786f4bd54acefc93b95e1dbf635fe28bcb0db76a58b30dba7b50ef",
+  "bounds": [
+    [
+      -3.59,
+      -0.31,
+      -4.09
+    ],
+    [
+      3.59,
+      3.2600000000000002,
+      4.09
+    ]
+  ],
+  "up_axis": "Y",
+  "approach_axis": "+Z",
+  "units": "study metres, non-canonical",
+  "status": "SOURCE_LINKED_STUDY_REVIEW_REQUIRED",
+  "provenance": "Original procedural geometry and textures; underlying franchise rights unresolved",
+  "locators": {
+    "focus": [
+      0,
+      1.1,
+      -1.7
+    ]
+  },
+  "limitations": [
+    "Set and figures interpretive",
+    "Performance static",
+    "Venue and likeness unverified"
+  ],
+  "source": "previs/build_scene_batch.py",
+  "candidateEvents": [
+    "w5-s7"
+  ]
+}

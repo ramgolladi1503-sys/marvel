@@ -1,0 +1,197 @@
+{
+  "eventId": "w5-s7",
+  "kind": "observation",
+  "sourceDetail": "The radio broadcast gives away the deception",
+  "sourcePage": 15,
+  "sourceUrl": "https://en.wikipedia.org/wiki/Captain_America:_The_First_Avenger#Plot",
+  "sceneId": "study-w5-s7",
+  "asset": {
+    "id": "radio_bedroom_v1",
+    "file": "assets/preproduction/radio-bedroom/radio-bedroom.glb",
+    "sha256": "b99f8b1661786f4bd54acefc93b95e1dbf635fe28bcb0db76a58b30dba7b50ef",
+    "bounds": [
+      [
+        -3.59,
+        -0.31,
+        -4.09
+      ],
+      [
+        3.59,
+        3.2600000000000002,
+        4.09
+      ]
+    ],
+    "up_axis": "Y",
+    "approach_axis": "+Z",
+    "units": "study metres, non-canonical",
+    "status": "SOURCE_LINKED_STUDY_REVIEW_REQUIRED",
+    "provenance": "Original procedural geometry and textures; underlying franchise rights unresolved",
+    "locators": {
+      "focus": [
+        0,
+        1.1,
+        -1.7
+      ]
+    },
+    "limitations": [
+      "Set and figures interpretive",
+      "Performance static",
+      "Venue and likeness unverified"
+    ],
+    "source": "previs/build_scene_batch.py",
+    "candidateEvents": [
+      "w5-s7"
+    ]
+  },
+  "cameraContract": "previs/scenes.json",
+  "referenceArt": "reference-art/radio_bedroom_v1.png",
+  "interaction": {
+    "label": "Reveal observation",
+    "locator": [
+      0,
+      1.1,
+      -1.7
+    ],
+    "eye": [
+      1.2,
+      1.5,
+      0.4
+    ],
+    "target": [
+      0,
+      1.1,
+      -1.7
+    ],
+    "reveal": "The radio broadcast gives away the deception."
+  },
+  "limitations": [
+    "Set and figures interpretive",
+    "Performance static",
+    "Venue and likeness unverified"
+  ],
+  "panels": [
+    {
+      "slot": 1,
+      "phase": "establish",
+      "camera": {
+        "time": 0,
+        "eye": [
+          2.5,
+          1.8,
+          2.8
+        ],
+        "target": [
+          0,
+          1.1,
+          -1.7
+        ]
+      },
+      "evidence": {
+        "id": "radio_bedroom_v1",
+        "eye": [
+          2.5,
+          0.32499999999999996,
+          2.8
+        ],
+        "width": 1440,
+        "height": 900,
+        "drawElements": 12,
+        "nonclearPixels": 1296000,
+        "glError": 0,
+        "triangles": 30054,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)"
+      },
+      "frame": "1.png",
+      "sha256": "ce057d06e2b9accf5898daa8d62cd749d0da059dfcd0d0eeee205ffbb9967df1",
+      "browser": "159.0.8154.59",
+      "viewport": [
+        1440,
+        900
+      ],
+      "dpr": 1,
+      "status": "CAPTURED_REVIEW_REQUIRED"
+    },
+    {
+      "slot": 2,
+      "phase": "approach",
+      "camera": {
+        "time": 2.93,
+        "eye": [
+          1.85,
+          1.65,
+          1.5999999999999999
+        ],
+        "target": [
+          0,
+          1.1,
+          -1.7
+        ]
+      },
+      "evidence": {
+        "id": "radio_bedroom_v1",
+        "eye": [
+          1.85,
+          0.17499999999999982,
+          1.5999999999999999
+        ],
+        "width": 1440,
+        "height": 900,
+        "drawElements": 12,
+        "nonclearPixels": 1296000,
+        "glError": 0,
+        "triangles": 30054,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)"
+      },
+      "frame": "2.png",
+      "sha256": "bd47c5748a5c5d1a1490d498bfba98c6531b1f05c70391413793e70bf7936825",
+      "browser": "159.0.8154.59",
+      "viewport": [
+        1440,
+        900
+      ],
+      "dpr": 1,
+      "status": "CAPTURED_REVIEW_REQUIRED"
+    },
+    {
+      "slot": 3,
+      "phase": "hold",
+      "camera": {
+        "time": 4.5,
+        "eye": [
+          1.2,
+          1.5,
+          0.4
+        ],
+        "target": [
+          0,
+          1.1,
+          -1.7
+        ]
+      },
+      "evidence": {
+        "id": "radio_bedroom_v1",
+        "eye": [
+          1.2,
+          0.02499999999999991,
+          0.4
+        ],
+        "width": 1440,
+        "height": 900,
+        "drawElements": 12,
+        "nonclearPixels": 1296000,
+        "glError": 0,
+        "triangles": 30054,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)"
+      },
+      "frame": "3.png",
+      "sha256": "c2f59b456df4a9f33a7cdbc32662cbd4bb5e94a9ab379277026fdd7ac46ee01b",
+      "browser": "159.0.8154.59",
+      "viewport": [
+        1440,
+        900
+      ],
+      "dpr": 1,
+      "status": "CAPTURED_REVIEW_REQUIRED"
+    }
+  ]
+}
