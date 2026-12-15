@@ -3,7 +3,7 @@ from pathlib import Path
 from playwright.sync_api import sync_playwright
 import json,hashlib
 R=Path(__file__).resolve().parents[1];O=R/'docs/preproduction';checks={}
-for eid in ['w2-s2','w1-9','w1-8','w1-s1','w1-s2','w1-1','w1-2','w1-4','w1-s7','w1-7','w1-11','w4-9']:
+for eid in ['w2-s1','w2-s2','w1-9','w1-8','w1-s1','w1-s2','w1-1','w1-2','w1-4','w1-s7','w1-7','w1-11','w4-9']:
  m=json.loads((O/'events'/eid/'manifest.json').read_text())
  assert m['eventId']==eid
  asset=R/m['asset']['file'];assert hashlib.sha256(asset.read_bytes()).hexdigest()==m['asset']['sha256']

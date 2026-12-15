@@ -663,3 +663,39 @@ Files changed in this checkpoint, with their purpose. Editable contents are in t
 - `previs/verify_breathing.py` — Modeling, rendering or browser tooling.
 - `previs/verify_journey_v2.py` — Modeling, rendering or browser tooling.
 - `renderer.js` — Modeling, rendering or browser tooling.
+
+## Factory observation checkpoint
+
+- `assets/preproduction/factory-observation/basalt-albedo.png` — Editable factory geometry, materials or provenance.
+- `assets/preproduction/factory-observation/basalt-normal.png` — Editable factory geometry, materials or provenance.
+- `assets/preproduction/factory-observation/factory-observation.glb` — Editable factory geometry, materials or provenance.
+- `assets/preproduction/factory-observation/manifest.json` — Editable factory geometry, materials or provenance.
+- `assets/preproduction/factory-observation/metal-albedo.png` — Editable factory geometry, materials or provenance.
+- `assets/preproduction/factory-observation/metal-normal.png` — Editable factory geometry, materials or provenance.
+- `assets/preproduction/factory-observation/moss-albedo.png` — Editable factory geometry, materials or provenance.
+- `assets/preproduction/factory-observation/moss-normal.png` — Editable factory geometry, materials or provenance.
+- `assets/preproduction/factory-observation/sandstone-albedo.png` — Editable factory geometry, materials or provenance.
+- `assets/preproduction/factory-observation/sandstone-normal.png` — Editable factory geometry, materials or provenance.
+- `assets/preproduction/factory-observation/water-albedo.png` — Editable factory geometry, materials or provenance.
+- `assets/preproduction/factory-observation/water-normal.png` — Editable factory geometry, materials or provenance.
+- `docs/preproduction/ACCEPTANCE.json` — Factory modeling, capture or review evidence.
+- `docs/preproduction/COVERAGE.json` — Factory modeling, capture or review evidence.
+- `docs/preproduction/ISSUES.md` — Factory modeling, capture or review evidence.
+- `docs/preproduction/NEXT.md` — Factory modeling, capture or review evidence.
+- `docs/preproduction/STATUS.md` — Factory modeling, capture or review evidence.
+- `docs/preproduction/book-data.js` — Factory modeling, capture or review evidence.
+- `docs/preproduction/book.js` — Factory modeling, capture or review evidence.
+- `docs/preproduction/events/w2-s1/1.png` — Factory modeling, capture or review evidence.
+- `docs/preproduction/events/w2-s1/2.png` — Factory modeling, capture or review evidence.
+- `docs/preproduction/events/w2-s1/3.png` — Factory modeling, capture or review evidence.
+- `docs/preproduction/events/w2-s1/manifest.json` — Factory modeling, capture or review evidence.
+- `docs/preproduction/qa/JOURNEY_V2_TESTS.json` — Factory modeling, capture or review evidence.
+- `docs/preproduction/qa/STUDY_GLBS.json` — Factory modeling, capture or review evidence.
+- `docs/preproduction/reference-art/factory-observation.png` — Factory modeling, capture or review evidence.
+- `docs/preproduction/reference-art/provenance.json` — Factory modeling, capture or review evidence.
+- `previs/book.py` — Factory modeling, capture or review evidence.
+- `previs/build_factory_observation.py` — Factory modeling, capture or review evidence.
+- `previs/capture_factory_event.py` — Factory modeling, capture or review evidence.
+- `previs/scenes.json` — Factory modeling, capture or review evidence.
+- `previs/stage.js` — Factory modeling, capture or review evidence.
+- `previs/verify_journey_v2.py` — Factory modeling, capture or review evidence.

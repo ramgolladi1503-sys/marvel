@@ -1,0 +1,38 @@
+{
+  "id": "bruce_factory_v1",
+  "file": "assets/preproduction/factory-observation/factory-observation.glb",
+  "sha256": "8b08cd7ca97a43d5d3f4bb2709e45b62b7e651396d30bddf4fe1eda627b8f853",
+  "bounds": [
+    [
+      -15.950000000000001,
+      -0.42000000000000004,
+      -14.01
+    ],
+    [
+      15.950000000000001,
+      7.760000000000001,
+      16.099999999999994
+    ]
+  ],
+  "up_axis": "Y",
+  "approach_axis": "+Z",
+  "units": "study metres, non-canonical",
+  "status": "SOURCE_LINKED_STUDY_REVIEW_REQUIRED",
+  "provenance": "Original procedural geometry and textures; underlying franchise rights unresolved",
+  "locators": {
+    "notice": [
+      -0.85,
+      1.8,
+      -1.68
+    ]
+  },
+  "limitations": [
+    "Apartment and figure interpretive; breathing displacement is interpretive",
+    "No speech animation",
+    "Visual approval pending"
+  ],
+  "source": "previs/build_factory_observation.py",
+  "candidateEvents": [
+    "w2-s1"
+  ]
+}

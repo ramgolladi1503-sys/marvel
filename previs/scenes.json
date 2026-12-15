@@ -1287,5 +1287,79 @@
       "Breathing morph is an approximation, not a recorded performance",
       "No exact address or film set verified"
     ]
+  },
+  "bruce_factory_v1": {
+    "sceneId": "study-factory-w2-s1",
+    "eventId": "w2-s1",
+    "status": "PROPOSED_STUDY",
+    "coordinates": "glTF Y-up study metres",
+    "keys": [
+      {
+        "time": 0,
+        "eye": [
+          6,
+          3.1,
+          9
+        ],
+        "target": [
+          0,
+          1.8,
+          -4
+        ]
+      },
+      {
+        "time": 3.25,
+        "eye": [
+          2.8,
+          2.2,
+          3.6
+        ],
+        "target": [
+          -0.9,
+          1.4,
+          -1.1
+        ]
+      },
+      {
+        "time": 5,
+        "eye": [
+          1.8,
+          1.9,
+          2.4
+        ],
+        "target": [
+          -0.9,
+          1.4,
+          -1.1
+        ]
+      }
+    ],
+    "interaction": {
+      "label": "Reveal observation",
+      "locator": [
+        -0.85,
+        1.8,
+        -1.68
+      ],
+      "eye": [
+        1.8,
+        1.9,
+        2.4
+      ],
+      "target": [
+        -0.85,
+        1.8,
+        -1.68
+      ],
+      "reveal": "Bruce counts days without incident."
+    },
+    "fallback": "Source description",
+    "sound": "Muted",
+    "transition": "Wait for explicit visitor navigation; retain companion observation identity.",
+    "limitations": [
+      "Factory layout and figure interpretive",
+      "Day count and writing unspecified",
+      "No exact factory verified; counting motion absent"
+    ]
   }
 }
