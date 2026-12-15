@@ -31,6 +31,11 @@ with sync_playwright() as p:
     page.get_by_role('button', name='Play cue').click()
     page.wait_for_function("document.querySelector('audio')?.currentTime > 0.1")
     checks.append('Director cue plays in Chrome')
+    page.get_by_role('button', name='Preview shot + score').click()
+    page.wait_for_function("document.querySelector('#preview-status')?.textContent.startsWith('Playing')")
+    page.get_by_role('button', name='Stop preview').click()
+    assert page.locator('#preview-status').inner_text() == 'Stopped'
+    checks.append('Shot preview starts and stops')
     page.get_by_role('searchbox').fill('Iron Man (2008')
     assert page.locator('#paths button').count() == 1
     assert not errors

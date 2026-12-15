@@ -1,8 +1,8 @@
 'use strict';
 const $=id=>document.getElementById(id), el=(tag,t,cls)=>{const e=document.createElement(tag);if(t!=null)e.textContent=t;if(cls)e.className=cls;return e;};
 const btn=(t,fn)=>{const b=el('button',t);b.onclick=fn;return b;};
-let plan, map, chosen, scene, player;
-function stop(){if(player){player.pause();player.removeAttribute('src');player.load();player=null;}}
+let plan, map, chosen, scene, player, runToken=0, frameMove, fadeTimer;
+function stop(){clearInterval(fadeTimer);if(frameMove){frameMove.cancel();frameMove=null;}if(player){player.pause();player.removeAttribute('src');player.load();player=null;}}
 function links(){
  const list=$('paths');list.replaceChildren();
  plan.paths.filter(p=>p.title.toLowerCase().includes($('search').value.toLowerCase())).forEach(p=>list.append(btn(p.title,()=>{chosen=p;scene=p.recap[0]||p.observations[0];render();})));
@@ -12,8 +12,8 @@ function rail(title,scenes){
  const c=$('detail');c.append(el('h3',title));const r=el('div',null,'sequence');
  scenes.forEach(s=>{const b=btn(s.id,()=>{scene=s;render();});b.setAttribute('aria-current',String(s===scene));r.append(b);});c.append(r);
 }
-function render(){
- stop();const c=$('detail');c.replaceChildren();if(!chosen||!scene)return;
+function render(keepRun=false){
+ if(!keepRun)runToken++;stop();const c=$('detail');c.replaceChildren();if(!chosen||!scene)return;
  c.append(el('div','Proposed direction · '+chosen.id,'eyebrow'),el('h1',chosen.title),
   el('p','Opening '+(chosen.opening||'—')+' · Final recap beat '+(chosen.ending||'—')+' · '+chosen.durationSeconds+' s proposed'));
  c.append(section('Story progression',chosen.progression.map(x=>x.id+' · '+x.beat).join(' → ')));
@@ -22,6 +22,11 @@ function render(){
  c.append(arc);
  rail('Ordered recap',chosen.recap);rail('Separate observations',chosen.observations);
  const s=scene,approach=plan.grammar.approaches[s.approach];
+ const controls=el('div',null,'actions');
+ controls.append(btn('Preview shot + score',()=>playRail(false)),
+  btn('Preview recap + score',()=>playRail(true)),
+  btn('Stop preview',()=>{runToken++;stop();const status=$('preview-status');if(status)status.textContent='Stopped';}));
+ const status=el('small','Preview is silent until selected.');status.id='preview-status';controls.append(status);c.append(controls);
  c.append(el('h2',s.sourceBeat),el('p',s.id+' · '+s.kind+' · source page '+s.sourcePage,'muted'));
  const image=map.images.find(x=>x.eventId===s.id&&x.status==='INDEXED');
  if(image){const img=el('img',null,'preview');img.src='../'+image.file;img.alt='Reviewed interpretive artwork for '+s.id;c.append(img);}
@@ -36,6 +41,33 @@ function render(){
  audio.append(btn('Play cue',()=>{if(player)player.play().catch(()=>audio.append(el('p','Audio playback unavailable.')));}),player,el('p','Preview the proposed cue. Playback is opt-in. Stems are available in the score manifest.','muted'));c.append(audio);
  const source=el('a','Source outline');source.href=s.sourceUrl;source.target='_blank';source.rel='noopener noreferrer';c.append(source);
  const open=el('a','Open scene in atlas');open.href='index.html?event='+encodeURIComponent(s.id);c.append(' · ',open);
+}
+function rampVolume(a,target,ms){
+ clearInterval(fadeTimer);const start=a.volume,at=performance.now();
+ fadeTimer=setInterval(()=>{const t=Math.min(1,(performance.now()-at)/ms);
+  a.volume=Math.max(0,Math.min(1,start+(target-start)*t));if(t===1)clearInterval(fadeTimer);
+ },40);
+}
+async function playRail(full){
+ const token=++runToken,rail=full&&chosen.recap.includes(scene)?chosen.recap.slice(chosen.recap.indexOf(scene)):[scene];
+ for(const shot of rail){
+  if(token!==runToken)return;
+  scene=shot;render(true);
+  const status=$('preview-status');if(status)status.textContent='Playing '+shot.id;
+  const a=player;a.volume=0;
+  a.play().then(()=>{if(token===runToken)rampVolume(a,.16,600);})
+   .catch(()=>{if(status)status.textContent='Score playback unavailable';});
+  const img=document.querySelector('img.preview');
+  if(img&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
+   frameMove=img.animate([{transform:'scale(.94)'},{transform:'scale(1)',offset:.7},{transform:'scale(1)'}],
+    {duration:shot.durationSeconds*1000,easing:'ease-in-out',fill:'forwards'});
+  }
+  await new Promise(r=>setTimeout(r,(shot.durationSeconds-shot.sound.fadeOutSeconds)*1000));
+  if(token!==runToken)return;
+  rampVolume(a,0,shot.sound.fadeOutSeconds*1000);
+  await new Promise(r=>setTimeout(r,shot.sound.fadeOutSeconds*1000));
+ }
+ if(token===runToken){stop();const status=$('preview-status');if(status)status.textContent='Preview complete';}
 }
 $('search').oninput=links;
 Promise.all(['../docs/preproduction/CINEMATIC_DIRECTOR.json','../docs/preproduction/CINEMATIC_ART_MAP.json'].map(x=>fetch(x,{signal:AbortSignal.timeout(20000)}).then(r=>{if(!r.ok)throw Error(r.status);return r.json();})))
