@@ -1,0 +1,26 @@
+# Independent art review batch 12
+
+Private review only. All candidates remain held. Contact sheets were inspected against indexed event details. Source hashes were verified and blocked paths and hashes excluded. No obvious national flags were visible at contact-sheet scale. Full-resolution inspection of small details, symbols and identities remains necessary. No production approval is granted.
+
+| Event | Indexed detail | Source image | SHA256 | Visible content and uncertainty |
+| --- | --- | --- | --- | --- |
+| w39.6-2 | Vision finds frozen neighbours | `docs/preproduction/cinematic-art/series/diorama/w39.6-2.png` | `9a9888375a8a21d3851ff0132e01ab55ff9dedf115c6a2fe1d487a538f5e83f3` | Figures on street. Frozen state is not evident from still. |
+| w39.6-5 | Billy warns Wanda | `docs/preproduction/cinematic-art/series/diorama/w39.6-5.png` | `2c77c69aa2e9ac85566066ae364be4b480ad751e98cb87b6e281a95c0b57dcd1` | Child speaks to seated adult. Warning needs dialogue. |
+| w39.7-1 | Wanda loses control of the scenery | `docs/preproduction/cinematic-art/series/diorama/w39.7-1.png` | `82444b7785c2a974921a966f5b13bb22bb2f6b4cc0fc83f593efb48733baa981` | Woman in living room. Loss of control needs visible change. |
+| w39.7-5 | Monica perceives energy | `docs/preproduction/cinematic-art/series/diorama/w39.7-5.png` | `4b6aaf828cadb0bf9e17e84ed6a0ce3d3b45a77f990ac6bc033b47ed56afd9c7` | Person at window. Energy perception needs a distinct visual cue. |
+| w39.8-1 | Agatha demands an explanation | `docs/preproduction/cinematic-art/series/diorama/w39.8-1.png` | `7ceac4debf09d2eaf438b9dd797f74fdd39d8de0f3b50853d54bb2d843e3b227` | Two women talking. Demand for explanation needs dialogue. |
+| w39.8-5 | Wanda travels to their lot | `docs/preproduction/cinematic-art/series/diorama/w39.8-5.png` | `7d53cc79d85780696b0056d52cf4f3c00197bd85a82ca86b8c04744ac4ab741a` | Person outdoors. Journey to the lot requires location continuity. |
+| w39.8-6 | Grief creates the Hex | `docs/preproduction/cinematic-art/series/diorama/w39.8-6.png` | `ed4227f87a0345cc94963ae57eee6cd0c637fd8d6b2140a0969965905a453519` | Figure outdoors at dusk. Creation of the Hex needs distinct effects. |
+| w39.8-7 | Agatha identifies the Scarlet Witch | `docs/preproduction/cinematic-art/series/diorama/w39.8-7.png` | `ceabb932e1b9de46b6696a4fb0cf24dba34152c95e0bf7e041716b2a3609b4e7` | Two women conversing. Identification needs dialogue and identity cues. |
+| w39.9-3 | Vision debates his counterpart | `docs/preproduction/cinematic-art/series/diorama/w39.9-3.png` | `a967ea713e97e83dd0fc2d00e9e096c5ae5a2c4d4b86277c5eea5306f022a1f7` | Two figures face one another. Debate plausible; identities unverified. |
+| w39.9-7 | Wanda closes the Hex | `docs/preproduction/cinematic-art/series/diorama/w39.9-7.png` | `0beb66a470d611ae90581787ab93cea8d266985179d1ed6a9c2ec5e3172a5fa5` | Figure on wet street. Closing boundary is not visually explicit. |
+| w39.9-8 | Her family disappears | `docs/preproduction/cinematic-art/series/diorama/w39.9-8.png` | `bdce10381f2a31764ea2fb2b6cd4457539e21bc778e0d3679374e17f29c6cd9d` | Woman at doorway with empty beds. Disappearance is suggested; verify sequence. |
+| w42.3-2 | Maya questions Clint | `docs/preproduction/cinematic-art/series/diorama/w42.3-2.png` | `6e67975a5608f0198051b964dbda8aa1582108209a8dc2d0cef9266d8091cdd9` | Two people across a table. Questioning needs dialogue. |
+| w43.5-2 | The scales remain uneven | `docs/preproduction/cinematic-art/series/diorama/w43.5-2.png` | `6bf2b26048576269b5f268eca5ca9306f1803eb170d140a1ce84ccb79fa2cec5` | Two figures beside scales. Imbalance requires a closer view. |
+| w43.6-5 | Layla accepts Taweret | `docs/preproduction/cinematic-art/series/diorama/w43.6-5.png` | `767966bcad0d95ee132fd4fe699a5165b804a0a54f2f6b9b464742f5874c0d95` | Two figures seated together. Acceptance needs a clearer response. |
+| w44.3-7 | Sana summons Kamala | `docs/preproduction/cinematic-art/series/diorama/w44.3-7.png` | `1fdd651ca50c99fe7803f9eb5519fcfdbafedc2ee33b236e1f2ee3f74cd71a35` | Person enters gathering. Summons is not visually explicit. |
+| w45.4-1 | A magician opens portals | `docs/preproduction/cinematic-art/series/diorama/w45.4-1.png` | `8f0a6884ade8ffeef08443d07ceffad628035fa8827b96e2786d5e61fdb2e0d4` | Stage performer beside glowing portal. Portal effect plausible; verify setting. |
+| w45.9-5 | Jen challenges the formula | `docs/preproduction/cinematic-art/series/diorama/w45.9-5.png` | `8001206bf2bd2a7b08b64638b95f84267d8c152ea1ed18d7b3efbe8e4c909856` | Group around meeting table. Challenge to formula needs dialogue. |
+| w51.1-2 | Her father takes her to New York | `docs/preproduction/cinematic-art/series/diorama/w51.1-2.png` | `db572896f84c451ed452758fb7c4408293ee9ab069cda4c5a20f26e7fc80b8bf` | Adult and child beside vehicle window. New York context needs verification. |
+| w44.3-3 | Bruno warns of danger | `docs/preproduction/cinematic-art/series/diorama/w44.3-3.png` | `57d3f3cb00bb2d4b8ef42bbf4797aa9d2e963115e88183239edf5a95af546305` | Two people at laptop. Warning requires dialogue. |
+| w43.6-1 | Marc returns for Steven | `docs/preproduction/cinematic-art/series/diorama/w43.6-1.png` | `25cb76152ce570f1fa7df3cc9065d72f203f73a764f92b9824a441c3b8e931e7` | Two figures in desert. Return is suggested; identities uncertain. |

@@ -1,4 +1,5 @@
 """Check the source links in independent Markdown review notes."""
+import argparse
 import hashlib
 import json
 from pathlib import Path
@@ -6,7 +7,7 @@ import re
 
 ROOT = Path(__file__).resolve().parents[1]
 BASE = ROOT / 'docs/preproduction'
-ROW = re.compile(r'^\| (w[^ |]+) \|.*?\x60(docs/preproduction/cinematic-art/[^\x60]+)\x60 \| \x60([a-f0-9]{64})\x60 \|')
+ROW = re.compile(r'^\| (w[^ ,|]+)(?:, p\. \d+)? \|.*?\x60(docs/preproduction/cinematic-art/[^\x60]+)\x60(?:<br>| \| )\x60([a-f0-9]{64})\x60')
 
 
 def validate():
@@ -37,9 +38,25 @@ def validate():
                 duplicates.append({'eventId': event, 'file': file.name})
             seen.add(key)
             rows += 1
-    return {'rows': rows, 'uniqueEventImages': len(seen), 'duplicates': duplicates,
+    eligible = {(event, a['sha256']): a['image'] for event, entry in index.items()
+                for a in entry.get('art', [])
+                if a.get('status') == 'HOLD_SOURCE_FIDELITY_REVIEW'
+                and a.get('flagReview') == 'PASS'
+                and a['image'] not in policy['blockedPaths']
+                and a['sha256'] not in policy['blockedSha256']}
+    remaining = [{'eventId': event, 'sha256': sha, 'image': eligible[event, sha]}
+                 for event, sha in sorted(set(eligible) - seen)]
+    return {'rows': rows, 'uniqueEventImages': len(seen),
+            'eligibleHeldEventImages': len(eligible), 'unreviewedEventImages': remaining,
+            'duplicates': duplicates,
             'approval': 'NONE', 'scope': 'Source linkage only. Visual judgments require review.'}
 
 
 if __name__ == '__main__':
-    print(json.dumps(validate(), indent=2))
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--list-unreviewed', action='store_true')
+    args = parser.parse_args()
+    report = validate()
+    if not args.list_unreviewed:
+        report['unreviewedEventImageCount'] = len(report.pop('unreviewedEventImages'))
+    print(json.dumps(report, indent=2))
