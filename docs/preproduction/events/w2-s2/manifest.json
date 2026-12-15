@@ -1,0 +1,199 @@
+{
+  "referenceArt": "reference-art/breathing-apartment.png",
+  "eventId": "w2-s2",
+  "kind": "observation",
+  "sourceDetail": "Bruce practices breathing",
+  "sourcePage": 12,
+  "sourceUrl": "https://en.wikipedia.org/wiki/The_Incredible_Hulk_(film)#Plot",
+  "sceneId": "study-apartment-w2-s2",
+  "asset": {
+    "id": "bruce_apartment_v1",
+    "file": "assets/preproduction/breathing-apartment/breathing-apartment.glb",
+    "sha256": "b1c0615d53a622075c896904efc727a0654942f07bdfaad5f563e18a111c4b96",
+    "bounds": [
+      [
+        -5.0,
+        -0.36,
+        -10.3
+      ],
+      [
+        5.0,
+        4.25,
+        3.3725
+      ]
+    ],
+    "up_axis": "Y",
+    "approach_axis": "+Z",
+    "units": "study metres, non-canonical",
+    "status": "SOURCE_LINKED_STUDY_REVIEW_REQUIRED",
+    "provenance": "Original procedural geometry and textures; underlying franchise rights unresolved",
+    "locators": {
+      "subject": [
+        -0.7,
+        0.95,
+        0.0
+      ]
+    },
+    "limitations": [
+      "Apartment and figure interpretive; breathing displacement is interpretive",
+      "No speech animation",
+      "Visual approval pending"
+    ],
+    "source": "previs/build_breathing_apartment.py",
+    "candidateEvents": [
+      "w2-s2"
+    ]
+  },
+  "cameraContract": "previs/scenes.json",
+  "sceneKey": "bruce_apartment_v1",
+  "intent": "Frame a quiet apartment observation; layout and performance remain interpretive.",
+  "interaction": {
+    "label": "Reveal observation",
+    "locator": [
+      -0.7,
+      1.05,
+      -0.03
+    ],
+    "eye": [
+      1,
+      1.52,
+      1.5
+    ],
+    "target": [
+      -0.7,
+      1.05,
+      -0.03
+    ],
+    "reveal": "Bruce practices breathing."
+  },
+  "limitations": [
+    "Apartment layout and figure interpretive",
+    "Breathing motion not animated",
+    "No exact address or film set verified"
+  ],
+  "panels": [
+    {
+      "slot": 1,
+      "phase": "establish",
+      "camera": {
+        "time": 0,
+        "eye": [
+          2.7,
+          1.65,
+          2.5
+        ],
+        "target": [
+          -0.4,
+          1.1,
+          -0.35
+        ]
+      },
+      "evidence": {
+        "id": "bruce_apartment_v1",
+        "eye": [
+          2.7,
+          -0.29500000000000015,
+          5.96375
+        ],
+        "width": 1440,
+        "height": 900,
+        "drawElements": 11,
+        "nonclearPixels": 1295185,
+        "glError": 0,
+        "triangles": 55102,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)"
+      },
+      "frame": "1.png",
+      "sha256": "9ba07add5e4151424d0f9bce92deda1b4e7ac603500212e747ab4997d81d075d",
+      "browser": "159.0.8154.59",
+      "viewport": [
+        1440,
+        900
+      ],
+      "dpr": 1,
+      "status": "CAPTURED_REVIEW_REQUIRED"
+    },
+    {
+      "slot": 2,
+      "phase": "approach",
+      "camera": {
+        "time": 3.25,
+        "eye": [
+          1.2,
+          1.55,
+          1.65
+        ],
+        "target": [
+          -0.7,
+          1.05,
+          -0.03
+        ]
+      },
+      "evidence": {
+        "id": "bruce_apartment_v1",
+        "eye": [
+          1.2,
+          -0.395,
+          5.11375
+        ],
+        "width": 1440,
+        "height": 900,
+        "drawElements": 11,
+        "nonclearPixels": 1296000,
+        "glError": 0,
+        "triangles": 55102,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)"
+      },
+      "frame": "2.png",
+      "sha256": "586140ff350a3ef42771f2907994f141005ea6929320134ddf0f34c29f7d62ff",
+      "browser": "159.0.8154.59",
+      "viewport": [
+        1440,
+        900
+      ],
+      "dpr": 1,
+      "status": "CAPTURED_REVIEW_REQUIRED"
+    },
+    {
+      "slot": 3,
+      "phase": "hold",
+      "camera": {
+        "time": 5,
+        "eye": [
+          1.0,
+          1.52,
+          1.5
+        ],
+        "target": [
+          -0.7,
+          1.05,
+          -0.03
+        ]
+      },
+      "evidence": {
+        "id": "bruce_apartment_v1",
+        "eye": [
+          1,
+          -0.42500000000000004,
+          4.96375
+        ],
+        "width": 1440,
+        "height": 900,
+        "drawElements": 11,
+        "nonclearPixels": 1296000,
+        "glError": 0,
+        "triangles": 55102,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)"
+      },
+      "frame": "3.png",
+      "sha256": "7d208f03540d749fa3b6d4ecc701bddb92cddef9d7d8669f8d9fb08557299379",
+      "browser": "159.0.8154.59",
+      "viewport": [
+        1440,
+        900
+      ],
+      "dpr": 1,
+      "status": "CAPTURED_REVIEW_REQUIRED"
+    }
+  ]
+}

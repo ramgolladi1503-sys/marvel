@@ -1,0 +1,38 @@
+{
+  "id": "bruce_apartment_v1",
+  "file": "assets/preproduction/breathing-apartment/breathing-apartment.glb",
+  "sha256": "b1c0615d53a622075c896904efc727a0654942f07bdfaad5f563e18a111c4b96",
+  "bounds": [
+    [
+      -5.0,
+      -0.36,
+      -10.3
+    ],
+    [
+      5.0,
+      4.25,
+      3.3725
+    ]
+  ],
+  "up_axis": "Y",
+  "approach_axis": "+Z",
+  "units": "study metres, non-canonical",
+  "status": "SOURCE_LINKED_STUDY_REVIEW_REQUIRED",
+  "provenance": "Original procedural geometry and textures; underlying franchise rights unresolved",
+  "locators": {
+    "subject": [
+      -0.7,
+      0.95,
+      0.0
+    ]
+  },
+  "limitations": [
+    "Apartment and figure interpretive; breathing displacement is interpretive",
+    "No speech animation",
+    "Visual approval pending"
+  ],
+  "source": "previs/build_breathing_apartment.py",
+  "candidateEvents": [
+    "w2-s2"
+  ]
+}

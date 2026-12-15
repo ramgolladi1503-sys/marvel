@@ -1213,5 +1213,79 @@
       "Sealed decorative interpretation only",
       "No hands or theft action depicted"
     ]
+  },
+  "bruce_apartment_v1": {
+    "sceneId": "study-apartment-w2-s2",
+    "eventId": "w2-s2",
+    "status": "PROPOSED_STUDY",
+    "coordinates": "glTF Y-up study metres",
+    "keys": [
+      {
+        "time": 0,
+        "eye": [
+          2.7,
+          1.65,
+          2.5
+        ],
+        "target": [
+          -0.4,
+          1.1,
+          -0.35
+        ]
+      },
+      {
+        "time": 3.25,
+        "eye": [
+          1.2,
+          1.55,
+          1.65
+        ],
+        "target": [
+          -0.7,
+          1.05,
+          -0.03
+        ]
+      },
+      {
+        "time": 5,
+        "eye": [
+          1.0,
+          1.52,
+          1.5
+        ],
+        "target": [
+          -0.7,
+          1.05,
+          -0.03
+        ]
+      }
+    ],
+    "interaction": {
+      "label": "Reveal observation",
+      "locator": [
+        -0.7,
+        1.05,
+        -0.03
+      ],
+      "eye": [
+        1,
+        1.52,
+        1.5
+      ],
+      "target": [
+        -0.7,
+        1.05,
+        -0.03
+      ],
+      "reveal": "Bruce practices breathing."
+    },
+    "fallback": "Source description",
+    "sound": "Muted",
+    "transition": "Wait for explicit visitor navigation; retain companion observation identity.",
+    "limitations": [
+      "Apartment layout and figure interpretive",
+      "Breathing morph is an approximation, not a recorded performance",
+      "No exact address or film set verified"
+    ]
   }
 }

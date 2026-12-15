@@ -619,3 +619,47 @@ Files changed in this checkpoint, with their purpose. Editable contents are in t
 - `previs/stage.js` — Modeling or browser tooling.
 - `previs/verify_evidence_reveal.py` — Modeling or browser tooling.
 - `previs/verify_journey_v2.py` — Modeling or browser tooling.
+
+## Apartment and breathing checkpoint
+
+- `assets/preproduction/breathing-apartment/basalt-albedo.png` — Editable study, texture or provenance.
+- `assets/preproduction/breathing-apartment/basalt-normal.png` — Editable study, texture or provenance.
+- `assets/preproduction/breathing-apartment/breathing-apartment.glb` — Editable study, texture or provenance.
+- `assets/preproduction/breathing-apartment/manifest.json` — Editable study, texture or provenance.
+- `assets/preproduction/breathing-apartment/metal-albedo.png` — Editable study, texture or provenance.
+- `assets/preproduction/breathing-apartment/metal-normal.png` — Editable study, texture or provenance.
+- `assets/preproduction/breathing-apartment/moss-albedo.png` — Editable study, texture or provenance.
+- `assets/preproduction/breathing-apartment/moss-normal.png` — Editable study, texture or provenance.
+- `assets/preproduction/breathing-apartment/sandstone-albedo.png` — Editable study, texture or provenance.
+- `assets/preproduction/breathing-apartment/sandstone-normal.png` — Editable study, texture or provenance.
+- `assets/preproduction/breathing-apartment/water-albedo.png` — Editable study, texture or provenance.
+- `assets/preproduction/breathing-apartment/water-normal.png` — Editable study, texture or provenance.
+- `docs/preproduction/ACCEPTANCE.json` — Review evidence, mapping or documentation.
+- `docs/preproduction/COVERAGE.json` — Review evidence, mapping or documentation.
+- `docs/preproduction/ISSUES.md` — Review evidence, mapping or documentation.
+- `docs/preproduction/NEXT.md` — Review evidence, mapping or documentation.
+- `docs/preproduction/STATUS.md` — Review evidence, mapping or documentation.
+- `docs/preproduction/book-data.js` — Review evidence, mapping or documentation.
+- `docs/preproduction/book.js` — Review evidence, mapping or documentation.
+- `docs/preproduction/events/w2-s2/1.png` — Review evidence, mapping or documentation.
+- `docs/preproduction/events/w2-s2/2.png` — Review evidence, mapping or documentation.
+- `docs/preproduction/events/w2-s2/3.png` — Review evidence, mapping or documentation.
+- `docs/preproduction/events/w2-s2/manifest.json` — Review evidence, mapping or documentation.
+- `docs/preproduction/qa/BREATHING_MORPH_TEST.json` — Review evidence, mapping or documentation.
+- `docs/preproduction/qa/JOURNEY_V2_TESTS.json` — Review evidence, mapping or documentation.
+- `docs/preproduction/qa/STUDY_GLBS.json` — Review evidence, mapping or documentation.
+- `docs/preproduction/reference-art/breathing-apartment.png` — Review evidence, mapping or documentation.
+- `docs/preproduction/reference-art/provenance.json` — Review evidence, mapping or documentation.
+- `docs/preproduction/studies/breathing-motion/inhaled.png` — Review evidence, mapping or documentation.
+- `docs/preproduction/studies/breathing-motion/manifest.json` — Review evidence, mapping or documentation.
+- `docs/preproduction/studies/breathing-motion/neutral.png` — Review evidence, mapping or documentation.
+- `previs/book.py` — Modeling, rendering or browser tooling.
+- `previs/build_breathing_apartment.py` — Modeling, rendering or browser tooling.
+- `previs/capture_apartment_event.py` — Modeling, rendering or browser tooling.
+- `previs/character_mesh_sculpt.py` — Modeling, rendering or browser tooling.
+- `previs/coverage.py` — Modeling, rendering or browser tooling.
+- `previs/scenes.json` — Modeling, rendering or browser tooling.
+- `previs/stage.js` — Modeling, rendering or browser tooling.
+- `previs/verify_breathing.py` — Modeling, rendering or browser tooling.
+- `previs/verify_journey_v2.py` — Modeling, rendering or browser tooling.
+- `renderer.js` — Modeling, rendering or browser tooling.

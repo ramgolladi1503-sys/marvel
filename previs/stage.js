@@ -20,7 +20,8 @@ window.studyReady=false;
  const awards=await (await fetch('../assets/preproduction/awards-hall/manifest.json')).json();
  const evidenceTable=await (await fetch('../assets/preproduction/evidence-table/manifest.json')).json();
  const sealed=await (await fetch('../assets/preproduction/sealed-prop/manifest.json')).json();
- const a=[...manifest.assets,extra,workshop,asgard,wakanda,manhattan,cave,severed,armor,framed,press,road,replacement,sculpt,awards,evidenceTable,sealed].find(x=>x.id===id);
+ const apartment=await (await fetch('../assets/preproduction/breathing-apartment/manifest.json')).json();
+ const a=[...manifest.assets,extra,workshop,asgard,wakanda,manhattan,cave,severed,armor,framed,press,road,replacement,sculpt,awards,evidenceTable,sealed,apartment].find(x=>x.id===id);
  if(!a||!Number.isFinite(angle))throw Error('Unknown asset or invalid angle');
  let calls=0;
  const original=WebGL2RenderingContext.prototype.drawElements;
@@ -58,7 +59,8 @@ window.studyReady=false;
  if(angle&&id==='stark_workshop_study_v1'){eye=M.sub([-4,2.4,4],c);target=M.sub([0,1.2,-2.6],c)}}
  function draw(){calls=0;r.draw(eye,target);}
  draw();
- window.study={id,eye,pose:()=>({eye:eye.slice(),target:target.slice()}),setPose:(p)=>{if(!p||![...p.eye,...p.target].every(Number.isFinite))throw Error('Invalid pose');eye=p.eye.slice();target=p.target.slice();draw()},renderer:r,draw,evidence(){
+ const setMorph=v=>{if(id!=='bruce_apartment_v1'||!Number.isFinite(v)||v<0||v>1)throw Error('Invalid morph');r.morph=v;r.shadowDirty=true;draw()};
+ window.study={id,eye,setMorph,pose:()=>({eye:eye.slice(),target:target.slice()}),setPose:(p)=>{if(!p||![...p.eye,...p.target].every(Number.isFinite))throw Error('Invalid pose');eye=p.eye.slice();target=p.target.slice();draw()},renderer:r,draw,evidence(){
   draw();let g=r.g,w=r.canvas.width,h=r.canvas.height,p=new Uint8Array(w*h*4);
   g.readPixels(0,0,w,h,g.RGBA,g.UNSIGNED_BYTE,p);
   let nonclear=0;for(let i=3;i<p.length;i+=4)if(p[i]>0)nonclear++;
@@ -70,10 +72,10 @@ window.studyReady=false;
  const panel=document.createElement('div');panel.style='position:absolute;bottom:16px;left:16px;background:#07111eea;color:#f4f0e6;padding:14px;font:14px system-ui;border:1px solid #e2b867;max-width:90%';
  panel.innerHTML='<strong>Private geometry study</strong> <button id="play">Play camera</button> <button id="reset">Reset view</button> <label><input id="wire" type="checkbox"> Wireframe</label><p>Drag to orbit · scroll to zoom · visual approval pending</p>';
  document.body.append(panel);
- const initial=eye.slice(),initialTarget=target.slice();let drag=null,token=0,disclosure=null;const initialLamp=r.lampPower;
+ const initial=eye.slice(),initialTarget=target.slice();let drag=null,token=0,disclosure=null,breathToken=0;const initialLamp=r.lampPower;
  const canvas=r.canvas;
  const mix=(a,b,t)=>a.map((v,i)=>v+(b[i]-v)*t);
- panel.querySelector('#reset').onclick=()=>{if(typeof disclosure!=='undefined'&&disclosure)disclosure.hidden=true;r.lampPower=initialLamp;token++;eye=initial.slice();target=initialTarget.slice();draw()};
+ panel.querySelector('#reset').onclick=()=>{breathToken++;if(disclosure)disclosure.hidden=true;if(id==='bruce_apartment_v1')setMorph(0);r.lampPower=initialLamp;token++;eye=initial.slice();target=initialTarget.slice();draw()};
  panel.querySelector('#wire').onchange=e=>{r.wire=e.target.checked;draw()};
  panel.querySelector('#play').onclick=()=>{
   const my=++token,start=performance.now(),from=eye.slice(),at=target.slice();
@@ -88,6 +90,16 @@ window.studyReady=false;
    if(seconds<keys.at(-1).time)requestAnimationFrame(frame)
   }requestAnimationFrame(frame)
  };
+ if(id==='bruce_apartment_v1'){
+  const breathe=document.createElement('button');breathe.textContent='Play breathing study';panel.append(breathe);
+  breathe.onclick=()=>{
+   const my=++breathToken;
+   if(matchMedia('(prefers-reduced-motion: reduce)').matches){setMorph(.5);return}
+   const start=performance.now();
+   function tick(now){if(my!==breathToken)return;const t=Math.min(1,(now-start)/4000);setMorph((1-Math.cos(t*Math.PI*2))*.5);if(t<1)requestAnimationFrame(tick)}
+   requestAnimationFrame(tick);
+  };
+ }
  if(contract?.compareAsset){
   const cmp=document.createElement('button');cmp.textContent='Compare intact';panel.append(cmp);
   let before=null,showBefore=false;

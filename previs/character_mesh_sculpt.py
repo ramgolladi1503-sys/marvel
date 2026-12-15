@@ -4,7 +4,7 @@ The caller supplies mesh emission and material indices. Static posed geometry.
 import math
 import numpy as np
 
-def figure(emit,pipe,origin,rotation,skin,cloth,hair,pose='standing'):
+def figure(emit,pipe,origin,rotation,skin,cloth,hair,pose='standing',eyes_closed=False):
     R=np.asarray(rotation);o=np.asarray(origin)
     def world(v):return o+R@np.asarray(v)
     def face(m,p):emit(m,[world(v) for v in p])
@@ -83,18 +83,25 @@ def figure(emit,pipe,origin,rotation,skin,cloth,hair,pose='standing'):
             jaw=1-.22*math.exp(-((yy-1.485)/.038)**2)
             t=math.asin(max(-.99,min(.99,xx/(.111*r*jaw))))
             return head_point(yy,t)[2]
-        # Almond-shaped inset eye surfaces follow the sculpted sockets.
-        upper=[];lower=[]
-        for u in np.linspace(0,1,17):
-            xx=x+(u-.5)*.044;arc=math.sin(math.pi*u)
-            yy=1.616
-            upper.append((xx,yy+.008*arc,surface_z(xx,yy+.008*arc)+.002))
-            lower.append((xx,yy-.006*arc,surface_z(xx,yy-.006*arc)+.002))
-        for k in range(16):
-            face(15,[upper[k],upper[k+1],lower[k+1],lower[k]])
-        z=surface_z(x,1.616)+.004
-        ell((x,1.616,z),(.006,.006,.0025),hair,16,10)
-        line(upper,.0028,skin,7);line(lower,.0023,skin,7)
+        if eyes_closed:
+            lid=[]
+            for u in np.linspace(0,1,17):
+                xx=x+(u-.5)*.043;yy=1.616-.004*math.sin(math.pi*u)
+                lid.append((xx,yy,surface_z(xx,yy)+.0025))
+            line(lid,.0022,hair,7)
+        else:
+            # Almond-shaped inset eye surfaces follow the sculpted sockets.
+            upper=[];lower=[]
+            for u in np.linspace(0,1,17):
+                xx=x+(u-.5)*.044;arc=math.sin(math.pi*u)
+                yy=1.616
+                upper.append((xx,yy+.008*arc,surface_z(xx,yy+.008*arc)+.002))
+                lower.append((xx,yy-.006*arc,surface_z(xx,yy-.006*arc)+.002))
+            for k in range(16):
+                face(15,[upper[k],upper[k+1],lower[k+1],lower[k]])
+            z=surface_z(x,1.616)+.004
+            ell((x,1.616,z),(.006,.006,.0025),hair,16,10)
+            line(upper,.0028,skin,7);line(lower,.0023,skin,7)
         pts=[]
         for u in np.linspace(0,1,13):
             xx=x+(u-.5)*.052;yy=1.646+.007*math.sin(math.pi*u)
