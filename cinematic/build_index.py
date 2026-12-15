@@ -58,7 +58,8 @@ for manifest in sorted((OUT / 'cinematic-art').rglob('provenance.json')):
 
 for group in (records, worlds):
     for rows in group.values():
-        rows.sort(key=lambda row: Path(row['image']).name not in policy.get('preferredFiles', []))
+        rows.sort(key=lambda row: (Path(row['image']).name not in policy.get('preferredFiles', []),
+                                   'horizontal' not in Path(row['image']).stem))
 
 events = {}
 for eid, contract in contracts.items():
