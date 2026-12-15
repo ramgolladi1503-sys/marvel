@@ -9,3 +9,4 @@ The active review uses 2D diorama artwork. See `CINEMATIC_COVERAGE.json` for the
 - The Sanctum request study has no approved circular replacement. The image tool rejected the attempted generation. Keep that slot unbuilt until a permissible source-grounded concept is available.
 - Flag review checks the exact reviewed image bytes. It does not establish story accuracy, visual approval or rights clearance.
 - Founder approval remains pending. No final website release is authorized by this package.
+- Generated source images are below 8K. `cinematic-qa/art-audit.json` records their native dimensions. The available image generator did not produce native 8K files. Upscaling would change dimensions without adding verified detail. The workspace volume reported 37 GiB free at the last check, so bulk 8K derivatives also need a storage plan.
