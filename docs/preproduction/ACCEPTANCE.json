@@ -11,7 +11,7 @@
     {
       "id": "geometry-render",
       "status": "PASS",
-      "scope": "Inherited browser views and structural validation of 19 original studies",
+      "scope": "Inherited browser views and structural validation of 20 original studies",
       "evidence": "qa/STUDY_GLBS.json"
     },
     {
@@ -35,7 +35,7 @@
     {
       "id": "event-visuals",
       "status": "PARTIAL",
-      "scope": "42 proposed frames of 6417 required; none approved",
+      "scope": "45 proposed frames of 6417 required; none approved",
       "evidence": "COVERAGE.json"
     },
     {
@@ -55,6 +55,12 @@
       "status": "PASS",
       "scope": "Apartment morph framebuffer change, playback and reset only",
       "evidence": "qa/BREATHING_MORPH_TEST.json"
+    },
+    {
+      "id": "storm-motion",
+      "status": "PASS",
+      "scope": "Rain framebuffer, playback, reveal and reset only",
+      "evidence": "qa/STORM_MOTION_TEST.json"
     }
   ]
 }

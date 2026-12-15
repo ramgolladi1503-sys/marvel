@@ -1435,5 +1435,79 @@
       "Recognition is a static sightline study",
       "No character performance animation"
     ]
+  },
+  "storm_shelter_v1": {
+    "sceneId": "study-storm-shelter-w2-s4",
+    "eventId": "w2-s4",
+    "status": "PROPOSED_STUDY",
+    "coordinates": "glTF Y-up study metres",
+    "keys": [
+      {
+        "time": 0,
+        "eye": [
+          -4.2,
+          2.4,
+          -4.8
+        ],
+        "target": [
+          -0.2,
+          1.7,
+          1.5
+        ]
+      },
+      {
+        "time": 3.25,
+        "eye": [
+          -3.4,
+          2.1,
+          -3.1
+        ],
+        "target": [
+          -0.3,
+          1.7,
+          1.4
+        ]
+      },
+      {
+        "time": 5,
+        "eye": [
+          -3.0,
+          2.0,
+          -2.6
+        ],
+        "target": [
+          -0.4,
+          1.65,
+          1.3
+        ]
+      }
+    ],
+    "interaction": {
+      "label": "Reveal observation",
+      "locator": [
+        -0.5,
+        1.4,
+        1
+      ],
+      "eye": [
+        -3,
+        2,
+        -2.6
+      ],
+      "target": [
+        -0.4,
+        1.65,
+        1.3
+      ],
+      "reveal": "Hulk shelters Betty from a storm."
+    },
+    "fallback": "Source description",
+    "sound": "Muted",
+    "transition": "Companion observation gallery only; wait for explicit navigation.",
+    "limitations": [
+      "Cave and figures interpretive; likeness unverified",
+      "Shelter pose is static",
+      "Rain motion is a visual approximation"
+    ]
   }
 }

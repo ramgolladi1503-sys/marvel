@@ -739,3 +739,45 @@ Files changed in this checkpoint, with their purpose. Editable contents are in t
 - `previs/scenes.json` — Campus modeling, capture or review evidence.
 - `previs/stage.js` — Campus modeling, capture or review evidence.
 - `previs/verify_journey_v2.py` — Campus modeling, capture or review evidence.
+
+## Storm shelter checkpoint
+
+- `assets/preproduction/storm-shelter/basalt-albedo.png` — Editable cave geometry, texture or provenance.
+- `assets/preproduction/storm-shelter/basalt-normal.png` — Editable cave geometry, texture or provenance.
+- `assets/preproduction/storm-shelter/manifest.json` — Editable cave geometry, texture or provenance.
+- `assets/preproduction/storm-shelter/metal-albedo.png` — Editable cave geometry, texture or provenance.
+- `assets/preproduction/storm-shelter/metal-normal.png` — Editable cave geometry, texture or provenance.
+- `assets/preproduction/storm-shelter/moss-albedo.png` — Editable cave geometry, texture or provenance.
+- `assets/preproduction/storm-shelter/moss-normal.png` — Editable cave geometry, texture or provenance.
+- `assets/preproduction/storm-shelter/sandstone-albedo.png` — Editable cave geometry, texture or provenance.
+- `assets/preproduction/storm-shelter/sandstone-normal.png` — Editable cave geometry, texture or provenance.
+- `assets/preproduction/storm-shelter/storm-shelter.glb` — Editable cave geometry, texture or provenance.
+- `assets/preproduction/storm-shelter/water-albedo.png` — Editable cave geometry, texture or provenance.
+- `assets/preproduction/storm-shelter/water-normal.png` — Editable cave geometry, texture or provenance.
+- `docs/preproduction/ACCEPTANCE.json` — Storm modeling, rendering or review evidence.
+- `docs/preproduction/COVERAGE.json` — Storm modeling, rendering or review evidence.
+- `docs/preproduction/ISSUES.md` — Storm modeling, rendering or review evidence.
+- `docs/preproduction/NEXT.md` — Storm modeling, rendering or review evidence.
+- `docs/preproduction/STATUS.md` — Storm modeling, rendering or review evidence.
+- `docs/preproduction/book-data.js` — Storm modeling, rendering or review evidence.
+- `docs/preproduction/book.js` — Storm modeling, rendering or review evidence.
+- `docs/preproduction/events/w2-s4/1.png` — Storm modeling, rendering or review evidence.
+- `docs/preproduction/events/w2-s4/2.png` — Storm modeling, rendering or review evidence.
+- `docs/preproduction/events/w2-s4/3.png` — Storm modeling, rendering or review evidence.
+- `docs/preproduction/events/w2-s4/manifest.json` — Storm modeling, rendering or review evidence.
+- `docs/preproduction/qa/BREATHING_MORPH_TEST.json` — Storm modeling, rendering or review evidence.
+- `docs/preproduction/qa/JOURNEY_V2_TESTS.json` — Storm modeling, rendering or review evidence.
+- `docs/preproduction/qa/STORM_MOTION_TEST.json` — Storm modeling, rendering or review evidence.
+- `docs/preproduction/qa/STUDY_GLBS.json` — Storm modeling, rendering or review evidence.
+- `docs/preproduction/reference-art/provenance.json` — Storm modeling, rendering or review evidence.
+- `docs/preproduction/reference-art/storm-shelter.png` — Storm modeling, rendering or review evidence.
+- `previs/book.py` — Storm modeling, rendering or review evidence.
+- `previs/build_storm_shelter.py` — Storm modeling, rendering or review evidence.
+- `previs/capture_storm_event.py` — Storm modeling, rendering or review evidence.
+- `previs/character_mesh_sculpt.py` — Storm modeling, rendering or review evidence.
+- `previs/coverage.py` — Storm modeling, rendering or review evidence.
+- `previs/scenes.json` — Storm modeling, rendering or review evidence.
+- `previs/stage.js` — Storm modeling, rendering or review evidence.
+- `previs/verify_journey_v2.py` — Storm modeling, rendering or review evidence.
+- `previs/verify_storm.py` — Storm modeling, rendering or review evidence.
+- `renderer.js` — Storm modeling, rendering or review evidence.

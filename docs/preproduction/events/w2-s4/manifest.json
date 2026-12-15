@@ -1,0 +1,199 @@
+{
+  "referenceArt": "reference-art/storm-shelter.png",
+  "eventId": "w2-s4",
+  "kind": "observation",
+  "sourceDetail": "Hulk shelters Betty from a storm",
+  "sourcePage": 12,
+  "sourceUrl": "https://en.wikipedia.org/wiki/The_Incredible_Hulk_(film)#Plot",
+  "sceneId": "study-storm-shelter-w2-s4",
+  "asset": {
+    "id": "storm_shelter_v1",
+    "file": "assets/preproduction/storm-shelter/storm-shelter.glb",
+    "sha256": "4a3148e6530400e4ec6749f758ade94ef24b2e07d785f36b40d37b48085ccdd2",
+    "bounds": [
+      [
+        -28.0,
+        -3.3449178319770794,
+        -10.402034177594272
+      ],
+      [
+        28.0,
+        6.667710367865494,
+        26.0
+      ]
+    ],
+    "up_axis": "Y",
+    "approach_axis": "+Z",
+    "units": "study metres, non-canonical",
+    "status": "SOURCE_LINKED_STUDY_REVIEW_REQUIRED",
+    "provenance": "Original procedural geometry and textures; underlying franchise rights unresolved",
+    "locators": {
+      "shelter": [
+        -0.5,
+        1.4,
+        1.0
+      ]
+    },
+    "limitations": [
+      "Cave and figures interpretive",
+      "Storm and performance are static",
+      "Venue and likeness unverified"
+    ],
+    "source": "previs/build_storm_shelter.py",
+    "candidateEvents": [
+      "w2-s4"
+    ]
+  },
+  "cameraContract": "previs/scenes.json",
+  "sceneKey": "storm_shelter_v1",
+  "intent": "Frame a storm shelter sightline; cave and performance remain interpretive.",
+  "interaction": {
+    "label": "Reveal observation",
+    "locator": [
+      -0.5,
+      1.4,
+      1
+    ],
+    "eye": [
+      -3,
+      2,
+      -2.6
+    ],
+    "target": [
+      -0.4,
+      1.65,
+      1.3
+    ],
+    "reveal": "Hulk shelters Betty from a storm."
+  },
+  "limitations": [
+    "Cave and figures interpretive; likeness unverified",
+    "Shelter pose is static",
+    "Rain motion is a visual approximation"
+  ],
+  "panels": [
+    {
+      "slot": 1,
+      "phase": "establish",
+      "camera": {
+        "time": 0,
+        "eye": [
+          -4.2,
+          2.4,
+          -4.8
+        ],
+        "target": [
+          -0.2,
+          1.7,
+          1.5
+        ]
+      },
+      "evidence": {
+        "id": "storm_shelter_v1",
+        "eye": [
+          -4.2,
+          0.7386037320557926,
+          -12.598982911202864
+        ],
+        "width": 1440,
+        "height": 900,
+        "drawElements": 10,
+        "nonclearPixels": 1113643,
+        "glError": 0,
+        "triangles": 123326,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)"
+      },
+      "frame": "1.png",
+      "sha256": "68290e3d236f3c2f5300b8948b94eae5fc4fab6822e7eaf5d7045ac1e91e2f1b",
+      "browser": "159.0.8154.59",
+      "viewport": [
+        1440,
+        900
+      ],
+      "dpr": 1,
+      "status": "CAPTURED_REVIEW_REQUIRED"
+    },
+    {
+      "slot": 2,
+      "phase": "approach",
+      "camera": {
+        "time": 3.25,
+        "eye": [
+          -3.4,
+          2.1,
+          -3.1
+        ],
+        "target": [
+          -0.3,
+          1.7,
+          1.4
+        ]
+      },
+      "evidence": {
+        "id": "storm_shelter_v1",
+        "eye": [
+          -3.4,
+          0.4386037320557927,
+          -10.898982911202864
+        ],
+        "width": 1440,
+        "height": 900,
+        "drawElements": 10,
+        "nonclearPixels": 1080391,
+        "glError": 0,
+        "triangles": 123326,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)"
+      },
+      "frame": "2.png",
+      "sha256": "a39ce921adbf266f3bc32bdf531af21b297b42688d9b62269e5c486bdd027a02",
+      "browser": "159.0.8154.59",
+      "viewport": [
+        1440,
+        900
+      ],
+      "dpr": 1,
+      "status": "CAPTURED_REVIEW_REQUIRED"
+    },
+    {
+      "slot": 3,
+      "phase": "hold",
+      "camera": {
+        "time": 5,
+        "eye": [
+          -3.0,
+          2.0,
+          -2.6
+        ],
+        "target": [
+          -0.4,
+          1.65,
+          1.3
+        ]
+      },
+      "evidence": {
+        "id": "storm_shelter_v1",
+        "eye": [
+          -3,
+          0.33860373205579264,
+          -10.398982911202864
+        ],
+        "width": 1440,
+        "height": 900,
+        "drawElements": 10,
+        "nonclearPixels": 1063172,
+        "glError": 0,
+        "triangles": 123326,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)"
+      },
+      "frame": "3.png",
+      "sha256": "460c96d1ed497451d328959858603797b8906e2cd9a757db5f82b9747c768cb9",
+      "browser": "159.0.8154.59",
+      "viewport": [
+        1440,
+        900
+      ],
+      "dpr": 1,
+      "status": "CAPTURED_REVIEW_REQUIRED"
+    }
+  ]
+}

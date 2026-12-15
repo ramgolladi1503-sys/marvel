@@ -23,7 +23,8 @@ window.studyReady=false;
  const apartment=await (await fetch('../assets/preproduction/breathing-apartment/manifest.json')).json();
  const factory=await (await fetch('../assets/preproduction/factory-observation/manifest.json')).json();
  const campus=await (await fetch('../assets/preproduction/campus-recognition/manifest.json')).json();
- const a=[...manifest.assets,extra,workshop,asgard,wakanda,manhattan,cave,severed,armor,framed,press,road,replacement,sculpt,awards,evidenceTable,sealed,apartment,factory,campus].find(x=>x.id===id);
+ const storm=await (await fetch('../assets/preproduction/storm-shelter/manifest.json')).json();
+ const a=[...manifest.assets,extra,workshop,asgard,wakanda,manhattan,cave,severed,armor,framed,press,road,replacement,sculpt,awards,evidenceTable,sealed,apartment,factory,campus,storm].find(x=>x.id===id);
  if(!a||!Number.isFinite(angle))throw Error('Unknown asset or invalid angle');
  let calls=0;
  const original=WebGL2RenderingContext.prototype.drawElements;
@@ -42,6 +43,7 @@ window.studyReady=false;
  if(id==='framed_reactor_v1'){r.lampPos=M.sub([0,3.1,-2.8],c);r.lampPower=4}
  if(['stark_cave_device_v1','stark_cave_armor_v1'].includes(id)){r.lampPos=M.sub(id==='stark_cave_armor_v1'?[-2.9,2.6,-6.5]:[-2.1,2.6,.0],c);r.lampPower=5;document.body.style.background='#1d1712'}
  if(id==='stark_roadside_v1'){r.fogDensity=.004;r.fogColor=[.76,.66,.54];document.body.style.background='linear-gradient(#607d98,#dbc5a8 68%,#b09a7d)'}
+ if(id==='storm_shelter_v1'){r.lampPos=M.sub([0,4,8],c);r.lampColor=[.53,.72,1];r.lampPower=16;r.fogDensity=.012;r.fogColor=[.50,.60,.68];document.body.style.background='linear-gradient(#52677b,#a4b0b5)'}
  if(id==='campus_recognition_v1'){r.fogDensity=.008;r.fogColor=[.68,.74,.76];document.body.style.background='linear-gradient(#7895aa,#d6c9ae)'}
  if(['asgard_arrival_v2','wakanda_valley_v2','manhattan_2012_v2','asgard_severed_v1'].includes(id)){
   r.fogDensity=.0025;r.fogColor=[.65,.75,.80];
@@ -78,7 +80,7 @@ window.studyReady=false;
  const initial=eye.slice(),initialTarget=target.slice();let drag=null,token=0,disclosure=null,breathToken=0;const initialLamp=r.lampPower;
  const canvas=r.canvas;
  const mix=(a,b,t)=>a.map((v,i)=>v+(b[i]-v)*t);
- panel.querySelector('#reset').onclick=()=>{breathToken++;if(disclosure)disclosure.hidden=true;if(id==='bruce_apartment_v1')setMorph(0);r.lampPower=initialLamp;token++;eye=initial.slice();target=initialTarget.slice();draw()};
+ panel.querySelector('#reset').onclick=()=>{breathToken++;r.rainTime=0;if(disclosure)disclosure.hidden=true;if(id==='bruce_apartment_v1')setMorph(0);r.lampPower=initialLamp;token++;eye=initial.slice();target=initialTarget.slice();draw()};
  panel.querySelector('#wire').onchange=e=>{r.wire=e.target.checked;draw()};
  panel.querySelector('#play').onclick=()=>{
   const my=++token,start=performance.now(),from=eye.slice(),at=target.slice();
@@ -93,6 +95,15 @@ window.studyReady=false;
    if(seconds<keys.at(-1).time)requestAnimationFrame(frame)
   }requestAnimationFrame(frame)
  };
+ if(id==='storm_shelter_v1'){
+  const rain=document.createElement('button');rain.textContent='Play storm study';panel.append(rain);
+  rain.onclick=()=>{
+   const my=++breathToken,start=performance.now();
+   if(matchMedia('(prefers-reduced-motion: reduce)').matches){r.rainTime=.7;draw();return}
+   function tick(now){if(my!==breathToken)return;r.rainTime=Math.min(5,(now-start)/1000);draw();if(r.rainTime<5)requestAnimationFrame(tick)}
+   requestAnimationFrame(tick)
+  };
+ }
  if(id==='bruce_apartment_v1'){
   const breathe=document.createElement('button');breathe.textContent='Play breathing study';panel.append(breathe);
   breathe.onclick=()=>{

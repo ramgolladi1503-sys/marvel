@@ -1,0 +1,38 @@
+{
+  "id": "storm_shelter_v1",
+  "file": "assets/preproduction/storm-shelter/storm-shelter.glb",
+  "sha256": "4a3148e6530400e4ec6749f758ade94ef24b2e07d785f36b40d37b48085ccdd2",
+  "bounds": [
+    [
+      -28.0,
+      -3.3449178319770794,
+      -10.402034177594272
+    ],
+    [
+      28.0,
+      6.667710367865494,
+      26.0
+    ]
+  ],
+  "up_axis": "Y",
+  "approach_axis": "+Z",
+  "units": "study metres, non-canonical",
+  "status": "SOURCE_LINKED_STUDY_REVIEW_REQUIRED",
+  "provenance": "Original procedural geometry and textures; underlying franchise rights unresolved",
+  "locators": {
+    "shelter": [
+      -0.5,
+      1.4,
+      1.0
+    ]
+  },
+  "limitations": [
+    "Cave and figures interpretive",
+    "Storm and performance are static",
+    "Venue and likeness unverified"
+  ],
+  "source": "previs/build_storm_shelter.py",
+  "candidateEvents": [
+    "w2-s4"
+  ]
+}

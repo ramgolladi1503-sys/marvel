@@ -4,7 +4,7 @@ The caller supplies mesh emission and material indices. Static posed geometry.
 import math
 import numpy as np
 
-def figure(emit,pipe,origin,rotation,skin,cloth,hair,pose='standing',eyes_closed=False,hair_style='short'):
+def figure(emit,pipe,origin,rotation,skin,cloth,hair,pose='standing',eyes_closed=False,hair_style='short',muscular=False):
     R=np.asarray(rotation);o=np.asarray(origin)
     def world(v):return o+R@np.asarray(v)
     def face(m,p):emit(m,[world(v) for v in p])
@@ -39,16 +39,39 @@ def figure(emit,pipe,origin,rotation,skin,cloth,hair,pose='standing',eyes_closed
         for a,b in zip(rows,rows[1:]):
             for k in range(14):q=(k+1)%14;face(m,[a[k],a[q],b[q],b[k]])
         face(m,rows[-1])
-    # Tailored torso and fabric folds.
-    loft([(.79,.17,.115,0,0),(.86,.19,.12,0,0),(.99,.16,.10,0,0),
-          (1.12,.19,.115,0,0),(1.27,.235,.13,0,0),(1.34,.22,.12,0,0),
-          (1.39,.12,.09,0,0)],cloth,32,.025)
+    if muscular:
+        # Continuous sculpted torso surface with broad shoulders and soft muscle forms.
+        rows=[]
+        for j in range(49):
+            y=.79+.60*j/48
+            ys=[.79,.86,.99,1.12,1.27,1.34,1.39]
+            rx=np.interp(y,ys,[.18,.21,.18,.235,.29,.27,.12])
+            rz=np.interp(y,ys,[.12,.135,.12,.145,.16,.14,.09])
+            row=[]
+            for k in range(64):
+                t=math.tau*k/64;x=rx*math.cos(t);z=rz*math.sin(t)
+                front=max(0,math.sin(t))**4
+                relief=0
+                for side in [-1,1]:
+                    relief+=.032*math.exp(-((x-side*.12)/.095)**2-((y-1.24)/.075)**2)
+                    for yy in [1.04,1.12,1.19]:
+                        relief+=.012*math.exp(-((x-side*.06)/.045)**2-((y-yy)/.043)**2)
+                back=max(0,-math.sin(t))**4
+                scap=.025*math.exp(-((abs(x)-.13)/.09)**2-((y-1.23)/.12)**2)
+                row.append((x,y,z+front*relief-back*scap))
+            rows.append(row)
+        for a,b in zip(rows,rows[1:]):
+            for k in range(64):q=(k+1)%64;face(skin,[a[k],a[q],b[q],b[k]])
+    else:
+        # Tailored torso and fabric folds.
+        loft([(.79,.17,.115,0,0),(.86,.19,.12,0,0),(.99,.16,.10,0,0),
+              (1.12,.19,.115,0,0),(1.27,.235,.13,0,0),(1.34,.22,.12,0,0),
+              (1.39,.12,.09,0,0)],cloth,32,.025)
+        line([(0,.84,.12),(0,1.07,.12),(0,1.34,.12)],.008,cloth)
+        for x in [-.115,.115]:
+            face(cloth,[(x-.06,1.19,.119),(x+.06,1.19,.119),(x+.06,1.29,.125),(x-.06,1.29,.125)])
+            line([(x-.055,1.265,.13),(x+.055,1.265,.13)],.005,hair)
     loft([(1.35,.082,.075,0,0),(1.49,.075,.065,0,0)],skin)
-    # Seams and breast pockets.
-    line([(0,.84,.12),(0,1.07,.12),(0,1.34,.12)],.008,cloth)
-    for x in [-.115,.115]:
-        face(cloth,[(x-.06,1.19,.119),(x+.06,1.19,.119),(x+.06,1.29,.125),(x-.06,1.29,.125)])
-        line([(x-.055,1.265,.13),(x+.055,1.265,.13)],.005,hair)
     # Continuous facial surface with sculpted brow, sockets, cheeks, nose and jaw.
     # Features displace the same surface, so they share the head topology.
     def gauss(x,y,cx,cy,sx,sy):
@@ -161,24 +184,26 @@ def figure(emit,pipe,origin,rotation,skin,cloth,hair,pose='standing',eyes_closed
     for x in [-.092,.092]:
         if pose=='seated':
             limb([(x,.85,0),(x*1.05,.82,.22),(x*1.07,.78,.43),(x*1.09,.56,.44),(x*1.12,.40,.43)],[.108,.099,.076,.073,.056],cloth)
-            ell((x*1.12,.38,.49),(.078,.083,.17),hair)
+            ell((x*1.12,.38,.49),(.078,.083,.17),skin if muscular else hair)
         else:
             limb([(x,.85,0),(x*1.08,.64,.012),(x*1.05,.45,.018),(x*1.09,.24,0),(x*1.12,.10,0)],[.108,.099,.076,.073,.056],cloth)
-            ell((x*1.12,.08,.064),(.078,.083,.17),hair)
-            line([(x*1.12-.06,.12,.08),(x*1.12,.14,.15),(x*1.12+.06,.12,.08)],.008,cloth)
+            ell((x*1.12,.08,.064),(.078,.083,.17),skin if muscular else hair)
+            if not muscular:line([(x*1.12-.06,.12,.08),(x*1.12,.14,.15),(x*1.12+.06,.12,.08)],.008,cloth)
     # Arms either hang at the sides or reach forward toward the examination.
     for side in [-1,1]:
-        shoulder=[side*.21,1.31,0]
+        shoulder=[side*(.27 if muscular else .21),1.31,0]
         if pose=='seated':
             elbow=[side*.27,1.04,.13];wrist=[side*.13,.91,.31]
         elif pose=='reaching':
             elbow=[side*.24,1.22,.28];wrist=[side*.12,1.25,.53]
         else:
             elbow=[side*.29,1.08,.015];wrist=[side*.29,.89,.07]
+        if muscular:
+            ell((side*.265,1.30,0),(.125,.13,.13),skin,24,16)
         mid=(np.array(shoulder)+np.array(elbow))/2
-        limb([shoulder,mid,elbow],[.085,.073,.061],cloth)
+        limb([shoulder,mid,elbow],[.125,.115,.085] if muscular else [.085,.073,.061],skin if muscular else cloth)
         mid=(np.array(elbow)+np.array(wrist))/2
-        limb([elbow,mid,wrist],[.059,.052,.036],skin)
+        limb([elbow,mid,wrist],[.085,.079,.045] if muscular else [.059,.052,.036],skin)
         w=np.array(wrist)
         if pose=='reaching':
             ell(w+[0,-.025,.04],(.042,.027,.072),skin)
