@@ -13,6 +13,7 @@ blocked_hashes = set(policy['blockedSha256'])
 blocked_paths = set(policy['blockedPaths'])
 seals = read(ROOT / 'cinematic/reviewed-art.json')
 contracts = read(ROOT / 'data/R15_scene_contracts.json')
+blocked_scenes = read(ROOT / 'cinematic/blocked-scenes.json')
 interactions = read(ROOT / 'data/R10_interactions.json')
 chapters = read(ROOT / 'data/r6_shooting_registry.json')['chapters']
 titles = {x['id']: x['title'] for x in chapters}
@@ -73,7 +74,8 @@ for eid, contract in contracts.items():
         'next': interaction.get('next'), 'previous': interaction.get('previous'),
         'related': [{'target': x['target'], 'relationship': x.get('relationship'),
                      'gate': x.get('gate')} for x in interaction.get('related', [])],
-        'art': records.get(eid, []), 'status': 'ART_PROPOSED' if eid in records else 'ART_UNBUILT'
+        'art': records.get(eid, []), 'status': 'ART_PROPOSED' if eid in records else 'ART_BLOCKED' if eid in blocked_scenes else 'ART_UNBUILT',
+        'blockReason': blocked_scenes.get(eid) if eid not in records else None
     }
 world_links = {}
 for world, terms in {'asgard': ['asgard'], 'wakanda': ['wakanda'],
@@ -88,6 +90,7 @@ summary = {'mode': data['mode'], 'titles': len(titles), 'events': len(events),
            'requiredPanelSlots': len(events) * 3, 'eventsWithDiorama': len(records),
            'dioramaImages': sum(map(len, records.values())), 'dioramaWorlds': len(worlds),
            'eventsWithoutDiorama': len(events) - len(records),
+           'blockedOrExcludedEvents': sum(e['status'] == 'ART_BLOCKED' for e in events.values()),
            'proposedFramingSlots': len(records) * 3, 'approvedPanels': 0, 'issues': issues,
            'note': 'Framing phases reuse one image. Independent shots and founder approval remain open.'}
 (OUT / 'CINEMATIC_COVERAGE.json').write_text(json.dumps(summary, indent=2) + '\n')

@@ -21,6 +21,7 @@ for chapter in source:
             panels.append({
                 'id': f'{eid}/{slot}', 'eventId': eid, 'kind': event['kind'],
                 'phase': phase, 'status': 'FRAMING_PROPOSED' if image else 'UNBUILT',
+                'blockReason': event.get('blockReason'),
                 'image': image['image'] if image else None,
                 'imageSha256': image['sha256'] if image else None,
                 'independentShot': False,
