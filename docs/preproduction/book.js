@@ -20,7 +20,9 @@ function render(){
   let imgs=el('div',undefined,'images');imgs.append(img(x.desktop,'Desktop proposal'),img(x.mobile,'Mobile proposal'));d.append(imgs,link('Open editable board',x.board),el('p',x.camera_brief));
   d.append(el('h3','Declared transitions'));
   for(const edge of x.edges){
-   let c=card(edge.id+' · '+edge.action,edge.mode+' · '+edge.duration_ms+' ms. '+edge.phases[1].instruction);let strip=el('div',undefined,'strip');for(let v of ['Start '+x.id,'Change · cut','Hold '+edge.destination])strip.append(el('span',v));c.append(strip,button('View destination '+edge.destination,()=>pick(edge.destination)));d.append(c)
+   let c=card(edge.id+' · '+edge.action,edge.mode+' · '+edge.duration_ms+' ms. '+edge.phases[1].instruction);let strip=el('div',undefined,'strip');for(let v of ['Start '+x.id,'Change · cut','Hold '+edge.destination])strip.append(el('span',v));c.append(strip);
+   if(edge.strips)c.append(link('Desktop strip',edge.strips.desktop),el('br'),link('Mobile strip',edge.strips.mobile),el('br'));
+   c.append(button('View destination '+edge.destination,()=>pick(edge.destination)));d.append(c)
   }
   if(['02','06','07','08','09','10','11'].includes(x.id)){
    d.append(el('h3','Opening reference art · creative targets'));
@@ -46,11 +48,20 @@ function showEvent(d,id){
  let s=B.scenes[id];if(!s)return;
  let old=document.getElementById('event-detail');if(old)old.remove();
  let c=el('div',undefined,'card');c.id='event-detail';c.append(el('div',s.kind+' · '+s.id,'tag'),el('h2',s.source_detail),link('Source · Bible page '+s.source_page,s.plot_source),el('p','Location proposal: '+s.location),el('p','Direction status: '+s.direction_status));
- let strip=el('div',undefined,'strip');for(let phase of ['Establish','Approach','Hold'])strip.append(el('span',phase+' · UNBUILT'));c.append(strip);
+ let strip=el('div',undefined,'strip');for(let phase of ['Establish','Approach','Hold'])strip.append(el('span',phase+(['w1-s2','w1-1','w1-2','w1-4','w1-s7','w4-9','w1-7','w1-11'].includes(id)?' · PROPOSED':' · UNBUILT')));c.append(strip);
  for(const [k,v] of [['Opening',s.opening_frame],['Movement',s.camera_movement],['Hold',s.hold_frame],['Action',s.visitor_action],['Exit',s.exit_transition],['Requirements',s.build_requirements]])c.append(card(k,v));
  c.append(el('p','Candidate geometry is not verified for this event.'));
  if(s.primary_asset){c.append(button('Inspect candidate '+s.primary_asset,()=>{mode='assets';pick(s.primary_asset)}));if(B.captures[s.primary_asset])c.append(img(B.captures[s.primary_asset],'Candidate geometry study'))}
  if(id==='w4-9'){c.append(link('Proposed severed bridge study · unverified','../../previs/stage.html?id=severed_causeway_v1&ui=1'))}
+ if(['w1-1','w1-2','w1-4','w1-s7','w4-9','w1-7','w1-11','w1-s2'].includes(id)){
+  c.append(el('h3','Proposed browser frames · review required'));
+  let frames=el('div',undefined,'images');
+  for(let n=1;n<=3;n++)frames.append(img('events/'+id+'/'+n+'.png','Proposed frame '+n));
+  const studyIds={'w1-s2':'workshop_replacement_v1','w1-1':'stark_roadside_v1','w1-2':'stark_cave_device_v1','w1-4':'stark_cave_armor_v1','w1-s7':'framed_reactor_v1','w4-9':'asgard_severed_v1','w1-7':'stark_press_room_v1','w1-11':'stark_press_room_v1'};
+  const ref=id==='w1-1'?'roadside':id==='w4-9'?'asgard-break':['w1-7','w1-11','w1-s2'].includes(id)?'press-room':id;
+  c.append(el('h3','Creative reference · AI-generated'),img('reference-art/'+ref+'.png','Reference art, not a render'));
+  c.append(frames,link('Frame manifest','events/'+id+'/manifest.json'),el('br'),link('Play camera study','../../previs/stage.html?id='+studyIds[id]+'&ui=1'+(id==='w1-11'?'&scene=press-public':'')));
+ }
  c.append(el('h3','Source relationships'));
  for(let l of s.source_links||[])c.append(button(l.relationship+' · '+l.target,()=>goEvent(l.target)));
  d.append(c);c.scrollIntoView({block:'nearest'});

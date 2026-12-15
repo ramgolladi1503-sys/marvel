@@ -2,14 +2,13 @@
   "disposition": "HOLD",
   "founderApproval": "PENDING",
   "gates": [
-    {"id":"source-integrity","status":"PASS","scope":"Atlas event IDs, detail equality, recap/observation separation and link targets","evidence":"qa/REVIEW_TESTS.json"},
-    {"id":"geometry-render","status":"PASS","scope":"172 inherited study views and four new study views; no artistic certification","evidence":"qa/GEOMETRY_BROWSER.json"},
-    {"id":"camera-interaction","status":"PASS","scope":"Study camera movement, reset, orbit, wireframe and locator action","evidence":"qa/REVIEW_TESTS.json"},
-    {"id":"pilot-gating","status":"PASS","scope":"Inherited local pilot permission cancel, two-shot navigation, inspect, back, reset and mobile catalogue","evidence":"qa/PILOT_LOCAL_TESTS.json"},
-    {"id":"baseline-app","status":"PASS","scope":"Inherited app lint, build, Vitest and Playwright in isolated copy","evidence":"qa/loreverse-playwright.log"},
-    {"id":"cinematic-visual","status":"FAIL","scope":"Studies lack the required cinematic detail and setting fidelity","evidence":"ISSUES.md"},
-    {"id":"event-visuals","status":"NOT RUN","scope":"6,417 individual panels and event-specific scene certification","evidence":"EVENT_QUEUE.json"},
-    {"id":"independent-visual-review","status":"NOT RUN","scope":"Independent creative reviewer and founder approval unavailable","evidence":"FINAL_REVIEW.md"},
-    {"id":"device-performance","status":"NOT RUN","scope":"Physical-device 30-second performance and recovery tests","evidence":"ISSUES.md"}
+    {"id":"source-integrity","status":"PASS","scope":"Indexed IDs, source links and recap separation","evidence":"qa/REVIEW_TESTS.json"},
+    {"id":"geometry-render","status":"PASS","scope":"Inherited browser views and structural validation of 12 original studies","evidence":"qa/STUDY_GLBS.json"},
+    {"id":"journey","status":"PASS","scope":"Limited captured studies, permission cancel, camera motion and pose restoration","evidence":"qa/JOURNEY_V2_TESTS.json"},
+    {"id":"pilot-gating","status":"PASS","scope":"Inherited local pilot only","evidence":"qa/PILOT_LOCAL_TESTS.json"},
+    {"id":"cinematic-visual","status":"FAIL","scope":"Studies remain simplified and lack complete location fidelity","evidence":"ISSUES.md"},
+    {"id":"event-visuals","status":"PARTIAL","scope":"24 proposed frames of 6417 required; none approved","evidence":"COVERAGE.json"},
+    {"id":"independent-visual-review","status":"NOT RUN","scope":"Independent creative review and founder approval","evidence":"FINAL_REVIEW.md"},
+    {"id":"device-performance","status":"NOT RUN","scope":"Physical-device performance and recovery","evidence":"ISSUES.md"}
   ]
 }

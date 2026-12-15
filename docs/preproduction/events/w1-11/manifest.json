@@ -1,0 +1,199 @@
+{
+  "referenceArt": "reference-art/press-room.png",
+  "eventId": "w1-11",
+  "kind": "recap",
+  "sourceDetail": "Tony goes public",
+  "sourcePage": 11,
+  "sourceUrl": "https://en.wikipedia.org/wiki/Iron_Man_(2008_film)#Plot",
+  "sceneId": "study-press-w1-11",
+  "asset": {
+    "id": "stark_press_room_v1",
+    "file": "assets/preproduction/press-room/press-room.glb",
+    "sha256": "f7e389f2a9f5a3851af6a03b3ccfd4a1efa2a72b136eda5589ac5dd01d86ced8",
+    "bounds": [
+      [
+        -8.0,
+        -0.42000000000000004,
+        -10.0
+      ],
+      [
+        8.190000000000003,
+        5.1,
+        10.0
+      ]
+    ],
+    "up_axis": "Y",
+    "approach_axis": "+Z",
+    "units": "study metres, non-canonical",
+    "status": "SOURCE_LINKED_STUDY_REVIEW_REQUIRED",
+    "provenance": "Original procedural geometry and textures; underlying franchise rights unresolved",
+    "locators": {
+      "lectern": [
+        0,
+        1.6,
+        -5.3
+      ]
+    },
+    "limitations": [
+      "Venue and figure interpretive",
+      "No speech animation",
+      "Visual approval pending"
+    ],
+    "source": "previs/build_press_room.py",
+    "candidateEvents": [
+      "w1-7",
+      "w1-11"
+    ]
+  },
+  "cameraContract": "previs/scenes.json",
+  "sceneKey": "press-public",
+  "intent": "Frame the speaker and press-room context; venue and staging are proposed.",
+  "interaction": {
+    "label": "Inspect lectern",
+    "locator": [
+      0,
+      1.6,
+      -5.3
+    ],
+    "eye": [
+      1,
+      1.95,
+      -3.8
+    ],
+    "target": [
+      0,
+      1.8,
+      -5.3
+    ]
+  },
+  "limitations": [
+    "Venue and speaker interpretive",
+    "Speech animation absent",
+    "Visual review pending"
+  ],
+  "panels": [
+    {
+      "slot": 1,
+      "phase": "establish",
+      "camera": {
+        "time": 0,
+        "eye": [
+          -3,
+          1.7,
+          5
+        ],
+        "target": [
+          0,
+          1.8,
+          -5.7
+        ]
+      },
+      "evidence": {
+        "id": "stark_press_room_v1",
+        "eye": [
+          -3.0950000000000015,
+          -0.6399999999999999,
+          5
+        ],
+        "width": 1440,
+        "height": 900,
+        "drawElements": 13,
+        "nonclearPixels": 1054304,
+        "glError": 0,
+        "triangles": 115222,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)"
+      },
+      "frame": "1.png",
+      "sha256": "8178c0b4c73e55a75dae4dacd682ef758d70d2ecbd8bdfb92b2f53a4cd9312e6",
+      "browser": "159.0.8154.59",
+      "viewport": [
+        1440,
+        900
+      ],
+      "dpr": 1,
+      "status": "CAPTURED_REVIEW_REQUIRED"
+    },
+    {
+      "slot": 2,
+      "phase": "approach",
+      "camera": {
+        "time": 2.8,
+        "eye": [
+          -0.8,
+          1.7,
+          1.5
+        ],
+        "target": [
+          0,
+          1.8,
+          -5.7
+        ]
+      },
+      "evidence": {
+        "id": "stark_press_room_v1",
+        "eye": [
+          -0.8950000000000016,
+          -0.6399999999999999,
+          1.5
+        ],
+        "width": 1440,
+        "height": 900,
+        "drawElements": 13,
+        "nonclearPixels": 1077663,
+        "glError": 0,
+        "triangles": 115222,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)"
+      },
+      "frame": "2.png",
+      "sha256": "6b7662e7c0fc7f3ac160f3a66d7c2084d1e1531b997046b0d6674f1e084d730c",
+      "browser": "159.0.8154.59",
+      "viewport": [
+        1440,
+        900
+      ],
+      "dpr": 1,
+      "status": "CAPTURED_REVIEW_REQUIRED"
+    },
+    {
+      "slot": 3,
+      "phase": "hold",
+      "camera": {
+        "time": 4,
+        "eye": [
+          0.2,
+          1.85,
+          -1.8
+        ],
+        "target": [
+          0,
+          1.8,
+          -5.7
+        ]
+      },
+      "evidence": {
+        "id": "stark_press_room_v1",
+        "eye": [
+          0.10499999999999848,
+          -0.48999999999999977,
+          -1.8
+        ],
+        "width": 1440,
+        "height": 900,
+        "drawElements": 13,
+        "nonclearPixels": 1282182,
+        "glError": 0,
+        "triangles": 115222,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)"
+      },
+      "frame": "3.png",
+      "sha256": "817a3fbbebc4f57baadf82c6e1ee384b552c5c57933ce74a1a1a31a089a94143",
+      "browser": "159.0.8154.59",
+      "viewport": [
+        1440,
+        900
+      ],
+      "dpr": 1,
+      "status": "CAPTURED_REVIEW_REQUIRED"
+    }
+  ]
+}

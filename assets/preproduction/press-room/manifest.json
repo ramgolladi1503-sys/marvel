@@ -1,0 +1,39 @@
+{
+  "id": "stark_press_room_v1",
+  "file": "assets/preproduction/press-room/press-room.glb",
+  "sha256": "f7e389f2a9f5a3851af6a03b3ccfd4a1efa2a72b136eda5589ac5dd01d86ced8",
+  "bounds": [
+    [
+      -8.0,
+      -0.42000000000000004,
+      -10.0
+    ],
+    [
+      8.190000000000003,
+      5.1,
+      10.0
+    ]
+  ],
+  "up_axis": "Y",
+  "approach_axis": "+Z",
+  "units": "study metres, non-canonical",
+  "status": "SOURCE_LINKED_STUDY_REVIEW_REQUIRED",
+  "provenance": "Original procedural geometry and textures; underlying franchise rights unresolved",
+  "locators": {
+    "lectern": [
+      0,
+      1.6,
+      -5.3
+    ]
+  },
+  "limitations": [
+    "Venue and figure interpretive",
+    "No speech animation",
+    "Visual approval pending"
+  ],
+  "source": "previs/build_press_room.py",
+  "candidateEvents": [
+    "w1-7",
+    "w1-11"
+  ]
+}

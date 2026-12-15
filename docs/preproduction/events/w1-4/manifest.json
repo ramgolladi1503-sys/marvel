@@ -1,0 +1,198 @@
+{
+  "eventId": "w1-4",
+  "sourceDetail": "Tony secretly builds armour",
+  "sourcePage": 11,
+  "sourceUrl": "https://en.wikipedia.org/wiki/Iron_Man_(2008_film)#Plot",
+  "sceneId": "study-stark-cave-armor-01",
+  "asset": {
+    "id": "stark_cave_armor_v1",
+    "file": "assets/preproduction/cave-armor/cave-armor.glb",
+    "sha256": "82b6d98302e9217defd00ec4f5028a73f45ca1fc0fae34a90b33e193f969ab8b",
+    "bounds": [
+      [
+        -5.867984958460376,
+        -3.4562075240493457,
+        -13.519526810845417
+      ],
+      [
+        5.766180052603578,
+        6.190015362784535,
+        13.075390115829846
+      ]
+    ],
+    "up_axis": "Y",
+    "approach_axis": "+Z",
+    "units": "study metres, non-canonical",
+    "status": "SOURCE_LINKED_STUDY_REVIEW_REQUIRED",
+    "provenance": "Original procedural geometry and textures; franchise rights unresolved",
+    "locators": {
+      "armor": [
+        -2.9,
+        1.4,
+        -7
+      ]
+    },
+    "limitations": [
+      "Static original non-likeness figure",
+      "Assembly action and fidelity unreviewed",
+      "No collision validation"
+    ],
+    "source": "previs/build_cave_armor.py",
+    "candidateEvents": [
+      "w1-4"
+    ]
+  },
+  "cameraContract": "previs/scenes.json",
+  "intent": "Establish the concealed cave workshop and approach the unfinished segmented armour assembly.",
+  "interaction": {
+    "label": "Inspect armour study",
+    "locator": [
+      -2.9,
+      1.4,
+      -7
+    ],
+    "eye": [
+      -3.6,
+      1.7,
+      -5.6
+    ],
+    "target": [
+      -2.9,
+      1.4,
+      -7
+    ]
+  },
+  "exit": "Return to same cave anchor; advance only on explicit action.",
+  "limitations": [
+    "Assembly animation absent",
+    "No collision validation",
+    "Armour form interpretive",
+    "Visual review pending"
+  ],
+  "panels": [
+    {
+      "slot": 1,
+      "phase": "establish",
+      "camera": {
+        "time": 0,
+        "eye": [
+          -4,
+          2,
+          -2.3
+        ],
+        "target": [
+          -2.2,
+          1.3,
+          -7
+        ]
+      },
+      "evidence": {
+        "id": "stark_cave_armor_v1",
+        "eye": [
+          -3.949097547071601,
+          0.6330960806324055,
+          -2.0779316524922145
+        ],
+        "width": 1440,
+        "height": 900,
+        "drawElements": 12,
+        "nonclearPixels": 1296000,
+        "glError": 0,
+        "triangles": 33034,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)"
+      },
+      "frame": "1.png",
+      "sha256": "6afd59d784bad4a565b88a1352b4d0cb7efc8d7cf503cce612ef132151d0817a",
+      "browser": "159.0.8154.59",
+      "viewport": [
+        1440,
+        900
+      ],
+      "dpr": 1,
+      "status": "CAPTURED_REVIEW_REQUIRED"
+    },
+    {
+      "slot": 2,
+      "phase": "approach",
+      "camera": {
+        "time": 2.8,
+        "eye": [
+          -3.9,
+          1.8,
+          -4.1
+        ],
+        "target": [
+          -2.7,
+          1.35,
+          -7
+        ]
+      },
+      "evidence": {
+        "id": "stark_cave_armor_v1",
+        "eye": [
+          -3.849097547071601,
+          0.43309608063240557,
+          -3.8779316524922143
+        ],
+        "width": 1440,
+        "height": 900,
+        "drawElements": 12,
+        "nonclearPixels": 1296000,
+        "glError": 0,
+        "triangles": 33034,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)"
+      },
+      "frame": "2.png",
+      "sha256": "290b2ebfbdcdee9318b6b4f47bd9e4dca85d04351940c0ab277261581d2c254a",
+      "browser": "159.0.8154.59",
+      "viewport": [
+        1440,
+        900
+      ],
+      "dpr": 1,
+      "status": "CAPTURED_REVIEW_REQUIRED"
+    },
+    {
+      "slot": 3,
+      "phase": "hold",
+      "camera": {
+        "time": 4,
+        "eye": [
+          -3.7,
+          1.7,
+          -4.8
+        ],
+        "target": [
+          -2.7,
+          1.35,
+          -7
+        ]
+      },
+      "evidence": {
+        "id": "stark_cave_armor_v1",
+        "eye": [
+          -3.649097547071601,
+          0.3330960806324055,
+          -4.5779316524922145
+        ],
+        "width": 1440,
+        "height": 900,
+        "drawElements": 12,
+        "nonclearPixels": 1296000,
+        "glError": 0,
+        "triangles": 33034,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)"
+      },
+      "frame": "3.png",
+      "sha256": "628ff7a6d7a09549dd3b711a8d6a2502b782abd8e880e0624a15d6537459f8e8",
+      "browser": "159.0.8154.59",
+      "viewport": [
+        1440,
+        900
+      ],
+      "dpr": 1,
+      "status": "CAPTURED_REVIEW_REQUIRED"
+    }
+  ],
+  "referenceArt": "reference-art/w1-4.png"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "manhattan_2012_v2",
+  "file": "assets/preproduction/manhattan/manhattan-2012.glb",
+  "sha256": "b35f0eaaff4889eceb2d459d27f887fe420461a13028f999858f9a1128d4ff57",
+  "bounds": [
+    [
+      -41.5,
+      -0.6499999999999999,
+      -43.0
+    ],
+    [
+      41.5,
+      36.0,
+      43.0
+    ]
+  ],
+  "up_axis": "Y",
+  "approach_axis": "+Z",
+  "units": "study metres, non-canonical",
+  "status": "ORIGINAL_ENVIRONMENT_STUDY_REVIEW_REQUIRED",
+  "provenance": "Original procedural geometry and textures; underlying franchise rights unresolved",
+  "locators": {
+    "street_entry": [
+      0,
+      1.7,
+      25
+    ],
+    "tower": [
+      10,
+      25,
+      -14
+    ]
+  },
+  "limitations": [
+    "No collision mesh",
+    "No portal-on variant",
+    "Visual approval pending"
+  ],
+  "source": "previs/build_manhattan.py"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "stark_cave_device_v1",
+  "file": "assets/preproduction/cave/cave-device.glb",
+  "sha256": "023d43f8b76a4cc4259e180190c23baa4a03d0d04ed9f948b0902ecc9b57cdf6",
+  "bounds": [
+    [
+      -5.867984958460376,
+      -3.4562075240493457,
+      -13.519526810845417
+    ],
+    [
+      5.766180052603578,
+      6.190015362784535,
+      13.075390115829846
+    ]
+  ],
+  "up_axis": "Y",
+  "approach_axis": "+Z",
+  "units": "study metres, non-canonical",
+  "status": "SOURCE_LINKED_STUDY_REVIEW_REQUIRED",
+  "provenance": "Original procedural geometry and textures; franchise rights unresolved",
+  "locators": {
+    "device": [
+      -0.35,
+      1.8,
+      -4.8
+    ],
+    "cot": [
+      -2.8,
+      0.7,
+      -0.2
+    ]
+  },
+  "limitations": [
+    "Original non-likeness figures; fitting hand pose and animation remain unverified",
+    "No validated collision mesh",
+    "Scene layout interpretive"
+  ],
+  "source": "previs/build_cave.py",
+  "candidateEvents": [
+    "w1-2",
+    "w1-4"
+  ]
+}

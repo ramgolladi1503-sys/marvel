@@ -1,0 +1,204 @@
+{
+  "eventId": "w1-2",
+  "sourceDetail": "Yinsen fits an electromagnet",
+  "sourcePage": 11,
+  "sourceUrl": "https://en.wikipedia.org/wiki/Iron_Man_(2008_film)#Plot",
+  "sceneId": "study-stark-cave-device-01",
+  "asset": {
+    "id": "stark_cave_device_v1",
+    "file": "assets/preproduction/cave/cave-device.glb",
+    "sha256": "023d43f8b76a4cc4259e180190c23baa4a03d0d04ed9f948b0902ecc9b57cdf6",
+    "bounds": [
+      [
+        -5.867984958460376,
+        -3.4562075240493457,
+        -13.519526810845417
+      ],
+      [
+        5.766180052603578,
+        6.190015362784535,
+        13.075390115829846
+      ]
+    ],
+    "up_axis": "Y",
+    "approach_axis": "+Z",
+    "units": "study metres, non-canonical",
+    "status": "SOURCE_LINKED_STUDY_REVIEW_REQUIRED",
+    "provenance": "Original procedural geometry and textures; franchise rights unresolved",
+    "locators": {
+      "device": [
+        -0.35,
+        1.8,
+        -4.8
+      ],
+      "cot": [
+        -2.8,
+        0.7,
+        -0.2
+      ]
+    },
+    "limitations": [
+      "Original non-likeness figures; fitting hand pose and animation remain unverified",
+      "No validated collision mesh",
+      "Scene layout interpretive"
+    ],
+    "source": "previs/build_cave.py",
+    "candidateEvents": [
+      "w1-2",
+      "w1-4"
+    ]
+  },
+  "cameraContract": "previs/scenes.json",
+  "intent": "Establish the sheltered examination cot, approach the device fitting and hold for inspection.",
+  "interaction": {
+    "label": "Inspect electromagnet",
+    "locator": [
+      -2.8,
+      1.06,
+      0.2
+    ],
+    "eye": [
+      -1.5,
+      2.1,
+      1.1
+    ],
+    "target": [
+      -2.8,
+      1.06,
+      0.2
+    ]
+  },
+  "exit": "Return to same cave anchor; advance only on explicit action.",
+  "limitations": [
+    "Static non-likeness figures; fitting animation absent",
+    "No collision validation",
+    "Cave layout and device form interpretive",
+    "Visual review pending"
+  ],
+  "panels": [
+    {
+      "slot": 1,
+      "phase": "establish",
+      "camera": {
+        "time": 0,
+        "eye": [
+          1,
+          2,
+          4
+        ],
+        "target": [
+          -2,
+          1,
+          -0.1
+        ]
+      },
+      "evidence": {
+        "id": "stark_cave_device_v1",
+        "eye": [
+          1.050902452928399,
+          0.6330960806324055,
+          4.222068347507785
+        ],
+        "width": 1440,
+        "height": 900,
+        "drawElements": 13,
+        "nonclearPixels": 1296000,
+        "glError": 0,
+        "triangles": 37354,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)"
+      },
+      "frame": "1.png",
+      "sha256": "46a3dcbd45c358d1a2955724ee2a409ca4039539ad0b02f586f7ce45b9df0fa1",
+      "browser": "159.0.8154.59",
+      "viewport": [
+        1440,
+        900
+      ],
+      "dpr": 1,
+      "status": "CAPTURED_REVIEW_REQUIRED"
+    },
+    {
+      "slot": 2,
+      "phase": "approach",
+      "camera": {
+        "time": 2.8,
+        "eye": [
+          -0.4,
+          1.75,
+          2.1
+        ],
+        "target": [
+          -2.6,
+          1.1,
+          0.1
+        ]
+      },
+      "evidence": {
+        "id": "stark_cave_device_v1",
+        "eye": [
+          -0.349097547071601,
+          0.3830960806324055,
+          2.3220683475077855
+        ],
+        "width": 1440,
+        "height": 900,
+        "drawElements": 13,
+        "nonclearPixels": 1296000,
+        "glError": 0,
+        "triangles": 37354,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)"
+      },
+      "frame": "2.png",
+      "sha256": "d31fada9d8c3ce2a520d9bfd18ad014c305b92c223e57efce22991054d78be34",
+      "browser": "159.0.8154.59",
+      "viewport": [
+        1440,
+        900
+      ],
+      "dpr": 1,
+      "status": "CAPTURED_REVIEW_REQUIRED"
+    },
+    {
+      "slot": 3,
+      "phase": "hold",
+      "camera": {
+        "time": 4,
+        "eye": [
+          -1,
+          1.9,
+          1.4
+        ],
+        "target": [
+          -2.65,
+          1.2,
+          0
+        ]
+      },
+      "evidence": {
+        "id": "stark_cave_device_v1",
+        "eye": [
+          -0.949097547071601,
+          0.5330960806324054,
+          1.6220683475077853
+        ],
+        "width": 1440,
+        "height": 900,
+        "drawElements": 13,
+        "nonclearPixels": 1296000,
+        "glError": 0,
+        "triangles": 37354,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)"
+      },
+      "frame": "3.png",
+      "sha256": "a3f125fa2cc9d144f9731b96faccec1caba9d09eb6edee319e01de3264db4b2c",
+      "browser": "159.0.8154.59",
+      "viewport": [
+        1440,
+        900
+      ],
+      "dpr": 1,
+      "status": "CAPTURED_REVIEW_REQUIRED"
+    }
+  ],
+  "referenceArt": "reference-art/w1-2.png"
+}

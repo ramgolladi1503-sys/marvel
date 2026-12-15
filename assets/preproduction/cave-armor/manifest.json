@@ -1,0 +1,38 @@
+{
+  "id": "stark_cave_armor_v1",
+  "file": "assets/preproduction/cave-armor/cave-armor.glb",
+  "sha256": "82b6d98302e9217defd00ec4f5028a73f45ca1fc0fae34a90b33e193f969ab8b",
+  "bounds": [
+    [
+      -5.867984958460376,
+      -3.4562075240493457,
+      -13.519526810845417
+    ],
+    [
+      5.766180052603578,
+      6.190015362784535,
+      13.075390115829846
+    ]
+  ],
+  "up_axis": "Y",
+  "approach_axis": "+Z",
+  "units": "study metres, non-canonical",
+  "status": "SOURCE_LINKED_STUDY_REVIEW_REQUIRED",
+  "provenance": "Original procedural geometry and textures; franchise rights unresolved",
+  "locators": {
+    "armor": [
+      -2.9,
+      1.4,
+      -7
+    ]
+  },
+  "limitations": [
+    "Static original non-likeness figure",
+    "Assembly action and fidelity unreviewed",
+    "No collision validation"
+  ],
+  "source": "previs/build_cave_armor.py",
+  "candidateEvents": [
+    "w1-4"
+  ]
+}

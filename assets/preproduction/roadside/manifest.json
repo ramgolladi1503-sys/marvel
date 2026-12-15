@@ -1,0 +1,38 @@
+{
+  "id": "stark_roadside_v1",
+  "file": "assets/preproduction/roadside/roadside.glb",
+  "sha256": "11c0205bd52a4433688f286dc3a8be117f89581b484f97b64f27910e3bfffa97",
+  "bounds": [
+    [
+      -45.0,
+      -0.16581237632065407,
+      -54.0
+    ],
+    [
+      45.0,
+      9.561153485684908,
+      45.0
+    ]
+  ],
+  "up_axis": "Y",
+  "approach_axis": "+Z",
+  "units": "study metres, non-canonical",
+  "status": "SOURCE_LINKED_STUDY_REVIEW_REQUIRED",
+  "provenance": "Original procedural geometry and textures; location and vehicles interpretive",
+  "locators": {
+    "roadside": [
+      2.8,
+      1.2,
+      1.7
+    ]
+  },
+  "limitations": [
+    "No exact road or vehicle identity verified",
+    "Non-graphic aftermath interpretation",
+    "Visual approval pending"
+  ],
+  "source": "previs/build_roadside.py",
+  "candidateEvents": [
+    "w1-1"
+  ]
+}

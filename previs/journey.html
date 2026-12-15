@@ -1,0 +1,62 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Loreverse · private journey study</title>
+<style>
+*{box-sizing:border-box}html,body{margin:0;height:100%;background:#07111e;color:#f4f0e6;font:16px system-ui}body{display:grid;grid-template-rows:auto 1fr auto}header,footer{padding:12px 4%;background:#101e30;border-color:#776033}header{display:flex;align-items:center;gap:12px;flex-wrap:wrap}strong{font-family:Georgia,serif;color:#e2b867;letter-spacing:.12em}main{position:relative;overflow:hidden;min-height:260px}iframe{position:absolute;inset:0;width:100%;height:100%;border:0}button{font:inherit;padding:10px 14px;background:#192b40;color:inherit;border:1px solid #6d7d89;border-radius:4px;cursor:pointer}button:focus-visible{outline:3px solid #96e7ce}footer{display:flex;gap:8px;flex-wrap:wrap;align-items:center}#notice{color:#96e7ce;font-size:13px}dialog{background:#13253a;color:inherit;border:1px solid #e2b867;max-width:90%}dialog::backdrop{background:#07111eaa}#loading{position:absolute;right:16px;top:16px;background:#07111e;padding:12px;z-index:3}small{color:#b6c3ce}
+</style>
+<header><strong>LOREVERSE</strong><small>Private journey study · visual review pending</small><button id="back">Back</button><button id="cancel" hidden>Cancel loading</button></header>
+<main id="stage"><div id="loading" hidden>Loading destination…</div></main>
+<footer><span id="notice" role="status"></span><div id="choices"></div></footer>
+<dialog id="gate"><h2>Reveal title details?</h2><p id="gateName"></p><button id="deny">Cancel</button> <button id="allow">Allow title</button></dialog>
+<script>
+'use strict';
+const $=x=>document.getElementById(x);
+const routes={
+ asgard:{asset:'asgard_arrival_v2',name:'Asgard',next:[['Bridge break','break','Thor (2008 film)']]},
+ wakanda:{asset:'wakanda_valley_v2',name:'Wakanda',next:[]},
+ manhattan:{asset:'manhattan_2012_v2',name:'Manhattan · 2012',next:[]},
+ cave:{asset:'stark_cave_device_v1',name:'Stark cave · w1-2',next:[['Armour study','armor',null]]},
+ armor:{asset:'stark_cave_armor_v1',name:'Stark cave · w1-4',next:[['Companion observation','reactor',null]]},
+ press:{asset:'stark_press_room_v1',name:'Press room · w1-7',next:[]},
+ reactor:{asset:'framed_reactor_v1',name:'Framed reactor · w1-s7 · companion',next:[]},
+ break:{asset:'asgard_severed_v1',name:'Severed bridge · w4-9',next:[]}
+};
+let current=null,history=[],allowed=new Set(),pending=null,loadToken=0,pendingFrame=null,active=null;
+function button(t,fn){let b=document.createElement('button');b.textContent=t;b.onclick=fn;return b}
+function choices(){
+ let d=$('choices');d.replaceChildren();
+ for(let [label,id] of [['Asgard','asgard'],['Wakanda','wakanda'],['Manhattan','manhattan']])if(id!==current)d.append(button(label,()=>request(id)));
+ if(['cave','armor','reactor','press','break'].includes(current))d.append(button('Return to atlas',()=>request('asgard')));
+ else {d.append(button('Stark cave',()=>request('cave','Iron Man (2008 film)')));d.append(button('Press room',()=>request('press','Iron Man (2008 film)')))}
+ for(let [label,id,gate] of routes[current]?.next||[])d.append(button(label,()=>request(id,gate)));
+ $('back').disabled=!history.length;
+}
+function request(id,gate=null,restore=null){
+ if(gate&&!allowed.has(gate)){pending={id,gate,restore};$('gateName').textContent=gate;$('gate').showModal();return}
+ load(id,restore);
+}
+function cancel(){loadToken++;pendingFrame?.remove();pendingFrame=null;$('loading').hidden=true;$('cancel').hidden=true}
+function load(id,restore=null){
+ cancel();let token=loadToken,route=routes[id];if(!route)return;
+ $('loading').hidden=false;$('cancel').hidden=false;
+ const frame=document.createElement('iframe');pendingFrame=frame;frame.title=route.name+' WebGL study';frame.style.visibility='hidden';frame.src='stage.html?id='+route.asset+'&ui=1';$('stage').append(frame);
+ const start=performance.now();
+ function poll(){
+  if(token!==loadToken)return;
+  let w=frame.contentWindow;
+  if(w?.studyReady){
+   if(restore?.pose)w.study.setPose(restore.pose);
+   if(!restore&&current&&active)history.push({id:current,pose:active.contentWindow.study.pose()});
+   active?.remove();active=frame;pendingFrame=null;frame.style.visibility='visible';current=id;
+   $('loading').hidden=true;$('cancel').hidden=true;$('notice').textContent=route.name+' · proposed study';choices();return;
+  }
+  if(w?.studyError||performance.now()-start>45000){cancel();$('notice').textContent='Unable to load study. Previous view retained.';return}
+  setTimeout(poll,80);
+ }
+ poll();
+}
+$('cancel').onclick=()=>{cancel();$('notice').textContent='Navigation cancelled'};
+$('deny').onclick=()=>{pending=null;$('gate').close()};
+$('gate').addEventListener('cancel',()=>pending=null);
+$('allow').onclick=()=>{let p=pending;pending=null;$('gate').close();if(p){allowed.add(p.gate);load(p.id,p.restore)}};
+$('back').onclick=()=>{if(!history.length)return;let h=history.pop();load(h.id,h)};
+load('asgard');
+</script></html>

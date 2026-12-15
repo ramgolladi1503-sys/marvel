@@ -24,6 +24,14 @@ assert len({s['id'] for s in screens})==36
 assert all(c['target'] in {s['id'] for s in screens} for s in screens for c in s['choices'])
 write(O/'ASSET_AUDIT.json',assets)
 write(O/'SOURCE_LOCK.json',{'files':{str(p.relative_to(R)):digest(p) for p in [R/'data/source_atlas.json',R/'data/r6_shooting_registry.json',R/'data/R7_asset_manifest.json',R/'previs/input/screen_work_orders.json']},'counts':{'titles':len(chapters),'events':len(scenes),'screens':len(screens),'edges':107}})
-write(O/'EVENT_QUEUE.json',[{'id':k,'unit':v['unit'],'kind':v['kind'],'primary_asset':v.get('primary_asset'),'direction':'REVIEW_REQUIRED','panels':[{'slot':i,'status':'UNBUILT'} for i in range(1,4)]} for k,v in scenes.items()])
+queue=[]
+for k,v in scenes.items():
+ mp=O/'events'/k/'manifest.json'
+ if mp.exists():
+  study=read(mp)
+  panels=[{'slot':p['slot'],'status':p['status'],'capture':f"events/{k}/{p['frame']}"} for p in study['panels']]
+ else:panels=[{'slot':i,'status':'UNBUILT'} for i in range(1,4)]
+ queue.append({'id':k,'unit':v['unit'],'kind':v['kind'],'primary_asset':v.get('primary_asset'),'direction':'REVIEW_REQUIRED','panels':panels})
+write(O/'EVENT_QUEUE.json',queue)
 write(O/'SCREEN_CONTRACTS.json',screens)
 print('Audited',len(assets),'GLBs;',len(scenes),'events;',len(screens),'screens')

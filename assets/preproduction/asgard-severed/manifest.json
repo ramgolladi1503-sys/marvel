@@ -1,0 +1,44 @@
+{
+  "id": "asgard_severed_v1",
+  "file": "assets/preproduction/asgard-severed/asgard-severed.glb",
+  "sha256": "c25b59dd221629ec317bbe51b0b337b7e654d8c46d676baf09c17e73a0a8f9d0",
+  "bounds": [
+    [
+      -78.0,
+      -25.497148586854305,
+      -78.0
+    ],
+    [
+      78.0,
+      24.86,
+      58.0
+    ]
+  ],
+  "up_axis": "Y",
+  "approach_axis": "+Z",
+  "units": "study metres, non-canonical",
+  "status": "SOURCE_LINKED_STUDY_REVIEW_REQUIRED",
+  "provenance": "Original procedural geometry and textures; franchise rights unresolved",
+  "locators": {
+    "near_break": [
+      0,
+      0,
+      16.4
+    ],
+    "far_break": [
+      0,
+      0,
+      8.4
+    ]
+  },
+  "limitations": [
+    "No Thor action animation",
+    "No collision validation",
+    "Visual approval pending"
+  ],
+  "source": "previs/build_asgard_severed.py",
+  "candidateEvents": [
+    "w4-9"
+  ],
+  "compareAsset": "asgard_arrival_v2"
+}

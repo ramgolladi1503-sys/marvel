@@ -1,0 +1,45 @@
+{
+  "id": "asgard_arrival_v2",
+  "file": "assets/preproduction/asgard/asgard-arrival.glb",
+  "sha256": "bb7259e29706e4f473ec8f1088585acf1f74f65da9f998e29c586536c841584d",
+  "bounds": [
+    [
+      -78.0,
+      -25.497148586854305,
+      -78.0
+    ],
+    [
+      78.0,
+      24.86,
+      58.0
+    ]
+  ],
+  "up_axis": "Y",
+  "approach_axis": "+Z",
+  "units": "study metres, non-canonical",
+  "status": "ORIGINAL_ENVIRONMENT_STUDY_REVIEW_REQUIRED",
+  "provenance": "Original procedural geometry and mineral texture; underlying franchise rights unresolved",
+  "locators": {
+    "bridge_entry": [
+      0,
+      0,
+      32
+    ],
+    "palace_entry": [
+      0,
+      1,
+      -22
+    ],
+    "lateral_view": [
+      28,
+      9,
+      -7
+    ]
+  },
+  "limitations": [
+    "No collision mesh",
+    "No animated water",
+    "Visual approval pending"
+  ],
+  "source": "previs/build_asgard.py"
+}

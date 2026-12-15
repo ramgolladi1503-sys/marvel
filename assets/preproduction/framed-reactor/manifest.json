@@ -1,0 +1,38 @@
+{
+  "id": "framed_reactor_v1",
+  "file": "assets/preproduction/framed-reactor/framed-reactor.glb",
+  "sha256": "825a061bd7d6c3ca544bc03249207839ddc1a4139b9c7ea7be1821f9c39adc8a",
+  "bounds": [
+    [
+      -4.5,
+      -0.37,
+      -5.5
+    ],
+    [
+      4.5,
+      4.45,
+      5.5
+    ]
+  ],
+  "up_axis": "Y",
+  "approach_axis": "+Z",
+  "units": "study metres, non-canonical",
+  "status": "SOURCE_LINKED_STUDY_REVIEW_REQUIRED",
+  "provenance": "Original procedural geometry and textures; underlying franchise rights unresolved",
+  "locators": {
+    "frame": [
+      0,
+      1.92,
+      -1.5
+    ]
+  },
+  "limitations": [
+    "No Pepper figure or framing action",
+    "Workshop layout interpretive",
+    "Visual approval pending"
+  ],
+  "source": "previs/build_framed_reactor.py",
+  "candidateEvents": [
+    "w1-s7"
+  ]
+}

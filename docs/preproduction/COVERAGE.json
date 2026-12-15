@@ -11,6 +11,7 @@
   "navigation": {
     "declared": 107,
     "proposed_specs": 107,
+    "proposed_strips": 214,
     "verified_live_edges": 0
   },
   "stories": {
@@ -18,34 +19,37 @@
     "events": 2139,
     "recap": 1588,
     "observations": 551,
+    "events_with_proposed_frames": 8,
     "individually_reviewed": 0
   },
   "panels": {
     "required": 6417,
+    "captured_proposals": 24,
     "approved_actual": 0,
-    "unbuilt": 6417
+    "unbuilt": 6393
   },
   "assets": {
     "inherited_inventoried": 86,
     "inherited_browser_views_pass": 172,
-    "original_studies": 2,
+    "original_studies": 12,
     "cinematic_approved": 0
   },
   "event_webgl_evidence": {
+    "proposed": 8,
     "certified": 0,
-    "reason": "Geometry study captures do not certify event-specific scene fidelity."
+    "reason": "Captured geometry remains subject to source, artistic and technical review."
   },
   "tests": [
     "qa/REVIEW_TESTS.json",
     "qa/PILOT_LOCAL_TESTS.json",
     "qa/GEOMETRY_BROWSER.json",
-    "qa/BRIDGE_BROWSER.json",
-    "qa/WORKSHOP_BROWSER.json",
+    "qa/STUDY_GLBS.json",
+    "qa/JOURNEY_V2_TESTS.json",
     "qa/BOARD_CAPTURES.json"
   ],
   "limitations": [
     "No independent visual sign-off",
-    "No complete event-level visual coverage",
+    "Incomplete event-level visual coverage",
     "No physical-device performance certification"
   ]
 }

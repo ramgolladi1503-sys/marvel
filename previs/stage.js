@@ -6,7 +6,17 @@ window.studyReady=false;
  const manifest=await (await fetch('../data/R7_asset_manifest.json')).json();
  const extra=await (await fetch('../assets/preproduction/bridge/manifest.json')).json();
  const workshop=await (await fetch('../assets/preproduction/workshop/manifest.json')).json();
- const a=[...manifest.assets,extra,workshop].find(x=>x.id===id);
+ const asgard=await (await fetch('../assets/preproduction/asgard/manifest.json')).json();
+ const wakanda=await (await fetch('../assets/preproduction/wakanda/manifest.json')).json();
+ const manhattan=await (await fetch('../assets/preproduction/manhattan/manifest.json')).json();
+ const cave=await (await fetch('../assets/preproduction/cave/manifest.json')).json();
+ const severed=await (await fetch('../assets/preproduction/asgard-severed/manifest.json')).json();
+ const armor=await (await fetch('../assets/preproduction/cave-armor/manifest.json')).json();
+ const framed=await (await fetch('../assets/preproduction/framed-reactor/manifest.json')).json();
+ const press=await (await fetch('../assets/preproduction/press-room/manifest.json')).json();
+ const road=await (await fetch('../assets/preproduction/roadside/manifest.json')).json();
+ const replacement=await (await fetch('../assets/preproduction/workshop-replacement/manifest.json')).json();
+ const a=[...manifest.assets,extra,workshop,asgard,wakanda,manhattan,cave,severed,armor,framed,press,road,replacement].find(x=>x.id===id);
  if(!a||!Number.isFinite(angle))throw Error('Unknown asset or invalid angle');
  let calls=0;
  const original=WebGL2RenderingContext.prototype.drawElements;
@@ -17,14 +27,31 @@ window.studyReady=false;
  const rad=Math.hypot(...a.bounds[1].map((v,i)=>(v-a.bounds[0][i])/2));
  r.set([{asset:a,mesh,matrix:M.model(c.map(x=>-x)),center:[0,0,0]}],rad);
  r.fov=.82;
- const contracts=await (await fetch('scenes.json')).json(),contract=contracts[id];
+ if(id==='workshop_replacement_v1'){r.lampPos=M.sub([-1,3.4,4.1],c);r.lampPower=4}
+ if(id==='stark_press_room_v1'){r.lampPos=M.sub([0,4,-4],c);r.lampPower=2.8}
+ if(id==='framed_reactor_v1'){r.lampPos=M.sub([0,3.1,-2.8],c);r.lampPower=4}
+ if(['stark_cave_device_v1','stark_cave_armor_v1'].includes(id)){r.lampPos=M.sub(id==='stark_cave_armor_v1'?[-2.9,2.6,-6.5]:[-2.1,2.6,.0],c);r.lampPower=5;document.body.style.background='#1d1712'}
+ if(id==='stark_roadside_v1'){r.fogDensity=.004;r.fogColor=[.76,.66,.54];document.body.style.background='linear-gradient(#607d98,#dbc5a8 68%,#b09a7d)'}
+ if(['asgard_arrival_v2','wakanda_valley_v2','manhattan_2012_v2','asgard_severed_v1'].includes(id)){
+  r.fogDensity=.0025;r.fogColor=[.65,.75,.80];
+  document.body.style.background='linear-gradient(180deg,#516d88 0%,#a9c2cc 48%,#e2c5a2 75%,#8296a3 100%)';
+ }
+ const contracts=await (await fetch('scenes.json')).json();
+ const sceneKey=new URLSearchParams(location.search).get('scene')||id,contract=contracts[sceneKey];
+ if(contract?.assetId&&contract.assetId!==id)throw Error('Scene and asset mismatch');
  let eye=[Math.sin(angle)*rad*2.65,rad*.75,Math.cos(angle)*rad*2.65], target=[0,0,0];
  if(contract){eye=M.sub(contract.keys[0].eye,c);target=M.sub(contract.keys[0].target,c);
+ const frameParam=new URLSearchParams(location.search).get('frame');
+ if(frameParam!==null){let f=Number(frameParam);if(!Number.isInteger(f)||f<0||f>=contract.keys.length)throw Error('Invalid frame');eye=M.sub(contract.keys[f].eye,c);target=M.sub(contract.keys[f].target,c)}
+ if(angle&&id==='stark_cave_device_v1'){eye=M.sub([1,2,1.5],c);target=M.sub([-2.8,1.1,0],c)}
  if(angle&&id==='severed_causeway_v1'){eye=M.sub([24,13,8],c);target=M.sub([0,0,4],c)}
+ if(angle&&id==='manhattan_2012_v2'){eye=M.sub([30,23,34],c);target=M.sub([5,12,-12],c)}
+ if(angle&&id==='wakanda_valley_v2'){eye=M.sub([21,5,4],c);target=M.sub([7,4,-13],c)}
+ if(angle&&id==='asgard_arrival_v2'){eye=M.sub([29,12,-7],c);target=M.sub([0,3,-22],c)}
  if(angle&&id==='stark_workshop_study_v1'){eye=M.sub([-4,2.4,4],c);target=M.sub([0,1.2,-2.6],c)}}
  function draw(){calls=0;r.draw(eye,target);}
  draw();
- window.study={id,eye,pose:()=>({eye:eye.slice(),target:target.slice()}),renderer:r,draw,evidence(){
+ window.study={id,eye,pose:()=>({eye:eye.slice(),target:target.slice()}),setPose:(p)=>{if(!p||![...p.eye,...p.target].every(Number.isFinite))throw Error('Invalid pose');eye=p.eye.slice();target=p.target.slice();draw()},renderer:r,draw,evidence(){
   draw();let g=r.g,w=r.canvas.width,h=r.canvas.height,p=new Uint8Array(w*h*4);
   g.readPixels(0,0,w,h,g.RGBA,g.UNSIGNED_BYTE,p);
   let nonclear=0;for(let i=3;i<p.length;i+=4)if(p[i]>0)nonclear++;
@@ -44,9 +71,29 @@ window.studyReady=false;
  panel.querySelector('#play').onclick=()=>{
   const my=++token,start=performance.now(),from=eye.slice(),at=target.slice();
   if(matchMedia('(prefers-reduced-motion: reduce)').matches){eye=initial.slice();target=initialTarget.slice();draw();return}
-  const keys=contract?[{e:from,t:at},...contract.keys.slice(1).map(k=>({e:M.sub(k.eye,c),t:M.sub(k.target,c)}))]:[{e:from,t:at},{e:[rad*.8,rad*.35,rad*1.4],t:[0,0,0]},{e:[rad*.35,rad*.25,rad*.9],t:[0,0,0]}];
-  function frame(now){if(my!==token)return;let seconds=Math.max(0,Math.min(4,(now-start)/1000)),u=contract?(seconds/2.8):seconds/2;u=Math.min(2,u);let j=Math.min(1,Math.floor(u)),v=u-j;v=v*v*(3-2*v);eye=mix(keys[j].e,keys[j+1].e,v);target=mix(keys[j].t,keys[j+1].t,v);draw();if(seconds<4)requestAnimationFrame(frame)}requestAnimationFrame(frame)
+  const keys=contract?[{time:0,e:from,t:at},...contract.keys.slice(1).map(k=>({time:k.time,e:M.sub(k.eye,c),t:M.sub(k.target,c)}))]:[{time:0,e:from,t:at},{time:2,e:[rad*.8,rad*.35,rad*1.4],t:[0,0,0]},{time:4,e:[rad*.35,rad*.25,rad*.9],t:[0,0,0]}];
+  function frame(now){
+   if(my!==token)return;
+   let seconds=Math.max(0,Math.min(keys.at(-1).time,(now-start)/1000));
+   let j=keys.findIndex(k=>k.time>=seconds);j=Math.max(1,j<0?keys.length-1:j);
+   let a=keys[j-1],b=keys[j],v=Math.max(0,Math.min(1,(seconds-a.time)/(b.time-a.time)));
+   v=v*v*(3-2*v);eye=mix(a.e,b.e,v);target=mix(a.t,b.t,v);draw();
+   if(seconds<keys.at(-1).time)requestAnimationFrame(frame)
+  }requestAnimationFrame(frame)
  };
+ if(contract?.compareAsset){
+  const cmp=document.createElement('button');cmp.textContent='Compare intact';panel.append(cmp);
+  let before=null,showBefore=false;
+  cmp.onclick=async()=>{
+   const my=++token;cmp.disabled=true;
+   try{
+    if(!before){const other=await (await fetch('../assets/preproduction/asgard/manifest.json')).json();before={asset:other,mesh:await r.load(other),matrix:M.model(c.map(x=>-x)),center:[0,0,0]}}
+    if(my!==token)return;
+    showBefore=!showBefore;r.set([showBefore?before:{asset:a,mesh,matrix:M.model(c.map(x=>-x)),center:[0,0,0]}],rad);
+    cmp.textContent=showBefore?'Compare severed':'Compare intact';draw();
+   }finally{cmp.disabled=false}
+  };
+ }
  if(contract?.interaction){
   const inspect=document.createElement('button');inspect.textContent=contract.interaction.label;panel.append(inspect);
   inspect.onclick=()=>{token++;eye=M.sub(contract.interaction.eye,c);target=M.sub(contract.interaction.target,c);draw()};
