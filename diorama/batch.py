@@ -11,7 +11,7 @@ P.add_argument('--blender',default='/Applications/Blender.app/Contents/MacOS/Ble
 P.add_argument('--threads',type=int,default=6)
 P.add_argument('--device',choices=['CPU','METAL'],default='CPU',help='Cycles render device')
 a=P.parse_args()
-interiors={'awards-hall','bar-observation','breathing-apartment','cave','cave-armor','diner-encounter','expo-kitchen','factory-observation','framed-reactor','press-room','radio-bedroom','storm-shelter','workshop','workshop-replacement','workshop-sculpt','westview-dinner','restored-school'}
+interiors={'awards-hall','bar-observation','breathing-apartment','cave','cave-armor','diner-encounter','expo-kitchen','factory-observation','framed-reactor','press-room','radio-bedroom','workshop','workshop-replacement','workshop-sculpt','westview-dinner','restored-school'}
 sources=[]
 for p in sorted((R/'assets/preproduction').glob('*/manifest.json')):
  m=json.loads(p.read_text());sources.append((p.parent.name,m['id'],p,p.parent.name in interiors))

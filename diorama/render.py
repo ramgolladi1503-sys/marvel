@@ -1,7 +1,7 @@
 """Build an editable circular diorama from a source GLB and render with Cycles.
 Run Blender in background. Original GLBs are never modified.
 """
-import argparse,sys,math,json
+import argparse,sys,math,json,hashlib
 from pathlib import Path
 import bpy,bmesh
 from mathutils import Vector,Matrix
@@ -16,6 +16,8 @@ args.add_argument('--samples',type=int,default=8)
 a=args.parse_args(sys.argv[sys.argv.index('--')+1:])
 root=Path(__file__).resolve().parents[1]
 meta=json.loads((root/a.manifest).read_text())
+source=root/meta['file']
+if hashlib.sha256(source.read_bytes()).hexdigest()!=meta['sha256']:raise RuntimeError('Source GLB hash mismatch')
 out=root/a.output;out.mkdir(parents=True,exist_ok=True)
 bpy.ops.object.select_all(action='SELECT');bpy.ops.object.delete(use_global=False)
 bpy.ops.import_scene.gltf(filepath=str(root/meta['file']))
@@ -140,7 +142,7 @@ scene.render.resolution_x=7680;scene.render.resolution_y=4320;scene.render.resol
 scene.render.image_settings.file_format='PNG';scene.render.image_settings.color_mode='RGB'
 scene.view_settings.view_transform='Standard'
 scene.render.film_transparent=False
-scene.render.filepath=str(out/'diorama-8k.png')
+scene.render.filepath='//diorama-8k.png'
 scene['source_asset']=meta['id'];scene['source_sha256']=meta['sha256']
 scene['style']='Circular cutaway, cyan and gold studio lighting'
 bpy.context.preferences.filepaths.save_version=0
