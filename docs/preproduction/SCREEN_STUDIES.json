@@ -1,0 +1,808 @@
+{
+  "version": 1,
+  "mode": "PRIVATE_SCREEN_STUDIES",
+  "screens": [
+    {
+      "screen": "01",
+      "studies": [],
+      "status": "PRIVATE_REVIEW_ONLY",
+      "edges": [
+        {
+          "id": "01-01",
+          "target": "02"
+        },
+        {
+          "id": "01-02",
+          "target": "03"
+        }
+      ]
+    },
+    {
+      "screen": "02",
+      "studies": [],
+      "status": "PRIVATE_REVIEW_ONLY",
+      "edges": [
+        {
+          "id": "02-01",
+          "target": "03"
+        },
+        {
+          "id": "02-02",
+          "target": "03"
+        }
+      ]
+    },
+    {
+      "screen": "03",
+      "studies": [],
+      "status": "PRIVATE_REVIEW_ONLY",
+      "edges": [
+        {
+          "id": "03-01",
+          "target": "06"
+        },
+        {
+          "id": "03-02",
+          "target": "04"
+        },
+        {
+          "id": "03-03",
+          "target": "04"
+        },
+        {
+          "id": "03-04",
+          "target": "06"
+        }
+      ]
+    },
+    {
+      "screen": "04",
+      "studies": [],
+      "status": "PRIVATE_REVIEW_ONLY",
+      "edges": [
+        {
+          "id": "04-01",
+          "target": "06"
+        },
+        {
+          "id": "04-02",
+          "target": "03"
+        }
+      ]
+    },
+    {
+      "screen": "05",
+      "studies": [],
+      "status": "PRIVATE_REVIEW_ONLY",
+      "edges": [
+        {
+          "id": "05-01",
+          "target": "16"
+        },
+        {
+          "id": "05-02",
+          "target": "03"
+        },
+        {
+          "id": "05-03",
+          "target": "36"
+        }
+      ]
+    },
+    {
+      "screen": "06",
+      "studies": [],
+      "status": "PRIVATE_REVIEW_ONLY",
+      "edges": [
+        {
+          "id": "06-01",
+          "target": "08"
+        },
+        {
+          "id": "06-02",
+          "target": "07"
+        },
+        {
+          "id": "06-03",
+          "target": "12"
+        },
+        {
+          "id": "06-04",
+          "target": "22"
+        },
+        {
+          "id": "06-05",
+          "target": "24"
+        },
+        {
+          "id": "06-06",
+          "target": "26"
+        },
+        {
+          "id": "06-07",
+          "target": "05"
+        }
+      ]
+    },
+    {
+      "screen": "07",
+      "studies": [],
+      "status": "PRIVATE_REVIEW_ONLY",
+      "edges": [
+        {
+          "id": "07-01",
+          "target": "09"
+        },
+        {
+          "id": "07-02",
+          "target": "25"
+        },
+        {
+          "id": "07-03",
+          "target": "06"
+        }
+      ]
+    },
+    {
+      "screen": "08",
+      "studies": [],
+      "status": "PRIVATE_REVIEW_ONLY",
+      "edges": [
+        {
+          "id": "08-01",
+          "target": "09"
+        },
+        {
+          "id": "08-02",
+          "target": "06"
+        }
+      ]
+    },
+    {
+      "screen": "09",
+      "studies": [],
+      "status": "PRIVATE_REVIEW_ONLY",
+      "edges": [
+        {
+          "id": "09-01",
+          "target": "10"
+        },
+        {
+          "id": "09-02",
+          "target": "12"
+        },
+        {
+          "id": "09-03",
+          "target": "06"
+        }
+      ]
+    },
+    {
+      "screen": "10",
+      "studies": [],
+      "status": "PRIVATE_REVIEW_ONLY",
+      "edges": [
+        {
+          "id": "10-01",
+          "target": "11"
+        },
+        {
+          "id": "10-02",
+          "target": "09"
+        },
+        {
+          "id": "10-03",
+          "target": "31"
+        }
+      ]
+    },
+    {
+      "screen": "11",
+      "studies": [],
+      "status": "PRIVATE_REVIEW_ONLY",
+      "edges": [
+        {
+          "id": "11-01",
+          "target": "17"
+        },
+        {
+          "id": "11-02",
+          "target": "13"
+        },
+        {
+          "id": "11-03",
+          "target": "15"
+        },
+        {
+          "id": "11-04",
+          "target": "06"
+        }
+      ]
+    },
+    {
+      "screen": "12",
+      "studies": [
+        {
+          "eventId": "w39.1-1",
+          "image": "docs/preproduction/cinematic-art/series/diorama/w39.1-1.png",
+          "sha256": "63ac4ea47d46fd7d2fa012f5ab49aa5f57f6182470a2b1228dc6d082e8fa8b8c"
+        },
+        {
+          "eventId": "w44.3-s1",
+          "image": "docs/preproduction/cinematic-art/series/diorama/w44.3-s1.png",
+          "sha256": "92480dd51595452da8671980e7a1be0c0078f358ef8f4c078bb3767ae0609b3f"
+        }
+      ],
+      "status": "PRIVATE_REVIEW_ONLY",
+      "edges": [
+        {
+          "id": "12-01",
+          "target": "13"
+        },
+        {
+          "id": "12-02",
+          "target": "26"
+        },
+        {
+          "id": "12-03",
+          "target": "06"
+        }
+      ]
+    },
+    {
+      "screen": "13",
+      "studies": [
+        {
+          "eventId": "w39.1-1",
+          "image": "docs/preproduction/cinematic-art/series/diorama/w39.1-1.png",
+          "sha256": "63ac4ea47d46fd7d2fa012f5ab49aa5f57f6182470a2b1228dc6d082e8fa8b8c"
+        }
+      ],
+      "status": "PRIVATE_REVIEW_ONLY",
+      "edges": [
+        {
+          "id": "13-01",
+          "target": "14"
+        },
+        {
+          "id": "13-02",
+          "target": "21"
+        },
+        {
+          "id": "13-03",
+          "target": "12"
+        }
+      ]
+    },
+    {
+      "screen": "14",
+      "studies": [],
+      "status": "PRIVATE_REVIEW_ONLY",
+      "edges": [
+        {
+          "id": "14-01",
+          "target": "15"
+        },
+        {
+          "id": "14-02",
+          "target": "13"
+        }
+      ]
+    },
+    {
+      "screen": "15",
+      "studies": [
+        {
+          "eventId": "w39.1-1",
+          "image": "docs/preproduction/cinematic-art/series/diorama/w39.1-1.png",
+          "sha256": "63ac4ea47d46fd7d2fa012f5ab49aa5f57f6182470a2b1228dc6d082e8fa8b8c"
+        }
+      ],
+      "status": "PRIVATE_REVIEW_ONLY",
+      "edges": [
+        {
+          "id": "15-01",
+          "target": "16"
+        },
+        {
+          "id": "15-02",
+          "target": "17"
+        },
+        {
+          "id": "15-03",
+          "target": "32"
+        }
+      ]
+    },
+    {
+      "screen": "16",
+      "studies": [
+        {
+          "eventId": "w39.1-4",
+          "image": "docs/preproduction/cinematic-art/series/diorama/w39.1-4.png",
+          "sha256": "2d6b3408e68f46030bb44a016244e89090796bfdef441ee85898374d5ff11d8e"
+        }
+      ],
+      "status": "PRIVATE_REVIEW_ONLY",
+      "edges": [
+        {
+          "id": "16-01",
+          "target": "17"
+        },
+        {
+          "id": "16-02",
+          "target": "19"
+        },
+        {
+          "id": "16-03",
+          "target": "33"
+        }
+      ]
+    },
+    {
+      "screen": "17",
+      "studies": [
+        {
+          "eventId": "w42.4-s1",
+          "image": "docs/preproduction/cinematic-art/series/diorama/w42.4-s1.png",
+          "sha256": "93a18045377e1c52a1e2c057bd2f8fddb3264d436e046fff2acb858f8de31aea"
+        }
+      ],
+      "status": "PRIVATE_REVIEW_ONLY",
+      "edges": [
+        {
+          "id": "17-01",
+          "target": "18"
+        },
+        {
+          "id": "17-02",
+          "target": "24"
+        },
+        {
+          "id": "17-03",
+          "target": "28"
+        },
+        {
+          "id": "17-04",
+          "target": "16"
+        }
+      ]
+    },
+    {
+      "screen": "18",
+      "studies": [
+        {
+          "eventId": "w39.1-1",
+          "image": "docs/preproduction/cinematic-art/series/diorama/w39.1-1.png",
+          "sha256": "63ac4ea47d46fd7d2fa012f5ab49aa5f57f6182470a2b1228dc6d082e8fa8b8c"
+        },
+        {
+          "eventId": "w39.3-2",
+          "image": "docs/preproduction/cinematic-art/series/diorama/w39.3-2.png",
+          "sha256": "1c9d40a8f6f59742761cf2a381bb0095a2e6e2a8a0faf2933a167e9f87c30994"
+        }
+      ],
+      "status": "PRIVATE_REVIEW_ONLY",
+      "edges": [
+        {
+          "id": "18-01",
+          "target": "19"
+        },
+        {
+          "id": "18-02",
+          "target": "25"
+        },
+        {
+          "id": "18-03",
+          "target": "17"
+        }
+      ]
+    },
+    {
+      "screen": "19",
+      "studies": [
+        {
+          "eventId": "w39.1-4",
+          "image": "docs/preproduction/cinematic-art/series/diorama/w39.1-4.png",
+          "sha256": "2d6b3408e68f46030bb44a016244e89090796bfdef441ee85898374d5ff11d8e"
+        }
+      ],
+      "status": "PRIVATE_REVIEW_ONLY",
+      "edges": [
+        {
+          "id": "19-01",
+          "target": "15"
+        },
+        {
+          "id": "19-02",
+          "target": "20"
+        },
+        {
+          "id": "19-03",
+          "target": "33"
+        },
+        {
+          "id": "19-04",
+          "target": "29"
+        }
+      ]
+    },
+    {
+      "screen": "20",
+      "studies": [],
+      "status": "PRIVATE_REVIEW_ONLY",
+      "edges": [
+        {
+          "id": "20-01",
+          "target": "14"
+        },
+        {
+          "id": "20-02",
+          "target": "19"
+        }
+      ]
+    },
+    {
+      "screen": "21",
+      "studies": [
+        {
+          "eventId": "w44.3-s1",
+          "image": "docs/preproduction/cinematic-art/series/diorama/w44.3-s1.png",
+          "sha256": "92480dd51595452da8671980e7a1be0c0078f358ef8f4c078bb3767ae0609b3f"
+        }
+      ],
+      "status": "PRIVATE_REVIEW_ONLY",
+      "edges": [
+        {
+          "id": "21-01",
+          "target": "15"
+        },
+        {
+          "id": "21-02",
+          "target": "13"
+        }
+      ]
+    },
+    {
+      "screen": "22",
+      "studies": [
+        {
+          "eventId": "w39.1-1",
+          "image": "docs/preproduction/cinematic-art/series/diorama/w39.1-1.png",
+          "sha256": "63ac4ea47d46fd7d2fa012f5ab49aa5f57f6182470a2b1228dc6d082e8fa8b8c"
+        }
+      ],
+      "status": "PRIVATE_REVIEW_ONLY",
+      "edges": [
+        {
+          "id": "22-01",
+          "target": "23"
+        },
+        {
+          "id": "22-02",
+          "target": "06"
+        }
+      ]
+    },
+    {
+      "screen": "23",
+      "studies": [
+        {
+          "eventId": "w39.1-1",
+          "image": "docs/preproduction/cinematic-art/series/diorama/w39.1-1.png",
+          "sha256": "63ac4ea47d46fd7d2fa012f5ab49aa5f57f6182470a2b1228dc6d082e8fa8b8c"
+        },
+        {
+          "eventId": "w39.3-2",
+          "image": "docs/preproduction/cinematic-art/series/diorama/w39.3-2.png",
+          "sha256": "1c9d40a8f6f59742761cf2a381bb0095a2e6e2a8a0faf2933a167e9f87c30994"
+        }
+      ],
+      "status": "PRIVATE_REVIEW_ONLY",
+      "edges": [
+        {
+          "id": "23-01",
+          "target": "14"
+        },
+        {
+          "id": "23-02",
+          "target": "22"
+        },
+        {
+          "id": "23-03",
+          "target": "06"
+        }
+      ]
+    },
+    {
+      "screen": "24",
+      "studies": [
+        {
+          "eventId": "w42.4-s1",
+          "image": "docs/preproduction/cinematic-art/series/diorama/w42.4-s1.png",
+          "sha256": "93a18045377e1c52a1e2c057bd2f8fddb3264d436e046fff2acb858f8de31aea"
+        }
+      ],
+      "status": "PRIVATE_REVIEW_ONLY",
+      "edges": [
+        {
+          "id": "24-01",
+          "target": "14"
+        },
+        {
+          "id": "24-02",
+          "target": "25"
+        },
+        {
+          "id": "24-03",
+          "target": "06"
+        }
+      ]
+    },
+    {
+      "screen": "25",
+      "studies": [
+        {
+          "eventId": "w39.1-1",
+          "image": "docs/preproduction/cinematic-art/series/diorama/w39.1-1.png",
+          "sha256": "63ac4ea47d46fd7d2fa012f5ab49aa5f57f6182470a2b1228dc6d082e8fa8b8c"
+        },
+        {
+          "eventId": "w39.3-2",
+          "image": "docs/preproduction/cinematic-art/series/diorama/w39.3-2.png",
+          "sha256": "1c9d40a8f6f59742761cf2a381bb0095a2e6e2a8a0faf2933a167e9f87c30994"
+        }
+      ],
+      "status": "PRIVATE_REVIEW_ONLY",
+      "edges": [
+        {
+          "id": "25-01",
+          "target": "14"
+        },
+        {
+          "id": "25-02",
+          "target": "06"
+        }
+      ]
+    },
+    {
+      "screen": "26",
+      "studies": [],
+      "status": "PRIVATE_REVIEW_ONLY",
+      "edges": [
+        {
+          "id": "26-01",
+          "target": "13"
+        },
+        {
+          "id": "26-02",
+          "target": "09"
+        },
+        {
+          "id": "26-03",
+          "target": "23"
+        },
+        {
+          "id": "26-04",
+          "target": "24"
+        },
+        {
+          "id": "26-05",
+          "target": "33"
+        }
+      ]
+    },
+    {
+      "screen": "27",
+      "studies": [
+        {
+          "eventId": "w15-s5",
+          "image": "docs/preproduction/cinematic-art/stark/diorama/w15-s5-horizontal.png",
+          "sha256": "19c53bf4b1f138476132b7cbdefbee9622a0ab0264f32dfd2e27432cdb2e8012"
+        }
+      ],
+      "status": "PRIVATE_REVIEW_ONLY",
+      "edges": [
+        {
+          "id": "27-01",
+          "target": "13"
+        },
+        {
+          "id": "27-02",
+          "target": "06"
+        }
+      ]
+    },
+    {
+      "screen": "28",
+      "studies": [
+        {
+          "eventId": "w39.1-1",
+          "image": "docs/preproduction/cinematic-art/series/diorama/w39.1-1.png",
+          "sha256": "63ac4ea47d46fd7d2fa012f5ab49aa5f57f6182470a2b1228dc6d082e8fa8b8c"
+        }
+      ],
+      "status": "PRIVATE_REVIEW_ONLY",
+      "edges": [
+        {
+          "id": "28-01",
+          "target": "17"
+        },
+        {
+          "id": "28-02",
+          "target": "16"
+        }
+      ]
+    },
+    {
+      "screen": "29",
+      "studies": [
+        {
+          "eventId": "w44.3-s1",
+          "image": "docs/preproduction/cinematic-art/series/diorama/w44.3-s1.png",
+          "sha256": "92480dd51595452da8671980e7a1be0c0078f358ef8f4c078bb3767ae0609b3f"
+        }
+      ],
+      "status": "PRIVATE_REVIEW_ONLY",
+      "edges": [
+        {
+          "id": "29-01",
+          "target": "27"
+        },
+        {
+          "id": "29-02",
+          "target": "06"
+        },
+        {
+          "id": "29-03",
+          "target": "13"
+        }
+      ]
+    },
+    {
+      "screen": "30",
+      "studies": [],
+      "status": "PRIVATE_REVIEW_ONLY",
+      "edges": [
+        {
+          "id": "30-01",
+          "target": "05"
+        },
+        {
+          "id": "30-02",
+          "target": "06"
+        },
+        {
+          "id": "30-03",
+          "target": "36"
+        }
+      ]
+    },
+    {
+      "screen": "31",
+      "studies": [],
+      "status": "PRIVATE_REVIEW_ONLY",
+      "edges": [
+        {
+          "id": "31-01",
+          "target": "10"
+        },
+        {
+          "id": "31-02",
+          "target": "33"
+        },
+        {
+          "id": "31-03",
+          "target": "34"
+        }
+      ]
+    },
+    {
+      "screen": "32",
+      "studies": [],
+      "status": "PRIVATE_REVIEW_ONLY",
+      "edges": [
+        {
+          "id": "32-01",
+          "target": "28"
+        },
+        {
+          "id": "32-02",
+          "target": "19"
+        },
+        {
+          "id": "32-03",
+          "target": "33"
+        }
+      ]
+    },
+    {
+      "screen": "33",
+      "studies": [
+        {
+          "eventId": "w39.1-1",
+          "image": "docs/preproduction/cinematic-art/series/diorama/w39.1-1.png",
+          "sha256": "63ac4ea47d46fd7d2fa012f5ab49aa5f57f6182470a2b1228dc6d082e8fa8b8c"
+        }
+      ],
+      "status": "PRIVATE_REVIEW_ONLY",
+      "edges": [
+        {
+          "id": "33-01",
+          "target": "16"
+        },
+        {
+          "id": "33-02",
+          "target": "06"
+        },
+        {
+          "id": "33-03",
+          "target": "30"
+        }
+      ]
+    },
+    {
+      "screen": "34",
+      "studies": [
+        {
+          "eventId": "w39.1-1",
+          "image": "docs/preproduction/cinematic-art/series/diorama/w39.1-1.png",
+          "sha256": "63ac4ea47d46fd7d2fa012f5ab49aa5f57f6182470a2b1228dc6d082e8fa8b8c"
+        }
+      ],
+      "status": "PRIVATE_REVIEW_ONLY",
+      "edges": [
+        {
+          "id": "34-01",
+          "target": "15"
+        },
+        {
+          "id": "34-02",
+          "target": "31"
+        },
+        {
+          "id": "34-03",
+          "target": "36"
+        }
+      ]
+    },
+    {
+      "screen": "35",
+      "studies": [],
+      "status": "PRIVATE_REVIEW_ONLY",
+      "edges": [
+        {
+          "id": "35-01",
+          "target": "17"
+        },
+        {
+          "id": "35-02",
+          "target": "19"
+        },
+        {
+          "id": "35-03",
+          "target": "06"
+        }
+      ]
+    },
+    {
+      "screen": "36",
+      "studies": [],
+      "status": "PRIVATE_REVIEW_ONLY",
+      "edges": [
+        {
+          "id": "36-01",
+          "target": "33"
+        },
+        {
+          "id": "36-02",
+          "target": "03"
+        },
+        {
+          "id": "36-03",
+          "target": "06"
+        }
+      ]
+    }
+  ]
+}

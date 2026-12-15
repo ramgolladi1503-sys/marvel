@@ -81,3 +81,12 @@ and 2D framing previews. Fifteen scenes have rendered motion clips.
 The other indexed images remain held and 1,686 events have no indexed art.
 The view does not fill those visual gaps or establish founder approval.
 Desktop and mobile browser evidence is in `cinematic-qa/story-cut-evidence.json`.
+
+### Alternate screen studies
+
+A separate private set of 36 screen boards includes held scene studies where
+appropriate. The original screens remain available. The alternate boards have
+72 desktop and mobile Chrome captures and preserve all 107 declared edge IDs.
+The screen viewer demonstrates proposed navigation. It does not implement
+production permissions. Source fidelity, interaction review and founder
+approval remain outstanding.

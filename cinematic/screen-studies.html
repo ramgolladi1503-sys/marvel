@@ -1,0 +1,20 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Loreverse · Private screen studies</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#050811;color:#f2eee3;font:16px/1.5 system-ui,sans-serif}
+header,main{max-width:1500px;margin:auto;padding:16px 20px}header{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+a{color:#8fe5df}h1{font:500 clamp(30px,5vw,52px) Georgia,serif;margin:8px 0}
+.notice{color:#e4bb73}.controls{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:14px 0}
+button,select{font:inherit;color:inherit;background:#162335;border:1px solid #40536a;border-radius:7px;padding:8px 12px}
+button:disabled{opacity:.45}button:focus-visible,select:focus-visible{outline:3px solid #8fe5df}
+.frame-wrap{position:relative;overflow:hidden;margin:auto;border:1px solid #40536a;background:#050811}
+iframe{position:absolute;top:0;left:0;transform-origin:top left;border:0}
+#status{color:#c2cbd5}
+</style></head><body><header><strong>LOREVERSE · Private screen studies</strong><a href="story-cut.html">Story review</a></header>
+<main><p class="notice">Held artwork · Source review pending · Spoilers</p><h1>Screen studies</h1>
+<p>Alternate review boards. Images and transitions remain proposals.</p>
+<div class="controls"><label for="screen">Screen</label><select id="screen" disabled></select>
+<button id="prev" disabled>Previous</button><button id="next" disabled>Next</button>
+<button id="desktop" aria-pressed="true">Desktop</button><button id="mobile" aria-pressed="false">Mobile</button></div>
+<div class="frame-wrap" id="wrap"><iframe id="board" title="Private screen study"></iframe></div>
+<p id="status" role="status">Loading screen contracts.</p></main><script src="screen-studies.js"></script></body></html>

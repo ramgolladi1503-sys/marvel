@@ -1,0 +1,67 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Backtrack with continuity</title><link rel="stylesheet" href="../board.css"><style id="private-study-style">
+.private-study{margin:0;min-width:0;background:#050811;border:1px solid #586174;
+  border-radius:8px;overflow:hidden}
+.private-study img{display:block;width:100%;height:clamp(150px,29vh,320px);object-fit:contain}
+.private-study figcaption{padding:7px 10px;color:#e6bd75;font:11px/1.4 system-ui,sans-serif;
+  letter-spacing:.04em}
+.private-studies{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:8px;
+  margin:0 0 12px;min-width:0}
+.private-study-label{color:#e6bd75!important}
+.private-study [hidden]{display:none}
+.private-study-stage .fv-unavailable,.private-study-stage .fv-artnote{display:none}
+.private-study img{transform-origin:center}
+@media(max-width:700px){.private-study img{height:clamp(125px,24vh,210px)}
+.private-studies{gap:5px}.private-study figcaption{font-size:9px}}
+</style><body><main class="board lv-last18 rail"><div class="veil"></div><aside class="controlpanel lv-panel" aria-label="Return context"><div class="eyebrow">Return context</div><div class="private-studies"><figure class="private-study"><img src="../../../../docs/preproduction/cinematic-art/series/diorama/w39.1-1.png" alt="Held interpretive study w39.1-1"><figcaption>HOLD · w39.1-1 · source review</figcaption></figure></div><div class="lv-row current"><span>Previous selection</span><small>Restore saved framing and selection</small></div></aside><header><span class="brand">LOREVERSE</span><span>THE VISITOR’S ODYSSEY</span></header><section><div class="eyebrow">Return · 33</div><div class="rule"></div><h1>Return to previous place</h1><p class="desc">Return to the previous view with your selection preserved.</p><div class="chips"><button class="chip" data-edge="33-01">Restored scene</button><button class="chip" data-edge="33-02">Atlas</button><button class="chip" data-edge="33-03">Journal</button></div></section><div class="study">2D DIORAMA · REVIEW REQUIRED</div><footer><span>PRIVATE HELD STUDY BOARD</span><span>STATE 33 · REV 1</span></footer></main>
+<script>
+document.querySelectorAll('[data-edge]').forEach(b=>b.addEventListener('click',()=>{
+ if(window.parent!==window)window.parent.postMessage({type:'loreverse-edge',id:b.dataset.edge},location.origin);
+ else location.href='../../../../previs/navigation-review.html?screen=33';
+}));
+</script>
+<style id="lv-last18-styles">
+.board.lv-last18{background:#050811}
+.lv-last18 .veil{display:none}
+.lv-last18 section{left:6%;top:24%;bottom:auto;width:37%;padding:0;background:none;border:0;box-shadow:none}
+.lv-last18 h1{font-size:clamp(34px,4.5vw,72px)}
+.lv-last18 .chips{display:flex;flex-wrap:wrap;gap:8px}
+.lv-last18 .chip{display:inline-block;width:auto;min-height:38px}
+.lv-last18 .controlpanel.lv-panel{position:absolute;right:5%;top:13%;width:46%;max-height:76%;overflow:auto;padding:clamp(14px,2vw,28px);background:#0b1728;border:1px solid #a8884e77;box-shadow:0 12px 50px #0005}
+.lv-panel .eyebrow{margin-bottom:12px;color:#e2b867}
+.lv-row{padding:10px 8px;border-bottom:1px solid #7890a438;display:flex;flex-direction:column;gap:4px;color:#f4f0e6;font-size:clamp(14px,1.4vw,22px)}
+.lv-row small,.lv-study figcaption{font:normal clamp(11px,1vw,15px)/1.4 Arial,sans-serif;color:#b6c3ce}
+.lv-row.current{border-left:2px solid #69e2f4}
+.lv-row.locked{color:#e2b867}
+.lv-field{display:flex;flex-direction:column;gap:5px;color:#d6dfeb;font-size:13px;margin:8px 0}
+.lv-field input,.lv-field select{width:100%;border:1px solid #718699;background:#050811;color:#f4f0e6;padding:9px;font:inherit}
+.lv-tabs{display:flex;flex-wrap:wrap;gap:6px;padding:9px 0;color:#e2b867;font-size:13px}
+.lv-tabs button{font:inherit;color:#d6dfeb;background:#050811;border:1px solid #718699;padding:6px 10px;cursor:pointer}
+.lv-tabs button[aria-pressed="true"]{color:#050811;background:#69e2f4;border-color:#69e2f4}
+.lv-tabs button:focus-visible{outline:2px solid #e2b867;outline-offset:2px}
+.lv-mobile-focus{display:none}
+.lv-rail{height:2px;background:linear-gradient(90deg,#69e2f4,transparent);margin:8px}
+.lv-rail.second{background:linear-gradient(90deg,#e2b867,transparent)}
+.lv-study{margin:10px 0}.lv-study img{display:block;width:100%;height:clamp(75px,19vh,230px);object-fit:contain;background:#050811}
+.lv-progress{height:4px;background:linear-gradient(90deg,#69e2f4 45%,#1a3045 45%);margin:12px 0}
+.lv-last18 .study{display:none}
+@media(max-width:600px){
+ .lv-last18 .controlpanel.lv-panel{top:8%;right:5%;width:90%;max-height:43%;padding:10px;overflow:auto}
+ .lv-last18 section{top:auto;bottom:7%;left:6%;width:88%;padding:0}
+ .lv-last18 h1{font-size:clamp(26px,8vw,38px);margin:8px 0}
+ .lv-last18 .rule{margin:8px 0}.lv-last18 .desc{font-size:14px;line-height:1.3}
+ .lv-last18 .chips{margin-top:8px;gap:5px}.lv-last18 .chip{min-height:30px;padding:6px 9px;font-size:12px}
+ .lv-panel .eyebrow{margin-bottom:4px;font-size:10px}
+ .lv-row{padding:5px 6px;font-size:13px;gap:1px}
+ .lv-row small,.lv-study figcaption{font-size:10px}
+ .lv-study{margin:4px 0}.lv-study img{height:14vh}
+ .lv-field{margin:4px 0;font-size:12px}.lv-field input,.lv-field select{padding:5px}
+ .lv-last18 footer{height:24px;font-size:7px}
+ .lv-screen35 .lv-mobile-focus{display:block;position:absolute;top:8%;left:5%;width:90%;height:29%;margin:0}
+ .lv-screen35 .lv-mobile-focus img{width:100%;height:100%;object-fit:contain}
+ .lv-screen35 .lv-mobile-focus figcaption{position:absolute;bottom:0;right:0;font-size:10px;color:#b6c3ce;background:#050811}
+ .lv-screen35 section{top:40%;bottom:auto;left:6%;width:88%}
+ .lv-screen35 .controlpanel.lv-panel{top:auto;bottom:4%;left:0;right:0;width:100%;height:31%;max-height:31%;padding:12px 6%;border-radius:12px 12px 0 0}
+ .lv-screen35 .lv-panel .lv-study{display:none}
+}
+</style>
+</body></html>

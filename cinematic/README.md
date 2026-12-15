@@ -267,3 +267,21 @@ animation.
 
 The cue index covers every source event. Its timing and score assignments
 remain proposals. Story review does not approve artwork or authorize release.
+
+### Private screen studies
+
+Open `cinematic/screen-studies.html` through the local server. The viewer
+supports 36 alternate boards, desktop and mobile framing, and the declared
+107 navigation edges. Held artwork is labelled with its source event ID.
+These boards are private design proposals. The original board set is retained.
+
+```sh
+../.venv/bin/python cinematic/build_screen_studies.py --check
+../.venv/bin/python cinematic/capture_screen_studies.py
+../.venv/bin/python cinematic/validate_screen_study_evidence.py
+../.venv/bin/python cinematic/test_screen_studies_browser.py
+```
+
+The 72 actual Chrome captures and their board hashes are recorded in
+`docs/preproduction/screen-studies-qa/manifest.json`. Visual approval remains
+pending. Screens without a relevant held scene retain their interface design.
