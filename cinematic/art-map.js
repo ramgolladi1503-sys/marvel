@@ -12,6 +12,10 @@ async function refresh(){
     const id=document.createElement('div');id.textContent=(x.eventId||x.world||'Unassigned')+' · '+(x.title||'World study');
     const file=document.createElement('div');file.textContent=x.file+' · '+(x.detail||'');file.title=x.sha256;
     const status=document.createElement('div');status.textContent=x.status;
+    if(x.eventId&&x.association!=='FILENAME_CANDIDATE'){
+     const plan=document.createElement('a');plan.href='director.html?scene='+encodeURIComponent(x.eventId);plan.textContent='Directing plan';
+     status.append(document.createElement('br'),plan);
+    }
     if(x.reviewUrl){const a=document.createElement('a');a.href=x.reviewUrl;a.textContent='Open scene';status.append(document.createElement('br'),a);}
     row.append(id,file,status);box.append(row);
    });

@@ -71,5 +71,8 @@ async function playRail(full){
 }
 $('search').oninput=links;
 Promise.all(['../docs/preproduction/CINEMATIC_DIRECTOR.json','../docs/preproduction/CINEMATIC_ART_MAP.json'].map(x=>fetch(x,{signal:AbortSignal.timeout(20000)}).then(r=>{if(!r.ok)throw Error(r.status);return r.json();})))
-.then(([p,m])=>{plan=p;map=m;chosen=plan.paths[0];scene=chosen.recap[0];links();render();})
+.then(([p,m])=>{plan=p;map=m;chosen=plan.paths[0];scene=chosen.recap[0];
+ const id=new URLSearchParams(location.search).get('scene');
+ if(id){for(const path of plan.paths){const hit=[...path.recap,...path.observations].find(s=>s.id===id);if(hit){chosen=path;scene=hit;break;}}}
+ links();render();})
 .catch(()=>{$('detail').textContent='The local direction package could not be loaded.';});
