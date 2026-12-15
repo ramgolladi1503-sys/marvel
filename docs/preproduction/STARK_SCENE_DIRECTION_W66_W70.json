@@ -1,0 +1,2360 @@
+{
+  "version": 1,
+  "status": "PROPOSED",
+  "source": "Loreverse_R6_Shooting_Bible.zip / shooting_registry.json",
+  "scope": [
+    "w66",
+    "w67",
+    "w68",
+    "w69",
+    "w70"
+  ],
+  "limitations": "Editorial camera and sound proposals only. Image focus and source-specific staging need visual review. Timing and scale are normalized proposals. Existing audio tracks are suggested, not independently mixed.",
+  "records": [
+    {
+      "eventId": "w66-1",
+      "unit": "w66",
+      "kind": "recap",
+      "sourcePage": 151,
+      "permission": "w66",
+      "sourceDetail": "Yukio brings Logan to Japan",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Yukio and Logan on arrival",
+        "direction": "Establish the full composition, ease toward yukio and logan on arrival, then hold for the visitor. Crop only if the focal subject is visible.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "arrival",
+        "file": "cinematic-audio/arrival.wav",
+        "direction": "A warm key phrase enters after a short pause",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w66-2",
+      "unit": "w66",
+      "kind": "recap",
+      "sourcePage": 151,
+      "permission": "w66",
+      "sourceDetail": "Yashida offers mortality",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Yashida speaking to Logan",
+        "direction": "Establish the full composition, ease toward yashida speaking to logan, then hold for the visitor. Crop only if the focal subject is visible.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "mystery",
+        "file": "cinematic-audio/mystery.wav",
+        "direction": "Sparse keys pause over a quiet sustained bed",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w66-3",
+      "unit": "w66",
+      "kind": "recap",
+      "sourcePage": 151,
+      "permission": "w66",
+      "sourceDetail": "Logan refuses",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Logan’s refusal",
+        "direction": "Establish the full composition, ease toward logan’s refusal, then hold for the visitor. Crop only if the focal subject is visible.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "reflection",
+        "file": "cinematic-audio/reflection.wav",
+        "direction": "Spaced warm keys decay into a soft pad",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w66-4",
+      "unit": "w66",
+      "kind": "recap",
+      "sourcePage": 151,
+      "permission": "w66",
+      "sourceDetail": "A parasite slows healing",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Logan’s weakened expression",
+        "direction": "Establish the full composition, ease toward logan’s weakened expression, then hold for the visitor. Crop only if the focal subject is visible.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "tension",
+        "file": "cinematic-audio/tension.wav",
+        "direction": "Muted pulse under a low sustained pad",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w66-5",
+      "unit": "w66",
+      "kind": "recap",
+      "sourcePage": 151,
+      "permission": "w66",
+      "sourceDetail": "Logan struggles to protect Mariko",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Logan and Mariko",
+        "direction": "Establish the full composition, ease toward logan and mariko, then hold for the visitor. Crop only if the focal subject is visible.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "tension",
+        "file": "cinematic-audio/tension.wav",
+        "direction": "Muted pulse under a low sustained pad",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w66-6",
+      "unit": "w66",
+      "kind": "recap",
+      "sourcePage": 151,
+      "permission": "w66",
+      "sourceDetail": "Logan removes the parasite",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Logan’s strained expression",
+        "direction": "Establish the full composition, ease toward logan’s strained expression, then hold for the visitor. Crop only if the focal subject is visible.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "tension",
+        "file": "cinematic-audio/tension.wav",
+        "direction": "Muted pulse under a low sustained pad",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w66-7",
+      "unit": "w66",
+      "kind": "recap",
+      "sourcePage": 151,
+      "permission": "w66",
+      "sourceDetail": "Healing returns",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Logan’s relief",
+        "direction": "Establish the full composition, ease toward logan’s relief, then hold for the visitor. Crop only if the focal subject is visible.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "resolve",
+        "file": "cinematic-audio/resolve.wav",
+        "direction": "Warm keys settle over a sustained chord",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w66-8",
+      "unit": "w66",
+      "kind": "recap",
+      "sourcePage": 151,
+      "permission": "w66",
+      "sourceDetail": "Mariko turns on Yashida",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Mariko facing Yashida",
+        "direction": "Establish the full composition, ease toward mariko facing yashida, then hold for the visitor. Crop only if the focal subject is visible.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "reflection",
+        "file": "cinematic-audio/reflection.wav",
+        "direction": "Spaced warm keys decay into a soft pad",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w66-9",
+      "unit": "w66",
+      "kind": "recap",
+      "sourcePage": 151,
+      "permission": "w66",
+      "sourceDetail": "Logan survives",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Logan recovering",
+        "direction": "Establish the full composition, ease toward logan recovering, then hold for the visitor. Crop only if the focal subject is visible.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "wonder",
+        "file": "cinematic-audio/wonder.wav",
+        "direction": "Airy sustained tones with a gentle key phrase",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w66-s1",
+      "unit": "w66",
+      "kind": "observation",
+      "sourcePage": 151,
+      "permission": "w66",
+      "sourceDetail": "Logan shields Yashida",
+      "sourceLocation": "Camp",
+      "camera": {
+        "focus": "Logan beside Yashida",
+        "direction": "Establish the full composition, ease toward logan beside yashida, then hold for the visitor. Crop only if the focal subject is visible.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "tension",
+        "file": "cinematic-audio/tension.wav",
+        "direction": "Muted pulse under a low sustained pad",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w66-s2",
+      "unit": "w66",
+      "kind": "observation",
+      "sourcePage": 151,
+      "permission": "w66",
+      "sourceDetail": "Logan tracks an injured bear",
+      "sourceLocation": "Wilderness",
+      "camera": {
+        "focus": "Logan’s watchful face",
+        "direction": "Establish the full composition, ease toward logan’s watchful face, then hold for the visitor. Crop only if the focal subject is visible.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "tension",
+        "file": "cinematic-audio/tension.wav",
+        "direction": "Muted pulse under a low sustained pad",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w66-s3",
+      "unit": "w66",
+      "kind": "observation",
+      "sourcePage": 151,
+      "permission": "w66",
+      "sourceDetail": "Logan fights on the roof",
+      "sourceLocation": "Train",
+      "camera": {
+        "focus": "Logan on the rooftop",
+        "direction": "Establish the full composition, ease toward logan on the rooftop, then hold for the visitor. Crop only if the focal subject is visible.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "reflection",
+        "file": "cinematic-audio/reflection.wav",
+        "direction": "Spaced warm keys decay into a soft pad",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w66-s4",
+      "unit": "w66",
+      "kind": "observation",
+      "sourcePage": 151,
+      "permission": "w66",
+      "sourceDetail": "Mariko recalls the well",
+      "sourceLocation": "Village",
+      "camera": {
+        "focus": "Mariko recalling the well",
+        "direction": "Establish the full composition, ease toward mariko recalling the well, then hold for the visitor. Crop only if the focal subject is visible.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "arrival",
+        "file": "cinematic-audio/arrival.wav",
+        "direction": "A warm key phrase enters after a short pause",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w66-s5",
+      "unit": "w66",
+      "kind": "observation",
+      "sourcePage": 151,
+      "permission": "w66",
+      "sourceDetail": "Logan meets two old allies",
+      "sourceLocation": "Airport",
+      "camera": {
+        "focus": "Logan meeting the two allies",
+        "direction": "Establish the full composition, ease toward logan meeting the two allies, then hold for the visitor. Crop only if the focal subject is visible.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "wonder",
+        "file": "cinematic-audio/wonder.wav",
+        "direction": "Airy sustained tones with a gentle key phrase",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w67-1",
+      "unit": "w67",
+      "kind": "recap",
+      "sourcePage": 152,
+      "permission": "w67",
+      "sourceDetail": "Max falls into a tank",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Max beside the tank",
+        "direction": "Establish the full composition, ease toward max beside the tank, then hold for the visitor. Crop only if the focal subject is visible.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "tension",
+        "file": "cinematic-audio/tension.wav",
+        "direction": "Muted pulse under a low sustained pad",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w67-2",
+      "unit": "w67",
+      "kind": "recap",
+      "sourcePage": 152,
+      "permission": "w67",
+      "sourceDetail": "Electro emerges",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Electro’s changed appearance",
+        "direction": "Establish the full composition, ease toward electro’s changed appearance, then hold for the visitor. Crop only if the focal subject is visible.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "wonder",
+        "file": "cinematic-audio/wonder.wav",
+        "direction": "Airy sustained tones with a gentle key phrase",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w67-3",
+      "unit": "w67",
+      "kind": "recap",
+      "sourcePage": 152,
+      "permission": "w67",
+      "sourceDetail": "Harry seeks Peter’s blood",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Harry speaking with Peter",
+        "direction": "Establish the full composition, ease toward harry speaking with peter, then hold for the visitor. Crop only if the focal subject is visible.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "mystery",
+        "file": "cinematic-audio/mystery.wav",
+        "direction": "Sparse keys pause over a quiet sustained bed",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w67-4",
+      "unit": "w67",
+      "kind": "recap",
+      "sourcePage": 152,
+      "permission": "w67",
+      "sourceDetail": "Peter refuses",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Peter’s refusal",
+        "direction": "Establish the full composition, ease toward peter’s refusal, then hold for the visitor. Crop only if the focal subject is visible.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "reflection",
+        "file": "cinematic-audio/reflection.wav",
+        "direction": "Spaced warm keys decay into a soft pad",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w67-5",
+      "unit": "w67",
+      "kind": "recap",
+      "sourcePage": 152,
+      "permission": "w67",
+      "sourceDetail": "Harry injects venom",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Harry’s strained expression",
+        "direction": "Establish the full composition, ease toward harry’s strained expression, then hold for the visitor. Crop only if the focal subject is visible.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "tension",
+        "file": "cinematic-audio/tension.wav",
+        "direction": "Muted pulse under a low sustained pad",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w67-6",
+      "unit": "w67",
+      "kind": "recap",
+      "sourcePage": 152,
+      "permission": "w67",
+      "sourceDetail": "Harry transforms",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Harry’s transformation",
+        "direction": "Establish the full composition, ease toward harry’s transformation, then hold for the visitor. Crop only if the focal subject is visible.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "wonder",
+        "file": "cinematic-audio/wonder.wav",
+        "direction": "Airy sustained tones with a gentle key phrase",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w67-7",
+      "unit": "w67",
+      "kind": "recap",
+      "sourcePage": 152,
+      "permission": "w67",
+      "sourceDetail": "Gwen helps stop Electro",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Gwen and Peter’s reactions",
+        "direction": "Establish the full composition, ease toward gwen and peter’s reactions, then hold for the visitor. Crop only if the focal subject is visible.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "resolve",
+        "file": "cinematic-audio/resolve.wav",
+        "direction": "Warm keys settle over a sustained chord",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w67-8",
+      "unit": "w67",
+      "kind": "recap",
+      "sourcePage": 152,
+      "permission": "w67",
+      "sourceDetail": "Harry drops Gwen",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Peter reaching toward Gwen",
+        "direction": "Establish the full composition, ease toward peter reaching toward gwen, then hold for the visitor. Crop only if the focal subject is visible.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "tension",
+        "file": "cinematic-audio/tension.wav",
+        "direction": "Muted pulse under a low sustained pad",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w67-9",
+      "unit": "w67",
+      "kind": "recap",
+      "sourcePage": 152,
+      "permission": "w67",
+      "sourceDetail": "Peter fails to save her",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Peter’s grief",
+        "direction": "Establish the full composition, ease toward peter’s grief, then hold for the visitor. Crop only if the focal subject is visible.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "reflection",
+        "file": "cinematic-audio/reflection.wav",
+        "direction": "Spaced warm keys decay into a soft pad",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w67-s1",
+      "unit": "w67",
+      "kind": "observation",
+      "sourcePage": 152,
+      "permission": "w67",
+      "sourceDetail": "Richard tries to transmit data",
+      "sourceLocation": "Aircraft",
+      "camera": {
+        "focus": "Richard at the console",
+        "direction": "Establish the full composition, ease toward richard at the console, then hold for the visitor. Crop only if the focal subject is visible.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "mystery",
+        "file": "cinematic-audio/mystery.wav",
+        "direction": "Sparse keys pause over a quiet sustained bed",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w67-s2",
+      "unit": "w67",
+      "kind": "observation",
+      "sourcePage": 152,
+      "permission": "w67",
+      "sourceDetail": "Gwen delivers a speech",
+      "sourceLocation": "Ceremony",
+      "camera": {
+        "focus": "Gwen addressing the audience",
+        "direction": "Establish the full composition, ease toward gwen addressing the audience, then hold for the visitor. Crop only if the focal subject is visible.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "arrival",
+        "file": "cinematic-audio/arrival.wav",
+        "direction": "A warm key phrase enters after a short pause",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w67-s3",
+      "unit": "w67",
+      "kind": "observation",
+      "sourcePage": 152,
+      "permission": "w67",
+      "sourceDetail": "Max sees his image replaced",
+      "sourceLocation": "Square",
+      "camera": {
+        "focus": "Max looking at his image",
+        "direction": "Establish the full composition, ease toward max looking at his image, then hold for the visitor. Crop only if the focal subject is visible.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "tension",
+        "file": "cinematic-audio/tension.wav",
+        "direction": "Muted pulse under a low sustained pad",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w67-s4",
+      "unit": "w67",
+      "kind": "observation",
+      "sourcePage": 152,
+      "permission": "w67",
+      "sourceDetail": "Peter uncovers a hidden lab",
+      "sourceLocation": "Station",
+      "camera": {
+        "focus": "Peter at the hidden laboratory",
+        "direction": "Establish the full composition, ease toward peter at the hidden laboratory, then hold for the visitor. Crop only if the focal subject is visible.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "mystery",
+        "file": "cinematic-audio/mystery.wav",
+        "direction": "Sparse keys pause over a quiet sustained bed",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w67-s5",
+      "unit": "w67",
+      "kind": "observation",
+      "sourcePage": 152,
+      "permission": "w67",
+      "sourceDetail": "A child stands against Rhino",
+      "sourceLocation": "Street",
+      "camera": {
+        "focus": "The child facing the distant figure",
+        "direction": "Establish the full composition, ease toward the child facing the distant figure, then hold for the visitor. Crop only if the focal subject is visible.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "reflection",
+        "file": "cinematic-audio/reflection.wav",
+        "direction": "Spaced warm keys decay into a soft pad",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w68-1",
+      "unit": "w68",
+      "kind": "recap",
+      "sourcePage": 153,
+      "permission": "w68",
+      "sourceDetail": "Sentinels corner the survivors",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "The survivors’ faces",
+        "direction": "Establish the full composition, ease toward the survivors’ faces, then hold for the visitor. Crop only if the focal subject is visible.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "tension",
+        "file": "cinematic-audio/tension.wav",
+        "direction": "Muted pulse under a low sustained pad",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w68-2",
+      "unit": "w68",
+      "kind": "recap",
+      "sourcePage": 153,
+      "permission": "w68",
+      "sourceDetail": "Kitty projects Logan into the past",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Kitty beside Logan",
+        "direction": "Establish the full composition, ease toward kitty beside logan, then hold for the visitor. Crop only if the focal subject is visible.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "wonder",
+        "file": "cinematic-audio/wonder.wav",
+        "direction": "Airy sustained tones with a gentle key phrase",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w68-3",
+      "unit": "w68",
+      "kind": "recap",
+      "sourcePage": 153,
+      "permission": "w68",
+      "sourceDetail": "Logan recruits Charles",
+      "sourceLocation": "Xavier’s School · Mansion and grounds",
+      "camera": {
+        "focus": "Logan and Charles",
+        "direction": "Establish the full composition, ease toward logan and charles, then hold for the visitor. Crop only if the focal subject is visible.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "arrival",
+        "file": "cinematic-audio/arrival.wav",
+        "direction": "A warm key phrase enters after a short pause",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w68-4",
+      "unit": "w68",
+      "kind": "recap",
+      "sourcePage": 153,
+      "permission": "w68",
+      "sourceDetail": "They free Erik",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Erik meeting the group",
+        "direction": "Establish the full composition, ease toward erik meeting the group, then hold for the visitor. Crop only if the focal subject is visible.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "tension",
+        "file": "cinematic-audio/tension.wav",
+        "direction": "Muted pulse under a low sustained pad",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w68-5",
+      "unit": "w68",
+      "kind": "recap",
+      "sourcePage": 153,
+      "permission": "w68",
+      "sourceDetail": "Erik seizes the stadium",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Erik beside the stadium",
+        "direction": "Establish the full composition, ease toward erik beside the stadium, then hold for the visitor. Crop only if the focal subject is visible.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "tension",
+        "file": "cinematic-audio/tension.wav",
+        "direction": "Muted pulse under a low sustained pad",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w68-6",
+      "unit": "w68",
+      "kind": "recap",
+      "sourcePage": 153,
+      "permission": "w68",
+      "sourceDetail": "Raven stops Erik",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Raven facing Erik",
+        "direction": "Establish the full composition, ease toward raven facing erik, then hold for the visitor. Crop only if the focal subject is visible.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "wonder",
+        "file": "cinematic-audio/wonder.wav",
+        "direction": "Airy sustained tones with a gentle key phrase",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w68-7",
+      "unit": "w68",
+      "kind": "recap",
+      "sourcePage": 153,
+      "permission": "w68",
+      "sourceDetail": "Raven spares Trask",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Raven beside Trask",
+        "direction": "Establish the full composition, ease toward raven beside trask, then hold for the visitor. Crop only if the focal subject is visible.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "reflection",
+        "file": "cinematic-audio/reflection.wav",
+        "direction": "Spaced warm keys decay into a soft pad",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w68-8",
+      "unit": "w68",
+      "kind": "recap",
+      "sourcePage": 153,
+      "permission": "w68",
+      "sourceDetail": "Logan wakes at a restored school",
+      "sourceLocation": "Xavier’s School · Mansion and grounds",
+      "camera": {
+        "focus": "Logan in the restored school",
+        "direction": "Establish the full composition, ease toward logan in the restored school, then hold for the visitor. Crop only if the focal subject is visible.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "resolve",
+        "file": "cinematic-audio/resolve.wav",
+        "direction": "Warm keys settle over a sustained chord",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w68-s1",
+      "unit": "w68",
+      "kind": "observation",
+      "sourcePage": 153,
+      "permission": "w68",
+      "sourceDetail": "Kitty demonstrates a mental escape",
+      "sourceLocation": "Camp",
+      "camera": {
+        "focus": "Kitty guiding the group",
+        "direction": "Establish the full composition, ease toward kitty guiding the group, then hold for the visitor. Crop only if the focal subject is visible.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "discovery",
+        "file": "cinematic-audio/discovery.wav",
+        "direction": "Sparse keys rise over a light pad",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w68-s2",
+      "unit": "w68",
+      "kind": "observation",
+      "sourcePage": 153,
+      "permission": "w68",
+      "sourceDetail": "Charles uses serum",
+      "sourceLocation": "Mansion",
+      "camera": {
+        "focus": "Charles’s expression",
+        "direction": "Establish the full composition, ease toward charles’s expression, then hold for the visitor. Crop only if the focal subject is visible.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "reflection",
+        "file": "cinematic-audio/reflection.wav",
+        "direction": "Spaced warm keys decay into a soft pad",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w68-s3",
+      "unit": "w68",
+      "kind": "observation",
+      "sourcePage": 153,
+      "permission": "w68",
+      "sourceDetail": "Peter redirects bullets",
+      "sourceLocation": "Kitchen",
+      "camera": {
+        "focus": "Peter among the scattered objects",
+        "direction": "Establish the full composition, ease toward peter among the scattered objects, then hold for the visitor. Crop only if the focal subject is visible.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "wonder",
+        "file": "cinematic-audio/wonder.wav",
+        "direction": "Airy sustained tones with a gentle key phrase",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w68-s4",
+      "unit": "w68",
+      "kind": "observation",
+      "sourcePage": 153,
+      "permission": "w68",
+      "sourceDetail": "Charles meets his older mind",
+      "sourceLocation": "Cerebro",
+      "camera": {
+        "focus": "Charles facing his older self",
+        "direction": "Establish the full composition, ease toward charles facing his older self, then hold for the visitor. Crop only if the focal subject is visible.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "reflection",
+        "file": "cinematic-audio/reflection.wav",
+        "direction": "Spaced warm keys decay into a soft pad",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w68-s5",
+      "unit": "w68",
+      "kind": "observation",
+      "sourcePage": 153,
+      "permission": "w68",
+      "sourceDetail": "Raven impersonates Stryker",
+      "sourceLocation": "River",
+      "camera": {
+        "focus": "Raven’s changed appearance",
+        "direction": "Establish the full composition, ease toward raven’s changed appearance, then hold for the visitor. Crop only if the focal subject is visible.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "mystery",
+        "file": "cinematic-audio/mystery.wav",
+        "direction": "Sparse keys pause over a quiet sustained bed",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w69-1",
+      "unit": "w69",
+      "kind": "recap",
+      "sourcePage": 154,
+      "permission": "w69",
+      "sourceDetail": "Young scientists cross dimensions",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "The young scientists at the threshold",
+        "direction": "Establish the full composition, ease toward the young scientists at the threshold, then hold for the visitor. Crop only if the focal subject is visible.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "wonder",
+        "file": "cinematic-audio/wonder.wav",
+        "direction": "Airy sustained tones with a gentle key phrase",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w69-2",
+      "unit": "w69",
+      "kind": "recap",
+      "sourcePage": 154,
+      "permission": "w69",
+      "sourceDetail": "An accident strands Victor",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Victor at the distant threshold",
+        "direction": "Establish the full composition, ease toward victor at the distant threshold, then hold for the visitor. Crop only if the focal subject is visible.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "mystery",
+        "file": "cinematic-audio/mystery.wav",
+        "direction": "Sparse keys pause over a quiet sustained bed",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w69-3",
+      "unit": "w69",
+      "kind": "recap",
+      "sourcePage": 154,
+      "permission": "w69",
+      "sourceDetail": "The survivors develop powers",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "The survivors’ reactions",
+        "direction": "Establish the full composition, ease toward the survivors’ reactions, then hold for the visitor. Crop only if the focal subject is visible.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "discovery",
+        "file": "cinematic-audio/discovery.wav",
+        "direction": "Sparse keys rise over a light pad",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w69-4",
+      "unit": "w69",
+      "kind": "recap",
+      "sourcePage": 154,
+      "permission": "w69",
+      "sourceDetail": "Authorities exploit the team",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "The team facing the authorities",
+        "direction": "Establish the full composition, ease toward the team facing the authorities, then hold for the visitor. Crop only if the focal subject is visible.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "tension",
+        "file": "cinematic-audio/tension.wav",
+        "direction": "Muted pulse under a low sustained pad",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w69-5",
+      "unit": "w69",
+      "kind": "recap",
+      "sourcePage": 154,
+      "permission": "w69",
+      "sourceDetail": "A rescue expedition retrieves Victor",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "The returning expedition",
+        "direction": "Establish the full composition, ease toward the returning expedition, then hold for the visitor. Crop only if the focal subject is visible.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "arrival",
+        "file": "cinematic-audio/arrival.wav",
+        "direction": "A warm key phrase enters after a short pause",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w69-6",
+      "unit": "w69",
+      "kind": "recap",
+      "sourcePage": 154,
+      "permission": "w69",
+      "sourceDetail": "Victor opens a destructive portal",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Victor beside the portal",
+        "direction": "Establish the full composition, ease toward victor beside the portal, then hold for the visitor. Crop only if the focal subject is visible.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "tension",
+        "file": "cinematic-audio/tension.wav",
+        "direction": "Muted pulse under a low sustained pad",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w69-7",
+      "unit": "w69",
+      "kind": "recap",
+      "sourcePage": 154,
+      "permission": "w69",
+      "sourceDetail": "The four combine powers",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "The four together",
+        "direction": "Establish the full composition, ease toward the four together, then hold for the visitor. Crop only if the focal subject is visible.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "resolve",
+        "file": "cinematic-audio/resolve.wav",
+        "direction": "Warm keys settle over a sustained chord",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w69-8",
+      "unit": "w69",
+      "kind": "recap",
+      "sourcePage": 154,
+      "permission": "w69",
+      "sourceDetail": "The portal closes",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "The fading portal",
+        "direction": "Establish the full composition, ease toward the fading portal, then hold for the visitor. Crop only if the focal subject is visible.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "reflection",
+        "file": "cinematic-audio/reflection.wav",
+        "direction": "Spaced warm keys decay into a soft pad",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w69-s1",
+      "unit": "w69",
+      "kind": "observation",
+      "sourcePage": 154,
+      "permission": "w69",
+      "sourceDetail": "Ben helps Reed experiment",
+      "sourceLocation": "School",
+      "camera": {
+        "focus": "Ben and Reed at the bench",
+        "direction": "Establish the full composition, ease toward ben and reed at the bench, then hold for the visitor. Crop only if the focal subject is visible.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "discovery",
+        "file": "cinematic-audio/discovery.wav",
+        "direction": "Sparse keys rise over a light pad",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w69-s2",
+      "unit": "w69",
+      "kind": "observation",
+      "sourcePage": 154,
+      "permission": "w69",
+      "sourceDetail": "Franklin notices Reed’s work",
+      "sourceLocation": "Fair",
+      "camera": {
+        "focus": "Franklin observing Reed",
+        "direction": "Establish the full composition, ease toward franklin observing reed, then hold for the visitor. Crop only if the focal subject is visible.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "mystery",
+        "file": "cinematic-audio/mystery.wav",
+        "direction": "Sparse keys pause over a quiet sustained bed",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w69-s3",
+      "unit": "w69",
+      "kind": "observation",
+      "sourcePage": 154,
+      "permission": "w69",
+      "sourceDetail": "Sue monitors the transport",
+      "sourceLocation": "Facility",
+      "camera": {
+        "focus": "Sue at the transport display",
+        "direction": "Establish the full composition, ease toward sue at the transport display, then hold for the visitor. Crop only if the focal subject is visible.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "discovery",
+        "file": "cinematic-audio/discovery.wav",
+        "direction": "Sparse keys rise over a light pad",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w69-s4",
+      "unit": "w69",
+      "kind": "observation",
+      "sourcePage": 154,
+      "permission": "w69",
+      "sourceDetail": "Ben serves on missions",
+      "sourceLocation": "Base",
+      "camera": {
+        "focus": "Ben on assignment",
+        "direction": "Establish the full composition, ease toward ben on assignment, then hold for the visitor. Crop only if the focal subject is visible.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "tension",
+        "file": "cinematic-audio/tension.wav",
+        "direction": "Muted pulse under a low sustained pad",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w69-s5",
+      "unit": "w69",
+      "kind": "observation",
+      "sourcePage": 154,
+      "permission": "w69",
+      "sourceDetail": "The group discusses a name",
+      "sourceLocation": "Headquarters",
+      "camera": {
+        "focus": "The group at the table",
+        "direction": "Establish the full composition, ease toward the group at the table, then hold for the visitor. Crop only if the focal subject is visible.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "arrival",
+        "file": "cinematic-audio/arrival.wav",
+        "direction": "A warm key phrase enters after a short pause",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w70-1",
+      "unit": "w70",
+      "kind": "recap",
+      "sourcePage": 155,
+      "permission": "w70",
+      "sourceDetail": "Wade receives a cancer diagnosis",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Wade receiving the news",
+        "direction": "Establish the full composition, ease toward wade receiving the news, then hold for the visitor. Crop only if the focal subject is visible.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "reflection",
+        "file": "cinematic-audio/reflection.wav",
+        "direction": "Spaced warm keys decay into a soft pad",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w70-2",
+      "unit": "w70",
+      "kind": "recap",
+      "sourcePage": 155,
+      "permission": "w70",
+      "sourceDetail": "Wade accepts treatment",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Wade considering treatment",
+        "direction": "Establish the full composition, ease toward wade considering treatment, then hold for the visitor. Crop only if the focal subject is visible.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "mystery",
+        "file": "cinematic-audio/mystery.wav",
+        "direction": "Sparse keys pause over a quiet sustained bed",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w70-3",
+      "unit": "w70",
+      "kind": "recap",
+      "sourcePage": 155,
+      "permission": "w70",
+      "sourceDetail": "Ajax triggers regeneration",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Wade’s changed expression",
+        "direction": "Establish the full composition, ease toward wade’s changed expression, then hold for the visitor. Crop only if the focal subject is visible.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "tension",
+        "file": "cinematic-audio/tension.wav",
+        "direction": "Muted pulse under a low sustained pad",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w70-4",
+      "unit": "w70",
+      "kind": "recap",
+      "sourcePage": 155,
+      "permission": "w70",
+      "sourceDetail": "Wade hides from Vanessa",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Wade apart from Vanessa",
+        "direction": "Establish the full composition, ease toward wade apart from vanessa, then hold for the visitor. Crop only if the focal subject is visible.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "reflection",
+        "file": "cinematic-audio/reflection.wav",
+        "direction": "Spaced warm keys decay into a soft pad",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w70-5",
+      "unit": "w70",
+      "kind": "recap",
+      "sourcePage": 155,
+      "permission": "w70",
+      "sourceDetail": "Ajax takes Vanessa",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Vanessa’s reaction",
+        "direction": "Establish the full composition, ease toward vanessa’s reaction, then hold for the visitor. Crop only if the focal subject is visible.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "tension",
+        "file": "cinematic-audio/tension.wav",
+        "direction": "Muted pulse under a low sustained pad",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w70-6",
+      "unit": "w70",
+      "kind": "recap",
+      "sourcePage": 155,
+      "permission": "w70",
+      "sourceDetail": "Wade recruits help",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Wade talking with allies",
+        "direction": "Establish the full composition, ease toward wade talking with allies, then hold for the visitor. Crop only if the focal subject is visible.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "arrival",
+        "file": "cinematic-audio/arrival.wav",
+        "direction": "A warm key phrase enters after a short pause",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w70-7",
+      "unit": "w70",
+      "kind": "recap",
+      "sourcePage": 155,
+      "permission": "w70",
+      "sourceDetail": "Wade rescues her",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Wade and Vanessa",
+        "direction": "Establish the full composition, ease toward wade and vanessa, then hold for the visitor. Crop only if the focal subject is visible.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "resolve",
+        "file": "cinematic-audio/resolve.wav",
+        "direction": "Warm keys settle over a sustained chord",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w70-8",
+      "unit": "w70",
+      "kind": "recap",
+      "sourcePage": 155,
+      "permission": "w70",
+      "sourceDetail": "Vanessa accepts Wade",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Vanessa looking at Wade",
+        "direction": "Establish the full composition, ease toward vanessa looking at wade, then hold for the visitor. Crop only if the focal subject is visible.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "resolve",
+        "file": "cinematic-audio/resolve.wav",
+        "direction": "Warm keys settle over a sustained chord",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w70-s1",
+      "unit": "w70",
+      "kind": "observation",
+      "sourcePage": 155,
+      "permission": "w70",
+      "sourceDetail": "Wade meets Vanessa",
+      "sourceLocation": "Bar",
+      "camera": {
+        "focus": "Wade and Vanessa meeting",
+        "direction": "Establish the full composition, ease toward wade and vanessa meeting, then hold for the visitor. Crop only if the focal subject is visible.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "wonder",
+        "file": "cinematic-audio/wonder.wav",
+        "direction": "Airy sustained tones with a gentle key phrase",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w70-s2",
+      "unit": "w70",
+      "kind": "observation",
+      "sourcePage": 155,
+      "permission": "w70",
+      "sourceDetail": "Wade learns the business model",
+      "sourceLocation": "Workshop",
+      "camera": {
+        "focus": "Wade listening to the explanation",
+        "direction": "Establish the full composition, ease toward wade listening to the explanation, then hold for the visitor. Crop only if the focal subject is visible.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "mystery",
+        "file": "cinematic-audio/mystery.wav",
+        "direction": "Sparse keys pause over a quiet sustained bed",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w70-s3",
+      "unit": "w70",
+      "kind": "observation",
+      "sourcePage": 155,
+      "permission": "w70",
+      "sourceDetail": "Dopinder discusses romance",
+      "sourceLocation": "Taxi",
+      "camera": {
+        "focus": "Dopinder talking about romance",
+        "direction": "Establish the full composition, ease toward dopinder talking about romance, then hold for the visitor. Crop only if the focal subject is visible.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "reflection",
+        "file": "cinematic-audio/reflection.wav",
+        "direction": "Spaced warm keys decay into a soft pad",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w70-s4",
+      "unit": "w70",
+      "kind": "observation",
+      "sourcePage": 155,
+      "permission": "w70",
+      "sourceDetail": "Colossus restrains Wade",
+      "sourceLocation": "Bridge",
+      "camera": {
+        "focus": "Colossus beside Wade",
+        "direction": "Establish the full composition, ease toward colossus beside wade, then hold for the visitor. Crop only if the focal subject is visible.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "tension",
+        "file": "cinematic-audio/tension.wav",
+        "direction": "Muted pulse under a low sustained pad",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w70-s5",
+      "unit": "w70",
+      "kind": "observation",
+      "sourcePage": 155,
+      "permission": "w70",
+      "sourceDetail": "Vanessa sees Wade’s face",
+      "sourceLocation": "Ruins",
+      "camera": {
+        "focus": "Vanessa seeing Wade’s face",
+        "direction": "Establish the full composition, ease toward vanessa seeing wade’s face, then hold for the visitor. Crop only if the focal subject is visible.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "wonder",
+        "file": "cinematic-audio/wonder.wav",
+        "direction": "Airy sustained tones with a gentle key phrase",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    }
+  ]
+}

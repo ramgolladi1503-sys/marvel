@@ -110,3 +110,19 @@ atlas. Held crops remain accessible in the private panel desk. Run
 rebuilding. Individual Westview directions are in
 `cinematic/westview_direction.json`. To update selected score reels, pass
 one or more `--path-id` arguments to `cinematic/audio/render_reels.py`.
+
+
+## Review cache and individual direction
+
+Run `../.venv/bin/python cinematic/audit_art.py` from the production
+directory to reuse content-addressed image analysis. Source SHA-256 and blocked
+art policy are checked on every run. Use `--no-cache` to decode every image
+again. The disposable cache is ignored by Git and confers no visual approval.
+
+Run `../.venv/bin/python -m unittest discover -s cinematic -p
+'test_direction_links.py'` to validate authored source and audio links.
+The director loads STARK, WORLD and WHAT direction files by event ID.
+Rebuild with `../.venv/bin/python cinematic/build_director.py`.
+Individual camera and sound proposals remain subject to visual and mix review.
+The director's Reveal story beat control and timed preview expose the story
+on selection or at the proposed reveal time.

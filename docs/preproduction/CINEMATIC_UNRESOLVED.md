@@ -20,13 +20,17 @@ See `cinematic/blocked-scenes.json` for the current restricted or tool-blocked s
   still and storyboard slots. See `cinematic-panels/manifest.json` and
   `cinematic-qa/panel-integrity.json`. The crops do not provide independent
   camera viewpoints. No independent shots are approved.
-- The source-fidelity audit holds exact event/image hashes. Nineteen original
-  world findings and 70 further audited images remain unapproved. Some events
-  have multiple candidates, so image and event counts differ. The atlas
-  excludes held images. The private panel desk retains them for inspection.
-- The first four Westview episodes have individually proposed direction and
-  sound cues for 22 scenes, including explicit visual gaps. Other scene
-  directions remain largely generated proposals.
+- Source-fidelity audits now cover all 222 registered series stills and all
+  113 world provenance rows. These are evidence reviews with holds, including
+  thumbnail-only reviews where stated. They do not establish founder approval.
+  The atlas excludes held images and the private panel desk retains them.
+- Individual camera and sound proposals are stored in the
+  STARK, WORLD and WHAT scene-direction files. They remain review-required.
+  Where a verified visual focus is absent, the director preview holds the
+  full image. Proposed audio is opt-in.
+- The first four Westview episodes retain their individually authored
+  direction and explicit visual gaps. Other scenes use proposals where
+  available and a generated fallback elsewhere.
 - Image generation reached a reported usage limit. The next executable
   generation task is w39.4-6 once capacity returns. See NEXT.md.
 - The original genuine-3D/WebGL requirements remain incomplete. The owner

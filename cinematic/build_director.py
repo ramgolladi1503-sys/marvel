@@ -14,6 +14,17 @@ index = read(OUT / 'CINEMATIC_INDEX.json')
 score = read(OUT / 'cinematic-audio/manifest.json')
 tracks = {t['id']: t for t in score['tracks']}
 pilot = read(ROOT / 'cinematic/pilot_direction.json')
+direction_files = sorted(OUT.glob('STARK_SCENE_DIRECTION_*.json')) + sorted(OUT.glob('WORLD_SCENE_DIRECTION_*.json')) + sorted(OUT.glob('WHAT_SCENE_DIRECTION_*.json'))
+individual = {}
+for file in direction_files:
+    for row in read(file)['records']:
+        if row['eventId'] in individual:
+            raise ValueError('Duplicate direction: ' + row['eventId'])
+        individual[row['eventId']] = row
+for eid, row in individual.items():
+    assert eid in contracts and row['sourceDetail'] == contracts[eid]['source']['source_detail']
+    assert row['permission'] == contracts[eid]['source']['unit']
+    assert row['sound']['track'] in tracks
 overrides = read(ROOT / 'cinematic/westview_direction.json')['scenes']
 boards = {x['event_id']: x for x in read(ROOT / 'data/R8_storyboards.json')}
 assert set(grammar['soundRules']) <= set(tracks)
@@ -92,6 +103,13 @@ def direct(eid, prev, nxt, offset):
         'status': 'DIRECTOR_PROPOSAL_REVIEW_REQUIRED'
     }
 
+    if eid in individual and eid not in pilot:
+        proposal = individual[eid]
+        scene['opening']['direction'] = 'Establish the source setting. Frame ' + proposal['camera']['focus'] + ' when supported by the image.'
+        scene['progression']['direction'] = proposal['camera']['direction']
+        scene['cameraProposal'] = proposal['camera']
+        scene['soundProposal'] = proposal['sound']
+        scene['directionBasis'] = 'INDIVIDUAL_PROPOSAL_REVIEW_REQUIRED'
     if override:
         scene['opening']['direction'] = override['opening']
         scene['progression']['direction'] = override['movement']

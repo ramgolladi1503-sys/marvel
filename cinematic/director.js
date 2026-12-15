@@ -1,8 +1,8 @@
 'use strict';
 const $=id=>document.getElementById(id), el=(tag,t,cls)=>{const e=document.createElement(tag);if(t!=null)e.textContent=t;if(cls)e.className=cls;return e;};
 const btn=(t,fn)=>{const b=el('button',t);b.onclick=fn;return b;};
-let plan, map, chosen, scene, player, reelPlayer, runToken=0, frameMove, fadeTimer;
-function stop(){if(reelPlayer){reelPlayer.pause();reelPlayer.removeAttribute('src');reelPlayer.load();reelPlayer=null;}clearInterval(fadeTimer);if(frameMove){frameMove.cancel();frameMove=null;}if(player){player.pause();player.removeAttribute('src');player.load();player=null;}}
+let plan, map, chosen, scene, player, reelPlayer, runToken=0, frameMove, fadeTimer, revealTimer;
+function stop(){clearTimeout(revealTimer);if(reelPlayer){reelPlayer.pause();reelPlayer.removeAttribute('src');reelPlayer.load();reelPlayer=null;}clearInterval(fadeTimer);if(frameMove){frameMove.cancel();frameMove=null;}if(player){player.pause();player.removeAttribute('src');player.load();player=null;}}
 function links(){
  const list=$('paths');list.replaceChildren();
  plan.paths.filter(p=>p.title.toLowerCase().includes($('search').value.toLowerCase())).forEach(p=>list.append(btn(p.title,()=>{chosen=p;scene=p.recap[0]||p.observations[0];render();})));
@@ -33,7 +33,10 @@ function render(keepRun=false){
   btn('Preview recap + score',()=>playRail(true)),
   btn('Stop preview',()=>{runToken++;stop();const status=$('preview-status');if(status)status.textContent='Stopped';}));
  const status=el('small','Preview is silent until selected.');status.id='preview-status';controls.append(status);c.append(controls);
- c.append(el('h2',s.sourceBeat),el('p',s.id+' · '+s.kind+' · source page '+s.sourcePage,'muted'));
+ const reveal=btn('Reveal story beat',()=>{beat.hidden=false;reveal.hidden=true;});
+ const beat=el('h2',s.sourceBeat);beat.hidden=true;beat.id='revealed-beat';
+ reveal.setAttribute('aria-controls','revealed-beat');
+ c.append(reveal,beat,el('p',s.id+' · '+s.kind+' · source page '+s.sourcePage,'muted'));
  const image=map.images.find(x=>x.eventId===s.id&&x.status==='INDEXED'&&x.file===s.art);
  if(image && s.artStatus!=='HOLD_SOURCE_FIDELITY_REVIEW'){
   const img=el('img',null,'preview');img.src='../'+image.file;img.alt='Reviewed interpretive artwork for '+s.id;c.append(img);
@@ -44,8 +47,10 @@ function render(keepRun=false){
   });
  }else c.append(el('p',s.artStatus==='HOLD_SOURCE_FIDELITY_REVIEW'?'Artwork held for source-fidelity review.':s.blockReason||'Artwork awaiting review or indexing.','muted'));
  c.append(section('Start · 0–'+s.opening.time[1]+' s',s.opening.direction+' '+(s.location||'Location unspecified.')));
- c.append(section('Progression · '+s.progression.time.join('–')+' s',s.progression.direction+' Reveal: '+s.progression.reveal+'.'));
+ c.append(section('Progression · '+s.progression.time.join('–')+' s',s.progression.direction+' Select Reveal story beat to see the recorded event.'+'.'));
  c.append(section('End · '+s.ending.time.join('–')+' s',s.ending.direction+' '+s.ending.transition));
+ if(s.cameraProposal)c.append(section('Camera proposal',s.cameraProposal.focus+' · '+s.cameraProposal.fallback));
+ if(s.soundProposal)c.append(section('Sound proposal',s.soundProposal.direction+' · Existing cue remains '+s.sound.track+'.'));
  if(s.visualGap)c.append(section('Visual gap',s.visualGap));
  c.append(section('Camera reference · '+approach.reference,approach.principle));
  if(s.sourceInteraction?.discover)c.append(section('Source interaction proposal',s.sourceInteraction.discover));
@@ -70,8 +75,11 @@ async function playRail(full){
   const a=player;a.volume=0;
   a.play().then(()=>{if(token===runToken)rampVolume(a,.16,600);})
    .catch(()=>{if(status)status.textContent='Score playback unavailable';});
+  revealTimer=setTimeout(()=>{const b=document.getElementById('revealed-beat');
+   if(b){b.hidden=false;const trigger=document.querySelector('[aria-controls="revealed-beat"]');if(trigger)trigger.hidden=true;}
+  },shot.progression.time[0]*1000);
   const img=document.querySelector('img.preview');
-  if(img&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
+  if(img&&!shot.cameraProposal&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
    frameMove=img.animate([{transform:'scale(.94)'},{transform:'scale(1)',offset:.7},{transform:'scale(1)'}],
     {duration:shot.durationSeconds*1000,easing:'ease-in-out',fill:'forwards'});
   }

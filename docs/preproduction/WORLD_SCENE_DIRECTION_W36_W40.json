@@ -1,0 +1,6175 @@
+{
+  "version": 1,
+  "status": "PROPOSED",
+  "source": "Loreverse_R6_Shooting_Bible.zip / shooting_registry.json",
+  "scope": [
+    "w36",
+    "w37",
+    "w38",
+    "w39",
+    "w40"
+  ],
+  "limitations": "Editorial camera and sound proposals only. Focus and image availability require visual review. Timing and scale are normalized proposals. Existing WAV headers verified. Audio is suggested and not independently mixed.",
+  "records": [
+    {
+      "eventId": "w36-1",
+      "unit": "w36",
+      "kind": "recap",
+      "sourcePage": 46,
+      "permission": "w36",
+      "sourceDetail": "Val sends operatives to a vault",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "operatives to a vault",
+        "direction": "Frame Val in context, then favor operatives to a vault if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "discovery",
+        "file": "cinematic-audio/discovery.wav",
+        "direction": "A light key phrase over a quiet pad",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w36-2",
+      "unit": "w36",
+      "kind": "recap",
+      "sourcePage": 46,
+      "permission": "w36",
+      "sourceDetail": "Ava kills Taskmaster",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Taskmaster",
+        "direction": "Frame Ava in context, then favor Taskmaster if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "tension",
+        "file": "cinematic-audio/tension.wav",
+        "direction": "A low pulse under a held chord",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w36-3",
+      "unit": "w36",
+      "kind": "recap",
+      "sourcePage": 46,
+      "permission": "w36",
+      "sourceDetail": "Bob wakes",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Bob",
+        "direction": "Hold the context around Bob, then ease toward the visible response",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "discovery",
+        "file": "cinematic-audio/discovery.wav",
+        "direction": "A light key phrase over a quiet pad",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w36-4",
+      "unit": "w36",
+      "kind": "recap",
+      "sourcePage": 46,
+      "permission": "w36",
+      "sourceDetail": "The vault heats up",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "up",
+        "direction": "Frame The vault in context, then favor up if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "tension",
+        "file": "cinematic-audio/tension.wav",
+        "direction": "A low pulse under a held chord",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w36-5",
+      "unit": "w36",
+      "kind": "recap",
+      "sourcePage": 46,
+      "permission": "w36",
+      "sourceDetail": "Survivors cooperate",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Survivors",
+        "direction": "Hold the context around Survivors, then ease toward the visible response",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "resolve",
+        "file": "cinematic-audio/resolve.wav",
+        "direction": "Measured keys over steady harmony",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w36-6",
+      "unit": "w36",
+      "kind": "recap",
+      "sourcePage": 46,
+      "permission": "w36",
+      "sourceDetail": "Val recruits Bob",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Bob",
+        "direction": "Frame Val in context, then favor Bob if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "arrival",
+        "file": "cinematic-audio/arrival.wav",
+        "direction": "A gentle entry over a soft pad",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w36-7",
+      "unit": "w36",
+      "kind": "recap",
+      "sourcePage": 46,
+      "permission": "w36",
+      "sourceDetail": "Bob becomes Sentry",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Sentry",
+        "direction": "Frame Bob in context, then favor Sentry if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "wonder",
+        "file": "cinematic-audio/wonder.wav",
+        "direction": "An airy pad with a restrained lift",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w36-8",
+      "unit": "w36",
+      "kind": "recap",
+      "sourcePage": 46,
+      "permission": "w36",
+      "sourceDetail": "A kill switch activates the Void",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "the Void",
+        "direction": "Frame A kill switch in context, then favor the Void if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "wonder",
+        "file": "cinematic-audio/wonder.wav",
+        "direction": "An airy pad with a restrained lift",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w36-9",
+      "unit": "w36",
+      "kind": "recap",
+      "sourcePage": 46,
+      "permission": "w36",
+      "sourceDetail": "New Yorkers disappear",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "New Yorkers",
+        "direction": "Hold the context around New Yorkers, then ease toward the visible response",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "discovery",
+        "file": "cinematic-audio/discovery.wav",
+        "direction": "A light key phrase over a quiet pad",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w36-10",
+      "unit": "w36",
+      "kind": "recap",
+      "sourcePage": 46,
+      "permission": "w36",
+      "sourceDetail": "Yelena enters Bob’s memories",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Bob’s memories",
+        "direction": "Frame Yelena in context, then favor Bob’s memories if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "reflection",
+        "file": "cinematic-audio/reflection.wav",
+        "direction": "A sustained reflective harmony",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w36-11",
+      "unit": "w36",
+      "kind": "recap",
+      "sourcePage": 46,
+      "permission": "w36",
+      "sourceDetail": "The team reaches Bob",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Bob",
+        "direction": "Frame The team in context, then favor Bob if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "discovery",
+        "file": "cinematic-audio/discovery.wav",
+        "direction": "A light key phrase over a quiet pad",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w36-12",
+      "unit": "w36",
+      "kind": "recap",
+      "sourcePage": 46,
+      "permission": "w36",
+      "sourceDetail": "The city returns",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "The city",
+        "direction": "Hold the context around The city, then ease toward the visible response",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "arrival",
+        "file": "cinematic-audio/arrival.wav",
+        "direction": "A gentle entry over a soft pad",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w36-13",
+      "unit": "w36",
+      "kind": "recap",
+      "sourcePage": 46,
+      "permission": "w36",
+      "sourceDetail": "Val announces the New Avengers",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "the New Avengers",
+        "direction": "Frame Val in context, then favor the New Avengers if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "public-reveal",
+        "file": "cinematic-audio/public-reveal.wav",
+        "direction": "A restrained chord lift and delayed keys",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w36-s1",
+      "unit": "w36",
+      "kind": "observation",
+      "sourcePage": 46,
+      "permission": "w36",
+      "sourceDetail": "Yelena destroys research",
+      "sourceLocation": "Tower",
+      "camera": {
+        "focus": "research",
+        "direction": "Frame Yelena in context, then favor research if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "tension",
+        "file": "cinematic-audio/tension.wav",
+        "direction": "A low pulse under a held chord",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w36-s2",
+      "unit": "w36",
+      "kind": "observation",
+      "sourcePage": 46,
+      "permission": "w36",
+      "sourceDetail": "Val defends her conduct",
+      "sourceLocation": "Hearing",
+      "camera": {
+        "focus": "her conduct",
+        "direction": "Frame Val in context, then favor her conduct if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "discovery",
+        "file": "cinematic-audio/discovery.wav",
+        "direction": "A light key phrase over a quiet pad",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w36-s3",
+      "unit": "w36",
+      "kind": "observation",
+      "sourcePage": 46,
+      "permission": "w36",
+      "sourceDetail": "Bob recalls fragmented memories",
+      "sourceLocation": "Vault",
+      "camera": {
+        "focus": "fragmented memories",
+        "direction": "Frame Bob in context, then favor fragmented memories if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "reflection",
+        "file": "cinematic-audio/reflection.wav",
+        "direction": "A sustained reflective harmony",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w36-s4",
+      "unit": "w36",
+      "kind": "observation",
+      "sourcePage": 46,
+      "permission": "w36",
+      "sourceDetail": "Bucky intercepts the group",
+      "sourceLocation": "Road",
+      "camera": {
+        "focus": "the group",
+        "direction": "Frame Bucky in context, then favor the group if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "tension",
+        "file": "cinematic-audio/tension.wav",
+        "direction": "A low pulse under a held chord",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w36-s5",
+      "unit": "w36",
+      "kind": "observation",
+      "sourcePage": 46,
+      "permission": "w36",
+      "sourceDetail": "Val presents her proposed hero",
+      "sourceLocation": "Tower",
+      "camera": {
+        "focus": "her proposed hero",
+        "direction": "Frame Val in context, then favor her proposed hero if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "public-reveal",
+        "file": "cinematic-audio/public-reveal.wav",
+        "direction": "A restrained chord lift and delayed keys",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w36-s6",
+      "unit": "w36",
+      "kind": "observation",
+      "sourcePage": 46,
+      "permission": "w36",
+      "sourceDetail": "Yelena remembers the Red Room",
+      "sourceLocation": "Void",
+      "camera": {
+        "focus": "the Red Room",
+        "direction": "Frame Yelena in context, then favor the Red Room if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "reflection",
+        "file": "cinematic-audio/reflection.wav",
+        "direction": "A sustained reflective harmony",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w36-s7",
+      "unit": "w36",
+      "kind": "observation",
+      "sourcePage": 46,
+      "permission": "w36",
+      "sourceDetail": "Alexei celebrates a cereal box",
+      "sourceLocation": "Garage",
+      "camera": {
+        "focus": "a cereal box",
+        "direction": "Frame Alexei in context, then favor a cereal box if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "discovery",
+        "file": "cinematic-audio/discovery.wav",
+        "direction": "A light key phrase over a quiet pad",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w37-1",
+      "unit": "w37",
+      "kind": "recap",
+      "sourcePage": 47,
+      "permission": "w37",
+      "sourceDetail": "Sue discovers her pregnancy",
+      "sourceLocation": "Earth-828 · Retro-future city",
+      "camera": {
+        "focus": "her pregnancy",
+        "direction": "Frame Sue in context, then favor her pregnancy if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "reflection",
+        "file": "cinematic-audio/reflection.wav",
+        "direction": "A sustained reflective harmony",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w37-2",
+      "unit": "w37",
+      "kind": "recap",
+      "sourcePage": 47,
+      "permission": "w37",
+      "sourceDetail": "Shalla-Bal warns Earth",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Earth",
+        "direction": "Frame Shalla-Bal in context, then favor Earth if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "discovery",
+        "file": "cinematic-audio/discovery.wav",
+        "direction": "A light key phrase over a quiet pad",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w37-3",
+      "unit": "w37",
+      "kind": "recap",
+      "sourcePage": 47,
+      "permission": "w37",
+      "sourceDetail": "The family confronts Galactus",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Galactus",
+        "direction": "Frame The family in context, then favor Galactus if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "reflection",
+        "file": "cinematic-audio/reflection.wav",
+        "direction": "A sustained reflective harmony",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w37-4",
+      "unit": "w37",
+      "kind": "recap",
+      "sourcePage": 47,
+      "permission": "w37",
+      "sourceDetail": "Galactus demands Franklin",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Franklin",
+        "direction": "Frame Galactus in context, then favor Franklin if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "wonder",
+        "file": "cinematic-audio/wonder.wav",
+        "direction": "An airy pad with a restrained lift",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w37-5",
+      "unit": "w37",
+      "kind": "recap",
+      "sourcePage": 47,
+      "permission": "w37",
+      "sourceDetail": "The parents refuse",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "The parents",
+        "direction": "Hold the context around The parents, then ease toward the visible response",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "reflection",
+        "file": "cinematic-audio/reflection.wav",
+        "direction": "A sustained reflective harmony",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w37-6",
+      "unit": "w37",
+      "kind": "recap",
+      "sourcePage": 47,
+      "permission": "w37",
+      "sourceDetail": "Sue appeals to Earth",
+      "sourceLocation": "Earth-828 · Retro-future city",
+      "camera": {
+        "focus": "to Earth",
+        "direction": "Frame Sue in context, then favor to Earth if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "discovery",
+        "file": "cinematic-audio/discovery.wav",
+        "direction": "A light key phrase over a quiet pad",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w37-7",
+      "unit": "w37",
+      "kind": "recap",
+      "sourcePage": 47,
+      "permission": "w37",
+      "sourceDetail": "Johnny decodes the herald’s language",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "the herald’s language",
+        "direction": "Frame Johnny in context, then favor the herald’s language if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "discovery",
+        "file": "cinematic-audio/discovery.wav",
+        "direction": "A light key phrase over a quiet pad",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w37-8",
+      "unit": "w37",
+      "kind": "recap",
+      "sourcePage": 47,
+      "permission": "w37",
+      "sourceDetail": "Galactus approaches",
+      "sourceLocation": "Earth-828 · Retro-future city",
+      "camera": {
+        "focus": "Galactus",
+        "direction": "Hold the context around Galactus, then ease toward the visible response",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "wonder",
+        "file": "cinematic-audio/wonder.wav",
+        "direction": "An airy pad with a restrained lift",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w37-9",
+      "unit": "w37",
+      "kind": "recap",
+      "sourcePage": 47,
+      "permission": "w37",
+      "sourceDetail": "Sue forces him back",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "him back",
+        "direction": "Frame Sue in context, then favor him back if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "tension",
+        "file": "cinematic-audio/tension.wav",
+        "direction": "A low pulse under a held chord",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w37-10",
+      "unit": "w37",
+      "kind": "recap",
+      "sourcePage": 47,
+      "permission": "w37",
+      "sourceDetail": "Shalla-Bal completes the push",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "the push",
+        "direction": "Frame Shalla-Bal in context, then favor the push if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "discovery",
+        "file": "cinematic-audio/discovery.wav",
+        "direction": "A light key phrase over a quiet pad",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w37-11",
+      "unit": "w37",
+      "kind": "recap",
+      "sourcePage": 47,
+      "permission": "w37",
+      "sourceDetail": "Franklin revives Sue",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Sue",
+        "direction": "Frame Franklin in context, then favor Sue if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "resolve",
+        "file": "cinematic-audio/resolve.wav",
+        "direction": "Measured keys over steady harmony",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w37-12",
+      "unit": "w37",
+      "kind": "recap",
+      "sourcePage": 47,
+      "permission": "w37",
+      "sourceDetail": "Sue finds a visitor",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "a visitor",
+        "direction": "Frame Sue in context, then favor a visitor if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "mystery",
+        "file": "cinematic-audio/mystery.wav",
+        "direction": "Sparse low keys and a pause",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w37-s1",
+      "unit": "w37",
+      "kind": "observation",
+      "sourcePage": 47,
+      "permission": "w37",
+      "sourceDetail": "The family processes Sue’s news",
+      "sourceLocation": "Dinner",
+      "camera": {
+        "focus": "Sue’s news",
+        "direction": "Frame The family in context, then favor Sue’s news if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "reflection",
+        "file": "cinematic-audio/reflection.wav",
+        "direction": "A sustained reflective harmony",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w37-s2",
+      "unit": "w37",
+      "kind": "observation",
+      "sourcePage": 47,
+      "permission": "w37",
+      "sourceDetail": "A broadcast recounts the flight",
+      "sourceLocation": "Studio",
+      "camera": {
+        "focus": "the flight",
+        "direction": "Frame A broadcast in context, then favor the flight if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "public-reveal",
+        "file": "cinematic-audio/public-reveal.wav",
+        "direction": "A restrained chord lift and delayed keys",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w37-s3",
+      "unit": "w37",
+      "kind": "observation",
+      "sourcePage": 47,
+      "permission": "w37",
+      "sourceDetail": "Ben meets a teacher",
+      "sourceLocation": "Street",
+      "camera": {
+        "focus": "a teacher",
+        "direction": "Frame Ben in context, then favor a teacher if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "discovery",
+        "file": "cinematic-audio/discovery.wav",
+        "direction": "A light key phrase over a quiet pad",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w37-s4",
+      "unit": "w37",
+      "kind": "observation",
+      "sourcePage": 47,
+      "permission": "w37",
+      "sourceDetail": "Sue gives birth",
+      "sourceLocation": "Spacecraft",
+      "camera": {
+        "focus": "birth",
+        "direction": "Frame Sue in context, then favor birth if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "discovery",
+        "file": "cinematic-audio/discovery.wav",
+        "direction": "A light key phrase over a quiet pad",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w37-s5",
+      "unit": "w37",
+      "kind": "observation",
+      "sourcePage": 47,
+      "permission": "w37",
+      "sourceDetail": "Sue addresses anxious residents",
+      "sourceLocation": "Square",
+      "camera": {
+        "focus": "anxious residents",
+        "direction": "Frame Sue in context, then favor anxious residents if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "public-reveal",
+        "file": "cinematic-audio/public-reveal.wav",
+        "direction": "A restrained chord lift and delayed keys",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w37-s6",
+      "unit": "w37",
+      "kind": "observation",
+      "sourcePage": 47,
+      "permission": "w37",
+      "sourceDetail": "Harvey shelters civilians",
+      "sourceLocation": "Underground",
+      "camera": {
+        "focus": "civilians",
+        "direction": "Frame Harvey in context, then favor civilians if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "discovery",
+        "file": "cinematic-audio/discovery.wav",
+        "direction": "A light key phrase over a quiet pad",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w37-s7",
+      "unit": "w37",
+      "kind": "observation",
+      "sourcePage": 47,
+      "permission": "w37",
+      "sourceDetail": "A metallic mask appears beside Franklin",
+      "sourceLocation": "Home",
+      "camera": {
+        "focus": "beside Franklin",
+        "direction": "Frame A metallic mask in context, then favor beside Franklin if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "discovery",
+        "file": "cinematic-audio/discovery.wav",
+        "direction": "A light key phrase over a quiet pad",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w38-1",
+      "unit": "w38",
+      "kind": "recap",
+      "sourcePage": 48,
+      "permission": "w38",
+      "sourceDetail": "Peter isolates himself",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "himself",
+        "direction": "Frame Peter in context, then favor himself if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "discovery",
+        "file": "cinematic-audio/discovery.wav",
+        "direction": "A light key phrase over a quiet pad",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w38-2",
+      "unit": "w38",
+      "kind": "recap",
+      "sourcePage": 48,
+      "permission": "w38",
+      "sourceDetail": "Jean targets Damage Control",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Damage Control",
+        "direction": "Frame Jean in context, then favor Damage Control if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "tension",
+        "file": "cinematic-audio/tension.wav",
+        "direction": "A low pulse under a held chord",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w38-3",
+      "unit": "w38",
+      "kind": "recap",
+      "sourcePage": 48,
+      "permission": "w38",
+      "sourceDetail": "Peter investigates",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Peter",
+        "direction": "Hold the context around Peter, then ease toward the visible response",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "mystery",
+        "file": "cinematic-audio/mystery.wav",
+        "direction": "Sparse low keys and a pause",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w38-4",
+      "unit": "w38",
+      "kind": "recap",
+      "sourcePage": 48,
+      "permission": "w38",
+      "sourceDetail": "Jean learns Sara’s fate",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Sara’s fate",
+        "direction": "Frame Jean in context, then favor Sara’s fate if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "mystery",
+        "file": "cinematic-audio/mystery.wav",
+        "direction": "Sparse low keys and a pause",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w38-5",
+      "unit": "w38",
+      "kind": "recap",
+      "sourcePage": 48,
+      "permission": "w38",
+      "sourceDetail": "Jean freezes bystanders",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "bystanders",
+        "direction": "Frame Jean in context, then favor bystanders if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "tension",
+        "file": "cinematic-audio/tension.wav",
+        "direction": "A low pulse under a held chord",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w38-6",
+      "unit": "w38",
+      "kind": "recap",
+      "sourcePage": 48,
+      "permission": "w38",
+      "sourceDetail": "Peter shares a memory of May",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "a memory of May",
+        "direction": "Frame Peter in context, then favor a memory of May if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "reflection",
+        "file": "cinematic-audio/reflection.wav",
+        "direction": "A sustained reflective harmony",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w38-7",
+      "unit": "w38",
+      "kind": "recap",
+      "sourcePage": 48,
+      "permission": "w38",
+      "sourceDetail": "Jean relents",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Jean",
+        "direction": "Hold the context around Jean, then ease toward the visible response",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "resolve",
+        "file": "cinematic-audio/resolve.wav",
+        "direction": "Measured keys over steady harmony",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w38-8",
+      "unit": "w38",
+      "kind": "recap",
+      "sourcePage": 48,
+      "permission": "w38",
+      "sourceDetail": "Castle fires",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Castle",
+        "direction": "Hold the context around Castle, then ease toward the visible response",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "tension",
+        "file": "cinematic-audio/tension.wav",
+        "direction": "A low pulse under a held chord",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w38-9",
+      "unit": "w38",
+      "kind": "recap",
+      "sourcePage": 48,
+      "permission": "w38",
+      "sourceDetail": "Peter shields Jean",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Jean",
+        "direction": "Frame Peter in context, then favor Jean if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "tension",
+        "file": "cinematic-audio/tension.wav",
+        "direction": "A low pulse under a held chord",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w38-10",
+      "unit": "w38",
+      "kind": "recap",
+      "sourcePage": 48,
+      "permission": "w38",
+      "sourceDetail": "Jean sustains Peter",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Peter",
+        "direction": "Frame Jean in context, then favor Peter if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "discovery",
+        "file": "cinematic-audio/discovery.wav",
+        "direction": "A light key phrase over a quiet pad",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w38-11",
+      "unit": "w38",
+      "kind": "recap",
+      "sourcePage": 48,
+      "permission": "w38",
+      "sourceDetail": "Peter approaches Ned",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Ned",
+        "direction": "Frame Peter in context, then favor Ned if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "arrival",
+        "file": "cinematic-audio/arrival.wav",
+        "direction": "A gentle entry over a soft pad",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w38-s1",
+      "unit": "w38",
+      "kind": "observation",
+      "sourcePage": 48,
+      "permission": "w38",
+      "sourceDetail": "Peter monitors old friends",
+      "sourceLocation": "Apartment",
+      "camera": {
+        "focus": "old friends",
+        "direction": "Frame Peter in context, then favor old friends if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "mystery",
+        "file": "cinematic-audio/mystery.wav",
+        "direction": "Sparse low keys and a pause",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w38-s2",
+      "unit": "w38",
+      "kind": "observation",
+      "sourcePage": 48,
+      "permission": "w38",
+      "sourceDetail": "Damage Control faces coordinated attacks",
+      "sourceLocation": "City",
+      "camera": {
+        "focus": "coordinated attacks",
+        "direction": "Frame Damage Control in context, then favor coordinated attacks if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "tension",
+        "file": "cinematic-audio/tension.wav",
+        "direction": "A low pulse under a held chord",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w38-s3",
+      "unit": "w38",
+      "kind": "observation",
+      "sourcePage": 48,
+      "permission": "w38",
+      "sourceDetail": "Peter seeks Banner’s help",
+      "sourceLocation": "Laboratory",
+      "camera": {
+        "focus": "Banner’s help",
+        "direction": "Frame Peter in context, then favor Banner’s help if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "arrival",
+        "file": "cinematic-audio/arrival.wav",
+        "direction": "A gentle entry over a soft pad",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w38-s4",
+      "unit": "w38",
+      "kind": "observation",
+      "sourcePage": 48,
+      "permission": "w38",
+      "sourceDetail": "Jean notices a familiar label",
+      "sourceLocation": "Cell",
+      "camera": {
+        "focus": "a familiar label",
+        "direction": "Frame Jean in context, then favor a familiar label if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "mystery",
+        "file": "cinematic-audio/mystery.wav",
+        "direction": "Sparse low keys and a pause",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w38-s5",
+      "unit": "w38",
+      "kind": "observation",
+      "sourcePage": 48,
+      "permission": "w38",
+      "sourceDetail": "May’s words reach Jean",
+      "sourceLocation": "Mind",
+      "camera": {
+        "focus": "May’s words reach Jean",
+        "direction": "Hold the context around May’s words reach Jean, then ease toward the visible response",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "discovery",
+        "file": "cinematic-audio/discovery.wav",
+        "direction": "A light key phrase over a quiet pad",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w38-s6",
+      "unit": "w38",
+      "kind": "observation",
+      "sourcePage": 48,
+      "permission": "w38",
+      "sourceDetail": "Castle explains Jean’s intervention",
+      "sourceLocation": "Hospital",
+      "camera": {
+        "focus": "Jean’s intervention",
+        "direction": "Frame Castle in context, then favor Jean’s intervention if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "mystery",
+        "file": "cinematic-audio/mystery.wav",
+        "direction": "Sparse low keys and a pause",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w38-s7",
+      "unit": "w38",
+      "kind": "observation",
+      "sourcePage": 48,
+      "permission": "w38",
+      "sourceDetail": "Peter reconsiders solitude",
+      "sourceLocation": "Cemetery",
+      "camera": {
+        "focus": "solitude",
+        "direction": "Frame Peter in context, then favor solitude if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "resolve",
+        "file": "cinematic-audio/resolve.wav",
+        "direction": "Measured keys over steady harmony",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w39.1-1",
+      "unit": "w39.1",
+      "kind": "recap",
+      "sourcePage": 49,
+      "permission": "w39.1",
+      "sourceDetail": "The calendar shows a heart",
+      "sourceLocation": "Westview · Suburban street",
+      "camera": {
+        "focus": "a heart",
+        "direction": "Frame The calendar in context, then favor a heart if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "discovery",
+        "file": "cinematic-audio/discovery.wav",
+        "direction": "A light key phrase over a quiet pad",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w39.1-2",
+      "unit": "w39.1",
+      "kind": "recap",
+      "sourcePage": 49,
+      "permission": "w39.1",
+      "sourceDetail": "Wanda expects romance",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "romance",
+        "direction": "Frame Wanda in context, then favor romance if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "discovery",
+        "file": "cinematic-audio/discovery.wav",
+        "direction": "A light key phrase over a quiet pad",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w39.1-3",
+      "unit": "w39.1",
+      "kind": "recap",
+      "sourcePage": 49,
+      "permission": "w39.1",
+      "sourceDetail": "Vision brings his boss home",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "his boss home",
+        "direction": "Frame Vision in context, then favor his boss home if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "wonder",
+        "file": "cinematic-audio/wonder.wav",
+        "direction": "An airy pad with a restrained lift",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w39.1-4",
+      "unit": "w39.1",
+      "kind": "recap",
+      "sourcePage": 49,
+      "permission": "w39.1",
+      "sourceDetail": "Wanda improvises dinner",
+      "sourceLocation": "Westview · Suburban street",
+      "camera": {
+        "focus": "dinner",
+        "direction": "Frame Wanda in context, then favor dinner if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "discovery",
+        "file": "cinematic-audio/discovery.wav",
+        "direction": "A light key phrase over a quiet pad",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w39.1-5",
+      "unit": "w39.1",
+      "kind": "recap",
+      "sourcePage": 49,
+      "permission": "w39.1",
+      "sourceDetail": "Mr Hart chokes",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Mr Hart",
+        "direction": "Hold the context around Mr Hart, then ease toward the visible response",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "tension",
+        "file": "cinematic-audio/tension.wav",
+        "direction": "A low pulse under a held chord",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w39.1-6",
+      "unit": "w39.1",
+      "kind": "recap",
+      "sourcePage": 49,
+      "permission": "w39.1",
+      "sourceDetail": "Vision intervenes",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Vision",
+        "direction": "Hold the context around Vision, then ease toward the visible response",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "wonder",
+        "file": "cinematic-audio/wonder.wav",
+        "direction": "An airy pad with a restrained lift",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w39.1-7",
+      "unit": "w39.1",
+      "kind": "recap",
+      "sourcePage": 49,
+      "permission": "w39.1",
+      "sourceDetail": "Someone watches the broadcast",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "the broadcast",
+        "direction": "Frame Someone in context, then favor the broadcast if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "public-reveal",
+        "file": "cinematic-audio/public-reveal.wav",
+        "direction": "A restrained chord lift and delayed keys",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w39.1-s1",
+      "unit": "w39.1",
+      "kind": "observation",
+      "sourcePage": 49,
+      "permission": "w39.1",
+      "sourceDetail": "Vision outpaces the other workers",
+      "sourceLocation": "Office",
+      "camera": {
+        "focus": "the other workers",
+        "direction": "Frame Vision in context, then favor the other workers if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "wonder",
+        "file": "cinematic-audio/wonder.wav",
+        "direction": "An airy pad with a restrained lift",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w39.2-1",
+      "unit": "w39.2",
+      "kind": "recap",
+      "sourcePage": 50,
+      "permission": "w39.2",
+      "sourceDetail": "A toy helicopter appears",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "A toy helicopter",
+        "direction": "Hold the context around A toy helicopter, then ease toward the visible response",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "discovery",
+        "file": "cinematic-audio/discovery.wav",
+        "direction": "A light key phrase over a quiet pad",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w39.2-2",
+      "unit": "w39.2",
+      "kind": "recap",
+      "sourcePage": 50,
+      "permission": "w39.2",
+      "sourceDetail": "Vision swallows gum",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "gum",
+        "direction": "Frame Vision in context, then favor gum if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "wonder",
+        "file": "cinematic-audio/wonder.wav",
+        "direction": "An airy pad with a restrained lift",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w39.2-3",
+      "unit": "w39.2",
+      "kind": "recap",
+      "sourcePage": 50,
+      "permission": "w39.2",
+      "sourceDetail": "His act exposes real magic",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "real magic",
+        "direction": "Frame His act in context, then favor real magic if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "wonder",
+        "file": "cinematic-audio/wonder.wav",
+        "direction": "An airy pad with a restrained lift",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w39.2-4",
+      "unit": "w39.2",
+      "kind": "recap",
+      "sourcePage": 50,
+      "permission": "w39.2",
+      "sourceDetail": "Wanda disguises the tricks",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "the tricks",
+        "direction": "Frame Wanda in context, then favor the tricks if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "discovery",
+        "file": "cinematic-audio/discovery.wav",
+        "direction": "A light key phrase over a quiet pad",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w39.2-5",
+      "unit": "w39.2",
+      "kind": "recap",
+      "sourcePage": 50,
+      "permission": "w39.2",
+      "sourceDetail": "A beekeeper emerges",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "A beekeeper",
+        "direction": "Hold the context around A beekeeper, then ease toward the visible response",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "discovery",
+        "file": "cinematic-audio/discovery.wav",
+        "direction": "A light key phrase over a quiet pad",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w39.2-6",
+      "unit": "w39.2",
+      "kind": "recap",
+      "sourcePage": 50,
+      "permission": "w39.2",
+      "sourceDetail": "Wanda rewinds the scene",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "the scene",
+        "direction": "Frame Wanda in context, then favor the scene if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "discovery",
+        "file": "cinematic-audio/discovery.wav",
+        "direction": "A light key phrase over a quiet pad",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w39.2-7",
+      "unit": "w39.2",
+      "kind": "recap",
+      "sourcePage": 50,
+      "permission": "w39.2",
+      "sourceDetail": "Colour fills the house",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "the house",
+        "direction": "Frame Colour in context, then favor the house if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "wonder",
+        "file": "cinematic-audio/wonder.wav",
+        "direction": "An airy pad with a restrained lift",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w39.2-s1",
+      "unit": "w39.2",
+      "kind": "observation",
+      "sourcePage": 50,
+      "permission": "w39.2",
+      "sourceDetail": "Dottie cuts her hand",
+      "sourceLocation": "Club",
+      "camera": {
+        "focus": "her hand",
+        "direction": "Frame Dottie in context, then favor her hand if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "tension",
+        "file": "cinematic-audio/tension.wav",
+        "direction": "A low pulse under a held chord",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w39.3-1",
+      "unit": "w39.3",
+      "kind": "recap",
+      "sourcePage": 51,
+      "permission": "w39.3",
+      "sourceDetail": "Wanda’s pregnancy accelerates",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Wanda’s pregnancy",
+        "direction": "Hold the context around Wanda’s pregnancy, then ease toward the visible response",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "reflection",
+        "file": "cinematic-audio/reflection.wav",
+        "direction": "A sustained reflective harmony",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w39.3-2",
+      "unit": "w39.3",
+      "kind": "recap",
+      "sourcePage": 51,
+      "permission": "w39.3",
+      "sourceDetail": "The house malfunctions",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "The house",
+        "direction": "Hold the context around The house, then ease toward the visible response",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "discovery",
+        "file": "cinematic-audio/discovery.wav",
+        "direction": "A light key phrase over a quiet pad",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w39.3-3",
+      "unit": "w39.3",
+      "kind": "recap",
+      "sourcePage": 51,
+      "permission": "w39.3",
+      "sourceDetail": "Geraldine helps deliver twins",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "deliver twins",
+        "direction": "Frame Geraldine in context, then favor deliver twins if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "resolve",
+        "file": "cinematic-audio/resolve.wav",
+        "direction": "Measured keys over steady harmony",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w39.3-4",
+      "unit": "w39.3",
+      "kind": "recap",
+      "sourcePage": 51,
+      "permission": "w39.3",
+      "sourceDetail": "Wanda remembers Pietro",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Pietro",
+        "direction": "Frame Wanda in context, then favor Pietro if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "reflection",
+        "file": "cinematic-audio/reflection.wav",
+        "direction": "A sustained reflective harmony",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w39.3-5",
+      "unit": "w39.3",
+      "kind": "recap",
+      "sourcePage": 51,
+      "permission": "w39.3",
+      "sourceDetail": "Geraldine mentions Ultron",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Ultron",
+        "direction": "Frame Geraldine in context, then favor Ultron if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "discovery",
+        "file": "cinematic-audio/discovery.wav",
+        "direction": "A light key phrase over a quiet pad",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w39.3-6",
+      "unit": "w39.3",
+      "kind": "recap",
+      "sourcePage": 51,
+      "permission": "w39.3",
+      "sourceDetail": "Wanda ejects her",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "her",
+        "direction": "Frame Wanda in context, then favor her if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "tension",
+        "file": "cinematic-audio/tension.wav",
+        "direction": "A low pulse under a held chord",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w39.3-s1",
+      "unit": "w39.3",
+      "kind": "observation",
+      "sourcePage": 51,
+      "permission": "w39.3",
+      "sourceDetail": "A stork resists removal",
+      "sourceLocation": "Living room",
+      "camera": {
+        "focus": "removal",
+        "direction": "Frame A stork in context, then favor removal if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "discovery",
+        "file": "cinematic-audio/discovery.wav",
+        "direction": "A light key phrase over a quiet pad",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w39.4-1",
+      "unit": "w39.4",
+      "kind": "recap",
+      "sourcePage": 52,
+      "permission": "w39.4",
+      "sourceDetail": "Monica returns to a changed hospital",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "to a changed hospital",
+        "direction": "Frame Monica in context, then favor to a changed hospital if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "arrival",
+        "file": "cinematic-audio/arrival.wav",
+        "direction": "A gentle entry over a soft pad",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w39.4-2",
+      "unit": "w39.4",
+      "kind": "recap",
+      "sourcePage": 52,
+      "permission": "w39.4",
+      "sourceDetail": "Woo reports a missing town",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "a missing town",
+        "direction": "Frame Woo in context, then favor a missing town if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "mystery",
+        "file": "cinematic-audio/mystery.wav",
+        "direction": "Sparse low keys and a pause",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w39.4-3",
+      "unit": "w39.4",
+      "kind": "recap",
+      "sourcePage": 52,
+      "permission": "w39.4",
+      "sourceDetail": "Monica investigates",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Monica",
+        "direction": "Hold the context around Monica, then ease toward the visible response",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "mystery",
+        "file": "cinematic-audio/mystery.wav",
+        "direction": "Sparse low keys and a pause",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w39.4-4",
+      "unit": "w39.4",
+      "kind": "recap",
+      "sourcePage": 52,
+      "permission": "w39.4",
+      "sourceDetail": "Monica crosses the boundary",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "the boundary",
+        "direction": "Frame Monica in context, then favor the boundary if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "arrival",
+        "file": "cinematic-audio/arrival.wav",
+        "direction": "A gentle entry over a soft pad",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w39.4-5",
+      "unit": "w39.4",
+      "kind": "recap",
+      "sourcePage": 52,
+      "permission": "w39.4",
+      "sourceDetail": "Darcy detects a broadcast",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "a broadcast",
+        "direction": "Frame Darcy in context, then favor a broadcast if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "public-reveal",
+        "file": "cinematic-audio/public-reveal.wav",
+        "direction": "A restrained chord lift and delayed keys",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w39.4-6",
+      "unit": "w39.4",
+      "kind": "recap",
+      "sourcePage": 52,
+      "permission": "w39.4",
+      "sourceDetail": "Agents identify residents",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "residents",
+        "direction": "Frame Agents in context, then favor residents if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "discovery",
+        "file": "cinematic-audio/discovery.wav",
+        "direction": "A light key phrase over a quiet pad",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w39.4-7",
+      "unit": "w39.4",
+      "kind": "recap",
+      "sourcePage": 52,
+      "permission": "w39.4",
+      "sourceDetail": "Monica names Wanda",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Wanda",
+        "direction": "Frame Monica in context, then favor Wanda if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "mystery",
+        "file": "cinematic-audio/mystery.wav",
+        "direction": "Sparse low keys and a pause",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w39.4-s1",
+      "unit": "w39.4",
+      "kind": "observation",
+      "sourcePage": 52,
+      "permission": "w39.4",
+      "sourceDetail": "Monica searches for Maria",
+      "sourceLocation": "Hospital",
+      "camera": {
+        "focus": "for Maria",
+        "direction": "Frame Monica in context, then favor for Maria if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "mystery",
+        "file": "cinematic-audio/mystery.wav",
+        "direction": "Sparse low keys and a pause",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w39.5-1",
+      "unit": "w39.5",
+      "kind": "recap",
+      "sourcePage": 53,
+      "permission": "w39.5",
+      "sourceDetail": "The twins grow rapidly",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "rapidly",
+        "direction": "Frame The twins in context, then favor rapidly if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "discovery",
+        "file": "cinematic-audio/discovery.wav",
+        "direction": "A light key phrase over a quiet pad",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w39.5-2",
+      "unit": "w39.5",
+      "kind": "recap",
+      "sourcePage": 53,
+      "permission": "w39.5",
+      "sourceDetail": "Vision releases Norm",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Norm",
+        "direction": "Frame Vision in context, then favor Norm if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "wonder",
+        "file": "cinematic-audio/wonder.wav",
+        "direction": "An airy pad with a restrained lift",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w39.5-3",
+      "unit": "w39.5",
+      "kind": "recap",
+      "sourcePage": 53,
+      "permission": "w39.5",
+      "sourceDetail": "Norm begs for help",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "for help",
+        "direction": "Frame Norm in context, then favor for help if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "discovery",
+        "file": "cinematic-audio/discovery.wav",
+        "direction": "A light key phrase over a quiet pad",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w39.5-4",
+      "unit": "w39.5",
+      "kind": "recap",
+      "sourcePage": 53,
+      "permission": "w39.5",
+      "sourceDetail": "Hayward arms a drone",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "a drone",
+        "direction": "Frame Hayward in context, then favor a drone if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "tension",
+        "file": "cinematic-audio/tension.wav",
+        "direction": "A low pulse under a held chord",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w39.5-5",
+      "unit": "w39.5",
+      "kind": "recap",
+      "sourcePage": 53,
+      "permission": "w39.5",
+      "sourceDetail": "Wanda confronts SWORD",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "SWORD",
+        "direction": "Frame Wanda in context, then favor SWORD if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "reflection",
+        "file": "cinematic-audio/reflection.wav",
+        "direction": "A sustained reflective harmony",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w39.5-6",
+      "unit": "w39.5",
+      "kind": "recap",
+      "sourcePage": 53,
+      "permission": "w39.5",
+      "sourceDetail": "Vision questions Wanda",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Wanda",
+        "direction": "Frame Vision in context, then favor Wanda if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "mystery",
+        "file": "cinematic-audio/mystery.wav",
+        "direction": "Sparse low keys and a pause",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w39.5-7",
+      "unit": "w39.5",
+      "kind": "recap",
+      "sourcePage": 53,
+      "permission": "w39.5",
+      "sourceDetail": "A different Pietro arrives",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "A different Pietro",
+        "direction": "Hold the context around A different Pietro, then ease toward the visible response",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "arrival",
+        "file": "cinematic-audio/arrival.wav",
+        "direction": "A gentle entry over a soft pad",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w39.5-s1",
+      "unit": "w39.5",
+      "kind": "observation",
+      "sourcePage": 53,
+      "permission": "w39.5",
+      "sourceDetail": "Agnes requests another take",
+      "sourceLocation": "Kitchen",
+      "camera": {
+        "focus": "another take",
+        "direction": "Frame Agnes in context, then favor another take if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "discovery",
+        "file": "cinematic-audio/discovery.wav",
+        "direction": "A light key phrase over a quiet pad",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w39.6-1",
+      "unit": "w39.6",
+      "kind": "recap",
+      "sourcePage": 54,
+      "permission": "w39.6",
+      "sourceDetail": "Pietro takes the boys trick-or-treating",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "the boys trick-or-treating",
+        "direction": "Frame Pietro in context, then favor the boys trick-or-treating if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "arrival",
+        "file": "cinematic-audio/arrival.wav",
+        "direction": "A gentle entry over a soft pad",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w39.6-2",
+      "unit": "w39.6",
+      "kind": "recap",
+      "sourcePage": 54,
+      "permission": "w39.6",
+      "sourceDetail": "Vision finds frozen neighbours",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "frozen neighbours",
+        "direction": "Frame Vision in context, then favor frozen neighbours if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "mystery",
+        "file": "cinematic-audio/mystery.wav",
+        "direction": "Sparse low keys and a pause",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w39.6-3",
+      "unit": "w39.6",
+      "kind": "recap",
+      "sourcePage": 54,
+      "permission": "w39.6",
+      "sourceDetail": "Vision reaches the boundary",
+      "sourceLocation": "Westview · Suburban street",
+      "camera": {
+        "focus": "the boundary",
+        "direction": "Frame Vision in context, then favor the boundary if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "wonder",
+        "file": "cinematic-audio/wonder.wav",
+        "direction": "An airy pad with a restrained lift",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w39.6-4",
+      "unit": "w39.6",
+      "kind": "recap",
+      "sourcePage": 54,
+      "permission": "w39.6",
+      "sourceDetail": "Vision begins disintegrating",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Vision begins disintegrating",
+        "direction": "Hold the context around Vision begins disintegrating, then ease toward the visible response",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "wonder",
+        "file": "cinematic-audio/wonder.wav",
+        "direction": "An airy pad with a restrained lift",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w39.6-5",
+      "unit": "w39.6",
+      "kind": "recap",
+      "sourcePage": 54,
+      "permission": "w39.6",
+      "sourceDetail": "Billy warns Wanda",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Wanda",
+        "direction": "Frame Billy in context, then favor Wanda if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "discovery",
+        "file": "cinematic-audio/discovery.wav",
+        "direction": "A light key phrase over a quiet pad",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w39.6-6",
+      "unit": "w39.6",
+      "kind": "recap",
+      "sourcePage": 54,
+      "permission": "w39.6",
+      "sourceDetail": "Wanda expands the Hex",
+      "sourceLocation": "Westview · Suburban street",
+      "camera": {
+        "focus": "the Hex",
+        "direction": "Frame Wanda in context, then favor the Hex if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "wonder",
+        "file": "cinematic-audio/wonder.wav",
+        "direction": "An airy pad with a restrained lift",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w39.6-s1",
+      "unit": "w39.6",
+      "kind": "observation",
+      "sourcePage": 54,
+      "permission": "w39.6",
+      "sourceDetail": "Agnes asks about the Avengers",
+      "sourceLocation": "Town edge",
+      "camera": {
+        "focus": "about the Avengers",
+        "direction": "Frame Agnes in context, then favor about the Avengers if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "discovery",
+        "file": "cinematic-audio/discovery.wav",
+        "direction": "A light key phrase over a quiet pad",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w39.7-1",
+      "unit": "w39.7",
+      "kind": "recap",
+      "sourcePage": 55,
+      "permission": "w39.7",
+      "sourceDetail": "Wanda loses control of the scenery",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "control of the scenery",
+        "direction": "Frame Wanda in context, then favor control of the scenery if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "wonder",
+        "file": "cinematic-audio/wonder.wav",
+        "direction": "An airy pad with a restrained lift",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w39.7-2",
+      "unit": "w39.7",
+      "kind": "recap",
+      "sourcePage": 55,
+      "permission": "w39.7",
+      "sourceDetail": "Vision frees Darcy",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Darcy",
+        "direction": "Frame Vision in context, then favor Darcy if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "wonder",
+        "file": "cinematic-audio/wonder.wav",
+        "direction": "An airy pad with a restrained lift",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w39.7-3",
+      "unit": "w39.7",
+      "kind": "recap",
+      "sourcePage": 55,
+      "permission": "w39.7",
+      "sourceDetail": "Darcy explains his death",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "his death",
+        "direction": "Frame Darcy in context, then favor his death if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "reflection",
+        "file": "cinematic-audio/reflection.wav",
+        "direction": "A sustained reflective harmony",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w39.7-4",
+      "unit": "w39.7",
+      "kind": "recap",
+      "sourcePage": 55,
+      "permission": "w39.7",
+      "sourceDetail": "Monica forces her way through",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "her way through",
+        "direction": "Frame Monica in context, then favor her way through if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "tension",
+        "file": "cinematic-audio/tension.wav",
+        "direction": "A low pulse under a held chord",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w39.7-5",
+      "unit": "w39.7",
+      "kind": "recap",
+      "sourcePage": 55,
+      "permission": "w39.7",
+      "sourceDetail": "Monica perceives energy",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "energy",
+        "direction": "Frame Monica in context, then favor energy if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "wonder",
+        "file": "cinematic-audio/wonder.wav",
+        "direction": "An airy pad with a restrained lift",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w39.7-6",
+      "unit": "w39.7",
+      "kind": "recap",
+      "sourcePage": 55,
+      "permission": "w39.7",
+      "sourceDetail": "Agnes leads Wanda downstairs",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Wanda downstairs",
+        "direction": "Frame Agnes in context, then favor Wanda downstairs if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "discovery",
+        "file": "cinematic-audio/discovery.wav",
+        "direction": "A light key phrase over a quiet pad",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w39.7-7",
+      "unit": "w39.7",
+      "kind": "recap",
+      "sourcePage": 55,
+      "permission": "w39.7",
+      "sourceDetail": "Agatha reveals herself",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "herself",
+        "direction": "Frame Agatha in context, then favor herself if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "public-reveal",
+        "file": "cinematic-audio/public-reveal.wav",
+        "direction": "A restrained chord lift and delayed keys",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w39.7-s1",
+      "unit": "w39.7",
+      "kind": "observation",
+      "sourcePage": 55,
+      "permission": "w39.7",
+      "sourceDetail": "Wanda finds an unfamiliar book",
+      "sourceLocation": "Basement",
+      "camera": {
+        "focus": "an unfamiliar book",
+        "direction": "Frame Wanda in context, then favor an unfamiliar book if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "mystery",
+        "file": "cinematic-audio/mystery.wav",
+        "direction": "Sparse low keys and a pause",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w39.8-1",
+      "unit": "w39.8",
+      "kind": "recap",
+      "sourcePage": 56,
+      "permission": "w39.8",
+      "sourceDetail": "Agatha demands an explanation",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "an explanation",
+        "direction": "Frame Agatha in context, then favor an explanation if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "discovery",
+        "file": "cinematic-audio/discovery.wav",
+        "direction": "A light key phrase over a quiet pad",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w39.8-2",
+      "unit": "w39.8",
+      "kind": "recap",
+      "sourcePage": 56,
+      "permission": "w39.8",
+      "sourceDetail": "Wanda revisits Sokovia",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Sokovia",
+        "direction": "Frame Wanda in context, then favor Sokovia if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "arrival",
+        "file": "cinematic-audio/arrival.wav",
+        "direction": "A gentle entry over a soft pad",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w39.8-3",
+      "unit": "w39.8",
+      "kind": "recap",
+      "sourcePage": 56,
+      "permission": "w39.8",
+      "sourceDetail": "The Stone amplifies Wanda’s gift",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Wanda’s gift",
+        "direction": "Frame The Stone in context, then favor Wanda’s gift if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "wonder",
+        "file": "cinematic-audio/wonder.wav",
+        "direction": "An airy pad with a restrained lift",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w39.8-4",
+      "unit": "w39.8",
+      "kind": "recap",
+      "sourcePage": 56,
+      "permission": "w39.8",
+      "sourceDetail": "Wanda sees Vision dismantled",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Vision dismantled",
+        "direction": "Frame Wanda in context, then favor Vision dismantled if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "wonder",
+        "file": "cinematic-audio/wonder.wav",
+        "direction": "An airy pad with a restrained lift",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w39.8-5",
+      "unit": "w39.8",
+      "kind": "recap",
+      "sourcePage": 56,
+      "permission": "w39.8",
+      "sourceDetail": "Wanda travels to their lot",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "to their lot",
+        "direction": "Frame Wanda in context, then favor to their lot if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "arrival",
+        "file": "cinematic-audio/arrival.wav",
+        "direction": "A gentle entry over a soft pad",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w39.8-6",
+      "unit": "w39.8",
+      "kind": "recap",
+      "sourcePage": 56,
+      "permission": "w39.8",
+      "sourceDetail": "Grief creates the Hex",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "the Hex",
+        "direction": "Frame Grief in context, then favor the Hex if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "reflection",
+        "file": "cinematic-audio/reflection.wav",
+        "direction": "A sustained reflective harmony",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w39.8-7",
+      "unit": "w39.8",
+      "kind": "recap",
+      "sourcePage": 56,
+      "permission": "w39.8",
+      "sourceDetail": "Agatha identifies the Scarlet Witch",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "the Scarlet Witch",
+        "direction": "Frame Agatha in context, then favor the Scarlet Witch if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "wonder",
+        "file": "cinematic-audio/wonder.wav",
+        "direction": "An airy pad with a restrained lift",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w39.8-s1",
+      "unit": "w39.8",
+      "kind": "observation",
+      "sourcePage": 56,
+      "permission": "w39.8",
+      "sourceDetail": "Wanda unfolds the property deed",
+      "sourceLocation": "Lot",
+      "camera": {
+        "focus": "the property deed",
+        "direction": "Frame Wanda in context, then favor the property deed if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "discovery",
+        "file": "cinematic-audio/discovery.wav",
+        "direction": "A light key phrase over a quiet pad",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w39.9-1",
+      "unit": "w39.9",
+      "kind": "recap",
+      "sourcePage": 57,
+      "permission": "w39.9",
+      "sourceDetail": "Agatha releases residents",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "residents",
+        "direction": "Frame Agatha in context, then favor residents if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "discovery",
+        "file": "cinematic-audio/discovery.wav",
+        "direction": "A light key phrase over a quiet pad",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w39.9-2",
+      "unit": "w39.9",
+      "kind": "recap",
+      "sourcePage": 57,
+      "permission": "w39.9",
+      "sourceDetail": "Wanda hears their suffering",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "their suffering",
+        "direction": "Frame Wanda in context, then favor their suffering if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "reflection",
+        "file": "cinematic-audio/reflection.wav",
+        "direction": "A sustained reflective harmony",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w39.9-3",
+      "unit": "w39.9",
+      "kind": "recap",
+      "sourcePage": 57,
+      "permission": "w39.9",
+      "sourceDetail": "Vision debates his counterpart",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "his counterpart",
+        "direction": "Frame Vision in context, then favor his counterpart if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "wonder",
+        "file": "cinematic-audio/wonder.wav",
+        "direction": "An airy pad with a restrained lift",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w39.9-4",
+      "unit": "w39.9",
+      "kind": "recap",
+      "sourcePage": 57,
+      "permission": "w39.9",
+      "sourceDetail": "White Vision recovers memories",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "memories",
+        "direction": "Frame White Vision in context, then favor memories if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "reflection",
+        "file": "cinematic-audio/reflection.wav",
+        "direction": "A sustained reflective harmony",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w39.9-5",
+      "unit": "w39.9",
+      "kind": "recap",
+      "sourcePage": 57,
+      "permission": "w39.9",
+      "sourceDetail": "Wanda casts runes",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "runes",
+        "direction": "Frame Wanda in context, then favor runes if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "wonder",
+        "file": "cinematic-audio/wonder.wav",
+        "direction": "An airy pad with a restrained lift",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w39.9-6",
+      "unit": "w39.9",
+      "kind": "recap",
+      "sourcePage": 57,
+      "permission": "w39.9",
+      "sourceDetail": "Agatha loses power",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "power",
+        "direction": "Frame Agatha in context, then favor power if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "wonder",
+        "file": "cinematic-audio/wonder.wav",
+        "direction": "An airy pad with a restrained lift",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w39.9-7",
+      "unit": "w39.9",
+      "kind": "recap",
+      "sourcePage": 57,
+      "permission": "w39.9",
+      "sourceDetail": "Wanda closes the Hex",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "the Hex",
+        "direction": "Frame Wanda in context, then favor the Hex if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "wonder",
+        "file": "cinematic-audio/wonder.wav",
+        "direction": "An airy pad with a restrained lift",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w39.9-8",
+      "unit": "w39.9",
+      "kind": "recap",
+      "sourcePage": 57,
+      "permission": "w39.9",
+      "sourceDetail": "Her family disappears",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Her family",
+        "direction": "Hold the context around Her family, then ease toward the visible response",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "reflection",
+        "file": "cinematic-audio/reflection.wav",
+        "direction": "A sustained reflective harmony",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w39.9-s1",
+      "unit": "w39.9",
+      "kind": "observation",
+      "sourcePage": 57,
+      "permission": "w39.9",
+      "sourceDetail": "Wanda reveals runes on the boundary",
+      "sourceLocation": "Square",
+      "camera": {
+        "focus": "runes on the boundary",
+        "direction": "Frame Wanda in context, then favor runes on the boundary if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "wonder",
+        "file": "cinematic-audio/wonder.wav",
+        "direction": "An airy pad with a restrained lift",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w40.1-1",
+      "unit": "w40.1",
+      "kind": "recap",
+      "sourcePage": 58,
+      "permission": "w40.1",
+      "sourceDetail": "Sam rescues a captive",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "a captive",
+        "direction": "Frame Sam in context, then favor a captive if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "resolve",
+        "file": "cinematic-audio/resolve.wav",
+        "direction": "Measured keys over steady harmony",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w40.1-2",
+      "unit": "w40.1",
+      "kind": "recap",
+      "sourcePage": 58,
+      "permission": "w40.1",
+      "sourceDetail": "Sam donates the shield",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "the shield",
+        "direction": "Frame Sam in context, then favor the shield if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "discovery",
+        "file": "cinematic-audio/discovery.wav",
+        "direction": "A light key phrase over a quiet pad",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w40.1-3",
+      "unit": "w40.1",
+      "kind": "recap",
+      "sourcePage": 58,
+      "permission": "w40.1",
+      "sourceDetail": "Bucky conceals his connection to Yori’s loss",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "his connection to Yori’s loss",
+        "direction": "Frame Bucky in context, then favor his connection to Yori’s loss if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "mystery",
+        "file": "cinematic-audio/mystery.wav",
+        "direction": "Sparse low keys and a pause",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w40.1-4",
+      "unit": "w40.1",
+      "kind": "recap",
+      "sourcePage": 58,
+      "permission": "w40.1",
+      "sourceDetail": "Sarah struggles to finance the boat",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "to finance the boat",
+        "direction": "Frame Sarah in context, then favor to finance the boat if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "discovery",
+        "file": "cinematic-audio/discovery.wav",
+        "direction": "A light key phrase over a quiet pad",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w40.1-5",
+      "unit": "w40.1",
+      "kind": "recap",
+      "sourcePage": 58,
+      "permission": "w40.1",
+      "sourceDetail": "Torres tracks the Flag Smashers",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "the Flag Smashers",
+        "direction": "Frame Torres in context, then favor the Flag Smashers if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "discovery",
+        "file": "cinematic-audio/discovery.wav",
+        "direction": "A light key phrase over a quiet pad",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w40.1-6",
+      "unit": "w40.1",
+      "kind": "recap",
+      "sourcePage": 58,
+      "permission": "w40.1",
+      "sourceDetail": "Walker receives the shield",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "the shield",
+        "direction": "Frame Walker in context, then favor the shield if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "arrival",
+        "file": "cinematic-audio/arrival.wav",
+        "direction": "A gentle entry over a soft pad",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w40.1-s1",
+      "unit": "w40.1",
+      "kind": "observation",
+      "sourcePage": 58,
+      "permission": "w40.1",
+      "sourceDetail": "Sam discusses the shield with Rhodey",
+      "sourceLocation": "Museum",
+      "camera": {
+        "focus": "the shield with Rhodey",
+        "direction": "Frame Sam in context, then favor the shield with Rhodey if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "discovery",
+        "file": "cinematic-audio/discovery.wav",
+        "direction": "A light key phrase over a quiet pad",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w40.2-1",
+      "unit": "w40.2",
+      "kind": "recap",
+      "sourcePage": 59,
+      "permission": "w40.2",
+      "sourceDetail": "Bucky confronts Sam",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Sam",
+        "direction": "Frame Bucky in context, then favor Sam if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "reflection",
+        "file": "cinematic-audio/reflection.wav",
+        "direction": "A sustained reflective harmony",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w40.2-2",
+      "unit": "w40.2",
+      "kind": "recap",
+      "sourcePage": 59,
+      "permission": "w40.2",
+      "sourceDetail": "The two pursue a convoy",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "a convoy",
+        "direction": "Frame The two in context, then favor a convoy if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "tension",
+        "file": "cinematic-audio/tension.wav",
+        "direction": "A low pulse under a held chord",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w40.2-3",
+      "unit": "w40.2",
+      "kind": "recap",
+      "sourcePage": 59,
+      "permission": "w40.2",
+      "sourceDetail": "Enhanced fighters overwhelm them",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "them",
+        "direction": "Frame Enhanced fighters in context, then favor them if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "tension",
+        "file": "cinematic-audio/tension.wav",
+        "direction": "A low pulse under a held chord",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w40.2-4",
+      "unit": "w40.2",
+      "kind": "recap",
+      "sourcePage": 59,
+      "permission": "w40.2",
+      "sourceDetail": "Walker intervenes",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Walker",
+        "direction": "Hold the context around Walker, then ease toward the visible response",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "discovery",
+        "file": "cinematic-audio/discovery.wav",
+        "direction": "A light key phrase over a quiet pad",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w40.2-5",
+      "unit": "w40.2",
+      "kind": "recap",
+      "sourcePage": 59,
+      "permission": "w40.2",
+      "sourceDetail": "Bucky introduces Isaiah",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Isaiah",
+        "direction": "Frame Bucky in context, then favor Isaiah if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "arrival",
+        "file": "cinematic-audio/arrival.wav",
+        "direction": "A gentle entry over a soft pad",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w40.2-6",
+      "unit": "w40.2",
+      "kind": "recap",
+      "sourcePage": 59,
+      "permission": "w40.2",
+      "sourceDetail": "Sam learns about the experiments",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "about the experiments",
+        "direction": "Frame Sam in context, then favor about the experiments if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "mystery",
+        "file": "cinematic-audio/mystery.wav",
+        "direction": "Sparse low keys and a pause",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w40.2-7",
+      "unit": "w40.2",
+      "kind": "recap",
+      "sourcePage": 59,
+      "permission": "w40.2",
+      "sourceDetail": "The partners seek Zemo",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "The partners seek Zemo",
+        "direction": "Hold the context around The partners seek Zemo, then ease toward the visible response",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "discovery",
+        "file": "cinematic-audio/discovery.wav",
+        "direction": "A light key phrase over a quiet pad",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w40.2-s1",
+      "unit": "w40.2",
+      "kind": "observation",
+      "sourcePage": 59,
+      "permission": "w40.2",
+      "sourceDetail": "Officers demand Sam’s identification",
+      "sourceLocation": "Station",
+      "camera": {
+        "focus": "Officers demand Sam’s identification",
+        "direction": "Hold the context around Officers demand Sam’s identification, then ease toward the visible response",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "discovery",
+        "file": "cinematic-audio/discovery.wav",
+        "direction": "A light key phrase over a quiet pad",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w40.3-1",
+      "unit": "w40.3",
+      "kind": "recap",
+      "sourcePage": 60,
+      "permission": "w40.3",
+      "sourceDetail": "Bucky engineers a prison escape",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "a prison escape",
+        "direction": "Frame Bucky in context, then favor a prison escape if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "discovery",
+        "file": "cinematic-audio/discovery.wav",
+        "direction": "A light key phrase over a quiet pad",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w40.3-2",
+      "unit": "w40.3",
+      "kind": "recap",
+      "sourcePage": 60,
+      "permission": "w40.3",
+      "sourceDetail": "Zemo guides them into Madripoor",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "them into Madripoor",
+        "direction": "Frame Zemo in context, then favor them into Madripoor if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "discovery",
+        "file": "cinematic-audio/discovery.wav",
+        "direction": "A light key phrase over a quiet pad",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w40.3-3",
+      "unit": "w40.3",
+      "kind": "recap",
+      "sourcePage": 60,
+      "permission": "w40.3",
+      "sourceDetail": "Sharon locates Nagel",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Nagel",
+        "direction": "Frame Sharon in context, then favor Nagel if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "discovery",
+        "file": "cinematic-audio/discovery.wav",
+        "direction": "A light key phrase over a quiet pad",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w40.3-4",
+      "unit": "w40.3",
+      "kind": "recap",
+      "sourcePage": 60,
+      "permission": "w40.3",
+      "sourceDetail": "Nagel explains the serum",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "the serum",
+        "direction": "Frame Nagel in context, then favor the serum if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "mystery",
+        "file": "cinematic-audio/mystery.wav",
+        "direction": "Sparse low keys and a pause",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w40.3-5",
+      "unit": "w40.3",
+      "kind": "recap",
+      "sourcePage": 60,
+      "permission": "w40.3",
+      "sourceDetail": "Zemo kills Nagel",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Nagel",
+        "direction": "Frame Zemo in context, then favor Nagel if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "tension",
+        "file": "cinematic-audio/tension.wav",
+        "direction": "A low pulse under a held chord",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w40.3-6",
+      "unit": "w40.3",
+      "kind": "recap",
+      "sourcePage": 60,
+      "permission": "w40.3",
+      "sourceDetail": "Karli bombs a depot",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "a depot",
+        "direction": "Frame Karli in context, then favor a depot if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "tension",
+        "file": "cinematic-audio/tension.wav",
+        "direction": "A low pulse under a held chord",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w40.3-7",
+      "unit": "w40.3",
+      "kind": "recap",
+      "sourcePage": 60,
+      "permission": "w40.3",
+      "sourceDetail": "Ayo confronts Bucky",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Bucky",
+        "direction": "Frame Ayo in context, then favor Bucky if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "reflection",
+        "file": "cinematic-audio/reflection.wav",
+        "direction": "A sustained reflective harmony",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w40.3-s1",
+      "unit": "w40.3",
+      "kind": "observation",
+      "sourcePage": 60,
+      "permission": "w40.3",
+      "sourceDetail": "A phone call breaks Sam’s cover",
+      "sourceLocation": "Bar",
+      "camera": {
+        "focus": "Sam’s cover",
+        "direction": "Frame A phone call in context, then favor Sam’s cover if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "discovery",
+        "file": "cinematic-audio/discovery.wav",
+        "direction": "A light key phrase over a quiet pad",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w40.4-1",
+      "unit": "w40.4",
+      "kind": "recap",
+      "sourcePage": 61,
+      "permission": "w40.4",
+      "sourceDetail": "Sam reaches Karli at a memorial",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Karli at a memorial",
+        "direction": "Frame Sam in context, then favor Karli at a memorial if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "discovery",
+        "file": "cinematic-audio/discovery.wav",
+        "direction": "A light key phrase over a quiet pad",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w40.4-2",
+      "unit": "w40.4",
+      "kind": "recap",
+      "sourcePage": 61,
+      "permission": "w40.4",
+      "sourceDetail": "Walker interrupts negotiations",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "negotiations",
+        "direction": "Frame Walker in context, then favor negotiations if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "tension",
+        "file": "cinematic-audio/tension.wav",
+        "direction": "A low pulse under a held chord",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w40.4-3",
+      "unit": "w40.4",
+      "kind": "recap",
+      "sourcePage": 61,
+      "permission": "w40.4",
+      "sourceDetail": "Zemo destroys serum vials",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "serum vials",
+        "direction": "Frame Zemo in context, then favor serum vials if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "tension",
+        "file": "cinematic-audio/tension.wav",
+        "direction": "A low pulse under a held chord",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w40.4-4",
+      "unit": "w40.4",
+      "kind": "recap",
+      "sourcePage": 61,
+      "permission": "w40.4",
+      "sourceDetail": "Walker pockets the survivor",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "the survivor",
+        "direction": "Frame Walker in context, then favor the survivor if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "discovery",
+        "file": "cinematic-audio/discovery.wav",
+        "direction": "A light key phrase over a quiet pad",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w40.4-5",
+      "unit": "w40.4",
+      "kind": "recap",
+      "sourcePage": 61,
+      "permission": "w40.4",
+      "sourceDetail": "Karli kills Lemar",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Lemar",
+        "direction": "Frame Karli in context, then favor Lemar if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "tension",
+        "file": "cinematic-audio/tension.wav",
+        "direction": "A low pulse under a held chord",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w40.4-6",
+      "unit": "w40.4",
+      "kind": "recap",
+      "sourcePage": 61,
+      "permission": "w40.4",
+      "sourceDetail": "Walker pursues Nico",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Nico",
+        "direction": "Frame Walker in context, then favor Nico if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "tension",
+        "file": "cinematic-audio/tension.wav",
+        "direction": "A low pulse under a held chord",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w40.4-7",
+      "unit": "w40.4",
+      "kind": "recap",
+      "sourcePage": 61,
+      "permission": "w40.4",
+      "sourceDetail": "Walker kills him in public",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "him in public",
+        "direction": "Frame Walker in context, then favor him in public if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "tension",
+        "file": "cinematic-audio/tension.wav",
+        "direction": "A low pulse under a held chord",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w40.4-s1",
+      "unit": "w40.4",
+      "kind": "observation",
+      "sourcePage": 61,
+      "permission": "w40.4",
+      "sourceDetail": "Sam asks Karli about her aims",
+      "sourceLocation": "Funeral",
+      "camera": {
+        "focus": "Karli about her aims",
+        "direction": "Frame Sam in context, then favor Karli about her aims if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "discovery",
+        "file": "cinematic-audio/discovery.wav",
+        "direction": "A light key phrase over a quiet pad",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w40.5-1",
+      "unit": "w40.5",
+      "kind": "recap",
+      "sourcePage": 62,
+      "permission": "w40.5",
+      "sourceDetail": "Sam and Bucky disarm Walker",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Walker",
+        "direction": "Frame Sam and Bucky in context, then favor Walker if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "tension",
+        "file": "cinematic-audio/tension.wav",
+        "direction": "A low pulse under a held chord",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w40.5-2",
+      "unit": "w40.5",
+      "kind": "recap",
+      "sourcePage": 62,
+      "permission": "w40.5",
+      "sourceDetail": "Sam recovers the shield",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "the shield",
+        "direction": "Frame Sam in context, then favor the shield if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "resolve",
+        "file": "cinematic-audio/resolve.wav",
+        "direction": "Measured keys over steady harmony",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w40.5-3",
+      "unit": "w40.5",
+      "kind": "recap",
+      "sourcePage": 62,
+      "permission": "w40.5",
+      "sourceDetail": "Walker loses his title",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "his title",
+        "direction": "Frame Walker in context, then favor his title if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "discovery",
+        "file": "cinematic-audio/discovery.wav",
+        "direction": "A light key phrase over a quiet pad",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w40.5-4",
+      "unit": "w40.5",
+      "kind": "recap",
+      "sourcePage": 62,
+      "permission": "w40.5",
+      "sourceDetail": "Val approaches him",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "him",
+        "direction": "Frame Val in context, then favor him if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "arrival",
+        "file": "cinematic-audio/arrival.wav",
+        "direction": "A gentle entry over a soft pad",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w40.5-5",
+      "unit": "w40.5",
+      "kind": "recap",
+      "sourcePage": 62,
+      "permission": "w40.5",
+      "sourceDetail": "Isaiah explains his imprisonment",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "his imprisonment",
+        "direction": "Frame Isaiah in context, then favor his imprisonment if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "reflection",
+        "file": "cinematic-audio/reflection.wav",
+        "direction": "A sustained reflective harmony",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w40.5-6",
+      "unit": "w40.5",
+      "kind": "recap",
+      "sourcePage": 62,
+      "permission": "w40.5",
+      "sourceDetail": "The partners repair the boat",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "the boat",
+        "direction": "Frame The partners in context, then favor the boat if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "resolve",
+        "file": "cinematic-audio/resolve.wav",
+        "direction": "Measured keys over steady harmony",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w40.5-7",
+      "unit": "w40.5",
+      "kind": "recap",
+      "sourcePage": 62,
+      "permission": "w40.5",
+      "sourceDetail": "Sam trains with the shield",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "with the shield",
+        "direction": "Frame Sam in context, then favor with the shield if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "resolve",
+        "file": "cinematic-audio/resolve.wav",
+        "direction": "Measured keys over steady harmony",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w40.5-s1",
+      "unit": "w40.5",
+      "kind": "observation",
+      "sourcePage": 62,
+      "permission": "w40.5",
+      "sourceDetail": "Bucky and Sam practise throwing",
+      "sourceLocation": "Yard",
+      "camera": {
+        "focus": "throwing",
+        "direction": "Frame Bucky and Sam in context, then favor throwing if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "resolve",
+        "file": "cinematic-audio/resolve.wav",
+        "direction": "Measured keys over steady harmony",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w40.6-1",
+      "unit": "w40.6",
+      "kind": "recap",
+      "sourcePage": 63,
+      "permission": "w40.6",
+      "sourceDetail": "Karli targets the vote",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "the vote",
+        "direction": "Frame Karli in context, then favor the vote if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "tension",
+        "file": "cinematic-audio/tension.wav",
+        "direction": "A low pulse under a held chord",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w40.6-2",
+      "unit": "w40.6",
+      "kind": "recap",
+      "sourcePage": 63,
+      "permission": "w40.6",
+      "sourceDetail": "Sam arrives in a new suit",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "in a new suit",
+        "direction": "Frame Sam in context, then favor in a new suit if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "arrival",
+        "file": "cinematic-audio/arrival.wav",
+        "direction": "A gentle entry over a soft pad",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w40.6-3",
+      "unit": "w40.6",
+      "kind": "recap",
+      "sourcePage": 63,
+      "permission": "w40.6",
+      "sourceDetail": "Walker prioritizes a rescue",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "a rescue",
+        "direction": "Frame Walker in context, then favor a rescue if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "resolve",
+        "file": "cinematic-audio/resolve.wav",
+        "direction": "Measured keys over steady harmony",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w40.6-4",
+      "unit": "w40.6",
+      "kind": "recap",
+      "sourcePage": 63,
+      "permission": "w40.6",
+      "sourceDetail": "Sharon shoots Karli",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Karli",
+        "direction": "Frame Sharon in context, then favor Karli if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "tension",
+        "file": "cinematic-audio/tension.wav",
+        "direction": "A low pulse under a held chord",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w40.6-5",
+      "unit": "w40.6",
+      "kind": "recap",
+      "sourcePage": 63,
+      "permission": "w40.6",
+      "sourceDetail": "Sam carries her outside",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "her outside",
+        "direction": "Frame Sam in context, then favor her outside if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "discovery",
+        "file": "cinematic-audio/discovery.wav",
+        "direction": "A light key phrase over a quiet pad",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w40.6-6",
+      "unit": "w40.6",
+      "kind": "recap",
+      "sourcePage": 63,
+      "permission": "w40.6",
+      "sourceDetail": "Sam challenges the officials",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "the officials",
+        "direction": "Frame Sam in context, then favor the officials if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "public-reveal",
+        "file": "cinematic-audio/public-reveal.wav",
+        "direction": "A restrained chord lift and delayed keys",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w40.6-7",
+      "unit": "w40.6",
+      "kind": "recap",
+      "sourcePage": 63,
+      "permission": "w40.6",
+      "sourceDetail": "Bucky tells Yori",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Yori",
+        "direction": "Frame Bucky in context, then favor Yori if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "resolve",
+        "file": "cinematic-audio/resolve.wav",
+        "direction": "Measured keys over steady harmony",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w40.6-8",
+      "unit": "w40.6",
+      "kind": "recap",
+      "sourcePage": 63,
+      "permission": "w40.6",
+      "sourceDetail": "Isaiah receives recognition",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "recognition",
+        "direction": "Frame Isaiah in context, then favor recognition if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "public-reveal",
+        "file": "cinematic-audio/public-reveal.wav",
+        "direction": "A restrained chord lift and delayed keys",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w40.6-s1",
+      "unit": "w40.6",
+      "kind": "observation",
+      "sourcePage": 63,
+      "permission": "w40.6",
+      "sourceDetail": "Isaiah reads the new inscription",
+      "sourceLocation": "Museum",
+      "camera": {
+        "focus": "the new inscription",
+        "direction": "Frame Isaiah in context, then favor the new inscription if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "discovery",
+        "file": "cinematic-audio/discovery.wav",
+        "direction": "A light key phrase over a quiet pad",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    }
+  ]
+}

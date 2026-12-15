@@ -28,6 +28,12 @@ with sync_playwright() as p:
     errors = []
     page.on('pageerror', lambda e: errors.append(str(e)))
     page.goto('http://127.0.0.1:8767/cinematic/director.html')
+    reveal = page.get_by_role('button', name='Reveal story beat')
+    reveal.wait_for(state='visible', timeout=60000)
+    assert reveal.is_visible() and not page.locator('#revealed-beat').is_visible()
+    reveal.click()
+    assert page.locator('#revealed-beat').is_visible()
+    checks.append('Story beat requires explicit reveal')
     page.get_by_role('button', name='Play cue').click()
     page.wait_for_function("Array.from(document.querySelectorAll('audio')).some(a=>a.src.endsWith('.wav') && a.currentTime>0.1)")
     checks.append('Director cue plays in Chrome')

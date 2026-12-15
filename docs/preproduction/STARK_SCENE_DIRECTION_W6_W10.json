@@ -1,0 +1,3091 @@
+{
+  "version": 1,
+  "status": "PROPOSED",
+  "source": "Loreverse_R6_Shooting_Bible.zip / shooting_registry.json",
+  "scope": [
+    "w6\u2013w10, including episode units"
+  ],
+  "limitations": "Editorial proposals. Image focus and staging need visual review. Timing and scale are normalized proposals. Existing tracks are suggested, not independently mixed. Pilot overrides take priority.",
+  "records": [
+    {
+      "eventId": "w6-1",
+      "unit": "w6",
+      "kind": "recap",
+      "sourcePage": 16,
+      "permission": "w6",
+      "sourceDetail": "Loki steals the cube",
+      "sourceLocation": "Setting unresolved; isolated artifact insert only",
+      "camera": {
+        "focus": "Loki departure wide",
+        "direction": "Hold a wide view of Loki departure.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "mystery",
+        "file": "cinematic-audio/mystery.wav",
+        "direction": "Sparse low keys leave a deliberate pause.",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w6-2",
+      "unit": "w6",
+      "kind": "recap",
+      "sourcePage": 16,
+      "permission": "w6",
+      "sourceDetail": "Fury assembles his team",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Fury team room wide",
+        "direction": "Hold a wide view of Fury team room.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "arrival",
+        "file": "cinematic-audio/arrival.wav",
+        "direction": "Warm keys enter gently over a quiet pad.",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w6-3",
+      "unit": "w6",
+      "kind": "recap",
+      "sourcePage": 16,
+      "permission": "w6",
+      "sourceDetail": "Loki submits to capture",
+      "sourceLocation": "S.H.I.E.L.D. \u00b7 Helicarrier",
+      "camera": {
+        "focus": "Loki response hold",
+        "direction": "Hold Loki response in context.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "mystery",
+        "file": "cinematic-audio/mystery.wav",
+        "direction": "Sparse low keys leave a deliberate pause.",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w6-4",
+      "unit": "w6",
+      "kind": "recap",
+      "sourcePage": 16,
+      "permission": "w6",
+      "sourceDetail": "Clint attacks the carrier",
+      "sourceLocation": "S.H.I.E.L.D. \u00b7 Helicarrier",
+      "camera": {
+        "focus": "carrier aftermath wide",
+        "direction": "Hold a wide view of carrier aftermath.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "tension",
+        "file": "cinematic-audio/tension.wav",
+        "direction": "A muted low pulse recedes beneath sustained harmony.",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w6-5",
+      "unit": "w6",
+      "kind": "recap",
+      "sourcePage": 16,
+      "permission": "w6",
+      "sourceDetail": "Banner transforms",
+      "sourceLocation": "S.H.I.E.L.D. \u00b7 Helicarrier",
+      "camera": {
+        "focus": "Banner response hold",
+        "direction": "Hold Banner response in context.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "wonder",
+        "file": "cinematic-audio/wonder.wav",
+        "direction": "An airy pad opens beneath isolated high keys.",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w6-6",
+      "unit": "w6",
+      "kind": "recap",
+      "sourcePage": 16,
+      "permission": "w6",
+      "sourceDetail": "Loki kills Coulson",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Coulson aftermath wide",
+        "direction": "Hold a wide view of Coulson aftermath.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "reflection",
+        "file": "cinematic-audio/reflection.wav",
+        "direction": "Soft spaced keys decay into a warm pad.",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w6-7",
+      "unit": "w6",
+      "kind": "recap",
+      "sourcePage": 16,
+      "permission": "w6",
+      "sourceDetail": "The team regroups",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "team regroup wide",
+        "direction": "Hold a wide view of team regroup.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "resolve",
+        "file": "cinematic-audio/resolve.wav",
+        "direction": "A steady warm chord supports a clear key phrase.",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w6-8",
+      "unit": "w6",
+      "kind": "recap",
+      "sourcePage": 16,
+      "permission": "w6",
+      "sourceDetail": "Selvig opens the portal",
+      "sourceLocation": "Original New York 2012 branch",
+      "camera": {
+        "focus": "Selvig laboratory wide",
+        "direction": "Hold a wide view of Selvig laboratory.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "discovery",
+        "file": "cinematic-audio/discovery.wav",
+        "direction": "A clear key motif emerges over a restrained pad.",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w6-9",
+      "unit": "w6",
+      "kind": "recap",
+      "sourcePage": 16,
+      "permission": "w6",
+      "sourceDetail": "Aliens invade",
+      "sourceLocation": "Original New York 2012 branch",
+      "camera": {
+        "focus": "city aftermath wide",
+        "direction": "Hold a wide view of city aftermath.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "tension",
+        "file": "cinematic-audio/tension.wav",
+        "direction": "A muted low pulse recedes beneath sustained harmony.",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w6-10",
+      "unit": "w6",
+      "kind": "recap",
+      "sourcePage": 16,
+      "permission": "w6",
+      "sourceDetail": "Tony redirects a missile",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Tony departure wide",
+        "direction": "Hold a wide view of Tony departure.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "tension",
+        "file": "cinematic-audio/tension.wav",
+        "direction": "A muted low pulse recedes beneath sustained harmony.",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w6-11",
+      "unit": "w6",
+      "kind": "recap",
+      "sourcePage": 16,
+      "permission": "w6",
+      "sourceDetail": "Command ship explodes",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "command ship aftermath wide",
+        "direction": "Hold a wide view of command ship aftermath.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "tension",
+        "file": "cinematic-audio/tension.wav",
+        "direction": "A muted low pulse recedes beneath sustained harmony.",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w6-12",
+      "unit": "w6",
+      "kind": "recap",
+      "sourcePage": 16,
+      "permission": "w6",
+      "sourceDetail": "Natasha closes the portal",
+      "sourceLocation": "Original New York 2012 branch",
+      "camera": {
+        "focus": "Natasha control room wide",
+        "direction": "Hold a wide view of Natasha control room.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "resolve",
+        "file": "cinematic-audio/resolve.wav",
+        "direction": "A steady warm chord supports a clear key phrase.",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w6-s1",
+      "unit": "w6",
+      "kind": "observation",
+      "sourcePage": 16,
+      "permission": "w6",
+      "sourceDetail": "Selvig reports unstable energy",
+      "sourceLocation": "Laboratory",
+      "camera": {
+        "focus": "Selvig listening hold",
+        "direction": "Hold Selvig listening in context.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "tension",
+        "file": "cinematic-audio/tension.wav",
+        "direction": "A muted low pulse recedes beneath sustained harmony.",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w6-s2",
+      "unit": "w6",
+      "kind": "observation",
+      "sourcePage": 16,
+      "permission": "w6",
+      "sourceDetail": "Natasha reverses an interrogation",
+      "sourceLocation": "Warehouse",
+      "camera": {
+        "focus": "Natasha response hold",
+        "direction": "Hold Natasha response in context.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "discovery",
+        "file": "cinematic-audio/discovery.wav",
+        "direction": "A clear key motif emerges over a restrained pad.",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w6-s3",
+      "unit": "w6",
+      "kind": "observation",
+      "sourcePage": 16,
+      "permission": "w6",
+      "sourceDetail": "An older man refuses to kneel",
+      "sourceLocation": "Stuttgart",
+      "camera": {
+        "focus": "older man response hold",
+        "direction": "Hold older man response in context.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "resolve",
+        "file": "cinematic-audio/resolve.wav",
+        "direction": "A steady warm chord supports a clear key phrase.",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w6-s4",
+      "unit": "w6",
+      "kind": "observation",
+      "sourcePage": 16,
+      "permission": "w6",
+      "sourceDetail": "Thor\u2019s hammer strikes Steve\u2019s shield",
+      "sourceLocation": "Forest",
+      "camera": {
+        "focus": "Steve and Thor wide",
+        "direction": "Hold a wide view of Steve and Thor.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "tension",
+        "file": "cinematic-audio/tension.wav",
+        "direction": "A muted low pulse recedes beneath sustained harmony.",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w6-s5",
+      "unit": "w6",
+      "kind": "observation",
+      "sourcePage": 16,
+      "permission": "w6",
+      "sourceDetail": "Natasha breaks Clint\u2019s conditioning",
+      "sourceLocation": "Carrier",
+      "camera": {
+        "focus": "Clint response hold",
+        "direction": "Hold Clint response in context.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "reflection",
+        "file": "cinematic-audio/reflection.wav",
+        "direction": "Soft spaced keys decay into a warm pad.",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w6-s6",
+      "unit": "w6",
+      "kind": "observation",
+      "sourcePage": 16,
+      "permission": "w6",
+      "sourceDetail": "Hulk interrupts Loki\u2019s speech",
+      "sourceLocation": "Tower",
+      "camera": {
+        "focus": "Loki response hold",
+        "direction": "Hold Loki response in context.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "transition",
+        "file": "cinematic-audio/transition.wav",
+        "direction": "A short light pulse bridges into the hold.",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w6-s7",
+      "unit": "w6",
+      "kind": "observation",
+      "sourcePage": 16,
+      "permission": "w6",
+      "sourceDetail": "Exhausted heroes eat together",
+      "sourceLocation": "Restaurant",
+      "camera": {
+        "focus": "heroes meal wide",
+        "direction": "Hold a wide view of heroes meal.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "reflection",
+        "file": "cinematic-audio/reflection.wav",
+        "direction": "Soft spaced keys decay into a warm pad.",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w6-s8",
+      "unit": "w6",
+      "kind": "observation",
+      "sourcePage": 16,
+      "permission": "w6",
+      "sourceDetail": "Tony sees the invasion fleet",
+      "sourceLocation": "Portal",
+      "camera": {
+        "focus": "Tony reaction hold",
+        "direction": "Hold Tony reaction in context.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "wonder",
+        "file": "cinematic-audio/wonder.wav",
+        "direction": "An airy pad opens beneath isolated high keys.",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w7-1",
+      "unit": "w7",
+      "kind": "recap",
+      "sourcePage": 17,
+      "permission": "w7",
+      "sourceDetail": "Tony suffers panic attacks",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Tony breathing hold",
+        "direction": "Hold Tony breathing in context.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "tension",
+        "file": "cinematic-audio/tension.wav",
+        "direction": "A muted low pulse recedes beneath sustained harmony.",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w7-2",
+      "unit": "w7",
+      "kind": "recap",
+      "sourcePage": 17,
+      "permission": "w7",
+      "sourceDetail": "Happy investigates Extremis",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Happy investigation wide",
+        "direction": "Hold a wide view of Happy investigation.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "discovery",
+        "file": "cinematic-audio/discovery.wav",
+        "direction": "A clear key motif emerges over a restrained pad.",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w7-3",
+      "unit": "w7",
+      "kind": "recap",
+      "sourcePage": 17,
+      "permission": "w7",
+      "sourceDetail": "Happy is injured",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Happy aftermath wide",
+        "direction": "Hold a wide view of Happy aftermath.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "reflection",
+        "file": "cinematic-audio/reflection.wav",
+        "direction": "Soft spaced keys decay into a warm pad.",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w7-4",
+      "unit": "w7",
+      "kind": "recap",
+      "sourcePage": 17,
+      "permission": "w7",
+      "sourceDetail": "Tony issues a public challenge",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Tony press room wide",
+        "direction": "Hold a wide view of Tony press room.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "public-reveal",
+        "file": "cinematic-audio/public-reveal.wav",
+        "direction": "A measured chord change precedes a delayed key accent.",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w7-5",
+      "unit": "w7",
+      "kind": "recap",
+      "sourcePage": 17,
+      "permission": "w7",
+      "sourceDetail": "Helicopters destroy his home",
+      "sourceLocation": "Malibu \u00b7 Stark cliff residence",
+      "camera": {
+        "focus": "Tony home aftermath wide",
+        "direction": "Hold a wide view of Tony home aftermath.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "tension",
+        "file": "cinematic-audio/tension.wav",
+        "direction": "A muted low pulse recedes beneath sustained harmony.",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w7-6",
+      "unit": "w7",
+      "kind": "recap",
+      "sourcePage": 17,
+      "permission": "w7",
+      "sourceDetail": "Harley helps Tony",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Harley and Tony wide",
+        "direction": "Hold a wide view of Harley and Tony.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "arrival",
+        "file": "cinematic-audio/arrival.wav",
+        "direction": "Warm keys enter gently over a quiet pad.",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w7-7",
+      "unit": "w7",
+      "kind": "recap",
+      "sourcePage": 17,
+      "permission": "w7",
+      "sourceDetail": "Tony exposes Trevor\u2019s performance",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Trevor response hold",
+        "direction": "Hold Trevor response in context.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "mystery",
+        "file": "cinematic-audio/mystery.wav",
+        "direction": "Sparse low keys leave a deliberate pause.",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w7-8",
+      "unit": "w7",
+      "kind": "recap",
+      "sourcePage": 17,
+      "permission": "w7",
+      "sourceDetail": "Killian captures Pepper",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Pepper captive wide",
+        "direction": "Hold a wide view of Pepper captive.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "tension",
+        "file": "cinematic-audio/tension.wav",
+        "direction": "A muted low pulse recedes beneath sustained harmony.",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w7-9",
+      "unit": "w7",
+      "kind": "recap",
+      "sourcePage": 17,
+      "permission": "w7",
+      "sourceDetail": "Pepper gains Extremis",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Pepper transformation hold",
+        "direction": "Hold Pepper transformation in context.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "wonder",
+        "file": "cinematic-audio/wonder.wav",
+        "direction": "An airy pad opens beneath isolated high keys.",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w7-10",
+      "unit": "w7",
+      "kind": "recap",
+      "sourcePage": 17,
+      "permission": "w7",
+      "sourceDetail": "Pepper defeats Killian",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Pepper response hold",
+        "direction": "Hold Pepper response in context.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "resolve",
+        "file": "cinematic-audio/resolve.wav",
+        "direction": "A steady warm chord supports a clear key phrase.",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w7-s1",
+      "unit": "w7",
+      "kind": "observation",
+      "sourcePage": 17,
+      "permission": "w7",
+      "sourceDetail": "Killian waits alone",
+      "sourceLocation": "Bern rooftop",
+      "camera": {
+        "focus": "Killian waiting wide",
+        "direction": "Hold a wide view of Killian waiting.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "mystery",
+        "file": "cinematic-audio/mystery.wav",
+        "direction": "Sparse low keys leave a deliberate pause.",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w7-s2",
+      "unit": "w7",
+      "kind": "observation",
+      "sourcePage": 17,
+      "permission": "w7",
+      "sourceDetail": "Rhodey discusses the attacks",
+      "sourceLocation": "Restaurant",
+      "camera": {
+        "focus": "Rhodey conversation wide",
+        "direction": "Hold a wide view of Rhodey conversation.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "discovery",
+        "file": "cinematic-audio/discovery.wav",
+        "direction": "A clear key motif emerges over a restrained pad.",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w7-s3",
+      "unit": "w7",
+      "kind": "observation",
+      "sourcePage": 17,
+      "permission": "w7",
+      "sourceDetail": "Harley finds the armour",
+      "sourceLocation": "Garage",
+      "camera": {
+        "focus": "Harley discovery hold",
+        "direction": "Hold Harley discovery in context.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "discovery",
+        "file": "cinematic-audio/discovery.wav",
+        "direction": "A clear key motif emerges over a restrained pad.",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w7-s4",
+      "unit": "w7",
+      "kind": "observation",
+      "sourcePage": 17,
+      "permission": "w7",
+      "sourceDetail": "Trevor steps out of character",
+      "sourceLocation": "Miami mansion",
+      "camera": {
+        "focus": "Trevor response hold",
+        "direction": "Hold Trevor response in context.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "reflection",
+        "file": "cinematic-audio/reflection.wav",
+        "direction": "Soft spaced keys decay into a warm pad.",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w7-s5",
+      "unit": "w7",
+      "kind": "observation",
+      "sourcePage": 17,
+      "permission": "w7",
+      "sourceDetail": "Savin takes the president",
+      "sourceLocation": "Airliner",
+      "camera": {
+        "focus": "presidential convoy wide",
+        "direction": "Hold a wide view of presidential convoy.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "tension",
+        "file": "cinematic-audio/tension.wav",
+        "direction": "A muted low pulse recedes beneath sustained harmony.",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w7-s6",
+      "unit": "w7",
+      "kind": "observation",
+      "sourcePage": 17,
+      "permission": "w7",
+      "sourceDetail": "Tony calls in spare suits",
+      "sourceLocation": "Docks",
+      "camera": {
+        "focus": "Tony workshop wide",
+        "direction": "Hold a wide view of Tony workshop.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "wonder",
+        "file": "cinematic-audio/wonder.wav",
+        "direction": "An airy pad opens beneath isolated high keys.",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w7-s7",
+      "unit": "w7",
+      "kind": "observation",
+      "sourcePage": 17,
+      "permission": "w7",
+      "sourceDetail": "Surgeons remove the fragments",
+      "sourceLocation": "Operating room",
+      "camera": {
+        "focus": "Tony hospital wide",
+        "direction": "Hold a wide view of Tony hospital.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "reflection",
+        "file": "cinematic-audio/reflection.wav",
+        "direction": "Soft spaced keys decay into a warm pad.",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w8-1",
+      "unit": "w8",
+      "kind": "recap",
+      "sourcePage": 18,
+      "permission": "w8",
+      "sourceDetail": "Jane finds the Aether",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Jane discovery hold",
+        "direction": "Hold Jane discovery in context.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "wonder",
+        "file": "cinematic-audio/wonder.wav",
+        "direction": "An airy pad opens beneath isolated high keys.",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w8-2",
+      "unit": "w8",
+      "kind": "recap",
+      "sourcePage": 18,
+      "permission": "w8",
+      "sourceDetail": "Thor brings Jane home",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Jane and Thor wide",
+        "direction": "Hold a wide view of Jane and Thor.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "arrival",
+        "file": "cinematic-audio/arrival.wav",
+        "direction": "Warm keys enter gently over a quiet pad.",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w8-3",
+      "unit": "w8",
+      "kind": "recap",
+      "sourcePage": 18,
+      "permission": "w8",
+      "sourceDetail": "Malekith invades",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Asgard aftermath wide",
+        "direction": "Hold a wide view of Asgard aftermath.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "tension",
+        "file": "cinematic-audio/tension.wav",
+        "direction": "A muted low pulse recedes beneath sustained harmony.",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w8-4",
+      "unit": "w8",
+      "kind": "recap",
+      "sourcePage": 18,
+      "permission": "w8",
+      "sourceDetail": "Frigga dies",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Frigga remembrance wide",
+        "direction": "Hold a wide view of Frigga remembrance.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "reflection",
+        "file": "cinematic-audio/reflection.wav",
+        "direction": "Soft spaced keys decay into a warm pad.",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w8-5",
+      "unit": "w8",
+      "kind": "recap",
+      "sourcePage": 18,
+      "permission": "w8",
+      "sourceDetail": "Thor recruits Loki",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Thor and Loki wide",
+        "direction": "Hold a wide view of Thor and Loki.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "mystery",
+        "file": "cinematic-audio/mystery.wav",
+        "direction": "Sparse low keys leave a deliberate pause.",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w8-6",
+      "unit": "w8",
+      "kind": "recap",
+      "sourcePage": 18,
+      "permission": "w8",
+      "sourceDetail": "Malekith extracts the Aether",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Malekith response hold",
+        "direction": "Hold Malekith response in context.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "tension",
+        "file": "cinematic-audio/tension.wav",
+        "direction": "A muted low pulse recedes beneath sustained harmony.",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w8-7",
+      "unit": "w8",
+      "kind": "recap",
+      "sourcePage": 18,
+      "permission": "w8",
+      "sourceDetail": "Jane maps the convergence",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Jane mapping wide",
+        "direction": "Hold a wide view of Jane mapping.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "discovery",
+        "file": "cinematic-audio/discovery.wav",
+        "direction": "A clear key motif emerges over a restrained pad.",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w8-8",
+      "unit": "w8",
+      "kind": "recap",
+      "sourcePage": 18,
+      "permission": "w8",
+      "sourceDetail": "Thor redirects Malekith\u2019s ship",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Thor departure wide",
+        "direction": "Hold a wide view of Thor departure.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "tension",
+        "file": "cinematic-audio/tension.wav",
+        "direction": "A muted low pulse recedes beneath sustained harmony.",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w8-9",
+      "unit": "w8",
+      "kind": "recap",
+      "sourcePage": 18,
+      "permission": "w8",
+      "sourceDetail": "Loki impersonates Odin",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Loki throne wide",
+        "direction": "Hold a wide view of Loki throne.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "mystery",
+        "file": "cinematic-audio/mystery.wav",
+        "direction": "Sparse low keys leave a deliberate pause.",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w8-s1",
+      "unit": "w8",
+      "kind": "observation",
+      "sourcePage": 18,
+      "permission": "w8",
+      "sourceDetail": "Bor hides the Aether",
+      "sourceLocation": "Battlefield",
+      "camera": {
+        "focus": "Bor archive wide",
+        "direction": "Hold a wide view of Bor archive.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "reflection",
+        "file": "cinematic-audio/reflection.wav",
+        "direction": "Soft spaced keys decay into a warm pad.",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w8-s2",
+      "unit": "w8",
+      "kind": "observation",
+      "sourcePage": 18,
+      "permission": "w8",
+      "sourceDetail": "A dropped object loops through space",
+      "sourceLocation": "Warehouse",
+      "camera": {
+        "focus": "Jane and falling object wide",
+        "direction": "Hold a wide view of Jane and falling object.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "wonder",
+        "file": "cinematic-audio/wonder.wav",
+        "direction": "An airy pad opens beneath isolated high keys.",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w8-s3",
+      "unit": "w8",
+      "kind": "observation",
+      "sourcePage": 18,
+      "permission": "w8",
+      "sourceDetail": "Frigga hides Jane with an illusion",
+      "sourceLocation": "Palace",
+      "camera": {
+        "focus": "Frigga and Jane wide",
+        "direction": "Hold a wide view of Frigga and Jane.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "arrival",
+        "file": "cinematic-audio/arrival.wav",
+        "direction": "Warm keys enter gently over a quiet pad.",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w8-s4",
+      "unit": "w8",
+      "kind": "observation",
+      "sourcePage": 18,
+      "permission": "w8",
+      "sourceDetail": "Loki conceals the damage around him",
+      "sourceLocation": "Cell",
+      "camera": {
+        "focus": "Loki surroundings wide",
+        "direction": "Hold a wide view of Loki surroundings.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "reflection",
+        "file": "cinematic-audio/reflection.wav",
+        "direction": "Soft spaced keys decay into a warm pad.",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w8-s5",
+      "unit": "w8",
+      "kind": "observation",
+      "sourcePage": 18,
+      "permission": "w8",
+      "sourceDetail": "Loki stages a betrayal",
+      "sourceLocation": "Dark world",
+      "camera": {
+        "focus": "Thor and Loki wide",
+        "direction": "Hold a wide view of Thor and Loki.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "mystery",
+        "file": "cinematic-audio/mystery.wav",
+        "direction": "Sparse low keys leave a deliberate pause.",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w8-s6",
+      "unit": "w8",
+      "kind": "observation",
+      "sourcePage": 18,
+      "permission": "w8",
+      "sourceDetail": "Mjolnir changes direction between realms",
+      "sourceLocation": "Greenwich",
+      "camera": {
+        "focus": "Thor reaction hold",
+        "direction": "Hold Thor reaction in context.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "wonder",
+        "file": "cinematic-audio/wonder.wav",
+        "direction": "An airy pad opens beneath isolated high keys.",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w8-s7",
+      "unit": "w8",
+      "kind": "observation",
+      "sourcePage": 18,
+      "permission": "w8",
+      "sourceDetail": "Thor declines kingship",
+      "sourceLocation": "Throne",
+      "camera": {
+        "focus": "Thor and Odin wide",
+        "direction": "Hold a wide view of Thor and Odin.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "resolve",
+        "file": "cinematic-audio/resolve.wav",
+        "direction": "A steady warm chord supports a clear key phrase.",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w9-1",
+      "unit": "w9",
+      "kind": "recap",
+      "sourcePage": 19,
+      "permission": "w9",
+      "sourceDetail": "Fury suspects SHIELD",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Fury listening hold",
+        "direction": "Hold Fury listening in context.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "mystery",
+        "file": "cinematic-audio/mystery.wav",
+        "direction": "Sparse low keys leave a deliberate pause.",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w9-2",
+      "unit": "w9",
+      "kind": "recap",
+      "sourcePage": 19,
+      "permission": "w9",
+      "sourceDetail": "Fury delays Project Insight",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Fury decision hold",
+        "direction": "Hold Fury decision in context.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "tension",
+        "file": "cinematic-audio/tension.wav",
+        "direction": "A muted low pulse recedes beneath sustained harmony.",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w9-3",
+      "unit": "w9",
+      "kind": "recap",
+      "sourcePage": 19,
+      "permission": "w9",
+      "sourceDetail": "HYDRA targets Fury",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Fury aftermath wide",
+        "direction": "Hold a wide view of Fury aftermath.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "tension",
+        "file": "cinematic-audio/tension.wav",
+        "direction": "A muted low pulse recedes beneath sustained harmony.",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w9-4",
+      "unit": "w9",
+      "kind": "recap",
+      "sourcePage": 19,
+      "permission": "w9",
+      "sourceDetail": "Steve and Natasha find Zola",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Steve and Natasha wide",
+        "direction": "Hold a wide view of Steve and Natasha.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "discovery",
+        "file": "cinematic-audio/discovery.wav",
+        "direction": "A clear key motif emerges over a restrained pad.",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w9-5",
+      "unit": "w9",
+      "kind": "recap",
+      "sourcePage": 19,
+      "permission": "w9",
+      "sourceDetail": "Zola reveals infiltration",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Zola display wide",
+        "direction": "Hold a wide view of Zola display.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "mystery",
+        "file": "cinematic-audio/mystery.wav",
+        "direction": "Sparse low keys leave a deliberate pause.",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w9-6",
+      "unit": "w9",
+      "kind": "recap",
+      "sourcePage": 19,
+      "permission": "w9",
+      "sourceDetail": "Steve unmasks Bucky",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Steve recognition hold",
+        "direction": "Hold Steve recognition in context.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "wonder",
+        "file": "cinematic-audio/wonder.wav",
+        "direction": "An airy pad opens beneath isolated high keys.",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w9-7",
+      "unit": "w9",
+      "kind": "recap",
+      "sourcePage": 19,
+      "permission": "w9",
+      "sourceDetail": "Steve refuses to kill him",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Steve response hold",
+        "direction": "Hold Steve response in context.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "reflection",
+        "file": "cinematic-audio/reflection.wav",
+        "direction": "Soft spaced keys decay into a warm pad.",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w9-8",
+      "unit": "w9",
+      "kind": "recap",
+      "sourcePage": 19,
+      "permission": "w9",
+      "sourceDetail": "Sam helps replace targeting chips",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Sam and Steve wide",
+        "direction": "Hold a wide view of Sam and Steve.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "resolve",
+        "file": "cinematic-audio/resolve.wav",
+        "direction": "A steady warm chord supports a clear key phrase.",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w9-9",
+      "unit": "w9",
+      "kind": "recap",
+      "sourcePage": 19,
+      "permission": "w9",
+      "sourceDetail": "Carriers destroy one another",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "carrier aftermath wide",
+        "direction": "Hold a wide view of carrier aftermath.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "tension",
+        "file": "cinematic-audio/tension.wav",
+        "direction": "A muted low pulse recedes beneath sustained harmony.",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w9-10",
+      "unit": "w9",
+      "kind": "recap",
+      "sourcePage": 19,
+      "permission": "w9",
+      "sourceDetail": "Bucky rescues Steve",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Bucky and Steve wide",
+        "direction": "Hold a wide view of Bucky and Steve.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "reflection",
+        "file": "cinematic-audio/reflection.wav",
+        "direction": "Soft spaced keys decay into a warm pad.",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w9-s1",
+      "unit": "w9",
+      "kind": "observation",
+      "sourcePage": 19,
+      "permission": "w9",
+      "sourceDetail": "Natasha copies data",
+      "sourceLocation": "Ship",
+      "camera": {
+        "focus": "Natasha data room wide",
+        "direction": "Hold a wide view of Natasha data room.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "discovery",
+        "file": "cinematic-audio/discovery.wav",
+        "direction": "A clear key motif emerges over a restrained pad.",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w9-s2",
+      "unit": "w9",
+      "kind": "observation",
+      "sourcePage": 19,
+      "permission": "w9",
+      "sourceDetail": "Fury turns up injured",
+      "sourceLocation": "Apartment",
+      "camera": {
+        "focus": "Fury recovery wide",
+        "direction": "Hold a wide view of Fury recovery.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "wonder",
+        "file": "cinematic-audio/wonder.wav",
+        "direction": "An airy pad opens beneath isolated high keys.",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w9-s3",
+      "unit": "w9",
+      "kind": "observation",
+      "sourcePage": 19,
+      "permission": "w9",
+      "sourceDetail": "Steve offers the occupants a way out",
+      "sourceLocation": "Lift",
+      "camera": {
+        "focus": "Steve audience wide",
+        "direction": "Hold a wide view of Steve audience.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "public-reveal",
+        "file": "cinematic-audio/public-reveal.wav",
+        "direction": "A measured chord change precedes a delayed key accent.",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w9-s4",
+      "unit": "w9",
+      "kind": "observation",
+      "sourcePage": 19,
+      "permission": "w9",
+      "sourceDetail": "Natasha uses a kiss as cover",
+      "sourceLocation": "Mall",
+      "camera": {
+        "focus": "Natasha and Steve wide",
+        "direction": "Hold a wide view of Natasha and Steve.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "transition",
+        "file": "cinematic-audio/transition.wav",
+        "direction": "A short light pulse bridges into the hold.",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w9-s5",
+      "unit": "w9",
+      "kind": "observation",
+      "sourcePage": 19,
+      "permission": "w9",
+      "sourceDetail": "Steve catches the returning shield",
+      "sourceLocation": "Overpass",
+      "camera": {
+        "focus": "Steve response hold",
+        "direction": "Hold Steve response in context.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "resolve",
+        "file": "cinematic-audio/resolve.wav",
+        "direction": "A steady warm chord supports a clear key phrase.",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w9-s6",
+      "unit": "w9",
+      "kind": "observation",
+      "sourcePage": 19,
+      "permission": "w9",
+      "sourceDetail": "Technicians erase Bucky\u2019s memories",
+      "sourceLocation": "Vault",
+      "camera": {
+        "focus": "Bucky recovery room wide",
+        "direction": "Hold a wide view of Bucky recovery room.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "mystery",
+        "file": "cinematic-audio/mystery.wav",
+        "direction": "Sparse low keys leave a deliberate pause.",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w9-s7",
+      "unit": "w9",
+      "kind": "observation",
+      "sourcePage": 19,
+      "permission": "w9",
+      "sourceDetail": "Bucky reads his own history",
+      "sourceLocation": "Museum",
+      "camera": {
+        "focus": "Bucky reading hold",
+        "direction": "Hold Bucky reading in context.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "discovery",
+        "file": "cinematic-audio/discovery.wav",
+        "direction": "A clear key motif emerges over a restrained pad.",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w10-1",
+      "unit": "w10",
+      "kind": "recap",
+      "sourcePage": 20,
+      "permission": "w10",
+      "sourceDetail": "Quill steals the Orb",
+      "sourceLocation": "Morag \u00b7 Orb temple ruins",
+      "camera": {
+        "focus": "Quill ruins wide",
+        "direction": "Hold a wide view of Quill ruins.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "discovery",
+        "file": "cinematic-audio/discovery.wav",
+        "direction": "A clear key motif emerges over a restrained pad.",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w10-2",
+      "unit": "w10",
+      "kind": "recap",
+      "sourcePage": 20,
+      "permission": "w10",
+      "sourceDetail": "Gamora pursues Quill",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Gamora tracking wide",
+        "direction": "Hold a wide view of Gamora tracking.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "tension",
+        "file": "cinematic-audio/tension.wav",
+        "direction": "A muted low pulse recedes beneath sustained harmony.",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w10-3",
+      "unit": "w10",
+      "kind": "recap",
+      "sourcePage": 20,
+      "permission": "w10",
+      "sourceDetail": "A street fight sends four strangers to prison",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "strangers street aftermath wide",
+        "direction": "Hold a wide view of strangers street aftermath.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "tension",
+        "file": "cinematic-audio/tension.wav",
+        "direction": "A muted low pulse recedes beneath sustained harmony.",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w10-4",
+      "unit": "w10",
+      "kind": "recap",
+      "sourcePage": 20,
+      "permission": "w10",
+      "sourceDetail": "Rocket engineers an escape",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Rocket and companions wide",
+        "direction": "Hold a wide view of Rocket and companions.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "resolve",
+        "file": "cinematic-audio/resolve.wav",
+        "direction": "A steady warm chord supports a clear key phrase.",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w10-5",
+      "unit": "w10",
+      "kind": "recap",
+      "sourcePage": 20,
+      "permission": "w10",
+      "sourceDetail": "The Collector opens the Orb",
+      "sourceLocation": "Knowhere \u00b7 Hollow celestial station",
+      "camera": {
+        "focus": "Collector display wide",
+        "direction": "Hold a wide view of Collector display.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "mystery",
+        "file": "cinematic-audio/mystery.wav",
+        "direction": "Sparse low keys leave a deliberate pause.",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w10-6",
+      "unit": "w10",
+      "kind": "recap",
+      "sourcePage": 20,
+      "permission": "w10",
+      "sourceDetail": "The Stone devastates his collection",
+      "sourceLocation": "Knowhere \u00b7 Hollow celestial station",
+      "camera": {
+        "focus": "Collector room aftermath wide",
+        "direction": "Hold a wide view of Collector room aftermath.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "wonder",
+        "file": "cinematic-audio/wonder.wav",
+        "direction": "An airy pad opens beneath isolated high keys.",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w10-7",
+      "unit": "w10",
+      "kind": "recap",
+      "sourcePage": 20,
+      "permission": "w10",
+      "sourceDetail": "Ronan claims it",
+      "sourceLocation": "Location not supplied in source beat",
+      "camera": {
+        "focus": "Ronan response hold",
+        "direction": "Hold Ronan response in context.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "mystery",
+        "file": "cinematic-audio/mystery.wav",
+        "direction": "Sparse low keys leave a deliberate pause.",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w10-8",
+      "unit": "w10",
+      "kind": "recap",
+      "sourcePage": 20,
+      "permission": "w10",
+      "sourceDetail": "Guardians defend Xandar",
+      "sourceLocation": "Xandar \u00b7 Nova city",
+      "camera": {
+        "focus": "Xandar residents wide",
+        "direction": "Hold a wide view of Xandar residents.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "tension",
+        "file": "cinematic-audio/tension.wav",
+        "direction": "A muted low pulse recedes beneath sustained harmony.",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w10-9",
+      "unit": "w10",
+      "kind": "recap",
+      "sourcePage": 20,
+      "permission": "w10",
+      "sourceDetail": "Quill shares the burden",
+      "sourceLocation": "Xandar \u00b7 Nova city",
+      "camera": {
+        "focus": "Quill and companions wide",
+        "direction": "Hold a wide view of Quill and companions.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "reflection",
+        "file": "cinematic-audio/reflection.wav",
+        "direction": "Soft spaced keys decay into a warm pad.",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w10-10",
+      "unit": "w10",
+      "kind": "recap",
+      "sourcePage": 20,
+      "permission": "w10",
+      "sourceDetail": "Ronan disintegrates",
+      "sourceLocation": "Xandar \u00b7 Nova city",
+      "camera": {
+        "focus": "Ronan aftermath wide",
+        "direction": "Hold a wide view of Ronan aftermath.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "wonder",
+        "file": "cinematic-audio/wonder.wav",
+        "direction": "An airy pad opens beneath isolated high keys.",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w10-s1",
+      "unit": "w10",
+      "kind": "observation",
+      "sourcePage": 20,
+      "permission": "w10",
+      "sourceDetail": "Peter refuses his mother\u2019s hand",
+      "sourceLocation": "Hospital",
+      "camera": {
+        "focus": "Peter and mother wide",
+        "direction": "Hold a wide view of Peter and mother.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "reflection",
+        "file": "cinematic-audio/reflection.wav",
+        "direction": "Soft spaced keys decay into a warm pad.",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w10-s2",
+      "unit": "w10",
+      "kind": "observation",
+      "sourcePage": 20,
+      "permission": "w10",
+      "sourceDetail": "Quill dances among ruins",
+      "sourceLocation": "Morag",
+      "camera": {
+        "focus": "Quill dance wide",
+        "direction": "Hold a wide view of Quill dance.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "arrival",
+        "file": "cinematic-audio/arrival.wav",
+        "direction": "Warm keys enter gently over a quiet pad.",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w10-s3",
+      "unit": "w10",
+      "kind": "observation",
+      "sourcePage": 20,
+      "permission": "w10",
+      "sourceDetail": "Groot pulls a component early",
+      "sourceLocation": "Prison",
+      "camera": {
+        "focus": "Groot response hold",
+        "direction": "Hold Groot response in context.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "tension",
+        "file": "cinematic-audio/tension.wav",
+        "direction": "A muted low pulse recedes beneath sustained harmony.",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w10-s4",
+      "unit": "w10",
+      "kind": "observation",
+      "sourcePage": 20,
+      "permission": "w10",
+      "sourceDetail": "Gamora confronts Nebula",
+      "sourceLocation": "Knowhere",
+      "camera": {
+        "focus": "Gamora and Nebula wide",
+        "direction": "Hold a wide view of Gamora and Nebula.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "mystery",
+        "file": "cinematic-audio/mystery.wav",
+        "direction": "Sparse low keys leave a deliberate pause.",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w10-s5",
+      "unit": "w10",
+      "kind": "observation",
+      "sourcePage": 20,
+      "permission": "w10",
+      "sourceDetail": "Groot surrounds his companions",
+      "sourceLocation": "Ship",
+      "camera": {
+        "focus": "Groot and companions wide",
+        "direction": "Hold a wide view of Groot and companions.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "reflection",
+        "file": "cinematic-audio/reflection.wav",
+        "direction": "Soft spaced keys decay into a warm pad.",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w10-s6",
+      "unit": "w10",
+      "kind": "observation",
+      "sourcePage": 20,
+      "permission": "w10",
+      "sourceDetail": "Quill challenges Ronan to dance",
+      "sourceLocation": "Xandar",
+      "camera": {
+        "focus": "Quill and Ronan wide",
+        "direction": "Hold a wide view of Quill and Ronan.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "transition",
+        "file": "cinematic-audio/transition.wav",
+        "direction": "A short light pulse bridges into the hold.",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w10-s7",
+      "unit": "w10",
+      "kind": "observation",
+      "sourcePage": 20,
+      "permission": "w10",
+      "sourceDetail": "Peter opens his mother\u2019s gift",
+      "sourceLocation": "Cabin",
+      "camera": {
+        "focus": "Peter gift wide",
+        "direction": "Hold a wide view of Peter gift.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "wonder",
+        "file": "cinematic-audio/wonder.wav",
+        "direction": "An airy pad opens beneath isolated high keys.",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    },
+    {
+      "eventId": "w10-s8",
+      "unit": "w10",
+      "kind": "observation",
+      "sourcePage": 20,
+      "permission": "w10",
+      "sourceDetail": "Gamora tells Quill why she turned against Ronan",
+      "sourceLocation": "Ship",
+      "camera": {
+        "focus": "Gamora and Quill wide",
+        "direction": "Hold a wide view of Gamora and Quill.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "sound": {
+        "track": "reflection",
+        "file": "cinematic-audio/reflection.wav",
+        "direction": "Soft spaced keys decay into a warm pad.",
+        "default": "OFF",
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "playback": "Only after visitor consent"
+      },
+      "status": "EDITORIAL_PROPOSAL_REVIEW_REQUIRED"
+    }
+  ]
+}

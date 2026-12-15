@@ -1,10 +1,10 @@
 {
   "status": "PASS",
   "scope": "File integrity, native dimensions and approximate duplicate detection",
-  "reviewedFiles": 417,
+  "reviewedFiles": 489,
   "nativeDimensions": {
-    "1672\u00d7941": 240,
-    "1536\u00d71024": 159,
+    "1672\u00d7941": 266,
+    "1536\u00d71024": 205,
     "1254\u00d71254": 1,
     "1571\u00d71001": 1,
     "1597\u00d7985": 1,
@@ -20,6 +20,7 @@
   "failures": [],
   "limitations": [
     "Perceptual hashes cannot establish visual fidelity or flag absence.",
-    "Native dimensions are reported without claiming 8K detail."
+    "Native dimensions are reported without claiming 8K detail.",
+    "Source hashes and blocked policy are checked on every run. Use --no-cache for independent decoding."
   ]
 }

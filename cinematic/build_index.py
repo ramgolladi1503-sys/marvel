@@ -34,14 +34,15 @@ for manifest in sorted((OUT / 'cinematic-art').rglob('provenance.json')):
         if not path.is_relative_to(ROOT):
             raise ValueError('Artwork path escapes project')
         relative = str(path.relative_to(ROOT))
+        actual = digest(path) if path.is_file() and relative not in blocked_paths else None
         reason = None
         if relative in blocked_paths:
             reason = 'BLOCKED_PATH'
         elif not path.is_file():
             reason = 'MISSING_FILE'
-        elif digest(path) in blocked_hashes:
+        elif actual in blocked_hashes:
             reason = 'BLOCKED_HASH'
-        elif entry.get('flagReview') == 'PASS' and seals.get(relative) != digest(path):
+        elif entry.get('flagReview') == 'PASS' and seals.get(relative) != actual:
             reason = 'REVIEW_HASH_MISMATCH'
         elif entry.get('flagReview') != 'PASS':
             reason = 'FLAG_REVIEW_PENDING'
@@ -52,7 +53,7 @@ for manifest in sorted((OUT / 'cinematic-art').rglob('provenance.json')):
             im.verify()
         with Image.open(path) as im:
             size = list(im.size)
-        row = {'style': 'CIRCULAR_DIORAMA', 'image': relative, 'sha256': digest(path),
+        row = {'style': 'CIRCULAR_DIORAMA', 'image': relative, 'sha256': actual,
                'size': size, 'sourceNote': entry.get('sourceNote', ''),
                'prompt': entry.get('prompt', ''), 'origin': 'AI-generated',
                'flagReview': 'PASS', 'status': ('HOLD_SOURCE_FIDELITY_REVIEW'

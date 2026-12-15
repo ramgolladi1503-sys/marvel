@@ -1,0 +1,26 @@
+{
+  "audit": "SERIES_VISUAL_SOURCE_AUDIT_222_222",
+  "scope": "Final remaining still from series art folder; artwork unchanged",
+  "method": "Manual visual review against R5 and R6; SHA-256 checked against provenance.",
+  "sources": [
+    "reference/R5_reference/scene_registry.json",
+    "production/data/r6_shooting_registry.json"
+  ],
+  "records": [
+    {
+      "eventId": "w82.6-s1",
+      "asset": "docs/preproduction/cinematic-art/series/diorama/w82.6-s1.png",
+      "sha256": "1740706c8ef9b9549583a2820f3bb3c405770f05060a807ff1be75d6be03ae07",
+      "r5SourceDetail": "Jocasta experiences affection",
+      "r6SourceDetail": "Jocasta experiences affection",
+      "r5Location": "Mindspace",
+      "r6Location": "Mindspace",
+      "r5Direction": "Wide setting or neutral production slate; small parallax arc toward cue marker for “Jocasta experiences affection”; pause for evidence, then allow explicit next.",
+      "visualObservation": "A golden humanoid sits alone holding a cup by a window.",
+      "uncertainty": "A conversation or developing relationship is not visible in the still.",
+      "reviewStatus": "HOLD_SOURCE_AND_VISUAL_REVIEW",
+      "founderApproval": "NOT_RECORDED",
+      "evidence": "Manual inspection of generated still; episode frames, motion and browser evidence not verified."
+    }
+  ]
+}
