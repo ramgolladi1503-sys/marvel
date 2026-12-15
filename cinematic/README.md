@@ -285,3 +285,24 @@ These boards are private design proposals. The original board set is retained.
 The 72 actual Chrome captures and their board hashes are recorded in
 `docs/preproduction/screen-studies-qa/manifest.json`. Visual approval remains
 pending. Screens without a relevant held scene retain their interface design.
+
+### Source-bound shot studies
+
+The story review offers three proposed crops for each of the 15 motion studies.
+These 45 files reuse a single still per event. They do not establish independent
+camera viewpoints or satisfy founder approval. Check source fidelity and framing
+before accepting any frame.
+
+Run `../.venv/bin/python cinematic/render_shot_studies.py` from production
+to verify source hashes, slot links and the manifest. Add `--render` to rebuild
+the WebP files using `cinematic/shot_study_style.json`. Run
+`../.venv/bin/python cinematic/test_shot_studies.py` and
+`../.venv/bin/python cinematic/test_story_cut_browser.py` for boundary and
+browser checks. Open `cinematic/story-cut.html` through the local HTTP server
+described above, enable held artwork, and select a study frame.
+
+Existing panel files remain unchanged. The new manifest links alternate crops
+to existing slot IDs. No migration is required. Roll out for private review only
+after the checks pass. Revert the shot-study changes to return to the prior
+viewer. The `enabled` key controls rendering and fails closed when disabled.
+Validation reports success or exits with an error. Playback remains opt-in.

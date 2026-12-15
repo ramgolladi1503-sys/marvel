@@ -58,8 +58,8 @@ function selectStudy(index) {
   const point = points[row.eventId];
   hotspot.hidden = !point;
   if (point) {
-    hotspot.setAttribute('aria-label', 'Reveal story detail · ' + point.label);
-    hotspot.title = point.label;
+    hotspot.setAttribute('aria-label', 'Reveal story detail · Proposed focus');
+    hotspot.title = 'Proposed focus · Source review pending';
     positionHotspot();
   }
 }
