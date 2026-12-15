@@ -1,0 +1,199 @@
+{
+  "referenceArt": "reference-art/bar-observation.png",
+  "eventId": "w2-s7",
+  "kind": "observation",
+  "sourceDetail": "Tony approaches Ross",
+  "sourcePage": 12,
+  "sourceUrl": "https://en.wikipedia.org/wiki/The_Incredible_Hulk_(film)#Plot",
+  "sceneId": "study-bar-w2-s7",
+  "asset": {
+    "id": "bar_observation_v1",
+    "file": "assets/preproduction/bar-observation/bar-observation.glb",
+    "sha256": "b0d16fc3aa72c64e5c0d5bb5f7d5649a50034d97fdc9104211647460d6d9d6a3",
+    "bounds": [
+      [
+        -5.01,
+        -0.33999999999999997,
+        -6.5
+      ],
+      [
+        5.1800000000000095,
+        3.84,
+        6.5
+      ]
+    ],
+    "up_axis": "Y",
+    "approach_axis": "+Z",
+    "units": "study metres, non-canonical",
+    "status": "SOURCE_LINKED_STUDY_REVIEW_REQUIRED",
+    "provenance": "Original procedural geometry and textures; underlying franchise rights unresolved",
+    "locators": {
+      "conversation": [
+        1.0,
+        1.5,
+        -0.2
+      ]
+    },
+    "limitations": [
+      "Bar and figures interpretive",
+      "Performance is static",
+      "Venue and likeness unverified"
+    ],
+    "source": "previs/build_bar_observation.py",
+    "candidateEvents": [
+      "w2-s7"
+    ]
+  },
+  "cameraContract": "previs/scenes.json",
+  "sceneKey": "bar_observation_v1",
+  "intent": "Frame the bar encounter; venue and performance remain interpretive.",
+  "interaction": {
+    "label": "Reveal observation",
+    "locator": [
+      1,
+      1.5,
+      -0.2
+    ],
+    "eye": [
+      2.5,
+      1.7,
+      2.3
+    ],
+    "target": [
+      1.3,
+      1.5,
+      0.4
+    ],
+    "reveal": "Tony approaches Ross."
+  },
+  "limitations": [
+    "Bar layout and figures interpretive; exact venue and likeness unverified",
+    "Approach is a static pose",
+    "No cross-title connection inferred"
+  ],
+  "panels": [
+    {
+      "slot": 1,
+      "phase": "establish",
+      "camera": {
+        "time": 0,
+        "eye": [
+          3.8,
+          1.9,
+          4.7
+        ],
+        "target": [
+          0.3,
+          1.5,
+          -0.5
+        ]
+      },
+      "evidence": {
+        "id": "bar_observation_v1",
+        "eye": [
+          3.714999999999995,
+          0.1499999999999999,
+          4.7
+        ],
+        "width": 1440,
+        "height": 900,
+        "drawElements": 15,
+        "nonclearPixels": 1296000,
+        "glError": 0,
+        "triangles": 85476,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)"
+      },
+      "frame": "1.png",
+      "sha256": "ae9277e0a247f7669a58662ac70c139502084ca4e9052add2cce436298c6d976",
+      "browser": "159.0.8154.59",
+      "viewport": [
+        1440,
+        900
+      ],
+      "dpr": 1,
+      "status": "CAPTURED_REVIEW_REQUIRED"
+    },
+    {
+      "slot": 2,
+      "phase": "approach",
+      "camera": {
+        "time": 2.93,
+        "eye": [
+          2.9,
+          1.75,
+          2.8
+        ],
+        "target": [
+          1.3,
+          1.5,
+          0.4
+        ]
+      },
+      "evidence": {
+        "id": "bar_observation_v1",
+        "eye": [
+          2.814999999999995,
+          0,
+          2.8
+        ],
+        "width": 1440,
+        "height": 900,
+        "drawElements": 15,
+        "nonclearPixels": 1296000,
+        "glError": 0,
+        "triangles": 85476,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)"
+      },
+      "frame": "2.png",
+      "sha256": "ce804c9a55ce4aade92217eae3b0e331ea69c32e63031cd91ede98384cda3c30",
+      "browser": "159.0.8154.59",
+      "viewport": [
+        1440,
+        900
+      ],
+      "dpr": 1,
+      "status": "CAPTURED_REVIEW_REQUIRED"
+    },
+    {
+      "slot": 3,
+      "phase": "hold",
+      "camera": {
+        "time": 4.5,
+        "eye": [
+          2.5,
+          1.7,
+          2.3
+        ],
+        "target": [
+          1.3,
+          1.5,
+          0.4
+        ]
+      },
+      "evidence": {
+        "id": "bar_observation_v1",
+        "eye": [
+          2.414999999999995,
+          -0.050000000000000044,
+          2.3
+        ],
+        "width": 1440,
+        "height": 900,
+        "drawElements": 15,
+        "nonclearPixels": 1296000,
+        "glError": 0,
+        "triangles": 85476,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)"
+      },
+      "frame": "3.png",
+      "sha256": "b04046b098008148431e0a7bc3d7edff036f986e9ebb6801e5b5b5e56ec1f720",
+      "browser": "159.0.8154.59",
+      "viewport": [
+        1440,
+        900
+      ],
+      "dpr": 1,
+      "status": "CAPTURED_REVIEW_REQUIRED"
+    }
+  ]
+}

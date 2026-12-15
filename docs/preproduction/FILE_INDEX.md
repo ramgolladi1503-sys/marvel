@@ -781,3 +781,41 @@ Files changed in this checkpoint, with their purpose. Editable contents are in t
 - `previs/verify_journey_v2.py` — Storm modeling, rendering or review evidence.
 - `previs/verify_storm.py` — Storm modeling, rendering or review evidence.
 - `renderer.js` — Storm modeling, rendering or review evidence.
+
+## Bar observation checkpoint
+
+- `assets/preproduction/bar-observation/bar-observation.glb` — Editable bar geometry, texture or provenance.
+- `assets/preproduction/bar-observation/basalt-albedo.png` — Editable bar geometry, texture or provenance.
+- `assets/preproduction/bar-observation/basalt-normal.png` — Editable bar geometry, texture or provenance.
+- `assets/preproduction/bar-observation/manifest.json` — Editable bar geometry, texture or provenance.
+- `assets/preproduction/bar-observation/metal-albedo.png` — Editable bar geometry, texture or provenance.
+- `assets/preproduction/bar-observation/metal-normal.png` — Editable bar geometry, texture or provenance.
+- `assets/preproduction/bar-observation/moss-albedo.png` — Editable bar geometry, texture or provenance.
+- `assets/preproduction/bar-observation/moss-normal.png` — Editable bar geometry, texture or provenance.
+- `assets/preproduction/bar-observation/sandstone-albedo.png` — Editable bar geometry, texture or provenance.
+- `assets/preproduction/bar-observation/sandstone-normal.png` — Editable bar geometry, texture or provenance.
+- `assets/preproduction/bar-observation/walnut-albedo.png` — Editable bar geometry, texture or provenance.
+- `assets/preproduction/bar-observation/walnut-normal.png` — Editable bar geometry, texture or provenance.
+- `assets/preproduction/bar-observation/water-albedo.png` — Editable bar geometry, texture or provenance.
+- `assets/preproduction/bar-observation/water-normal.png` — Editable bar geometry, texture or provenance.
+- `docs/preproduction/ACCEPTANCE.json` — Bar modeling, capture or review evidence.
+- `docs/preproduction/COVERAGE.json` — Bar modeling, capture or review evidence.
+- `docs/preproduction/ISSUES.md` — Bar modeling, capture or review evidence.
+- `docs/preproduction/NEXT.md` — Bar modeling, capture or review evidence.
+- `docs/preproduction/STATUS.md` — Bar modeling, capture or review evidence.
+- `docs/preproduction/book-data.js` — Bar modeling, capture or review evidence.
+- `docs/preproduction/book.js` — Bar modeling, capture or review evidence.
+- `docs/preproduction/events/w2-s7/1.png` — Bar modeling, capture or review evidence.
+- `docs/preproduction/events/w2-s7/2.png` — Bar modeling, capture or review evidence.
+- `docs/preproduction/events/w2-s7/3.png` — Bar modeling, capture or review evidence.
+- `docs/preproduction/events/w2-s7/manifest.json` — Bar modeling, capture or review evidence.
+- `docs/preproduction/qa/JOURNEY_V2_TESTS.json` — Bar modeling, capture or review evidence.
+- `docs/preproduction/qa/STUDY_GLBS.json` — Bar modeling, capture or review evidence.
+- `docs/preproduction/reference-art/bar-observation.png` — Bar modeling, capture or review evidence.
+- `docs/preproduction/reference-art/provenance.json` — Bar modeling, capture or review evidence.
+- `previs/book.py` — Bar modeling, capture or review evidence.
+- `previs/build_bar_observation.py` — Bar modeling, capture or review evidence.
+- `previs/capture_bar_event.py` — Bar modeling, capture or review evidence.
+- `previs/scenes.json` — Bar modeling, capture or review evidence.
+- `previs/stage.js` — Bar modeling, capture or review evidence.
+- `previs/verify_journey_v2.py` — Bar modeling, capture or review evidence.

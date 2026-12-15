@@ -1509,5 +1509,79 @@
       "Shelter pose is static",
       "Rain motion is a visual approximation"
     ]
+  },
+  "bar_observation_v1": {
+    "sceneId": "study-bar-w2-s7",
+    "eventId": "w2-s7",
+    "status": "PROPOSED_STUDY",
+    "coordinates": "glTF Y-up study metres",
+    "keys": [
+      {
+        "time": 0,
+        "eye": [
+          3.8,
+          1.9,
+          4.7
+        ],
+        "target": [
+          0.3,
+          1.5,
+          -0.5
+        ]
+      },
+      {
+        "time": 2.93,
+        "eye": [
+          2.9,
+          1.75,
+          2.8
+        ],
+        "target": [
+          1.3,
+          1.5,
+          0.4
+        ]
+      },
+      {
+        "time": 4.5,
+        "eye": [
+          2.5,
+          1.7,
+          2.3
+        ],
+        "target": [
+          1.3,
+          1.5,
+          0.4
+        ]
+      }
+    ],
+    "interaction": {
+      "label": "Reveal observation",
+      "locator": [
+        1,
+        1.5,
+        -0.2
+      ],
+      "eye": [
+        2.5,
+        1.7,
+        2.3
+      ],
+      "target": [
+        1.3,
+        1.5,
+        0.4
+      ],
+      "reveal": "Tony approaches Ross."
+    },
+    "fallback": "Source description",
+    "sound": "Muted",
+    "transition": "End of companion sequence. Return to chapter or gallery. Any cross-story connection requires separate permission.",
+    "limitations": [
+      "Bar layout and figures interpretive; exact venue and likeness unverified",
+      "Approach is a static pose",
+      "No cross-title connection inferred"
+    ]
   }
 }
