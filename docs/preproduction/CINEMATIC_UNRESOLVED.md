@@ -71,3 +71,13 @@ The clips are linked from the motion study viewer and remain unapproved.
 The validation checks verify file hashes and stream metadata. Browser playback
 checks verify the controls and dimensions. Source fidelity and listening
 approval remain outstanding.
+
+### Story-by-story review
+
+The private story review view preserves all 205 paths and 2,139 source
+records, with observations separated from ordered recaps. It provides
+source-beat reveals, opt-in hash-verified held media, proposed score auditions
+and 2D framing previews. Fifteen scenes have rendered motion clips.
+The other indexed images remain held and 1,686 events have no indexed art.
+The view does not fill those visual gaps or establish founder approval.
+Desktop and mobile browser evidence is in `cinematic-qa/story-cut-evidence.json`.

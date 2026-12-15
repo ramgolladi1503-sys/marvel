@@ -1,0 +1,28 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Loreverse · Story review</title><link rel="stylesheet" href="atlas.css">
+<style>
+.cut{max-width:1200px;margin:auto;padding:20px;display:grid;grid-template-columns:minmax(200px,280px) minmax(0,1fr);gap:20px}
+.cut aside,.cut article{min-width:0}.cut select,.cut button{font:inherit;color:inherit;background:#162335;border:1px solid #40536a;border-radius:8px;padding:9px}
+.cut select{width:100%}.cut button:disabled{opacity:.45}.cut button:focus-visible,.cut select:focus-visible{outline:3px solid #95e9e2}
+.cut .stage{width:100%;min-width:0;max-width:100%;position:relative;aspect-ratio:16/9;display:grid;place-items:center;background:#050811;border:1px solid #35475b;border-radius:12px;overflow:hidden}
+.cut .stage img,.cut .stage video{width:100%;height:100%;object-fit:contain;position:absolute;inset:0}
+.cut .stage p{padding:20px;text-align:center;color:#bfc8d3}.cut .actions{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+.cut .notice{color:#e3ba74}.cut .beat{border-left:3px solid #e3ba74;padding:10px}
+@media(max-width:700px){.cut{grid-template-columns:minmax(0,1fr);padding:12px}}
+</style></head><body>
+<header><a class="brand" href="index.html">LOREVERSE</a><nav><a href="director.html">Director’s desk</a> · <a href="motion.html">Motion studies</a></nav></header>
+<main class="cut"><aside><p class="notice">Private review · Spoilers</p><h2>Story paths</h2>
+<label for="path">Select a story</label><select id="path" disabled></select>
+<div class="actions"><button id="recap" disabled>Recap</button><button id="observations" disabled>Observations</button></div>
+<label for="event">Select a beat</label><select id="event" disabled></select>
+<div class="actions"><button id="held" aria-pressed="false" disabled>Held artwork off</button></div>
+<p>Held artwork is interpretive and requires source review. Playback is opt-in.</p></aside>
+<article><p id="position" class="notice" role="status">Loading source index</p><h1 id="title">Story review</h1>
+<div class="stage" id="stage"><p id="placeholder">Artwork is held for review.</p><img id="still" alt="" hidden>
+<video id="video" controls playsinline preload="none" hidden aria-label="Held motion study"></video></div>
+<div class="actions"><button id="frame-preview" hidden>Preview 2D framing</button><button id="score" disabled>Play proposed score</button></div>
+<div class="actions"><button id="previous" disabled>Previous beat</button><button id="next" disabled>Next beat</button>
+<button id="reveal" aria-controls="beat" aria-expanded="false" disabled>Reveal story beat</button></div>
+<p id="beat" class="beat" hidden></p><p><a id="director" hidden>Open in director’s desk</a></p>
+<p id="media-status" role="status"></p></article></main><script src="story-cut.js"></script></body></html>

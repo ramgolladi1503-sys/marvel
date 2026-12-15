@@ -243,3 +243,27 @@ to visual review. The separate reveal button supports keyboard access.
 Regenerate hotspots after changing clips with
 `../.venv/bin/python cinematic/build_motion_hotspots.py`. The browser test
 checks the marker and reveal controls as well as playback.
+
+### Story review
+
+Open `cinematic/story-cut.html` through the local HTTP server. The story
+selector follows all 205 source paths. Recaps preserve source order and
+observations are a separate sequence. Every source beat can be revealed
+explicitly. Missing artwork remains visible as a gap.
+
+Held media is off by default. Opting in verifies the selected file hash
+before displaying it. Available motion clips contain their proposed score.
+Still studies support an opt-in 2D framing preview with a final hold.
+The score button auditions the source-linked proposal and stops when the
+scene changes or video starts. Reduced-motion preferences disable framing
+animation.
+
+```sh
+../.venv/bin/python -m http.server 8767 --bind 127.0.0.1
+../.venv/bin/python cinematic/build_story_cut_cues.py --check
+../.venv/bin/python cinematic/test_story_cut_browser.py
+../.venv/bin/python cinematic/capture_story_cut_evidence.py --output docs/preproduction/cinematic-qa
+```
+
+The cue index covers every source event. Its timing and score assignments
+remain proposals. Story review does not approve artwork or authorize release.
