@@ -4,7 +4,7 @@ The caller supplies mesh emission and material indices. Static posed geometry.
 import math
 import numpy as np
 
-def figure(emit,pipe,origin,rotation,skin,cloth,hair,pose='standing',eyes_closed=False):
+def figure(emit,pipe,origin,rotation,skin,cloth,hair,pose='standing',eyes_closed=False,hair_style='short'):
     R=np.asarray(rotation);o=np.asarray(origin)
     def world(v):return o+R@np.asarray(v)
     def face(m,p):emit(m,[world(v) for v in p])
@@ -136,6 +136,27 @@ def figure(emit,pipe,origin,rotation,skin,cloth,hair,pose='standing',eyes_closed
             v[0]*=1.045;v[2]=-.008+(v[2]+.008)*1.055;v[1]+=.009
             pts.append(v)
         line(pts,.0018,hair,5)
+    if hair_style=='shoulder_length':
+        # A continuous back-of-head hair surface, ending above the shoulders.
+        rows=[]
+        for j in range(23):
+            v=j/22;row=[]
+            for k in range(49):
+                t=math.pi*.50+math.pi*k/48
+                rx=.11+.018*math.sin(math.pi*v)
+                rz=.102+.035*math.sin(math.pi*v)
+                y=1.69-v*(.34+.018*math.cos(t*9))
+                ripple=.003*math.sin(t*21+v*3)
+                row.append(((rx+ripple)*math.sin(t),y,-.012+(rz+ripple)*math.cos(t)-.025*v))
+            rows.append(row)
+        for a,b in zip(rows,rows[1:]):
+            for k in range(48):face(hair,[a[k],a[k+1],b[k+1],b[k]])
+        for k in range(18):
+            t=math.pi*.52+math.pi*.96*k/17;pts=[]
+            for v in np.linspace(0,1,12):
+                rx=.112+.018*math.sin(math.pi*v);rz=.104+.035*math.sin(math.pi*v)
+                pts.append((rx*math.sin(t),1.69-v*(.34+.018*math.cos(t*9)),-.012+rz*math.cos(t)-.025*v))
+            line(pts,.002,hair,5)
     # Trouser legs and boots.
     for x in [-.092,.092]:
         if pose=='seated':

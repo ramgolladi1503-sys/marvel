@@ -699,3 +699,43 @@ Files changed in this checkpoint, with their purpose. Editable contents are in t
 - `previs/scenes.json` — Factory modeling, capture or review evidence.
 - `previs/stage.js` — Factory modeling, capture or review evidence.
 - `previs/verify_journey_v2.py` — Factory modeling, capture or review evidence.
+
+## Campus recognition checkpoint
+
+- `assets/preproduction/campus-recognition/basalt-albedo.png` — Editable campus geometry, texture or provenance.
+- `assets/preproduction/campus-recognition/basalt-normal.png` — Editable campus geometry, texture or provenance.
+- `assets/preproduction/campus-recognition/brick-albedo.png` — Editable campus geometry, texture or provenance.
+- `assets/preproduction/campus-recognition/brick-normal.png` — Editable campus geometry, texture or provenance.
+- `assets/preproduction/campus-recognition/campus-recognition.glb` — Editable campus geometry, texture or provenance.
+- `assets/preproduction/campus-recognition/manifest.json` — Editable campus geometry, texture or provenance.
+- `assets/preproduction/campus-recognition/metal-albedo.png` — Editable campus geometry, texture or provenance.
+- `assets/preproduction/campus-recognition/metal-normal.png` — Editable campus geometry, texture or provenance.
+- `assets/preproduction/campus-recognition/moss-albedo.png` — Editable campus geometry, texture or provenance.
+- `assets/preproduction/campus-recognition/moss-normal.png` — Editable campus geometry, texture or provenance.
+- `assets/preproduction/campus-recognition/sandstone-albedo.png` — Editable campus geometry, texture or provenance.
+- `assets/preproduction/campus-recognition/sandstone-normal.png` — Editable campus geometry, texture or provenance.
+- `assets/preproduction/campus-recognition/water-albedo.png` — Editable campus geometry, texture or provenance.
+- `assets/preproduction/campus-recognition/water-normal.png` — Editable campus geometry, texture or provenance.
+- `docs/preproduction/ACCEPTANCE.json` — Campus modeling, capture or review evidence.
+- `docs/preproduction/COVERAGE.json` — Campus modeling, capture or review evidence.
+- `docs/preproduction/ISSUES.md` — Campus modeling, capture or review evidence.
+- `docs/preproduction/NEXT.md` — Campus modeling, capture or review evidence.
+- `docs/preproduction/STATUS.md` — Campus modeling, capture or review evidence.
+- `docs/preproduction/book-data.js` — Campus modeling, capture or review evidence.
+- `docs/preproduction/book.js` — Campus modeling, capture or review evidence.
+- `docs/preproduction/events/w2-s3/1.png` — Campus modeling, capture or review evidence.
+- `docs/preproduction/events/w2-s3/2.png` — Campus modeling, capture or review evidence.
+- `docs/preproduction/events/w2-s3/3.png` — Campus modeling, capture or review evidence.
+- `docs/preproduction/events/w2-s3/manifest.json` — Campus modeling, capture or review evidence.
+- `docs/preproduction/qa/BREATHING_MORPH_TEST.json` — Campus modeling, capture or review evidence.
+- `docs/preproduction/qa/JOURNEY_V2_TESTS.json` — Campus modeling, capture or review evidence.
+- `docs/preproduction/qa/STUDY_GLBS.json` — Campus modeling, capture or review evidence.
+- `docs/preproduction/reference-art/campus-recognition.png` — Campus modeling, capture or review evidence.
+- `docs/preproduction/reference-art/provenance.json` — Campus modeling, capture or review evidence.
+- `previs/book.py` — Campus modeling, capture or review evidence.
+- `previs/build_campus_recognition.py` — Campus modeling, capture or review evidence.
+- `previs/capture_campus_event.py` — Campus modeling, capture or review evidence.
+- `previs/character_mesh_sculpt.py` — Campus modeling, capture or review evidence.
+- `previs/scenes.json` — Campus modeling, capture or review evidence.
+- `previs/stage.js` — Campus modeling, capture or review evidence.
+- `previs/verify_journey_v2.py` — Campus modeling, capture or review evidence.

@@ -1,0 +1,38 @@
+{
+  "id": "campus_recognition_v1",
+  "file": "assets/preproduction/campus-recognition/campus-recognition.glb",
+  "sha256": "b29c21222f2089a1f34b22497ab4ba3c96a5c06e866094b7b7d1b19c7ef33a6e",
+  "bounds": [
+    [
+      -16.0,
+      -0.43000000000000005,
+      -16.0
+    ],
+    [
+      16.855000000000018,
+      11.0,
+      16.855000000000018
+    ]
+  ],
+  "up_axis": "Y",
+  "approach_axis": "+Z",
+  "units": "study metres, non-canonical",
+  "status": "SOURCE_LINKED_STUDY_REVIEW_REQUIRED",
+  "provenance": "Original procedural geometry and textures; underlying franchise rights unresolved",
+  "locators": {
+    "recognition": [
+      -1.3,
+      1.6,
+      1.0
+    ]
+  },
+  "limitations": [
+    "Campus and figures interpretive",
+    "Recognition performance is static",
+    "Venue and likeness unverified"
+  ],
+  "source": "previs/build_campus_recognition.py",
+  "candidateEvents": [
+    "w2-s3"
+  ]
+}

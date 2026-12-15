@@ -8,10 +8,12 @@ screens=read(O/'SCREEN_MANIFEST.json')
 audit=read(O/'ASSET_AUDIT.json')
 ev=read(O/'qa/GEOMETRY_BROWSER.json')
 passed={x['asset']:x['capture'] for x in ev if x['status']=='GEOMETRY_RENDER_PASS' and x['angle']==0}
-for folder,name in [('bridge','bridge'),('workshop','workshop'),('asgard','asgard-v2'),('wakanda','wakanda-v2'),('manhattan','manhattan-v2'),('cave','cave-w1-2'),('asgard-severed','asgard-v2'),('cave-armor','cave-w1-2'),('framed-reactor','cave-w1-2'),('press-room','cave-w1-2'),('roadside','cave-w1-2'),('workshop-replacement','cave-w1-2'),('awards-hall','cave-w1-2'),('evidence-table','cave-w1-2'),('sealed-prop','cave-w1-2'),('breathing-apartment','cave-w1-2'),('factory-observation','cave-w1-2')]:
+for folder,name in [('bridge','bridge'),('workshop','workshop'),('asgard','asgard-v2'),('wakanda','wakanda-v2'),('manhattan','manhattan-v2'),('cave','cave-w1-2'),('asgard-severed','asgard-v2'),('cave-armor','cave-w1-2'),('framed-reactor','cave-w1-2'),('press-room','cave-w1-2'),('roadside','cave-w1-2'),('workshop-replacement','cave-w1-2'),('awards-hall','cave-w1-2'),('evidence-table','cave-w1-2'),('sealed-prop','cave-w1-2'),('breathing-apartment','cave-w1-2'),('factory-observation','cave-w1-2'),('campus-recognition','cave-w1-2')]:
  a=read(R/f'assets/preproduction/{folder}/manifest.json')
  audit.append(dict(a,meshes=1,materials=6,images=1,event_ids=['w4-9'] if folder=='bridge' else [],status='ORIGINAL_STUDY_REVIEW_REQUIRED'))
- if folder=='factory-observation':
+ if folder=='campus-recognition':
+  audit[-1]['event_ids']=['w2-s3'];passed[a['id']]='events/w2-s3/1.png'
+ elif folder=='factory-observation':
   audit[-1]['event_ids']=['w2-s1'];passed[a['id']]='events/w2-s1/1.png'
  elif folder=='breathing-apartment':
   audit[-1]['event_ids']=['w2-s2'];passed[a['id']]='events/w2-s2/1.png'
