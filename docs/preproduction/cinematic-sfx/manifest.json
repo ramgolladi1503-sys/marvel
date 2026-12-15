@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "sampleRate": 44100,
+  "channels": 2,
+  "seed": 731,
+  "gain": 1.0,
+  "cues": {
+    "ambience-room": {
+      "file": "ambience-room.wav",
+      "sha256": "d69fc831018db3e44f4db0b7e200229f0a906f01445ae8f479d386d7a8f4a7e8",
+      "durationSeconds": 8.0,
+      "peakDbFS": -18.42,
+      "rmsDbFS": -30.35
+    },
+    "ambience-city": {
+      "file": "ambience-city.wav",
+      "sha256": "1d1f0e251089721238ba86d3627b123f4f54e686d88f37ee33cbf7c638aec117",
+      "durationSeconds": 8.0,
+      "peakDbFS": -16.48,
+      "rmsDbFS": -29.48
+    },
+    "ambience-open": {
+      "file": "ambience-open.wav",
+      "sha256": "311693f303f41a48f8eaccc7f2be462830bb900430e2b2a8c957383b5b44e21d",
+      "durationSeconds": 8.0,
+      "peakDbFS": -17.08,
+      "rmsDbFS": -31.36
+    },
+    "transition-soft": {
+      "file": "transition-soft.wav",
+      "sha256": "0659c4f68a6b5874bcd1691cdcbf2823d89a01fda9d3d0decabd57dcd95e7b04",
+      "durationSeconds": 1.2,
+      "peakDbFS": -13.15,
+      "rmsDbFS": -26.41
+    },
+    "detail-paper": {
+      "file": "detail-paper.wav",
+      "sha256": "da7bd59ccfda00fd67340fdd2b7d2c94dc9e7c1e143d97c6cc447154afe87146",
+      "durationSeconds": 1.4,
+      "peakDbFS": -14.42,
+      "rmsDbFS": -31.75
+    },
+    "detail-mechanism": {
+      "file": "detail-mechanism.wav",
+      "sha256": "c4803d9fdabfdb67476394734764cc893afa0b2d1f6d9d95ad5b66a7588c47fe",
+      "durationSeconds": 1.2,
+      "peakDbFS": -13.98,
+      "rmsDbFS": -31.4
+    }
+  }
+}

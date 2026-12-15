@@ -150,3 +150,15 @@ server running on port 8767, capture all boards using
 with repeated `--screen 06 --screen 12` arguments. Validate captures with
 `../.venv/bin/python previs/validate_board_captures.py`. The revision-2
 captures and HTML are preserved in `docs/preproduction/qa/board-rev2-evidence.zip`.
+
+## Record private visual feedback
+
+Use the exact event ID and image SHA-256 from the cinematic index.
+
+```sh
+../.venv/bin/python cinematic/review_decisions.py --event EVENT_ID --sha256 IMAGE_SHA256 --decision revise --reviewer REVIEWER --note 'Specific source discrepancy'
+../.venv/bin/python -m unittest discover -s cinematic -p test_review_decisions.py
+```
+
+Decisions append to the local review log. Recommendations leave source holds,
+flag policy and founder sign-off unchanged.

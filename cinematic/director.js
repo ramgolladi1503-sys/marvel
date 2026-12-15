@@ -3,7 +3,24 @@ const $=id=>document.getElementById(id), el=(tag,t,cls)=>{const e=document.creat
 const btn=(t,fn)=>{const b=el('button',t);b.onclick=fn;return b;};
 let showHeld=false;
 let plan, map, chosen, scene, player, reelPlayer, runToken=0, frameMove, fadeTimer, revealTimer;
-function stop(){clearTimeout(revealTimer);if(reelPlayer){reelPlayer.pause();reelPlayer.removeAttribute('src');reelPlayer.load();reelPlayer=null;}clearInterval(fadeTimer);if(frameMove){frameMove.cancel();frameMove=null;}if(player){player.pause();player.removeAttribute('src');player.load();player=null;}}
+let sfxMap=null, sfxEnabled=false, sfxPlayer=null, sfxTimer;
+const sfxNames=new Set(['transition-soft','ambience-room','ambience-city','ambience-open','detail-paper','detail-mechanism']);
+function stopSfx(){
+ clearTimeout(sfxTimer);
+ if(sfxPlayer){sfxPlayer.pause();sfxPlayer.removeAttribute('src');sfxPlayer.load();sfxPlayer=null;}
+}
+function playSfx(id){
+ if(!sfxEnabled)return;
+ const cue=sfxMap?.events?.[id];
+ if(!cue||!sfxNames.has(cue.cue)||cue.file!=='cinematic-sfx/'+cue.cue+'.wav')return;
+ stopSfx();
+ const a=new Audio('../docs/preproduction/'+cue.file);sfxPlayer=a;a.volume=.10;
+ a.addEventListener('ended',()=>{if(sfxPlayer===a)stopSfx();},{once:true});
+ a.addEventListener('error',()=>{if(sfxPlayer===a){stopSfx();$('sfx-status').textContent='Sound unavailable for this scene.';}},{once:true});
+ a.play().then(()=>{if(sfxPlayer===a)sfxTimer=setTimeout(stopSfx,4000);})
+  .catch(()=>{if(sfxPlayer===a){stopSfx();$('sfx-status').textContent='Sound could not play; select the scene sound button to retry.';}});
+}
+function stop(){stopSfx();clearTimeout(revealTimer);if(reelPlayer){reelPlayer.pause();reelPlayer.removeAttribute('src');reelPlayer.load();reelPlayer=null;}clearInterval(fadeTimer);if(frameMove){frameMove.cancel();frameMove=null;}if(player){player.pause();player.removeAttribute('src');player.load();player=null;}}
 function links(){
  const list=$('paths');list.replaceChildren();
  plan.paths.filter(p=>p.title.toLowerCase().includes($('search').value.toLowerCase())).forEach(p=>list.append(btn(p.title,()=>{chosen=p;scene=p.recap[0]||p.observations[0];render();})));
@@ -34,7 +51,8 @@ function render(keepRun=false){
   btn('Preview recap + score',()=>playRail(true)),
   btn('Stop preview',()=>{runToken++;stop();const status=$('preview-status');if(status)status.textContent='Stopped';}));
  const status=el('small','Preview is silent until selected.');status.id='preview-status';controls.append(status);c.append(controls);
- const reveal=btn('Reveal story beat',()=>{beat.hidden=false;reveal.hidden=true;});
+ const reveal=btn('Reveal story beat',()=>{beat.hidden=false;reveal.hidden=true;playSfx(s.id);});
+ if(sfxEnabled){const sound=btn('Play scene sound',()=>playSfx(s.id));c.append(sound);}
  const beat=el('h2',s.sourceBeat);beat.hidden=true;beat.id='revealed-beat';
  reveal.setAttribute('aria-controls','revealed-beat');
  c.append(reveal,beat,el('p',s.id+' · '+s.kind+' · source page '+s.sourcePage,'muted'));
@@ -79,7 +97,7 @@ async function playRail(full){
   a.play().then(()=>{if(token===runToken)rampVolume(a,.16,600);})
    .catch(()=>{if(status)status.textContent='Score playback unavailable';});
   revealTimer=setTimeout(()=>{const b=document.getElementById('revealed-beat');
-   if(b){b.hidden=false;const trigger=document.querySelector('[aria-controls="revealed-beat"]');if(trigger)trigger.hidden=true;}
+   if(b){b.hidden=false;const trigger=document.querySelector('[aria-controls="revealed-beat"]');if(trigger)trigger.hidden=true;playSfx(shot.id);}
   },shot.progression.time[0]*1000);
   const img=document.querySelector('img.preview');
   if(img&&!shot.cameraProposal&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
@@ -97,6 +115,20 @@ $('review-held').onclick=()=>{showHeld=!showHeld;
  $('review-held').textContent=showHeld?'Held studies on':'Held studies off';
  $('review-held').setAttribute('aria-pressed',String(showHeld));if(scene)render();};
 $('search').oninput=links;
+fetch('../docs/preproduction/cinematic-sfx/scene-cues.json',{signal:AbortSignal.timeout(20000)})
+ .then(r=>{if(!r.ok)throw Error(r.status);return r.json();})
+ .then(m=>{
+  if(m.version!==1||m.default!=='OFF'||!m.events||typeof m.events!=='object')throw Error('Invalid cue map');
+  sfxMap=m;$('review-sfx').disabled=false;$('sfx-status').textContent='Optional effects are off.';
+ }).catch(()=>{$('sfx-status').textContent='Optional sound map unavailable.';});
+$('review-sfx').onclick=()=>{
+ if(!sfxMap)return;
+ sfxEnabled=!sfxEnabled;stopSfx();
+ $('review-sfx').textContent=sfxEnabled?'Scene sound on':'Scene sound off';
+ $('review-sfx').setAttribute('aria-pressed',String(sfxEnabled));
+ $('sfx-status').textContent=sfxEnabled?'Effects play on reveal; use Play scene sound to preview.':'Optional effects are off.';
+ if(scene)render();
+};
 Promise.all(['../docs/preproduction/CINEMATIC_DIRECTOR.json','../docs/preproduction/CINEMATIC_ART_MAP.json'].map(x=>fetch(x,{signal:AbortSignal.timeout(20000)}).then(r=>{if(!r.ok)throw Error(r.status);return r.json();})))
 .then(([p,m])=>{plan=p;map=m;chosen=plan.paths[0];scene=chosen.recap[0];
  const id=new URLSearchParams(location.search).get('scene');
