@@ -1,0 +1,95 @@
+2026-12-15T00:21:40.542Z pw:browser <launching> /usr/bin/chromium --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AcceptCHFrame,AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument,OptimizationHints --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --disable-infobars --disable-search-engine-choice-screen --disable-sync --headless --hide-scrollbars --mute-audio --blink-settings=primaryHoverType=2,availableHoverTypes=2,primaryPointerType=4,availablePointerTypes=4 --no-sandbox --use-gl=angle --use-angle=swiftshader --enable-unsafe-swiftshader --disable-gpu-sandbox --enable-logging=stderr --no-sandbox --disable-dev-shm-usage --user-data-dir=/tmp/playwright_chromiumdev_profile-2K4XQy --remote-debugging-pipe --no-startup-window
+2026-12-15T00:21:40.546Z pw:browser <launched> pid=8233
+2026-12-15T00:21:40.702Z pw:browser [pid=8233][err] [8233:8263:1215/002140.701256:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Failed to connect to socket /run/dbus/system_bus_socket: No such file or directory
+2026-12-15T00:21:40.710Z pw:browser [pid=8233][err] [8233:8263:1215/002140.709875:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Failed to connect to socket /run/oai/bus: No such file or directory
+2026-12-15T00:21:40.710Z pw:browser [pid=8233][err] [8233:8263:1215/002140.709937:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Failed to connect to socket /run/dbus/system_bus_socket: No such file or directory
+2026-12-15T00:21:40.710Z pw:browser [pid=8233][err] [8233:8263:1215/002140.709968:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Failed to connect to socket /run/dbus/system_bus_socket: No such file or directory
+2026-12-15T00:21:40.750Z pw:browser [pid=8233][err] [8233:8263:1215/002140.750342:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Failed to connect to socket /run/oai/bus: No such file or directory
+2026-12-15T00:21:40.767Z pw:browser [pid=8233][err] [8233:8233:1215/002140.767181:ERROR:dbus/object_proxy.cc:573] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: 
+2026-12-15T00:21:40.767Z pw:browser [pid=8233][err] [8233:8233:1215/002140.767245:WARNING:device/bluetooth/dbus/bluez_dbus_manager.cc:209] Floss manager service not available, cannot set Floss enable/disable.
+2026-12-15T00:21:40.777Z pw:browser [pid=8233][err] [8276:8276:1215/002140.777658:ERROR:ui/gl/angle_platform_impl.cc:42] DisplayVkXcb.cpp:62 (initialize): xcb_connect() failed, error 1
+2026-12-15T00:21:40.777Z pw:browser [pid=8233][err] ERR: DisplayVkXcb.cpp:62 (initialize): xcb_connect() failed, error 1
+2026-12-15T00:21:40.778Z pw:browser [pid=8233][err] [8276:8276:1215/002140.777708:ERROR:ui/gl/angle_platform_impl.cc:42] Display.cpp:1097 (initialize): ANGLE Display::initialize error 0: Not initialized.
+2026-12-15T00:21:40.778Z pw:browser [pid=8233][err] ERR: Display.cpp:1097 (initialize): ANGLE Display::initialize error 0: Not initialized.
+2026-12-15T00:21:40.778Z pw:browser [pid=8233][err] [8276:8276:1215/002140.777721:ERROR:ui/gl/egl_util.cc:92] EGL Driver message (Critical) eglInitialize: Not initialized.
+2026-12-15T00:21:40.778Z pw:browser [pid=8233][err] [8276:8276:1215/002140.777726:ERROR:ui/gl/gl_display.cc:639] eglInitialize SwANGLE failed with error EGL_NOT_INITIALIZED
+2026-12-15T00:21:40.778Z pw:browser [pid=8233][err] [8276:8276:1215/002140.777734:ERROR:ui/gl/gl_display.cc:674] Initialization of all EGL display types failed.
+2026-12-15T00:21:40.778Z pw:browser [pid=8233][err] [8276:8276:1215/002140.777740:ERROR:ui/ozone/common/gl_ozone_egl.cc:26] GLDisplayEGL::Initialize failed.
+2026-12-15T00:21:40.778Z pw:browser [pid=8233][err] [8276:8276:1215/002140.778713:ERROR:ui/gl/angle_platform_impl.cc:42] DisplayVkXcb.cpp:62 (initialize): xcb_connect() failed, error 1
+2026-12-15T00:21:40.778Z pw:browser [pid=8233][err] ERR: DisplayVkXcb.cpp:62 (initialize): xcb_connect() failed, error 1
+2026-12-15T00:21:40.778Z pw:browser [pid=8233][err] [8276:8276:1215/002140.778737:ERROR:ui/gl/angle_platform_impl.cc:42] Display.cpp:1097 (initialize): ANGLE Display::initialize error 0: Not initialized.
+2026-12-15T00:21:40.778Z pw:browser [pid=8233][err] ERR: Display.cpp:1097 (initialize): ANGLE Display::initialize error 0: Not initialized.
+2026-12-15T00:21:40.778Z pw:browser [pid=8233][err] [8276:8276:1215/002140.778743:ERROR:ui/gl/egl_util.cc:92] EGL Driver message (Critical) eglInitialize: Not initialized.
+2026-12-15T00:21:40.778Z pw:browser [pid=8233][err] [8276:8276:1215/002140.778746:ERROR:ui/gl/gl_display.cc:639] eglInitialize SwANGLE failed with error EGL_NOT_INITIALIZED
+2026-12-15T00:21:40.778Z pw:browser [pid=8233][err] [8276:8276:1215/002140.778749:ERROR:ui/gl/gl_display.cc:674] Initialization of all EGL display types failed.
+2026-12-15T00:21:40.778Z pw:browser [pid=8233][err] [8276:8276:1215/002140.778752:ERROR:ui/ozone/common/gl_ozone_egl.cc:26] GLDisplayEGL::Initialize failed.
+2026-12-15T00:21:40.780Z pw:browser [pid=8233][err] [8276:8276:1215/002140.780605:ERROR:components/viz/service/main/viz_main_impl.cc:189] Exiting GPU process due to errors during initialization
+2026-12-15T00:21:40.805Z pw:browser [pid=8233][err] [8233:8263:1215/002140.803347:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Failed to connect to socket /run/oai/bus: No such file or directory
+2026-12-15T00:21:40.817Z pw:browser [pid=8233][err] [8233:8233:1215/002140.817518:ERROR:dbus/object_proxy.cc:573] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: 
+2026-12-15T00:21:40.820Z pw:browser [pid=8233][err] [8233:8263:1215/002140.819457:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Failed to connect to socket /run/dbus/system_bus_socket: No such file or directory
+2026-12-15T00:21:40.820Z pw:browser [pid=8233][err] [8233:8263:1215/002140.819480:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Failed to connect to socket /run/dbus/system_bus_socket: No such file or directory
+2026-12-15T00:21:40.826Z pw:browser [pid=8233][err] [8233:8233:1215/002140.825529:ERROR:dbus/object_proxy.cc:573] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: 
+2026-12-15T00:21:40.828Z pw:browser [pid=8233][err] [8233:8233:1215/002140.828004:WARNING:dbus/property.cc:94] Failed to connect to PropertiesChangedsignal.
+2026-12-15T00:21:40.828Z pw:browser [pid=8233][err] [8233:8233:1215/002140.828016:ERROR:dbus/object_proxy.cc:573] Failed to call method: org.freedesktop.DBus.Properties.GetAll: object_path= /org/freedesktop/UPower/devices/DisplayDevice: unknown error type: 
+2026-12-15T00:21:40.828Z pw:browser [pid=8233][err] [8233:8233:1215/002140.828021:WARNING:dbus/property.cc:174] GetAll request failed for: org.freedesktop.UPower.Device
+2026-12-15T00:21:40.909Z pw:browser [pid=8233][err] [8310:8310:1215/002140.907999:ERROR:ui/gl/angle_platform_impl.cc:42] DisplayVkXcb.cpp:62 (initialize): xcb_connect() failed, error 1
+2026-12-15T00:21:40.909Z pw:browser [pid=8233][err] ERR: DisplayVkXcb.cpp:62 (initialize): xcb_connect() failed, error 1
+2026-12-15T00:21:40.909Z pw:browser [pid=8233][err] [8310:8310:1215/002140.908135:ERROR:ui/gl/angle_platform_impl.cc:42] Display.cpp:1097 (initialize): ANGLE Display::initialize error 0: Not initialized.
+2026-12-15T00:21:40.909Z pw:browser [pid=8233][err] ERR: Display.cpp:1097 (initialize): ANGLE Display::initialize error 0: Not initialized.
+2026-12-15T00:21:40.909Z pw:browser [pid=8233][err] [8310:8310:1215/002140.908150:ERROR:ui/gl/egl_util.cc:92] EGL Driver message (Critical) eglInitialize: Not initialized.
+2026-12-15T00:21:40.909Z pw:browser [pid=8233][err] [8310:8310:1215/002140.908155:ERROR:ui/gl/gl_display.cc:639] eglInitialize SwANGLE failed with error EGL_NOT_INITIALIZED
+2026-12-15T00:21:40.909Z pw:browser [pid=8233][err] [8310:8310:1215/002140.908164:ERROR:ui/gl/gl_display.cc:674] Initialization of all EGL display types failed.
+2026-12-15T00:21:40.909Z pw:browser [pid=8233][err] [8310:8310:1215/002140.908171:ERROR:ui/ozone/common/gl_ozone_egl.cc:26] GLDisplayEGL::Initialize failed.
+2026-12-15T00:21:40.909Z pw:browser [pid=8233][err] [8310:8310:1215/002140.909333:ERROR:ui/gl/angle_platform_impl.cc:42] DisplayVkXcb.cpp:62 (initialize): xcb_connect() failed, error 1
+2026-12-15T00:21:40.909Z pw:browser [pid=8233][err] ERR: DisplayVkXcb.cpp:62 (initialize): xcb_connect() failed, error 1
+2026-12-15T00:21:40.909Z pw:browser [pid=8233][err] [8310:8310:1215/002140.909342:ERROR:ui/gl/angle_platform_impl.cc:42] Display.cpp:1097 (initialize): ANGLE Display::initialize error 0: Not initialized.
+2026-12-15T00:21:40.909Z pw:browser [pid=8233][err] ERR: Display.cpp:1097 (initialize): ANGLE Display::initialize error 0: Not initialized.
+2026-12-15T00:21:40.909Z pw:browser [pid=8233][err] [8310:8310:1215/002140.909348:ERROR:ui/gl/egl_util.cc:92] EGL Driver message (Critical) eglInitialize: Not initialized.
+2026-12-15T00:21:40.909Z pw:browser [pid=8233][err] [8310:8310:1215/002140.909352:ERROR:ui/gl/gl_display.cc:639] eglInitialize SwANGLE failed with error EGL_NOT_INITIALIZED
+2026-12-15T00:21:40.909Z pw:browser [pid=8233][err] [8310:8310:1215/002140.909355:ERROR:ui/gl/gl_display.cc:674] Initialization of all EGL display types failed.
+2026-12-15T00:21:40.909Z pw:browser [pid=8233][err] [8310:8310:1215/002140.909357:ERROR:ui/ozone/common/gl_ozone_egl.cc:26] GLDisplayEGL::Initialize failed.
+2026-12-15T00:21:40.911Z pw:browser [pid=8233][err] [8310:8310:1215/002140.911446:ERROR:components/viz/service/main/viz_main_impl.cc:189] Exiting GPU process due to errors during initialization
+2026-12-15T00:21:40.976Z pw:browser [pid=8233][err] [8333:8333:1215/002140.976118:ERROR:ui/gl/angle_platform_impl.cc:42] DisplayVkXcb.cpp:62 (initialize): xcb_connect() failed, error 1
+2026-12-15T00:21:40.976Z pw:browser [pid=8233][err] ERR: DisplayVkXcb.cpp:62 (initialize): xcb_connect() failed, error 1
+2026-12-15T00:21:40.976Z pw:browser [pid=8233][err] [8333:8333:1215/002140.976172:ERROR:ui/gl/angle_platform_impl.cc:42] Display.cpp:1097 (initialize): ANGLE Display::initialize error 0: Not initialized.
+2026-12-15T00:21:40.976Z pw:browser [pid=8233][err] ERR: Display.cpp:1097 (initialize): ANGLE Display::initialize error 0: Not initialized.
+2026-12-15T00:21:40.976Z pw:browser [pid=8233][err] [8333:8333:1215/002140.976185:ERROR:ui/gl/egl_util.cc:92] EGL Driver message (Critical) eglInitialize: Not initialized.
+2026-12-15T00:21:40.976Z pw:browser [pid=8233][err] [8333:8333:1215/002140.976190:ERROR:ui/gl/gl_display.cc:639] eglInitialize SwANGLE failed with error EGL_NOT_INITIALIZED
+2026-12-15T00:21:40.976Z pw:browser [pid=8233][err] [8333:8333:1215/002140.976197:ERROR:ui/gl/gl_display.cc:674] Initialization of all EGL display types failed.
+2026-12-15T00:21:40.976Z pw:browser [pid=8233][err] [8333:8333:1215/002140.976203:ERROR:ui/ozone/common/gl_ozone_egl.cc:26] GLDisplayEGL::Initialize failed.
+2026-12-15T00:21:40.976Z pw:browser [pid=8233][err] [8333:8333:1215/002140.976879:ERROR:ui/gl/angle_platform_impl.cc:42] DisplayVkXcb.cpp:62 (initialize): xcb_connect() failed, error 1
+2026-12-15T00:21:40.976Z pw:browser [pid=8233][err] ERR: DisplayVkXcb.cpp:62 (initialize): xcb_connect() failed, error 1
+2026-12-15T00:21:40.976Z pw:browser [pid=8233][err] [8333:8333:1215/002140.976902:ERROR:ui/gl/angle_platform_impl.cc:42] Display.cpp:1097 (initialize): ANGLE Display::initialize error 0: Not initialized.
+2026-12-15T00:21:40.976Z pw:browser [pid=8233][err] ERR: Display.cpp:1097 (initialize): ANGLE Display::initialize error 0: Not initialized.
+2026-12-15T00:21:40.976Z pw:browser [pid=8233][err] [8333:8333:1215/002140.976907:ERROR:ui/gl/egl_util.cc:92] EGL Driver message (Critical) eglInitialize: Not initialized.
+2026-12-15T00:21:40.976Z pw:browser [pid=8233][err] [8333:8333:1215/002140.976910:ERROR:ui/gl/gl_display.cc:639] eglInitialize SwANGLE failed with error EGL_NOT_INITIALIZED
+2026-12-15T00:21:40.976Z pw:browser [pid=8233][err] [8333:8333:1215/002140.976913:ERROR:ui/gl/gl_display.cc:674] Initialization of all EGL display types failed.
+2026-12-15T00:21:40.977Z pw:browser [pid=8233][err] [8333:8333:1215/002140.976915:ERROR:ui/ozone/common/gl_ozone_egl.cc:26] GLDisplayEGL::Initialize failed.
+2026-12-15T00:21:40.978Z pw:browser [pid=8233][err] [8333:8333:1215/002140.978105:ERROR:components/viz/service/main/viz_main_impl.cc:189] Exiting GPU process due to errors during initialization
+2026-12-15T00:21:41.044Z pw:browser [pid=8233][err] [8343:8343:1215/002141.044102:ERROR:ui/gl/angle_platform_impl.cc:42] DisplayVkXcb.cpp:62 (initialize): xcb_connect() failed, error 1
+2026-12-15T00:21:41.044Z pw:browser [pid=8233][err] ERR: DisplayVkXcb.cpp:62 (initialize): xcb_connect() failed, error 1
+2026-12-15T00:21:41.044Z pw:browser [pid=8233][err] [8343:8343:1215/002141.044156:ERROR:ui/gl/angle_platform_impl.cc:42] Display.cpp:1097 (initialize): ANGLE Display::initialize error 0: Not initialized.
+2026-12-15T00:21:41.044Z pw:browser [pid=8233][err] ERR: Display.cpp:1097 (initialize): ANGLE Display::initialize error 0: Not initialized.
+2026-12-15T00:21:41.044Z pw:browser [pid=8233][err] [8343:8343:1215/002141.044168:ERROR:ui/gl/egl_util.cc:92] EGL Driver message (Critical) eglInitialize: Not initialized.
+2026-12-15T00:21:41.044Z pw:browser [pid=8233][err] [8343:8343:1215/002141.044173:ERROR:ui/gl/gl_display.cc:639] eglInitialize SwANGLE failed with error EGL_NOT_INITIALIZED
+2026-12-15T00:21:41.044Z pw:browser [pid=8233][err] [8343:8343:1215/002141.044181:ERROR:ui/gl/gl_display.cc:674] Initialization of all EGL display types failed.
+2026-12-15T00:21:41.044Z pw:browser [pid=8233][err] [8343:8343:1215/002141.044187:ERROR:ui/ozone/common/gl_ozone_egl.cc:26] GLDisplayEGL::Initialize failed.
+2026-12-15T00:21:41.045Z pw:browser [pid=8233][err] [8343:8343:1215/002141.045008:ERROR:ui/gl/angle_platform_impl.cc:42] DisplayVkXcb.cpp:62 (initialize): xcb_connect() failed, error 1
+2026-12-15T00:21:41.045Z pw:browser [pid=8233][err] ERR: DisplayVkXcb.cpp:62 (initialize): xcb_connect() failed, error 1
+2026-12-15T00:21:41.045Z pw:browser [pid=8233][err] [8343:8343:1215/002141.045034:ERROR:ui/gl/angle_platform_impl.cc:42] Display.cpp:1097 (initialize): ANGLE Display::initialize error 0: Not initialized.
+2026-12-15T00:21:41.045Z pw:browser [pid=8233][err] ERR: Display.cpp:1097 (initialize): ANGLE Display::initialize error 0: Not initialized.
+2026-12-15T00:21:41.045Z pw:browser [pid=8233][err] [8343:8343:1215/002141.045040:ERROR:ui/gl/egl_util.cc:92] EGL Driver message (Critical) eglInitialize: Not initialized.
+2026-12-15T00:21:41.045Z pw:browser [pid=8233][err] [8343:8343:1215/002141.045043:ERROR:ui/gl/gl_display.cc:639] eglInitialize SwANGLE failed with error EGL_NOT_INITIALIZED
+2026-12-15T00:21:41.045Z pw:browser [pid=8233][err] [8343:8343:1215/002141.045046:ERROR:ui/gl/gl_display.cc:674] Initialization of all EGL display types failed.
+2026-12-15T00:21:41.045Z pw:browser [pid=8233][err] [8343:8343:1215/002141.045048:ERROR:ui/ozone/common/gl_ozone_egl.cc:26] GLDisplayEGL::Initialize failed.
+2026-12-15T00:21:41.046Z pw:browser [pid=8233][err] [8343:8343:1215/002141.046026:ERROR:components/viz/service/main/viz_main_impl.cc:189] Exiting GPU process due to errors during initialization
+2026-12-15T00:21:41.087Z pw:browser [pid=8233][err] [8233:8233:1215/002141.086912:INFO:CONSOLE:1] "Could not create a WebGL context, VENDOR = 0xffff, DEVICE = 0xffff, Sandboxed = no, Optimus = no, AMD switchable = no, Reset notification strategy = 0x0000, ErrorMessage = BindToCurrentSequence failed: .", source:  (1)
+2026-12-15T00:21:41.118Z pw:browser [pid=8233] <gracefully close start>
+2026-12-15T00:21:41.146Z pw:browser [pid=8233][err] [8277:8304:1215/002141.146574:WARNING:net/extras/sqlite/sqlite_persistent_store_backend_base.cc:176] Failed to post task from LoadNelPoliciesAndNotifyInBackground@net/extras/sqlite/sqlite_persistent_reporting_and_nel_store.cc:1332 to client_task_runner_.
+2026-12-15T00:21:41.162Z pw:browser [pid=8233] <process did exit: exitCode=0, signal=null>
+2026-12-15T00:21:41.162Z pw:browser [pid=8233] starting temporary directories cleanup
+2026-12-15T00:21:41.167Z pw:browser [pid=8233] finished temporary directories cleanup
+2026-12-15T00:21:41.167Z pw:browser [pid=8233] <gracefully close end>
+Could not create a WebGL context, VENDOR = 0xffff, DEVICE = 0xffff, Sandboxed = no, Optimus = no, AMD switchable = no, Reset notification strategy = 0x0000, ErrorMessage = BindToCurrentSequence failed: .
+False
+{'devices': [{'vendorId': 0, 'deviceId': 0, 'vendorString': '', 'deviceString': '', 'driverVendor': '', 'driverVersion': ''}], 'auxAttributes': {'amdSwitchable': False, 'canSupportThreadedTextureMailbox': False, 'directRenderingVersion': '', 'displayType': '', 'glExtensions': '', 'glImplementationParts': '(gl=disabled,angle=none)', 'glRenderer': '', 'glResetNotificationStrategy': 0, 'glVendor': '', 'glVersion': '', 'glWsExtensions': '', 'glWsVendor': '', 'glWsVersion': '', 'hardwareSupportsVulkan': False, 'inProcessGpu': False, 'initializationTime': 0, 'isAsan': False, 'isClangCoverage': False, 'jpegDecodeAcceleratorSupported': False, 'maxMsaaSamples': '', 'optimus': False, 'passthroughCmdDecoder': True, 'pixelShaderVersion': '', 'processCrashCount': 0, 'sandboxed': False, 'skiaBackendType': 'None', 'subpixelFontRendering': True, 'targetCpuBits': 64, 'vertexShaderVersion': '', 'visibilityCallbackCallCount': 0}, 'featureStatus': {'2d_canvas': 'disabled_software', 'direct_rendering_display_compositor': 'disabled_off_ok', 'gpu_compositing': 'disabled_software', 'multiple_raster_threads': 'disabled_off', 'opengl': 'disabled_off', 'rasterization': 'disabled_software', 'raw_draw': 'disabled_off_ok', 'skia_graphite': 'disabled_off', 'trees_in_viz': 'disabled_off', 'video_decode': 'disabled_software', 'video_encode': 'disabled_software', 'vulkan': 'disabled_off', 'webgl': 'disabled_off', 'webgpu': 'disabled_off', 'webnn': 'disabled_off'}, 'driverBugWorkarounds': [], 'videoDecoding': [], 'videoEncoding': []}

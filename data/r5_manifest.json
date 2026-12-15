@@ -1,0 +1,5724 @@
+{
+  "version": "R5",
+  "source_snapshot": "loreverse-milestone3-90c2051.zip / docs/Marvel_Bible_V2.pdf / data/Marvel_Atlas_V2.json / docs/WORLD_DESIGN_BIBLE.md / docs/DIRECTION.md",
+  "asset_count": 80,
+  "counts": {
+    "environment": 63,
+    "vehicle": 4,
+    "prop": 12,
+    "stage": 1
+  },
+  "total_triangles": 767085,
+  "catalogue": {
+    "Asgard": "asgard",
+    "Wakanda": "wakanda",
+    "New York": "new_york_2012",
+    "TVA": "tva",
+    "Earth-828": "earth_828",
+    "Malibu": "malibu_house",
+    "Queens": "queens",
+    "Kamar-Taj": "kamar_taj",
+    "Westview": "westview",
+    "Knowhere": "knowhere",
+    "Xavier’s school": "xavier_school",
+    "Quantum Realm": "quantum_realm",
+    "Latveria": "latveria"
+  },
+  "assets": [
+    {
+      "id": "asgard",
+      "name": "Asgard · Golden realm",
+      "kind": "environment",
+      "file": "models/asgard.glb",
+      "preview": null,
+      "continuity": "MCU main screen continuity",
+      "event_ids": [
+        "w4-9",
+        "w17-8",
+        "w17-9",
+        "w17-11"
+      ],
+      "evidence": "event anchors; form is interpretive",
+      "description": "Prior R2 model: palace, causeway, mountains, waterfalls.",
+      "triangle_count": 44471,
+      "mesh_count": 23,
+      "bytes": 5545728,
+      "sha256": "3129f4153bd9c99c199ac487a7bf98fd8ca81f5d3e965c349ddcffdfd0a481b9",
+      "bounds": [
+        [
+          -14.75695,
+          -8.15702,
+          -11.06936
+        ],
+        [
+          14.95146,
+          11.136,
+          12.12697
+        ]
+      ],
+      "units": "normalized study units; not canon meters",
+      "up_axis": "Y",
+      "approach_axis": "+Z",
+      "camera": {
+        "target": [
+          0.09725332260131836,
+          1.4894895553588867,
+          0.5288052558898926
+        ],
+        "orbit_radius": 55.045124951610944,
+        "near": 0.0635,
+        "far": 317.568
+      },
+      "quality": "R4 original procedural geometry and embedded surface maps; artistic approval pending",
+      "rights": "original procedural geometry; underlying franchise IP not cleared",
+      "event_anchors": [
+        {
+          "id": "w4-9",
+          "unit": "w4",
+          "title": "Thor (film)",
+          "detail": "Thor destroys the bridge"
+        },
+        {
+          "id": "w17-8",
+          "unit": "w17",
+          "title": "Thor: Ragnarok",
+          "detail": "Heimdall leads refugees"
+        },
+        {
+          "id": "w17-9",
+          "unit": "w17",
+          "title": "Thor: Ragnarok",
+          "detail": "Thor orders Ragnarok"
+        },
+        {
+          "id": "w17-11",
+          "unit": "w17",
+          "title": "Thor: Ragnarok",
+          "detail": "Asgard falls"
+        }
+      ],
+      "visual_accuracy": "interpretive stylized model; exact film architecture not verified",
+      "spoiler_policy": "Gate model and preview loading using title permissions for event IDs; unanchored models require editorial review.",
+      "approach": {
+        "target": [
+          0.0973,
+          1.4895,
+          0.5288
+        ],
+        "view": "orbit",
+        "scale_policy": "Do not infer physical size from dimensions; use explicit scene placement scale.",
+        "bridge_start": [
+          0,
+          1.6,
+          9.1
+        ],
+        "palace_look_at": [
+          0,
+          2.4,
+          -1.6
+        ]
+      },
+      "r3_triangle_count": 38767,
+      "image_count": 18,
+      "enriched": true,
+      "browser_capture": "qa/asgard.png",
+      "asset_role": "existing_R4_study",
+      "capture_verified": true,
+      "browser_validation": "PASS: actual Chromium WebGL2 / SwiftShader draw and pixel readback"
+    },
+    {
+      "id": "wakanda",
+      "name": "Wakanda · Golden City",
+      "kind": "environment",
+      "file": "models/wakanda.glb",
+      "preview": null,
+      "continuity": "MCU main screen continuity",
+      "event_ids": [
+        "w18-1",
+        "w18-11"
+      ],
+      "evidence": "event anchors; form is interpretive",
+      "description": "Tiered circular skyline, valley, terraces, river, panther-inspired guardian monument.",
+      "triangle_count": 44132,
+      "mesh_count": 16,
+      "bytes": 4750528,
+      "sha256": "629e6381c44c1fb273b4346416b05b98974b6cb47aaee21416953876681dff4a",
+      "bounds": [
+        [
+          -13.01496,
+          -4.0,
+          -11.08994
+        ],
+        [
+          13.14873,
+          5.69906,
+          10.81846
+        ]
+      ],
+      "units": "normalized study units; not canon meters",
+      "up_axis": "Y",
+      "approach_axis": "+Z",
+      "camera": {
+        "target": [
+          0.06688594818115234,
+          0.8495290279388428,
+          -0.13573884963989258
+        ],
+        "orbit_radius": 46.119560710609655,
+        "near": 0.0532,
+        "far": 266.074
+      },
+      "quality": "R4 original procedural geometry and embedded surface maps; artistic approval pending",
+      "rights": "original procedural geometry; underlying franchise IP not cleared",
+      "event_anchors": [
+        {
+          "id": "w18-1",
+          "unit": "w18",
+          "title": "Black Panther (film)",
+          "detail": "T’Challa takes the throne"
+        },
+        {
+          "id": "w18-11",
+          "unit": "w18",
+          "title": "Black Panther (film)",
+          "detail": "Wakanda opens outreach"
+        }
+      ],
+      "visual_accuracy": "interpretive stylized model; exact film architecture not verified",
+      "spoiler_policy": "Gate model and preview loading using title permissions for event IDs; unanchored models require editorial review.",
+      "approach": {
+        "target": [
+          0.0669,
+          0.8495,
+          -0.1357
+        ],
+        "view": "orbit",
+        "scale_policy": "Do not infer physical size from dimensions; use explicit scene placement scale."
+      },
+      "r3_triangle_count": 44132,
+      "image_count": 16,
+      "enriched": false,
+      "browser_capture": "qa/wakanda.png",
+      "asset_role": "existing_R4_study",
+      "capture_verified": true,
+      "browser_validation": "PASS: actual Chromium WebGL2 / SwiftShader draw and pixel readback"
+    },
+    {
+      "id": "new_york_2012",
+      "name": "New York · 2012",
+      "kind": "environment",
+      "file": "models/new_york_2012.glb",
+      "preview": null,
+      "continuity": "MCU main screen continuity",
+      "event_ids": [
+        "w6-8",
+        "w6-9",
+        "w6-12",
+        "w22-6"
+      ],
+      "evidence": "event anchors; form is interpretive",
+      "description": "Manhattan-inspired city grid, signature Stark tower and portal.",
+      "triangle_count": 35552,
+      "mesh_count": 20,
+      "bytes": 3124644,
+      "sha256": "121e16981917558827897aed663e02ef0439b42e384a9cc83ab93fdced07c6c4",
+      "bounds": [
+        [
+          -8.40219,
+          -2.0,
+          -12.8077
+        ],
+        [
+          8.42509,
+          9.12,
+          14.064
+        ]
+      ],
+      "units": "normalized study units; not canon meters",
+      "up_axis": "Y",
+      "approach_axis": "+Z",
+      "camera": {
+        "target": [
+          0.011450767517089844,
+          3.559999942779541,
+          0.6281476020812988
+        ],
+        "orbit_radius": 43.67883236017105,
+        "near": 0.0504,
+        "far": 251.993
+      },
+      "quality": "R4 original procedural geometry and embedded surface maps; artistic approval pending",
+      "rights": "original procedural geometry; underlying franchise IP not cleared",
+      "event_anchors": [
+        {
+          "id": "w6-8",
+          "unit": "w6",
+          "title": "The Avengers (2012 film)",
+          "detail": "Selvig opens the portal"
+        },
+        {
+          "id": "w6-9",
+          "unit": "w6",
+          "title": "The Avengers (2012 film)",
+          "detail": "Aliens invade"
+        },
+        {
+          "id": "w6-12",
+          "unit": "w6",
+          "title": "The Avengers (2012 film)",
+          "detail": "Natasha closes the portal"
+        },
+        {
+          "id": "w22-6",
+          "unit": "w22",
+          "title": "Avengers: Endgame",
+          "detail": "Loki escapes with the cube"
+        }
+      ],
+      "visual_accuracy": "interpretive stylized model; exact film architecture not verified",
+      "spoiler_policy": "Gate model and preview loading using title permissions for event IDs; unanchored models require editorial review.",
+      "approach": {
+        "target": [
+          0.0115,
+          3.56,
+          0.6281
+        ],
+        "view": "orbit",
+        "scale_policy": "Do not infer physical size from dimensions; use explicit scene placement scale."
+      },
+      "r3_triangle_count": 35552,
+      "image_count": 10,
+      "enriched": false,
+      "browser_capture": "qa/new_york_2012.png",
+      "asset_role": "existing_R4_study",
+      "capture_verified": true,
+      "browser_validation": "PASS: actual Chromium WebGL2 / SwiftShader draw and pixel readback"
+    },
+    {
+      "id": "tva",
+      "name": "TVA · Records and hearing chamber",
+      "kind": "environment",
+      "file": "models/tva.glb",
+      "preview": null,
+      "continuity": "TVA / escaped 2012 Loki branch",
+      "event_ids": [
+        "w41.1-2",
+        "w41.1-3",
+        "w41.1-5"
+      ],
+      "evidence": "event anchors; form is interpretive",
+      "description": "Amber brutalist cutaway with records, desks, clock and hearing dais.",
+      "triangle_count": 7032,
+      "mesh_count": 21,
+      "bytes": 916828,
+      "sha256": "58f68d639336bb93a56c978e7d45dddded992f51c936bbc0d9ecd830cdfc8efe",
+      "bounds": [
+        [
+          -8.0,
+          -0.8,
+          -6.5
+        ],
+        [
+          8.0,
+          5.105,
+          6.5
+        ]
+      ],
+      "units": "normalized study units; not canon meters",
+      "up_axis": "Y",
+      "approach_axis": "+Z",
+      "camera": {
+        "target": [
+          0.0,
+          2.1525000035762787,
+          0.0
+        ],
+        "orbit_radius": 27.877924113330508,
+        "near": 0.0322,
+        "far": 160.834
+      },
+      "quality": "R4 original procedural geometry and embedded surface maps; artistic approval pending",
+      "rights": "original procedural geometry; underlying franchise IP not cleared",
+      "event_anchors": [
+        {
+          "id": "w41.1-2",
+          "unit": "w41.1",
+          "title": "Loki • S1 E01 / Glorious Purpose",
+          "detail": "The TVA arrests him"
+        },
+        {
+          "id": "w41.1-3",
+          "unit": "w41.1",
+          "title": "Loki • S1 E01 / Glorious Purpose",
+          "detail": "Loki sees his file"
+        },
+        {
+          "id": "w41.1-5",
+          "unit": "w41.1",
+          "title": "Loki • S1 E01 / Glorious Purpose",
+          "detail": "Stones sit powerless in a drawer"
+        }
+      ],
+      "visual_accuracy": "interpretive stylized model; exact film architecture not verified",
+      "spoiler_policy": "Gate model and preview loading using title permissions for event IDs; unanchored models require editorial review.",
+      "approach": {
+        "target": [
+          0.0,
+          2.1525,
+          0.0
+        ],
+        "view": "orbit",
+        "scale_policy": "Do not infer physical size from dimensions; use explicit scene placement scale."
+      },
+      "r3_triangle_count": 7032,
+      "image_count": 10,
+      "enriched": false,
+      "browser_capture": "qa/tva.png",
+      "asset_role": "existing_R4_study",
+      "capture_verified": true,
+      "browser_validation": "PASS: actual Chromium WebGL2 / SwiftShader draw and pixel readback"
+    },
+    {
+      "id": "earth_828",
+      "name": "Earth-828 · Retro-future city",
+      "kind": "environment",
+      "file": "models/earth_828.glb",
+      "preview": null,
+      "continuity": "Earth-828 / Fantastic Four: First Steps",
+      "event_ids": [
+        "w37-1",
+        "w37-6",
+        "w37-8"
+      ],
+      "evidence": "event anchors; form is interpretive",
+      "description": "Curved mid-century skyline, elevated monorail, tower and plaza.",
+      "triangle_count": 22608,
+      "mesh_count": 15,
+      "bytes": 2691208,
+      "sha256": "1768f53b9de314be074d9c3e6d8378c2dcf5f66cd610689915bc6c330d9c64cf",
+      "bounds": [
+        [
+          -11.55301,
+          -2.0,
+          -9.85208
+        ],
+        [
+          11.5845,
+          6.8,
+          10.81846
+        ]
+      ],
+      "units": "normalized study units; not canon meters",
+      "up_axis": "Y",
+      "approach_axis": "+Z",
+      "camera": {
+        "target": [
+          0.015744686126708984,
+          2.4000000953674316,
+          0.48319053649902344
+        ],
+        "orbit_radius": 41.92485338798895,
+        "near": 0.0484,
+        "far": 241.874
+      },
+      "quality": "R4 original procedural geometry and embedded surface maps; artistic approval pending",
+      "rights": "original procedural geometry; underlying franchise IP not cleared",
+      "event_anchors": [
+        {
+          "id": "w37-1",
+          "unit": "w37",
+          "title": "The Fantastic Four: First Steps",
+          "detail": "Sue discovers her pregnancy"
+        },
+        {
+          "id": "w37-6",
+          "unit": "w37",
+          "title": "The Fantastic Four: First Steps",
+          "detail": "Sue appeals to Earth"
+        },
+        {
+          "id": "w37-8",
+          "unit": "w37",
+          "title": "The Fantastic Four: First Steps",
+          "detail": "Galactus approaches"
+        }
+      ],
+      "visual_accuracy": "interpretive stylized model; exact film architecture not verified",
+      "spoiler_policy": "Gate model and preview loading using title permissions for event IDs; unanchored models require editorial review.",
+      "approach": {
+        "target": [
+          0.0157,
+          2.4,
+          0.4832
+        ],
+        "view": "orbit",
+        "scale_policy": "Do not infer physical size from dimensions; use explicit scene placement scale."
+      },
+      "r3_triangle_count": 22608,
+      "image_count": 12,
+      "enriched": false,
+      "browser_capture": "qa/earth_828.png",
+      "asset_role": "existing_R4_study",
+      "capture_verified": true,
+      "browser_validation": "PASS: actual Chromium WebGL2 / SwiftShader draw and pixel readback"
+    },
+    {
+      "id": "malibu_house",
+      "name": "Malibu · Stark cliff residence",
+      "kind": "environment",
+      "file": "models/malibu_house.glb",
+      "preview": null,
+      "continuity": "MCU main screen continuity",
+      "event_ids": [
+        "w1-7",
+        "w7-5"
+      ],
+      "evidence": "event anchors; form is interpretive",
+      "description": "Cantilevered modern residence, curved decks, Pacific cliff, cutaway glass-inspired facade.",
+      "triangle_count": 43268,
+      "mesh_count": 27,
+      "bytes": 5274632,
+      "sha256": "92ee8bf103c9a792f49c44dbcba32919a111ae3f7d39604ebb9ebc65bd27464c",
+      "bounds": [
+        [
+          -13.0,
+          -5.0,
+          -7.88166
+        ],
+        [
+          13.0,
+          3.88,
+          14.0
+        ]
+      ],
+      "units": "normalized study units; not canon meters",
+      "up_axis": "Y",
+      "approach_axis": "+Z",
+      "camera": {
+        "target": [
+          0.0,
+          -0.559999942779541,
+          3.059169054031372
+        ],
+        "orbit_radius": 45.66057363112673,
+        "near": 0.0527,
+        "far": 263.426
+      },
+      "quality": "R4 original procedural geometry and embedded surface maps; artistic approval pending",
+      "rights": "original procedural geometry; underlying franchise IP not cleared",
+      "event_anchors": [
+        {
+          "id": "w1-7",
+          "unit": "w1",
+          "title": "Iron Man (2008 film)",
+          "detail": "Tony stops weapons sales"
+        },
+        {
+          "id": "w7-5",
+          "unit": "w7",
+          "title": "Iron Man 3",
+          "detail": "Helicopters destroy his home"
+        }
+      ],
+      "visual_accuracy": "interpretive stylized model; exact film architecture not verified",
+      "spoiler_policy": "Gate model and preview loading using title permissions for event IDs; unanchored models require editorial review.",
+      "approach": {
+        "target": [
+          0.0,
+          -0.56,
+          3.0592
+        ],
+        "view": "orbit",
+        "scale_policy": "Do not infer physical size from dimensions; use explicit scene placement scale."
+      },
+      "r3_triangle_count": 12700,
+      "image_count": 18,
+      "enriched": true,
+      "browser_capture": "qa/malibu_house.png",
+      "asset_role": "existing_R4_study",
+      "capture_verified": true,
+      "browser_validation": "PASS: actual Chromium WebGL2 / SwiftShader draw and pixel readback"
+    },
+    {
+      "id": "stark_workshop",
+      "name": "Stark · Workshop / JARVIS",
+      "kind": "environment",
+      "file": "models/stark_workshop.glb",
+      "preview": null,
+      "continuity": "MCU main screen continuity",
+      "event_ids": [
+        "w1-s2",
+        "w1-s3",
+        "w3-6"
+      ],
+      "evidence": "event anchors; JARVIS interface and workshop layout are interpretive",
+      "description": "Open workshop, armor display bays, workbench, robotic assembly arms and abstract AI hologram.",
+      "triangle_count": 32556,
+      "mesh_count": 73,
+      "bytes": 3559788,
+      "sha256": "7ced51b793ab70d931b00dc4c11149eaba59089687a5d92a661bc20b88643e55",
+      "bounds": [
+        [
+          -7.5,
+          -0.8,
+          -5.5
+        ],
+        [
+          7.5,
+          4.0,
+          5.5
+        ]
+      ],
+      "units": "normalized study units; not canon meters",
+      "up_axis": "Y",
+      "approach_axis": "+Z",
+      "camera": {
+        "target": [
+          0.0,
+          1.5999999940395355,
+          0.0
+        ],
+        "orbit_radius": 24.97353799911829,
+        "near": 0.0288,
+        "far": 144.078
+      },
+      "quality": "R4 original procedural geometry and embedded surface maps; artistic approval pending",
+      "rights": "original procedural geometry; underlying franchise IP not cleared",
+      "event_anchors": [
+        {
+          "id": "w1-s2",
+          "unit": "w1",
+          "title": "Iron Man (2008 film)",
+          "detail": "Pepper replaces Tony’s chest device"
+        },
+        {
+          "id": "w1-s3",
+          "unit": "w1",
+          "title": "Iron Man (2008 film)",
+          "detail": "Tony tests boot thrust"
+        },
+        {
+          "id": "w3-6",
+          "unit": "w3",
+          "title": "Iron Man 2",
+          "detail": "Tony synthesizes a replacement element"
+        }
+      ],
+      "visual_accuracy": "interpretive stylized model; exact film architecture not verified",
+      "spoiler_policy": "Gate model and preview loading using title permissions for event IDs; unanchored models require editorial review.",
+      "approach": {
+        "target": [
+          0.0,
+          1.6,
+          0.0
+        ],
+        "view": "orbit",
+        "scale_policy": "Do not infer physical size from dimensions; use explicit scene placement scale.",
+        "assembly_platform": [
+          0,
+          0.27,
+          1
+        ],
+        "jarvis_core": [
+          0,
+          2.3,
+          1
+        ]
+      },
+      "r3_triangle_count": 10968,
+      "image_count": 8,
+      "enriched": true,
+      "browser_capture": "qa/stark_workshop.png",
+      "asset_role": "existing_R4_study",
+      "capture_verified": true,
+      "browser_validation": "PASS: actual Chromium WebGL2 / SwiftShader draw and pixel readback"
+    },
+    {
+      "id": "queens",
+      "name": "Queens · Neighborhood",
+      "kind": "environment",
+      "file": "models/queens.glb",
+      "preview": null,
+      "continuity": "MCU main screen continuity",
+      "event_ids": [
+        "w16-7",
+        "w16-10",
+        "w27-1"
+      ],
+      "evidence": "event anchors; form is interpretive",
+      "description": "Brick residential blocks, school, rooftops, water towers and street.",
+      "triangle_count": 17564,
+      "mesh_count": 13,
+      "bytes": 2023608,
+      "sha256": "f52aab49bb28b9412c641f134a09dce9c316608f2123b07583dd56e43e2dd79d",
+      "bounds": [
+        [
+          -8.0,
+          -0.8,
+          -8.0
+        ],
+        [
+          8.0,
+          4.72362,
+          8.0
+        ]
+      ],
+      "units": "normalized study units; not canon meters",
+      "up_axis": "Y",
+      "approach_axis": "+Z",
+      "camera": {
+        "target": [
+          0.0,
+          1.9618113934993744,
+          0.0
+        ],
+        "orbit_radius": 30.279408698592206,
+        "near": 0.0349,
+        "far": 174.689
+      },
+      "quality": "R4 original procedural geometry and embedded surface maps; artistic approval pending",
+      "rights": "original procedural geometry; underlying franchise IP not cleared",
+      "event_anchors": [
+        {
+          "id": "w16-7",
+          "unit": "w16",
+          "title": "Spider-Man: Homecoming",
+          "detail": "Peter recognizes Liz’s father"
+        },
+        {
+          "id": "w16-10",
+          "unit": "w16",
+          "title": "Spider-Man: Homecoming",
+          "detail": "Peter saves Toomes"
+        },
+        {
+          "id": "w27-1",
+          "unit": "w27",
+          "title": "Spider-Man: No Way Home",
+          "detail": "Peter’s friends lose opportunities"
+        }
+      ],
+      "visual_accuracy": "interpretive stylized model; exact film architecture not verified",
+      "spoiler_policy": "Gate model and preview loading using title permissions for event IDs; unanchored models require editorial review.",
+      "approach": {
+        "target": [
+          0.0,
+          1.9618,
+          0.0
+        ],
+        "view": "orbit",
+        "scale_policy": "Do not infer physical size from dimensions; use explicit scene placement scale."
+      },
+      "r3_triangle_count": 17564,
+      "image_count": 12,
+      "enriched": false,
+      "browser_capture": "qa/queens.png",
+      "asset_role": "existing_R4_study",
+      "capture_verified": true,
+      "browser_validation": "PASS: actual Chromium WebGL2 / SwiftShader draw and pixel readback"
+    },
+    {
+      "id": "kamar_taj",
+      "name": "Kamar-Taj · Courtyard and library",
+      "kind": "environment",
+      "file": "models/kamar_taj.glb",
+      "preview": null,
+      "continuity": "MCU main screen continuity",
+      "event_ids": [
+        "w14-3",
+        "w14-s3",
+        "w28-4",
+        "w28-5"
+      ],
+      "evidence": "event anchors; form is interpretive",
+      "description": "Himalayan courtyard, stepped temple roofs, library wings and defensive entry.",
+      "triangle_count": 9984,
+      "mesh_count": 16,
+      "bytes": 1404472,
+      "sha256": "cd362472e6ad4fa32c21b5df18ec7fbc014d17a41230ab7c02a194f93829bfbe",
+      "bounds": [
+        [
+          -11.55301,
+          -3.0,
+          -11.10396
+        ],
+        [
+          11.5845,
+          6.15878,
+          9.73661
+        ]
+      ],
+      "units": "normalized study units; not canon meters",
+      "up_axis": "Y",
+      "approach_axis": "+Z",
+      "camera": {
+        "target": [
+          0.015744686126708984,
+          1.5793907642364502,
+          -0.6836762428283691
+        ],
+        "orbit_radius": 42.196107552925746,
+        "near": 0.0487,
+        "far": 243.439
+      },
+      "quality": "R4 original procedural geometry and embedded surface maps; artistic approval pending",
+      "rights": "original procedural geometry; underlying franchise IP not cleared",
+      "event_anchors": [
+        {
+          "id": "w14-3",
+          "unit": "w14",
+          "title": "Doctor Strange (2016 film)",
+          "detail": "Stephen seeks Kamar-Taj"
+        },
+        {
+          "id": "w14-s3",
+          "unit": "w14",
+          "title": "Doctor Strange (2016 film)",
+          "detail": "Wong guards restricted books"
+        },
+        {
+          "id": "w28-4",
+          "unit": "w28",
+          "title": "Doctor Strange in the Multiverse of Madness",
+          "detail": "Strange warns Kamar-Taj"
+        },
+        {
+          "id": "w28-5",
+          "unit": "w28",
+          "title": "Doctor Strange in the Multiverse of Madness",
+          "detail": "Wanda attacks"
+        }
+      ],
+      "visual_accuracy": "interpretive stylized model; exact film architecture not verified",
+      "spoiler_policy": "Gate model and preview loading using title permissions for event IDs; unanchored models require editorial review.",
+      "approach": {
+        "target": [
+          0.0157,
+          1.5794,
+          -0.6837
+        ],
+        "view": "orbit",
+        "scale_policy": "Do not infer physical size from dimensions; use explicit scene placement scale."
+      },
+      "r3_triangle_count": 9984,
+      "image_count": 12,
+      "enriched": false,
+      "browser_capture": "qa/kamar_taj.png",
+      "asset_role": "existing_R4_study",
+      "capture_verified": true,
+      "browser_validation": "PASS: actual Chromium WebGL2 / SwiftShader draw and pixel readback"
+    },
+    {
+      "id": "westview",
+      "name": "Westview · Suburban street",
+      "kind": "environment",
+      "file": "models/westview.glb",
+      "preview": null,
+      "continuity": "MCU main screen continuity",
+      "event_ids": [
+        "w39.1-1",
+        "w39.1-4",
+        "w39.6-3",
+        "w39.6-6"
+      ],
+      "evidence": "event anchors; form is interpretive",
+      "description": "Period suburban houses, gardens, central road and boundary arc.",
+      "triangle_count": 12984,
+      "mesh_count": 26,
+      "bytes": 1691004,
+      "sha256": "02ece2b30661ee4e31d6c94d500fd43f4486e5902a2528baa059549c79bad058",
+      "bounds": [
+        [
+          -11.55301,
+          -2.0,
+          -8.86687
+        ],
+        [
+          11.5845,
+          2.412,
+          9.73661
+        ]
+      ],
+      "units": "normalized study units; not canon meters",
+      "up_axis": "Y",
+      "approach_axis": "+Z",
+      "camera": {
+        "target": [
+          0.015744686126708984,
+          0.2059999704360962,
+          0.43487119674682617
+        ],
+        "orbit_radius": 39.019483376580176,
+        "near": 0.045,
+        "far": 225.112
+      },
+      "quality": "R4 original procedural geometry and embedded surface maps; artistic approval pending",
+      "rights": "original procedural geometry; underlying franchise IP not cleared",
+      "event_anchors": [
+        {
+          "id": "w39.1-1",
+          "unit": "w39.1",
+          "title": "WandaVision • S1 E01 / Filmed Before a Live Studio Audience",
+          "detail": "The calendar shows a heart"
+        },
+        {
+          "id": "w39.1-4",
+          "unit": "w39.1",
+          "title": "WandaVision • S1 E01 / Filmed Before a Live Studio Audience",
+          "detail": "Wanda improvises dinner"
+        },
+        {
+          "id": "w39.6-3",
+          "unit": "w39.6",
+          "title": "WandaVision • S1 E06 / All-New Halloween Spooktacular!",
+          "detail": "Vision reaches the boundary"
+        },
+        {
+          "id": "w39.6-6",
+          "unit": "w39.6",
+          "title": "WandaVision • S1 E06 / All-New Halloween Spooktacular!",
+          "detail": "Wanda expands the Hex"
+        }
+      ],
+      "visual_accuracy": "interpretive stylized model; exact film architecture not verified",
+      "spoiler_policy": "Gate model and preview loading using title permissions for event IDs; unanchored models require editorial review.",
+      "approach": {
+        "target": [
+          0.0157,
+          0.206,
+          0.4349
+        ],
+        "view": "orbit",
+        "scale_policy": "Do not infer physical size from dimensions; use explicit scene placement scale."
+      },
+      "r3_triangle_count": 12984,
+      "image_count": 12,
+      "enriched": false,
+      "browser_capture": "qa/westview.png",
+      "asset_role": "existing_R4_study",
+      "capture_verified": true,
+      "browser_validation": "PASS: actual Chromium WebGL2 / SwiftShader draw and pixel readback"
+    },
+    {
+      "id": "knowhere",
+      "name": "Knowhere · Hollow celestial station",
+      "kind": "environment",
+      "file": "models/knowhere.glb",
+      "preview": null,
+      "continuity": "MCU main screen continuity",
+      "event_ids": [
+        "w10-5",
+        "w10-6",
+        "w32-1"
+      ],
+      "evidence": "event anchors; form is interpretive",
+      "description": "Irregular hollow skull silhouette with eye openings, cutaway market, docking struts.",
+      "triangle_count": 11180,
+      "mesh_count": 11,
+      "bytes": 1414336,
+      "sha256": "a19cb0f4f4614170a1b14b9ee202e9c1bbea4bf43bf7c12b1ebf4d85ab69cd5d",
+      "bounds": [
+        [
+          -11.0,
+          -5.0,
+          -6.0
+        ],
+        [
+          11.0,
+          9.06475,
+          6.0
+        ]
+      ],
+      "units": "normalized study units; not canon meters",
+      "up_axis": "Y",
+      "approach_axis": "+Z",
+      "camera": {
+        "target": [
+          0.0,
+          2.0323739051818848,
+          0.0
+        ],
+        "orbit_radius": 37.35814437760305,
+        "near": 0.0431,
+        "far": 215.528
+      },
+      "quality": "R4 original procedural geometry and embedded surface maps; artistic approval pending",
+      "rights": "original procedural geometry; underlying franchise IP not cleared",
+      "event_anchors": [
+        {
+          "id": "w10-5",
+          "unit": "w10",
+          "title": "Guardians of the Galaxy (film)",
+          "detail": "The Collector opens the Orb"
+        },
+        {
+          "id": "w10-6",
+          "unit": "w10",
+          "title": "Guardians of the Galaxy (film)",
+          "detail": "The Stone devastates his collection"
+        },
+        {
+          "id": "w32-1",
+          "unit": "w32",
+          "title": "Guardians of the Galaxy Vol. 3",
+          "detail": "Adam attacks Knowhere"
+        }
+      ],
+      "visual_accuracy": "interpretive stylized model; exact film architecture not verified",
+      "spoiler_policy": "Gate model and preview loading using title permissions for event IDs; unanchored models require editorial review.",
+      "approach": {
+        "target": [
+          0.0,
+          2.0324,
+          0.0
+        ],
+        "view": "orbit",
+        "scale_policy": "Do not infer physical size from dimensions; use explicit scene placement scale."
+      },
+      "r3_triangle_count": 11180,
+      "image_count": 6,
+      "enriched": false,
+      "browser_capture": "qa/knowhere.png",
+      "asset_role": "existing_R4_study",
+      "capture_verified": true,
+      "browser_validation": "PASS: actual Chromium WebGL2 / SwiftShader draw and pixel readback"
+    },
+    {
+      "id": "xavier_school",
+      "name": "Xavier’s School · Mansion and grounds",
+      "kind": "environment",
+      "file": "models/xavier_school.glb",
+      "preview": null,
+      "continuity": "Fox X-Men screen continuities; era variants not modeled",
+      "event_ids": [
+        "w55-5",
+        "w68-3",
+        "w68-8"
+      ],
+      "evidence": "event anchors; form is interpretive",
+      "description": "Limestone mansion, symmetrical wings, courtyard and underground access marker.",
+      "triangle_count": 16484,
+      "mesh_count": 18,
+      "bytes": 2091656,
+      "sha256": "b4747927d9ce7761dd6e431206e57eb032917f21edc74a6a1cfcab300e4998e8",
+      "bounds": [
+        [
+          -11.55301,
+          -2.0,
+          -8.86687
+        ],
+        [
+          11.5845,
+          4.732,
+          9.73661
+        ]
+      ],
+      "units": "normalized study units; not canon meters",
+      "up_axis": "Y",
+      "approach_axis": "+Z",
+      "camera": {
+        "target": [
+          0.015744686126708984,
+          1.3659999370574951,
+          0.43487119674682617
+        ],
+        "orbit_radius": 39.57541504763476,
+        "near": 0.0457,
+        "far": 228.32
+      },
+      "quality": "R4 original procedural geometry and embedded surface maps; artistic approval pending",
+      "rights": "original procedural geometry; underlying franchise IP not cleared",
+      "event_anchors": [
+        {
+          "id": "w55-5",
+          "unit": "w55",
+          "title": "X-Men (film)",
+          "detail": "The X-Men intervene"
+        },
+        {
+          "id": "w68-3",
+          "unit": "w68",
+          "title": "X-Men: Days of Future Past",
+          "detail": "Logan recruits Charles"
+        },
+        {
+          "id": "w68-8",
+          "unit": "w68",
+          "title": "X-Men: Days of Future Past",
+          "detail": "Logan wakes at a restored school"
+        }
+      ],
+      "visual_accuracy": "interpretive stylized model; exact film architecture not verified",
+      "spoiler_policy": "Gate model and preview loading using title permissions for event IDs; unanchored models require editorial review.",
+      "approach": {
+        "target": [
+          0.0157,
+          1.366,
+          0.4349
+        ],
+        "view": "orbit",
+        "scale_policy": "Do not infer physical size from dimensions; use explicit scene placement scale."
+      },
+      "r3_triangle_count": 16484,
+      "image_count": 14,
+      "enriched": false,
+      "browser_capture": "qa/xavier_school.png",
+      "asset_role": "existing_R4_study",
+      "capture_verified": true,
+      "browser_validation": "PASS: actual Chromium WebGL2 / SwiftShader draw and pixel readback"
+    },
+    {
+      "id": "quantum_realm",
+      "name": "Quantum Realm · Settlement",
+      "kind": "environment",
+      "file": "models/quantum_realm.glb",
+      "preview": null,
+      "continuity": "MCU main screen continuity",
+      "event_ids": [
+        "w20-6",
+        "w31-2",
+        "w31-7"
+      ],
+      "evidence": "event anchors; form is interpretive",
+      "description": "Folded mineral terrain, bulbous settlement and luminous anomalous forms.",
+      "triangle_count": 22848,
+      "mesh_count": 15,
+      "bytes": 2778920,
+      "sha256": "fffbee952a7ed2abe79ee088757b0bbfc32237174c7ab7916a9966c6cfbb5aad",
+      "bounds": [
+        [
+          -12.60328,
+          -4.0,
+          -9.85208
+        ],
+        [
+          12.63763,
+          4.015,
+          10.81846
+        ]
+      ],
+      "units": "normalized study units; not canon meters",
+      "up_axis": "Y",
+      "approach_axis": "+Z",
+      "camera": {
+        "target": [
+          0.017176151275634766,
+          0.0074999332427978516,
+          0.48319053649902344
+        ],
+        "orbit_radius": 43.67332615785901,
+        "near": 0.0504,
+        "far": 251.961
+      },
+      "quality": "R4 original procedural geometry and embedded surface maps; artistic approval pending",
+      "rights": "original procedural geometry; underlying franchise IP not cleared",
+      "event_anchors": [
+        {
+          "id": "w20-6",
+          "unit": "w20",
+          "title": "Ant-Man and the Wasp",
+          "detail": "Hank enters the realm"
+        },
+        {
+          "id": "w31-2",
+          "unit": "w31",
+          "title": "Ant-Man and the Wasp: Quantumania",
+          "detail": "The family enters the realm"
+        },
+        {
+          "id": "w31-7",
+          "unit": "w31",
+          "title": "Ant-Man and the Wasp: Quantumania",
+          "detail": "Residents revolt"
+        }
+      ],
+      "visual_accuracy": "interpretive stylized model; exact film architecture not verified",
+      "spoiler_policy": "Gate model and preview loading using title permissions for event IDs; unanchored models require editorial review.",
+      "approach": {
+        "target": [
+          0.0172,
+          0.0075,
+          0.4832
+        ],
+        "view": "orbit",
+        "scale_policy": "Do not infer physical size from dimensions; use explicit scene placement scale."
+      },
+      "r3_triangle_count": 22848,
+      "image_count": 10,
+      "enriched": false,
+      "browser_capture": "qa/quantum_realm.png",
+      "asset_role": "existing_R4_study",
+      "capture_verified": true,
+      "browser_validation": "PASS: actual Chromium WebGL2 / SwiftShader draw and pixel readback"
+    },
+    {
+      "id": "latveria",
+      "name": "Latveria · Mountain citadel",
+      "kind": "environment",
+      "file": "models/latveria.glb",
+      "preview": null,
+      "continuity": "Comics comparison only",
+      "event_ids": [],
+      "evidence": "WORLD_DESIGN_BIBLE.md: Fantastic Four Annual #2; Secret Wars (2015); not screen canon",
+      "description": "Mountain fortress, gothic masonry, industrial annex; comic-layer interpretation.",
+      "triangle_count": 7044,
+      "mesh_count": 14,
+      "bytes": 897564,
+      "sha256": "5e2c662d1980d9c76bd6e140859bd7c233cf04269a9d7b87b839ac702f0bdc55",
+      "bounds": [
+        [
+          -11.55301,
+          -4.0,
+          -10.7398
+        ],
+        [
+          11.5845,
+          6.2,
+          9.73661
+        ]
+      ],
+      "units": "normalized study units; not canon meters",
+      "up_axis": "Y",
+      "approach_axis": "+Z",
+      "camera": {
+        "target": [
+          0.015744686126708984,
+          1.0999999046325684,
+          -0.5015954971313477
+        ],
+        "orbit_radius": 42.29832747128307,
+        "near": 0.0488,
+        "far": 244.029
+      },
+      "quality": "R4 original procedural geometry and embedded surface maps; artistic approval pending",
+      "rights": "original procedural geometry; underlying franchise IP not cleared",
+      "event_anchors": [],
+      "visual_accuracy": "interpretive stylized model; exact film architecture not verified",
+      "spoiler_policy": "Gate model and preview loading using title permissions for event IDs; unanchored models require editorial review.",
+      "approach": {
+        "target": [
+          0.0157,
+          1.1,
+          -0.5016
+        ],
+        "view": "orbit",
+        "scale_policy": "Do not infer physical size from dimensions; use explicit scene placement scale."
+      },
+      "r3_triangle_count": 7044,
+      "image_count": 8,
+      "enriched": false,
+      "browser_capture": "qa/latveria.png",
+      "asset_role": "existing_R4_study",
+      "capture_verified": true,
+      "browser_validation": "PASS: actual Chromium WebGL2 / SwiftShader draw and pixel readback"
+    },
+    {
+      "id": "afghanistan_cave",
+      "name": "Afghanistan · Captivity cave",
+      "kind": "environment",
+      "file": "models/afghanistan_cave.glb",
+      "preview": null,
+      "continuity": "MCU main screen continuity",
+      "event_ids": [
+        "w1-1",
+        "w1-2",
+        "w1-4",
+        "w1-6"
+      ],
+      "evidence": "event anchors; form is interpretive",
+      "description": "Open cave cross-section with forge, workbench, armor assembly corner.",
+      "triangle_count": 8460,
+      "mesh_count": 9,
+      "bytes": 1380584,
+      "sha256": "5bf8644051abf39729de733b9400db6a9849401f2a734c7b6e662c84afe39eef",
+      "bounds": [
+        [
+          -8.02822,
+          -2.26349,
+          -6.11606
+        ],
+        [
+          7.90662,
+          5.13083,
+          5.0
+        ]
+      ],
+      "units": "normalized study units; not canon meters",
+      "up_axis": "Y",
+      "approach_axis": "+Z",
+      "camera": {
+        "target": [
+          -0.06080007553100586,
+          1.4336682558059692,
+          -0.5580308437347412
+        ],
+        "orbit_radius": 27.025057831577932,
+        "near": 0.0312,
+        "far": 155.914
+      },
+      "quality": "R4 original procedural geometry and embedded surface maps; artistic approval pending",
+      "rights": "original procedural geometry; underlying franchise IP not cleared",
+      "event_anchors": [
+        {
+          "id": "w1-1",
+          "unit": "w1",
+          "title": "Iron Man (2008 film)",
+          "detail": "Convoy ambush wounds Tony"
+        },
+        {
+          "id": "w1-2",
+          "unit": "w1",
+          "title": "Iron Man (2008 film)",
+          "detail": "Yinsen fits an electromagnet"
+        },
+        {
+          "id": "w1-4",
+          "unit": "w1",
+          "title": "Iron Man (2008 film)",
+          "detail": "Tony secretly builds armour"
+        },
+        {
+          "id": "w1-6",
+          "unit": "w1",
+          "title": "Iron Man (2008 film)",
+          "detail": "Tony escapes"
+        }
+      ],
+      "visual_accuracy": "interpretive stylized model; exact film architecture not verified",
+      "spoiler_policy": "Gate model and preview loading using title permissions for event IDs; unanchored models require editorial review.",
+      "approach": {
+        "target": [
+          -0.0608,
+          1.4337,
+          -0.558
+        ],
+        "view": "orbit",
+        "scale_policy": "Do not infer physical size from dimensions; use explicit scene placement scale."
+      },
+      "r3_triangle_count": 8460,
+      "image_count": 10,
+      "enriched": false,
+      "browser_capture": "qa/afghanistan_cave.png",
+      "asset_role": "existing_R4_study",
+      "capture_verified": true,
+      "browser_validation": "PASS: actual Chromium WebGL2 / SwiftShader draw and pixel readback"
+    },
+    {
+      "id": "avengers_compound",
+      "name": "Avengers Compound · Time-heist facility",
+      "kind": "environment",
+      "file": "models/avengers_compound.glb",
+      "preview": null,
+      "continuity": "MCU main screen continuity",
+      "event_ids": [
+        "w22-3",
+        "w22-4",
+        "w22-5"
+      ],
+      "evidence": "event anchors; form is interpretive",
+      "description": "Modern campus, hangar, training yard and quantum platform; original study layout.",
+      "triangle_count": 8024,
+      "mesh_count": 14,
+      "bytes": 1124164,
+      "sha256": "0ea739f15edf575ce47351ef59de51ec4340077d5454d0fc9224677b9277f07a",
+      "bounds": [
+        [
+          -12.60328,
+          -2.0,
+          -9.85208
+        ],
+        [
+          12.63763,
+          3.11,
+          10.81846
+        ]
+      ],
+      "units": "normalized study units; not canon meters",
+      "up_axis": "Y",
+      "approach_axis": "+Z",
+      "camera": {
+        "target": [
+          0.017176151275634766,
+          0.5549999475479126,
+          0.48319053649902344
+        ],
+        "orbit_radius": 42.929277751271876,
+        "near": 0.0495,
+        "far": 247.669
+      },
+      "quality": "R4 original procedural geometry and embedded surface maps; artistic approval pending",
+      "rights": "original procedural geometry; underlying franchise IP not cleared",
+      "event_anchors": [
+        {
+          "id": "w22-3",
+          "unit": "w22",
+          "title": "Avengers: Endgame",
+          "detail": "Scott returns"
+        },
+        {
+          "id": "w22-4",
+          "unit": "w22",
+          "title": "Avengers: Endgame",
+          "detail": "Scott proposes time travel"
+        },
+        {
+          "id": "w22-5",
+          "unit": "w22",
+          "title": "Avengers: Endgame",
+          "detail": "Tony solves navigation"
+        }
+      ],
+      "visual_accuracy": "interpretive stylized model; exact film architecture not verified",
+      "spoiler_policy": "Gate model and preview loading using title permissions for event IDs; unanchored models require editorial review.",
+      "approach": {
+        "target": [
+          0.0172,
+          0.555,
+          0.4832
+        ],
+        "view": "orbit",
+        "scale_policy": "Do not infer physical size from dimensions; use explicit scene placement scale."
+      },
+      "r3_triangle_count": 8024,
+      "image_count": 12,
+      "enriched": false,
+      "browser_capture": "qa/avengers_compound.png",
+      "asset_role": "existing_R4_study",
+      "capture_verified": true,
+      "browser_validation": "PASS: actual Chromium WebGL2 / SwiftShader draw and pixel readback"
+    },
+    {
+      "id": "avengers_compound_ruined",
+      "name": "Avengers Compound · Final battlefield",
+      "kind": "environment",
+      "file": "models/avengers_compound_ruined.glb",
+      "preview": null,
+      "continuity": "MCU main screen continuity",
+      "event_ids": [
+        "w22-10",
+        "w22-12",
+        "w22-13"
+      ],
+      "evidence": "event anchors; form is interpretive",
+      "description": "Earth final battle rubble, crater and breach portals.",
+      "triangle_count": 36080,
+      "mesh_count": 16,
+      "bytes": 4171968,
+      "sha256": "f8f85486781b03cb983462549f963a014b38bba8b13ef9fb0d9115a6865518b3",
+      "bounds": [
+        [
+          -12.60328,
+          -2.0,
+          -9.85208
+        ],
+        [
+          12.63763,
+          3.19277,
+          10.81846
+        ]
+      ],
+      "units": "normalized study units; not canon meters",
+      "up_axis": "Y",
+      "approach_axis": "+Z",
+      "camera": {
+        "target": [
+          0.017176151275634766,
+          0.5963863134384155,
+          0.48319053649902344
+        ],
+        "orbit_radius": 42.94606036675234,
+        "near": 0.0495,
+        "far": 247.657
+      },
+      "quality": "R4 original procedural geometry and embedded surface maps; artistic approval pending",
+      "rights": "original procedural geometry; underlying franchise IP not cleared",
+      "event_anchors": [
+        {
+          "id": "w22-10",
+          "unit": "w22",
+          "title": "Avengers: Endgame",
+          "detail": "Bruce snaps"
+        },
+        {
+          "id": "w22-12",
+          "unit": "w22",
+          "title": "Avengers: Endgame",
+          "detail": "Tony uses the Stones"
+        },
+        {
+          "id": "w22-13",
+          "unit": "w22",
+          "title": "Avengers: Endgame",
+          "detail": "Tony dies"
+        }
+      ],
+      "visual_accuracy": "interpretive stylized model; exact film architecture not verified",
+      "spoiler_policy": "Gate model and preview loading using title permissions for event IDs; unanchored models require editorial review.",
+      "approach": {
+        "target": [
+          0.0172,
+          0.55,
+          0.4832
+        ],
+        "view": "orbit",
+        "scale_policy": "Do not infer physical size from dimensions; use explicit scene placement scale.",
+        "crater_center": [
+          0,
+          0.15,
+          0
+        ],
+        "portal_group": "Arrival_portals"
+      },
+      "r3_triangle_count": 13484,
+      "image_count": 10,
+      "enriched": true,
+      "browser_capture": "qa/avengers_compound_ruined.png",
+      "asset_role": "existing_R4_study",
+      "capture_verified": true,
+      "browser_validation": "PASS: actual Chromium WebGL2 / SwiftShader draw and pixel readback"
+    },
+    {
+      "id": "titan",
+      "name": "Titan · Ruined alien city",
+      "kind": "environment",
+      "file": "models/titan.glb",
+      "preview": null,
+      "continuity": "MCU main screen continuity",
+      "event_ids": [
+        "w19-7",
+        "w19-8",
+        "w19-9",
+        "w19-s5"
+      ],
+      "evidence": "event anchors; form is interpretive",
+      "description": "Orange rocky world, fractured architectural rings, wrecked structures.",
+      "triangle_count": 32624,
+      "mesh_count": 14,
+      "bytes": 3867584,
+      "sha256": "538edcef1755c47c71f97795c6031cc8b374b17e669aaa0f9b9ff61572c05a04",
+      "bounds": [
+        [
+          -12.60328,
+          -3.0,
+          -9.85208
+        ],
+        [
+          12.63763,
+          5.53559,
+          10.81846
+        ]
+      ],
+      "units": "normalized study units; not canon meters",
+      "up_axis": "Y",
+      "approach_axis": "+Z",
+      "camera": {
+        "target": [
+          0.017176151275634766,
+          1.2677946090698242,
+          0.48319053649902344
+        ],
+        "orbit_radius": 43.83971441325912,
+        "near": 0.0506,
+        "far": 252.921
+      },
+      "quality": "R4 original procedural geometry and embedded surface maps; artistic approval pending",
+      "rights": "original procedural geometry; underlying franchise IP not cleared",
+      "event_anchors": [
+        {
+          "id": "w19-7",
+          "unit": "w19",
+          "title": "Avengers: Infinity War",
+          "detail": "Quill learns the truth"
+        },
+        {
+          "id": "w19-8",
+          "unit": "w19",
+          "title": "Avengers: Infinity War",
+          "detail": "Quill breaks the restraint"
+        },
+        {
+          "id": "w19-9",
+          "unit": "w19",
+          "title": "Avengers: Infinity War",
+          "detail": "Strange trades the Time Stone"
+        },
+        {
+          "id": "w19-s5",
+          "unit": "w19",
+          "title": "Avengers: Infinity War",
+          "detail": "Strange searches possible futures"
+        }
+      ],
+      "visual_accuracy": "interpretive stylized model; exact film architecture not verified",
+      "spoiler_policy": "Gate model and preview loading using title permissions for event IDs; unanchored models require editorial review.",
+      "approach": {
+        "target": [
+          0.0172,
+          1.2678,
+          0.4832
+        ],
+        "view": "orbit",
+        "scale_policy": "Do not infer physical size from dimensions; use explicit scene placement scale."
+      },
+      "r3_triangle_count": 11352,
+      "image_count": 8,
+      "enriched": true,
+      "browser_capture": "qa/titan.png",
+      "asset_role": "existing_R4_study",
+      "capture_verified": true,
+      "browser_validation": "PASS: actual Chromium WebGL2 / SwiftShader draw and pixel readback"
+    },
+    {
+      "id": "vormir",
+      "name": "Vormir · Soul Stone precipice",
+      "kind": "environment",
+      "file": "models/vormir.glb",
+      "preview": null,
+      "continuity": "MCU main screen continuity",
+      "event_ids": [
+        "w19-5",
+        "w19-6",
+        "w22-8",
+        "w22-9"
+      ],
+      "evidence": "event anchors; form is interpretive",
+      "description": "Isolated high plateau, twin monoliths and a deep ravine.",
+      "triangle_count": 5732,
+      "mesh_count": 7,
+      "bytes": 939952,
+      "sha256": "dcec3567aa28e2a2da5e1329e57143c913c915b1dd38c8057d77fe0ac99d0e5f",
+      "bounds": [
+        [
+          -11.55301,
+          -7.0,
+          -9.69178
+        ],
+        [
+          11.5845,
+          4.90176,
+          8.65477
+        ]
+      ],
+      "units": "normalized study units; not canon meters",
+      "up_axis": "Y",
+      "approach_axis": "+Z",
+      "camera": {
+        "target": [
+          0.015744686126708984,
+          -1.0491220951080322,
+          -0.5185084342956543
+        ],
+        "orbit_radius": 41.38804377351212,
+        "near": 0.0478,
+        "far": 238.777
+      },
+      "quality": "R4 original procedural geometry and embedded surface maps; artistic approval pending",
+      "rights": "original procedural geometry; underlying franchise IP not cleared",
+      "event_anchors": [
+        {
+          "id": "w19-5",
+          "unit": "w19",
+          "title": "Avengers: Infinity War",
+          "detail": "Gamora reveals Vormir"
+        },
+        {
+          "id": "w19-6",
+          "unit": "w19",
+          "title": "Avengers: Infinity War",
+          "detail": "Thanos sacrifices her"
+        },
+        {
+          "id": "w22-8",
+          "unit": "w22",
+          "title": "Avengers: Endgame",
+          "detail": "Natasha sacrifices herself"
+        },
+        {
+          "id": "w22-9",
+          "unit": "w22",
+          "title": "Avengers: Endgame",
+          "detail": "Clint secures the Stone"
+        }
+      ],
+      "visual_accuracy": "interpretive stylized model; exact film architecture not verified",
+      "spoiler_policy": "Gate model and preview loading using title permissions for event IDs; unanchored models require editorial review.",
+      "approach": {
+        "target": [
+          0.0157,
+          -1.0491,
+          -0.5185
+        ],
+        "view": "orbit",
+        "scale_policy": "Do not infer physical size from dimensions; use explicit scene placement scale."
+      },
+      "r3_triangle_count": 5732,
+      "image_count": 4,
+      "enriched": false,
+      "browser_capture": "qa/vormir.png",
+      "asset_role": "existing_R4_study",
+      "capture_verified": true,
+      "browser_validation": "PASS: actual Chromium WebGL2 / SwiftShader draw and pixel readback"
+    },
+    {
+      "id": "thanos_garden",
+      "name": "The Garden · Thanos retirement farm",
+      "kind": "environment",
+      "file": "models/thanos_garden.glb",
+      "preview": null,
+      "continuity": "MCU main screen continuity",
+      "event_ids": [
+        "w22-1",
+        "w22-2"
+      ],
+      "evidence": "event anchors; form is interpretive",
+      "description": "Remote cultivated landscape, simple dwelling, terraces and mountains.",
+      "triangle_count": 18184,
+      "mesh_count": 15,
+      "bytes": 2499768,
+      "sha256": "7c4b763fe8c9ac4acc9fc610aa8a5e1d60e95c5e5f4d4a7df80ff7b6fdd91e17",
+      "bounds": [
+        [
+          -11.55301,
+          -3.0,
+          -10.42661
+        ],
+        [
+          11.5845,
+          4.67226,
+          9.73661
+        ]
+      ],
+      "units": "normalized study units; not canon meters",
+      "up_axis": "Y",
+      "approach_axis": "+Z",
+      "camera": {
+        "target": [
+          0.015744686126708984,
+          0.836127519607544,
+          -0.3449993133544922
+        ],
+        "orbit_radius": 41.125294676682685,
+        "near": 0.0475,
+        "far": 237.261
+      },
+      "quality": "R4 original procedural geometry and embedded surface maps; artistic approval pending",
+      "rights": "original procedural geometry; underlying franchise IP not cleared",
+      "event_anchors": [
+        {
+          "id": "w22-1",
+          "unit": "w22",
+          "title": "Avengers: Endgame",
+          "detail": "Thanos destroys the Stones"
+        },
+        {
+          "id": "w22-2",
+          "unit": "w22",
+          "title": "Avengers: Endgame",
+          "detail": "Thor kills Thanos"
+        }
+      ],
+      "visual_accuracy": "interpretive stylized model; exact film architecture not verified",
+      "spoiler_policy": "Gate model and preview loading using title permissions for event IDs; unanchored models require editorial review.",
+      "approach": {
+        "target": [
+          0.0157,
+          0.8361,
+          -0.345
+        ],
+        "view": "orbit",
+        "scale_policy": "Do not infer physical size from dimensions; use explicit scene placement scale."
+      },
+      "r3_triangle_count": 18184,
+      "image_count": 14,
+      "enriched": false,
+      "browser_capture": "qa/thanos_garden.png",
+      "asset_role": "existing_R4_study",
+      "capture_verified": true,
+      "browser_validation": "PASS: actual Chromium WebGL2 / SwiftShader draw and pixel readback"
+    },
+    {
+      "id": "stark_lakeside_cabin",
+      "name": "Stark family · Lakeside cabin",
+      "kind": "environment",
+      "file": "models/stark_lakeside_cabin.glb",
+      "preview": null,
+      "continuity": "MCU main screen continuity",
+      "event_ids": [
+        "w22-s3",
+        "w22-s7",
+        "w22-13"
+      ],
+      "evidence": "event anchors; form is interpretive",
+      "description": "Wood cabin, porch, dock, lake and trees; distinct from Malibu.",
+      "triangle_count": 7952,
+      "mesh_count": 18,
+      "bytes": 1018492,
+      "sha256": "0fa8e36a5ac6238c6372308439f5ab143958e05455aa323781ff76abc464b28a",
+      "bounds": [
+        [
+          -10.50273,
+          -2.0,
+          -7.88166
+        ],
+        [
+          10.53136,
+          3.5,
+          11.0
+        ]
+      ],
+      "units": "normalized study units; not canon meters",
+      "up_axis": "Y",
+      "approach_axis": "+Z",
+      "camera": {
+        "target": [
+          0.014313220977783203,
+          0.75,
+          1.559169054031372
+        ],
+        "orbit_radius": 37.43458971998389,
+        "near": 0.0432,
+        "far": 215.969
+      },
+      "quality": "R4 original procedural geometry and embedded surface maps; artistic approval pending",
+      "rights": "original procedural geometry; underlying franchise IP not cleared",
+      "event_anchors": [
+        {
+          "id": "w22-s3",
+          "unit": "w22",
+          "title": "Avengers: Endgame",
+          "detail": "Morgan tries a helmet"
+        },
+        {
+          "id": "w22-s7",
+          "unit": "w22",
+          "title": "Avengers: Endgame",
+          "detail": "The family floats the old reactor"
+        },
+        {
+          "id": "w22-13",
+          "unit": "w22",
+          "title": "Avengers: Endgame",
+          "detail": "Tony dies"
+        }
+      ],
+      "visual_accuracy": "interpretive stylized model; exact film architecture not verified",
+      "spoiler_policy": "Gate model and preview loading using title permissions for event IDs; unanchored models require editorial review.",
+      "approach": {
+        "target": [
+          0.0143,
+          0.75,
+          1.5592
+        ],
+        "view": "orbit",
+        "scale_policy": "Do not infer physical size from dimensions; use explicit scene placement scale."
+      },
+      "r3_triangle_count": 7952,
+      "image_count": 12,
+      "enriched": false,
+      "browser_capture": "qa/stark_lakeside_cabin.png",
+      "asset_role": "existing_R4_study",
+      "capture_verified": true,
+      "browser_validation": "PASS: actual Chromium WebGL2 / SwiftShader draw and pixel readback"
+    },
+    {
+      "id": "talokan",
+      "name": "Talokan · Underwater city",
+      "kind": "environment",
+      "file": "models/talokan.glb",
+      "preview": null,
+      "continuity": "MCU main screen continuity",
+      "event_ids": [
+        "w30-5",
+        "w30-s4",
+        "w30-11"
+      ],
+      "evidence": "event anchors; form is interpretive",
+      "description": "Submerged stone terraces, stepped temple, aquatic flora and luminous central sun.",
+      "triangle_count": 9296,
+      "mesh_count": 11,
+      "bytes": 1369684,
+      "sha256": "a74780c521f7de65185b9a3f647824a17730aceaf152c469e01f254d0ca2251d",
+      "bounds": [
+        [
+          -11.55301,
+          -3.0,
+          -8.86687
+        ],
+        [
+          11.5845,
+          6.1,
+          9.73661
+        ]
+      ],
+      "units": "normalized study units; not canon meters",
+      "up_axis": "Y",
+      "approach_axis": "+Z",
+      "camera": {
+        "target": [
+          0.015744686126708984,
+          1.5499999523162842,
+          0.43487119674682617
+        ],
+        "orbit_radius": 40.36795602409976,
+        "near": 0.0466,
+        "far": 232.892
+      },
+      "quality": "R4 original procedural geometry and embedded surface maps; artistic approval pending",
+      "rights": "original procedural geometry; underlying franchise IP not cleared",
+      "event_anchors": [
+        {
+          "id": "w30-5",
+          "unit": "w30",
+          "title": "Black Panther: Wakanda Forever",
+          "detail": "Talokan takes both women"
+        },
+        {
+          "id": "w30-s4",
+          "unit": "w30",
+          "title": "Black Panther: Wakanda Forever",
+          "detail": "Namor shows Shuri his home"
+        },
+        {
+          "id": "w30-11",
+          "unit": "w30",
+          "title": "Black Panther: Wakanda Forever",
+          "detail": "Namor yields"
+        }
+      ],
+      "visual_accuracy": "interpretive stylized model; exact film architecture not verified",
+      "spoiler_policy": "Gate model and preview loading using title permissions for event IDs; unanchored models require editorial review.",
+      "approach": {
+        "target": [
+          0.0157,
+          1.55,
+          0.4349
+        ],
+        "view": "orbit",
+        "scale_policy": "Do not infer physical size from dimensions; use explicit scene placement scale."
+      },
+      "r3_triangle_count": 9296,
+      "image_count": 12,
+      "enriched": false,
+      "browser_capture": "qa/talokan.png",
+      "asset_role": "existing_R4_study",
+      "capture_verified": true,
+      "browser_validation": "PASS: actual Chromium WebGL2 / SwiftShader draw and pixel readback"
+    },
+    {
+      "id": "sokovia",
+      "name": "Sokovia · Lifted city",
+      "kind": "environment",
+      "file": "models/sokovia.glb",
+      "preview": null,
+      "continuity": "MCU main screen continuity",
+      "event_ids": [
+        "w11-9",
+        "w11-10",
+        "w11-11"
+      ],
+      "evidence": "event anchors; form is interpretive",
+      "description": "Suspended fractured town with central church square and exposed geological underside.",
+      "triangle_count": 8744,
+      "mesh_count": 13,
+      "bytes": 1078404,
+      "sha256": "a05d8cd4080f7195b19caf160e03c47abcc5fb0454eb1b882b5071d56ae5cec4",
+      "bounds": [
+        [
+          -10.50273,
+          -6.0,
+          -8.86687
+        ],
+        [
+          10.53136,
+          5.0,
+          9.73661
+        ]
+      ],
+      "units": "normalized study units; not canon meters",
+      "up_axis": "Y",
+      "approach_axis": "+Z",
+      "camera": {
+        "target": [
+          0.014313220977783203,
+          -0.5,
+          0.43487119674682617
+        ],
+        "orbit_radius": 39.205782182717805,
+        "near": 0.0452,
+        "far": 226.187
+      },
+      "quality": "R4 original procedural geometry and embedded surface maps; artistic approval pending",
+      "rights": "original procedural geometry; underlying franchise IP not cleared",
+      "event_anchors": [
+        {
+          "id": "w11-9",
+          "unit": "w11",
+          "title": "Avengers: Age of Ultron",
+          "detail": "Ultron lifts Sokovia"
+        },
+        {
+          "id": "w11-10",
+          "unit": "w11",
+          "title": "Avengers: Age of Ultron",
+          "detail": "Pietro shields Clint"
+        },
+        {
+          "id": "w11-11",
+          "unit": "w11",
+          "title": "Avengers: Age of Ultron",
+          "detail": "Avengers destroy the falling city"
+        }
+      ],
+      "visual_accuracy": "interpretive stylized model; exact film architecture not verified",
+      "spoiler_policy": "Gate model and preview loading using title permissions for event IDs; unanchored models require editorial review.",
+      "approach": {
+        "target": [
+          0.0143,
+          -0.5,
+          0.4349
+        ],
+        "view": "orbit",
+        "scale_policy": "Do not infer physical size from dimensions; use explicit scene placement scale."
+      },
+      "r3_triangle_count": 8744,
+      "image_count": 12,
+      "enriched": false,
+      "browser_capture": "qa/sokovia.png",
+      "asset_role": "existing_R4_study",
+      "capture_verified": true,
+      "browser_validation": "PASS: actual Chromium WebGL2 / SwiftShader draw and pixel readback"
+    },
+    {
+      "id": "sakaar",
+      "name": "Sakaar · Grandmaster arena",
+      "kind": "environment",
+      "file": "models/sakaar.glb",
+      "preview": null,
+      "continuity": "MCU main screen continuity",
+      "event_ids": [
+        "w17-5",
+        "w17-6",
+        "w17-7"
+      ],
+      "evidence": "event anchors; form is interpretive",
+      "description": "Radial arena, multicolored scavenger towers and stepped seating.",
+      "triangle_count": 11296,
+      "mesh_count": 11,
+      "bytes": 1391692,
+      "sha256": "77ecb53aa03aeac75b6bea861591170ebb3ecc5c84497711f6048c70e649296e",
+      "bounds": [
+        [
+          -11.55301,
+          -3.0,
+          -8.86687
+        ],
+        [
+          11.5845,
+          6.5778,
+          9.73661
+        ]
+      ],
+      "units": "normalized study units; not canon meters",
+      "up_axis": "Y",
+      "approach_axis": "+Z",
+      "camera": {
+        "target": [
+          0.015744686126708984,
+          1.7888996601104736,
+          0.43487119674682617
+        ],
+        "orbit_radius": 40.554331973170285,
+        "near": 0.0468,
+        "far": 233.967
+      },
+      "quality": "R4 original procedural geometry and embedded surface maps; artistic approval pending",
+      "rights": "original procedural geometry; underlying franchise IP not cleared",
+      "event_anchors": [
+        {
+          "id": "w17-5",
+          "unit": "w17",
+          "title": "Thor: Ragnarok",
+          "detail": "Thor lands on Sakaar"
+        },
+        {
+          "id": "w17-6",
+          "unit": "w17",
+          "title": "Thor: Ragnarok",
+          "detail": "Thor faces Hulk"
+        },
+        {
+          "id": "w17-7",
+          "unit": "w17",
+          "title": "Thor: Ragnarok",
+          "detail": "Valkyrie joins the escape"
+        }
+      ],
+      "visual_accuracy": "interpretive stylized model; exact film architecture not verified",
+      "spoiler_policy": "Gate model and preview loading using title permissions for event IDs; unanchored models require editorial review.",
+      "approach": {
+        "target": [
+          0.0157,
+          1.7889,
+          0.4349
+        ],
+        "view": "orbit",
+        "scale_policy": "Do not infer physical size from dimensions; use explicit scene placement scale."
+      },
+      "r3_triangle_count": 11296,
+      "image_count": 10,
+      "enriched": false,
+      "browser_capture": "qa/sakaar.png",
+      "asset_role": "existing_R4_study",
+      "capture_verified": true,
+      "browser_validation": "PASS: actual Chromium WebGL2 / SwiftShader draw and pixel readback"
+    },
+    {
+      "id": "jotunheim",
+      "name": "Jotunheim · Frost Giant realm",
+      "kind": "environment",
+      "file": "models/jotunheim.glb",
+      "preview": null,
+      "continuity": "MCU main screen continuity",
+      "event_ids": [
+        "w4-2",
+        "w4-5"
+      ],
+      "evidence": "event anchors; form is interpretive",
+      "description": "Icy ridges, ruined fortress, crystalline bridges.",
+      "triangle_count": 7772,
+      "mesh_count": 9,
+      "bytes": 765452,
+      "sha256": "21b2d3ecfcece90cf02fadfb3d02f70143234a12c7ebb810137a953a88181784",
+      "bounds": [
+        [
+          -12.74469,
+          -4.0,
+          -10.80388
+        ],
+        [
+          12.10732,
+          6.58398,
+          9.73661
+        ]
+      ],
+      "units": "normalized study units; not canon meters",
+      "up_axis": "Y",
+      "approach_axis": "+Z",
+      "camera": {
+        "target": [
+          -0.31868600845336914,
+          1.2919905185699463,
+          -0.5336360931396484
+        ],
+        "orbit_radius": 44.11493398818579,
+        "near": 0.0509,
+        "far": 254.509
+      },
+      "quality": "R4 original procedural geometry and embedded surface maps; artistic approval pending",
+      "rights": "original procedural geometry; underlying franchise IP not cleared",
+      "event_anchors": [
+        {
+          "id": "w4-2",
+          "unit": "w4",
+          "title": "Thor (film)",
+          "detail": "Thor invades Jotunheim"
+        },
+        {
+          "id": "w4-5",
+          "unit": "w4",
+          "title": "Thor (film)",
+          "detail": "Loki learns his parentage"
+        }
+      ],
+      "visual_accuracy": "interpretive stylized model; exact film architecture not verified",
+      "spoiler_policy": "Gate model and preview loading using title permissions for event IDs; unanchored models require editorial review.",
+      "approach": {
+        "target": [
+          -0.3187,
+          1.292,
+          -0.5336
+        ],
+        "view": "orbit",
+        "scale_policy": "Do not infer physical size from dimensions; use explicit scene placement scale."
+      },
+      "r3_triangle_count": 7772,
+      "image_count": 4,
+      "enriched": false,
+      "browser_capture": "qa/jotunheim.png",
+      "asset_role": "existing_R4_study",
+      "capture_verified": true,
+      "browser_validation": "PASS: actual Chromium WebGL2 / SwiftShader draw and pixel readback"
+    },
+    {
+      "id": "xandar",
+      "name": "Xandar · Nova city",
+      "kind": "environment",
+      "file": "models/xandar.glb",
+      "preview": null,
+      "continuity": "MCU main screen continuity",
+      "event_ids": [
+        "w10-8",
+        "w10-9",
+        "w10-10"
+      ],
+      "evidence": "event anchors; form is interpretive",
+      "description": "Radiating white city, central ring plaza and Nova-inspired defense craft.",
+      "triangle_count": 8800,
+      "mesh_count": 8,
+      "bytes": 1180444,
+      "sha256": "acaeffa81180d4cb4fc92afb0f6b324004003adcec84c5dd2936f891d8c78220",
+      "bounds": [
+        [
+          -11.55301,
+          -2.0,
+          -8.86687
+        ],
+        [
+          11.5845,
+          4.25579,
+          9.73661
+        ]
+      ],
+      "units": "normalized study units; not canon meters",
+      "up_axis": "Y",
+      "approach_axis": "+Z",
+      "camera": {
+        "target": [
+          0.015744686126708984,
+          1.1278934478759766,
+          0.43487119674682617
+        ],
+        "orbit_radius": 39.44313509680383,
+        "near": 0.0455,
+        "far": 227.557
+      },
+      "quality": "R4 original procedural geometry and embedded surface maps; artistic approval pending",
+      "rights": "original procedural geometry; underlying franchise IP not cleared",
+      "event_anchors": [
+        {
+          "id": "w10-8",
+          "unit": "w10",
+          "title": "Guardians of the Galaxy (film)",
+          "detail": "Guardians defend Xandar"
+        },
+        {
+          "id": "w10-9",
+          "unit": "w10",
+          "title": "Guardians of the Galaxy (film)",
+          "detail": "Quill shares the burden"
+        },
+        {
+          "id": "w10-10",
+          "unit": "w10",
+          "title": "Guardians of the Galaxy (film)",
+          "detail": "Ronan disintegrates"
+        }
+      ],
+      "visual_accuracy": "interpretive stylized model; exact film architecture not verified",
+      "spoiler_policy": "Gate model and preview loading using title permissions for event IDs; unanchored models require editorial review.",
+      "approach": {
+        "target": [
+          0.0157,
+          1.1279,
+          0.4349
+        ],
+        "view": "orbit",
+        "scale_policy": "Do not infer physical size from dimensions; use explicit scene placement scale."
+      },
+      "r3_triangle_count": 8800,
+      "image_count": 10,
+      "enriched": false,
+      "browser_capture": "qa/xandar.png",
+      "asset_role": "existing_R4_study",
+      "capture_verified": true,
+      "browser_validation": "PASS: actual Chromium WebGL2 / SwiftShader draw and pixel readback"
+    },
+    {
+      "id": "sanctum",
+      "name": "New York · Sanctum Sanctorum",
+      "kind": "environment",
+      "file": "models/sanctum.glb",
+      "preview": null,
+      "continuity": "MCU main screen continuity",
+      "event_ids": [
+        "w14-6",
+        "w14-s5",
+        "w19-s1",
+        "w27-2"
+      ],
+      "evidence": "event anchors; form is interpretive",
+      "description": "Brownstone façade, round window, roof, and open mystic library cutaway.",
+      "triangle_count": 3244,
+      "mesh_count": 11,
+      "bytes": 639420,
+      "sha256": "afd4c929c65e24e42ff5e20fbf3691fcacdc69dc3594f4dbfe0b4fa46cfbf1e9",
+      "bounds": [
+        [
+          -4.5,
+          -0.8,
+          -4.0
+        ],
+        [
+          4.5,
+          4.65,
+          4.0
+        ]
+      ],
+      "units": "normalized study units; not canon meters",
+      "up_axis": "Y",
+      "approach_axis": "+Z",
+      "camera": {
+        "target": [
+          0.0,
+          1.9250000417232513,
+          0.0
+        ],
+        "orbit_radius": 17.182759585595058,
+        "near": 0.0198,
+        "far": 99.131
+      },
+      "quality": "R4 original procedural geometry and embedded surface maps; artistic approval pending",
+      "rights": "original procedural geometry; underlying franchise IP not cleared",
+      "event_anchors": [
+        {
+          "id": "w14-6",
+          "unit": "w14",
+          "title": "Doctor Strange (2016 film)",
+          "detail": "Kaecilius attacks the sanctums"
+        },
+        {
+          "id": "w14-s5",
+          "unit": "w14",
+          "title": "Doctor Strange (2016 film)",
+          "detail": "The cloak chooses Stephen"
+        },
+        {
+          "id": "w19-s1",
+          "unit": "w19",
+          "title": "Avengers: Infinity War",
+          "detail": "Bruce crashes through the roof"
+        },
+        {
+          "id": "w27-2",
+          "unit": "w27",
+          "title": "Spider-Man: No Way Home",
+          "detail": "Peter asks Strange for help"
+        }
+      ],
+      "visual_accuracy": "interpretive stylized model; exact film architecture not verified",
+      "spoiler_policy": "Gate model and preview loading using title permissions for event IDs; unanchored models require editorial review.",
+      "approach": {
+        "target": [
+          0.0,
+          1.925,
+          0.0
+        ],
+        "view": "orbit",
+        "scale_policy": "Do not infer physical size from dimensions; use explicit scene placement scale."
+      },
+      "r3_triangle_count": 3244,
+      "image_count": 8,
+      "enriched": false,
+      "browser_capture": "qa/sanctum.png",
+      "asset_role": "existing_R4_study",
+      "capture_verified": true,
+      "browser_validation": "PASS: actual Chromium WebGL2 / SwiftShader draw and pixel readback"
+    },
+    {
+      "id": "leipzig_airport",
+      "name": "Leipzig · Airport confrontation",
+      "kind": "environment",
+      "file": "models/leipzig_airport.glb",
+      "preview": null,
+      "continuity": "MCU main screen continuity",
+      "event_ids": [
+        "w13-8"
+      ],
+      "evidence": "event anchors; form is interpretive",
+      "description": "Airport apron, terminal, runway markings and parked aircraft.",
+      "triangle_count": 2560,
+      "mesh_count": 11,
+      "bytes": 481276,
+      "sha256": "ecabb09b40b969642f302af8614d97c01acd589851d9b24045b3ea791a00789b",
+      "bounds": [
+        [
+          -10.0,
+          -0.8,
+          -7.5
+        ],
+        [
+          10.0,
+          2.71,
+          7.5
+        ]
+      ],
+      "units": "normalized study units; not canon meters",
+      "up_axis": "Y",
+      "approach_axis": "+Z",
+      "camera": {
+        "target": [
+          0.0,
+          0.9550000131130219,
+          0.0
+        ],
+        "orbit_radius": 32.81875941582795,
+        "near": 0.0379,
+        "far": 189.339
+      },
+      "quality": "R4 original procedural geometry and embedded surface maps; artistic approval pending",
+      "rights": "original procedural geometry; underlying franchise IP not cleared",
+      "event_anchors": [
+        {
+          "id": "w13-8",
+          "unit": "w13",
+          "title": "Captain America: Civil War",
+          "detail": "Teams clash at Leipzig"
+        }
+      ],
+      "visual_accuracy": "interpretive stylized model; exact film architecture not verified",
+      "spoiler_policy": "Gate model and preview loading using title permissions for event IDs; unanchored models require editorial review.",
+      "approach": {
+        "target": [
+          0.0,
+          0.955,
+          0.0
+        ],
+        "view": "orbit",
+        "scale_policy": "Do not infer physical size from dimensions; use explicit scene placement scale."
+      },
+      "r3_triangle_count": 2560,
+      "image_count": 8,
+      "enriched": false,
+      "browser_capture": "qa/leipzig_airport.png",
+      "asset_role": "existing_R4_study",
+      "capture_verified": true,
+      "browser_validation": "PASS: actual Chromium WebGL2 / SwiftShader draw and pixel readback"
+    },
+    {
+      "id": "temporal_loom",
+      "name": "TVA · Temporal Loom chamber",
+      "kind": "environment",
+      "file": "models/temporal_loom.glb",
+      "preview": null,
+      "continuity": "TVA / escaped 2012 Loki branch",
+      "event_ids": [
+        "w49.6-1",
+        "w49.6-3",
+        "w49.6-6",
+        "w49.6-7"
+      ],
+      "evidence": "event anchors; form is interpretive",
+      "description": "Concentric temporal machine, approach gangway and independent branching streams.",
+      "triangle_count": 15960,
+      "mesh_count": 7,
+      "bytes": 1921484,
+      "sha256": "f38a5eef5e9dfc8a98cef587a98a30bf563a36ac29a3632096e3a425c3f0c446",
+      "bounds": [
+        [
+          -7.0,
+          -0.8,
+          -8.41671
+        ],
+        [
+          7.0,
+          6.07,
+          6.0
+        ]
+      ],
+      "units": "normalized study units; not canon meters",
+      "up_axis": "Y",
+      "approach_axis": "+Z",
+      "camera": {
+        "target": [
+          0.0,
+          2.635000079870224,
+          -1.2083563804626465
+        ],
+        "orbit_radius": 27.608967398425566,
+        "near": 0.0319,
+        "far": 159.283
+      },
+      "quality": "R4 original procedural geometry and embedded surface maps; artistic approval pending",
+      "rights": "original procedural geometry; underlying franchise IP not cleared",
+      "event_anchors": [
+        {
+          "id": "w49.6-1",
+          "unit": "w49.6",
+          "title": "Loki • S2 E06 / Glorious Purpose",
+          "detail": "Loki repeats the repair"
+        },
+        {
+          "id": "w49.6-3",
+          "unit": "w49.6",
+          "title": "Loki • S2 E06 / Glorious Purpose",
+          "detail": "Infinite growth defeats the fix"
+        },
+        {
+          "id": "w49.6-6",
+          "unit": "w49.6",
+          "title": "Loki • S2 E06 / Glorious Purpose",
+          "detail": "Loki destroys the Loom"
+        },
+        {
+          "id": "w49.6-7",
+          "unit": "w49.6",
+          "title": "Loki • S2 E06 / Glorious Purpose",
+          "detail": "Loki sustains the branches"
+        }
+      ],
+      "visual_accuracy": "interpretive stylized model; exact film architecture not verified",
+      "spoiler_policy": "Gate model and preview loading using title permissions for event IDs; unanchored models require editorial review.",
+      "approach": {
+        "target": [
+          0.0,
+          2.635,
+          -1.2084
+        ],
+        "view": "orbit",
+        "scale_policy": "Do not infer physical size from dimensions; use explicit scene placement scale.",
+        "gangway": [
+          0,
+          1.6,
+          5
+        ],
+        "loom_center": [
+          0,
+          3.2,
+          0
+        ]
+      },
+      "r3_triangle_count": 15960,
+      "image_count": 6,
+      "enriched": false,
+      "browser_capture": "qa/temporal_loom.png",
+      "asset_role": "existing_R4_study",
+      "capture_verified": true,
+      "browser_validation": "PASS: actual Chromium WebGL2 / SwiftShader draw and pixel readback"
+    },
+    {
+      "id": "statesman",
+      "name": "Statesman · Asgard refugee vessel",
+      "kind": "vehicle",
+      "file": "models/statesman.glb",
+      "preview": null,
+      "continuity": "MCU main screen continuity",
+      "event_ids": [
+        "w17-8",
+        "w17-s7",
+        "w19-1",
+        "w19-2"
+      ],
+      "evidence": "event anchors; form is interpretive",
+      "description": "Long refugee ship with engine nacelles, layered hull, observation spine.",
+      "triangle_count": 4284,
+      "mesh_count": 6,
+      "bytes": 517236,
+      "sha256": "8d46e8268b271ac7be2ce825453d76878f52dc26e4edfc4336671d7e367ad2ff",
+      "bounds": [
+        [
+          -3.08,
+          -1.25,
+          -5.8
+        ],
+        [
+          3.08,
+          1.375,
+          5.8
+        ]
+      ],
+      "units": "normalized study units; not canon meters",
+      "up_axis": "Y",
+      "approach_axis": "+Z",
+      "camera": {
+        "target": [
+          0.0,
+          0.0625,
+          0.0
+        ],
+        "orbit_radius": 17.412054216250976,
+        "near": 0.0201,
+        "far": 100.454
+      },
+      "quality": "R4 original procedural geometry and embedded surface maps; artistic approval pending",
+      "rights": "original procedural geometry; underlying franchise IP not cleared",
+      "event_anchors": [
+        {
+          "id": "w17-8",
+          "unit": "w17",
+          "title": "Thor: Ragnarok",
+          "detail": "Heimdall leads refugees"
+        },
+        {
+          "id": "w17-s7",
+          "unit": "w17",
+          "title": "Thor: Ragnarok",
+          "detail": "Survivors choose Earth"
+        },
+        {
+          "id": "w19-1",
+          "unit": "w19",
+          "title": "Avengers: Infinity War",
+          "detail": "Thanos takes the cube"
+        },
+        {
+          "id": "w19-2",
+          "unit": "w19",
+          "title": "Avengers: Infinity War",
+          "detail": "Thanos kills Loki"
+        }
+      ],
+      "visual_accuracy": "interpretive stylized model; exact film architecture not verified",
+      "spoiler_policy": "Gate model and preview loading using title permissions for event IDs; unanchored models require editorial review.",
+      "approach": {
+        "target": [
+          0.0,
+          0.0625,
+          0.0
+        ],
+        "view": "orbit",
+        "scale_policy": "Do not infer physical size from dimensions; use explicit scene placement scale."
+      },
+      "r3_triangle_count": 4284,
+      "image_count": 6,
+      "enriched": false,
+      "browser_capture": "qa/statesman.png",
+      "asset_role": "existing_R4_study",
+      "capture_verified": true,
+      "browser_validation": "PASS: actual Chromium WebGL2 / SwiftShader draw and pixel readback"
+    },
+    {
+      "id": "sanctuary_ii",
+      "name": "Sanctuary II · Thanos warship",
+      "kind": "vehicle",
+      "file": "models/sanctuary_ii.glb",
+      "preview": null,
+      "continuity": "MCU main screen continuity",
+      "event_ids": [
+        "w19-1",
+        "w22-11",
+        "w22-12"
+      ],
+      "evidence": "event anchors; silhouette interpretive, not a screen-accurate replica",
+      "description": "Broad crescent warship, segmented hull, armored spine and thruster banks.",
+      "triangle_count": 12720,
+      "mesh_count": 5,
+      "bytes": 1449788,
+      "sha256": "671b5dd2d35b94023925b699e2cd4e0708ea5153b839a75d48a09035bff57dc4",
+      "bounds": [
+        [
+          -8.85,
+          -0.97,
+          -4.95
+        ],
+        [
+          8.85,
+          1.78,
+          3.0
+        ]
+      ],
+      "units": "normalized study units; not canon meters",
+      "up_axis": "Y",
+      "approach_axis": "+Z",
+      "camera": {
+        "target": [
+          0.0,
+          0.4049999713897705,
+          -0.9749999046325684
+        ],
+        "orbit_radius": 25.47651841438269,
+        "near": 0.0294,
+        "far": 146.98
+      },
+      "quality": "R4 original procedural geometry and embedded surface maps; artistic approval pending",
+      "rights": "original procedural geometry; underlying franchise IP not cleared",
+      "event_anchors": [
+        {
+          "id": "w19-1",
+          "unit": "w19",
+          "title": "Avengers: Infinity War",
+          "detail": "Thanos takes the cube"
+        },
+        {
+          "id": "w22-11",
+          "unit": "w22",
+          "title": "Avengers: Endgame",
+          "detail": "The missing return"
+        },
+        {
+          "id": "w22-12",
+          "unit": "w22",
+          "title": "Avengers: Endgame",
+          "detail": "Tony uses the Stones"
+        }
+      ],
+      "visual_accuracy": "interpretive stylized model; exact film architecture not verified",
+      "spoiler_policy": "Gate model and preview loading using title permissions for event IDs; unanchored models require editorial review.",
+      "approach": {
+        "target": [
+          0.0,
+          0.405,
+          -0.975
+        ],
+        "view": "orbit",
+        "scale_policy": "Do not infer physical size from dimensions; use explicit scene placement scale."
+      },
+      "r3_triangle_count": 12720,
+      "image_count": 4,
+      "enriched": false,
+      "browser_capture": "qa/sanctuary_ii.png",
+      "asset_role": "existing_R4_study",
+      "capture_verified": true,
+      "browser_validation": "PASS: actual Chromium WebGL2 / SwiftShader draw and pixel readback"
+    },
+    {
+      "id": "benatar",
+      "name": "Benatar · Guardians spacecraft",
+      "kind": "vehicle",
+      "file": "models/benatar.glb",
+      "preview": null,
+      "continuity": "MCU main screen continuity",
+      "event_ids": [
+        "w22-s2"
+      ],
+      "evidence": "w22-s2 supports space goodbye; ship shape is interpretive",
+      "description": "Compact swept-wing craft, cockpit canopy and orange-blue hull panels.",
+      "triangle_count": 14400,
+      "mesh_count": 4,
+      "bytes": 883964,
+      "sha256": "8d84aad8d4b6bb670c8dc7399012872afe92b3b25791652d971cec93097bd75b",
+      "bounds": [
+        [
+          -4.5,
+          -0.73,
+          -3.2
+        ],
+        [
+          4.5,
+          1.03,
+          3.2
+        ]
+      ],
+      "units": "normalized study units; not canon meters",
+      "up_axis": "Y",
+      "approach_axis": "+Z",
+      "camera": {
+        "target": [
+          0.0,
+          0.1499999761581421,
+          0.0
+        ],
+        "orbit_radius": 14.537790272467689,
+        "near": 0.0168,
+        "far": 83.872
+      },
+      "quality": "R4 original procedural geometry and embedded surface maps; artistic approval pending",
+      "rights": "original procedural geometry; underlying franchise IP not cleared",
+      "event_anchors": [
+        {
+          "id": "w22-s2",
+          "unit": "w22",
+          "title": "Avengers: Endgame",
+          "detail": "Tony records a goodbye"
+        }
+      ],
+      "visual_accuracy": "interpretive stylized model; exact film architecture not verified",
+      "spoiler_policy": "Gate model and preview loading using title permissions for event IDs; unanchored models require editorial review.",
+      "approach": {
+        "target": [
+          0.0,
+          0.15,
+          0.0
+        ],
+        "view": "orbit",
+        "scale_policy": "Do not infer physical size from dimensions; use explicit scene placement scale."
+      },
+      "r3_triangle_count": 14400,
+      "image_count": 6,
+      "enriched": false,
+      "browser_capture": "qa/benatar.png",
+      "asset_role": "existing_R4_study",
+      "capture_verified": true,
+      "browser_validation": "PASS: actual Chromium WebGL2 / SwiftShader draw and pixel readback"
+    },
+    {
+      "id": "dark_dimension",
+      "name": "Dark Dimension · Time loop",
+      "kind": "environment",
+      "file": "models/dark_dimension.glb",
+      "preview": null,
+      "continuity": "MCU main screen continuity",
+      "event_ids": [
+        "w14-8",
+        "w14-9"
+      ],
+      "evidence": "event anchors; form is interpretive",
+      "description": "Floating fractured crystalline masses, suspended dimensional ring and dark terrain.",
+      "triangle_count": 5536,
+      "mesh_count": 6,
+      "bytes": 836748,
+      "sha256": "34d9368e0510b68b752bba1acd08b2d917fe189f59a9902174b98578a06373cc",
+      "bounds": [
+        [
+          -8.04409,
+          -5.37594,
+          -9.02371
+        ],
+        [
+          8.53596,
+          5.06244,
+          8.29321
+        ]
+      ],
+      "units": "normalized study units; not canon meters",
+      "up_axis": "Y",
+      "approach_axis": "+Z",
+      "camera": {
+        "target": [
+          0.24593257904052734,
+          -0.15675020217895508,
+          -0.3652510643005371
+        ],
+        "orbit_radius": 33.99277794267071,
+        "near": 0.0392,
+        "far": 196.112
+      },
+      "quality": "R4 original procedural geometry and embedded surface maps; artistic approval pending",
+      "rights": "original procedural geometry; underlying franchise IP not cleared",
+      "event_anchors": [
+        {
+          "id": "w14-8",
+          "unit": "w14",
+          "title": "Doctor Strange (2016 film)",
+          "detail": "Stephen traps Dormammu in a loop"
+        },
+        {
+          "id": "w14-9",
+          "unit": "w14",
+          "title": "Doctor Strange (2016 film)",
+          "detail": "Dormammu bargains"
+        }
+      ],
+      "visual_accuracy": "interpretive stylized model; exact film architecture not verified",
+      "spoiler_policy": "Gate model and preview loading using title permissions for event IDs; unanchored models require editorial review.",
+      "approach": {
+        "target": [
+          0.2459,
+          -0.1568,
+          -0.3653
+        ],
+        "view": "orbit",
+        "scale_policy": "Do not infer physical size from dimensions; use explicit scene placement scale."
+      },
+      "r3_triangle_count": 5536,
+      "image_count": 6,
+      "enriched": false,
+      "browser_capture": "qa/dark_dimension.png",
+      "asset_role": "existing_R4_study",
+      "capture_verified": true,
+      "browser_validation": "PASS: actual Chromium WebGL2 / SwiftShader draw and pixel readback"
+    },
+    {
+      "id": "arc_reactor",
+      "name": "Arc reactor · circular core",
+      "kind": "prop",
+      "file": "models/arc_reactor.glb",
+      "preview": null,
+      "continuity": "MCU main screen continuity",
+      "event_ids": [
+        "w1-2",
+        "w1-9",
+        "w1-s7",
+        "w22-s7"
+      ],
+      "evidence": "event anchors; form is interpretive",
+      "description": "Concentric reactor housing with coil blocks and luminous core.",
+      "triangle_count": 2552,
+      "mesh_count": 5,
+      "bytes": 316268,
+      "sha256": "4900146a74aaf875ce4256f1d67cd816e8284d704fa65a5824170a02a6bc8f78",
+      "bounds": [
+        [
+          -1.03,
+          0.0,
+          -1.03
+        ],
+        [
+          1.03,
+          0.44,
+          1.03
+        ]
+      ],
+      "units": "normalized study units; not canon meters",
+      "up_axis": "Y",
+      "approach_axis": "+Z",
+      "camera": {
+        "target": [
+          0.0,
+          0.2199999988079071,
+          0.0
+        ],
+        "orbit_radius": 3.8302155552429458,
+        "near": 0.01,
+        "far": 22.097
+      },
+      "quality": "R4 original procedural geometry and embedded surface maps; artistic approval pending",
+      "rights": "original procedural geometry; underlying franchise IP not cleared",
+      "event_anchors": [
+        {
+          "id": "w1-2",
+          "unit": "w1",
+          "title": "Iron Man (2008 film)",
+          "detail": "Yinsen fits an electromagnet"
+        },
+        {
+          "id": "w1-9",
+          "unit": "w1",
+          "title": "Iron Man (2008 film)",
+          "detail": "Stane steals the reactor"
+        },
+        {
+          "id": "w1-s7",
+          "unit": "w1",
+          "title": "Iron Man (2008 film)",
+          "detail": "Pepper frames the old reactor"
+        },
+        {
+          "id": "w22-s7",
+          "unit": "w22",
+          "title": "Avengers: Endgame",
+          "detail": "The family floats the old reactor"
+        }
+      ],
+      "visual_accuracy": "interpretive stylized model; exact film architecture not verified",
+      "spoiler_policy": "Gate model and preview loading using title permissions for event IDs; unanchored models require editorial review.",
+      "approach": {
+        "target": [
+          0.0,
+          0.22,
+          0.0
+        ],
+        "view": "orbit",
+        "scale_policy": "Do not infer physical size from dimensions; use explicit scene placement scale."
+      },
+      "r3_triangle_count": 2552,
+      "image_count": 4,
+      "enriched": false,
+      "browser_capture": "qa/arc_reactor.png",
+      "asset_role": "existing_R4_study",
+      "capture_verified": true,
+      "browser_validation": "PASS: actual Chromium WebGL2 / SwiftShader draw and pixel readback"
+    },
+    {
+      "id": "jarvis_interface",
+      "name": "JARVIS · Abstract spatial interface",
+      "kind": "prop",
+      "file": "models/jarvis_interface.glb",
+      "preview": null,
+      "continuity": "MCU main screen continuity",
+      "event_ids": [
+        "w1-s3",
+        "w3-6"
+      ],
+      "evidence": "event anchors; form is interpretive",
+      "description": "Original volumetric AI interface interpretation; JARVIS is not a physical location.",
+      "triangle_count": 5312,
+      "mesh_count": 3,
+      "bytes": 656116,
+      "sha256": "2efdbba26b01929128029b63710508e292f0a9570af5a99482eb5096a6026a8b",
+      "bounds": [
+        [
+          -1.255,
+          -1.255,
+          -1.027
+        ],
+        [
+          1.255,
+          1.255,
+          1.027
+        ]
+      ],
+      "units": "normalized study units; not canon meters",
+      "up_axis": "Y",
+      "approach_axis": "+Z",
+      "camera": {
+        "target": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "orbit_radius": 5.3314449438787666,
+        "near": 0.01,
+        "far": 30.758
+      },
+      "quality": "R4 original procedural geometry and embedded surface maps; artistic approval pending",
+      "rights": "original procedural geometry; underlying franchise IP not cleared",
+      "event_anchors": [
+        {
+          "id": "w1-s3",
+          "unit": "w1",
+          "title": "Iron Man (2008 film)",
+          "detail": "Tony tests boot thrust"
+        },
+        {
+          "id": "w3-6",
+          "unit": "w3",
+          "title": "Iron Man 2",
+          "detail": "Tony synthesizes a replacement element"
+        }
+      ],
+      "visual_accuracy": "interpretive stylized model; exact film architecture not verified",
+      "spoiler_policy": "Gate model and preview loading using title permissions for event IDs; unanchored models require editorial review.",
+      "approach": {
+        "target": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "view": "orbit",
+        "scale_policy": "Do not infer physical size from dimensions; use explicit scene placement scale."
+      },
+      "r3_triangle_count": 5312,
+      "image_count": 4,
+      "enriched": false,
+      "browser_capture": "qa/jarvis_interface.png",
+      "asset_role": "existing_R4_study",
+      "capture_verified": true,
+      "browser_validation": "PASS: actual Chromium WebGL2 / SwiftShader draw and pixel readback"
+    },
+    {
+      "id": "iron_armor_display",
+      "name": "Iron armor · Unrigged display shell",
+      "kind": "prop",
+      "file": "models/iron_armor_display.glb",
+      "preview": null,
+      "continuity": "MCU main screen continuity",
+      "event_ids": [
+        "w1-4",
+        "w1-s3",
+        "w7-s6"
+      ],
+      "evidence": "event anchors; form is interpretive",
+      "description": "Stylized non-wearable armor mannequin, segmented chest and helmet; not an actor likeness.",
+      "triangle_count": 3916,
+      "mesh_count": 13,
+      "bytes": 514524,
+      "sha256": "b3d76e696bfc60827b03692f1de1f13009e9cadb77e6cb04098f0550a2d852e4",
+      "bounds": [
+        [
+          -1.10645,
+          -0.02,
+          -0.3
+        ],
+        [
+          1.10645,
+          3.18,
+          0.44
+        ]
+      ],
+      "units": "normalized study units; not canon meters",
+      "up_axis": "Y",
+      "approach_axis": "+Z",
+      "camera": {
+        "target": [
+          0.0,
+          1.5800000336021185,
+          0.06999999284744263
+        ],
+        "orbit_radius": 5.14847791435654,
+        "near": 0.01,
+        "far": 29.703
+      },
+      "quality": "R4 original procedural geometry and embedded surface maps; artistic approval pending",
+      "rights": "original procedural geometry; underlying franchise IP not cleared",
+      "event_anchors": [
+        {
+          "id": "w1-4",
+          "unit": "w1",
+          "title": "Iron Man (2008 film)",
+          "detail": "Tony secretly builds armour"
+        },
+        {
+          "id": "w1-s3",
+          "unit": "w1",
+          "title": "Iron Man (2008 film)",
+          "detail": "Tony tests boot thrust"
+        },
+        {
+          "id": "w7-s6",
+          "unit": "w7",
+          "title": "Iron Man 3",
+          "detail": "Tony calls in spare suits"
+        }
+      ],
+      "visual_accuracy": "interpretive stylized model; exact film architecture not verified",
+      "spoiler_policy": "Gate model and preview loading using title permissions for event IDs; unanchored models require editorial review.",
+      "approach": {
+        "target": [
+          0.0,
+          1.58,
+          0.07
+        ],
+        "view": "orbit",
+        "scale_policy": "Do not infer physical size from dimensions; use explicit scene placement scale."
+      },
+      "r3_triangle_count": 3916,
+      "image_count": 4,
+      "enriched": false,
+      "browser_capture": "qa/iron_armor_display.png",
+      "asset_role": "existing_R4_study",
+      "capture_verified": true,
+      "browser_validation": "PASS: actual Chromium WebGL2 / SwiftShader draw and pixel readback"
+    },
+    {
+      "id": "mjolnir",
+      "name": "Mjolnir · Hammer display",
+      "kind": "prop",
+      "file": "models/mjolnir.glb",
+      "preview": null,
+      "continuity": "MCU main screen continuity",
+      "event_ids": [
+        "w4-8",
+        "w17-4",
+        "w22-s6"
+      ],
+      "evidence": "event anchors; form is interpretive",
+      "description": "Faceted hammer head, grip and pommel.",
+      "triangle_count": 2788,
+      "mesh_count": 5,
+      "bytes": 412260,
+      "sha256": "e5e94d0e3b4012c8811959d4b9da0e4e0f1322a3b92f559b7bdf750596f25503",
+      "bounds": [
+        [
+          -0.75,
+          -0.325,
+          -0.35
+        ],
+        [
+          0.75,
+          1.47,
+          0.35
+        ]
+      ],
+      "units": "normalized study units; not canon meters",
+      "up_axis": "Y",
+      "approach_axis": "+Z",
+      "camera": {
+        "target": [
+          0.0,
+          0.5725000202655792,
+          0.0
+        ],
+        "orbit_radius": 3.174243582816344,
+        "near": 0.01,
+        "far": 18.313
+      },
+      "quality": "R4 original procedural geometry and embedded surface maps; artistic approval pending",
+      "rights": "original procedural geometry; underlying franchise IP not cleared",
+      "event_anchors": [
+        {
+          "id": "w4-8",
+          "unit": "w4",
+          "title": "Thor (film)",
+          "detail": "Mjolnir returns"
+        },
+        {
+          "id": "w17-4",
+          "unit": "w17",
+          "title": "Thor: Ragnarok",
+          "detail": "Hela breaks Mjolnir"
+        },
+        {
+          "id": "w22-s6",
+          "unit": "w22",
+          "title": "Avengers: Endgame",
+          "detail": "Steve wields Mjolnir"
+        }
+      ],
+      "visual_accuracy": "interpretive stylized model; exact film architecture not verified",
+      "spoiler_policy": "Gate model and preview loading using title permissions for event IDs; unanchored models require editorial review.",
+      "approach": {
+        "target": [
+          0.0,
+          0.5725,
+          0.0
+        ],
+        "view": "orbit",
+        "scale_policy": "Do not infer physical size from dimensions; use explicit scene placement scale."
+      },
+      "r3_triangle_count": 2788,
+      "image_count": 6,
+      "enriched": false,
+      "browser_capture": "qa/mjolnir.png",
+      "asset_role": "existing_R4_study",
+      "capture_verified": true,
+      "browser_validation": "PASS: actual Chromium WebGL2 / SwiftShader draw and pixel readback"
+    },
+    {
+      "id": "stormbreaker",
+      "name": "Stormbreaker · Axe display",
+      "kind": "prop",
+      "file": "models/stormbreaker.glb",
+      "preview": null,
+      "continuity": "MCU main screen continuity",
+      "event_ids": [
+        "w19-s4"
+      ],
+      "evidence": "event anchors; form is interpretive",
+      "description": "Stylized asymmetrical axe head and branch-like handle.",
+      "triangle_count": 176,
+      "mesh_count": 3,
+      "bytes": 149840,
+      "sha256": "a0c45c5913eb27994c3c9a001753ee6c204fe68c0b5e048a7a2671997d04255e",
+      "bounds": [
+        [
+          -0.73,
+          -0.0158,
+          -0.22
+        ],
+        [
+          1.19,
+          2.05,
+          0.22
+        ]
+      ],
+      "units": "normalized study units; not canon meters",
+      "up_axis": "Y",
+      "approach_axis": "+Z",
+      "camera": {
+        "target": [
+          0.23000001907348633,
+          1.0171004515141249,
+          0.0
+        ],
+        "orbit_radius": 3.7107032503248116,
+        "near": 0.01,
+        "far": 21.408
+      },
+      "quality": "R4 original procedural geometry and embedded surface maps; artistic approval pending",
+      "rights": "original procedural geometry; underlying franchise IP not cleared",
+      "event_anchors": [
+        {
+          "id": "w19-s4",
+          "unit": "w19",
+          "title": "Avengers: Infinity War",
+          "detail": "Groot supplies a handle"
+        }
+      ],
+      "visual_accuracy": "interpretive stylized model; exact film architecture not verified",
+      "spoiler_policy": "Gate model and preview loading using title permissions for event IDs; unanchored models require editorial review.",
+      "approach": {
+        "target": [
+          0.23,
+          1.0171,
+          0.0
+        ],
+        "view": "orbit",
+        "scale_policy": "Do not infer physical size from dimensions; use explicit scene placement scale."
+      },
+      "r3_triangle_count": 176,
+      "image_count": 4,
+      "enriched": false,
+      "browser_capture": "qa/stormbreaker.png",
+      "asset_role": "existing_R4_study",
+      "capture_verified": true,
+      "browser_validation": "PASS: actual Chromium WebGL2 / SwiftShader draw and pixel readback"
+    },
+    {
+      "id": "captain_shield",
+      "name": "Captain America · Shield",
+      "kind": "prop",
+      "file": "models/captain_shield.glb",
+      "preview": null,
+      "continuity": "MCU main screen continuity",
+      "event_ids": [
+        "w13-11",
+        "w22-14"
+      ],
+      "evidence": "event anchors; form is interpretive",
+      "description": "Concentric curved shield with raised star and rear grips.",
+      "triangle_count": 6434,
+      "mesh_count": 6,
+      "bytes": 935288,
+      "sha256": "7e5bcb100d58fa81b7ef969b15d46e8bd60fc148588391f6d716968c2eb57fee",
+      "bounds": [
+        [
+          -1.0,
+          -0.26,
+          -1.0
+        ],
+        [
+          1.0,
+          0.29,
+          1.0
+        ]
+      ],
+      "units": "normalized study units; not canon meters",
+      "up_axis": "Y",
+      "approach_axis": "+Z",
+      "camera": {
+        "target": [
+          0.0,
+          0.015000000596046448,
+          0.0
+        ],
+        "orbit_radius": 3.745827674461078,
+        "near": 0.01,
+        "far": 21.611
+      },
+      "quality": "R4 original procedural geometry and embedded surface maps; artistic approval pending",
+      "rights": "original procedural geometry; underlying franchise IP not cleared",
+      "event_anchors": [
+        {
+          "id": "w13-11",
+          "unit": "w13",
+          "title": "Captain America: Civil War",
+          "detail": "Steve abandons his shield"
+        },
+        {
+          "id": "w22-14",
+          "unit": "w22",
+          "title": "Avengers: Endgame",
+          "detail": "Steve gives Sam the shield"
+        }
+      ],
+      "visual_accuracy": "interpretive stylized model; exact film architecture not verified",
+      "spoiler_policy": "Gate model and preview loading using title permissions for event IDs; unanchored models require editorial review.",
+      "approach": {
+        "target": [
+          0.0,
+          0.015,
+          0.0
+        ],
+        "view": "orbit",
+        "scale_policy": "Do not infer physical size from dimensions; use explicit scene placement scale."
+      },
+      "r3_triangle_count": 6434,
+      "image_count": 8,
+      "enriched": false,
+      "browser_capture": "qa/captain_shield.png",
+      "asset_role": "existing_R4_study",
+      "capture_verified": true,
+      "browser_validation": "PASS: actual Chromium WebGL2 / SwiftShader draw and pixel readback"
+    },
+    {
+      "id": "tesseract",
+      "name": "Tesseract · Energy cube",
+      "kind": "prop",
+      "file": "models/tesseract.glb",
+      "preview": null,
+      "continuity": "MCU main screen continuity",
+      "event_ids": [
+        "w6-1",
+        "w19-1",
+        "w22-6",
+        "w41.1-1"
+      ],
+      "evidence": "event anchors; form is interpretive",
+      "description": "Nested solid energy cube with edge filaments.",
+      "triangle_count": 408,
+      "mesh_count": 3,
+      "bytes": 115608,
+      "sha256": "e15637413b00129b7273d111b9d144112df188a39334da514afa5cece995e6a9",
+      "bounds": [
+        [
+          -0.525,
+          -0.025,
+          -0.525
+        ],
+        [
+          0.525,
+          1.025,
+          0.525
+        ]
+      ],
+      "units": "normalized study units; not canon meters",
+      "up_axis": "Y",
+      "approach_axis": "+Z",
+      "camera": {
+        "target": [
+          0.0,
+          0.49999998789280653,
+          0.0
+        ],
+        "orbit_radius": 2.364249263137951,
+        "near": 0.01,
+        "far": 13.64
+      },
+      "quality": "R4 original procedural geometry and embedded surface maps; artistic approval pending",
+      "rights": "original procedural geometry; underlying franchise IP not cleared",
+      "event_anchors": [
+        {
+          "id": "w6-1",
+          "unit": "w6",
+          "title": "The Avengers (2012 film)",
+          "detail": "Loki steals the cube"
+        },
+        {
+          "id": "w19-1",
+          "unit": "w19",
+          "title": "Avengers: Infinity War",
+          "detail": "Thanos takes the cube"
+        },
+        {
+          "id": "w22-6",
+          "unit": "w22",
+          "title": "Avengers: Endgame",
+          "detail": "Loki escapes with the cube"
+        },
+        {
+          "id": "w41.1-1",
+          "unit": "w41.1",
+          "title": "Loki • S1 E01 / Glorious Purpose",
+          "detail": "Loki escapes New York"
+        }
+      ],
+      "visual_accuracy": "interpretive stylized model; exact film architecture not verified",
+      "spoiler_policy": "Gate model and preview loading using title permissions for event IDs; unanchored models require editorial review.",
+      "approach": {
+        "target": [
+          0.0,
+          0.5,
+          0.0
+        ],
+        "view": "orbit",
+        "scale_policy": "Do not infer physical size from dimensions; use explicit scene placement scale."
+      },
+      "r3_triangle_count": 408,
+      "image_count": 6,
+      "enriched": false,
+      "browser_capture": "qa/tesseract.png",
+      "asset_role": "existing_R4_study",
+      "capture_verified": true,
+      "browser_validation": "PASS: actual Chromium WebGL2 / SwiftShader draw and pixel readback"
+    },
+    {
+      "id": "infinity_gauntlet",
+      "name": "Infinity Gauntlet · Display model",
+      "kind": "prop",
+      "file": "models/infinity_gauntlet.glb",
+      "preview": null,
+      "continuity": "MCU main screen continuity",
+      "event_ids": [
+        "w19-11",
+        "w19-12"
+      ],
+      "evidence": "event anchors; form is interpretive",
+      "description": "Non-wearable stylized hand armor with six colored stone sockets.",
+      "triangle_count": 2624,
+      "mesh_count": 10,
+      "bytes": 543256,
+      "sha256": "02bb830d0addd5e099dbfb77b086f5450a17cf9a7be5eb1328f78ddac25be3e9",
+      "bounds": [
+        [
+          -0.81949,
+          0.0,
+          -0.3876
+        ],
+        [
+          0.57,
+          1.88,
+          0.39
+        ]
+      ],
+      "units": "normalized study units; not canon meters",
+      "up_axis": "Y",
+      "approach_axis": "+Z",
+      "camera": {
+        "target": [
+          -0.12474578619003296,
+          0.9399999976158142,
+          0.0011999905109405518
+        ],
+        "orbit_radius": 3.2027917499923295,
+        "near": 0.01,
+        "far": 18.478
+      },
+      "quality": "R4 original procedural geometry and embedded surface maps; artistic approval pending",
+      "rights": "original procedural geometry; underlying franchise IP not cleared",
+      "event_anchors": [
+        {
+          "id": "w19-11",
+          "unit": "w19",
+          "title": "Avengers: Infinity War",
+          "detail": "Thanos reverses time"
+        },
+        {
+          "id": "w19-12",
+          "unit": "w19",
+          "title": "Avengers: Infinity War",
+          "detail": "Thanos snaps"
+        }
+      ],
+      "visual_accuracy": "interpretive stylized model; exact film architecture not verified",
+      "spoiler_policy": "Gate model and preview loading using title permissions for event IDs; unanchored models require editorial review.",
+      "approach": {
+        "target": [
+          -0.1247,
+          0.94,
+          0.0012
+        ],
+        "view": "orbit",
+        "scale_policy": "Do not infer physical size from dimensions; use explicit scene placement scale."
+      },
+      "r3_triangle_count": 2624,
+      "image_count": 6,
+      "enriched": false,
+      "browser_capture": "qa/infinity_gauntlet.png",
+      "asset_role": "existing_R4_study",
+      "capture_verified": true,
+      "browser_validation": "PASS: actual Chromium WebGL2 / SwiftShader draw and pixel readback"
+    },
+    {
+      "id": "eye_of_agamotto",
+      "name": "Eye of Agamotto · Pendant",
+      "kind": "prop",
+      "file": "models/eye_of_agamotto.glb",
+      "preview": null,
+      "continuity": "MCU main screen continuity",
+      "event_ids": [
+        "w14-8",
+        "w19-9"
+      ],
+      "evidence": "event anchors; form is interpretive",
+      "description": "Layered bronze eye-shaped pendant with green core.",
+      "triangle_count": 4480,
+      "mesh_count": 4,
+      "bytes": 542416,
+      "sha256": "97da11b94dc696d178efc8d85d39944f713a5e653379e48f577abbf57d1f34ef",
+      "bounds": [
+        [
+          -0.85,
+          -0.52,
+          -0.19
+        ],
+        [
+          0.85,
+          0.835,
+          0.33
+        ]
+      ],
+      "units": "normalized study units; not canon meters",
+      "up_axis": "Y",
+      "approach_axis": "+Z",
+      "camera": {
+        "target": [
+          0.0,
+          0.1574999988079071,
+          0.07000000774860382
+        ],
+        "orbit_radius": 2.9058489907803176,
+        "near": 0.01,
+        "far": 16.765
+      },
+      "quality": "R4 original procedural geometry and embedded surface maps; artistic approval pending",
+      "rights": "original procedural geometry; underlying franchise IP not cleared",
+      "event_anchors": [
+        {
+          "id": "w14-8",
+          "unit": "w14",
+          "title": "Doctor Strange (2016 film)",
+          "detail": "Stephen traps Dormammu in a loop"
+        },
+        {
+          "id": "w19-9",
+          "unit": "w19",
+          "title": "Avengers: Infinity War",
+          "detail": "Strange trades the Time Stone"
+        }
+      ],
+      "visual_accuracy": "interpretive stylized model; exact film architecture not verified",
+      "spoiler_policy": "Gate model and preview loading using title permissions for event IDs; unanchored models require editorial review.",
+      "approach": {
+        "target": [
+          0.0,
+          0.1575,
+          0.07
+        ],
+        "view": "orbit",
+        "scale_policy": "Do not infer physical size from dimensions; use explicit scene placement scale."
+      },
+      "r3_triangle_count": 4480,
+      "image_count": 4,
+      "enriched": false,
+      "browser_capture": "qa/eye_of_agamotto.png",
+      "asset_role": "existing_R4_study",
+      "capture_verified": true,
+      "browser_validation": "PASS: actual Chromium WebGL2 / SwiftShader draw and pixel readback"
+    },
+    {
+      "id": "quantum_platform",
+      "name": "Quantum time-heist platform",
+      "kind": "prop",
+      "file": "models/quantum_platform.glb",
+      "preview": null,
+      "continuity": "MCU main screen continuity",
+      "event_ids": [
+        "w22-4",
+        "w22-5",
+        "w22-10"
+      ],
+      "evidence": "event anchors; form is interpretive",
+      "description": "Circular machine deck, layered rails and six lit modules.",
+      "triangle_count": 1488,
+      "mesh_count": 4,
+      "bytes": 215088,
+      "sha256": "26d0ec8bdca8499feb7e54df8de45fd13e7a562839cc371c5ec492267ddf7bc3",
+      "bounds": [
+        [
+          -2.5,
+          0.0,
+          -2.5
+        ],
+        [
+          2.5,
+          0.775,
+          2.5
+        ]
+      ],
+      "units": "normalized study units; not canon meters",
+      "up_axis": "Y",
+      "approach_axis": "+Z",
+      "camera": {
+        "target": [
+          0.0,
+          0.38749998807907104,
+          0.0
+        ],
+        "orbit_radius": 9.247435113994921,
+        "near": 0.0107,
+        "far": 53.351
+      },
+      "quality": "R4 original procedural geometry and embedded surface maps; artistic approval pending",
+      "rights": "original procedural geometry; underlying franchise IP not cleared",
+      "event_anchors": [
+        {
+          "id": "w22-4",
+          "unit": "w22",
+          "title": "Avengers: Endgame",
+          "detail": "Scott proposes time travel"
+        },
+        {
+          "id": "w22-5",
+          "unit": "w22",
+          "title": "Avengers: Endgame",
+          "detail": "Tony solves navigation"
+        },
+        {
+          "id": "w22-10",
+          "unit": "w22",
+          "title": "Avengers: Endgame",
+          "detail": "Bruce snaps"
+        }
+      ],
+      "visual_accuracy": "interpretive stylized model; exact film architecture not verified",
+      "spoiler_policy": "Gate model and preview loading using title permissions for event IDs; unanchored models require editorial review.",
+      "approach": {
+        "target": [
+          0.0,
+          0.3875,
+          0.0
+        ],
+        "view": "orbit",
+        "scale_policy": "Do not infer physical size from dimensions; use explicit scene placement scale."
+      },
+      "r3_triangle_count": 1488,
+      "image_count": 4,
+      "enriched": false,
+      "browser_capture": "qa/quantum_platform.png",
+      "asset_role": "existing_R4_study",
+      "capture_verified": true,
+      "browser_validation": "PASS: actual Chromium WebGL2 / SwiftShader draw and pixel readback"
+    },
+    {
+      "id": "portal_ring",
+      "name": "Dimensional portal · Reusable mesh",
+      "kind": "prop",
+      "file": "models/portal_ring.glb",
+      "preview": null,
+      "continuity": "Reusable visualization; event variants remain distinct",
+      "event_ids": [
+        "w6-8",
+        "w14-s4",
+        "w27-12"
+      ],
+      "evidence": "event anchors; form is interpretive",
+      "description": "Reusable original energy ring, not a story-specific portal state.",
+      "triangle_count": 2928,
+      "mesh_count": 2,
+      "bytes": 346104,
+      "sha256": "852195eff34e5f9df36f4f5f79f302e9f1d1af3b5c36748802dac6c2f48ff583",
+      "bounds": [
+        [
+          -1.70521,
+          -0.30468,
+          -0.1
+        ],
+        [
+          1.70521,
+          3.10468,
+          0.1
+        ]
+      ],
+      "units": "normalized study units; not canon meters",
+      "up_axis": "Y",
+      "approach_axis": "+Z",
+      "camera": {
+        "target": [
+          0.0,
+          1.3999999463558197,
+          0.0
+        ],
+        "orbit_radius": 6.274407835055897,
+        "near": 0.01,
+        "far": 36.199
+      },
+      "quality": "R4 original procedural geometry and embedded surface maps; artistic approval pending",
+      "rights": "original procedural geometry; underlying franchise IP not cleared",
+      "event_anchors": [
+        {
+          "id": "w6-8",
+          "unit": "w6",
+          "title": "The Avengers (2012 film)",
+          "detail": "Selvig opens the portal"
+        },
+        {
+          "id": "w14-s4",
+          "unit": "w14",
+          "title": "Doctor Strange (2016 film)",
+          "detail": "Stephen opens a route home"
+        },
+        {
+          "id": "w27-12",
+          "unit": "w27",
+          "title": "Spider-Man: No Way Home",
+          "detail": "Rifts close"
+        }
+      ],
+      "visual_accuracy": "interpretive stylized model; exact film architecture not verified",
+      "spoiler_policy": "Gate model and preview loading using title permissions for event IDs; unanchored models require editorial review.",
+      "approach": {
+        "target": [
+          0.0,
+          1.4,
+          0.0
+        ],
+        "view": "orbit",
+        "scale_policy": "Do not infer physical size from dimensions; use explicit scene placement scale."
+      },
+      "r3_triangle_count": 2928,
+      "image_count": 2,
+      "enriched": false,
+      "browser_capture": "qa/portal_ring.png",
+      "asset_role": "existing_R4_study",
+      "capture_verified": true,
+      "browser_validation": "PASS: actual Chromium WebGL2 / SwiftShader draw and pixel readback"
+    },
+    {
+      "id": "timeline_tree",
+      "name": "Timeline tree · Branch sculpture",
+      "kind": "prop",
+      "file": "models/timeline_tree.glb",
+      "preview": null,
+      "continuity": "TVA / escaped 2012 Loki branch",
+      "event_ids": [
+        "w49.6-6",
+        "w49.6-7"
+      ],
+      "evidence": "event anchors; form is interpretive",
+      "description": "Procedural branching 3D visualization; edges are not canon causal assertions.",
+      "triangle_count": 3388,
+      "mesh_count": 1,
+      "bytes": 393552,
+      "sha256": "42400188d115b454062254d7c867cc7c59a764e346166c2d92e292a2a419da16",
+      "bounds": [
+        [
+          -1.51772,
+          0.0,
+          -1.0389
+        ],
+        [
+          1.33857,
+          3.75065,
+          1.06295
+        ]
+      ],
+      "units": "normalized study units; not canon meters",
+      "up_axis": "Y",
+      "approach_axis": "+Z",
+      "camera": {
+        "target": [
+          -0.08957237005233765,
+          1.8753248453140259,
+          0.01202857494354248
+        ],
+        "orbit_radius": 6.710258147503167,
+        "near": 0.01,
+        "far": 38.713
+      },
+      "quality": "R4 original procedural geometry and embedded surface maps; artistic approval pending",
+      "rights": "original procedural geometry; underlying franchise IP not cleared",
+      "event_anchors": [
+        {
+          "id": "w49.6-6",
+          "unit": "w49.6",
+          "title": "Loki • S2 E06 / Glorious Purpose",
+          "detail": "Loki destroys the Loom"
+        },
+        {
+          "id": "w49.6-7",
+          "unit": "w49.6",
+          "title": "Loki • S2 E06 / Glorious Purpose",
+          "detail": "Loki sustains the branches"
+        }
+      ],
+      "visual_accuracy": "interpretive stylized model; exact film architecture not verified",
+      "spoiler_policy": "Gate model and preview loading using title permissions for event IDs; unanchored models require editorial review.",
+      "approach": {
+        "target": [
+          -0.0896,
+          1.8753,
+          0.012
+        ],
+        "view": "orbit",
+        "scale_policy": "Do not infer physical size from dimensions; use explicit scene placement scale."
+      },
+      "r3_triangle_count": 3388,
+      "image_count": 2,
+      "enriched": false,
+      "browser_capture": "qa/timeline_tree.png",
+      "asset_role": "existing_R4_study",
+      "capture_verified": true,
+      "browser_validation": "PASS: actual Chromium WebGL2 / SwiftShader draw and pixel readback"
+    },
+    {
+      "id": "bifrost_observatory",
+      "name": "Asgard · Bifrost observatory",
+      "kind": "environment",
+      "file": "models/bifrost_observatory.glb",
+      "preview": null,
+      "continuity": "MCU main screen continuity",
+      "event_ids": [
+        "w4-9",
+        "w17-8"
+      ],
+      "evidence": "event anchors; form is interpretive",
+      "description": "Independent bridge gateway pavilion, circular gold mechanisms and luminous route.",
+      "triangle_count": 5340,
+      "mesh_count": 11,
+      "bytes": 894884,
+      "sha256": "34be05a8e19ca7320f1c3dc6f3573e034b7cc1048b80435c4c8a1e569f11987d",
+      "bounds": [
+        [
+          -3.6,
+          -1.5,
+          -3.6
+        ],
+        [
+          3.6,
+          4.45,
+          9.0
+        ]
+      ],
+      "units": "normalized study units; not canon meters",
+      "up_axis": "Y",
+      "approach_axis": "+Z",
+      "camera": {
+        "target": [
+          0.0,
+          1.4749999046325684,
+          2.700000047683716
+        ],
+        "orbit_radius": 20.38980658223367,
+        "near": 0.0235,
+        "far": 117.633
+      },
+      "quality": "R4 original procedural geometry and embedded surface maps; artistic approval pending",
+      "rights": "original procedural geometry; underlying franchise IP not cleared",
+      "event_anchors": [
+        {
+          "id": "w4-9",
+          "unit": "w4",
+          "title": "Thor (film)",
+          "detail": "Thor destroys the bridge"
+        },
+        {
+          "id": "w17-8",
+          "unit": "w17",
+          "title": "Thor: Ragnarok",
+          "detail": "Heimdall leads refugees"
+        }
+      ],
+      "visual_accuracy": "interpretive stylized model; exact film architecture not verified",
+      "spoiler_policy": "Gate model and preview loading using title permissions for event IDs; unanchored models require editorial review.",
+      "approach": {
+        "target": [
+          0.0,
+          1.475,
+          2.7
+        ],
+        "view": "orbit",
+        "scale_policy": "Do not infer physical size from dimensions; use explicit scene placement scale."
+      },
+      "r3_triangle_count": 5340,
+      "image_count": 8,
+      "enriched": false,
+      "browser_capture": "qa/bifrost_observatory.png",
+      "asset_role": "existing_R4_study",
+      "capture_verified": true,
+      "browser_validation": "PASS: actual Chromium WebGL2 / SwiftShader draw and pixel readback"
+    },
+    {
+      "id": "wakanda_battlefield",
+      "name": "Wakanda · Infinity War battlefield",
+      "kind": "environment",
+      "file": "models/wakanda_battlefield.glb",
+      "preview": null,
+      "continuity": "MCU main screen continuity",
+      "event_ids": [
+        "w19-10",
+        "w19-11",
+        "w19-12",
+        "w19-s6"
+      ],
+      "evidence": "event anchors; form is interpretive",
+      "description": "Grassy defense plain, shield-edge arc, rock ridges and distant city towers.",
+      "triangle_count": 19728,
+      "mesh_count": 10,
+      "bytes": 2539192,
+      "sha256": "3bdd2f837f04d335412f7ec32b7eb3af102fb102b765ec8d80adfb6ba3919877",
+      "bounds": [
+        [
+          -12.60328,
+          -2.0,
+          -9.85208
+        ],
+        [
+          12.63763,
+          3.14735,
+          10.81846
+        ]
+      ],
+      "units": "normalized study units; not canon meters",
+      "up_axis": "Y",
+      "approach_axis": "+Z",
+      "camera": {
+        "target": [
+          0.017176151275634766,
+          0.5736740827560425,
+          0.48319053649902344
+        ],
+        "orbit_radius": 42.93681773791884,
+        "near": 0.0495,
+        "far": 247.712
+      },
+      "quality": "R4 original procedural geometry and embedded surface maps; artistic approval pending",
+      "rights": "original procedural geometry; underlying franchise IP not cleared",
+      "event_anchors": [
+        {
+          "id": "w19-10",
+          "unit": "w19",
+          "title": "Avengers: Infinity War",
+          "detail": "Wanda destroys Vision"
+        },
+        {
+          "id": "w19-11",
+          "unit": "w19",
+          "title": "Avengers: Infinity War",
+          "detail": "Thanos reverses time"
+        },
+        {
+          "id": "w19-12",
+          "unit": "w19",
+          "title": "Avengers: Infinity War",
+          "detail": "Thanos snaps"
+        },
+        {
+          "id": "w19-s6",
+          "unit": "w19",
+          "title": "Avengers: Infinity War",
+          "detail": "Shuri tries to separate Vision from the Stone"
+        }
+      ],
+      "visual_accuracy": "interpretive stylized model; exact film architecture not verified",
+      "spoiler_policy": "Gate model and preview loading using title permissions for event IDs; unanchored models require editorial review.",
+      "approach": {
+        "target": [
+          0.0172,
+          0.5737,
+          0.4832
+        ],
+        "view": "orbit",
+        "scale_policy": "Do not infer physical size from dimensions; use explicit scene placement scale."
+      },
+      "r3_triangle_count": 19728,
+      "image_count": 12,
+      "enriched": false,
+      "browser_capture": "qa/wakanda_battlefield.png",
+      "asset_role": "existing_R4_study",
+      "capture_verified": true,
+      "browser_validation": "PASS: actual Chromium WebGL2 / SwiftShader draw and pixel readback"
+    },
+    {
+      "id": "wakanda_coast",
+      "name": "Wakanda · Coastal negotiation",
+      "kind": "environment",
+      "file": "models/wakanda_coast.glb",
+      "preview": null,
+      "continuity": "MCU main screen continuity",
+      "event_ids": [
+        "w30-2",
+        "w30-3",
+        "w30-11"
+      ],
+      "evidence": "event anchors; form is interpretive",
+      "description": "Separate coastal environment with sandy terraces, shore water and rock formations.",
+      "triangle_count": 9896,
+      "mesh_count": 9,
+      "bytes": 1629180,
+      "sha256": "6dc056724a8d3b4cc05fcc2f14a30f5ef2720b7e4591052917324ab209be9cdf",
+      "bounds": [
+        [
+          -11.5,
+          -3.0,
+          -6.89645
+        ],
+        [
+          11.5,
+          1.55482,
+          10.5
+        ]
+      ],
+      "units": "normalized study units; not canon meters",
+      "up_axis": "Y",
+      "approach_axis": "+Z",
+      "camera": {
+        "target": [
+          0.0,
+          -0.7225916981697083,
+          1.8017728328704834
+        ],
+        "orbit_radius": 37.95427818188395,
+        "near": 0.0438,
+        "far": 218.967
+      },
+      "quality": "R4 original procedural geometry and embedded surface maps; artistic approval pending",
+      "rights": "original procedural geometry; underlying franchise IP not cleared",
+      "event_anchors": [
+        {
+          "id": "w30-2",
+          "unit": "w30",
+          "title": "Black Panther: Wakanda Forever",
+          "detail": "A detector finds vibranium"
+        },
+        {
+          "id": "w30-3",
+          "unit": "w30",
+          "title": "Black Panther: Wakanda Forever",
+          "detail": "Namor confronts Ramonda"
+        },
+        {
+          "id": "w30-11",
+          "unit": "w30",
+          "title": "Black Panther: Wakanda Forever",
+          "detail": "Namor yields"
+        }
+      ],
+      "visual_accuracy": "interpretive stylized model; exact film architecture not verified",
+      "spoiler_policy": "Gate model and preview loading using title permissions for event IDs; unanchored models require editorial review.",
+      "approach": {
+        "target": [
+          0.0,
+          -0.7226,
+          1.8018
+        ],
+        "view": "orbit",
+        "scale_policy": "Do not infer physical size from dimensions; use explicit scene placement scale."
+      },
+      "r3_triangle_count": 9896,
+      "image_count": 12,
+      "enriched": false,
+      "browser_capture": "qa/wakanda_coast.png",
+      "asset_role": "existing_R4_study",
+      "capture_verified": true,
+      "browser_validation": "PASS: actual Chromium WebGL2 / SwiftShader draw and pixel readback"
+    },
+    {
+      "id": "stark_expo",
+      "name": "Stark Expo · Exhibition ground",
+      "kind": "environment",
+      "file": "models/stark_expo.glb",
+      "preview": null,
+      "continuity": "MCU main screen continuity",
+      "event_ids": [
+        "w3-s5",
+        "w3-7",
+        "w3-8"
+      ],
+      "evidence": "event anchors; form is interpretive",
+      "description": "Radial exhibition pavilion, domes, raised stage and exhibition booths.",
+      "triangle_count": 4556,
+      "mesh_count": 9,
+      "bytes": 679288,
+      "sha256": "3ed3e007d19a641315e6b655a5150f166ebcecac6891f7c06183acc83096957e",
+      "bounds": [
+        [
+          -9.0,
+          -0.8,
+          -8.0
+        ],
+        [
+          9.0,
+          3.95,
+          8.0
+        ]
+      ],
+      "units": "normalized study units; not canon meters",
+      "up_axis": "Y",
+      "approach_axis": "+Z",
+      "camera": {
+        "target": [
+          0.0,
+          1.5750000178813934,
+          0.0
+        ],
+        "orbit_radius": 31.911293078735504,
+        "near": 0.0368,
+        "far": 184.104
+      },
+      "quality": "R4 original procedural geometry and embedded surface maps; artistic approval pending",
+      "rights": "original procedural geometry; underlying franchise IP not cleared",
+      "event_anchors": [
+        {
+          "id": "w3-s5",
+          "unit": "w3",
+          "title": "Iron Man 2",
+          "detail": "Tony studies the Expo model"
+        },
+        {
+          "id": "w3-7",
+          "unit": "w3",
+          "title": "Iron Man 2",
+          "detail": "Drones seize the Expo"
+        },
+        {
+          "id": "w3-8",
+          "unit": "w3",
+          "title": "Iron Man 2",
+          "detail": "Rhodey and Tony combine repulsors"
+        }
+      ],
+      "visual_accuracy": "interpretive stylized model; exact film architecture not verified",
+      "spoiler_policy": "Gate model and preview loading using title permissions for event IDs; unanchored models require editorial review.",
+      "approach": {
+        "target": [
+          0.0,
+          1.575,
+          0.0
+        ],
+        "view": "orbit",
+        "scale_policy": "Do not infer physical size from dimensions; use explicit scene placement scale."
+      },
+      "r3_triangle_count": 4556,
+      "image_count": 8,
+      "enriched": false,
+      "browser_capture": "qa/stark_expo.png",
+      "asset_role": "existing_R4_study",
+      "capture_verified": true,
+      "browser_validation": "PASS: actual Chromium WebGL2 / SwiftShader draw and pixel readback"
+    },
+    {
+      "id": "shield_helicarrier",
+      "name": "S.H.I.E.L.D. · Helicarrier",
+      "kind": "vehicle",
+      "file": "models/shield_helicarrier.glb",
+      "preview": null,
+      "continuity": "MCU main screen continuity",
+      "event_ids": [
+        "w6-3",
+        "w6-4",
+        "w6-5"
+      ],
+      "evidence": "event anchors; form is interpretive",
+      "description": "Aircraft carrier hull, four lift turbines, control island and deck markings.",
+      "triangle_count": 5468,
+      "mesh_count": 11,
+      "bytes": 780420,
+      "sha256": "c707681a8b6b566113811590b8cf86587fb0361b79c85234ee729c62bb69304b",
+      "bounds": [
+        [
+          -5.33,
+          -1.05,
+          -7.6
+        ],
+        [
+          5.33,
+          2.35,
+          7.6
+        ]
+      ],
+      "units": "normalized study units; not canon meters",
+      "up_axis": "Y",
+      "approach_axis": "+Z",
+      "camera": {
+        "target": [
+          0.0,
+          0.6499999761581421,
+          0.0
+        ],
+        "orbit_radius": 24.536465659483202,
+        "near": 0.0283,
+        "far": 141.557
+      },
+      "quality": "R4 original procedural geometry and embedded surface maps; artistic approval pending",
+      "rights": "original procedural geometry; underlying franchise IP not cleared",
+      "event_anchors": [
+        {
+          "id": "w6-3",
+          "unit": "w6",
+          "title": "The Avengers (2012 film)",
+          "detail": "Loki submits to capture"
+        },
+        {
+          "id": "w6-4",
+          "unit": "w6",
+          "title": "The Avengers (2012 film)",
+          "detail": "Clint attacks the carrier"
+        },
+        {
+          "id": "w6-5",
+          "unit": "w6",
+          "title": "The Avengers (2012 film)",
+          "detail": "Banner transforms"
+        }
+      ],
+      "visual_accuracy": "interpretive stylized model; exact film architecture not verified",
+      "spoiler_policy": "Gate model and preview loading using title permissions for event IDs; unanchored models require editorial review.",
+      "approach": {
+        "target": [
+          0.0,
+          0.65,
+          0.0
+        ],
+        "view": "orbit",
+        "scale_policy": "Do not infer physical size from dimensions; use explicit scene placement scale."
+      },
+      "r3_triangle_count": 5468,
+      "image_count": 8,
+      "enriched": false,
+      "browser_capture": "qa/shield_helicarrier.png",
+      "asset_role": "existing_R4_study",
+      "capture_verified": true,
+      "browser_validation": "PASS: actual Chromium WebGL2 / SwiftShader draw and pixel readback"
+    },
+    {
+      "id": "pym_lab",
+      "name": "Pym · Quantum research laboratory",
+      "kind": "environment",
+      "file": "models/pym_lab.glb",
+      "preview": null,
+      "continuity": "MCU main screen continuity",
+      "event_ids": [
+        "w12-4",
+        "w20-3",
+        "w20-6",
+        "w20-7"
+      ],
+      "evidence": "event anchors; form is interpretive",
+      "description": "Cutaway laboratory, workbench, shrinkable building shell motif and quantum tunnel.",
+      "triangle_count": 7872,
+      "mesh_count": 9,
+      "bytes": 1057176,
+      "sha256": "4f5f15d6f63db273184fea50ea2b18dcc29fe6188f8af1582227cd2f35f47fc6",
+      "bounds": [
+        [
+          -6.5,
+          -0.8,
+          -5.5
+        ],
+        [
+          6.5,
+          3.6,
+          5.5
+        ]
+      ],
+      "units": "normalized study units; not canon meters",
+      "up_axis": "Y",
+      "approach_axis": "+Z",
+      "camera": {
+        "target": [
+          0.0,
+          1.3999999463558197,
+          0.0
+        ],
+        "orbit_radius": 22.86522247341984,
+        "near": 0.0264,
+        "far": 131.915
+      },
+      "quality": "R4 original procedural geometry and embedded surface maps; artistic approval pending",
+      "rights": "original procedural geometry; underlying franchise IP not cleared",
+      "event_anchors": [
+        {
+          "id": "w12-4",
+          "unit": "w12",
+          "title": "Ant-Man (film)",
+          "detail": "Hank reveals the test"
+        },
+        {
+          "id": "w20-3",
+          "unit": "w20",
+          "title": "Ant-Man and the Wasp",
+          "detail": "Ava steals the lab"
+        },
+        {
+          "id": "w20-6",
+          "unit": "w20",
+          "title": "Ant-Man and the Wasp",
+          "detail": "Hank enters the realm"
+        },
+        {
+          "id": "w20-7",
+          "unit": "w20",
+          "title": "Ant-Man and the Wasp",
+          "detail": "Janet returns"
+        }
+      ],
+      "visual_accuracy": "interpretive stylized model; exact film architecture not verified",
+      "spoiler_policy": "Gate model and preview loading using title permissions for event IDs; unanchored models require editorial review.",
+      "approach": {
+        "target": [
+          0.0,
+          1.4,
+          0.0
+        ],
+        "view": "orbit",
+        "scale_policy": "Do not infer physical size from dimensions; use explicit scene placement scale."
+      },
+      "r3_triangle_count": 7872,
+      "image_count": 8,
+      "enriched": false,
+      "browser_capture": "qa/pym_lab.png",
+      "asset_role": "existing_R4_study",
+      "capture_verified": true,
+      "browser_validation": "PASS: actual Chromium WebGL2 / SwiftShader draw and pixel readback"
+    },
+    {
+      "id": "new_asgard",
+      "name": "New Asgard · Coastal village",
+      "kind": "environment",
+      "file": "models/new_asgard.glb",
+      "preview": null,
+      "continuity": "MCU main screen continuity",
+      "event_ids": [],
+      "evidence": "location not explicit in inspected source; visual catalogue expansion, verify before narrative wiring",
+      "description": "Interpretive fishing village, waterfront houses and pier; related story anchors do not explicitly locate the village.",
+      "triangle_count": 7192,
+      "mesh_count": 18,
+      "bytes": 1181684,
+      "sha256": "170243a0d110f0bfb866dd9e58c840fd9dc192695dd1e77e288cc859bd762fa3",
+      "bounds": [
+        [
+          -11.0,
+          -3.0,
+          -8.11162
+        ],
+        [
+          11.0,
+          2.95863,
+          10.0
+        ]
+      ],
+      "units": "normalized study units; not canon meters",
+      "up_axis": "Y",
+      "approach_axis": "+Z",
+      "camera": {
+        "target": [
+          0.0,
+          -0.020684480667114258,
+          0.9441924095153809
+        ],
+        "orbit_radius": 37.846210527055526,
+        "near": 0.0437,
+        "far": 218.344
+      },
+      "quality": "R4 original procedural geometry and embedded surface maps; artistic approval pending",
+      "rights": "original procedural geometry; underlying franchise IP not cleared",
+      "event_anchors": [],
+      "visual_accuracy": "interpretive stylized model; exact film architecture not verified",
+      "spoiler_policy": "Gate model and preview loading using title permissions for event IDs; unanchored models require editorial review.",
+      "approach": {
+        "target": [
+          0.0,
+          -0.0207,
+          0.9442
+        ],
+        "view": "orbit",
+        "scale_policy": "Do not infer physical size from dimensions; use explicit scene placement scale."
+      },
+      "r3_triangle_count": 7192,
+      "image_count": 14,
+      "enriched": false,
+      "browser_capture": "qa/new_asgard.png",
+      "asset_role": "existing_R4_study",
+      "capture_verified": true,
+      "browser_validation": "PASS: actual Chromium WebGL2 / SwiftShader draw and pixel readback"
+    },
+    {
+      "id": "morag",
+      "name": "Morag · Orb temple ruins",
+      "kind": "environment",
+      "file": "models/morag.glb",
+      "preview": null,
+      "continuity": "MCU main screen continuity",
+      "event_ids": [
+        "w10-1",
+        "w10-s2"
+      ],
+      "evidence": "event anchors; form is interpretive",
+      "description": "Barren eroded ruin, broken columns, raised vault dais; location name is an editorial label.",
+      "triangle_count": 7704,
+      "mesh_count": 7,
+      "bytes": 1223100,
+      "sha256": "c5e2fa7bbc71c6dd894df2ba92d69237bc28ce1d75894f9e23b9c65214b9419b",
+      "bounds": [
+        [
+          -11.55301,
+          -3.0,
+          -8.86687
+        ],
+        [
+          11.5845,
+          3.01784,
+          9.73661
+        ]
+      ],
+      "units": "normalized study units; not canon meters",
+      "up_axis": "Y",
+      "approach_axis": "+Z",
+      "camera": {
+        "target": [
+          0.015744686126708984,
+          0.008919358253479004,
+          0.43487119674682617
+        ],
+        "orbit_radius": 39.3805190857002,
+        "near": 0.0454,
+        "far": 227.195
+      },
+      "quality": "R4 original procedural geometry and embedded surface maps; artistic approval pending",
+      "rights": "original procedural geometry; underlying franchise IP not cleared",
+      "event_anchors": [
+        {
+          "id": "w10-1",
+          "unit": "w10",
+          "title": "Guardians of the Galaxy (film)",
+          "detail": "Quill steals the Orb"
+        },
+        {
+          "id": "w10-s2",
+          "unit": "w10",
+          "title": "Guardians of the Galaxy (film)",
+          "detail": "Quill dances among ruins"
+        }
+      ],
+      "visual_accuracy": "interpretive stylized model; exact film architecture not verified",
+      "spoiler_policy": "Gate model and preview loading using title permissions for event IDs; unanchored models require editorial review.",
+      "approach": {
+        "target": [
+          0.0157,
+          0.0089,
+          0.4349
+        ],
+        "view": "orbit",
+        "scale_policy": "Do not infer physical size from dimensions; use explicit scene placement scale."
+      },
+      "r3_triangle_count": 7704,
+      "image_count": 8,
+      "enriched": false,
+      "browser_capture": "qa/morag.png",
+      "asset_role": "existing_R4_study",
+      "capture_verified": true,
+      "browser_validation": "PASS: actual Chromium WebGL2 / SwiftShader draw and pixel readback"
+    },
+    {
+      "id": "ego_planet",
+      "name": "Ego · Living planet",
+      "kind": "environment",
+      "file": "models/ego_planet.glb",
+      "preview": null,
+      "continuity": "MCU main screen continuity",
+      "event_ids": [
+        "w15-3",
+        "w15-4",
+        "w15-6",
+        "w15-9"
+      ],
+      "evidence": "event anchors; form is interpretive",
+      "description": "Living planet study: radial mineral garden, organic pavilion and exposed luminous root network.",
+      "triangle_count": 9184,
+      "mesh_count": 6,
+      "bytes": 1559024,
+      "sha256": "436582eff687c80e4644a5e7e3ed2cf59ecdd9f39cd19513f08f130e2419e1eb",
+      "bounds": [
+        [
+          -11.55301,
+          -4.0,
+          -8.86687
+        ],
+        [
+          11.5845,
+          3.2,
+          9.73661
+        ]
+      ],
+      "units": "normalized study units; not canon meters",
+      "up_axis": "Y",
+      "approach_axis": "+Z",
+      "camera": {
+        "target": [
+          0.015744686126708984,
+          -0.3999999761581421,
+          0.43487119674682617
+        ],
+        "orbit_radius": 39.7143875397493,
+        "near": 0.0458,
+        "far": 229.121
+      },
+      "quality": "R4 original procedural geometry and embedded surface maps; artistic approval pending",
+      "rights": "original procedural geometry; underlying franchise IP not cleared",
+      "event_anchors": [
+        {
+          "id": "w15-3",
+          "unit": "w15",
+          "title": "Guardians of the Galaxy Vol. 2",
+          "detail": "Ego saves Quill"
+        },
+        {
+          "id": "w15-4",
+          "unit": "w15",
+          "title": "Guardians of the Galaxy Vol. 2",
+          "detail": "Ego teaches creation"
+        },
+        {
+          "id": "w15-6",
+          "unit": "w15",
+          "title": "Guardians of the Galaxy Vol. 2",
+          "detail": "Ego admits causing Meredith’s illness"
+        },
+        {
+          "id": "w15-9",
+          "unit": "w15",
+          "title": "Guardians of the Galaxy Vol. 2",
+          "detail": "Ego dies"
+        }
+      ],
+      "visual_accuracy": "interpretive stylized model; exact film architecture not verified",
+      "spoiler_policy": "Gate model and preview loading using title permissions for event IDs; unanchored models require editorial review.",
+      "approach": {
+        "target": [
+          0.0157,
+          -0.4,
+          0.4349
+        ],
+        "view": "orbit",
+        "scale_policy": "Do not infer physical size from dimensions; use explicit scene placement scale."
+      },
+      "r3_triangle_count": 9184,
+      "image_count": 10,
+      "enriched": false,
+      "browser_capture": "qa/ego_planet.png",
+      "asset_role": "existing_R4_study",
+      "capture_verified": true,
+      "browser_validation": "PASS: actual Chromium WebGL2 / SwiftShader draw and pixel readback"
+    },
+    {
+      "id": "wundagore",
+      "name": "Mount Wundagore · Mountain shrine",
+      "kind": "environment",
+      "file": "models/wundagore.glb",
+      "preview": null,
+      "continuity": "MCU main screen continuity",
+      "event_ids": [
+        "w28-12"
+      ],
+      "evidence": "event anchors; form is interpretive",
+      "description": "High stone shrine, sculpted throne and snow-edged mountains.",
+      "triangle_count": 7812,
+      "mesh_count": 11,
+      "bytes": 928200,
+      "sha256": "80ab0c634ee43a67b90b7e3edeb6e284f409904c121bc94be789a325148d630e",
+      "bounds": [
+        [
+          -11.55301,
+          -5.0,
+          -9.49694
+        ],
+        [
+          11.5845,
+          6.14541,
+          9.73661
+        ]
+      ],
+      "units": "normalized study units; not canon meters",
+      "up_axis": "Y",
+      "approach_axis": "+Z",
+      "camera": {
+        "target": [
+          0.015744686126708984,
+          0.5727028846740723,
+          0.11983489990234375
+        ],
+        "orbit_radius": 41.71144482941098,
+        "near": 0.0481,
+        "far": 240.643
+      },
+      "quality": "R4 original procedural geometry and embedded surface maps; artistic approval pending",
+      "rights": "original procedural geometry; underlying franchise IP not cleared",
+      "event_anchors": [
+        {
+          "id": "w28-12",
+          "unit": "w28",
+          "title": "Doctor Strange in the Multiverse of Madness",
+          "detail": "Wanda destroys the Darkhold"
+        }
+      ],
+      "visual_accuracy": "interpretive stylized model; exact film architecture not verified",
+      "spoiler_policy": "Gate model and preview loading using title permissions for event IDs; unanchored models require editorial review.",
+      "approach": {
+        "target": [
+          0.0157,
+          0.5727,
+          0.1198
+        ],
+        "view": "orbit",
+        "scale_policy": "Do not infer physical size from dimensions; use explicit scene placement scale."
+      },
+      "r3_triangle_count": 7812,
+      "image_count": 6,
+      "enriched": false,
+      "browser_capture": "qa/wundagore.png",
+      "asset_role": "existing_R4_study",
+      "capture_verified": true,
+      "browser_validation": "PASS: actual Chromium WebGL2 / SwiftShader draw and pixel readback"
+    },
+    {
+      "id": "collector_chamber",
+      "name": "Knowhere · Collector’s chamber",
+      "kind": "environment",
+      "file": "models/collector_chamber.glb",
+      "preview": null,
+      "continuity": "MCU main screen continuity",
+      "event_ids": [
+        "w10-5",
+        "w10-6"
+      ],
+      "evidence": "event anchors; form is interpretive",
+      "description": "Cutaway collection hall, exhibit cases, metallic shelving and central examination table.",
+      "triangle_count": 2716,
+      "mesh_count": 10,
+      "bytes": 698888,
+      "sha256": "c5d0e96d960db605dcfa778991c2637c0fdadea745edd25991fb264fa7217f7f",
+      "bounds": [
+        [
+          -6.5,
+          -0.8,
+          -5.5
+        ],
+        [
+          6.5,
+          4.2,
+          5.5
+        ]
+      ],
+      "units": "normalized study units; not canon meters",
+      "up_axis": "Y",
+      "approach_axis": "+Z",
+      "camera": {
+        "target": [
+          0.0,
+          1.6999998986721039,
+          0.0
+        ],
+        "orbit_radius": 23.072711088600848,
+        "near": 0.0266,
+        "far": 133.112
+      },
+      "quality": "R4 original procedural geometry and embedded surface maps; artistic approval pending",
+      "rights": "original procedural geometry; underlying franchise IP not cleared",
+      "event_anchors": [
+        {
+          "id": "w10-5",
+          "unit": "w10",
+          "title": "Guardians of the Galaxy (film)",
+          "detail": "The Collector opens the Orb"
+        },
+        {
+          "id": "w10-6",
+          "unit": "w10",
+          "title": "Guardians of the Galaxy (film)",
+          "detail": "The Stone devastates his collection"
+        }
+      ],
+      "visual_accuracy": "interpretive stylized model; exact film architecture not verified",
+      "spoiler_policy": "Gate model and preview loading using title permissions for event IDs; unanchored models require editorial review.",
+      "approach": {
+        "target": [
+          0.0,
+          1.7,
+          0.0
+        ],
+        "view": "orbit",
+        "scale_policy": "Do not infer physical size from dimensions; use explicit scene placement scale."
+      },
+      "r3_triangle_count": 2716,
+      "image_count": 8,
+      "enriched": false,
+      "browser_capture": "qa/collector_chamber.png",
+      "asset_role": "existing_R4_study",
+      "capture_verified": true,
+      "browser_validation": "PASS: actual Chromium WebGL2 / SwiftShader draw and pixel readback"
+    },
+    {
+      "id": "universe_stage",
+      "name": "Universe · Neutral spatial navigation shell",
+      "kind": "stage",
+      "file": "models/universe_stage.glb",
+      "preview": null,
+      "continuity": "Navigation metaphor only",
+      "event_ids": [],
+      "evidence": "DIRECTION.md: map proximity does not imply shared continuity or causation",
+      "description": "Geometry-only starfield and orbital arcs; an editorial navigation stage, not a canonical astronomical map.",
+      "triangle_count": 15456,
+      "mesh_count": 3,
+      "bytes": 1677948,
+      "sha256": "86e4c9a12d1d227f84faecb02ee4bd9b71b7e42aaa776bb02364cac1a8376663",
+      "bounds": [
+        [
+          -35.11313,
+          -36.98077,
+          -37.00529
+        ],
+        [
+          36.92302,
+          36.4423,
+          35.59775
+        ]
+      ],
+      "units": "normalized study units; not canon meters",
+      "up_axis": "Y",
+      "approach_axis": "+Z",
+      "camera": {
+        "target": [
+          0.9049453735351562,
+          -0.2692375183105469,
+          -0.7037715911865234
+        ],
+        "orbit_radius": 163.67281047167685,
+        "near": 0.1889,
+        "far": 944.266
+      },
+      "quality": "R4 original procedural geometry and embedded surface maps; artistic approval pending",
+      "rights": "original procedural geometry; underlying franchise IP not cleared",
+      "event_anchors": [],
+      "visual_accuracy": "interpretive stylized model; exact film architecture not verified",
+      "spoiler_policy": "Gate model and preview loading using title permissions for event IDs; unanchored models require editorial review.",
+      "approach": {
+        "target": [
+          0.9049,
+          -0.2692,
+          -0.7038
+        ],
+        "view": "orbit",
+        "scale_policy": "Do not infer physical size from dimensions; use explicit scene placement scale."
+      },
+      "r3_triangle_count": 15456,
+      "image_count": 4,
+      "enriched": false,
+      "browser_capture": "qa/universe_stage.png",
+      "asset_role": "existing_R4_study",
+      "capture_verified": true,
+      "browser_validation": "PASS: actual Chromium WebGL2 / SwiftShader draw and pixel readback"
+    },
+    {
+      "id": "set_airport",
+      "name": "Airfield and hangar",
+      "kind": "environment",
+      "file": "models/set_airport.glb",
+      "description": "Generic blocking kit; setting geometry only, not canon-specific.",
+      "continuity": "Unassigned reusable set kit",
+      "event_ids": [],
+      "evidence": "Scene-cue category only; not a verified film location",
+      "bounds": [
+        [
+          -10.0,
+          -0.8,
+          -8.0
+        ],
+        [
+          10.0,
+          3.31,
+          8.0
+        ]
+      ],
+      "triangle_count": 792,
+      "mesh_count": 9,
+      "image_count": 10,
+      "bytes": 497208,
+      "sha256": "8e353aadf9d8c61301e53b1ac91c2dfc3a0ccbd2082f5ca7a061fe2feed9b9ef",
+      "quality": "Generic blocking kit; art and continuity review required",
+      "cue_aliases": [
+        "airport",
+        "military camp",
+        "base",
+        "compound"
+      ],
+      "rights": "Original procedural set study; not a film reconstruction",
+      "browser_capture": "qa/set_airport.png",
+      "asset_role": "reusable_blocking_kit",
+      "capture_verified": true,
+      "browser_validation": "PASS: actual Chromium WebGL2 / SwiftShader draw and pixel readback"
+    },
+    {
+      "id": "set_apartment",
+      "name": "Residential apartment",
+      "kind": "environment",
+      "file": "models/set_apartment.glb",
+      "description": "Generic blocking kit; setting geometry only, not canon-specific.",
+      "continuity": "Unassigned reusable set kit",
+      "event_ids": [],
+      "evidence": "Scene-cue category only; not a verified film location",
+      "bounds": [
+        [
+          -6.0,
+          -0.8,
+          -4.5
+        ],
+        [
+          6.0,
+          3.6,
+          4.5
+        ]
+      ],
+      "triangle_count": 492,
+      "mesh_count": 15,
+      "image_count": 8,
+      "bytes": 380912,
+      "sha256": "04d9328bcdb63eb13966470c78e588342a8cc36c20167858d9acbfea83e26371",
+      "quality": "Generic blocking kit; art and continuity review required",
+      "cue_aliases": [
+        "apartment",
+        "flat",
+        "dorm",
+        "bedroom",
+        "home",
+        "house",
+        "kitchen",
+        "living room",
+        "safe house",
+        "attic",
+        "basement"
+      ],
+      "rights": "Original procedural set study; not a film reconstruction",
+      "browser_capture": "qa/set_apartment.png",
+      "asset_role": "reusable_blocking_kit",
+      "capture_verified": true,
+      "browser_validation": "PASS: actual Chromium WebGL2 / SwiftShader draw and pixel readback"
+    },
+    {
+      "id": "set_arena",
+      "name": "Arena and training floor",
+      "kind": "environment",
+      "file": "models/set_arena.glb",
+      "description": "Generic blocking kit; setting geometry only, not canon-specific.",
+      "continuity": "Unassigned reusable set kit",
+      "event_ids": [],
+      "evidence": "Scene-cue category only; not a verified film location",
+      "bounds": [
+        [
+          -10.0,
+          -0.8,
+          -8.0
+        ],
+        [
+          10.0,
+          1.2414014761921583,
+          8.0
+        ]
+      ],
+      "triangle_count": 5624,
+      "mesh_count": 3,
+      "image_count": 4,
+      "bytes": 878540,
+      "sha256": "4b851f573583bbcc25d1e3ae9a57404691cb0e32e93c9fd08d927644eef27c80",
+      "quality": "Generic blocking kit; art and continuity review required",
+      "cue_aliases": [
+        "arena",
+        "gym",
+        "boxing ring",
+        "rink",
+        "track"
+      ],
+      "rights": "Original procedural set study; not a film reconstruction",
+      "browser_capture": "qa/set_arena.png",
+      "asset_role": "reusable_blocking_kit",
+      "capture_verified": true,
+      "browser_validation": "PASS: actual Chromium WebGL2 / SwiftShader draw and pixel readback"
+    },
+    {
+      "id": "set_cavern",
+      "name": "Rock cavern and ancient vault",
+      "kind": "environment",
+      "file": "models/set_cavern.glb",
+      "description": "Generic blocking kit; setting geometry only, not canon-specific.",
+      "continuity": "Unassigned reusable set kit",
+      "event_ids": [],
+      "evidence": "Scene-cue category only; not a verified film location",
+      "bounds": [
+        [
+          -10.901543799798493,
+          -3.6500000000000004,
+          -8.477224523046774
+        ],
+        [
+          10.0,
+          4.53371640343633,
+          8.0
+        ]
+      ],
+      "triangle_count": 12172,
+      "mesh_count": 3,
+      "image_count": 6,
+      "bytes": 1799024,
+      "sha256": "96d39304b3c3d7fb33dfcf9748f4dff40dffcf79cc2fa2a06a1cf98bbf7d7d60",
+      "quality": "Generic blocking kit; art and continuity review required",
+      "cue_aliases": [
+        "cave",
+        "cavern",
+        "crypt",
+        "tomb",
+        "underground",
+        "tunnel",
+        "vault",
+        "lair",
+        "hideout"
+      ],
+      "rights": "Original procedural set study; not a film reconstruction",
+      "browser_capture": "qa/set_cavern.png",
+      "asset_role": "reusable_blocking_kit",
+      "capture_verified": true,
+      "browser_validation": "PASS: actual Chromium WebGL2 / SwiftShader draw and pixel readback"
+    },
+    {
+      "id": "set_cell",
+      "name": "Detention wing",
+      "kind": "environment",
+      "file": "models/set_cell.glb",
+      "description": "Generic blocking kit; setting geometry only, not canon-specific.",
+      "continuity": "Unassigned reusable set kit",
+      "event_ids": [],
+      "evidence": "Scene-cue category only; not a verified film location",
+      "bounds": [
+        [
+          -6.0,
+          -0.8,
+          -4.5
+        ],
+        [
+          6.0,
+          3.6,
+          4.5
+        ]
+      ],
+      "triangle_count": 1656,
+      "mesh_count": 8,
+      "image_count": 6,
+      "bytes": 361796,
+      "sha256": "b2787d3dad20531112bcd7259d8e8240d1aa7cfc82f54fe7f70fafa49d788a7e",
+      "quality": "Generic blocking kit; art and continuity review required",
+      "cue_aliases": [
+        "prison",
+        "cell",
+        "jail",
+        "cage",
+        "detention site",
+        "interrogation",
+        "time cell"
+      ],
+      "rights": "Original procedural set study; not a film reconstruction",
+      "browser_capture": "qa/set_cell.png",
+      "asset_role": "reusable_blocking_kit",
+      "capture_verified": true,
+      "browser_validation": "PASS: actual Chromium WebGL2 / SwiftShader draw and pixel readback"
+    },
+    {
+      "id": "set_cemetery",
+      "name": "Cemetery and memorial garden",
+      "kind": "environment",
+      "file": "models/set_cemetery.glb",
+      "description": "Generic blocking kit; setting geometry only, not canon-specific.",
+      "continuity": "Unassigned reusable set kit",
+      "event_ids": [],
+      "evidence": "Scene-cue category only; not a verified film location",
+      "bounds": [
+        [
+          -10.0,
+          -0.8,
+          -8.0
+        ],
+        [
+          10.0,
+          2.9699999999999998,
+          8.0
+        ]
+      ],
+      "triangle_count": 1084,
+      "mesh_count": 6,
+      "image_count": 8,
+      "bytes": 712824,
+      "sha256": "ed22b2a0c43407e5b6eb67e0715638504efe761da8bff66047f56c7907cfee51",
+      "quality": "Generic blocking kit; art and continuity review required",
+      "cue_aliases": [
+        "cemetery",
+        "grave",
+        "funeral"
+      ],
+      "rights": "Original procedural set study; not a film reconstruction",
+      "browser_capture": "qa/set_cemetery.png",
+      "asset_role": "reusable_blocking_kit",
+      "capture_verified": true,
+      "browser_validation": "PASS: actual Chromium WebGL2 / SwiftShader draw and pixel readback"
+    },
+    {
+      "id": "set_coast",
+      "name": "Coastal landing and dock",
+      "kind": "environment",
+      "file": "models/set_coast.glb",
+      "description": "Generic blocking kit; setting geometry only, not canon-specific.",
+      "continuity": "Unassigned reusable set kit",
+      "event_ids": [],
+      "evidence": "Scene-cue category only; not a verified film location",
+      "bounds": [
+        [
+          -10.0,
+          -0.9677489248788005,
+          -8.0
+        ],
+        [
+          10.0,
+          1.9132285514245786,
+          8.0
+        ]
+      ],
+      "triangle_count": 804,
+      "mesh_count": 5,
+      "image_count": 8,
+      "bytes": 527040,
+      "sha256": "244c9c61a1d8707fd92ac4a40fbae831e8f87ae3bc517998bf539e010b711dcd",
+      "quality": "Generic blocking kit; art and continuity review required",
+      "cue_aliases": [
+        "beach",
+        "docks",
+        "ferry",
+        "boat",
+        "ocean",
+        "island",
+        "lake"
+      ],
+      "rights": "Original procedural set study; not a film reconstruction",
+      "browser_capture": "qa/set_coast.png",
+      "asset_role": "reusable_blocking_kit",
+      "capture_verified": true,
+      "browser_validation": "PASS: actual Chromium WebGL2 / SwiftShader draw and pixel readback"
+    },
+    {
+      "id": "set_court",
+      "name": "Court and hearing chamber",
+      "kind": "environment",
+      "file": "models/set_court.glb",
+      "description": "Generic blocking kit; setting geometry only, not canon-specific.",
+      "continuity": "Unassigned reusable set kit",
+      "event_ids": [],
+      "evidence": "Scene-cue category only; not a verified film location",
+      "bounds": [
+        [
+          -6.0,
+          -0.8,
+          -4.5
+        ],
+        [
+          6.0,
+          3.6,
+          4.5
+        ]
+      ],
+      "triangle_count": 960,
+      "mesh_count": 14,
+      "image_count": 10,
+      "bytes": 423044,
+      "sha256": "944ca5a27f8c0122b8ddb7315a0fc94ebae910b8e8598e3c4075a29027c8ea6b",
+      "quality": "Generic blocking kit; art and continuity review required",
+      "cue_aliases": [
+        "court",
+        "hearing",
+        "tribunal",
+        "assembly",
+        "council",
+        "summit"
+      ],
+      "rights": "Original procedural set study; not a film reconstruction",
+      "browser_capture": "qa/set_court.png",
+      "asset_role": "reusable_blocking_kit",
+      "capture_verified": true,
+      "browser_validation": "PASS: actual Chromium WebGL2 / SwiftShader draw and pixel readback"
+    },
+    {
+      "id": "set_diner",
+      "name": "Restaurant and diner",
+      "kind": "environment",
+      "file": "models/set_diner.glb",
+      "description": "Generic blocking kit; setting geometry only, not canon-specific.",
+      "continuity": "Unassigned reusable set kit",
+      "event_ids": [],
+      "evidence": "Scene-cue category only; not a verified film location",
+      "bounds": [
+        [
+          -6.0,
+          -0.8,
+          -4.5
+        ],
+        [
+          6.0,
+          3.6,
+          4.5
+        ]
+      ],
+      "triangle_count": 1536,
+      "mesh_count": 13,
+      "image_count": 10,
+      "bytes": 465732,
+      "sha256": "64b136c32a460df963a2c240d851affeea99890d67c2436648fe6c2008b1229f",
+      "quality": "Generic blocking kit; art and continuity review required",
+      "cue_aliases": [
+        "diner",
+        "restaurant",
+        "café",
+        "bar",
+        "pub",
+        "club",
+        "dinner"
+      ],
+      "rights": "Original procedural set study; not a film reconstruction",
+      "browser_capture": "qa/set_diner.png",
+      "asset_role": "reusable_blocking_kit",
+      "capture_verified": true,
+      "browser_validation": "PASS: actual Chromium WebGL2 / SwiftShader draw and pixel readback"
+    },
+    {
+      "id": "set_factory",
+      "name": "Factory and warehouse",
+      "kind": "environment",
+      "file": "models/set_factory.glb",
+      "description": "Generic blocking kit; setting geometry only, not canon-specific.",
+      "continuity": "Unassigned reusable set kit",
+      "event_ids": [],
+      "evidence": "Scene-cue category only; not a verified film location",
+      "bounds": [
+        [
+          -6.0,
+          -0.8,
+          -4.5
+        ],
+        [
+          6.0,
+          3.6,
+          4.5
+        ]
+      ],
+      "triangle_count": 1660,
+      "mesh_count": 11,
+      "image_count": 8,
+      "bytes": 454788,
+      "sha256": "dc613e4fff6dd3bcbfb0b76c0bb6363cb599ab84982733cedc9f43c0d95dfcd1",
+      "quality": "Generic blocking kit; art and continuity review required",
+      "cue_aliases": [
+        "factory",
+        "warehouse",
+        "salvage yard",
+        "dealership",
+        "shop",
+        "store",
+        "video store"
+      ],
+      "rights": "Original procedural set study; not a film reconstruction",
+      "browser_capture": "qa/set_factory.png",
+      "asset_role": "reusable_blocking_kit",
+      "capture_verified": true,
+      "browser_validation": "PASS: actual Chromium WebGL2 / SwiftShader draw and pixel readback"
+    },
+    {
+      "id": "set_farm",
+      "name": "Rural farmstead",
+      "kind": "environment",
+      "file": "models/set_farm.glb",
+      "description": "Generic blocking kit; setting geometry only, not canon-specific.",
+      "continuity": "Unassigned reusable set kit",
+      "event_ids": [],
+      "evidence": "Scene-cue category only; not a verified film location",
+      "bounds": [
+        [
+          -10.0,
+          -0.8,
+          -8.0
+        ],
+        [
+          10.0,
+          4.1,
+          8.0
+        ]
+      ],
+      "triangle_count": 6316,
+      "mesh_count": 9,
+      "image_count": 12,
+      "bytes": 1197860,
+      "sha256": "54c474fa96994147aae43578547bb9ff3ddf74d3f9518dec3047380509d70f18",
+      "quality": "Generic blocking kit; art and continuity review required",
+      "cue_aliases": [
+        "farm",
+        "farmhouse",
+        "orchard",
+        "garden",
+        "greenhouse",
+        "cabin",
+        "village",
+        "settlement",
+        "camp"
+      ],
+      "rights": "Original procedural set study; not a film reconstruction",
+      "browser_capture": "qa/set_farm.png",
+      "asset_role": "reusable_blocking_kit",
+      "capture_verified": true,
+      "browser_validation": "PASS: actual Chromium WebGL2 / SwiftShader draw and pixel readback"
+    },
+    {
+      "id": "set_forest",
+      "name": "Woodland and river clearing",
+      "kind": "environment",
+      "file": "models/set_forest.glb",
+      "description": "Generic blocking kit; setting geometry only, not canon-specific.",
+      "continuity": "Unassigned reusable set kit",
+      "event_ids": [],
+      "evidence": "Scene-cue category only; not a verified film location",
+      "bounds": [
+        [
+          -10.29467331415714,
+          -0.8,
+          -8.566435555678794
+        ],
+        [
+          10.918546000716956,
+          3.937562058390537,
+          8.006445171530276
+        ]
+      ],
+      "triangle_count": 15504,
+      "mesh_count": 5,
+      "image_count": 8,
+      "bytes": 2116268,
+      "sha256": "260827969ac4ef28f6efce6bf7afaf2ee8d65d8f75767c5954799d7fe0f73481",
+      "quality": "Generic blocking kit; art and continuity review required",
+      "cue_aliases": [
+        "forest",
+        "woods",
+        "wilderness",
+        "river",
+        "park",
+        "grounds"
+      ],
+      "rights": "Original procedural set study; not a film reconstruction",
+      "browser_capture": "qa/set_forest.png",
+      "asset_role": "reusable_blocking_kit",
+      "capture_verified": true,
+      "browser_validation": "PASS: actual Chromium WebGL2 / SwiftShader draw and pixel readback"
+    },
+    {
+      "id": "set_gallery",
+      "name": "Museum and archive hall",
+      "kind": "environment",
+      "file": "models/set_gallery.glb",
+      "description": "Generic blocking kit; setting geometry only, not canon-specific.",
+      "continuity": "Unassigned reusable set kit",
+      "event_ids": [],
+      "evidence": "Scene-cue category only; not a verified film location",
+      "bounds": [
+        [
+          -6.0,
+          -0.8,
+          -4.5
+        ],
+        [
+          6.0,
+          3.6,
+          4.5
+        ]
+      ],
+      "triangle_count": 2232,
+      "mesh_count": 7,
+      "image_count": 6,
+      "bytes": 484804,
+      "sha256": "b350c99932fdd7aec6784c214b1d551cb53f1abe2abd36014ea8d2adfe71c1a9",
+      "quality": "Generic blocking kit; art and continuity review required",
+      "cue_aliases": [
+        "museum",
+        "archive",
+        "library",
+        "collection",
+        "bookstore",
+        "memorial"
+      ],
+      "rights": "Original procedural set study; not a film reconstruction",
+      "browser_capture": "qa/set_gallery.png",
+      "asset_role": "reusable_blocking_kit",
+      "capture_verified": true,
+      "browser_validation": "PASS: actual Chromium WebGL2 / SwiftShader draw and pixel readback"
+    },
+    {
+      "id": "set_hospital",
+      "name": "Hospital ward",
+      "kind": "environment",
+      "file": "models/set_hospital.glb",
+      "description": "Generic blocking kit; setting geometry only, not canon-specific.",
+      "continuity": "Unassigned reusable set kit",
+      "event_ids": [],
+      "evidence": "Scene-cue category only; not a verified film location",
+      "bounds": [
+        [
+          -6.0,
+          -0.8,
+          -4.5
+        ],
+        [
+          6.0,
+          3.6,
+          4.5
+        ]
+      ],
+      "triangle_count": 1020,
+      "mesh_count": 16,
+      "image_count": 10,
+      "bytes": 428588,
+      "sha256": "0be544722642f2ec61b2a596f2d610b63ba5337923e5688fdbc8e295ca2f57e8",
+      "quality": "Generic blocking kit; art and continuity review required",
+      "cue_aliases": [
+        "hospital",
+        "hospital room",
+        "hospital balcony",
+        "morgue"
+      ],
+      "rights": "Original procedural set study; not a film reconstruction",
+      "browser_capture": "qa/set_hospital.png",
+      "asset_role": "reusable_blocking_kit",
+      "capture_verified": true,
+      "browser_validation": "PASS: actual Chromium WebGL2 / SwiftShader draw and pixel readback"
+    },
+    {
+      "id": "set_lab",
+      "name": "Science laboratory",
+      "kind": "environment",
+      "file": "models/set_lab.glb",
+      "description": "Generic blocking kit; setting geometry only, not canon-specific.",
+      "continuity": "Unassigned reusable set kit",
+      "event_ids": [],
+      "evidence": "Scene-cue category only; not a verified film location",
+      "bounds": [
+        [
+          -6.0,
+          -0.8,
+          -4.5
+        ],
+        [
+          6.0,
+          3.6,
+          4.5
+        ]
+      ],
+      "triangle_count": 1932,
+      "mesh_count": 14,
+      "image_count": 10,
+      "bytes": 497964,
+      "sha256": "175636738556dd7d6dba341556fdb0c4265b30f5024fd34bde785d13891c8d9f",
+      "quality": "Generic blocking kit; art and continuity review required",
+      "cue_aliases": [
+        "laboratory",
+        "lab",
+        "operating room",
+        "workshop",
+        "garage",
+        "facility",
+        "control room",
+        "storage"
+      ],
+      "rights": "Original procedural set study; not a film reconstruction",
+      "browser_capture": "qa/set_lab.png",
+      "asset_role": "reusable_blocking_kit",
+      "capture_verified": true,
+      "browser_validation": "PASS: actual Chromium WebGL2 / SwiftShader draw and pixel readback"
+    },
+    {
+      "id": "set_office",
+      "name": "Office and administrative room",
+      "kind": "environment",
+      "file": "models/set_office.glb",
+      "description": "Generic blocking kit; setting geometry only, not canon-specific.",
+      "continuity": "Unassigned reusable set kit",
+      "event_ids": [],
+      "evidence": "Scene-cue category only; not a verified film location",
+      "bounds": [
+        [
+          -6.0,
+          -0.8,
+          -4.5
+        ],
+        [
+          6.0,
+          3.6,
+          4.5
+        ]
+      ],
+      "triangle_count": 1212,
+      "mesh_count": 15,
+      "image_count": 10,
+      "bytes": 443460,
+      "sha256": "734f674dce22f2cb8dce92b1c4c6b5eb6fcd17313860a3165052154ea3c895d0",
+      "quality": "Generic blocking kit; art and continuity review required",
+      "cue_aliases": [
+        "office",
+        "headquarters",
+        "interview",
+        "study",
+        "hotel",
+        "hall",
+        "room",
+        "reception"
+      ],
+      "rights": "Original procedural set study; not a film reconstruction",
+      "browser_capture": "qa/set_office.png",
+      "asset_role": "reusable_blocking_kit",
+      "capture_verified": true,
+      "browser_validation": "PASS: actual Chromium WebGL2 / SwiftShader draw and pixel readback"
+    },
+    {
+      "id": "set_ruins",
+      "name": "Ruined exterior",
+      "kind": "environment",
+      "file": "models/set_ruins.glb",
+      "description": "Generic blocking kit; setting geometry only, not canon-specific.",
+      "continuity": "Unassigned reusable set kit",
+      "event_ids": [],
+      "evidence": "Scene-cue category only; not a verified film location",
+      "bounds": [
+        [
+          -10.0,
+          -0.9550356455281777,
+          -8.0
+        ],
+        [
+          10.200318662107627,
+          2.2,
+          8.0
+        ]
+      ],
+      "triangle_count": 2860,
+      "mesh_count": 3,
+      "image_count": 6,
+      "bytes": 804072,
+      "sha256": "054cfc0709dd0df7d8e04fb00c39c1b929a531fd2eb0379e137fcd4daa8af33c",
+      "quality": "Generic blocking kit; art and continuity review required",
+      "cue_aliases": [
+        "rubble",
+        "ruins",
+        "crater",
+        "battlefield",
+        "battle",
+        "aftermath"
+      ],
+      "rights": "Original procedural set study; not a film reconstruction",
+      "browser_capture": "qa/set_ruins.png",
+      "asset_role": "reusable_blocking_kit",
+      "capture_verified": true,
+      "browser_validation": "PASS: actual Chromium WebGL2 / SwiftShader draw and pixel readback"
+    },
+    {
+      "id": "set_school",
+      "name": "School and classroom",
+      "kind": "environment",
+      "file": "models/set_school.glb",
+      "description": "Generic blocking kit; setting geometry only, not canon-specific.",
+      "continuity": "Unassigned reusable set kit",
+      "event_ids": [],
+      "evidence": "Scene-cue category only; not a verified film location",
+      "bounds": [
+        [
+          -6.0,
+          -0.8,
+          -4.5
+        ],
+        [
+          6.0,
+          3.6,
+          4.5
+        ]
+      ],
+      "triangle_count": 1488,
+      "mesh_count": 12,
+      "image_count": 10,
+      "bytes": 460952,
+      "sha256": "4a978cfb68adb010d006aa26024434cf9ba1ce7e053de5a4fb2667b432714635",
+      "quality": "Generic blocking kit; art and continuity review required",
+      "cue_aliases": [
+        "school",
+        "campus",
+        "cafeteria",
+        "classroom",
+        "training room"
+      ],
+      "rights": "Original procedural set study; not a film reconstruction",
+      "browser_capture": "qa/set_school.png",
+      "asset_role": "reusable_blocking_kit",
+      "capture_verified": true,
+      "browser_validation": "PASS: actual Chromium WebGL2 / SwiftShader draw and pixel readback"
+    },
+    {
+      "id": "set_spacecraft",
+      "name": "Spacecraft interior module",
+      "kind": "environment",
+      "file": "models/set_spacecraft.glb",
+      "description": "Generic blocking kit; setting geometry only, not canon-specific.",
+      "continuity": "Unassigned reusable set kit",
+      "event_ids": [],
+      "evidence": "Scene-cue category only; not a verified film location",
+      "bounds": [
+        [
+          -6.0,
+          -0.9600000000000002,
+          -4.5
+        ],
+        [
+          6.0,
+          4.36,
+          4.5
+        ]
+      ],
+      "triangle_count": 3732,
+      "mesh_count": 10,
+      "image_count": 8,
+      "bytes": 596104,
+      "sha256": "6b3ba774f867cdb52a95292bd8f0e85b8c41890f2bd7f2e49dc26c31fdedc9f7",
+      "quality": "Generic blocking kit; art and continuity review required",
+      "cue_aliases": [
+        "ship",
+        "spacecraft",
+        "aircraft",
+        "shuttle",
+        "airlock",
+        "quarters",
+        "jet",
+        "plane",
+        "airliner",
+        "carrier"
+      ],
+      "rights": "Original procedural set study; not a film reconstruction",
+      "browser_capture": "qa/set_spacecraft.png",
+      "asset_role": "reusable_blocking_kit",
+      "capture_verified": true,
+      "browser_validation": "PASS: actual Chromium WebGL2 / SwiftShader draw and pixel readback"
+    },
+    {
+      "id": "set_street",
+      "name": "Urban street block",
+      "kind": "environment",
+      "file": "models/set_street.glb",
+      "description": "Generic blocking kit; setting geometry only, not canon-specific.",
+      "continuity": "Unassigned reusable set kit",
+      "event_ids": [],
+      "evidence": "Scene-cue category only; not a verified film location",
+      "bounds": [
+        [
+          -10.0,
+          -0.8,
+          -8.0
+        ],
+        [
+          10.0,
+          6.102063013547242,
+          8.0
+        ]
+      ],
+      "triangle_count": 12132,
+      "mesh_count": 11,
+      "image_count": 14,
+      "bytes": 1623868,
+      "sha256": "b5d03d86838b738154736994db495b28649d9777f20115be5ed032894715d066",
+      "quality": "Generic blocking kit; art and continuity review required",
+      "cue_aliases": [
+        "street",
+        "alley",
+        "road",
+        "freeway",
+        "overpass",
+        "city",
+        "square",
+        "town",
+        "tower",
+        "rooftop",
+        "roof",
+        "building",
+        "lot",
+        "yard"
+      ],
+      "rights": "Original procedural set study; not a film reconstruction",
+      "browser_capture": "qa/set_street.png",
+      "asset_role": "reusable_blocking_kit",
+      "capture_verified": true,
+      "browser_validation": "PASS: actual Chromium WebGL2 / SwiftShader draw and pixel readback"
+    },
+    {
+      "id": "set_temple",
+      "name": "Temple and ceremonial courtyard",
+      "kind": "environment",
+      "file": "models/set_temple.glb",
+      "description": "Generic blocking kit; setting geometry only, not canon-specific.",
+      "continuity": "Unassigned reusable set kit",
+      "event_ids": [],
+      "evidence": "Scene-cue category only; not a verified film location",
+      "bounds": [
+        [
+          -10.0,
+          -0.8,
+          -8.0
+        ],
+        [
+          10.0,
+          4.0249999999999995,
+          8.0
+        ]
+      ],
+      "triangle_count": 768,
+      "mesh_count": 5,
+      "image_count": 4,
+      "bytes": 408604,
+      "sha256": "38d29bd32f8fa34fd7dd18f8464b6209182cdcad247de4e67ea99e563df968ab",
+      "quality": "Generic blocking kit; art and continuity review required",
+      "cue_aliases": [
+        "temple",
+        "palace",
+        "citadel",
+        "throne",
+        "church",
+        "cathedral",
+        "chapel",
+        "pyramid",
+        "monument",
+        "mausoleum"
+      ],
+      "rights": "Original procedural set study; not a film reconstruction",
+      "browser_capture": "qa/set_temple.png",
+      "asset_role": "reusable_blocking_kit",
+      "capture_verified": true,
+      "browser_validation": "PASS: actual Chromium WebGL2 / SwiftShader draw and pixel readback"
+    },
+    {
+      "id": "set_train",
+      "name": "Transit platform and carriage",
+      "kind": "environment",
+      "file": "models/set_train.glb",
+      "description": "Generic blocking kit; setting geometry only, not canon-specific.",
+      "continuity": "Unassigned reusable set kit",
+      "event_ids": [],
+      "evidence": "Scene-cue category only; not a verified film location",
+      "bounds": [
+        [
+          -10.0,
+          -0.8,
+          -8.0
+        ],
+        [
+          10.0,
+          2.8,
+          8.0
+        ]
+      ],
+      "triangle_count": 324,
+      "mesh_count": 6,
+      "image_count": 10,
+      "bytes": 508224,
+      "sha256": "8c9e38df45b6bce26edcd984618dcc237010a3df0414a7cd31b6d6522ce06d21",
+      "quality": "Generic blocking kit; art and continuity review required",
+      "cue_aliases": [
+        "train",
+        "subway",
+        "station",
+        "bus",
+        "taxi"
+      ],
+      "rights": "Original procedural set study; not a film reconstruction",
+      "browser_capture": "qa/set_train.png",
+      "asset_role": "reusable_blocking_kit",
+      "capture_verified": true,
+      "browser_validation": "PASS: actual Chromium WebGL2 / SwiftShader draw and pixel readback"
+    },
+    {
+      "id": "set_venue",
+      "name": "Public event venue",
+      "kind": "environment",
+      "file": "models/set_venue.glb",
+      "description": "Generic blocking kit; setting geometry only, not canon-specific.",
+      "continuity": "Unassigned reusable set kit",
+      "event_ids": [],
+      "evidence": "Scene-cue category only; not a verified film location",
+      "bounds": [
+        [
+          -6.0,
+          -0.8,
+          -4.5
+        ],
+        [
+          6.0,
+          3.6,
+          4.5
+        ]
+      ],
+      "triangle_count": 1992,
+      "mesh_count": 9,
+      "image_count": 8,
+      "bytes": 488020,
+      "sha256": "7ede1158d72d238ad4a35b2ed5a31c721dbf269828db0cce31cb9f3ba43ea749",
+      "quality": "Generic blocking kit; art and continuity review required",
+      "cue_aliases": [
+        "party",
+        "gala",
+        "theatre",
+        "cinema",
+        "festival",
+        "fair",
+        "wedding",
+        "celebration",
+        "ceremony",
+        "reception",
+        "studio",
+        "stage",
+        "casino"
+      ],
+      "rights": "Original procedural set study; not a film reconstruction",
+      "browser_capture": "qa/set_venue.png",
+      "asset_role": "reusable_blocking_kit",
+      "capture_verified": true,
+      "browser_validation": "PASS: actual Chromium WebGL2 / SwiftShader draw and pixel readback"
+    }
+  ],
+  "limitations": [
+    "Private procedural study; not exact film reconstruction.",
+    "Five geometry upgrades; all 57 textured.",
+    "No new verified atlas event associations.",
+    "No physical collision detection or rigging.",
+    "Underlying franchise rights not cleared."
+  ]
+}

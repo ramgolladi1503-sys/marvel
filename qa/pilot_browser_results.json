@@ -1,0 +1,209 @@
+{
+  "mode": "Chromium real WebGL2 via in-memory DOM and HTTP-response bridge; direct loopback browser navigation blocked by administrator policy",
+  "server_endpoint_checks": {
+    "index": {
+      "status": 200,
+      "pass": true
+    },
+    "locked_scene": {
+      "status": 403,
+      "pass": true
+    },
+    "allowed_scene": {
+      "status": 200,
+      "pass": true
+    },
+    "wrong_title": {
+      "status": 403,
+      "pass": true
+    },
+    "locked_model": {
+      "status": 403,
+      "pass": true
+    },
+    "allowed_model": {
+      "status": 200,
+      "pass": true
+    },
+    "private_registry": {
+      "status": 404,
+      "pass": true
+    },
+    "inspect_story": {
+      "pass": true
+    },
+    "back": {
+      "pass": true
+    },
+    "reset": {
+      "pass": true
+    },
+    "title_catalogue": {
+      "pass": true
+    },
+    "mobile_width": {
+      "pass": true
+    },
+    "cancel_permission": {
+      "pass": true
+    }
+  },
+  "shots": [
+    {
+      "pixels": 480060,
+      "coverage": 1,
+      "error": 0,
+      "triangles": 21676,
+      "instances": 2,
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "id": "w1-2",
+      "expected_instances": 2,
+      "pass": true
+    },
+    {
+      "pixels": 479774,
+      "coverage": 0.9994042411365246,
+      "error": 0,
+      "triangles": 10264,
+      "instances": 2,
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "id": "w1-4",
+      "expected_instances": 2,
+      "pass": true
+    },
+    {
+      "pixels": 279380,
+      "coverage": 0.5819689205515978,
+      "error": 0,
+      "triangles": 43268,
+      "instances": 1,
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "id": "malibu-excursion",
+      "expected_instances": 1,
+      "pass": true
+    },
+    {
+      "pixels": 466698,
+      "coverage": 0.9721659792525934,
+      "error": 0,
+      "triangles": 35108,
+      "instances": 2,
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "id": "w1-s2",
+      "expected_instances": 2,
+      "pass": true
+    },
+    {
+      "pixels": 468327,
+      "coverage": 0.9755593050868642,
+      "error": 0,
+      "triangles": 32556,
+      "instances": 1,
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "id": "w1-s3",
+      "expected_instances": 1,
+      "pass": true
+    },
+    {
+      "pixels": 479026,
+      "coverage": 0.997846102570512,
+      "error": 0,
+      "triangles": 35980,
+      "instances": 2,
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "id": "w1-s7",
+      "expected_instances": 2,
+      "pass": true
+    },
+    {
+      "pixels": 473633,
+      "coverage": 0.9866120901553972,
+      "error": 0,
+      "triangles": 35352,
+      "instances": 2,
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "id": "w3-6",
+      "expected_instances": 2,
+      "pass": true
+    },
+    {
+      "pixels": 142731,
+      "coverage": 0.2973190851143607,
+      "error": 0,
+      "triangles": 35552,
+      "instances": 1,
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "id": "w6-8",
+      "expected_instances": 1,
+      "pass": true
+    },
+    {
+      "pixels": 251365,
+      "coverage": 0.5236116318793484,
+      "error": 0,
+      "triangles": 32624,
+      "instances": 1,
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "id": "w19-7",
+      "expected_instances": 1,
+      "pass": true
+    },
+    {
+      "pixels": 298598,
+      "coverage": 0.6220014164896055,
+      "error": 0,
+      "triangles": 32624,
+      "instances": 1,
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "id": "w19-9",
+      "expected_instances": 1,
+      "pass": true
+    },
+    {
+      "pixels": 262053,
+      "coverage": 0.5458755155605549,
+      "error": 0,
+      "triangles": 8024,
+      "instances": 1,
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "id": "w22-5",
+      "expected_instances": 1,
+      "pass": true
+    },
+    {
+      "pixels": 272288,
+      "coverage": 0.5671957671957671,
+      "error": 0,
+      "triangles": 36080,
+      "instances": 1,
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "id": "w22-12",
+      "expected_instances": 1,
+      "pass": true
+    },
+    {
+      "pixels": 295169,
+      "coverage": 0.6148585593467483,
+      "error": 0,
+      "triangles": 36080,
+      "instances": 1,
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "id": "w22-13",
+      "expected_instances": 1,
+      "pass": true
+    },
+    {
+      "pixels": 450120,
+      "coverage": 0.9376327959005124,
+      "error": 0,
+      "triangles": 26704,
+      "instances": 2,
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "id": "w22-s7",
+      "expected_instances": 2,
+      "pass": true
+    }
+  ],
+  "page_errors": [],
+  "pass": true
+}

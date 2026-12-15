@@ -1,0 +1,9 @@
+# Loreverse R7–R16 · working production package
+
+**Private only.** Run `python3 serve.py` or `Open_Loreverse.command`; opens localhost. Python 3.9+ (3.13 tested for server), no npm dependencies. Chrome/Safari require WebGL2. Models are genuine GLBs; no image fallback. If browser WebGL fails, the application shows an explicit message. Local server gates data for the visitor flow but is not a public authorization system. Source files in this package contain spoilers.
+
+Start with the Stark journey (14 shot stops); each title requires separate permission. Continue is explicit; use the projected + marker or Inspect story to reveal source/direction. Browse all 205 indexed titles. The first 80 models retain R5 checksums. Six new assets are procedural studies, not final cinematic assets. Audio samples are separate audition files, not part of the runtime. See `docs/PRODUCTION_BIBLE.md` and `docs/STORYBOARD.html` before modifying anything.
+
+R7–R10 = draft production documents, R11 = partial pilot asset build, R12 = playable pilot blocking; R13–R16 not production-approved. All 2,139 source records remain preserved; only 549 have inherited primary geometry. The application uses neutral slates for unmapped events.
+
+Rebuild registries and new props: `python3 source/build_preproduction.py` (requires numpy/trimesh), then `python3 source/build_states.py`, then `python3 source/build_audio.py`. Rebuild scripts regenerate registry/manifest status; do not run them over hand-authored revisions without a checkpoint. For QA run `python3 serve.py 8766 --no-open` in one terminal, then `python3 source/verify_pilot.py` and `python3 source/verify_state_and_entry.py` in another with Playwright/Chromium installed. On Linux software test used Xvfb :99 and SwiftShader. QA fixture is not a public runtime architecture. Native browser localhost navigation could not be verified under this environment's policy. All rights and visual quality remain unapproved.

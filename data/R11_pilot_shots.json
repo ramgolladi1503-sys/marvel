@@ -1,0 +1,950 @@
+{
+  "title": "Tony Stark · engineering and consequence",
+  "shots": [
+    {
+      "id": "w1-2",
+      "event_id": "w1-2",
+      "title_gate": "w1",
+      "label": "The first device",
+      "asset": "afghanistan_cave",
+      "frames": [
+        {
+          "time": 0.0,
+          "eye": [
+            1,
+            3,
+            9
+          ],
+          "target": [
+            -2,
+            0.8,
+            -1
+          ]
+        },
+        {
+          "time": 2.5,
+          "eye": [
+            -1,
+            2,
+            4
+          ],
+          "target": [
+            -2.8,
+            1,
+            -1
+          ]
+        },
+        {
+          "time": 5.0,
+          "eye": [
+            -1.5,
+            1.8,
+            2.5
+          ],
+          "target": [
+            -3,
+            1,
+            -1
+          ]
+        }
+      ],
+      "fov": 50,
+      "duration": 5,
+      "focus": [
+        -3,
+        1.2,
+        -1
+      ],
+      "prop": {
+        "id": "early_electromagnet",
+        "position": [
+          -3,
+          0.9,
+          -1
+        ],
+        "scale": 0.55
+      },
+      "note": "New device proxy on existing workbench; no medical reenactment.",
+      "state_status": "BLOCKING_ONLY",
+      "transition": "CUT_AFTER_READY",
+      "source_kind": "recap",
+      "opening": "Open inside a dark cave on a low work surface, with a restrained pool of warm light.",
+      "interaction": "Click the electromagnet to reveal Yinsen's intervention; return to the same cave anchor before Next.",
+      "source_detail": "Yinsen fits an electromagnet",
+      "source_page": 11
+    },
+    {
+      "id": "w1-4",
+      "event_id": "w1-4",
+      "title_gate": "w1",
+      "label": "An armour takes shape",
+      "asset": "afghanistan_cave",
+      "frames": [
+        {
+          "time": 0.0,
+          "eye": [
+            4,
+            2.6,
+            7
+          ],
+          "target": [
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "time": 2.5,
+          "eye": [
+            2.5,
+            2.0,
+            4
+          ],
+          "target": [
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "time": 5.0,
+          "eye": [
+            1.8,
+            1.8,
+            3.3
+          ],
+          "target": [
+            0,
+            1.1,
+            1
+          ]
+        }
+      ],
+      "fov": 50,
+      "duration": 5,
+      "focus": [
+        0,
+        1.2,
+        1
+      ],
+      "prop": {
+        "id": "early_armour_study",
+        "position": [
+          0,
+          0.12,
+          1
+        ],
+        "scale": 0.9
+      },
+      "note": "Static prototype suit on existing platform; no character animation.",
+      "state_status": "BLOCKING_ONLY",
+      "transition": "CUT_AFTER_READY",
+      "source_kind": "recap",
+      "opening": "Return to the cave; start at the workbench and track slowly across the work area.",
+      "interaction": "Click the armour silhouette to inspect the secret build and optionally follow the approved Iron Man 2 connection.",
+      "source_detail": "Tony secretly builds armour",
+      "source_page": 11
+    },
+    {
+      "id": "malibu-excursion",
+      "event_id": null,
+      "title_gate": "w1",
+      "label": "Malibu · location excursion",
+      "asset": "malibu_house",
+      "frames": [
+        {
+          "time": 0.0,
+          "eye": [
+            20,
+            12,
+            26
+          ],
+          "target": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "time": 2.5,
+          "eye": [
+            12,
+            7,
+            17
+          ],
+          "target": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "time": 5.0,
+          "eye": [
+            8,
+            5.5,
+            10
+          ],
+          "target": [
+            0,
+            1.2,
+            0
+          ]
+        }
+      ],
+      "fov": 50,
+      "duration": 5,
+      "focus": [
+        0,
+        2,
+        0
+      ],
+      "prop": null,
+      "note": "Optional location study. Intentional cut to separate workshop asset.",
+      "state_status": "BLOCKING_ONLY",
+      "transition": "CUT_AFTER_READY",
+      "source_kind": "excursion",
+      "opening": "Optional editorial location study; not an asserted recap event.",
+      "interaction": "Inspect location; return to the curated route.",
+      "source_detail": null,
+      "source_page": null
+    },
+    {
+      "id": "w1-s2",
+      "event_id": "w1-s2",
+      "title_gate": "w1",
+      "label": "A device exchanged",
+      "asset": "stark_workshop",
+      "frames": [
+        {
+          "time": 0.0,
+          "eye": [
+            5,
+            2.5,
+            5
+          ],
+          "target": [
+            0,
+            1,
+            0.9
+          ]
+        },
+        {
+          "time": 2.5,
+          "eye": [
+            3,
+            1.9,
+            4
+          ],
+          "target": [
+            0,
+            1,
+            0.9
+          ]
+        },
+        {
+          "time": 5.0,
+          "eye": [
+            1.5,
+            1.7,
+            3.8
+          ],
+          "target": [
+            0,
+            1.0,
+            0.9
+          ]
+        }
+      ],
+      "fov": 50,
+      "duration": 5,
+      "focus": [
+        0,
+        1,
+        0.9
+      ],
+      "prop": {
+        "id": "arc_reactor",
+        "position": [
+          0,
+          0.94,
+          1.2
+        ],
+        "scale": 0.23
+      },
+      "note": "Existing reactor is a study, not exact exchange variant.",
+      "state_status": "BLOCKING_ONLY",
+      "transition": "CUT_AFTER_READY",
+      "source_kind": "observation",
+      "opening": "Begin at workshop eye level facing a workbench, not an exterior island orbit.",
+      "interaction": "Click Pepper's intervention marker, then inspect the reactor independently.",
+      "source_detail": "Pepper replaces Tony’s chest device",
+      "source_page": 11
+    },
+    {
+      "id": "w1-s3",
+      "event_id": "w1-s3",
+      "title_gate": "w1",
+      "label": "The test floor",
+      "asset": "stark_workshop",
+      "frames": [
+        {
+          "time": 0.0,
+          "eye": [
+            6,
+            2.6,
+            5
+          ],
+          "target": [
+            0,
+            0.8,
+            0
+          ]
+        },
+        {
+          "time": 2.5,
+          "eye": [
+            4,
+            1.9,
+            4
+          ],
+          "target": [
+            0,
+            0.8,
+            0
+          ]
+        },
+        {
+          "time": 5.0,
+          "eye": [
+            2.6,
+            1.7,
+            4
+          ],
+          "target": [
+            0,
+            0.6,
+            0
+          ]
+        }
+      ],
+      "fov": 50,
+      "duration": 5,
+      "focus": [
+        0,
+        0.5,
+        0
+      ],
+      "prop": null,
+      "note": "Assembly platform geometry; boot thrust animation missing.",
+      "state_status": "BLOCKING_ONLY",
+      "transition": "CUT_AFTER_READY",
+      "source_kind": "observation",
+      "opening": "Start at the garage floor, looking down the test area.",
+      "interaction": "Click the boot rig to reveal the test; return to the workshop gallery.",
+      "source_detail": "Tony tests boot thrust",
+      "source_page": 11
+    },
+    {
+      "id": "w1-s7",
+      "event_id": "w1-s7",
+      "title_gate": "w1",
+      "label": "The old reactor",
+      "asset": "stark_workshop",
+      "frames": [
+        {
+          "time": 0.0,
+          "eye": [
+            5,
+            2.2,
+            5
+          ],
+          "target": [
+            2,
+            1.2,
+            1
+          ]
+        },
+        {
+          "time": 2.5,
+          "eye": [
+            3.5,
+            1.8,
+            3.7
+          ],
+          "target": [
+            2,
+            1.2,
+            1
+          ]
+        },
+        {
+          "time": 5.0,
+          "eye": [
+            2.7,
+            1.7,
+            2.9
+          ],
+          "target": [
+            2,
+            1.2,
+            1
+          ]
+        }
+      ],
+      "fov": 50,
+      "duration": 5,
+      "focus": [
+        2,
+        1.25,
+        1
+      ],
+      "prop": {
+        "id": "framed_reactor_study",
+        "position": [
+          2,
+          0.91,
+          1
+        ],
+        "scale": 0.62
+      },
+      "note": "New display study on bench; frame is interpretive.",
+      "state_status": "BLOCKING_ONLY",
+      "transition": "CUT_AFTER_READY",
+      "source_kind": "observation",
+      "opening": "Open in the workshop, move from tool shelves to a small display pedestal.",
+      "interaction": "Click the framed device for Pepper's observation; offer return to Iron Man chapter.",
+      "source_detail": "Pepper frames the old reactor",
+      "source_page": 11
+    },
+    {
+      "id": "w3-6",
+      "event_id": "w3-6",
+      "title_gate": "w3",
+      "label": "A new element",
+      "asset": "stark_workshop",
+      "frames": [
+        {
+          "time": 0.0,
+          "eye": [
+            -5,
+            2.3,
+            5
+          ],
+          "target": [
+            -2,
+            1.4,
+            1
+          ]
+        },
+        {
+          "time": 2.5,
+          "eye": [
+            -3,
+            1.8,
+            4
+          ],
+          "target": [
+            -2,
+            1.4,
+            1
+          ]
+        },
+        {
+          "time": 5.0,
+          "eye": [
+            -2.8,
+            1.7,
+            3.3
+          ],
+          "target": [
+            -2,
+            1.3,
+            1
+          ]
+        }
+      ],
+      "fov": 50,
+      "duration": 5,
+      "focus": [
+        -2,
+        1.5,
+        1
+      ],
+      "prop": {
+        "id": "element_apparatus_study",
+        "position": [
+          -2,
+          0.91,
+          1
+        ],
+        "scale": 0.65
+      },
+      "note": "New research apparatus study, no exact film reconstruction.",
+      "state_status": "BLOCKING_ONLY",
+      "transition": "CUT_AFTER_READY",
+      "source_kind": "recap",
+      "opening": "Enter workshop at eye level; guide the visitor past armor bays toward the research bench.",
+      "interaction": "Click the research marker to reveal synthesis; inspect JARVIS as an artifact study, not evidence of exact staging.",
+      "source_detail": "Tony synthesizes a replacement element",
+      "source_page": 13
+    },
+    {
+      "id": "w6-8",
+      "event_id": "w6-8",
+      "title_gate": "w6",
+      "label": "The skyline opens",
+      "asset": "new_york_2012",
+      "frames": [
+        {
+          "time": 0.0,
+          "eye": [
+            20,
+            16,
+            24
+          ],
+          "target": [
+            0,
+            4,
+            0
+          ]
+        },
+        {
+          "time": 2.5,
+          "eye": [
+            11,
+            13,
+            17
+          ],
+          "target": [
+            0,
+            5,
+            0
+          ]
+        },
+        {
+          "time": 5.0,
+          "eye": [
+            6,
+            11,
+            13
+          ],
+          "target": [
+            0,
+            6,
+            0
+          ]
+        }
+      ],
+      "fov": 50,
+      "duration": 5,
+      "focus": [
+        0,
+        7.5,
+        0
+      ],
+      "prop": null,
+      "note": "Portal already present in base mesh; independent pre-portal state pending.",
+      "state_status": "BLOCKING_ONLY",
+      "transition": "CUT_AFTER_READY",
+      "source_kind": "recap",
+      "opening": "Establish Manhattan from a broad horizon, using tower locator as the proposed visual anchor.",
+      "interaction": "Click portal to reveal its opening; Next stays in original New York history.",
+      "source_detail": "Selvig opens the portal",
+      "source_page": 16
+    },
+    {
+      "id": "w19-7",
+      "event_id": "w19-7",
+      "title_gate": "w19",
+      "label": "A ruined world",
+      "asset": "titan",
+      "frames": [
+        {
+          "time": 0.0,
+          "eye": [
+            23,
+            12,
+            23
+          ],
+          "target": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "time": 2.5,
+          "eye": [
+            12,
+            6,
+            14
+          ],
+          "target": [
+            0,
+            2,
+            0
+          ]
+        },
+        {
+          "time": 5.0,
+          "eye": [
+            8,
+            3.6,
+            10
+          ],
+          "target": [
+            0,
+            2,
+            0
+          ]
+        }
+      ],
+      "fov": 50,
+      "duration": 5,
+      "focus": [
+        0,
+        1,
+        0
+      ],
+      "prop": null,
+      "note": "Ruins study; no characters or battle reenactment.",
+      "state_status": "BLOCKING_ONLY",
+      "transition": "CUT_AFTER_READY",
+      "source_kind": "recap",
+      "opening": "Open over Titan's ruined city with a distant horizon and large collapsed landmark.",
+      "interaction": "Click discovery marker; Next stays in Titan.",
+      "source_detail": "Quill learns the truth",
+      "source_page": 29
+    },
+    {
+      "id": "w19-9",
+      "event_id": "w19-9",
+      "title_gate": "w19",
+      "label": "A critical exchange",
+      "asset": "titan",
+      "frames": [
+        {
+          "time": 0.0,
+          "eye": [
+            14,
+            7,
+            16
+          ],
+          "target": [
+            0,
+            2,
+            0
+          ]
+        },
+        {
+          "time": 2.5,
+          "eye": [
+            8,
+            4,
+            10
+          ],
+          "target": [
+            0,
+            1.4,
+            0
+          ]
+        },
+        {
+          "time": 5.0,
+          "eye": [
+            6,
+            3.1,
+            8
+          ],
+          "target": [
+            0,
+            1.3,
+            0
+          ]
+        }
+      ],
+      "fov": 50,
+      "duration": 5,
+      "focus": [
+        0,
+        1.2,
+        0
+      ],
+      "prop": null,
+      "note": "No exact Time Stone handoff rig; focus remains contextual.",
+      "state_status": "BLOCKING_ONLY",
+      "transition": "CUT_AFTER_READY",
+      "source_kind": "recap",
+      "opening": "Dolly from Titan's contextual wide shot to an isolated Time Stone study, without inventing its physical position.",
+      "interaction": "Click exchange marker; Next cuts to Wakanda, not a continuous Titan flight.",
+      "source_detail": "Strange trades the Time Stone",
+      "source_page": 29
+    },
+    {
+      "id": "w22-5",
+      "event_id": "w22-5",
+      "title_gate": "w22",
+      "label": "A navigation problem",
+      "asset": "avengers_compound",
+      "frames": [
+        {
+          "time": 0.0,
+          "eye": [
+            24,
+            12,
+            25
+          ],
+          "target": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "time": 2.5,
+          "eye": [
+            15,
+            7,
+            16
+          ],
+          "target": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "time": 5.0,
+          "eye": [
+            10,
+            4.8,
+            11
+          ],
+          "target": [
+            0,
+            1,
+            0
+          ]
+        }
+      ],
+      "fov": 50,
+      "duration": 5,
+      "focus": [
+        0,
+        1.5,
+        0
+      ],
+      "prop": null,
+      "note": "Exterior context only; source does not certify lab location.",
+      "state_status": "BLOCKING_ONLY",
+      "transition": "CUT_AFTER_READY",
+      "source_kind": "recap",
+      "opening": "Use same compound context but change target to proposed research bench.",
+      "interaction": "Click solution; Next chooses the 2012 revisit.",
+      "source_detail": "Tony solves navigation",
+      "source_page": 32
+    },
+    {
+      "id": "w22-12",
+      "event_id": "w22-12",
+      "title_gate": "w22",
+      "label": "The final battlefield",
+      "asset": "avengers_compound_ruined",
+      "frames": [
+        {
+          "time": 0.0,
+          "eye": [
+            25,
+            15,
+            25
+          ],
+          "target": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "time": 2.5,
+          "eye": [
+            14,
+            7,
+            16
+          ],
+          "target": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "time": 5.0,
+          "eye": [
+            8,
+            4,
+            10
+          ],
+          "target": [
+            0,
+            1,
+            0
+          ]
+        }
+      ],
+      "fov": 50,
+      "duration": 5,
+      "focus": [
+        0,
+        0.4,
+        0
+      ],
+      "prop": null,
+      "note": "Earth battlefield study. No exact action, character or Stone state.",
+      "state_status": "BLOCKING_ONLY",
+      "transition": "CUT_AFTER_READY",
+      "source_kind": "recap",
+      "opening": "Open with a wide, ruined Earth compound, not Titan.",
+      "interaction": "Click Tony's recorded action; Next stays at Earth battlefield.",
+      "source_detail": "Tony uses the Stones",
+      "source_page": 32
+    },
+    {
+      "id": "w22-13",
+      "event_id": "w22-13",
+      "title_gate": "w22",
+      "label": "The consequence",
+      "asset": "avengers_compound_ruined",
+      "frames": [
+        {
+          "time": 0.0,
+          "eye": [
+            11,
+            5,
+            12
+          ],
+          "target": [
+            0,
+            0.8,
+            0
+          ]
+        },
+        {
+          "time": 3.0,
+          "eye": [
+            8,
+            3.3,
+            10
+          ],
+          "target": [
+            0,
+            0.8,
+            0
+          ]
+        },
+        {
+          "time": 6.0,
+          "eye": [
+            6,
+            2.4,
+            8
+          ],
+          "target": [
+            0,
+            0.8,
+            0
+          ]
+        }
+      ],
+      "fov": 50,
+      "duration": 6,
+      "focus": [
+        0,
+        0.6,
+        0
+      ],
+      "prop": null,
+      "note": "Hold on environment, no actor likeness or implied exact location.",
+      "state_status": "BLOCKING_ONLY",
+      "transition": "CUT_AFTER_READY",
+      "source_kind": "recap",
+      "opening": "Keep battlefield camera axis and lower visual activity.",
+      "interaction": "Click consequence; gated Far From Home link available; Next cuts to shield study.",
+      "source_detail": "Tony dies",
+      "source_page": 32
+    },
+    {
+      "id": "w22-s7",
+      "event_id": "w22-s7",
+      "title_gate": "w22",
+      "label": "The memorial",
+      "asset": "stark_lakeside_cabin",
+      "frames": [
+        {
+          "time": 0.0,
+          "eye": [
+            14,
+            8,
+            16
+          ],
+          "target": [
+            0,
+            0.2,
+            4
+          ]
+        },
+        {
+          "time": 3.0,
+          "eye": [
+            6,
+            3.5,
+            10
+          ],
+          "target": [
+            1.2,
+            0.2,
+            6
+          ]
+        },
+        {
+          "time": 6.0,
+          "eye": [
+            3,
+            1.5,
+            8
+          ],
+          "target": [
+            1.2,
+            0.2,
+            6
+          ]
+        }
+      ],
+      "fov": 50,
+      "duration": 6,
+      "focus": [
+        1.2,
+        0.1,
+        6
+      ],
+      "prop": {
+        "id": "memorial_reactor_study",
+        "position": [
+          1.2,
+          -0.17,
+          6
+        ],
+        "scale": 0.7
+      },
+      "note": "Symbolic floating reactor next to dock; static blocking only.",
+      "state_status": "BLOCKING_ONLY",
+      "transition": "CUT_AFTER_READY",
+      "source_kind": "observation",
+      "opening": "Establish the lakeside cabin as a separate memorial context, not the battlefield.",
+      "interaction": "Click memorial object to read the observation; return to Endgame companion gallery.",
+      "source_detail": "The family floats the old reactor",
+      "source_page": 32
+    }
+  ],
+  "policy": "Curated editorial journey; companions not chronological; no automatic advancement. Every title independently allowed."
+}

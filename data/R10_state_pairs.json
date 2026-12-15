@@ -1,0 +1,31 @@
+{
+  "w6-8": {
+    "before": "new_york_portal_off",
+    "after": "new_york_2012",
+    "title_gate": "w6",
+    "shared_coordinates": true,
+    "status": "GEOMETRY_COMPARISON_STUDY",
+    "removed_meshes": [
+      "Portal_energy__017",
+      "Portal_energy__018",
+      "Portal_beam__019"
+    ],
+    "note": "Compare portal-off and portal-on geometry. Film-exact timing and architecture not certified."
+  },
+  "w22-12": {
+    "before": "avengers_compound",
+    "after": "avengers_compound_ruined",
+    "title_gate": "w22",
+    "shared_coordinates": true,
+    "status": "GEOMETRY_COMPARISON_STUDY",
+    "note": "Compare intact and ruined compound studies. Not exact blast progression."
+  },
+  "w4-9": {
+    "before": "asgard",
+    "after": null,
+    "title_gate": "w4",
+    "shared_coordinates": false,
+    "status": "SEVERED_BRIDGE_ASSET_REQUIRED",
+    "note": "Do not simulate destruction through an overlay on intact geometry."
+  }
+}
