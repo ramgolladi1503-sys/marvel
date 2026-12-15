@@ -55,3 +55,21 @@ The capture and browser tests expect the server above and Chrome at the path con
 4. Review missing events, separate shot requirements, rights and founder approval before any release.
 
 New configuration keys are defined in `art_policy.json` and `direction.json`. No external service, publishing or final website deployment is configured. Existing 3D records are retained for history. The 2D framing slots reuse a single image where available and do not count as independent approved shots.
+
+## Directing, sound and live mapping
+
+Open `cinematic/director.html` for the scene-by-scene directing desk, `cinematic/sound.html` for the original score library and stems, and `cinematic/art-map.html` for the live image-to-scene map.
+
+The directing script covers 205 paths and 2,139 source records. Recap order follows the Bible. Supplementary observations remain separate. The camera principles reference scale and information timing, emotional tableaux and controlled framing. They are proposed editorial approaches, with bespoke direction for the Iron Man pilot. Other scenes use source-linked rules and require director review. Music is original procedural score study material, not a cleared final film score. Twelve stereo mixes and 36 stems are available locally.
+
+```sh
+../.venv/bin/python cinematic/audio/render_score.py
+../.venv/bin/python cinematic/build_director.py
+../.venv/bin/python cinematic/export_shooting_script.py
+../.venv/bin/python cinematic/test_director.py
+../.venv/bin/python cinematic/build_live_map.py --watch 120
+```
+
+The watcher refreshes the local map every 120 seconds. Stop it with Ctrl-C. For a single snapshot, omit `--watch 120`. Pending candidates are mapped by source ID when supplied in provenance or per-image manifests. Filename-only matches remain unconfirmed. The browser hides unreviewed images. A reviewed candidate enters the atlas after sealing and rebuilding the index.
+
+The readable script is `docs/preproduction/CINEMATIC_SHOOTING_SCRIPT.md`. The structured script is `CINEMATIC_DIRECTOR.json` in the same directory. The score manifest and WAV stems are in `cinematic-audio/`. Review audio, image fidelity, scene timing and source permissions before shooting. No shooting or post-production approval is implied.

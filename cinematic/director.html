@@ -1,0 +1,15 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Loreverse · Director's desk</title><link rel="stylesheet" href="atlas.css">
+<style>
+.desk{width:min(1380px,94%);margin:auto;padding:22px 0;display:grid;grid-template-columns:minmax(220px,28%) 1fr;gap:24px}
+.rail{display:grid;align-content:start;gap:8px;max-height:72vh;overflow:auto}.rail button{text-align:left}
+.sheet{border:1px solid var(--line);background:var(--panel);padding:18px;margin:12px 0}
+.preview{width:100%;max-height:420px;object-fit:contain;background:var(--bg)}
+audio{width:min(100%,520px)}.sequence{display:flex;gap:6px;flex-wrap:wrap}.sequence button[aria-current=true]{border-color:var(--gold)}
+@media(max-width:720px){.desk{grid-template-columns:1fr}.rail{max-height:24vh}}
+</style>
+<body><header><a class="brand" href="index.html">LOREVERSE</a><nav><a href="index.html">Cinematic atlas</a><a href="art-map.html">Live art map</a><a href="sound.html">Score library</a></nav></header>
+<main class="desk"><aside><div class="eyebrow">Private production review · spoilers</div><h2>Director’s desk</h2>
+<input id="search" type="search" placeholder="Search story titles" aria-label="Search story titles"><div id="paths" class="rail"></div></aside>
+<article id="detail"><p>Loading direction</p></article></main></body>
+<script src="director.js"></script></html>

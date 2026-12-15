@@ -1,0 +1,99 @@
+{
+  "version": 1,
+  "approaches": {
+    "temporal": {
+      "reference": "Christopher Nolan",
+      "principle": "Use scale and controlled withholding to make the order of information legible. Keep the source chronology intact.",
+      "camera": "Begin wide, move gently toward the visual anchor, then hold before the cut."
+    },
+    "emotional": {
+      "reference": "S. S. Rajamouli",
+      "principle": "Let a clear visual motif and a held reaction carry the emotional consequence.",
+      "camera": "Establish the relationship, approach the focal figure when available, then allow a longer hold."
+    },
+    "observational": {
+      "reference": "David Fincher",
+      "principle": "Use deliberate framing, restrained motion and precise visual attention.",
+      "camera": "Keep the frame stable, use a small controlled push, then cut cleanly."
+    }
+  },
+  "timing": {
+    "establish": 2.0,
+    "approach": 3.0,
+    "hold": 2.0,
+    "emotionalHold": 3.5
+  },
+  "soundRules": {
+    "wonder": [
+      "realm",
+      "cosmic",
+      "planet",
+      "bifrost",
+      "magic",
+      "portal",
+      "universe"
+    ],
+    "tension": [
+      "attack",
+      "ambush",
+      "threat",
+      "confront",
+      "traps",
+      "fight",
+      "danger",
+      "wounds"
+    ],
+    "mystery": [
+      "mystery",
+      "discovers",
+      "uncovers",
+      "secret",
+      "investigat",
+      "suspect"
+    ],
+    "reflection": [
+      "grief",
+      "mourn",
+      "regret",
+      "remember",
+      "loss",
+      "dies",
+      "death",
+      "sacrifice"
+    ],
+    "arrival": [
+      "arrives",
+      "travels",
+      "returns",
+      "visits",
+      "meets",
+      "home"
+    ],
+    "resolve": [
+      "reconciles",
+      "forgives",
+      "farewell",
+      "finally",
+      "accepts"
+    ],
+    "discovery": [
+      "builds",
+      "learns",
+      "finds",
+      "reveals",
+      "creates",
+      "research"
+    ]
+  },
+  "audioDefault": "SILENT_UNTIL_PLAY",
+  "motionLimit": "2D scale and dissolve only. Spatial camera paths remain unbuilt.",
+  "sceneScoreOverrides": {
+    "w1-1": "stark-awakening",
+    "w1-2": "cave-resolve",
+    "w1-4": "cave-resolve",
+    "w1-5": "cave-resolve",
+    "w1-11": "public-reveal",
+    "w1-s7": "public-reveal",
+    "w44.4-1": "karachi-arrival"
+  }
+}

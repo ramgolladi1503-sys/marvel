@@ -1,0 +1,104 @@
+"""Expand the shooting Bible into proposed scene direction and original score cues."""
+from pathlib import Path
+import json
+import re
+
+ROOT = Path(__file__).resolve().parents[1]
+OUT = ROOT / 'docs/preproduction'
+read = lambda p: json.loads(p.read_text())
+grammar = read(ROOT / 'cinematic/director_grammar.json')
+registry = read(ROOT / 'data/r6_shooting_registry.json')['chapters']
+contracts = read(ROOT / 'data/R15_scene_contracts.json')
+interactions = read(ROOT / 'data/R10_interactions.json')
+index = read(OUT / 'CINEMATIC_INDEX.json')
+score = read(OUT / 'cinematic-audio/manifest.json')
+tracks = {t['id']: t for t in score['tracks']}
+pilot = read(ROOT / 'cinematic/pilot_direction.json')
+assert set(grammar['soundRules']) <= set(tracks)
+
+def choose(detail):
+    text = detail.lower()
+    # Consequence and discovery cues take priority over arrival or spectacle.
+    for name in ('reflection','tension','mystery','resolve','arrival','wonder','discovery'):
+        if any(term in text for term in grammar['soundRules'][name]):
+            return name
+    return 'transition'
+
+def attention(detail):
+    # A proposed attention anchor derived from the source wording.
+    match = re.match(r'^(.{1,65}?)\s+(?:arrives|builds|discovers|finds|meets|reveals|returns|'
+                     r'escapes|learns|goes|takes|wounds|replaces|accepts|stops|seeks|'
+                     r'unecovers|uncovers|helps|confronts|loses|wakes|travels|fits)\b', detail, re.I)
+    return match.group(1) if match else None
+
+def camera_direction(mode, detail, location):
+    anchor = attention(detail)
+    place = 'the source setting' if not location or 'not supplied' in location.lower() else location
+    focus = ('Keep ' + anchor + ' as the attention anchor. ') if anchor else 'Keep the source subject in view. '
+    if mode == 'temporal':
+        return 'Establish ' + place + ' in a wide frame. ' + focus + 'Reveal the beat on the cut, then hold.'
+    if mode == 'emotional':
+        return 'Frame the relationship in ' + place + '. ' + focus + 'Use a gentle push and extend the reaction hold.'
+    return 'Frame ' + place + ' with a stable horizon. ' + focus + 'Use a restrained push and a clean cut.'
+
+def direct(eid, prev, nxt, offset):
+    c = contracts[eid]; s = c['source']; detail = s['source_detail']
+    cue = grammar.get('sceneScoreOverrides', {}).get(eid, choose(detail))
+    mode = ('emotional' if cue in ('reflection','resolve','arrival') else
+            'temporal' if cue in ('wonder','tension') else 'observational')
+    timing = grammar['timing']
+    hold = timing['emotionalHold'] if mode == 'emotional' else timing['hold']
+    duration = timing['establish'] + timing['approach'] + hold
+    art = index['events'][eid]['art']
+    return {
+        'id': eid, 'unit': s['unit'], 'kind': s['kind'], 'sourceBeat': detail,
+        'location': s.get('location'), 'sourcePage': s.get('source_page'),
+        'sourceUrl': s.get('plot_source'), 'permission': s['unit'],
+        'previousInRail': prev, 'nextInRail': nxt, 'offsetSeconds': round(offset, 2),
+        'durationSeconds': duration, 'approach': mode,
+        'opening': {'time': [0, timing['establish']],
+                    'direction': 'Establish the source setting for this beat.',
+                    'setting': s.get('location')},
+        'progression': {'time': [timing['establish'], timing['establish']+timing['approach']],
+                        'direction': pilot.get(eid, camera_direction(mode, detail, s.get('location'))),
+                        'reveal': detail, 'attentionAnchor': attention(detail),
+                        'visitorAction': 'Select the scene to reveal the beat.'},
+        'ending': {'time': [timing['establish']+timing['approach'], duration],
+                   'direction': 'Hold the consequence, then wait for the visitor.',
+                   'transition': 'Dissolve after the next image is ready.' if nxt else 'Fade score; return to the story index.'},
+        'sound': {'track': cue, 'file': 'cinematic-audio/'+tracks[cue]['mix'],
+                  'entrySeconds': 0, 'fadeInSeconds': .6, 'fadeOutSeconds': .8,
+                  'stems': tracks[cue]['stems'], 'default': 'OFF'},
+        'art': art[0]['image'] if art else None,
+        'artStatus': 'REVIEW_REQUIRED' if art else 'UNBUILT',
+        'sourceCamera': c.get('camera'), 'sourceInteraction': interactions.get(eid, {}),
+        'status': 'DIRECTOR_PROPOSAL_REVIEW_REQUIRED'
+    }
+
+paths = []
+for ch in registry:
+    scenes, offset = [], 0
+    for i, eid in enumerate(ch['story']):
+        scene = direct(eid, ch['story'][i-1] if i else None,
+                       ch['story'][i+1] if i+1 < len(ch['story']) else None, offset)
+        scenes.append(scene); offset += scene['durationSeconds']
+    observations = [direct(eid, None, None, 0) for eid in ch['observations']]
+    sound_arc = []
+    for scene in scenes:
+        if not sound_arc or sound_arc[-1]['track'] != scene['sound']['track']:
+            sound_arc.append({'atSeconds':scene['offsetSeconds'], 'eventId':scene['id'],
+                              'track':scene['sound']['track']})
+    paths.append({'id':ch['id'], 'title':ch['title'], 'opening':ch['story'][0] if ch['story'] else None,
+                  'ending':ch['story'][-1] if ch['story'] else None,
+                  'durationSeconds':round(offset,2), 'soundArc':sound_arc,
+                  'progression': [{'id': scenes[i]['id'], 'beat': scenes[i]['sourceBeat']}
+                                  for i in sorted(set([0, len(scenes)//2, len(scenes)-1]))] if scenes else [],
+                  'recap':scenes, 'observations':observations,
+                  'observationPolicy':'Separate observations. No chronology is inferred.'})
+result = {'version':1,'status':'PROPOSED','grammar':grammar,'paths':paths,
+          'note':'Times are proposed review pacing, not film timecodes. Artwork and founder approval remain separate.'}
+(ROOT / 'cinematic/scene-cues.json').write_text(json.dumps(
+    {s['id']: s['sound']['track'] for p in paths for s in p['recap'] + p['observations']},
+    separators=(',', ':')))
+(OUT / 'CINEMATIC_DIRECTOR.json').write_text(json.dumps(result,separators=(',',':')))
+print('Directed',len(paths),'paths and',sum(len(p['recap'])+len(p['observations']) for p in paths),'source scenes')

@@ -4,8 +4,8 @@ const $ = id => document.getElementById(id);
 const worlds = ['asgard','wakanda','manhattan-2012'];
 const names = {'asgard':'Asgard','wakanda':'Wakanda','manhattan-2012':'Manhattan · 2012'};
 const reduced = matchMedia('(prefers-reduced-motion: reduce)');
-let data, direction, view = {type:'intro', world:worlds[0]}, historyStack = [], grants = new Set();
-let motion = !reduced.matches, sound = false, audio, ambient, introTimer, animation, imageToken = 0;
+let data, direction, sceneCues, view = {type:'intro', world:worlds[0]}, historyStack = [], grants = new Set();
+let motion = !reduced.matches, sound = false, audio, scorePlayer, introTimer, animation, imageToken = 0;
 let currentImage = null, phase = 0, pending = null, revealed = false;
 const stageImages = [$('art-a'),$('art-b')];
 const el = (tag, text, cls) => {const n=document.createElement(tag); if(text!=null)n.textContent=text; if(cls)n.className=cls;return n;};
@@ -19,22 +19,30 @@ function cue(freq=440){
  osc.connect(gain);gain.connect(audio.destination);osc.start(now);osc.stop(now+.25);
  osc.onended=()=>{osc.disconnect();gain.disconnect();};}catch(e){$('status').textContent='Audio cue unavailable';}
 }
+const fades=new WeakMap();
+function fadeScore(player,target,release=false){
+ if(!player)return;
+ clearInterval(fades.get(player));
+ const timer=setInterval(()=>{
+  const step=.025;
+  player.volume=Math.max(0,Math.min(1,player.volume+(target>player.volume?step:-step)));
+  if(Math.abs(player.volume-target)<step){
+   player.volume=target;clearInterval(timer);fades.delete(player);
+   if(release){player.pause();player.removeAttribute('src');player.load();}
+  }
+ },70);fades.set(player,timer);
+}
 function stopAmbient(){
- if(!ambient||!audio)return;
- const {gain,oscillators}=ambient,now=audio.currentTime;ambient=null;
- gain.gain.cancelScheduledValues(now);gain.gain.setTargetAtTime(.0001,now,.04);
- oscillators.forEach(osc=>{osc.onended=()=>osc.disconnect();osc.stop(now+.25);});
- setTimeout(()=>gain.disconnect(),350);
+ if(scorePlayer){fadeScore(scorePlayer,0,true);scorePlayer=null;}
 }
 function updateAmbient(){
- stopAmbient();if(!sound||!audio||document.hidden)return;
- try{
-  const hz=direction.ambientHz[view.world]||direction.ambientHz[view.type]||direction.ambientHz.default;
-  const gain=audio.createGain(),now=audio.currentTime;gain.gain.setValueAtTime(.0001,now);
-  gain.gain.exponentialRampToValueAtTime(.006,now+.65);gain.connect(audio.destination);
-  const oscillators=[hz,hz*1.5].map(freq=>{const osc=audio.createOscillator();osc.type='sine';osc.frequency.value=freq;osc.connect(gain);osc.start();return osc;});
-  ambient={gain,oscillators};
- }catch(e){$('status').textContent='Ambient sound unavailable';}
+ stopAmbient();if(!sound||document.hidden||!sceneCues)return;
+ const track=(view.type==='scene'&&sceneCues[view.id])||
+  ({asgard:'wonder',wakanda:'arrival','manhattan-2012':'discovery'}[view.world])||'transition';
+ const player=new Audio('../docs/preproduction/cinematic-audio/'+track+'.wav');
+ player.loop=true;player.volume=0;scorePlayer=player;
+ player.play().then(()=>{if(scorePlayer===player&&sound)fadeScore(player,.16);else fadeScore(player,0,true);})
+ .catch(()=>{if(scorePlayer===player)$('status').textContent='Score playback unavailable';});
 }
 document.addEventListener('visibilitychange',updateAmbient);
 function stop(){
@@ -214,8 +222,8 @@ function motionLabel(){ $('motion').textContent=motion?'Motion on':'Motion off';
 $('motion').onclick=()=>{motion=!motion;stop();motionLabel();setPhase(phase);if(view.type==='intro')navigate({type:'atlas',world:view.world},false);};
 reduced.addEventListener('change',()=>{motion=!reduced.matches;stop();motionLabel();setPhase(phase);});
 motionLabel();
-Promise.all(['../docs/preproduction/CINEMATIC_INDEX.json','direction.json'].map(url=>fetch(url,{signal:AbortSignal.timeout(15000)}).then(r=>{if(!r.ok)throw Error(r.status);return r.json();}))).then(([d,dir])=>{
- data=d;direction=dir;
+Promise.all(['../docs/preproduction/CINEMATIC_INDEX.json','direction.json','scene-cues.json'].map(url=>fetch(url,{signal:AbortSignal.timeout(15000)}).then(r=>{if(!r.ok)throw Error(r.status);return r.json();}))).then(([d,dir,cues])=>{
+ data=d;direction=dir;sceneCues=cues;
  const q=new URLSearchParams(location.search),event=q.get('event'),world=q.get('world');
  if(event&&data.events[event]){view={type:'library'};render();openEvent(event);}
  else {if(worlds.includes(world))view={type:'atlas',world};render();}

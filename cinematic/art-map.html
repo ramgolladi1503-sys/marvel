@@ -1,0 +1,10 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Loreverse · Live art map</title><link rel="stylesheet" href="atlas.css">
+<style>.map{width:min(1250px,94%);margin:auto;padding:20px 0}.row{display:grid;grid-template-columns:minmax(130px,1fr) minmax(120px,2fr) 140px;gap:10px;padding:9px;border-bottom:1px solid var(--line);overflow-wrap:anywhere}.rows{max-height:65vh;overflow:auto}@media(max-width:650px){.row{grid-template-columns:1fr}}</style>
+<body><header><a class="brand" href="index.html">LOREVERSE</a><nav><a href="director.html">Director’s desk</a><a href="index.html">Atlas</a></nav></header>
+<main class="map"><div class="eyebrow">Private production review</div><h1>Live art map</h1>
+<p>Each candidate is linked to its source scene. Unreviewed artwork stays hidden.</p>
+<input id="q" type="search" placeholder="Search ID, title or filename" aria-label="Search artwork">
+<select id="filter" aria-label="Filter review status"><option value="">All statuses</option><option>INDEXED</option><option>REVIEWED_AWAITING_INDEX</option><option>PENDING_REVIEW</option><option>UNASSIGNED</option><option>BLOCKED</option></select>
+<p id="count" role="status">Loading</p><div id="rows" class="rows"></div></main>
+<script src="art-map.js"></script></body></html>

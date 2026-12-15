@@ -17,6 +17,7 @@ def check(name, condition):
 with sync_playwright() as p:
     browser = p.chromium.launch(executable_path=CHROME, headless=True)
     page = browser.new_page(viewport={'width': 1440, 'height': 900}, reduced_motion='reduce')
+    page.add_init_script("window.__scorePlayers=[];const NativeAudio=window.Audio;window.Audio=function(...args){const a=new NativeAudio(...args);window.__scorePlayers.push(a);return a;};")
     errors = []
     page.on('pageerror', lambda e: errors.append(str(e)))
     page.goto(BASE + '/cinematic/index.html?world=asgard')
@@ -59,6 +60,8 @@ with sync_playwright() as p:
     check('Camera playback advances', int(page.locator('#scrub').input_value()) > 0)
     page.get_by_role('button', name='Sound off').click()
     check('Sound is opt-in', page.get_by_role('button', name='Sound on').count() == 1)
+    page.wait_for_function("window.__scorePlayers.some(a=>!a.paused && a.currentTime>0.1)")
+    check('Original score plays after opt-in', True)
     page.get_by_role('button', name='Sound on').click()
     page.set_viewport_size({'width': 390, 'height': 844})
     page.goto(BASE + '/cinematic/index.html?world=asgard')
