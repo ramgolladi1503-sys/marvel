@@ -53,14 +53,20 @@ function showEvent(d,id){
  c.append(el('p','Candidate geometry is not verified for this event.'));
  if(s.primary_asset){c.append(button('Inspect candidate '+s.primary_asset,()=>{mode='assets';pick(s.primary_asset)}));if(B.captures[s.primary_asset])c.append(img(B.captures[s.primary_asset],'Candidate geometry study'))}
  if(id==='w4-9'){c.append(link('Proposed severed bridge study · unverified','../../previs/stage.html?id=severed_causeway_v1&ui=1'))}
- if(['w1-1','w1-2','w1-4','w1-s7','w4-9','w1-7','w1-11','w1-s2'].includes(id)){
+ if(['w1-1','w1-2','w1-4','w1-s7','w4-9','w1-7','w1-11','w1-s2','w1-s1'].includes(id)){
   c.append(el('h3','Proposed browser frames · review required'));
   let frames=el('div',undefined,'images');
   for(let n=1;n<=3;n++)frames.append(img('events/'+id+'/'+n+'.png','Proposed frame '+n));
-  const studyIds={'w1-s2':'workshop_replacement_v1','w1-1':'stark_roadside_v1','w1-2':'stark_cave_device_v1','w1-4':'stark_cave_armor_v1','w1-s7':'framed_reactor_v1','w4-9':'asgard_severed_v1','w1-7':'stark_press_room_v1','w1-11':'stark_press_room_v1'};
-  const ref=id==='w1-1'?'roadside':id==='w4-9'?'asgard-break':['w1-7','w1-11','w1-s2'].includes(id)?'press-room':id;
+  const studyIds={'w1-s1':'stark_awards_hall_v1','w1-s2':'workshop_replacement_v1','w1-1':'stark_roadside_v1','w1-2':'stark_cave_device_v1','w1-4':'stark_cave_armor_v1','w1-s7':'framed_reactor_v1','w4-9':'asgard_severed_v1','w1-7':'stark_press_room_v1','w1-11':'stark_press_room_v1'};
+  const ref=id==='w1-s1'?'awards-hall':id==='w1-1'?'roadside':id==='w4-9'?'asgard-break':['w1-7','w1-11'].includes(id)?'press-room':id;
   c.append(el('h3','Creative reference · AI-generated'),img('reference-art/'+ref+'.png','Reference art, not a render'));
   c.append(frames,link('Frame manifest','events/'+id+'/manifest.json'),el('br'),link('Play camera study','../../previs/stage.html?id='+studyIds[id]+'&ui=1'+(id==='w1-11'?'&scene=press-public':'')));
+ }
+ if(id==='w1-s2'){
+  c.append(el('h3','Workshop sculpt revision · review required'));
+  const comparison=el('div',undefined,'images');
+  for(let n=1;n<=3;n++)comparison.append(img('studies/workshop-sculpt/'+n+'.png','Sculpt revision frame '+n));
+  c.append(comparison,link('Revision evidence','studies/workshop-sculpt/manifest.json'),el('br'),link('Play sculpt revision','../../previs/stage.html?id=workshop_sculpt_v1&ui=1'));
  }
  c.append(el('h3','Source relationships'));
  for(let l of s.source_links||[])c.append(button(l.relationship+' · '+l.target,()=>goEvent(l.target)));

@@ -918,5 +918,151 @@
       "Replacement action and scene layout unverified",
       "Visual approval pending"
     ]
+  },
+  "workshop_sculpt_v1": {
+    "sceneId": "study-workshop-sculpt-w1-s2",
+    "eventId": "w1-s2",
+    "status": "PROPOSED_STUDY",
+    "coordinates": "glTF Y-up study metres",
+    "keys": [
+      {
+        "time": 0,
+        "eye": [
+          -3.7,
+          2.2,
+          7.6
+        ],
+        "target": [
+          -0.7,
+          1.2,
+          3.9
+        ]
+      },
+      {
+        "time": 2.8,
+        "eye": [
+          -2.7,
+          2.0,
+          6.1
+        ],
+        "target": [
+          -0.5,
+          1.25,
+          4.1
+        ]
+      },
+      {
+        "time": 4,
+        "eye": [
+          -1.9,
+          1.8,
+          5.4
+        ],
+        "target": [
+          -0.45,
+          1.235,
+          4.12
+        ]
+      }
+    ],
+    "interaction": {
+      "label": "Inspect device",
+      "locator": [
+        -0.45,
+        1.235,
+        4.12
+      ],
+      "eye": [
+        -1.9,
+        1.8,
+        5.2
+      ],
+      "target": [
+        -0.45,
+        1.235,
+        4.12
+      ]
+    },
+    "fallback": "Source description",
+    "sound": "Muted",
+    "transition": "Return to workshop anchor; companion observation remains separate",
+    "limitations": [
+      "Static non-likeness figures",
+      "Replacement action and scene layout unverified",
+      "Visual approval pending"
+    ]
+  },
+  "stark_awards_hall_v1": {
+    "sceneId": "study-awards-hall-w1-s1",
+    "eventId": "w1-s1",
+    "status": "PROPOSED_STUDY",
+    "coordinates": "glTF Y-up study metres",
+    "keys": [
+      {
+        "time": 0,
+        "eye": [
+          4,
+          2.8,
+          8
+        ],
+        "target": [
+          0,
+          1.6,
+          -8
+        ]
+      },
+      {
+        "time": 3,
+        "eye": [
+          2.4,
+          2.4,
+          1
+        ],
+        "target": [
+          -0.3,
+          1.7,
+          -8
+        ]
+      },
+      {
+        "time": 5,
+        "eye": [
+          1.5,
+          2.1,
+          -4.4
+        ],
+        "target": [
+          0,
+          1.75,
+          -8
+        ]
+      }
+    ],
+    "interaction": {
+      "label": "Inspect award",
+      "locator": [
+        0.35,
+        1.95,
+        -8.1
+      ],
+      "eye": [
+        1.25,
+        2,
+        -6.5
+      ],
+      "target": [
+        0.35,
+        1.95,
+        -8.1
+      ]
+    },
+    "fallback": "Source description",
+    "sound": "Muted",
+    "transition": "Return to the awards hall anchor",
+    "limitations": [
+      "Casino venue and staging interpretive",
+      "No speech animation",
+      "Visual approval pending"
+    ]
   }
 }

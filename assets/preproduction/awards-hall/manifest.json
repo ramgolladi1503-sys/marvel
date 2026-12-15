@@ -1,0 +1,38 @@
+{
+  "id": "stark_awards_hall_v1",
+  "file": "assets/preproduction/awards-hall/awards-hall.glb",
+  "sha256": "90dc8eb330c0c7681fb808004c8f768e8b73cf53d378b1448c02f6e79cb75d9c",
+  "bounds": [
+    [
+      -9.025,
+      -0.45,
+      -11.5
+    ],
+    [
+      9.025,
+      7.1499999999999995,
+      11.5
+    ]
+  ],
+  "up_axis": "Y",
+  "approach_axis": "+Z",
+  "units": "study metres, non-canonical",
+  "status": "SOURCE_LINKED_STUDY_REVIEW_REQUIRED",
+  "provenance": "Original procedural geometry and textures; underlying franchise rights unresolved",
+  "locators": {
+    "award": [
+      0.35,
+      1.95,
+      -8.1
+    ]
+  },
+  "limitations": [
+    "Casino venue and figure interpretive",
+    "No speech animation",
+    "Visual approval pending"
+  ],
+  "source": "previs/build_awards_hall.py",
+  "candidateEvents": [
+    "w1-s1"
+  ]
+}

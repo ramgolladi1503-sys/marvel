@@ -492,3 +492,63 @@ Files changed in this checkpoint, with their purpose. Editable contents are in t
 - `previs/verify_journey_v2.py` — Editable previsualization, capture or validation tooling.
 - `renderer.js` — Project configuration or renderer support.
 - `docs/preproduction/FILE_INDEX.md` — Changed-file inventory.
+
+## Sculpt and awards checkpoint
+
+- `assets/preproduction/awards-hall/awards-hall.glb` — Editable geometry, texture or provenance.
+- `assets/preproduction/awards-hall/basalt-albedo.png` — Editable geometry, texture or provenance.
+- `assets/preproduction/awards-hall/basalt-normal.png` — Editable geometry, texture or provenance.
+- `assets/preproduction/awards-hall/manifest.json` — Editable geometry, texture or provenance.
+- `assets/preproduction/awards-hall/metal-albedo.png` — Editable geometry, texture or provenance.
+- `assets/preproduction/awards-hall/metal-normal.png` — Editable geometry, texture or provenance.
+- `assets/preproduction/awards-hall/moss-albedo.png` — Editable geometry, texture or provenance.
+- `assets/preproduction/awards-hall/moss-normal.png` — Editable geometry, texture or provenance.
+- `assets/preproduction/awards-hall/sandstone-albedo.png` — Editable geometry, texture or provenance.
+- `assets/preproduction/awards-hall/sandstone-normal.png` — Editable geometry, texture or provenance.
+- `assets/preproduction/awards-hall/water-albedo.png` — Editable geometry, texture or provenance.
+- `assets/preproduction/awards-hall/water-normal.png` — Editable geometry, texture or provenance.
+- `assets/preproduction/workshop-sculpt/basalt-albedo.png` — Editable geometry, texture or provenance.
+- `assets/preproduction/workshop-sculpt/basalt-normal.png` — Editable geometry, texture or provenance.
+- `assets/preproduction/workshop-sculpt/manifest.json` — Editable geometry, texture or provenance.
+- `assets/preproduction/workshop-sculpt/metal-albedo.png` — Editable geometry, texture or provenance.
+- `assets/preproduction/workshop-sculpt/metal-normal.png` — Editable geometry, texture or provenance.
+- `assets/preproduction/workshop-sculpt/moss-albedo.png` — Editable geometry, texture or provenance.
+- `assets/preproduction/workshop-sculpt/moss-normal.png` — Editable geometry, texture or provenance.
+- `assets/preproduction/workshop-sculpt/sandstone-albedo.png` — Editable geometry, texture or provenance.
+- `assets/preproduction/workshop-sculpt/sandstone-normal.png` — Editable geometry, texture or provenance.
+- `assets/preproduction/workshop-sculpt/skin-grain-albedo.png` — Editable geometry, texture or provenance.
+- `assets/preproduction/workshop-sculpt/skin-grain-normal.png` — Editable geometry, texture or provenance.
+- `assets/preproduction/workshop-sculpt/water-albedo.png` — Editable geometry, texture or provenance.
+- `assets/preproduction/workshop-sculpt/water-normal.png` — Editable geometry, texture or provenance.
+- `assets/preproduction/workshop-sculpt/workshop-sculpt.glb` — Editable geometry, texture or provenance.
+- `assets/preproduction/workshop-sculpt/woven-workwear-albedo.png` — Editable geometry, texture or provenance.
+- `assets/preproduction/workshop-sculpt/woven-workwear-normal.png` — Editable geometry, texture or provenance.
+- `docs/preproduction/ACCEPTANCE.json` — Review evidence, mapping or documentation.
+- `docs/preproduction/COVERAGE.json` — Review evidence, mapping or documentation.
+- `docs/preproduction/EVENT_QUEUE.json` — Review evidence, mapping or documentation.
+- `docs/preproduction/ISSUES.md` — Review evidence, mapping or documentation.
+- `docs/preproduction/NEXT.md` — Review evidence, mapping or documentation.
+- `docs/preproduction/STATUS.md` — Review evidence, mapping or documentation.
+- `docs/preproduction/book-data.js` — Review evidence, mapping or documentation.
+- `docs/preproduction/book.js` — Review evidence, mapping or documentation.
+- `docs/preproduction/events/w1-s1/1.png` — Review evidence, mapping or documentation.
+- `docs/preproduction/events/w1-s1/2.png` — Review evidence, mapping or documentation.
+- `docs/preproduction/events/w1-s1/3.png` — Review evidence, mapping or documentation.
+- `docs/preproduction/events/w1-s1/manifest.json` — Review evidence, mapping or documentation.
+- `docs/preproduction/qa/JOURNEY_V2_TESTS.json` — Review evidence, mapping or documentation.
+- `docs/preproduction/qa/STUDY_GLBS.json` — Review evidence, mapping or documentation.
+- `docs/preproduction/reference-art/awards-hall.png` — Review evidence, mapping or documentation.
+- `docs/preproduction/reference-art/provenance.json` — Review evidence, mapping or documentation.
+- `docs/preproduction/studies/workshop-sculpt/1.png` — Review evidence, mapping or documentation.
+- `docs/preproduction/studies/workshop-sculpt/2.png` — Review evidence, mapping or documentation.
+- `docs/preproduction/studies/workshop-sculpt/3.png` — Review evidence, mapping or documentation.
+- `docs/preproduction/studies/workshop-sculpt/manifest.json` — Review evidence, mapping or documentation.
+- `previs/book.py` — Modeling or browser tooling.
+- `previs/build_awards_hall.py` — Modeling or browser tooling.
+- `previs/build_workshop_sculpt.py` — Modeling or browser tooling.
+- `previs/capture_awards_event.py` — Modeling or browser tooling.
+- `previs/capture_workshop_sculpt.py` — Modeling or browser tooling.
+- `previs/character_mesh_sculpt.py` — Modeling or browser tooling.
+- `previs/scenes.json` — Modeling or browser tooling.
+- `previs/stage.js` — Modeling or browser tooling.
+- `previs/verify_journey_v2.py` — Modeling or browser tooling.

@@ -16,7 +16,9 @@ window.studyReady=false;
  const press=await (await fetch('../assets/preproduction/press-room/manifest.json')).json();
  const road=await (await fetch('../assets/preproduction/roadside/manifest.json')).json();
  const replacement=await (await fetch('../assets/preproduction/workshop-replacement/manifest.json')).json();
- const a=[...manifest.assets,extra,workshop,asgard,wakanda,manhattan,cave,severed,armor,framed,press,road,replacement].find(x=>x.id===id);
+ const sculpt=await (await fetch('../assets/preproduction/workshop-sculpt/manifest.json')).json();
+ const awards=await (await fetch('../assets/preproduction/awards-hall/manifest.json')).json();
+ const a=[...manifest.assets,extra,workshop,asgard,wakanda,manhattan,cave,severed,armor,framed,press,road,replacement,sculpt,awards].find(x=>x.id===id);
  if(!a||!Number.isFinite(angle))throw Error('Unknown asset or invalid angle');
  let calls=0;
  const original=WebGL2RenderingContext.prototype.drawElements;
@@ -27,7 +29,8 @@ window.studyReady=false;
  const rad=Math.hypot(...a.bounds[1].map((v,i)=>(v-a.bounds[0][i])/2));
  r.set([{asset:a,mesh,matrix:M.model(c.map(x=>-x)),center:[0,0,0]}],rad);
  r.fov=.82;
- if(id==='workshop_replacement_v1'){r.lampPos=M.sub([-1,3.4,4.1],c);r.lampPower=4}
+ if(['workshop_replacement_v1','workshop_sculpt_v1'].includes(id)){r.lampPos=M.sub([-1,3.4,4.1],c);r.lampPower=4}
+ if(id==='stark_awards_hall_v1'){r.lampPos=M.sub([0,5,-7],c);r.lampPower=5}
  if(id==='stark_press_room_v1'){r.lampPos=M.sub([0,4,-4],c);r.lampPower=2.8}
  if(id==='framed_reactor_v1'){r.lampPos=M.sub([0,3.1,-2.8],c);r.lampPower=4}
  if(['stark_cave_device_v1','stark_cave_armor_v1'].includes(id)){r.lampPos=M.sub(id==='stark_cave_armor_v1'?[-2.9,2.6,-6.5]:[-2.1,2.6,.0],c);r.lampPower=5;document.body.style.background='#1d1712'}

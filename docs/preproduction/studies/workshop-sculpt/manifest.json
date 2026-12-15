@@ -1,0 +1,199 @@
+{
+  "eventId": "w1-s2",
+  "kind": "observation",
+  "sourceDetail": "Pepper replaces Tony\u2019s chest device",
+  "sourcePage": 11,
+  "sourceUrl": "https://en.wikipedia.org/wiki/Iron_Man_(2008_film)#Plot",
+  "sceneId": "study-workshop-sculpt-w1-s2",
+  "asset": {
+    "id": "workshop_sculpt_v1",
+    "file": "assets/preproduction/workshop-sculpt/workshop-sculpt.glb",
+    "sha256": "423c1be27a862ec70f1d70dc3a323502f064d77a0cc001395230422bdb400e71",
+    "bounds": [
+      [
+        -6.5,
+        -0.44,
+        -8.5
+      ],
+      [
+        6.5,
+        4.57,
+        8.5
+      ]
+    ],
+    "up_axis": "Y",
+    "approach_axis": "+Z",
+    "units": "study metres, non-canonical",
+    "status": "SOURCE_LINKED_STUDY_REVIEW_REQUIRED",
+    "provenance": "Original procedural geometry and textures; underlying franchise rights unresolved",
+    "locators": {
+      "device": [
+        -0.45,
+        1.235,
+        4.12
+      ]
+    },
+    "limitations": [
+      "Static non-likeness figures",
+      "Replacement action and venue unreviewed",
+      "Visual approval pending"
+    ],
+    "source": "previs/build_workshop_sculpt.py",
+    "candidateEvents": [
+      "w1-s2"
+    ]
+  },
+  "cameraContract": "previs/scenes.json",
+  "intent": "Establish the workshop station and approach the non-graphic device replacement.",
+  "interaction": {
+    "label": "Inspect device",
+    "locator": [
+      -0.45,
+      1.235,
+      4.12
+    ],
+    "eye": [
+      -1.9,
+      1.8,
+      5.2
+    ],
+    "target": [
+      -0.45,
+      1.235,
+      4.12
+    ]
+  },
+  "exit": "Return to the workshop anchor; keep this companion observation separate from recap.",
+  "limitations": [
+    "Static figures; replacement animation absent",
+    "No collision validation",
+    "Workshop layout interpretive",
+    "Visual review pending"
+  ],
+  "panels": [
+    {
+      "slot": 1,
+      "phase": "establish",
+      "camera": {
+        "time": 0,
+        "eye": [
+          -3.7,
+          2.2,
+          7.6
+        ],
+        "target": [
+          -0.7,
+          1.2,
+          3.9
+        ]
+      },
+      "evidence": {
+        "id": "workshop_sculpt_v1",
+        "eye": [
+          -3.7,
+          0.13500000000000023,
+          7.6
+        ],
+        "width": 1440,
+        "height": 900,
+        "drawElements": 13,
+        "nonclearPixels": 1264771,
+        "glError": 0,
+        "triangles": 102270,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)"
+      },
+      "frame": "1.png",
+      "sha256": "54ac1bbd0eb14ac105b9a16f904acf91a2740ed61dab7a6fd8a5145e27ee439e",
+      "browser": "159.0.8154.59",
+      "viewport": [
+        1440,
+        900
+      ],
+      "dpr": 1,
+      "status": "CAPTURED_REVIEW_REQUIRED"
+    },
+    {
+      "slot": 2,
+      "phase": "approach",
+      "camera": {
+        "time": 2.8,
+        "eye": [
+          -2.7,
+          2.0,
+          6.1
+        ],
+        "target": [
+          -0.5,
+          1.25,
+          4.1
+        ]
+      },
+      "evidence": {
+        "id": "workshop_sculpt_v1",
+        "eye": [
+          -2.7,
+          -0.06499999999999995,
+          6.1
+        ],
+        "width": 1440,
+        "height": 900,
+        "drawElements": 13,
+        "nonclearPixels": 1295438,
+        "glError": 0,
+        "triangles": 102270,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)"
+      },
+      "frame": "2.png",
+      "sha256": "e1d48c9f003bb53b9de002ad327f0c3b1770cf0cde7e9aa83eba713e3679bb7d",
+      "browser": "159.0.8154.59",
+      "viewport": [
+        1440,
+        900
+      ],
+      "dpr": 1,
+      "status": "CAPTURED_REVIEW_REQUIRED"
+    },
+    {
+      "slot": 3,
+      "phase": "hold",
+      "camera": {
+        "time": 4,
+        "eye": [
+          -1.9,
+          1.8,
+          5.4
+        ],
+        "target": [
+          -0.45,
+          1.235,
+          4.12
+        ]
+      },
+      "evidence": {
+        "id": "workshop_sculpt_v1",
+        "eye": [
+          -1.9,
+          -0.2649999999999999,
+          5.4
+        ],
+        "width": 1440,
+        "height": 900,
+        "drawElements": 13,
+        "nonclearPixels": 1296000,
+        "glError": 0,
+        "triangles": 102270,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)"
+      },
+      "frame": "3.png",
+      "sha256": "1bf8a5326ad28c7906e9ad9d150e6808c7ddf6f701c270ee882e6dee0c4328c0",
+      "browser": "159.0.8154.59",
+      "viewport": [
+        1440,
+        900
+      ],
+      "dpr": 1,
+      "status": "CAPTURED_REVIEW_REQUIRED"
+    }
+  ],
+  "referenceArt": "reference-art/w1-s2.png"
+}

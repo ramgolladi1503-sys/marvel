@@ -1,0 +1,38 @@
+{
+  "id": "workshop_sculpt_v1",
+  "file": "assets/preproduction/workshop-sculpt/workshop-sculpt.glb",
+  "sha256": "423c1be27a862ec70f1d70dc3a323502f064d77a0cc001395230422bdb400e71",
+  "bounds": [
+    [
+      -6.5,
+      -0.44,
+      -8.5
+    ],
+    [
+      6.5,
+      4.57,
+      8.5
+    ]
+  ],
+  "up_axis": "Y",
+  "approach_axis": "+Z",
+  "units": "study metres, non-canonical",
+  "status": "SOURCE_LINKED_STUDY_REVIEW_REQUIRED",
+  "provenance": "Original procedural geometry and textures; underlying franchise rights unresolved",
+  "locators": {
+    "device": [
+      -0.45,
+      1.235,
+      4.12
+    ]
+  },
+  "limitations": [
+    "Static non-likeness figures",
+    "Replacement action and venue unreviewed",
+    "Visual approval pending"
+  ],
+  "source": "previs/build_workshop_sculpt.py",
+  "candidateEvents": [
+    "w1-s2"
+  ]
+}

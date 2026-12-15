@@ -4,7 +4,7 @@ Inspect the local branch with `git status --short --branch` and `git log -2 --on
 
 ## Next executable task
 
-Refine the workshop replacement study against `reference-art/w1-s2.png`. The current browser frame shows a simplified technician with an incomplete hand pose. Improve the editable character and station geometry, author the non-graphic interaction motion, validate camera clearance, and capture new versioned frames. Record the source comparison and remaining defects. Keep the existing version until the replacement is reviewed.
+Continue refining the workshop replacement study against `reference-art/w1-s2.png`. The sculpt revision in `studies/workshop-sculpt` improves face geometry and hand placement. The device is held away from the patient and the action remains static. Improve the editable character and station geometry, author the non-graphic interaction motion, validate camera clearance, and capture new versioned frames. Record the source comparison and remaining defects. Keep the existing version until the replacement is reviewed.
 
 Continue the opening trio and Stark visual review, then process remaining events from `EVENT_QUEUE.json`. Each event needs source-specific geometry, three actual frames, camera and interaction evidence, and review. Preserve source IDs and distinguish companion observations from recaps.
 
