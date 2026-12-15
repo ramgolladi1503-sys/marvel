@@ -162,3 +162,31 @@ Use the exact event ID and image SHA-256 from the cinematic index.
 
 Decisions append to the local review log. Recommendations leave source holds,
 flag policy and founder sign-off unchanged.
+
+### Review queue and release checks
+
+From the production directory, use the project virtual environment.
+
+```sh
+../.venv/bin/python cinematic/build_art_queue.py --check --next 1
+../.venv/bin/python cinematic/coverage_audit.py --verify-hash
+../.venv/bin/python cinematic/art_release_gate.py
+../.venv/bin/python cinematic/test_director_audio_browser.py
+```
+
+The queue preserves source IDs and identifies unillustrated events. Its first
+entry is the current priority from the production handoff. Source details are
+reference material for editorial review. The queue does not authorize image
+generation or approval. The first 20 entries have separate private visual
+proposals in `next_visual_briefs.json`. Manual-review entries need editorial
+direction before generation.
+
+The release check reports candidate readiness for founder review. Production
+release remains disabled. A recommendation requires a recorded reviewer and
+an exact event, path and image hash. Existing holds and blocked images remain
+subject to source and flag review. Audio effects are off by default.
+
+No migration of existing artwork is required. Regenerate the queue with
+`../.venv/bin/python cinematic/build_art_queue.py` after changing the indexed
+artwork, then rerun its check and the coverage audit. Keep private review
+records on the project volume. No release or deployment is authorized.
