@@ -52,6 +52,9 @@ def run():
                         page.locator('#studies').select_option(index=index)
                         video = page.locator('#player')
                         assert video.evaluate('(v) => v.paused && !v.autoplay')
+                        hotspot = page.locator('#hotspot')
+                        assert hotspot.is_visible()
+                        assert hotspot.get_attribute('aria-label').startswith('Reveal story detail')
                         assert row['eventId'] in page.locator('#title').inner_text()
                         assert page.locator('#director').get_attribute('href') == (
                             'director.html?scene=' + row['eventId'])
@@ -61,6 +64,10 @@ def run():
                         assert video.evaluate('(v) => v.videoHeight') == row['height']
                         assert 'Playing held study' in page.locator('#status').inner_text()
                         video.evaluate('(v) => v.pause()')
+                        if index in (0, len(manifest['rows']) - 1):
+                            hotspot.click()
+                            assert page.locator('#beat').is_visible()
+                            assert page.locator('#reveal').get_attribute('aria-expanded') == 'true'
                     assert page.locator('#next').is_disabled()
                     page.locator('#reveal').click()
                     assert page.locator('#beat').is_visible()

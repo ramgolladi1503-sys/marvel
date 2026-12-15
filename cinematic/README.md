@@ -226,3 +226,20 @@ explicit story-beat reveal. The revealed wording comes from the indexed
 source record and is reset when changing studies. Study order is a review
 order across different stories. Use the director's desk for each story's
 ordered recap.
+
+### Motion interaction points
+
+The gold marker in each held motion study reveals the indexed source beat.
+Its position follows the proposed 2D crop. Points are hand-positioned on
+the original image and bound to image and clip hashes. They remain subject
+to visual review. The separate reveal button supports keyboard access.
+
+```sh
+../.venv/bin/python cinematic/build_motion_hotspots.py --check
+../.venv/bin/python -m unittest discover -s cinematic -p test_motion_hotspots.py
+../.venv/bin/python cinematic/test_motion_browser.py
+```
+
+Regenerate hotspots after changing clips with
+`../.venv/bin/python cinematic/build_motion_hotspots.py`. The browser test
+checks the marker and reveal controls as well as playback.
