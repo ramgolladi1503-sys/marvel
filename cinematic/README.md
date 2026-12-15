@@ -70,6 +70,6 @@ The directing script covers 205 paths and 2,139 source records. Recap order foll
 ../.venv/bin/python cinematic/build_live_map.py --watch 120
 ```
 
-The watcher refreshes the local map every 120 seconds. Stop it with Ctrl-C. For a single snapshot, omit `--watch 120`. Pending candidates are mapped by source ID when supplied in provenance or per-image manifests. Filename-only matches remain unconfirmed. The browser hides unreviewed images. A reviewed candidate enters the atlas after sealing and rebuilding the index.
+The watcher refreshes the local map every 120 seconds. Stop it with Ctrl-C. For a single snapshot, omit `--watch 120`. Pending candidates are mapped by source ID when supplied in provenance or per-image manifests. Historical sealed associations are shown as superseded. Filename-only matches remain unconfirmed. The browser hides unreviewed images. A reviewed candidate enters the atlas after sealing and rebuilding the index.
 
 The readable script is `docs/preproduction/CINEMATIC_SHOOTING_SCRIPT.md`. The structured script is `CINEMATIC_DIRECTOR.json` in the same directory. The score manifest and WAV stems are in `cinematic-audio/`. Review audio, image fidelity, scene timing and source permissions before shooting. No shooting or post-production approval is implied.

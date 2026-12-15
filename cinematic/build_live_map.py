@@ -24,6 +24,7 @@ def build():
     index = read(OUT / 'CINEMATIC_INDEX.json')
     seals = read(ROOT / 'cinematic/reviewed-art.json')
     policy = read(ROOT / 'cinematic/art_policy.json')
+    historical = read(ROOT / 'cinematic/historical-art-map.json')
     indexed = {row['image']: row['sha256'] for event in index['events'].values() for row in event['art']}
     indexed.update({row['image']: row['sha256'] for rows in index['worlds'].values() for row in rows})
     records, known = [], set()
@@ -36,6 +37,8 @@ def build():
         sha = digest(path)
         if rel in policy['blockedPaths'] or sha in policy['blockedSha256']:
             state = 'BLOCKED'
+        elif association == 'HISTORICAL_PROVENANCE' and historical.get(rel, {}).get('sha256') == sha:
+            state = 'ARCHIVED_SUPERSEDED'
         elif event_id and event_id not in contracts:
             state = 'UNKNOWN_SOURCE_ID'
         elif not event_id and not world:
@@ -71,6 +74,10 @@ def build():
                 add(image, row.get('eventId'), row.get('world'), row.get('flagReview'), 'PER_IMAGE_MANIFEST')
         for path in sorted(folder.glob('*.png')):
             if path.name.startswith('._') or str(path.relative_to(ROOT)) in known:
+                continue
+            old = historical.get(str(path.relative_to(ROOT)))
+            if old and old['sha256'] == digest(path):
+                add(path, old.get('eventId'), old.get('world'), association='HISTORICAL_PROVENANCE')
                 continue
             match = re.match(r'^(w\d+(?:\.\d+)?-s?\d+)(?:-|\.|$)', path.name)
             candidate = match.group(1) if match and match.group(1) in contracts else None
