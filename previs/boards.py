@@ -87,6 +87,7 @@ css="""*{box-sizing:border-box}html,body{margin:0;background:#07111e;color:#f4f0
 css += """
 html,body,.board{background:#050811}
 .chip{color:#f4f0e6;font-family:inherit;cursor:pointer}.chip:hover,.chip:focus-visible{outline:2px solid #69e2f4;outline-offset:2px}
+.panel-art{display:block;width:100%;height:clamp(90px,18vh,220px);object-fit:contain;background:#050811;margin-top:14px}
 .world,.world.hero{object-fit:contain;mix-blend-mode:normal;mask-image:none}
 .veil{background:linear-gradient(90deg,#050811f5 0%,#05081199 24%,transparent 60%),linear-gradient(0deg,#050811 0%,transparent 20%)}
 @media(max-width:600px){.veil{background:linear-gradient(0deg,#050811 0%,#050811 43%,transparent 65%)}}
@@ -95,15 +96,18 @@ html,body,.board{background:#050811}
 # The active visual direction uses reviewed 2D artwork only.
 cin=json.loads((O/'CINEMATIC_INDEX.json').read_text())
 def world_image(key):
- rows=cin['worlds'].get(key,[])
+ rows=[r for r in cin['worlds'].get(key,[]) if r.get('status')!='HOLD_SOURCE_FIDELITY_REVIEW']
  return rows[0]['image'] if rows else None
 def event_image(key):
- rows=cin['events'].get(key,{}).get('art',[])
+ rows=[r for r in cin['events'].get(key,{}).get('art',[]) if r.get('status')!='HOLD_SOURCE_FIDELITY_REVIEW']
  return rows[0]['image'] if rows else None
-screen_art={'07':world_image('asgard'),'08':world_image('manhattan-2012'),
- '09':world_image('asgard'),'11':world_image('asgard'),'33':world_image('asgard'),
- '34':world_image('asgard'),'35':world_image('wakanda'),
- '15':event_image('w1-2'),'16':event_image('w1-2'),'17':event_image('w1-2')}
+screen_art={'01':world_image('asgard'),'07':world_image('asgard'),
+ '08':world_image('manhattan-2012'),'09':world_image('asgard'),
+ '10':world_image('asgard'),'11':world_image('asgard'),
+ '15':event_image('w39.4-s1'),'16':event_image('w39.4-s1'),
+ '17':event_image('w39.8-s1'),'24':event_image('w39.8-s1'),
+ '33':world_image('asgard'),'34':world_image('asgard'),'35':world_image('wakanda')}
+
 sheet={'03','04','05','14','28','31','32','36'}; lists={'12','21','22','26','27','30'}; rails={'19','25','29','33'}
 manifest=[]
 for s in screens:
@@ -124,7 +128,10 @@ document.querySelectorAll('[data-edge]').forEach(b=>b.addEventListener('click',(
   world='<div class="realms">'+''.join(f'<figure><img src="../../../../{world_image(w)}" alt="{n} diorama"><figcaption>{n}</figcaption></figure>' for w,n in [('asgard','Asgard'),('wakanda','Wakanda'),('manhattan-2012','Manhattan · 2012')])+'</div>'
  label='2D DIORAMA · REVIEW REQUIRED' if img or i in ('02','06') else 'EDITORIAL COMPOSITION · PROPOSED'
  panel=component(i)
- if panel:world=''
+ if panel:
+  world=''
+  if aid:
+   panel=panel.replace('</aside>',f'<img class="panel-art" src="../../../../{aid}" alt="Interpretive study"></aside>')
  body=f'''<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{esc(s['title'])}</title><link rel="stylesheet" href="../board.css"><body><main class="board {cls}">{world}<div class="veil"></div>{panel}<header><span class="brand">LOREVERSE</span><span>THE VISITOR’S ODYSSEY</span></header><section><div class="eyebrow">{esc(s['act'])} · {i}</div><div class="rule"></div><h1>{esc(items[0])}</h1><p class="desc">{esc(descriptions[i])}</p><div class="chips">{chips}</div></section><div class="study">{label}</div><footer><span>PRIVATE DESIGN BOARD</span><span>STATE {i} · REV 1</span></footer></main>{click_script}</body></html>'''
  (d/'index.html').write_text(body)
  edges=[{'id':e['edge_id'],'source':i,'target':e['target'],'action':e['label'],'motion':'cut after destination ready; preserve source until ready','timing_ms':0,'status':'PROPOSED_REVIEW_REQUIRED','return':'restore saved context where applicable'} for e in s['edge_work_orders']]

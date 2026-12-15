@@ -34,18 +34,19 @@ function render(keepRun=false){
   btn('Stop preview',()=>{runToken++;stop();const status=$('preview-status');if(status)status.textContent='Stopped';}));
  const status=el('small','Preview is silent until selected.');status.id='preview-status';controls.append(status);c.append(controls);
  c.append(el('h2',s.sourceBeat),el('p',s.id+' · '+s.kind+' · source page '+s.sourcePage,'muted'));
- const image=map.images.find(x=>x.eventId===s.id&&x.status==='INDEXED');
- if(image){
+ const image=map.images.find(x=>x.eventId===s.id&&x.status==='INDEXED'&&x.file===s.art);
+ if(image && s.artStatus!=='HOLD_SOURCE_FIDELITY_REVIEW'){
   const img=el('img',null,'preview');img.src='../'+image.file;img.alt='Reviewed interpretive artwork for '+s.id;c.append(img);
   const frames=el('div',null,'sequence framing');c.append(el('p','Framing proposal · same artwork','eyebrow'),frames);
   ['Establish','Approach','Hold'].forEach((phase,i)=>{
    const fig=el('figure'),still=el('img');still.src='../'+image.file;still.alt='';
    still.style.transform='scale('+[.94,.98,1][i]+')';fig.append(still,el('figcaption',phase));frames.append(fig);
   });
- }else c.append(el('p',s.blockReason||'Artwork awaiting review or indexing.','muted'));
+ }else c.append(el('p',s.artStatus==='HOLD_SOURCE_FIDELITY_REVIEW'?'Artwork held for source-fidelity review.':s.blockReason||'Artwork awaiting review or indexing.','muted'));
  c.append(section('Start · 0–'+s.opening.time[1]+' s',s.opening.direction+' '+(s.location||'Location unspecified.')));
  c.append(section('Progression · '+s.progression.time.join('–')+' s',s.progression.direction+' Reveal: '+s.progression.reveal+'.'));
  c.append(section('End · '+s.ending.time.join('–')+' s',s.ending.direction+' '+s.ending.transition));
+ if(s.visualGap)c.append(section('Visual gap',s.visualGap));
  c.append(section('Camera reference · '+approach.reference,approach.principle));
  if(s.sourceInteraction?.discover)c.append(section('Source interaction proposal',s.sourceInteraction.discover));
  const audio=el('div',null,'sheet');audio.append(el('div','Original score · '+s.sound.track,'eyebrow'));

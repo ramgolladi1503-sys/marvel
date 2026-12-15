@@ -1,0 +1,33 @@
+{
+  "scope": "2D review viewer",
+  "checks": [
+    {
+      "check": "Initial frame decoded",
+      "pass": true
+    },
+    {
+      "check": "Approach frame selected",
+      "pass": true
+    },
+    {
+      "check": "Hold frame decoded",
+      "pass": true
+    },
+    {
+      "check": "Empty search handled",
+      "pass": true
+    },
+    {
+      "check": "Event search resolves",
+      "pass": true
+    },
+    {
+      "check": "Mobile fits viewport",
+      "pass": true
+    },
+    {
+      "check": "No page errors",
+      "pass": true
+    }
+  ]
+}

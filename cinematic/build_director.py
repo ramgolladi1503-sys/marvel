@@ -14,6 +14,7 @@ index = read(OUT / 'CINEMATIC_INDEX.json')
 score = read(OUT / 'cinematic-audio/manifest.json')
 tracks = {t['id']: t for t in score['tracks']}
 pilot = read(ROOT / 'cinematic/pilot_direction.json')
+overrides = read(ROOT / 'cinematic/westview_direction.json')['scenes']
 boards = {x['event_id']: x for x in read(ROOT / 'data/R8_storyboards.json')}
 assert set(grammar['soundRules']) <= set(tracks)
 
@@ -55,14 +56,15 @@ def framing(eid):
 
 def direct(eid, prev, nxt, offset):
     c = contracts[eid]; s = c['source']; detail = s['source_detail']
-    cue = grammar.get('sceneScoreOverrides', {}).get(eid, choose(detail))
+    override = overrides.get(eid, {})
+    cue = override.get('track', grammar.get('sceneScoreOverrides', {}).get(eid, choose(detail)))
     mode = ('emotional' if cue in ('reflection','resolve','arrival') else
             'temporal' if cue in ('wonder','tension') else 'observational')
     timing = grammar['timing']
     hold = timing['emotionalHold'] if mode == 'emotional' else timing['hold']
     duration = timing['establish'] + timing['approach'] + hold
     art = index['events'][eid]['art']
-    return {
+    scene = {
         'id': eid, 'unit': s['unit'], 'kind': s['kind'], 'sourceBeat': detail,
         'location': s.get('location'), 'sourcePage': s.get('source_page'),
         'sourceUrl': s.get('plot_source'), 'permission': s['unit'],
@@ -83,12 +85,21 @@ def direct(eid, prev, nxt, offset):
                   'entrySeconds': 0, 'fadeInSeconds': .6, 'fadeOutSeconds': .8,
                   'stems': tracks[cue]['stems'], 'default': 'OFF'},
         'art': art[0]['image'] if art else None,
-        'artStatus': 'REVIEW_REQUIRED' if art else 'UNBUILT_RESTRICTED' if index['events'][eid].get('blockReason') else 'UNBUILT',
+        'artStatus': ('HOLD_SOURCE_FIDELITY_REVIEW' if art[0].get('status') == 'HOLD_SOURCE_FIDELITY_REVIEW' else 'REVIEW_REQUIRED') if art else 'UNBUILT_RESTRICTED' if index['events'][eid].get('blockReason') else 'UNBUILT',
         'blockReason': index['events'][eid].get('blockReason'),
         'sourceCamera': c.get('camera'), 'sourceStoryboardId': eid,
         'sourceStoryboardStatus': boards[eid]['direction_status'], 'sourceInteraction': interactions.get(eid, {}),
         'status': 'DIRECTOR_PROPOSAL_REVIEW_REQUIRED'
     }
+
+    if override:
+        scene['opening']['direction'] = override['opening']
+        scene['progression']['direction'] = override['movement']
+        scene['progression']['visitorAction'] = override['action']
+        scene['ending']['direction'] = override['hold']
+        scene['visualGap'] = override['gap']
+        scene['directionBasis'] = 'INDIVIDUAL_PROPOSAL_REVIEW_REQUIRED'
+    return scene
 
 paths = []
 for ch in registry:

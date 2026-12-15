@@ -87,3 +87,26 @@ The score library contains 12 original synthesized studies and 36 WAV stems. The
 ```
 
 The reel renderer requires local `ffmpeg` and the validator requires `ffprobe`. The directing desk supports timed shot and recap previews. Play remains opt-in.
+
+## Proposed framing panels
+
+Open `cinematic/panels.html` to review the three 2D editorial framings for
+each indexed image. The panel manifest records source and output hashes and
+crop coordinates. These are crops of one image and require creative review.
+They provide no new spatial viewpoints or independent shot approvals.
+
+Rebuild after sealing reviewed images with
+`../.venv/bin/python cinematic/build_panels.py`, then rebuild the storyboard
+with `../.venv/bin/python cinematic/build_storyboard.py`. Settings are in
+`cinematic/panel_style.json`. The builder reuses matching, hash-checked outputs.
+Run `../.venv/bin/python cinematic/test_panel_renderer.py` and, with the
+local server running, `../.venv/bin/python cinematic/test_panel_viewer.py`.
+No migration of source IDs is required. Existing unbuilt events remain unbuilt.
+
+The source-fidelity hold policy lives in `source_audit_policy.json`. The
+index checks audited event/image hashes and excludes held artwork from the
+atlas. Held crops remain accessible in the private panel desk. Run
+`cinematic/test_source_holds.py` and `cinematic/validate_panels.py` after
+rebuilding. Individual Westview directions are in
+`cinematic/westview_direction.json`. To update selected score reels, pass
+one or more `--path-id` arguments to `cinematic/audio/render_reels.py`.

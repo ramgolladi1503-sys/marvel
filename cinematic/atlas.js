@@ -74,7 +74,7 @@ function positionFocal(){
  b.style.top=(rect.top-stage.top+(rect.height-h)/2+point.y*h)+'px';
  b.setAttribute('aria-label','Inspect '+point.label);b.title='Inspect '+point.label;b.hidden=false;
 }
-function approved(row){return row && row.style==='CIRCULAR_DIORAMA' && row.flagReview==='PASS';}
+function approved(row){return row && row.style==='CIRCULAR_DIORAMA' && row.flagReview==='PASS' && row.status!=='HOLD_SOURCE_FIDELITY_REVIEW';}
 function artwork(row,label){
  const token=++imageToken;
  if(!approved(row)){

@@ -27,6 +27,8 @@ def build():
     historical = read(ROOT / 'cinematic/historical-art-map.json')
     indexed = {row['image']: row['sha256'] for event in index['events'].values() for row in event['art']}
     indexed.update({row['image']: row['sha256'] for rows in index['worlds'].values() for row in rows})
+    held = {row['image'] for event in index['events'].values() for row in event['art']
+            if row.get('status') == 'HOLD_SOURCE_FIDELITY_REVIEW'}
     records, known = [], set()
     def add(path, event_id=None, world=None, review=None, association='PROVENANCE'):
         path = path.resolve()
@@ -43,6 +45,8 @@ def build():
             state = 'UNKNOWN_SOURCE_ID'
         elif not event_id and not world:
             state = 'UNASSIGNED'
+        elif rel in held and indexed.get(rel) == sha:
+            state = 'HOLD_SOURCE_FIDELITY_REVIEW'
         elif indexed.get(rel) == sha and seals.get(rel) == sha and review == 'PASS':
             state = 'INDEXED'
         elif review == 'PASS':
@@ -55,8 +59,9 @@ def build():
                         'unit': source.get('unit'), 'kind': source.get('kind'),
                         'detail': source.get('source_detail'),
                         'slots': [f'{event_id}/{n}' for n in (1, 2, 3)] if event_id in contracts else [],
-                        'reviewUrl': '../cinematic/index.html?event=' + event_id
-                        if state == 'INDEXED' and event_id in contracts else None})
+                        'reviewUrl': ('../cinematic/panels.html?event=' + event_id if state == 'HOLD_SOURCE_FIDELITY_REVIEW'
+                         else '../cinematic/index.html?event=' + event_id if state == 'INDEXED' else None)
+                        if event_id in contracts else None})
     for manifest in sorted(ART.rglob('provenance.json')):
         if 'diorama' not in manifest.parts or manifest.name.startswith('._'):
             continue

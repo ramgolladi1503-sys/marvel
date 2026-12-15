@@ -14,6 +14,13 @@ blocked_paths = set(policy['blockedPaths'])
 seals = read(ROOT / 'cinematic/reviewed-art.json')
 contracts = read(ROOT / 'data/R15_scene_contracts.json')
 blocked_scenes = read(ROOT / 'cinematic/blocked-scenes.json')
+audit_policy = read(ROOT / 'cinematic/source_audit_policy.json')
+audited_holds = {}
+for audit in audit_policy['holdAudits']:
+    data = read(ROOT / audit['file'])
+    for finding in data.get('records', data.get('rows', [])):
+        if finding.get(audit['field']) == audit['value']:
+            audited_holds[(finding['eventId'], finding['sha256'])] = audit['file']
 interactions = read(ROOT / 'data/R10_interactions.json')
 chapters = read(ROOT / 'data/r6_shooting_registry.json')['chapters']
 titles = {x['id']: x['title'] for x in chapters}
@@ -48,8 +55,13 @@ for manifest in sorted((OUT / 'cinematic-art').rglob('provenance.json')):
         row = {'style': 'CIRCULAR_DIORAMA', 'image': relative, 'sha256': digest(path),
                'size': size, 'sourceNote': entry.get('sourceNote', ''),
                'prompt': entry.get('prompt', ''), 'origin': 'AI-generated',
-               'flagReview': 'PASS', 'status': 'REVIEW_REQUIRED'}
+               'flagReview': 'PASS', 'status': ('HOLD_SOURCE_FIDELITY_REVIEW'
+                   if entry.get('status') == 'SOURCE_FIDELITY_REVIEW_REQUIRED' else 'REVIEW_REQUIRED')}
         event, world = entry.get('eventId'), entry.get('world')
+        audit_ref = audited_holds.get((event, row['sha256']))
+        if audit_ref:
+            row['status'] = 'HOLD_SOURCE_FIDELITY_REVIEW'
+            row['sourceAudit'] = audit_ref
         if event in contracts:
             records.setdefault(event, []).append(row)
         elif world in ('asgard', 'wakanda', 'manhattan-2012'):
@@ -57,9 +69,14 @@ for manifest in sorted((OUT / 'cinematic-art').rglob('provenance.json')):
         else:
             issues.append({'file': relative, 'issue': 'UNKNOWN_SOURCE_ID'})
 
+seen_holds = {(eid, row['sha256']) for eid, rows in records.items() for row in rows}
+missing_holds = set(audited_holds) - seen_holds
+if missing_holds:
+    raise ValueError('Audited image missing or changed: ' + str(sorted(missing_holds)))
+
 for group in (records, worlds):
     for rows in group.values():
-        rows.sort(key=lambda row: (Path(row['image']).name not in policy.get('preferredFiles', []),
+        rows.sort(key=lambda row: (row['status'] == 'HOLD_SOURCE_FIDELITY_REVIEW', Path(row['image']).name not in policy.get('preferredFiles', []),
                                    'horizontal' not in Path(row['image']).stem))
 
 events = {}
@@ -74,7 +91,7 @@ for eid, contract in contracts.items():
         'next': interaction.get('next'), 'previous': interaction.get('previous'),
         'related': [{'target': x['target'], 'relationship': x.get('relationship'),
                      'gate': x.get('gate')} for x in interaction.get('related', [])],
-        'art': records.get(eid, []), 'status': 'ART_PROPOSED' if eid in records else 'ART_BLOCKED' if eid in blocked_scenes else 'ART_UNBUILT',
+        'art': records.get(eid, []), 'status': ('ART_SOURCE_HOLD' if eid in records and all(r['status'] == 'HOLD_SOURCE_FIDELITY_REVIEW' for r in records[eid]) else 'ART_PROPOSED') if eid in records else 'ART_BLOCKED' if eid in blocked_scenes else 'ART_UNBUILT',
         'blockReason': blocked_scenes.get(eid) if eid not in records else None
     }
 world_links = {}
@@ -91,7 +108,8 @@ summary = {'mode': data['mode'], 'titles': len(titles), 'events': len(events),
            'dioramaImages': sum(map(len, records.values())), 'dioramaWorlds': len(worlds),
            'eventsWithoutDiorama': len(events) - len(records),
            'blockedOrExcludedEvents': sum(e['status'] == 'ART_BLOCKED' for e in events.values()),
-           'proposedFramingSlots': len(records) * 3, 'approvedPanels': 0, 'issues': issues,
+           'proposedFramingSlots': len(records) * 3,
+           'sourceFidelityHoldEvents': sum(e['status'] == 'ART_SOURCE_HOLD' for e in events.values()), 'approvedPanels': 0, 'issues': issues,
            'note': 'Framing phases reuse one image. Independent shots and founder approval remain open.'}
 (OUT / 'CINEMATIC_COVERAGE.json').write_text(json.dumps(summary, indent=2) + '\n')
 print(json.dumps(summary, indent=2))

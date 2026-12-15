@@ -13,3 +13,23 @@ The active review uses 2D diorama artwork. See `CINEMATIC_COVERAGE.json` for the
 - Generated source images are below 8K. `cinematic-qa/art-audit.json` records their native dimensions. The available image generator did not produce native 8K files. Upscaling would change dimensions without adding verified detail. The workspace volume reported 37 GiB free at the last check, so bulk 8K derivatives also need a storage plan.
 
 See `cinematic/blocked-scenes.json` for the current restricted or tool-blocked scene list. Existing independently reviewed artwork remains eligible when available.
+
+## Current evidence and blockers
+
+- The panel compositor produces real WebP crops and links them to the source
+  still and storyboard slots. See `cinematic-panels/manifest.json` and
+  `cinematic-qa/panel-integrity.json`. The crops do not provide independent
+  camera viewpoints. No independent shots are approved.
+- The source-fidelity audit holds exact event/image hashes. Nineteen original
+  world findings and 70 further audited images remain unapproved. Some events
+  have multiple candidates, so image and event counts differ. The atlas
+  excludes held images. The private panel desk retains them for inspection.
+- The first four Westview episodes have individually proposed direction and
+  sound cues for 22 scenes, including explicit visual gaps. Other scene
+  directions remain largely generated proposals.
+- Image generation reached a reported usage limit. The next executable
+  generation task is w39.4-6 once capacity returns. See NEXT.md.
+- The original genuine-3D/WebGL requirements remain incomplete. The owner
+  changed the active creative direction to 2D imagery. Existing 3D studies
+  are retained with their original limitations and evidence.
+- No founder sign-off or franchise rights clearance has been recorded.

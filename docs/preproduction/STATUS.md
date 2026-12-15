@@ -1,3 +1,12 @@
+# Current direction · cinematic 2D review
+
+**HOLD — incomplete.** The owner requested a 2D image-led experience.
+The source-linked atlas, [panel desk](../../cinematic/panels.html) and
+[director desk](../../cinematic/director.html) are private proposals.
+[Coverage](CINEMATIC_COVERAGE.json) and
+[unresolved work](CINEMATIC_UNRESOLVED.md) separate rendered crops from
+independent approved shots. Historical 3D evidence follows.
+
 # Loreverse pre-production status
 
 **HOLD — In progress. Founder approval pending.**

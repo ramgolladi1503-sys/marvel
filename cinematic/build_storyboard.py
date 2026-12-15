@@ -11,6 +11,8 @@ source = read(root / 'data/r6_shooting_registry.json')['chapters']
 contracts = read(root / 'data/R15_scene_contracts.json')
 screens = read(out / 'SCREEN_MANIFEST.json')
 transitions = read(out / 'TRANSITIONS.json')
+panel_manifest = out / 'cinematic-panels/manifest.json'
+rendered = read(panel_manifest)['events'] if panel_manifest.exists() else {}
 paths = []
 for chapter in source:
     panels = []
@@ -20,11 +22,14 @@ for chapter in source:
         for slot, phase in enumerate(('establish', 'approach', 'hold'), 1):
             panels.append({
                 'id': f'{eid}/{slot}', 'eventId': eid, 'kind': event['kind'],
-                'phase': phase, 'status': 'FRAMING_PROPOSED' if image else 'UNBUILT',
+                'phase': phase, 'status': ('HOLD_SOURCE_FIDELITY_REVIEW' if image and image.get('status') == 'HOLD_SOURCE_FIDELITY_REVIEW' else 'FRAMING_PROPOSED' if image else 'UNBUILT'),
                 'blockReason': event.get('blockReason'),
                 'image': image['image'] if image else None,
                 'imageSha256': image['sha256'] if image else None,
                 'independentShot': False,
+                'renderedPanel': next((f for f in rendered.get(eid, {}).get('frames', [])
+                                       if f['phase'] == phase and image and
+                                       rendered[eid].get('sourceSha256') == image['sha256']), None),
                 'camera': {'startScale': direction['camera']['startScale'] if slot < 3 else direction['camera']['endScale'],
                            'endScale': direction['camera']['startScale'] if slot == 1 else direction['camera']['endScale'],
                            'mode': 'STILL' if slot != 2 else '2D_SCALE'},

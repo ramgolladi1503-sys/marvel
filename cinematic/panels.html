@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Loreverse · Panel review</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#050811;color:#f4f0e6;font:16px/1.5 system-ui,sans-serif}
+header,main{max-width:1200px;margin:auto;padding:18px}header{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+a{color:#96e7ce}h1{font:500 clamp(28px,5vw,52px)/1.1 Georgia,serif;margin:12px 0}p{color:#bfc5ce}
+label{display:block}input,select,button{font:inherit;color:inherit;background:#111d2c;border:1px solid #435369;border-radius:8px;padding:10px}
+input,select{width:100%}button{cursor:pointer}button[aria-pressed=true]{border-color:#e2b867;color:#e2b867}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #96e7ce;outline-offset:3px}
+.layout{display:grid;grid-template-columns:minmax(190px,280px) minmax(0,1fr);gap:24px}
+.stage{background:#111d2c;border:1px solid #354255;border-radius:12px;overflow:hidden}
+.stage img{width:100%;display:block;aspect-ratio:16/9;object-fit:contain;background:#050811}
+.controls{display:flex;gap:8px;flex-wrap:wrap;padding:12px}.notice{color:#e2b867}
+@media(max-width:700px){.layout{grid-template-columns:1fr}}
+</style></head><body>
+<header><strong>LOREVERSE · Panel review</strong><a href="index.html">Cinematic atlas</a></header>
+<main><p class="notice">Private review · Full spoilers · Proposed 2D framing</p>
+<h1>Establish, approach, hold</h1>
+<p>Each sequence uses one reviewed source image. Crops are editorial proposals. They do not represent independent camera viewpoints or approved shots.</p>
+<div class="layout"><aside><label for="search">Find event or title</label><input id="search" type="search" placeholder="Event ID or title">
+<label for="events">Events with frames</label><select id="events" size="12"></select></aside>
+<section><div class="stage"><img id="frame" alt="Selected editorial framing" hidden><div class="controls" id="controls"></div></div>
+<h2 id="heading">Loading panels</h2><p id="detail"></p><p><a id="source" hidden>Inspect reviewed source artwork</a></p>
+<p id="status" role="status"></p></section></div></main>
+<script src="panels.js"></script></body></html>

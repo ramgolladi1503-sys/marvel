@@ -1,5 +1,6 @@
 """Assemble timed original score studies for each proposed recap."""
 from pathlib import Path
+import argparse
 import json
 import shutil
 import subprocess
@@ -23,8 +24,23 @@ for track in manifest['tracks']:
         assert f.getnchannels() == 2 and f.getsampwidth() == 2 and f.getframerate() == rate
         tracks[track['id']] = np.frombuffer(f.readframes(f.getnframes()), dtype='<i2').astype(np.float32).reshape(-1,2) / 32768
 
-rows = []
+parser = argparse.ArgumentParser()
+parser.add_argument('--path-id', action='append', default=[], help='Render only these path IDs')
+args = parser.parse_args()
+known = {p['id'] for p in plan['paths']}
+if not set(args.path_id) <= known:
+    parser.error('Unknown path ID')
+if args.path_id:
+    manifest_path = REELS / 'manifest.json'
+    existing = json.loads(manifest_path.read_text())['paths'] if manifest_path.exists() else []
+    rows = [r for r in existing if r['pathId'] not in args.path_id]
+    if {r['pathId'] for r in rows} != known - set(args.path_id):
+        raise RuntimeError('Partial rendering requires a complete existing manifest')
+else:
+    rows = []
 for path in plan['paths']:
+    if args.path_id and path['id'] not in args.path_id:
+        continue
     scenes = path['recap']
     chunks, previous, cursor = [], None, 0
     for i, scene in enumerate(scenes):
@@ -64,8 +80,9 @@ for path in plan['paths']:
         raise
     rows.append({'pathId':path['id'], 'file':target.name, 'durationSeconds':path['durationSeconds'],
                  'cues':path['soundArc']})
+rows.sort(key=lambda r: next(i for i,p in enumerate(plan['paths']) if p['id'] == r['pathId']))
 (REELS / 'manifest.json').write_text(json.dumps({
     'status':'ORIGINAL_PROPOSED_SCORE_ASSEMBLY', 'format':'AAC stereo M4A',
     'note':'Timed reuse of original score studies. Listening and creative approval remain pending.',
     'paths':rows},indent=2)+'\n')
-print('Rendered',len(rows),'timed score reels')
+print('Rendered',len(args.path_id) if args.path_id else len(rows),'timed score reels')

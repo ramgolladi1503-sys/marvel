@@ -60,6 +60,60 @@
       "y": 0.19,
       "label": "Tony",
       "image": "w1-11-horizontal.png"
+    },
+    "w1-s1": {
+      "x": 0.52,
+      "y": 0.31,
+      "label": "Award handoff",
+      "image": "w1-s1-horizontal.png"
+    },
+    "w1-s2": {
+      "x": 0.47,
+      "y": 0.28,
+      "label": "Pepper’s gesture",
+      "image": "w1-s2-horizontal.png"
+    },
+    "w1-s7": {
+      "x": 0.605,
+      "y": 0.48,
+      "label": "Framed keepsake",
+      "image": "w1-s7-horizontal.png"
+    },
+    "w39.1-1": {
+      "x": 0.876,
+      "y": 0.22,
+      "label": "Heart on calendar",
+      "image": "w39.1-1.png"
+    },
+    "w39.1-2": {
+      "x": 0.62,
+      "y": 0.2,
+      "label": "Wanda’s expression",
+      "image": "w39.1-2.png"
+    },
+    "w39.1-3": {
+      "x": 0.52,
+      "y": 0.35,
+      "label": "Doorway group",
+      "image": "w39.1-3.png"
+    },
+    "w39.1-4": {
+      "x": 0.7,
+      "y": 0.3,
+      "label": "Wanda at the counter",
+      "image": "w39.1-4.png"
+    },
+    "w39.1-7": {
+      "x": 0.53,
+      "y": 0.3,
+      "label": "Television",
+      "image": "w39.1-7.png"
+    },
+    "w39.4-s1": {
+      "x": 0.36,
+      "y": 0.27,
+      "label": "Monica",
+      "image": "w39.4-s1.png"
     }
   },
   "moves": {
@@ -79,12 +133,12 @@
       "cueHz": 440
     },
     "w1-4": {
-      "label": "Settle on Tony\u2019s private resolve",
+      "label": "Settle on Tony’s private resolve",
       "durationMs": 3400,
       "cueHz": 330
     },
     "w1-5": {
-      "label": "Hold on Yinsen\u2019s choice",
+      "label": "Hold on Yinsen’s choice",
       "durationMs": 4200,
       "cueHz": 392
     },
@@ -99,7 +153,7 @@
       "cueHz": 330
     },
     "w1-8": {
-      "label": "Hold on Pepper\u2019s discovery",
+      "label": "Hold on Pepper’s discovery",
       "durationMs": 3400,
       "cueHz": 392
     },
@@ -160,5 +214,10 @@
     "manhattan-2012": 98,
     "scene": 110,
     "default": 110
+  },
+  "panelReviewNotes": {
+    "w1-s1": "The award handoff is visible. Check the interpreted venue and likeness before approval.",
+    "w1-s2": "The image shows a workshop conversation. The replacement itself is not depicted. A distinct shot is still needed.",
+    "w1-s7": "The framed object is visible. The image is an interpretive keepsake study."
   }
 }
