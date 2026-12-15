@@ -6,6 +6,7 @@ const names = {'asgard':'Asgard','wakanda':'Wakanda','manhattan-2012':'Manhattan
 const reduced = matchMedia('(prefers-reduced-motion: reduce)');
 let data, direction, sceneCues, view = {type:'intro', world:worlds[0]}, historyStack = [], grants = new Set();
 let motion = !reduced.matches, sound = false, audio, scorePlayer, introTimer, animation, imageToken = 0;
+let showHeld = false;
 let currentImage = null, phase = 0, pending = null, revealed = false;
 const stageImages = [$('art-a'),$('art-b')];
 const el = (tag, text, cls) => {const n=document.createElement(tag); if(text!=null)n.textContent=text; if(cls)n.className=cls;return n;};
@@ -66,7 +67,7 @@ function positionFocal(){
  const b=$('focal');if(!b)return;
  const point=view.type==='scene'&&direction?.focalPoints?.[view.id];
  const im=stageImages.find(i=>i.classList.contains('active'));
- if(!point||revealed||!im||!im.naturalWidth||!currentImage?.endsWith('/'+point.image)||currentImage!==eventArt(data.events[view.id])?.image){b.hidden=true;return;}
+ if(!point||revealed||eventArt(data.events[view.id])?.status==='HOLD_SOURCE_FIDELITY_REVIEW'||!im||!im.naturalWidth||!currentImage?.endsWith('/'+point.image)||currentImage!==eventArt(data.events[view.id])?.image){b.hidden=true;return;}
  const rect=im.getBoundingClientRect(),stage=document.querySelector('.stage').getBoundingClientRect();
  const factor=Math.min(rect.width/im.naturalWidth,rect.height/im.naturalHeight);
  const w=im.naturalWidth*factor,h=im.naturalHeight*factor;
@@ -74,10 +75,11 @@ function positionFocal(){
  b.style.top=(rect.top-stage.top+(rect.height-h)/2+point.y*h)+'px';
  b.setAttribute('aria-label','Inspect '+point.label);b.title='Inspect '+point.label;b.hidden=false;
 }
-function approved(row){return row && row.style==='CIRCULAR_DIORAMA' && row.flagReview==='PASS' && row.status!=='HOLD_SOURCE_FIDELITY_REVIEW';}
+function eligible(row){return row && row.style==='CIRCULAR_DIORAMA' && row.flagReview==='PASS' &&
+ (showHeld || row.status!=='HOLD_SOURCE_FIDELITY_REVIEW');}
 function artwork(row,label){
  const token=++imageToken;
- if(!approved(row)){
+ if(!eligible(row)){
   stageImages.forEach(im=>{im.classList.remove('active');im.removeAttribute('src');});
   currentImage=null;$('no-art').hidden=false;$('image-action').hidden=true;return;
  }
@@ -97,8 +99,8 @@ function artwork(row,label){
  target.onerror=()=>{clearTimeout(timeout);if(token===imageToken){currentImage=null;$('no-art').hidden=false;$('image-action').hidden=true;$('status').textContent='Artwork could not be loaded';}};
  target.src='../'+row.image;
 }
-function worldArt(w){return (data.worlds[w]||[]).find(approved);}
-function eventArt(e){return (e.art||[]).find(approved);}
+function worldArt(w){return (data.worlds[w]||[]).find(eligible);}
+function eventArt(e){return (e.art||[]).find(eligible);}
 function navigate(next,remember=true){
  stop(); if(remember)historyStack.push({...view,phase,revealed});
  view=next;revealed=!!next.revealed;phase=next.phase||0;updateAmbient();cue(next.type==='scene'?(direction.moves?.[next.id]?.cueHz||direction.sound.scene):(direction.sound[next.world]||direction.sound.atlas));render();
@@ -182,11 +184,11 @@ function render(){
   }
   cameraControls();
  }
- $('stage-label').textContent=label;
+ $('stage-label').textContent=label+(row?.status==='HOLD_SOURCE_FIDELITY_REVIEW'?' · SOURCE HOLD · PRIVATE REVIEW':'');
  artwork(row,label);
  setPhase(phase);
  if(view.type==='intro'&&motion)play();
- if(view.type==='scene'&&approved(row))$('image-action').hidden=false;
+ if(view.type==='scene'&&eligible(row))$('image-action').hidden=false;
 }
 $('focal').onclick=()=>{if(view.type==='scene'){revealed=true;cue(direction.sound.reveal);render();}};
 addEventListener('resize',positionFocal);
@@ -209,6 +211,12 @@ $('permissions').onclick=()=>{
  [...grants].forEach(id=>{const b=button('Lock '+(chapter(id)?.title||id),()=>{
  grants.delete(id);historyStack=[];view={type:'library'};revealed=false;phase=0;stop();updateAmbient();render();$('permissions').click();
  });d.append(b);});$('permissions-dialog').showModal();
+};
+$('review-held').onclick=()=>{
+ showHeld=!showHeld;
+ $('review-held').textContent=showHeld?'Held studies on':'Held studies off';
+ $('review-held').setAttribute('aria-pressed',String(showHeld));
+ render();
 };
 $('permissions-close').onclick=()=>$('permissions-dialog').close();
 $('sound').onclick=async()=>{

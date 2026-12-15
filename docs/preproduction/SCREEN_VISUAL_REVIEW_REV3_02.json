@@ -1,0 +1,65 @@
+{
+  "version": 3,
+  "scope": "States 26, 34, 35",
+  "method": "Manual inspection of latest desktop/mobile PNG captures against contracts and 2D reference.",
+  "evidenceLimits": "Static captures only. No runtime interactions, permission enforcement, reduced-motion behavior or founder approval verified.",
+  "records": [
+    {
+      "screenId": "26",
+      "visualObservation": "Category buttons are visibly distinct with Stories selected on both layouts.",
+      "remainingAction": "Verify switching, keyboard focus, query and permission-safe results in a browser. Static captures show the empty result state only.",
+      "evidence": {
+        "desktop": {
+          "file": "screens/26/desktop.png",
+          "sha256": "2567309926472d05c983ce2c327f2c2fbd05df034a579316c61f851c3e1fd721",
+          "differsFromRev2": true
+        },
+        "mobile": {
+          "file": "screens/26/mobile.png",
+          "sha256": "cd0d2be0ad8a98a9bd2ac199821c967dffb142907f24b700e7d1cbd676629d9e",
+          "differsFromRev2": true
+        }
+      },
+      "status": "HOLD_VISUAL_REVIEW",
+      "founderApproval": "NOT_RECORDED"
+    },
+    {
+      "screenId": "34",
+      "visualObservation": "Retry interactive view replaces Try 3D on both captures. Still study remains labeled pending review.",
+      "remainingAction": "Verify the retry destination and text-only source alternative. Capture reduced-motion behavior and a reviewed permitted still.",
+      "evidence": {
+        "desktop": {
+          "file": "screens/34/desktop.png",
+          "sha256": "7b8e597db435c1199e19e79d90e5041607e03743048fef7f6e6f94b494247348",
+          "differsFromRev2": true
+        },
+        "mobile": {
+          "file": "screens/34/mobile.png",
+          "sha256": "79838f454c154d0716f0832da24b6ec9e7013d31d928bd1a2b7c296c0f703222",
+          "differsFromRev2": true
+        }
+      },
+      "status": "HOLD_VISUAL_REVIEW",
+      "founderApproval": "NOT_RECORDED"
+    },
+    {
+      "screenId": "35",
+      "visualObservation": "Mobile shows the study above an open bottom sheet with title and navigation between. Desktop retains a side panel. The sheet has descriptive rows and substantial unused space.",
+      "remainingAction": "Place reachable inspect and dismissal controls in the sheet and verify touch navigation, scrolling and the closed-sheet state. The study remains pending review.",
+      "evidence": {
+        "desktop": {
+          "file": "screens/35/desktop.png",
+          "sha256": "18d8a6345fc1e3347355eb596cc5c9112a1569399d592592aee587e171a8930a",
+          "differsFromRev2": false
+        },
+        "mobile": {
+          "file": "screens/35/mobile.png",
+          "sha256": "f9869a0d04985f6b863f073fa0c10ccdfdcf0c706d85af5c95cb70e6c52feed3",
+          "differsFromRev2": true
+        }
+      },
+      "status": "HOLD_VISUAL_REVIEW",
+      "founderApproval": "NOT_RECORDED"
+    }
+  ]
+}

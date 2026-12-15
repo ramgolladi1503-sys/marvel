@@ -20,9 +20,10 @@ See `cinematic/blocked-scenes.json` for the current restricted or tool-blocked s
   still and storyboard slots. See `cinematic-panels/manifest.json` and
   `cinematic-qa/panel-integrity.json`. The crops do not provide independent
   camera viewpoints. No independent shots are approved.
-- Source-fidelity audits now cover all 222 registered series stills and all
-  113 world provenance rows. These are evidence reviews with holds, including
-  thumbnail-only reviews where stated. They do not establish founder approval.
+- Source-fidelity audits cover the registered series and world studies plus
+  the remaining active Stark and local event/image pairs. All 453 illustrated
+  events currently remain on source-fidelity hold. Some reviews used thumbnails.
+  None establishes founder approval.
   The atlas excludes held images and the private panel desk retains them.
 - Individual camera and sound proposals are stored in the
   STARK, WORLD and WHAT scene-direction files. They remain review-required.
@@ -37,3 +38,11 @@ See `cinematic/blocked-scenes.json` for the current restricted or tool-blocked s
   changed the active creative direction to 2D imagery. Existing 3D studies
   are retained with their original limitations and evidence.
 - No founder sign-off or franchise rights clearance has been recorded.
+
+## Private candidate review
+
+The atlas and director desk offer an explicit Held studies toggle. It defaults
+off and shows source-held candidates with a visible warning after opt-in.
+Flag-review and hash checks remain in force. Held candidates have no authored
+focal marker and cannot be promoted by this control. Screen boards continue to
+exclude held images.

@@ -18,6 +18,9 @@ assert len(index['chapters']) == len(board['paths']) == 205
 assert len(index['events']) == len(contracts) == 2139
 assert set(index['events']) == set(contracts)
 assert len(board['screens']) == 36 and len(board['transitions']) == len(edges) == 107
+director = read(out / 'CINEMATIC_DIRECTOR.json')
+scenes = {s['id']: s for path in director['paths'] for s in path['recap'] + path['observations']}
+assert set(scenes) == set(contracts)
 panels = [p for path in board['paths'] for p in path['panels']]
 assert len(panels) == 6417 and len({p['id'] for p in panels}) == 6417
 assert {p['eventId'] for p in panels} == set(contracts)
@@ -45,6 +48,9 @@ for row in rows:
     assert row['flagReview'] == 'PASS' and row['style'] == 'CIRCULAR_DIORAMA'
     assert sha(path) == row['sha256'] == seals[row['image']]
 for p in panels:
+    assert all(p['sound'][k] == scenes[p['eventId']]['sound'][k]
+               for k in ('track', 'file', 'default', 'fadeInSeconds', 'fadeOutSeconds'))
+    assert (out / p['sound']['file']).is_file()
     if p['image']:
         assert seals[p['image']] == p['imageSha256']
     else:

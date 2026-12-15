@@ -46,11 +46,15 @@
       "pass": true
     },
     {
-      "check": "Reviewed focal point available",
+      "check": "Held candidate requires explicit private opt-in",
       "pass": true
     },
     {
-      "check": "Focal point reveals observation",
+      "check": "Held candidate has no unverified focal marker",
+      "pass": true
+    },
+    {
+      "check": "Held scene permits explicit source reveal",
       "pass": true
     },
     {

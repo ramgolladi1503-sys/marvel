@@ -1,0 +1,2922 @@
+{
+  "status": "PASS_SIGNAL_AND_METADATA_WITH_CUE_COVERAGE_REVIEW",
+  "scope": "Independent PCM sample peak/RMS and reel container/cue metadata checks",
+  "thresholds": {
+    "nearSilenceRmsDbfs": -60,
+    "clip": "PCM16 full-scale sample",
+    "reelDurationToleranceSeconds": 0.1
+  },
+  "listeningReview": "PENDING",
+  "limitations": "Sample peaks only. No true-peak, perceptual loudness, listening, or waveform-to-cue alignment approval. Cue times checked for ordering and bounds, not subjective synchronization.",
+  "counts": {
+    "tracks": 12,
+    "wavFiles": 48,
+    "reels": 205,
+    "cues": 1379
+  },
+  "issues": [],
+  "scoreFiles": [
+    {
+      "file": "wonder.wav",
+      "track": "wonder",
+      "role": "mix",
+      "seconds": 12.0,
+      "peakDbfs": -3.35,
+      "rmsDbfs": -16.27,
+      "clippedSamples": 0,
+      "flags": [],
+      "sha256": "d134768fa22f4bb4518b7eb8e96692ee6050045bd295acbe96736473040d9dc8"
+    },
+    {
+      "file": "wonder-pad.wav",
+      "track": "wonder",
+      "role": "pad",
+      "seconds": 12.0,
+      "peakDbfs": -7.26,
+      "rmsDbfs": -17.56,
+      "clippedSamples": 0,
+      "flags": [],
+      "sha256": "cafc04c246a8945ffce2347e27458d0a83226a245809f7bc0acba129f8b3be95"
+    },
+    {
+      "file": "wonder-keys.wav",
+      "track": "wonder",
+      "role": "keys",
+      "seconds": 12.0,
+      "peakDbfs": -10.06,
+      "rmsDbfs": -24.48,
+      "clippedSamples": 0,
+      "flags": [],
+      "sha256": "7c9e2b8840fe3a94f975f3902e948679ccbd0b22f2d075920a9a144e4b040925"
+    },
+    {
+      "file": "wonder-pulse.wav",
+      "track": "wonder",
+      "role": "pulse",
+      "seconds": 12.0,
+      "peakDbfs": -13.98,
+      "rmsDbfs": -25.96,
+      "clippedSamples": 0,
+      "flags": [],
+      "sha256": "f8cfe3fa355656242c468d124a726ecfba38b9d2ac515cd0d53a57ec332835c3"
+    },
+    {
+      "file": "discovery.wav",
+      "track": "discovery",
+      "role": "mix",
+      "seconds": 10.4348,
+      "peakDbfs": -3.35,
+      "rmsDbfs": -16.85,
+      "clippedSamples": 0,
+      "flags": [],
+      "sha256": "f75e721cff5bad8fa2c84315526cac3c92174c3c9f5ea8b60a8f94af1ebd6227"
+    },
+    {
+      "file": "discovery-pad.wav",
+      "track": "discovery",
+      "role": "pad",
+      "seconds": 10.4348,
+      "peakDbfs": -8.0,
+      "rmsDbfs": -18.33,
+      "clippedSamples": 0,
+      "flags": [],
+      "sha256": "bc90453c5d6aeead1f4e3774f42060a795fe6fe8a052fc9f3f3b79759cc266dc"
+    },
+    {
+      "file": "discovery-keys.wav",
+      "track": "discovery",
+      "role": "keys",
+      "seconds": 10.4348,
+      "peakDbfs": -10.66,
+      "rmsDbfs": -24.46,
+      "clippedSamples": 0,
+      "flags": [],
+      "sha256": "ec41ecb7cdcc29a96faa526a29885992707142677c9e0b41f38b14ed841eb2ad"
+    },
+    {
+      "file": "discovery-pulse.wav",
+      "track": "discovery",
+      "role": "pulse",
+      "seconds": 10.4348,
+      "peakDbfs": -14.57,
+      "rmsDbfs": -25.94,
+      "clippedSamples": 0,
+      "flags": [],
+      "sha256": "8bd08aae37b315066cc955f562dd1cf4938979795c1cd12bfa476500c46298f4"
+    },
+    {
+      "file": "reflection.wav",
+      "track": "reflection",
+      "role": "mix",
+      "seconds": 14.1176,
+      "peakDbfs": -3.35,
+      "rmsDbfs": -16.86,
+      "clippedSamples": 0,
+      "flags": [],
+      "sha256": "7a5e975dcaa00b57fe24d3b79d0b5d94b8881fb6cb49cd42facf096b70812448"
+    },
+    {
+      "file": "reflection-pad.wav",
+      "track": "reflection",
+      "role": "pad",
+      "seconds": 14.1176,
+      "peakDbfs": -7.91,
+      "rmsDbfs": -18.04,
+      "clippedSamples": 0,
+      "flags": [],
+      "sha256": "14016477d47792435772acb70d528d293150b0b1d2818dbdaa19cd1df49d35ff"
+    },
+    {
+      "file": "reflection-keys.wav",
+      "track": "reflection",
+      "role": "keys",
+      "seconds": 14.1176,
+      "peakDbfs": -10.79,
+      "rmsDbfs": -25.84,
+      "clippedSamples": 0,
+      "flags": [],
+      "sha256": "27b115cc911b87c632db537da3d8206166966dd545532dedc4a4f83cbf5b6df4"
+    },
+    {
+      "file": "reflection-pulse.wav",
+      "track": "reflection",
+      "role": "pulse",
+      "seconds": 14.1176,
+      "peakDbfs": -14.63,
+      "rmsDbfs": -27.32,
+      "clippedSamples": 0,
+      "flags": [],
+      "sha256": "67547864d4f471e27616edc430a4c9cbffb815add02220d74622a26e62520250"
+    },
+    {
+      "file": "tension.wav",
+      "track": "tension",
+      "role": "mix",
+      "seconds": 9.2307,
+      "peakDbfs": -3.35,
+      "rmsDbfs": -15.27,
+      "clippedSamples": 0,
+      "flags": [],
+      "sha256": "df755b7115f400c0898b6b4e9d79f4b301119bae7544c3b5b3ca148e3ca74d18"
+    },
+    {
+      "file": "tension-pad.wav",
+      "track": "tension",
+      "role": "pad",
+      "seconds": 9.2307,
+      "peakDbfs": -6.38,
+      "rmsDbfs": -17.29,
+      "clippedSamples": 0,
+      "flags": [],
+      "sha256": "7a30f693e7895e1cbc1559d8de3a547c11bd27e96136fbb9e7bf48abae8af74f"
+    },
+    {
+      "file": "tension-keys.wav",
+      "track": "tension",
+      "role": "keys",
+      "seconds": 9.2307,
+      "peakDbfs": -9.69,
+      "rmsDbfs": -22.77,
+      "clippedSamples": 0,
+      "flags": [],
+      "sha256": "84291187b6abbbb40eef2793e73c0ed8431d282da79954e29e93d72c6d42b351"
+    },
+    {
+      "file": "tension-pulse.wav",
+      "track": "tension",
+      "role": "pulse",
+      "seconds": 9.2307,
+      "peakDbfs": -13.53,
+      "rmsDbfs": -24.27,
+      "clippedSamples": 0,
+      "flags": [],
+      "sha256": "19bb5bbdeb01fbf96a72c1c687a25841911a492c7122f88655cb2c900e1f320d"
+    },
+    {
+      "file": "mystery.wav",
+      "track": "mystery",
+      "role": "mix",
+      "seconds": 12.6316,
+      "peakDbfs": -3.35,
+      "rmsDbfs": -16.56,
+      "clippedSamples": 0,
+      "flags": [],
+      "sha256": "65b277a3c9629626a551f65a850acc10ec227d1ad934b263130d679bb1731d57"
+    },
+    {
+      "file": "mystery-pad.wav",
+      "track": "mystery",
+      "role": "pad",
+      "seconds": 12.6316,
+      "peakDbfs": -7.34,
+      "rmsDbfs": -17.88,
+      "clippedSamples": 0,
+      "flags": [],
+      "sha256": "dc162ab80289f1c53d2f9fa242ac0d8a473103520fd6699e46cb2bafb7cb0fcb"
+    },
+    {
+      "file": "mystery-keys.wav",
+      "track": "mystery",
+      "role": "keys",
+      "seconds": 12.6316,
+      "peakDbfs": -10.6,
+      "rmsDbfs": -25.08,
+      "clippedSamples": 0,
+      "flags": [],
+      "sha256": "9bba1679c3a4a770320ca8742f24121637c3e330418109dfd4e04d006d8f7dc3"
+    },
+    {
+      "file": "mystery-pulse.wav",
+      "track": "mystery",
+      "role": "pulse",
+      "seconds": 12.6316,
+      "peakDbfs": -14.42,
+      "rmsDbfs": -26.56,
+      "clippedSamples": 0,
+      "flags": [],
+      "sha256": "f53045ed8647e7db9cc83b3aba231fcb4dd0185f06cbe5d32648e92ed18affdb"
+    },
+    {
+      "file": "arrival.wav",
+      "track": "arrival",
+      "role": "mix",
+      "seconds": 10.9091,
+      "peakDbfs": -3.35,
+      "rmsDbfs": -17.05,
+      "clippedSamples": 0,
+      "flags": [],
+      "sha256": "755aae883c8b01b678ff853af9618c81b31fb0622a43d8f736161e4b31b29a3c"
+    },
+    {
+      "file": "arrival-pad.wav",
+      "track": "arrival",
+      "role": "pad",
+      "seconds": 10.9091,
+      "peakDbfs": -8.3,
+      "rmsDbfs": -18.57,
+      "clippedSamples": 0,
+      "flags": [],
+      "sha256": "eb679ebf1487a01e32e1d9b1fb4c175ca1eb28ede60a4af25d78d3d5ea8fd1d2"
+    },
+    {
+      "file": "arrival-keys.wav",
+      "track": "arrival",
+      "role": "keys",
+      "seconds": 10.9091,
+      "peakDbfs": -10.92,
+      "rmsDbfs": -24.95,
+      "clippedSamples": 0,
+      "flags": [],
+      "sha256": "16ce0aded0249b313843ed1de46cdd425e4db5ef6e997503965aed3d26ab3452"
+    },
+    {
+      "file": "arrival-pulse.wav",
+      "track": "arrival",
+      "role": "pulse",
+      "seconds": 10.9091,
+      "peakDbfs": -14.87,
+      "rmsDbfs": -26.43,
+      "clippedSamples": 0,
+      "flags": [],
+      "sha256": "19f2b6171b276f34d5c96af9c5c252a5db6e32c5f5f6659100d852cb28be0a37"
+    },
+    {
+      "file": "resolve.wav",
+      "track": "resolve",
+      "role": "mix",
+      "seconds": 13.3333,
+      "peakDbfs": -3.35,
+      "rmsDbfs": -16.21,
+      "clippedSamples": 0,
+      "flags": [],
+      "sha256": "a12400623e0eeeb0d4ad229c67605b290857709e96d9bc54abc6cdebaa0c4bce"
+    },
+    {
+      "file": "resolve-pad.wav",
+      "track": "resolve",
+      "role": "pad",
+      "seconds": 13.3333,
+      "peakDbfs": -7.4,
+      "rmsDbfs": -17.56,
+      "clippedSamples": 0,
+      "flags": [],
+      "sha256": "a52981ea72fae36f4791e60bb1e2b674aa471a4ac293ed92e77101f022e6ad9d"
+    },
+    {
+      "file": "resolve-keys.wav",
+      "track": "resolve",
+      "role": "keys",
+      "seconds": 13.3333,
+      "peakDbfs": -10.19,
+      "rmsDbfs": -25.05,
+      "clippedSamples": 0,
+      "flags": [],
+      "sha256": "780ea84f28d66429aeb01c6b7ca595d21a84c5ff23865b5c7ac5292119fa78ef"
+    },
+    {
+      "file": "resolve-pulse.wav",
+      "track": "resolve",
+      "role": "pulse",
+      "seconds": 13.3333,
+      "peakDbfs": -14.09,
+      "rmsDbfs": -26.53,
+      "clippedSamples": 0,
+      "flags": [],
+      "sha256": "998fde75d1ced1c06220fb440f50833a3e2c8d47a1b4b1246f573817791b8c99"
+    },
+    {
+      "file": "stark-awakening.wav",
+      "track": "stark-awakening",
+      "role": "mix",
+      "seconds": 10.9091,
+      "peakDbfs": -3.35,
+      "rmsDbfs": -15.4,
+      "clippedSamples": 0,
+      "flags": [],
+      "sha256": "f91818f7d05bc38d1b3d11ecbe38c510f95d5283e56a304b412367972425e07d"
+    },
+    {
+      "file": "stark-awakening-pad.wav",
+      "track": "stark-awakening",
+      "role": "pad",
+      "seconds": 10.9091,
+      "peakDbfs": -6.22,
+      "rmsDbfs": -16.95,
+      "clippedSamples": 0,
+      "flags": [],
+      "sha256": "33f7a6809e4a6d51a530974c4572882169f6343befb3b162b0f636ea3d630afb"
+    },
+    {
+      "file": "stark-awakening-keys.wav",
+      "track": "stark-awakening",
+      "role": "keys",
+      "seconds": 10.9091,
+      "peakDbfs": -9.37,
+      "rmsDbfs": -23.33,
+      "clippedSamples": 0,
+      "flags": [],
+      "sha256": "f71618bbcc6e155cd60da3bb9e9be86693e9e93b2bf88a3933654f9d240962c4"
+    },
+    {
+      "file": "stark-awakening-pulse.wav",
+      "track": "stark-awakening",
+      "role": "pulse",
+      "seconds": 10.9091,
+      "peakDbfs": -13.23,
+      "rmsDbfs": -24.81,
+      "clippedSamples": 0,
+      "flags": [],
+      "sha256": "ea2e3f44d23eab4d14de1e37faf71fdf002d99e49fd47ceeaff7f5963bef5d95"
+    },
+    {
+      "file": "cave-resolve.wav",
+      "track": "cave-resolve",
+      "role": "mix",
+      "seconds": 13.3333,
+      "peakDbfs": -3.35,
+      "rmsDbfs": -16.73,
+      "clippedSamples": 0,
+      "flags": [],
+      "sha256": "c9e26565dbbd01c8c452955bacea85f96253ccf4d801c8aa0be9fea63d3cbf62"
+    },
+    {
+      "file": "cave-resolve-pad.wav",
+      "track": "cave-resolve",
+      "role": "pad",
+      "seconds": 13.3333,
+      "peakDbfs": -7.56,
+      "rmsDbfs": -18.05,
+      "clippedSamples": 0,
+      "flags": [],
+      "sha256": "23dfce0cd4ff15d252fff5f49bece3a86dad6ac965e61e64e479af3e4dad40b8"
+    },
+    {
+      "file": "cave-resolve-keys.wav",
+      "track": "cave-resolve",
+      "role": "keys",
+      "seconds": 13.3333,
+      "peakDbfs": -10.79,
+      "rmsDbfs": -25.53,
+      "clippedSamples": 0,
+      "flags": [],
+      "sha256": "e361650e59b5d6094e2594cb234f07867552aed9b22450a8571396233a9e8cf2"
+    },
+    {
+      "file": "cave-resolve-pulse.wav",
+      "track": "cave-resolve",
+      "role": "pulse",
+      "seconds": 13.3333,
+      "peakDbfs": -14.57,
+      "rmsDbfs": -27.01,
+      "clippedSamples": 0,
+      "flags": [],
+      "sha256": "a9a5e1e74206a074ebbcff14ef23b6a72f6c789898695a41929126130bb09691"
+    },
+    {
+      "file": "public-reveal.wav",
+      "track": "public-reveal",
+      "role": "mix",
+      "seconds": 11.4286,
+      "peakDbfs": -3.35,
+      "rmsDbfs": -15.85,
+      "clippedSamples": 0,
+      "flags": [],
+      "sha256": "efbb1b9e4ee32e7b33534e8ad58f29ca3c800d0ef7b093d7504a8aaf84501da5"
+    },
+    {
+      "file": "public-reveal-pad.wav",
+      "track": "public-reveal",
+      "role": "pad",
+      "seconds": 11.4286,
+      "peakDbfs": -6.93,
+      "rmsDbfs": -17.3,
+      "clippedSamples": 0,
+      "flags": [],
+      "sha256": "291b37711d58d79360ea295133962d3dbc71e4db20bcbe6a629a93e5fd93594e"
+    },
+    {
+      "file": "public-reveal-keys.wav",
+      "track": "public-reveal",
+      "role": "keys",
+      "seconds": 11.4286,
+      "peakDbfs": -9.77,
+      "rmsDbfs": -23.94,
+      "clippedSamples": 0,
+      "flags": [],
+      "sha256": "e5296760fa3722b076ddfd7bc6212ae9dfcac6b362013b68ee4ca32d00f3976d"
+    },
+    {
+      "file": "public-reveal-pulse.wav",
+      "track": "public-reveal",
+      "role": "pulse",
+      "seconds": 11.4286,
+      "peakDbfs": -13.64,
+      "rmsDbfs": -25.41,
+      "clippedSamples": 0,
+      "flags": [],
+      "sha256": "dc88be4559b4a5aeb5d4d998b16d242aab7ddbfad0155963a3c777e9cbd7ccca"
+    },
+    {
+      "file": "karachi-arrival.wav",
+      "track": "karachi-arrival",
+      "role": "mix",
+      "seconds": 12.0,
+      "peakDbfs": -3.35,
+      "rmsDbfs": -16.69,
+      "clippedSamples": 0,
+      "flags": [],
+      "sha256": "c6bb2a254d6acf64d331d20ace7579e0661f64aa0c17430597c56894cfcc2a0c"
+    },
+    {
+      "file": "karachi-arrival-pad.wav",
+      "track": "karachi-arrival",
+      "role": "pad",
+      "seconds": 12.0,
+      "peakDbfs": -7.82,
+      "rmsDbfs": -17.97,
+      "clippedSamples": 0,
+      "flags": [],
+      "sha256": "1f306b91547a919e4c7079aeee73c78dbcc0fbf72c555baab7ff25535f3276d9"
+    },
+    {
+      "file": "karachi-arrival-keys.wav",
+      "track": "karachi-arrival",
+      "role": "keys",
+      "seconds": 12.0,
+      "peakDbfs": -10.44,
+      "rmsDbfs": -24.89,
+      "clippedSamples": 0,
+      "flags": [],
+      "sha256": "bb742a8d33b4ab3f459e902bf13b984ac92761bb983a74ae1cc70b438cc28c39"
+    },
+    {
+      "file": "karachi-arrival-pulse.wav",
+      "track": "karachi-arrival",
+      "role": "pulse",
+      "seconds": 12.0,
+      "peakDbfs": -14.4,
+      "rmsDbfs": -26.37,
+      "clippedSamples": 0,
+      "flags": [],
+      "sha256": "b516693597c633652d7a88655f4b4f46d8f5e7fb8f300cb4181d7c29a7177c70"
+    },
+    {
+      "file": "transition.wav",
+      "track": "transition",
+      "role": "mix",
+      "seconds": 10.0,
+      "peakDbfs": -3.35,
+      "rmsDbfs": -16.33,
+      "clippedSamples": 0,
+      "flags": [],
+      "sha256": "f2677da51e8ff53dd99d70594b476837e16c5185d314f8ff66f6fa66888beb25"
+    },
+    {
+      "file": "transition-pad.wav",
+      "track": "transition",
+      "role": "pad",
+      "seconds": 10.0,
+      "peakDbfs": -7.48,
+      "rmsDbfs": -18.05,
+      "clippedSamples": 0,
+      "flags": [],
+      "sha256": "e673ed42cffb5bc5cd55d95ef03708f286ac49c5be02647bbcdf6883430c30d7"
+    },
+    {
+      "file": "transition-keys.wav",
+      "track": "transition",
+      "role": "keys",
+      "seconds": 10.0,
+      "peakDbfs": -10.42,
+      "rmsDbfs": -23.92,
+      "clippedSamples": 0,
+      "flags": [],
+      "sha256": "5383136be36a691c22f05a65a5e2732c325461e8d51de7e46132d571ab5242ac"
+    },
+    {
+      "file": "transition-pulse.wav",
+      "track": "transition",
+      "role": "pulse",
+      "seconds": 10.0,
+      "peakDbfs": -14.2,
+      "rmsDbfs": -25.4,
+      "clippedSamples": 0,
+      "flags": [],
+      "sha256": "878aadc2ce078ee23faafadb54546e9968aec24d77544083c501a84d9a7acb71"
+    }
+  ],
+  "reels": [
+    {
+      "pathId": "w1",
+      "cues": 8,
+      "actualSeconds": 77.0,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w2",
+      "cues": 8,
+      "actualSeconds": 73.0,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w3",
+      "cues": 9,
+      "actualSeconds": 67.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w4",
+      "cues": 10,
+      "actualSeconds": 76.0,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w5",
+      "cues": 11,
+      "actualSeconds": 84.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w6",
+      "cues": 10,
+      "actualSeconds": 90.0,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w7",
+      "cues": 10,
+      "actualSeconds": 74.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w8",
+      "cues": 9,
+      "actualSeconds": 66.0,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w9",
+      "cues": 9,
+      "actualSeconds": 74.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w10",
+      "cues": 9,
+      "actualSeconds": 73.0,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w11",
+      "cues": 11,
+      "actualSeconds": 83.0,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w12",
+      "cues": 9,
+      "actualSeconds": 74.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w13",
+      "cues": 10,
+      "actualSeconds": 84.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w14",
+      "cues": 9,
+      "actualSeconds": 79.0,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w15",
+      "cues": 9,
+      "actualSeconds": 86.0,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w16",
+      "cues": 10,
+      "actualSeconds": 86.0,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w17",
+      "cues": 11,
+      "actualSeconds": 87.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w18",
+      "cues": 11,
+      "actualSeconds": 86.0,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w19",
+      "cues": 11,
+      "actualSeconds": 94.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w20",
+      "cues": 10,
+      "actualSeconds": 86.0,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w21",
+      "cues": 9,
+      "actualSeconds": 77.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w22",
+      "cues": 13,
+      "actualSeconds": 108.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w23",
+      "cues": 9,
+      "actualSeconds": 74.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w24",
+      "cues": 10,
+      "actualSeconds": 87.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w25",
+      "cues": 10,
+      "actualSeconds": 84.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w26",
+      "cues": 10,
+      "actualSeconds": 76.0,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w27",
+      "cues": 12,
+      "actualSeconds": 91.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w28",
+      "cues": 11,
+      "actualSeconds": 91.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w29",
+      "cues": 12,
+      "actualSeconds": 94.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w30",
+      "cues": 12,
+      "actualSeconds": 93.0,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w31",
+      "cues": 10,
+      "actualSeconds": 84.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w32",
+      "cues": 10,
+      "actualSeconds": 77.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w33",
+      "cues": 10,
+      "actualSeconds": 74.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w34",
+      "cues": 11,
+      "actualSeconds": 84.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w35",
+      "cues": 9,
+      "actualSeconds": 83.0,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w36",
+      "cues": 12,
+      "actualSeconds": 97.0,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w37",
+      "cues": 11,
+      "actualSeconds": 90.0,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w38",
+      "cues": 9,
+      "actualSeconds": 81.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w39.1",
+      "cues": 7,
+      "actualSeconds": 52.0,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w39.2",
+      "cues": 7,
+      "actualSeconds": 49.0,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w39.3",
+      "cues": 6,
+      "actualSeconds": 45.0,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w39.4",
+      "cues": 6,
+      "actualSeconds": 52.0,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w39.5",
+      "cues": 7,
+      "actualSeconds": 52.0,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w39.6",
+      "cues": 5,
+      "actualSeconds": 43.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w39.7",
+      "cues": 6,
+      "actualSeconds": 50.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w39.8",
+      "cues": 6,
+      "actualSeconds": 53.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w39.9",
+      "cues": 6,
+      "actualSeconds": 60.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w40.1",
+      "cues": 5,
+      "actualSeconds": 45.0,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w40.2",
+      "cues": 6,
+      "actualSeconds": 52.0,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w40.3",
+      "cues": 4,
+      "actualSeconds": 50.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w40.4",
+      "cues": 4,
+      "actualSeconds": 49.0,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w40.5",
+      "cues": 6,
+      "actualSeconds": 56.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w40.6",
+      "cues": 8,
+      "actualSeconds": 60.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w41.1",
+      "cues": 6,
+      "actualSeconds": 53.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w41.2",
+      "cues": 6,
+      "actualSeconds": 50.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w41.3",
+      "cues": 8,
+      "actualSeconds": 60.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w41.4",
+      "cues": 7,
+      "actualSeconds": 53.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w41.5",
+      "cues": 7,
+      "actualSeconds": 55.0,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w41.6",
+      "cues": 8,
+      "actualSeconds": 60.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w42.1",
+      "cues": 7,
+      "actualSeconds": 53.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w42.2",
+      "cues": 6,
+      "actualSeconds": 52.0,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w42.3",
+      "cues": 7,
+      "actualSeconds": 55.0,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w42.4",
+      "cues": 6,
+      "actualSeconds": 43.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w42.5",
+      "cues": 6,
+      "actualSeconds": 53.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w42.6",
+      "cues": 7,
+      "actualSeconds": 62.0,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w43.1",
+      "cues": 6,
+      "actualSeconds": 53.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w43.2",
+      "cues": 7,
+      "actualSeconds": 52.0,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w43.3",
+      "cues": 7,
+      "actualSeconds": 52.0,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w43.4",
+      "cues": 6,
+      "actualSeconds": 45.0,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w43.5",
+      "cues": 6,
+      "actualSeconds": 55.0,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w43.6",
+      "cues": 8,
+      "actualSeconds": 63.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w44.1",
+      "cues": 7,
+      "actualSeconds": 53.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w44.2",
+      "cues": 7,
+      "actualSeconds": 53.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w44.3",
+      "cues": 7,
+      "actualSeconds": 53.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w44.4",
+      "cues": 7,
+      "actualSeconds": 55.0,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w44.5",
+      "cues": 7,
+      "actualSeconds": 53.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w44.6",
+      "cues": 7,
+      "actualSeconds": 53.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w45.1",
+      "cues": 7,
+      "actualSeconds": 52.0,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w45.2",
+      "cues": 6,
+      "actualSeconds": 48.0,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w45.3",
+      "cues": 6,
+      "actualSeconds": 50.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w45.4",
+      "cues": 7,
+      "actualSeconds": 53.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w45.5",
+      "cues": 6,
+      "actualSeconds": 46.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w45.6",
+      "cues": 7,
+      "actualSeconds": 53.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w45.7",
+      "cues": 5,
+      "actualSeconds": 48.0,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w45.8",
+      "cues": 7,
+      "actualSeconds": 59.0,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w45.9",
+      "cues": 7,
+      "actualSeconds": 53.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w46",
+      "cues": 7,
+      "actualSeconds": 62.0,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w47",
+      "cues": 7,
+      "actualSeconds": 55.0,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w48.1",
+      "cues": 7,
+      "actualSeconds": 52.0,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w48.2",
+      "cues": 6,
+      "actualSeconds": 43.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w48.3",
+      "cues": 6,
+      "actualSeconds": 45.0,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w48.4",
+      "cues": 6,
+      "actualSeconds": 50.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w48.5",
+      "cues": 4,
+      "actualSeconds": 38.0,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w48.6",
+      "cues": 6,
+      "actualSeconds": 49.0,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w49.1",
+      "cues": 6,
+      "actualSeconds": 52.0,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w49.2",
+      "cues": 6,
+      "actualSeconds": 43.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w49.3",
+      "cues": 6,
+      "actualSeconds": 52.0,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w49.4",
+      "cues": 6,
+      "actualSeconds": 50.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w49.5",
+      "cues": 6,
+      "actualSeconds": 45.0,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w49.6",
+      "cues": 5,
+      "actualSeconds": 53.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w51.1",
+      "cues": 6,
+      "actualSeconds": 53.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w51.2",
+      "cues": 7,
+      "actualSeconds": 53.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w51.3",
+      "cues": 5,
+      "actualSeconds": 45.0,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w51.4",
+      "cues": 6,
+      "actualSeconds": 46.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w51.5",
+      "cues": 7,
+      "actualSeconds": 53.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w52.1",
+      "cues": 6,
+      "actualSeconds": 45.0,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w52.2",
+      "cues": 5,
+      "actualSeconds": 43.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w52.3",
+      "cues": 7,
+      "actualSeconds": 52.0,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w52.4",
+      "cues": 7,
+      "actualSeconds": 53.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w52.5",
+      "cues": 6,
+      "actualSeconds": 50.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w52.6",
+      "cues": 7,
+      "actualSeconds": 53.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w52.7",
+      "cues": 6,
+      "actualSeconds": 52.0,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w52.8",
+      "cues": 7,
+      "actualSeconds": 52.0,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w52.9",
+      "cues": 7,
+      "actualSeconds": 55.0,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w53.1",
+      "cues": 7,
+      "actualSeconds": 53.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w53.2",
+      "cues": 6,
+      "actualSeconds": 43.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w53.3",
+      "cues": 6,
+      "actualSeconds": 46.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w53.4",
+      "cues": 5,
+      "actualSeconds": 36.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w53.5",
+      "cues": 7,
+      "actualSeconds": 53.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w53.6",
+      "cues": 7,
+      "actualSeconds": 53.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w53.7",
+      "cues": 6,
+      "actualSeconds": 52.0,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w53.8",
+      "cues": 6,
+      "actualSeconds": 43.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w53.9",
+      "cues": 6,
+      "actualSeconds": 53.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w54.1",
+      "cues": 6,
+      "actualSeconds": 45.0,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w54.2",
+      "cues": 6,
+      "actualSeconds": 43.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w54.3",
+      "cues": 6,
+      "actualSeconds": 52.0,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w54.4",
+      "cues": 5,
+      "actualSeconds": 43.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w54.5",
+      "cues": 6,
+      "actualSeconds": 46.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w54.6",
+      "cues": 8,
+      "actualSeconds": 59.0,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w55",
+      "cues": 8,
+      "actualSeconds": 62.0,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w56",
+      "cues": 8,
+      "actualSeconds": 67.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w57",
+      "cues": 5,
+      "actualSeconds": 57.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w58",
+      "cues": 6,
+      "actualSeconds": 60.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w59",
+      "cues": 7,
+      "actualSeconds": 62.0,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w60",
+      "cues": 8,
+      "actualSeconds": 67.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w61",
+      "cues": 8,
+      "actualSeconds": 70.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w62",
+      "cues": 8,
+      "actualSeconds": 59.0,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w63",
+      "cues": 8,
+      "actualSeconds": 60.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w64",
+      "cues": 7,
+      "actualSeconds": 67.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w65",
+      "cues": 8,
+      "actualSeconds": 69.0,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w66",
+      "cues": 7,
+      "actualSeconds": 69.0,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w67",
+      "cues": 9,
+      "actualSeconds": 67.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w68",
+      "cues": 7,
+      "actualSeconds": 60.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w69",
+      "cues": 8,
+      "actualSeconds": 60.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w70",
+      "cues": 7,
+      "actualSeconds": 63.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w71",
+      "cues": 9,
+      "actualSeconds": 69.0,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w72",
+      "cues": 8,
+      "actualSeconds": 76.0,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w73",
+      "cues": 10,
+      "actualSeconds": 77.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w74",
+      "cues": 8,
+      "actualSeconds": 62.0,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w75",
+      "cues": 8,
+      "actualSeconds": 60.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w76",
+      "cues": 6,
+      "actualSeconds": 57.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w77",
+      "cues": 9,
+      "actualSeconds": 64.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w78",
+      "cues": 9,
+      "actualSeconds": 73.0,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w79.1",
+      "cues": 5,
+      "actualSeconds": 43.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w79.2",
+      "cues": 3,
+      "actualSeconds": 35.0,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w79.3",
+      "cues": 3,
+      "actualSeconds": 38.0,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w79.4",
+      "cues": 4,
+      "actualSeconds": 42.0,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w79.5",
+      "cues": 4,
+      "actualSeconds": 42.0,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w79.6",
+      "cues": 4,
+      "actualSeconds": 35.0,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w79.7",
+      "cues": 5,
+      "actualSeconds": 36.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w79.8",
+      "cues": 1,
+      "actualSeconds": 42.0,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w80.1",
+      "cues": 3,
+      "actualSeconds": 42.0,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w80.2",
+      "cues": 5,
+      "actualSeconds": 43.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w80.3",
+      "cues": 5,
+      "actualSeconds": 42.0,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w80.4",
+      "cues": 4,
+      "actualSeconds": 42.0,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w80.5",
+      "cues": 2,
+      "actualSeconds": 36.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w80.6",
+      "cues": 5,
+      "actualSeconds": 43.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w80.7",
+      "cues": 4,
+      "actualSeconds": 36.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w80.8",
+      "cues": 6,
+      "actualSeconds": 50.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w81",
+      "cues": 6,
+      "actualSeconds": 53.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w82.1",
+      "cues": 5,
+      "actualSeconds": 36.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w82.2",
+      "cues": 6,
+      "actualSeconds": 43.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w82.3",
+      "cues": 4,
+      "actualSeconds": 29.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w82.4",
+      "cues": 3,
+      "actualSeconds": 36.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w82.5",
+      "cues": 5,
+      "actualSeconds": 43.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w82.6",
+      "cues": 4,
+      "actualSeconds": 39.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w82.7",
+      "cues": 4,
+      "actualSeconds": 36.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w82.8",
+      "cues": 6,
+      "actualSeconds": 52.0,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "w83",
+      "cues": 9,
+      "actualSeconds": 67.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "what1.1",
+      "cues": 4,
+      "actualSeconds": 57.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "what1.2",
+      "cues": 5,
+      "actualSeconds": 59.0,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "what1.3",
+      "cues": 5,
+      "actualSeconds": 67.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "what1.4",
+      "cues": 5,
+      "actualSeconds": 66.0,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "what1.5",
+      "cues": 5,
+      "actualSeconds": 63.0,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "what1.6",
+      "cues": 5,
+      "actualSeconds": 56.0,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "what1.7",
+      "cues": 2,
+      "actualSeconds": 57.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "what1.8",
+      "cues": 5,
+      "actualSeconds": 57.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "what1.9",
+      "cues": 5,
+      "actualSeconds": 57.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "what2.1",
+      "cues": 5,
+      "actualSeconds": 59.0,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "what2.2",
+      "cues": 5,
+      "actualSeconds": 52.0,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "what2.3",
+      "cues": 8,
+      "actualSeconds": 57.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "what2.4",
+      "cues": 4,
+      "actualSeconds": 52.0,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "what2.5",
+      "cues": 7,
+      "actualSeconds": 59.0,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "what2.6",
+      "cues": 7,
+      "actualSeconds": 59.0,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "what2.7",
+      "cues": 5,
+      "actualSeconds": 57.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "what2.8",
+      "cues": 2,
+      "actualSeconds": 49.0,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "what2.9",
+      "cues": 4,
+      "actualSeconds": 56.0,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "what3.1",
+      "cues": 3,
+      "actualSeconds": 49.0,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "what3.2",
+      "cues": 4,
+      "actualSeconds": 49.0,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "what3.3",
+      "cues": 3,
+      "actualSeconds": 43.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "what3.4",
+      "cues": 6,
+      "actualSeconds": 52.0,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "what3.5",
+      "cues": 4,
+      "actualSeconds": 57.5,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "what3.6",
+      "cues": 4,
+      "actualSeconds": 42.0,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "what3.7",
+      "cues": 3,
+      "actualSeconds": 42.0,
+      "differenceSeconds": 0.0,
+      "flags": []
+    },
+    {
+      "pathId": "what3.8",
+      "cues": 3,
+      "actualSeconds": 49.0,
+      "differenceSeconds": 0.0,
+      "flags": []
+    }
+  ],
+  "cueCoverage": {
+    "storyEvents": 1588,
+    "storyEventsWithoutDedicatedCue": 209,
+    "pathsWithGaps": 120,
+    "gaps": [
+      {
+        "pathId": "w1",
+        "storyWithoutDedicatedCue": [
+          "w1-5",
+          "w1-7",
+          "w1-10"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "w2",
+        "storyWithoutDedicatedCue": [
+          "w2-4",
+          "w2-9"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "w6",
+        "storyWithoutDedicatedCue": [
+          "w6-10",
+          "w6-11"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "w9",
+        "storyWithoutDedicatedCue": [
+          "w9-3"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "w10",
+        "storyWithoutDedicatedCue": [
+          "w10-3"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "w12",
+        "storyWithoutDedicatedCue": [
+          "w12-4"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "w13",
+        "storyWithoutDedicatedCue": [
+          "w13-6"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "w14",
+        "storyWithoutDedicatedCue": [
+          "w14-2"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "w15",
+        "storyWithoutDedicatedCue": [
+          "w15-10",
+          "w15-11"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "w16",
+        "storyWithoutDedicatedCue": [
+          "w16-11"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "w19",
+        "storyWithoutDedicatedCue": [
+          "w19-7"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "w20",
+        "storyWithoutDedicatedCue": [
+          "w20-6"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "w21",
+        "storyWithoutDedicatedCue": [
+          "w21-9"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "w22",
+        "storyWithoutDedicatedCue": [
+          "w22-9"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "w23",
+        "storyWithoutDedicatedCue": [
+          "w23-9"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "w24",
+        "storyWithoutDedicatedCue": [
+          "w24-6"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "w25",
+        "storyWithoutDedicatedCue": [
+          "w25-8"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "w28",
+        "storyWithoutDedicatedCue": [
+          "w28-5"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "w31",
+        "storyWithoutDedicatedCue": [
+          "w31-8"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "w35",
+        "storyWithoutDedicatedCue": [
+          "w35-3",
+          "w35-5"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "w36",
+        "storyWithoutDedicatedCue": [
+          "w36-8"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "w37",
+        "storyWithoutDedicatedCue": [
+          "w37-7"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "w38",
+        "storyWithoutDedicatedCue": [
+          "w38-4",
+          "w38-9"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "w39.4",
+        "storyWithoutDedicatedCue": [
+          "w39.4-6"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "w39.6",
+        "storyWithoutDedicatedCue": [
+          "w39.6-4"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "w39.7",
+        "storyWithoutDedicatedCue": [
+          "w39.7-2"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "w39.8",
+        "storyWithoutDedicatedCue": [
+          "w39.8-4"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "w39.9",
+        "storyWithoutDedicatedCue": [
+          "w39.9-6",
+          "w39.9-7"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "w40.1",
+        "storyWithoutDedicatedCue": [
+          "w40.1-5"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "w40.2",
+        "storyWithoutDedicatedCue": [
+          "w40.2-3"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "w40.3",
+        "storyWithoutDedicatedCue": [
+          "w40.3-2",
+          "w40.3-3",
+          "w40.3-6"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "w40.4",
+        "storyWithoutDedicatedCue": [
+          "w40.4-3",
+          "w40.4-6",
+          "w40.4-7"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "w40.5",
+        "storyWithoutDedicatedCue": [
+          "w40.5-7"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "w41.1",
+        "storyWithoutDedicatedCue": [
+          "w41.1-2"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "w41.2",
+        "storyWithoutDedicatedCue": [
+          "w41.2-5"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "w42.2",
+        "storyWithoutDedicatedCue": [
+          "w42.2-7"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "w42.5",
+        "storyWithoutDedicatedCue": [
+          "w42.5-2"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "w42.6",
+        "storyWithoutDedicatedCue": [
+          "w42.6-3"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "w43.1",
+        "storyWithoutDedicatedCue": [
+          "w43.1-3"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "w43.5",
+        "storyWithoutDedicatedCue": [
+          "w43.5-4"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "w45.3",
+        "storyWithoutDedicatedCue": [
+          "w45.3-7"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "w45.7",
+        "storyWithoutDedicatedCue": [
+          "w45.7-4"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "w45.8",
+        "storyWithoutDedicatedCue": [
+          "w45.8-4"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "w46",
+        "storyWithoutDedicatedCue": [
+          "w46-3"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "w48.4",
+        "storyWithoutDedicatedCue": [
+          "w48.4-6"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "w48.5",
+        "storyWithoutDedicatedCue": [
+          "w48.5-3"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "w48.6",
+        "storyWithoutDedicatedCue": [
+          "w48.6-7"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "w49.1",
+        "storyWithoutDedicatedCue": [
+          "w49.1-3"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "w49.3",
+        "storyWithoutDedicatedCue": [
+          "w49.3-4"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "w49.4",
+        "storyWithoutDedicatedCue": [
+          "w49.4-5"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "w49.6",
+        "storyWithoutDedicatedCue": [
+          "w49.6-2",
+          "w49.6-7"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "w51.1",
+        "storyWithoutDedicatedCue": [
+          "w51.1-3"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "w51.3",
+        "storyWithoutDedicatedCue": [
+          "w51.3-2"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "w52.2",
+        "storyWithoutDedicatedCue": [
+          "w52.2-4"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "w52.5",
+        "storyWithoutDedicatedCue": [
+          "w52.5-6"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "w52.7",
+        "storyWithoutDedicatedCue": [
+          "w52.7-4"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "w53.7",
+        "storyWithoutDedicatedCue": [
+          "w53.7-2"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "w53.9",
+        "storyWithoutDedicatedCue": [
+          "w53.9-2"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "w54.3",
+        "storyWithoutDedicatedCue": [
+          "w54.3-3"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "w54.4",
+        "storyWithoutDedicatedCue": [
+          "w54.4-6"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "w56",
+        "storyWithoutDedicatedCue": [
+          "w56-6"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "w57",
+        "storyWithoutDedicatedCue": [
+          "w57-2",
+          "w57-3",
+          "w57-5"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "w58",
+        "storyWithoutDedicatedCue": [
+          "w58-4",
+          "w58-5"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "w59",
+        "storyWithoutDedicatedCue": [
+          "w59-8"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "w60",
+        "storyWithoutDedicatedCue": [
+          "w60-6"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "w61",
+        "storyWithoutDedicatedCue": [
+          "w61-8"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "w64",
+        "storyWithoutDedicatedCue": [
+          "w64-5",
+          "w64-6"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "w65",
+        "storyWithoutDedicatedCue": [
+          "w65-9"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "w66",
+        "storyWithoutDedicatedCue": [
+          "w66-5",
+          "w66-6"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "w68",
+        "storyWithoutDedicatedCue": [
+          "w68-5"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "w70",
+        "storyWithoutDedicatedCue": [
+          "w70-8"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "w72",
+        "storyWithoutDedicatedCue": [
+          "w72-6",
+          "w72-9"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "w76",
+        "storyWithoutDedicatedCue": [
+          "w76-7",
+          "w76-8"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "w78",
+        "storyWithoutDedicatedCue": [
+          "w78-8"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "w79.1",
+        "storyWithoutDedicatedCue": [
+          "w79.1-2"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "w79.2",
+        "storyWithoutDedicatedCue": [
+          "w79.2-3",
+          "w79.2-5"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "w79.3",
+        "storyWithoutDedicatedCue": [
+          "w79.3-2",
+          "w79.3-5"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "w79.4",
+        "storyWithoutDedicatedCue": [
+          "w79.4-3",
+          "w79.4-4"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "w79.5",
+        "storyWithoutDedicatedCue": [
+          "w79.5-3",
+          "w79.5-4"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "w79.6",
+        "storyWithoutDedicatedCue": [
+          "w79.6-2"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "w79.8",
+        "storyWithoutDedicatedCue": [
+          "w79.8-2",
+          "w79.8-3",
+          "w79.8-4",
+          "w79.8-5",
+          "w79.8-6"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "w80.1",
+        "storyWithoutDedicatedCue": [
+          "w80.1-3",
+          "w80.1-4",
+          "w80.1-5"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "w80.2",
+        "storyWithoutDedicatedCue": [
+          "w80.2-3"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "w80.3",
+        "storyWithoutDedicatedCue": [
+          "w80.3-5"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "w80.4",
+        "storyWithoutDedicatedCue": [
+          "w80.4-5",
+          "w80.4-6"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "w80.5",
+        "storyWithoutDedicatedCue": [
+          "w80.5-2",
+          "w80.5-3",
+          "w80.5-4"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "w80.6",
+        "storyWithoutDedicatedCue": [
+          "w80.6-5"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "w80.7",
+        "storyWithoutDedicatedCue": [
+          "w80.7-2"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "w80.8",
+        "storyWithoutDedicatedCue": [
+          "w80.8-6"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "w81",
+        "storyWithoutDedicatedCue": [
+          "w81-4"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "w82.4",
+        "storyWithoutDedicatedCue": [
+          "w82.4-2",
+          "w82.4-3"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "w82.5",
+        "storyWithoutDedicatedCue": [
+          "w82.5-6"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "w82.6",
+        "storyWithoutDedicatedCue": [
+          "w82.6-5"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "w82.7",
+        "storyWithoutDedicatedCue": [
+          "w82.7-4"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "w82.8",
+        "storyWithoutDedicatedCue": [
+          "w82.8-3"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "what1.1",
+        "storyWithoutDedicatedCue": [
+          "what1.1-2",
+          "what1.1-3",
+          "what1.1-4",
+          "what1.1-5"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "what1.2",
+        "storyWithoutDedicatedCue": [
+          "what1.2-2",
+          "what1.2-3",
+          "what1.2-4"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "what1.3",
+        "storyWithoutDedicatedCue": [
+          "what1.3-4",
+          "what1.3-7",
+          "what1.3-8",
+          "what1.3-9"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "what1.4",
+        "storyWithoutDedicatedCue": [
+          "what1.4-4",
+          "what1.4-5",
+          "what1.4-6",
+          "what1.4-9"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "what1.5",
+        "storyWithoutDedicatedCue": [
+          "what1.5-2",
+          "what1.5-3",
+          "what1.5-4",
+          "what1.5-7"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "what1.6",
+        "storyWithoutDedicatedCue": [
+          "what1.6-2",
+          "what1.6-7",
+          "what1.6-8"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "what1.7",
+        "storyWithoutDedicatedCue": [
+          "what1.7-3",
+          "what1.7-4",
+          "what1.7-5",
+          "what1.7-6",
+          "what1.7-7",
+          "what1.7-8"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "what1.8",
+        "storyWithoutDedicatedCue": [
+          "what1.8-2",
+          "what1.8-7",
+          "what1.8-8"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "what1.9",
+        "storyWithoutDedicatedCue": [
+          "what1.9-4",
+          "what1.9-7",
+          "what1.9-8"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "what2.1",
+        "storyWithoutDedicatedCue": [
+          "what2.1-4",
+          "what2.1-5",
+          "what2.1-6"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "what2.2",
+        "storyWithoutDedicatedCue": [
+          "what2.2-3",
+          "what2.2-4"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "what2.4",
+        "storyWithoutDedicatedCue": [
+          "what2.4-4",
+          "what2.4-5",
+          "what2.4-6"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "what2.5",
+        "storyWithoutDedicatedCue": [
+          "what2.5-5"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "what2.6",
+        "storyWithoutDedicatedCue": [
+          "what2.6-6"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "what2.7",
+        "storyWithoutDedicatedCue": [
+          "what2.7-2",
+          "what2.7-3",
+          "what2.7-4"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "what2.8",
+        "storyWithoutDedicatedCue": [
+          "what2.8-3",
+          "what2.8-4",
+          "what2.8-5",
+          "what2.8-6",
+          "what2.8-7"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "what2.9",
+        "storyWithoutDedicatedCue": [
+          "what2.9-2",
+          "what2.9-3",
+          "what2.9-6",
+          "what2.9-7"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "what3.1",
+        "storyWithoutDedicatedCue": [
+          "what3.1-2",
+          "what3.1-3",
+          "what3.1-4",
+          "what3.1-7"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "what3.2",
+        "storyWithoutDedicatedCue": [
+          "what3.2-3",
+          "what3.2-4",
+          "what3.2-5"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "what3.3",
+        "storyWithoutDedicatedCue": [
+          "what3.3-2",
+          "what3.3-3",
+          "what3.3-4"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "what3.4",
+        "storyWithoutDedicatedCue": [
+          "what3.4-6"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "what3.5",
+        "storyWithoutDedicatedCue": [
+          "what3.5-2",
+          "what3.5-3",
+          "what3.5-7",
+          "what3.5-8"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "what3.6",
+        "storyWithoutDedicatedCue": [
+          "what3.6-5",
+          "what3.6-6"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "what3.7",
+        "storyWithoutDedicatedCue": [
+          "what3.7-4",
+          "what3.7-5",
+          "what3.7-6"
+        ],
+        "cuesOutsideStory": []
+      },
+      {
+        "pathId": "what3.8",
+        "storyWithoutDedicatedCue": [
+          "what3.8-2",
+          "what3.8-5",
+          "what3.8-6",
+          "what3.8-7"
+        ],
+        "cuesOutsideStory": []
+      }
+    ],
+    "interpretation": "A missing dedicated cue may be intentional carry-over. Verify intended coverage and listening before approval."
+  }
+}

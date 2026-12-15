@@ -1,0 +1,405 @@
+{
+  "version": 2,
+  "scope": "States 19–36 revision 2",
+  "method": "Manual visual comparison of desktop and mobile PNGs with screen contracts and the circular cyan/gold 2D reference. Neutral UI states need no decorative diorama.",
+  "evidenceLimits": "Static captures only. No runtime interactions, permission enforcement, responsive intermediate widths or founder approval verified.",
+  "records": [
+    {
+      "screenId": "19",
+      "contractTitle": "Advance the story",
+      "contractVisual": "A thin bottom sequence rail reveals previous/current/next permitted beats; environment remains visible.",
+      "contractAction": "Next, previous, or branch.",
+      "evidence": {
+        "desktop": {
+          "file": "screens/19/desktop.png",
+          "sha256": "c76fafcc441b40a691eb3376dcde32de87f18002c3f3d7e46e9c0cab2b185256",
+          "differsFromPrior": true
+        },
+        "mobile": {
+          "file": "screens/19/mobile.png",
+          "sha256": "81c388fa821a41944d0281ce844cfd28651f5d8ffb42f55ac314508c3a2886df",
+          "differsFromPrior": true
+        }
+      },
+      "remainingGap": "Sequence labels now distinguish current and locked next, but the current study is held and the scene area is empty.",
+      "recommendedAction": "Add a reviewed permitted scene in the main area; keep locked next masked and retain the sequence rail.",
+      "status": "HOLD_VISUAL_REVIEW",
+      "founderApproval": "NOT_RECORDED"
+    },
+    {
+      "screenId": "20",
+      "contractTitle": "Follow a relationship",
+      "contractVisual": "Current event in center; explicit labelled connections to other records, locked targets masked.",
+      "contractAction": "Pick a related event or stay.",
+      "evidence": {
+        "desktop": {
+          "file": "screens/20/desktop.png",
+          "sha256": "ab900d26430501ee91ad0ca5c2d2e9f7f3fa6bf80cf067bf822fe03f94eaa676",
+          "differsFromPrior": true
+        },
+        "mobile": {
+          "file": "screens/20/mobile.png",
+          "sha256": "a46cf2cac739ed67ed56049d914959105415625d29a8d409dc9ec2eec4f14a95",
+          "differsFromPrior": true
+        }
+      },
+      "remainingGap": "Current, related and locked records are distinguished by rows, without concrete source labels or a visible graph connection.",
+      "recommendedAction": "Show permitted source labels and a clear labeled connection, with locked targets masked.",
+      "status": "HOLD_VISUAL_REVIEW",
+      "founderApproval": "NOT_RECORDED"
+    },
+    {
+      "screenId": "21",
+      "contractTitle": "Companion observations",
+      "contractVisual": "Separate gallery/list of supplementary scene observations, not inserted into recap chronology.",
+      "contractAction": "Open an observation or return to ordered story.",
+      "evidence": {
+        "desktop": {
+          "file": "screens/21/desktop.png",
+          "sha256": "4f426a25a1a3933d17903b809f91f2671e6ebd7ed994bd654f0b4ff9818f17a3",
+          "differsFromPrior": true
+        },
+        "mobile": {
+          "file": "screens/21/mobile.png",
+          "sha256": "2f7d98d36f2bb1d185dbf9c7c4f4937500fc5d4e1b740b8c8029b79d795a0328",
+          "differsFromPrior": true
+        }
+      },
+      "remainingGap": "Observation separation is labeled. Both observations remain text-only and lack reviewed thumbnails.",
+      "recommendedAction": "Show approved observation studies or explicit neutral placeholders, separate from recap.",
+      "status": "HOLD_VISUAL_REVIEW",
+      "founderApproval": "NOT_RECORDED"
+    },
+    {
+      "screenId": "22",
+      "contractTitle": "Choose a character",
+      "contractVisual": "Searchable cast/character index; no actor scans or unapproved likenesses; abstract silhouette studies.",
+      "contractAction": "Select character or filter by title.",
+      "evidence": {
+        "desktop": {
+          "file": "screens/22/desktop.png",
+          "sha256": "d6f94058b26653aadbda5a0a53fab6820ba259d232d99408d238dbbea7b4f85a",
+          "differsFromPrior": true
+        },
+        "mobile": {
+          "file": "screens/22/mobile.png",
+          "sha256": "6847442dbb133850b50a026c81f30bc4b9cb046f0b43874ce92048f44e0d2425",
+          "differsFromPrior": true
+        }
+      },
+      "remainingGap": "Search field and example character labels are visible. No original silhouette study is shown.",
+      "recommendedAction": "Add approved original silhouette studies and demonstrate title filtering without revealing locked entries.",
+      "status": "HOLD_VISUAL_REVIEW",
+      "founderApproval": "NOT_RECORDED"
+    },
+    {
+      "screenId": "23",
+      "contractTitle": "Character journey & variants",
+      "contractVisual": "Character node with separate variant and event strands; allowed event nodes only.",
+      "contractAction": "Select a variant, appearance or related person.",
+      "evidence": {
+        "desktop": {
+          "file": "screens/23/desktop.png",
+          "sha256": "e533cd592c5fe8b0d5397a1ecd96884a57a8df3407fd368c251dd4aa501e0dab",
+          "differsFromPrior": true
+        },
+        "mobile": {
+          "file": "screens/23/mobile.png",
+          "sha256": "0975e50f3c5a86845fa3de5130939152a7ea93d0857d5aaea5fdb6a7ba4c2b98",
+          "differsFromPrior": true
+        }
+      },
+      "remainingGap": "Separate source units are named, but the event strands and variant-specific visual studies are absent.",
+      "recommendedAction": "Show distinct permitted variant strands and event labels with source IDs.",
+      "status": "HOLD_VISUAL_REVIEW",
+      "founderApproval": "NOT_RECORDED"
+    },
+    {
+      "screenId": "24",
+      "contractTitle": "The artifact atlas",
+      "contractVisual": "Orbitable artifact (e.g. arc reactor or Tesseract study) and a compact history rail.",
+      "contractAction": "Select a permitted historical association.",
+      "evidence": {
+        "desktop": {
+          "file": "screens/24/desktop.png",
+          "sha256": "50834773bfb6c746b15ad07e4e9b32eec8634c3cb47b14219610fa4e1e41db0e",
+          "differsFromPrior": true
+        },
+        "mobile": {
+          "file": "screens/24/mobile.png",
+          "sha256": "99f1272f0743e94fe8af13fa054c6510f44a576d3f5b1f1145bcd7e3bdf1041a",
+          "differsFromPrior": true
+        }
+      },
+      "remainingGap": "Artifact unavailable is explicit. No artifact study or historical sequence is visible.",
+      "recommendedAction": "Add a reviewed artifact study with version-specific history when available.",
+      "status": "HOLD_VISUAL_REVIEW",
+      "founderApproval": "NOT_RECORDED"
+    },
+    {
+      "screenId": "25",
+      "contractTitle": "Parallel histories",
+      "contractVisual": "Two or more clearly labeled independent continuity rails; no unlabeled merged chronology.",
+      "contractAction": "Select source history; compare where supported.",
+      "evidence": {
+        "desktop": {
+          "file": "screens/25/desktop.png",
+          "sha256": "e4a573033ac6b29b5da3858b7dd435f18c65f71d387e49c70e2438a1761a035c",
+          "differsFromPrior": true
+        },
+        "mobile": {
+          "file": "screens/25/mobile.png",
+          "sha256": "78054dd3c9c8e4e1d3b564b101fe735e2fc1648b81d395fd478b5c3c1255cb4d",
+          "differsFromPrior": true
+        }
+      },
+      "remainingGap": "The two rails are separated but use Continuity A/B labels without specific source identifiers.",
+      "recommendedAction": "Name the source histories and show their distinct ordered events.",
+      "status": "HOLD_VISUAL_REVIEW",
+      "founderApproval": "NOT_RECORDED"
+    },
+    {
+      "screenId": "26",
+      "contractTitle": "Universal search",
+      "contractVisual": "Full-width search overlay with tabs for stories, places, people and objects; safe labels only.",
+      "contractAction": "Enter query and select a result.",
+      "evidence": {
+        "desktop": {
+          "file": "screens/26/desktop.png",
+          "sha256": "0a59857ffa258595e2e49f460c6fd7f34a66cef9af0720e701aee8d7ee8c4dbc",
+          "differsFromPrior": true
+        },
+        "mobile": {
+          "file": "screens/26/mobile.png",
+          "sha256": "30578714035b41d5715b94c61fb5e21520e526e71b6fb9a7de17fcf3f2523ae3",
+          "differsFromPrior": true
+        }
+      },
+      "remainingGap": "Query field is visible. Categories remain text and results are only an empty-state label.",
+      "recommendedAction": "Show category controls and representative permitted results, plus empty and no-result states.",
+      "status": "HOLD_VISUAL_REVIEW",
+      "founderApproval": "NOT_RECORDED"
+    },
+    {
+      "screenId": "27",
+      "contractTitle": "Curated routes",
+      "contractVisual": "Editorial journeys grouped by theme, with estimated stop counts and permitted route names.",
+      "contractAction": "Choose Stark, Asgard, Loki or another reviewed route.",
+      "evidence": {
+        "desktop": {
+          "file": "screens/27/desktop.png",
+          "sha256": "5e040274c91bca1f4941d60b9519ba5ac8f5d30dc5f80ae2941ff9ff9fbb4e17",
+          "differsFromPrior": true
+        },
+        "mobile": {
+          "file": "screens/27/mobile.png",
+          "sha256": "57681483f6e2b16be39bf60db2fdc3a68818c2be9f6f71406bbc6ce141a1babb",
+          "differsFromPrior": true
+        }
+      },
+      "remainingGap": "Stark, Asgard and Loki are listed with permission cues, but route stop counts are pending.",
+      "recommendedAction": "Add reviewed route counts and safe labels for each selectable route.",
+      "status": "HOLD_VISUAL_REVIEW",
+      "founderApproval": "NOT_RECORDED"
+    },
+    {
+      "screenId": "28",
+      "contractTitle": "Source and evidence",
+      "contractVisual": "Compact source sheet layered over scene; event ID, source link, evidence status, model-study disclosure.",
+      "contractAction": "Inspect evidence or close.",
+      "evidence": {
+        "desktop": {
+          "file": "screens/28/desktop.png",
+          "sha256": "02753530c3dfdf929caa392348acb25b119d901b7d5e5e8729c7ffc6c33f897e",
+          "differsFromPrior": true
+        },
+        "mobile": {
+          "file": "screens/28/mobile.png",
+          "sha256": "d74792225017d3cb8f5494651af98a28e38245eb77a73a294fed24a25b35b51a",
+          "differsFromPrior": true
+        }
+      },
+      "remainingGap": "Example event and study disclosure are visible. The source link is described as pending.",
+      "recommendedAction": "Show a permitted source link and evidence classification tied to the selected scene.",
+      "status": "HOLD_VISUAL_REVIEW",
+      "founderApproval": "NOT_RECORDED"
+    },
+    {
+      "screenId": "29",
+      "contractTitle": "Chapter completion",
+      "contractVisual": "Quiet final frame and progress summary; related journeys are safe labels, not spoilers.",
+      "contractAction": "Continue, choose related route or return to atlas.",
+      "evidence": {
+        "desktop": {
+          "file": "screens/29/desktop.png",
+          "sha256": "c676fa4a28b13b398959a7a60256c64954a449acf673c74cc4e63ac2d2416801",
+          "differsFromPrior": true
+        },
+        "mobile": {
+          "file": "screens/29/mobile.png",
+          "sha256": "29051f33daf4d5e9ccb978e158182becf4c64d1a9fdcf9821b075e6c77bcdb72",
+          "differsFromPrior": true
+        }
+      },
+      "remainingGap": "Completion text is visible while the final study is held. Progress count and related-route labels are absent.",
+      "recommendedAction": "Show the reviewed final frame or neutral placeholder with progress and safe related routes.",
+      "status": "HOLD_VISUAL_REVIEW",
+      "founderApproval": "NOT_RECORDED"
+    },
+    {
+      "screenId": "30",
+      "contractTitle": "Journey journal",
+      "contractVisual": "Recent permitted scenes, bookmarks and saved routes.",
+      "contractAction": "Resume, bookmark or remove saved visit.",
+      "evidence": {
+        "desktop": {
+          "file": "screens/30/desktop.png",
+          "sha256": "47b6502405524d53629d7897b3bc1d2c12d28a261b4133d55bf70678314bd044",
+          "differsFromPrior": true
+        },
+        "mobile": {
+          "file": "screens/30/mobile.png",
+          "sha256": "9d96523063297c331b975c8a6638f50d91e04626a0ed1c0917552bfbf8ed6b07",
+          "differsFromPrior": true
+        }
+      },
+      "remainingGap": "Journal sections are separated but contain explanatory placeholders instead of saved visits.",
+      "recommendedAction": "Show permitted saved entries and explicit resume and remove controls.",
+      "status": "HOLD_VISUAL_REVIEW",
+      "founderApproval": "NOT_RECORDED"
+    },
+    {
+      "screenId": "31",
+      "contractTitle": "Loading and recovery",
+      "contractVisual": "Stable outgoing scene or neutral progress indicator; no decorative fake geometry.",
+      "contractAction": "Retry, cancel, choose low detail.",
+      "evidence": {
+        "desktop": {
+          "file": "screens/31/desktop.png",
+          "sha256": "4e667499ad1b10572a5819e41876e6dab1a348bc4fa9ca880af4577f0150eb47",
+          "differsFromPrior": true
+        },
+        "mobile": {
+          "file": "screens/31/mobile.png",
+          "sha256": "09b708fc8930747748222f13f1d608c6ba853ec6fc276a88c079128221b237f2",
+          "differsFromPrior": true
+        }
+      },
+      "remainingGap": "Progress bar and recovery labels appear, but no outgoing scene is shown.",
+      "recommendedAction": "Show the stable outgoing view or neutral progress and capture retry, cancel and low-detail states.",
+      "status": "HOLD_VISUAL_REVIEW",
+      "founderApproval": "NOT_RECORDED"
+    },
+    {
+      "screenId": "32",
+      "contractTitle": "Unbuilt or unverified scene",
+      "contractVisual": "Neutral slate: scene not produced yet; explicit status; optional permitted source description.",
+      "contractAction": "Read permitted source, skip to another available event, or report gap.",
+      "evidence": {
+        "desktop": {
+          "file": "screens/32/desktop.png",
+          "sha256": "77a095407705571e9bc0a4447137d6f6128ca75039d7a33e26759f553462772c",
+          "differsFromPrior": true
+        },
+        "mobile": {
+          "file": "screens/32/mobile.png",
+          "sha256": "96dc7fa150ca9af29182a2173b7ad48087b8e72b2ae1abf89780b78d92f18756",
+          "differsFromPrior": true
+        }
+      },
+      "remainingGap": "Neutral unavailable slate is clear. The action row still uses Evidence, Next and Back.",
+      "recommendedAction": "Align visible actions with permitted source, available-event skip and gap reporting.",
+      "status": "HOLD_VISUAL_REVIEW",
+      "founderApproval": "NOT_RECORDED"
+    },
+    {
+      "screenId": "33",
+      "contractTitle": "Backtrack with continuity",
+      "contractVisual": "Previous location breadcrumb and restored camera framing; no forced reset to home.",
+      "contractAction": "Back, forward where available, or atlas.",
+      "evidence": {
+        "desktop": {
+          "file": "screens/33/desktop.png",
+          "sha256": "5a39aa44afe1a95fba6e95e75a07d679237d2308ab51a4a9ae8e4ab2354e4188",
+          "differsFromPrior": true
+        },
+        "mobile": {
+          "file": "screens/33/mobile.png",
+          "sha256": "790c2fffb2350b1dd5394f7c9bd9f278978313c80b782ab70177f66c1f2b8469",
+          "differsFromPrior": true
+        }
+      },
+      "remainingGap": "A generic Wakanda study illustrates return context without proving the saved selection or camera.",
+      "recommendedAction": "Use the actual permitted saved frame and selection, or a neutral placeholder. Capture restored framing.",
+      "status": "HOLD_VISUAL_REVIEW",
+      "founderApproval": "NOT_RECORDED"
+    },
+    {
+      "screenId": "34",
+      "contractTitle": "Still / low-motion mode",
+      "contractVisual": "Accessible still study or text-only source view explicitly labeled; no claim of live 3D.",
+      "contractAction": "Continue, try WebGL again, or use keyboard navigation.",
+      "evidence": {
+        "desktop": {
+          "file": "screens/34/desktop.png",
+          "sha256": "e79dbfe75a6a278ee747379323018f7861f9c943bb33f48088b948b1754221db",
+          "differsFromPrior": true
+        },
+        "mobile": {
+          "file": "screens/34/mobile.png",
+          "sha256": "3a0bb10d64ab532d2ea518ee9f85e6cb59ce3ce38abd00593802de0a59857383",
+          "differsFromPrior": true
+        }
+      },
+      "remainingGap": "Still example is labeled pending review. The action still reads Try 3D.",
+      "recommendedAction": "Use a 2D-appropriate action and demonstrate the text-only alternative and reduced-motion behavior.",
+      "status": "HOLD_VISUAL_REVIEW",
+      "founderApproval": "NOT_RECORDED"
+    },
+    {
+      "screenId": "35",
+      "contractTitle": "Mobile exploration",
+      "contractVisual": "Full-height canvas, thumb-friendly bottom sheet, one focused realm, no desktop panel wall.",
+      "contractAction": "Tap object, open bottom sheet, or navigate via buttons.",
+      "evidence": {
+        "desktop": {
+          "file": "screens/35/desktop.png",
+          "sha256": "18d8a6345fc1e3347355eb596cc5c9112a1569399d592592aee587e171a8930a",
+          "differsFromPrior": true
+        },
+        "mobile": {
+          "file": "screens/35/mobile.png",
+          "sha256": "196fab3e362ff6cce697c14347f64b5463f984eaf762a1cdbfaa7d67ad00fc87",
+          "differsFromPrior": true
+        }
+      },
+      "remainingGap": "Wakanda study is small inside a details card. Mobile leaves a large empty region and does not show an opened bottom sheet.",
+      "recommendedAction": "Give the focused diorama the main viewport and capture opened and closed thumb-friendly bottom sheets.",
+      "status": "HOLD_VISUAL_REVIEW",
+      "founderApproval": "NOT_RECORDED"
+    },
+    {
+      "screenId": "36",
+      "contractTitle": "Settings and end of visit",
+      "contractVisual": "Neutral settings screen: motion, sound, detail, permissions, local progress and credits.",
+      "contractAction": "Change preference, review permissions, or confirm reset.",
+      "evidence": {
+        "desktop": {
+          "file": "screens/36/desktop.png",
+          "sha256": "2a0ac79d7f94315a44ffbce408bd394c315c7dcad5c86675c5ecef76c42ccc28",
+          "differsFromPrior": true
+        },
+        "mobile": {
+          "file": "screens/36/mobile.png",
+          "sha256": "0c5475c28dd360fb8bb868e0f0c609a01ffb9050ac3bf4c25dce82ab7a0af1ab",
+          "differsFromPrior": true
+        }
+      },
+      "remainingGap": "Motion, sound and detail selectors appear. Permission, reset confirmation and credits remain text rows.",
+      "recommendedAction": "Show the permission and credits views and a separate reset confirmation state.",
+      "status": "HOLD_VISUAL_REVIEW",
+      "founderApproval": "NOT_RECORDED"
+    }
+  ],
+  "evidenceArchive": "qa/board-rev2-evidence.zip"
+}

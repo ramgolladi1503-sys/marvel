@@ -240,7 +240,7 @@ Source page 12 · title permission w2 · duration 7.0 s · HOLD_SOURCE_FIDELITY_
 
 #### w2-3 · Ross traces Banner
 
-Source page 12 · title permission w2 · duration 7.0 s · REVIEW_REQUIRED.
+Source page 12 · title permission w2 · duration 7.0 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Ross listening when supported by the image. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Hold Ross listening in context. Reveal Ross traces Banner.
@@ -250,7 +250,7 @@ Source page 12 · title permission w2 · duration 7.0 s · REVIEW_REQUIRED.
 
 #### w2-4 · Blonsky raids the factory
 
-Source page 12 · title permission w2 · duration 7.0 s · REVIEW_REQUIRED.
+Source page 12 · title permission w2 · duration 7.0 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame factory exterior when supported by the image. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Hold a wide view of factory exterior. Reveal Blonsky raids the factory.
@@ -260,7 +260,7 @@ Source page 12 · title permission w2 · duration 7.0 s · REVIEW_REQUIRED.
 
 #### w2-5 · Hulk escapes
 
-Source page 12 · title permission w2 · duration 7.0 s · REVIEW_REQUIRED.
+Source page 12 · title permission w2 · duration 7.0 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame factory aftermath when supported by the image. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Hold a wide view of factory aftermath. Reveal Hulk escapes.
@@ -270,7 +270,7 @@ Source page 12 · title permission w2 · duration 7.0 s · REVIEW_REQUIRED.
 
 #### w2-6 · Betty recovers research
 
-Source page 12 · title permission w2 · duration 7.0 s · REVIEW_REQUIRED.
+Source page 12 · title permission w2 · duration 7.0 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Betty research when supported by the image. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Hold a wide view of Betty research. Reveal Betty recovers research.
@@ -280,7 +280,7 @@ Source page 12 · title permission w2 · duration 7.0 s · REVIEW_REQUIRED.
 
 #### w2-7 · Banner seeks Sterns
 
-Source page 12 · title permission w2 · duration 7.0 s · REVIEW_REQUIRED.
+Source page 12 · title permission w2 · duration 7.0 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Banner and Sterns when supported by the image. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Hold a wide view of Banner and Sterns. Reveal Banner seeks Sterns.
@@ -290,7 +290,7 @@ Source page 12 · title permission w2 · duration 7.0 s · REVIEW_REQUIRED.
 
 #### w2-8 · Blonsky demands an injection
 
-Source page 12 · title permission w2 · duration 7.0 s · REVIEW_REQUIRED.
+Source page 12 · title permission w2 · duration 7.0 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Blonsky response when supported by the image. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Hold Blonsky response in context. Reveal Blonsky demands an injection.
@@ -300,7 +300,7 @@ Source page 12 · title permission w2 · duration 7.0 s · REVIEW_REQUIRED.
 
 #### w2-9 · Abomination attacks Harlem
 
-Source page 12 · title permission w2 · duration 7.0 s · REVIEW_REQUIRED.
+Source page 12 · title permission w2 · duration 7.0 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Harlem aftermath when supported by the image. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Hold a wide view of Harlem aftermath. Reveal Abomination attacks Harlem.
@@ -310,7 +310,7 @@ Source page 12 · title permission w2 · duration 7.0 s · REVIEW_REQUIRED.
 
 #### w2-10 · Banner releases Hulk
 
-Source page 12 · title permission w2 · duration 8.5 s · REVIEW_REQUIRED.
+Source page 12 · title permission w2 · duration 8.5 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Banner response when supported by the image. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Hold Banner response in context. Reveal Banner releases Hulk.
@@ -322,7 +322,7 @@ Source page 12 · title permission w2 · duration 8.5 s · REVIEW_REQUIRED.
 
 #### w2-s1 · Bruce counts days without incident
 
-Source page 12 · title permission w2 · duration 8.5 s · REVIEW_REQUIRED.
+Source page 12 · title permission w2 · duration 8.5 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Bruce calendar when supported by the image. Source setting Factory.
 - Progression [2.0, 5.0] s. Hold a wide view of Bruce calendar. Reveal Bruce counts days without incident.
@@ -332,7 +332,7 @@ Source page 12 · title permission w2 · duration 8.5 s · REVIEW_REQUIRED.
 
 #### w2-s2 · Bruce practices breathing
 
-Source page 12 · title permission w2 · duration 8.5 s · REVIEW_REQUIRED.
+Source page 12 · title permission w2 · duration 8.5 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Bruce breathing when supported by the image. Source setting Apartment.
 - Progression [2.0, 5.0] s. Hold Bruce breathing in context. Reveal Bruce practices breathing.
@@ -342,7 +342,7 @@ Source page 12 · title permission w2 · duration 8.5 s · REVIEW_REQUIRED.
 
 #### w2-s3 · Betty recognizes the fugitive
 
-Source page 12 · title permission w2 · duration 7.0 s · REVIEW_REQUIRED.
+Source page 12 · title permission w2 · duration 7.0 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Betty recognition when supported by the image. Source setting Campus.
 - Progression [2.0, 5.0] s. Hold Betty recognition in context. Reveal Betty recognizes the fugitive.
@@ -352,7 +352,7 @@ Source page 12 · title permission w2 · duration 7.0 s · REVIEW_REQUIRED.
 
 #### w2-s4 · Hulk shelters Betty from a storm
 
-Source page 12 · title permission w2 · duration 8.5 s · REVIEW_REQUIRED.
+Source page 12 · title permission w2 · duration 8.5 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Betty and Hulk when supported by the image. Source setting Cave.
 - Progression [2.0, 5.0] s. Hold a wide view of Betty and Hulk. Reveal Hulk shelters Betty from a storm.
@@ -362,7 +362,7 @@ Source page 12 · title permission w2 · duration 8.5 s · REVIEW_REQUIRED.
 
 #### w2-s5 · Bruce discovers stored samples
 
-Source page 12 · title permission w2 · duration 7.0 s · REVIEW_REQUIRED.
+Source page 12 · title permission w2 · duration 7.0 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Bruce discovery when supported by the image. Source setting Laboratory.
 - Progression [2.0, 5.0] s. Hold Bruce discovery in context. Reveal Bruce discovers stored samples.
@@ -372,7 +372,7 @@ Source page 12 · title permission w2 · duration 7.0 s · REVIEW_REQUIRED.
 
 #### w2-s6 · Hulk protects the helicopter
 
-Source page 12 · title permission w2 · duration 7.0 s · REVIEW_REQUIRED.
+Source page 12 · title permission w2 · duration 7.0 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame helicopter passengers when supported by the image. Source setting Street.
 - Progression [2.0, 5.0] s. Hold a wide view of helicopter passengers. Reveal Hulk protects the helicopter.
@@ -382,7 +382,7 @@ Source page 12 · title permission w2 · duration 7.0 s · REVIEW_REQUIRED.
 
 #### w2-s7 · Tony approaches Ross
 
-Source page 12 · title permission w2 · duration 7.0 s · REVIEW_REQUIRED.
+Source page 12 · title permission w2 · duration 7.0 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Tony and Ross when supported by the image. Source setting Bar.
 - Progression [2.0, 5.0] s. Hold a wide view of Tony and Ross. Reveal Tony approaches Ross.
@@ -402,7 +402,7 @@ Score progression 0s tension → 7.0s reflection → 15.5s tension → 22.5s mys
 
 #### w3-1 · Palladium poisons Tony
 
-Source page 13 · title permission w3 · duration 7.0 s · REVIEW_REQUIRED.
+Source page 13 · title permission w3 · duration 7.0 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Tony expression when supported by the image. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Hold Tony expression in context. Reveal Palladium poisons Tony.
@@ -412,7 +412,7 @@ Source page 13 · title permission w3 · duration 7.0 s · REVIEW_REQUIRED.
 
 #### w3-2 · Tony gives away possessions
 
-Source page 13 · title permission w3 · duration 8.5 s · REVIEW_REQUIRED.
+Source page 13 · title permission w3 · duration 8.5 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Tony gathering when supported by the image. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Hold a wide view of Tony gathering. Reveal Tony gives away possessions.
@@ -422,7 +422,7 @@ Source page 13 · title permission w3 · duration 8.5 s · REVIEW_REQUIRED.
 
 #### w3-3 · Vanko attacks in Monaco
 
-Source page 13 · title permission w3 · duration 7.0 s · REVIEW_REQUIRED.
+Source page 13 · title permission w3 · duration 7.0 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Monaco aftermath when supported by the image. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Hold a wide view of Monaco aftermath. Reveal Vanko attacks in Monaco.
@@ -432,7 +432,7 @@ Source page 13 · title permission w3 · duration 7.0 s · REVIEW_REQUIRED.
 
 #### w3-4 · Hammer recruits Vanko
 
-Source page 13 · title permission w3 · duration 7.0 s · REVIEW_REQUIRED.
+Source page 13 · title permission w3 · duration 7.0 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Hammer and Vanko when supported by the image. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Hold a wide view of Hammer and Vanko. Reveal Hammer recruits Vanko.
@@ -442,7 +442,7 @@ Source page 13 · title permission w3 · duration 7.0 s · REVIEW_REQUIRED.
 
 #### w3-5 · Fury delivers Howard’s research
 
-Source page 13 · title permission w3 · duration 7.0 s · REVIEW_REQUIRED.
+Source page 13 · title permission w3 · duration 7.0 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Fury and Tony when supported by the image. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Hold a wide view of Fury and Tony. Reveal Fury delivers Howard’s research.
@@ -452,7 +452,7 @@ Source page 13 · title permission w3 · duration 7.0 s · REVIEW_REQUIRED.
 
 #### w3-6 · Tony synthesizes a replacement element
 
-Source page 13 · title permission w3 · duration 7.0 s · REVIEW_REQUIRED.
+Source page 13 · title permission w3 · duration 7.0 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Tony laboratory when supported by the image. Source setting Stark · Workshop / JARVIS.
 - Progression [2.0, 5.0] s. Hold a wide view of Tony laboratory. Reveal Tony synthesizes a replacement element.
@@ -462,7 +462,7 @@ Source page 13 · title permission w3 · duration 7.0 s · REVIEW_REQUIRED.
 
 #### w3-7 · Drones seize the Expo
 
-Source page 13 · title permission w3 · duration 7.0 s · REVIEW_REQUIRED.
+Source page 13 · title permission w3 · duration 7.0 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Expo visitors when supported by the image. Source setting Stark Expo · Exhibition ground.
 - Progression [2.0, 5.0] s. Hold a wide view of Expo visitors. Reveal Drones seize the Expo.
@@ -472,7 +472,7 @@ Source page 13 · title permission w3 · duration 7.0 s · REVIEW_REQUIRED.
 
 #### w3-8 · Rhodey and Tony combine repulsors
 
-Source page 13 · title permission w3 · duration 8.5 s · REVIEW_REQUIRED.
+Source page 13 · title permission w3 · duration 8.5 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Rhodey and Tony when supported by the image. Source setting Stark Expo · Exhibition ground.
 - Progression [2.0, 5.0] s. Hold a wide view of Rhodey and Tony. Reveal Rhodey and Tony combine repulsors.
@@ -482,7 +482,7 @@ Source page 13 · title permission w3 · duration 8.5 s · REVIEW_REQUIRED.
 
 #### w3-9 · Vanko falls
 
-Source page 13 · title permission w3 · duration 8.5 s · REVIEW_REQUIRED.
+Source page 13 · title permission w3 · duration 8.5 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Vanko aftermath when supported by the image. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Hold a wide view of Vanko aftermath. Reveal Vanko falls.
@@ -494,7 +494,7 @@ Source page 13 · title permission w3 · duration 8.5 s · REVIEW_REQUIRED.
 
 #### w3-s1 · Tony displays rival failures
 
-Source page 13 · title permission w3 · duration 7.0 s · REVIEW_REQUIRED.
+Source page 13 · title permission w3 · duration 7.0 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Tony presentation when supported by the image. Source setting Hearing.
 - Progression [2.0, 5.0] s. Hold a wide view of Tony presentation. Reveal Tony displays rival failures.
@@ -504,7 +504,7 @@ Source page 13 · title permission w3 · duration 7.0 s · REVIEW_REQUIRED.
 
 #### w3-s2 · Natalie takes down Happy
 
-Source page 13 · title permission w3 · duration 7.0 s · REVIEW_REQUIRED.
+Source page 13 · title permission w3 · duration 7.0 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Happy and Natalie when supported by the image. Source setting Gym.
 - Progression [2.0, 5.0] s. Hold a wide view of Happy and Natalie. Reveal Natalie takes down Happy.
@@ -514,7 +514,7 @@ Source page 13 · title permission w3 · duration 7.0 s · REVIEW_REQUIRED.
 
 #### w3-s3 · Happy delivers the suitcase suit
 
-Source page 13 · title permission w3 · duration 8.5 s · REVIEW_REQUIRED.
+Source page 13 · title permission w3 · duration 8.5 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Happy arrival when supported by the image. Source setting Circuit.
 - Progression [2.0, 5.0] s. Hold a wide view of Happy arrival. Reveal Happy delivers the suitcase suit.
@@ -524,7 +524,7 @@ Source page 13 · title permission w3 · duration 8.5 s · REVIEW_REQUIRED.
 
 #### w3-s4 · Rhodey takes an armour home
 
-Source page 13 · title permission w3 · duration 8.5 s · REVIEW_REQUIRED.
+Source page 13 · title permission w3 · duration 8.5 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Rhodey departure when supported by the image. Source setting Party.
 - Progression [2.0, 5.0] s. Hold a wide view of Rhodey departure. Reveal Rhodey takes an armour home.
@@ -534,17 +534,17 @@ Source page 13 · title permission w3 · duration 8.5 s · REVIEW_REQUIRED.
 
 #### w3-s5 · Tony studies the Expo model
 
-Source page 13 · title permission w3 · duration 7.0 s · REVIEW_REQUIRED.
+Source page 13 · title permission w3 · duration 7.0 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Expo model context when supported by the image. Source setting Kitchen.
 - Progression [2.0, 5.0] s. Hold a wide view of Expo model context. Reveal Tony studies the Expo model.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Fade score; return to the story index.
 - Sound [discovery](cinematic-audio/discovery.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork docs/preproduction/cinematic-art/stark/diorama/w3-s5.png. Next end of this rail.
+- Artwork docs/preproduction/cinematic-art/series/diorama/w3-s5.png. Next end of this rail.
 
 #### w3-s6 · Natasha clears a path to the controls
 
-Source page 13 · title permission w3 · duration 7.0 s · REVIEW_REQUIRED.
+Source page 13 · title permission w3 · duration 7.0 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Natalie response when supported by the image. Source setting Corridor.
 - Progression [2.0, 5.0] s. Hold Natalie response in context. Reveal Natasha clears a path to the controls.
@@ -554,13 +554,13 @@ Source page 13 · title permission w3 · duration 7.0 s · REVIEW_REQUIRED.
 
 #### w3-s7 · Fury limits Tony’s role
 
-Source page 13 · title permission w3 · duration 7.0 s · REVIEW_REQUIRED.
+Source page 13 · title permission w3 · duration 7.0 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Fury and Tony when supported by the image. Source setting Diner.
 - Progression [2.0, 5.0] s. Hold a wide view of Fury and Tony. Reveal Fury limits Tony’s role.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Fade score; return to the story index.
 - Sound [mystery](cinematic-audio/mystery.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork docs/preproduction/cinematic-art/stark/diorama/w3-s7.png. Next end of this rail.
+- Artwork docs/preproduction/cinematic-art/series/diorama/w3-s7.png. Next end of this rail.
 
 ## w4 · Thor (film)
 
@@ -1160,7 +1160,7 @@ Score progression 0s tension → 7.0s discovery → 14.0s reflection → 22.5s p
 
 #### w7-1 · Tony suffers panic attacks
 
-Source page 17 · title permission w7 · duration 7.0 s · REVIEW_REQUIRED.
+Source page 17 · title permission w7 · duration 7.0 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Tony breathing when supported by the image. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Hold Tony breathing in context. Reveal Tony suffers panic attacks.
@@ -1170,7 +1170,7 @@ Source page 17 · title permission w7 · duration 7.0 s · REVIEW_REQUIRED.
 
 #### w7-2 · Happy investigates Extremis
 
-Source page 17 · title permission w7 · duration 7.0 s · REVIEW_REQUIRED.
+Source page 17 · title permission w7 · duration 7.0 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Happy investigation when supported by the image. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Hold a wide view of Happy investigation. Reveal Happy investigates Extremis.
@@ -1180,7 +1180,7 @@ Source page 17 · title permission w7 · duration 7.0 s · REVIEW_REQUIRED.
 
 #### w7-3 · Happy is injured
 
-Source page 17 · title permission w7 · duration 8.5 s · REVIEW_REQUIRED.
+Source page 17 · title permission w7 · duration 8.5 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Happy aftermath when supported by the image. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Hold a wide view of Happy aftermath. Reveal Happy is injured.
@@ -1190,7 +1190,7 @@ Source page 17 · title permission w7 · duration 8.5 s · REVIEW_REQUIRED.
 
 #### w7-4 · Tony issues a public challenge
 
-Source page 17 · title permission w7 · duration 7.0 s · REVIEW_REQUIRED.
+Source page 17 · title permission w7 · duration 7.0 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Tony press room when supported by the image. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Hold a wide view of Tony press room. Reveal Tony issues a public challenge.
@@ -1200,7 +1200,7 @@ Source page 17 · title permission w7 · duration 7.0 s · REVIEW_REQUIRED.
 
 #### w7-5 · Helicopters destroy his home
 
-Source page 17 · title permission w7 · duration 7.0 s · REVIEW_REQUIRED.
+Source page 17 · title permission w7 · duration 7.0 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Tony home aftermath when supported by the image. Source setting Malibu · Stark cliff residence.
 - Progression [2.0, 5.0] s. Hold a wide view of Tony home aftermath. Reveal Helicopters destroy his home.
@@ -1210,7 +1210,7 @@ Source page 17 · title permission w7 · duration 7.0 s · REVIEW_REQUIRED.
 
 #### w7-6 · Harley helps Tony
 
-Source page 17 · title permission w7 · duration 8.5 s · REVIEW_REQUIRED.
+Source page 17 · title permission w7 · duration 8.5 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Harley and Tony when supported by the image. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Hold a wide view of Harley and Tony. Reveal Harley helps Tony.
@@ -1220,7 +1220,7 @@ Source page 17 · title permission w7 · duration 8.5 s · REVIEW_REQUIRED.
 
 #### w7-7 · Tony exposes Trevor’s performance
 
-Source page 17 · title permission w7 · duration 7.0 s · REVIEW_REQUIRED.
+Source page 17 · title permission w7 · duration 7.0 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Trevor response when supported by the image. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Hold Trevor response in context. Reveal Tony exposes Trevor’s performance.
@@ -1230,7 +1230,7 @@ Source page 17 · title permission w7 · duration 7.0 s · REVIEW_REQUIRED.
 
 #### w7-8 · Killian captures Pepper
 
-Source page 17 · title permission w7 · duration 7.0 s · REVIEW_REQUIRED.
+Source page 17 · title permission w7 · duration 7.0 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Pepper captive when supported by the image. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Hold a wide view of Pepper captive. Reveal Killian captures Pepper.
@@ -1240,7 +1240,7 @@ Source page 17 · title permission w7 · duration 7.0 s · REVIEW_REQUIRED.
 
 #### w7-9 · Pepper gains Extremis
 
-Source page 17 · title permission w7 · duration 7.0 s · REVIEW_REQUIRED.
+Source page 17 · title permission w7 · duration 7.0 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Pepper transformation when supported by the image. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Hold Pepper transformation in context. Reveal Pepper gains Extremis.
@@ -1250,7 +1250,7 @@ Source page 17 · title permission w7 · duration 7.0 s · REVIEW_REQUIRED.
 
 #### w7-10 · Pepper defeats Killian
 
-Source page 17 · title permission w7 · duration 8.5 s · REVIEW_REQUIRED.
+Source page 17 · title permission w7 · duration 8.5 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Pepper response when supported by the image. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Hold Pepper response in context. Reveal Pepper defeats Killian.
@@ -1262,7 +1262,7 @@ Source page 17 · title permission w7 · duration 8.5 s · REVIEW_REQUIRED.
 
 #### w7-s1 · Killian waits alone
 
-Source page 17 · title permission w7 · duration 7.0 s · REVIEW_REQUIRED.
+Source page 17 · title permission w7 · duration 7.0 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Killian waiting when supported by the image. Source setting Bern rooftop.
 - Progression [2.0, 5.0] s. Hold a wide view of Killian waiting. Reveal Killian waits alone.
@@ -1272,7 +1272,7 @@ Source page 17 · title permission w7 · duration 7.0 s · REVIEW_REQUIRED.
 
 #### w7-s2 · Rhodey discusses the attacks
 
-Source page 17 · title permission w7 · duration 7.0 s · REVIEW_REQUIRED.
+Source page 17 · title permission w7 · duration 7.0 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Rhodey conversation when supported by the image. Source setting Restaurant.
 - Progression [2.0, 5.0] s. Hold a wide view of Rhodey conversation. Reveal Rhodey discusses the attacks.
@@ -1282,7 +1282,7 @@ Source page 17 · title permission w7 · duration 7.0 s · REVIEW_REQUIRED.
 
 #### w7-s3 · Harley finds the armour
 
-Source page 17 · title permission w7 · duration 7.0 s · REVIEW_REQUIRED.
+Source page 17 · title permission w7 · duration 7.0 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Harley discovery when supported by the image. Source setting Garage.
 - Progression [2.0, 5.0] s. Hold Harley discovery in context. Reveal Harley finds the armour.
@@ -1292,7 +1292,7 @@ Source page 17 · title permission w7 · duration 7.0 s · REVIEW_REQUIRED.
 
 #### w7-s4 · Trevor steps out of character
 
-Source page 17 · title permission w7 · duration 8.5 s · REVIEW_REQUIRED.
+Source page 17 · title permission w7 · duration 8.5 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Trevor response when supported by the image. Source setting Miami mansion.
 - Progression [2.0, 5.0] s. Hold Trevor response in context. Reveal Trevor steps out of character.
@@ -1302,7 +1302,7 @@ Source page 17 · title permission w7 · duration 8.5 s · REVIEW_REQUIRED.
 
 #### w7-s5 · Savin takes the president
 
-Source page 17 · title permission w7 · duration 7.0 s · REVIEW_REQUIRED.
+Source page 17 · title permission w7 · duration 7.0 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame presidential convoy when supported by the image. Source setting Airliner.
 - Progression [2.0, 5.0] s. Hold a wide view of presidential convoy. Reveal Savin takes the president.
@@ -1312,7 +1312,7 @@ Source page 17 · title permission w7 · duration 7.0 s · REVIEW_REQUIRED.
 
 #### w7-s6 · Tony calls in spare suits
 
-Source page 17 · title permission w7 · duration 7.0 s · REVIEW_REQUIRED.
+Source page 17 · title permission w7 · duration 7.0 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Tony workshop when supported by the image. Source setting Docks.
 - Progression [2.0, 5.0] s. Hold a wide view of Tony workshop. Reveal Tony calls in spare suits.
@@ -1322,7 +1322,7 @@ Source page 17 · title permission w7 · duration 7.0 s · REVIEW_REQUIRED.
 
 #### w7-s7 · Surgeons remove the fragments
 
-Source page 17 · title permission w7 · duration 8.5 s · REVIEW_REQUIRED.
+Source page 17 · title permission w7 · duration 8.5 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Tony hospital when supported by the image. Source setting Operating room.
 - Progression [2.0, 5.0] s. Hold a wide view of Tony hospital. Reveal Surgeons remove the fragments.
@@ -1888,7 +1888,7 @@ Score progression 0s resolve → 8.5s tension → 15.5s discovery → 22.5s myst
 
 #### w11-1 · Avengers recover the sceptre
 
-Source page 21 · title permission w11 · duration 8.5 s · REVIEW_REQUIRED.
+Source page 21 · title permission w11 · duration 8.5 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame team return when supported by the image. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Hold a wide view of team return. Reveal Avengers recover the sceptre.
@@ -1898,7 +1898,7 @@ Source page 21 · title permission w11 · duration 8.5 s · REVIEW_REQUIRED.
 
 #### w11-2 · Wanda shows Tony a nightmare
 
-Source page 21 · title permission w11 · duration 7.0 s · REVIEW_REQUIRED.
+Source page 21 · title permission w11 · duration 7.0 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Tony reaction when supported by the image. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Hold Tony reaction in context. Reveal Wanda shows Tony a nightmare.
@@ -1918,7 +1918,7 @@ Source page 21 · title permission w11 · duration 7.0 s · HOLD_SOURCE_FIDELITY
 
 #### w11-4 · Ultron awakens
 
-Source page 21 · title permission w11 · duration 7.0 s · REVIEW_REQUIRED.
+Source page 21 · title permission w11 · duration 7.0 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Ultron awakening when supported by the image. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Hold a wide view of Ultron awakening. Reveal Ultron awakens.
@@ -1928,7 +1928,7 @@ Source page 21 · title permission w11 · duration 7.0 s · REVIEW_REQUIRED.
 
 #### w11-5 · Ultron recruits the twins
 
-Source page 21 · title permission w11 · duration 8.5 s · REVIEW_REQUIRED.
+Source page 21 · title permission w11 · duration 8.5 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Ultron and twins when supported by the image. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Hold a wide view of Ultron and twins. Reveal Ultron recruits the twins.
@@ -1938,7 +1938,7 @@ Source page 21 · title permission w11 · duration 8.5 s · REVIEW_REQUIRED.
 
 #### w11-6 · Wanda reads his intentions
 
-Source page 21 · title permission w11 · duration 7.0 s · REVIEW_REQUIRED.
+Source page 21 · title permission w11 · duration 7.0 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Wanda listening when supported by the image. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Hold Wanda listening in context. Reveal Wanda reads his intentions.
@@ -1948,7 +1948,7 @@ Source page 21 · title permission w11 · duration 7.0 s · REVIEW_REQUIRED.
 
 #### w11-7 · The twins defect
 
-Source page 21 · title permission w11 · duration 8.5 s · REVIEW_REQUIRED.
+Source page 21 · title permission w11 · duration 8.5 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame twins departure when supported by the image. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Hold a wide view of twins departure. Reveal The twins defect.
@@ -1958,7 +1958,7 @@ Source page 21 · title permission w11 · duration 8.5 s · REVIEW_REQUIRED.
 
 #### w11-8 · Thor energizes Vision
 
-Source page 21 · title permission w11 · duration 7.0 s · REVIEW_REQUIRED.
+Source page 21 · title permission w11 · duration 7.0 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Vision awakening when supported by the image. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Hold a wide view of Vision awakening. Reveal Thor energizes Vision.
@@ -1968,7 +1968,7 @@ Source page 21 · title permission w11 · duration 7.0 s · REVIEW_REQUIRED.
 
 #### w11-9 · Ultron lifts Sokovia
 
-Source page 21 · title permission w11 · duration 7.0 s · REVIEW_REQUIRED.
+Source page 21 · title permission w11 · duration 7.0 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Sokovia residents when supported by the image. Source setting Sokovia · Lifted city.
 - Progression [2.0, 5.0] s. Hold a wide view of Sokovia residents. Reveal Ultron lifts Sokovia.
@@ -1978,7 +1978,7 @@ Source page 21 · title permission w11 · duration 7.0 s · REVIEW_REQUIRED.
 
 #### w11-10 · Pietro shields Clint
 
-Source page 21 · title permission w11 · duration 8.5 s · REVIEW_REQUIRED.
+Source page 21 · title permission w11 · duration 8.5 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Clint aftermath when supported by the image. Source setting Sokovia · Lifted city.
 - Progression [2.0, 5.0] s. Hold a wide view of Clint aftermath. Reveal Pietro shields Clint.
@@ -1988,7 +1988,7 @@ Source page 21 · title permission w11 · duration 8.5 s · REVIEW_REQUIRED.
 
 #### w11-11 · Avengers destroy the falling city
 
-Source page 21 · title permission w11 · duration 7.0 s · REVIEW_REQUIRED.
+Source page 21 · title permission w11 · duration 7.0 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Avengers and residents when supported by the image. Source setting Sokovia · Lifted city.
 - Progression [2.0, 5.0] s. Hold a wide view of Avengers and residents. Reveal Avengers destroy the falling city.
@@ -2000,7 +2000,7 @@ Source page 21 · title permission w11 · duration 7.0 s · REVIEW_REQUIRED.
 
 #### w11-s1 · Steve shifts the hammer slightly
 
-Source page 21 · title permission w11 · duration 7.0 s · REVIEW_REQUIRED.
+Source page 21 · title permission w11 · duration 7.0 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Steve reaction when supported by the image. Source setting Party.
 - Progression [2.0, 5.0] s. Hold Steve reaction in context. Reveal Steve shifts the hammer slightly.
@@ -2010,7 +2010,7 @@ Source page 21 · title permission w11 · duration 7.0 s · REVIEW_REQUIRED.
 
 #### w11-s2 · Ultron injures Klaue
 
-Source page 21 · title permission w11 · duration 8.5 s · REVIEW_REQUIRED.
+Source page 21 · title permission w11 · duration 8.5 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Klaue response when supported by the image. Source setting Salvage yard.
 - Progression [2.0, 5.0] s. Hold Klaue response in context. Reveal Ultron injures Klaue.
@@ -2020,7 +2020,7 @@ Source page 21 · title permission w11 · duration 8.5 s · REVIEW_REQUIRED.
 
 #### w11-s3 · Tony calls Veronica
 
-Source page 21 · title permission w11 · duration 8.5 s · REVIEW_REQUIRED.
+Source page 21 · title permission w11 · duration 8.5 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Tony workshop context when supported by the image. Source setting City.
 - Progression [2.0, 5.0] s. Hold a wide view of Tony workshop context. Reveal Tony calls Veronica.
@@ -2030,7 +2030,7 @@ Source page 21 · title permission w11 · duration 8.5 s · REVIEW_REQUIRED.
 
 #### w11-s4 · The team meets Clint’s family
 
-Source page 21 · title permission w11 · duration 8.5 s · REVIEW_REQUIRED.
+Source page 21 · title permission w11 · duration 8.5 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Clint family home when supported by the image. Source setting Farm.
 - Progression [2.0, 5.0] s. Hold a wide view of Clint family home. Reveal The team meets Clint’s family.
@@ -2040,7 +2040,7 @@ Source page 21 · title permission w11 · duration 8.5 s · REVIEW_REQUIRED.
 
 #### w11-s5 · Thor examines a vision
 
-Source page 21 · title permission w11 · duration 7.0 s · REVIEW_REQUIRED.
+Source page 21 · title permission w11 · duration 7.0 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Thor reflection when supported by the image. Source setting Cave.
 - Progression [2.0, 5.0] s. Hold Thor reflection in context. Reveal Thor examines a vision.
@@ -2050,7 +2050,7 @@ Source page 21 · title permission w11 · duration 7.0 s · REVIEW_REQUIRED.
 
 #### w11-s6 · Vision hands Thor his hammer
 
-Source page 21 · title permission w11 · duration 8.5 s · REVIEW_REQUIRED.
+Source page 21 · title permission w11 · duration 8.5 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Vision and Thor when supported by the image. Source setting Lab.
 - Progression [2.0, 5.0] s. Hold a wide view of Vision and Thor. Reveal Vision hands Thor his hammer.
@@ -2080,7 +2080,7 @@ Score progression 0s reflection → 8.5s mystery → 15.5s discovery → 29.5s r
 
 #### w12-1 · Scott loses his job
 
-Source page 22 · title permission w12 · duration 8.5 s · REVIEW_REQUIRED.
+Source page 22 · title permission w12 · duration 8.5 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Scott at work when supported by the image. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Hold a wide view of Scott at work. Reveal Scott loses his job.
@@ -2090,7 +2090,7 @@ Source page 22 · title permission w12 · duration 8.5 s · REVIEW_REQUIRED.
 
 #### w12-2 · Scott accepts a burglary
 
-Source page 22 · title permission w12 · duration 7.0 s · REVIEW_REQUIRED.
+Source page 22 · title permission w12 · duration 7.0 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Scott response when supported by the image. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Hold Scott response in context. Reveal Scott accepts a burglary.
@@ -2100,7 +2100,7 @@ Source page 22 · title permission w12 · duration 7.0 s · REVIEW_REQUIRED.
 
 #### w12-3 · Scott finds a shrinking suit
 
-Source page 22 · title permission w12 · duration 7.0 s · REVIEW_REQUIRED.
+Source page 22 · title permission w12 · duration 7.0 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Scott discovery when supported by the image. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Hold Scott discovery in context. Reveal Scott finds a shrinking suit.
@@ -2120,7 +2120,7 @@ Source page 22 · title permission w12 · duration 7.0 s · HOLD_SOURCE_FIDELITY
 
 #### w12-5 · Hope trains Scott
 
-Source page 22 · title permission w12 · duration 8.5 s · REVIEW_REQUIRED.
+Source page 22 · title permission w12 · duration 8.5 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Hope and Scott when supported by the image. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Hold a wide view of Hope and Scott. Reveal Hope trains Scott.
@@ -2130,7 +2130,7 @@ Source page 22 · title permission w12 · duration 8.5 s · REVIEW_REQUIRED.
 
 #### w12-6 · Cross threatens Cassie
 
-Source page 22 · title permission w12 · duration 7.0 s · REVIEW_REQUIRED.
+Source page 22 · title permission w12 · duration 7.0 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Cassie response when supported by the image. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Hold Cassie response in context. Reveal Cross threatens Cassie.
@@ -2140,7 +2140,7 @@ Source page 22 · title permission w12 · duration 7.0 s · REVIEW_REQUIRED.
 
 #### w12-7 · Scott shrinks beyond the regulator
 
-Source page 22 · title permission w12 · duration 7.0 s · REVIEW_REQUIRED.
+Source page 22 · title permission w12 · duration 7.0 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Scott transformation when supported by the image. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Hold a wide view of Scott transformation. Reveal Scott shrinks beyond the regulator.
@@ -2150,7 +2150,7 @@ Source page 22 · title permission w12 · duration 7.0 s · REVIEW_REQUIRED.
 
 #### w12-8 · Yellowjacket’s suit fails
 
-Source page 22 · title permission w12 · duration 7.0 s · REVIEW_REQUIRED.
+Source page 22 · title permission w12 · duration 7.0 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Cross response when supported by the image. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Hold Cross response in context. Reveal Yellowjacket’s suit fails.
@@ -2160,7 +2160,7 @@ Source page 22 · title permission w12 · duration 7.0 s · REVIEW_REQUIRED.
 
 #### w12-9 · Scott enlarges himself
 
-Source page 22 · title permission w12 · duration 7.0 s · REVIEW_REQUIRED.
+Source page 22 · title permission w12 · duration 7.0 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Scott scale change when supported by the image. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Hold a wide view of Scott scale change. Reveal Scott enlarges himself.
@@ -2170,7 +2170,7 @@ Source page 22 · title permission w12 · duration 7.0 s · REVIEW_REQUIRED.
 
 #### w12-10 · Hank revisits Janet’s fate
 
-Source page 22 · title permission w12 · duration 8.5 s · REVIEW_REQUIRED.
+Source page 22 · title permission w12 · duration 8.5 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Hank reflection when supported by the image. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Hold Hank reflection in context. Reveal Hank revisits Janet’s fate.
@@ -2182,7 +2182,7 @@ Source page 22 · title permission w12 · duration 8.5 s · REVIEW_REQUIRED.
 
 #### w12-s1 · Scott takes a farewell punch
 
-Source page 22 · title permission w12 · duration 7.0 s · REVIEW_REQUIRED.
+Source page 22 · title permission w12 · duration 7.0 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Scott response when supported by the image. Source setting Prison.
 - Progression [2.0, 5.0] s. Hold Scott response in context. Reveal Scott takes a farewell punch.
@@ -2192,7 +2192,7 @@ Source page 22 · title permission w12 · duration 7.0 s · REVIEW_REQUIRED.
 
 #### w12-s2 · Cassie receives an unusual toy
 
-Source page 22 · title permission w12 · duration 7.0 s · REVIEW_REQUIRED.
+Source page 22 · title permission w12 · duration 7.0 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Cassie and toy when supported by the image. Source setting Birthday.
 - Progression [2.0, 5.0] s. Hold a wide view of Cassie and toy. Reveal Cassie receives an unusual toy.
@@ -2202,7 +2202,7 @@ Source page 22 · title permission w12 · duration 7.0 s · REVIEW_REQUIRED.
 
 #### w12-s3 · Scott finds a suit in the safe
 
-Source page 22 · title permission w12 · duration 7.0 s · REVIEW_REQUIRED.
+Source page 22 · title permission w12 · duration 7.0 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Scott discovery when supported by the image. Source setting House.
 - Progression [2.0, 5.0] s. Hold Scott discovery in context. Reveal Scott finds a suit in the safe.
@@ -2212,7 +2212,7 @@ Source page 22 · title permission w12 · duration 7.0 s · REVIEW_REQUIRED.
 
 #### w12-s4 · Hope demonstrates a punch
 
-Source page 22 · title permission w12 · duration 8.5 s · REVIEW_REQUIRED.
+Source page 22 · title permission w12 · duration 8.5 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Hope and Scott when supported by the image. Source setting Training room.
 - Progression [2.0, 5.0] s. Hold a wide view of Hope and Scott. Reveal Hope demonstrates a punch.
@@ -2222,7 +2222,7 @@ Source page 22 · title permission w12 · duration 8.5 s · REVIEW_REQUIRED.
 
 #### w12-s5 · Sam spots Scott
 
-Source page 22 · title permission w12 · duration 7.0 s · REVIEW_REQUIRED.
+Source page 22 · title permission w12 · duration 7.0 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Sam response when supported by the image. Source setting Avengers compound.
 - Progression [2.0, 5.0] s. Hold Sam response in context. Reveal Sam spots Scott.
@@ -2232,7 +2232,7 @@ Source page 22 · title permission w12 · duration 7.0 s · REVIEW_REQUIRED.
 
 #### w12-s6 · A toy train changes size
 
-Source page 22 · title permission w12 · duration 7.0 s · REVIEW_REQUIRED.
+Source page 22 · title permission w12 · duration 7.0 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame train scale change when supported by the image. Source setting Bedroom.
 - Progression [2.0, 5.0] s. Hold a wide view of train scale change. Reveal A toy train changes size.
@@ -2242,7 +2242,7 @@ Source page 22 · title permission w12 · duration 7.0 s · REVIEW_REQUIRED.
 
 #### w12-s7 · Hank shows Hope a prototype
 
-Source page 22 · title permission w12 · duration 7.0 s · REVIEW_REQUIRED.
+Source page 22 · title permission w12 · duration 7.0 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Hank and Hope when supported by the image. Source setting Vault.
 - Progression [2.0, 5.0] s. Hold a wide view of Hank and Hope. Reveal Hank shows Hope a prototype.
@@ -2262,7 +2262,7 @@ Score progression 0s reflection → 8.5s public-reveal → 15.5s resolve → 24.
 
 #### w13-1 · Lagos blast kills civilians
 
-Source page 23 · title permission w13 · duration 8.5 s · REVIEW_REQUIRED.
+Source page 23 · title permission w13 · duration 8.5 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Lagos residents when supported by the image. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Hold a wide view of Lagos residents. Reveal Lagos blast kills civilians.
@@ -2282,7 +2282,7 @@ Source page 23 · title permission w13 · duration 7.0 s · HOLD_SOURCE_FIDELITY
 
 #### w13-3 · Steve refuses to sign
 
-Source page 23 · title permission w13 · duration 8.5 s · REVIEW_REQUIRED.
+Source page 23 · title permission w13 · duration 8.5 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Steve response when supported by the image. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Hold Steve response in context. Reveal Steve refuses to sign.
@@ -2292,7 +2292,7 @@ Source page 23 · title permission w13 · duration 8.5 s · REVIEW_REQUIRED.
 
 #### w13-4 · Zemo frames Bucky
 
-Source page 23 · title permission w13 · duration 7.0 s · REVIEW_REQUIRED.
+Source page 23 · title permission w13 · duration 7.0 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Bucky reaction when supported by the image. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Hold Bucky reaction in context. Reveal Zemo frames Bucky.
@@ -2302,7 +2302,7 @@ Source page 23 · title permission w13 · duration 7.0 s · REVIEW_REQUIRED.
 
 #### w13-5 · T’Challa pursues Bucky
 
-Source page 23 · title permission w13 · duration 7.0 s · REVIEW_REQUIRED.
+Source page 23 · title permission w13 · duration 7.0 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame T’Challa response when supported by the image. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Hold T’Challa response in context. Reveal T’Challa pursues Bucky.
@@ -2312,7 +2312,7 @@ Source page 23 · title permission w13 · duration 7.0 s · REVIEW_REQUIRED.
 
 #### w13-6 · Zemo triggers conditioning
 
-Source page 23 · title permission w13 · duration 7.0 s · REVIEW_REQUIRED.
+Source page 23 · title permission w13 · duration 7.0 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Bucky response when supported by the image. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Hold Bucky response in context. Reveal Zemo triggers conditioning.
@@ -2322,7 +2322,7 @@ Source page 23 · title permission w13 · duration 7.0 s · REVIEW_REQUIRED.
 
 #### w13-7 · Steve intervenes
 
-Source page 23 · title permission w13 · duration 8.5 s · REVIEW_REQUIRED.
+Source page 23 · title permission w13 · duration 8.5 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Steve response when supported by the image. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Hold Steve response in context. Reveal Steve intervenes.
@@ -2332,7 +2332,7 @@ Source page 23 · title permission w13 · duration 8.5 s · REVIEW_REQUIRED.
 
 #### w13-8 · Teams clash at Leipzig
 
-Source page 23 · title permission w13 · duration 7.0 s · REVIEW_REQUIRED.
+Source page 23 · title permission w13 · duration 7.0 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Leipzig aftermath when supported by the image. Source setting Leipzig · Airport confrontation.
 - Progression [2.0, 5.0] s. Hold a wide view of Leipzig aftermath. Reveal Teams clash at Leipzig.
@@ -2342,7 +2342,7 @@ Source page 23 · title permission w13 · duration 7.0 s · REVIEW_REQUIRED.
 
 #### w13-9 · Zemo shows the murder footage
 
-Source page 23 · title permission w13 · duration 8.5 s · REVIEW_REQUIRED.
+Source page 23 · title permission w13 · duration 8.5 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Tony reaction when supported by the image. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Hold Tony reaction in context. Reveal Zemo shows the murder footage.
@@ -2352,7 +2352,7 @@ Source page 23 · title permission w13 · duration 8.5 s · REVIEW_REQUIRED.
 
 #### w13-10 · Tony attacks Bucky
 
-Source page 23 · title permission w13 · duration 7.0 s · REVIEW_REQUIRED.
+Source page 23 · title permission w13 · duration 7.0 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Steve reaction when supported by the image. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Hold Steve reaction in context. Reveal Tony attacks Bucky.
@@ -2362,7 +2362,7 @@ Source page 23 · title permission w13 · duration 7.0 s · REVIEW_REQUIRED.
 
 #### w13-11 · Steve abandons his shield
 
-Source page 23 · title permission w13 · duration 8.5 s · REVIEW_REQUIRED.
+Source page 23 · title permission w13 · duration 8.5 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Steve departure when supported by the image. Source setting Setting unresolved; isolated artifact insert only.
 - Progression [2.0, 5.0] s. Hold a wide view of Steve departure. Reveal Steve abandons his shield.
@@ -2374,7 +2374,7 @@ Source page 23 · title permission w13 · duration 8.5 s · REVIEW_REQUIRED.
 
 #### w13-s1 · Tony revisits his parents digitally
 
-Source page 23 · title permission w13 · duration 7.0 s · REVIEW_REQUIRED.
+Source page 23 · title permission w13 · duration 7.0 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Tony memory room when supported by the image. Source setting MIT.
 - Progression [2.0, 5.0] s. Hold a wide view of Tony memory room. Reveal Tony revisits his parents digitally.
@@ -2384,7 +2384,7 @@ Source page 23 · title permission w13 · duration 7.0 s · REVIEW_REQUIRED.
 
 #### w13-s2 · Sharon speaks about compromise
 
-Source page 23 · title permission w13 · duration 8.5 s · REVIEW_REQUIRED.
+Source page 23 · title permission w13 · duration 8.5 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Sharon and Steve when supported by the image. Source setting Funeral.
 - Progression [2.0, 5.0] s. Hold a wide view of Sharon and Steve. Reveal Sharon speaks about compromise.
@@ -2394,7 +2394,7 @@ Source page 23 · title permission w13 · duration 8.5 s · REVIEW_REQUIRED.
 
 #### w13-s3 · Bucky buys fruit
 
-Source page 23 · title permission w13 · duration 8.5 s · REVIEW_REQUIRED.
+Source page 23 · title permission w13 · duration 8.5 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Bucky market when supported by the image. Source setting Bucharest.
 - Progression [2.0, 5.0] s. Hold a wide view of Bucky market. Reveal Bucky buys fruit.
@@ -2404,7 +2404,7 @@ Source page 23 · title permission w13 · duration 8.5 s · REVIEW_REQUIRED.
 
 #### w13-s4 · Steve holds a departing helicopter
 
-Source page 23 · title permission w13 · duration 7.0 s · REVIEW_REQUIRED.
+Source page 23 · title permission w13 · duration 7.0 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Steve response when supported by the image. Source setting Berlin.
 - Progression [2.0, 5.0] s. Hold Steve response in context. Reveal Steve holds a departing helicopter.
@@ -2414,7 +2414,7 @@ Source page 23 · title permission w13 · duration 7.0 s · REVIEW_REQUIRED.
 
 #### w13-s5 · Tony examines Peter’s improvised suit
 
-Source page 23 · title permission w13 · duration 7.0 s · REVIEW_REQUIRED.
+Source page 23 · title permission w13 · duration 7.0 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Tony and Peter when supported by the image. Source setting Queens.
 - Progression [2.0, 5.0] s. Hold a wide view of Tony and Peter. Reveal Tony examines Peter’s improvised suit.
@@ -2424,7 +2424,7 @@ Source page 23 · title permission w13 · duration 7.0 s · REVIEW_REQUIRED.
 
 #### w13-s6 · Scott becomes enormous
 
-Source page 23 · title permission w13 · duration 7.0 s · REVIEW_REQUIRED.
+Source page 23 · title permission w13 · duration 7.0 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Scott scale change when supported by the image. Source setting Airport.
 - Progression [2.0, 5.0] s. Hold a wide view of Scott scale change. Reveal Scott becomes enormous.
@@ -2434,7 +2434,7 @@ Source page 23 · title permission w13 · duration 7.0 s · REVIEW_REQUIRED.
 
 #### w13-s7 · Steve visits his imprisoned friends
 
-Source page 23 · title permission w13 · duration 8.5 s · REVIEW_REQUIRED.
+Source page 23 · title permission w13 · duration 8.5 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Steve and friends when supported by the image. Source setting Raft.
 - Progression [2.0, 5.0] s. Hold a wide view of Steve and friends. Reveal Steve visits his imprisoned friends.
@@ -2444,7 +2444,7 @@ Source page 23 · title permission w13 · duration 8.5 s · REVIEW_REQUIRED.
 
 #### w13-s8 · Natasha lets Steve and Bucky escape
 
-Source page 23 · title permission w13 · duration 8.5 s · REVIEW_REQUIRED.
+Source page 23 · title permission w13 · duration 8.5 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Natasha response when supported by the image. Source setting Airport.
 - Progression [2.0, 5.0] s. Hold Natasha response in context. Reveal Natasha lets Steve and Bucky escape.
@@ -2464,7 +2464,7 @@ Score progression 0s reflection → 17.0s arrival → 25.5s wonder → 32.5s dis
 
 #### w14-1 · A crash damages Stephen’s hands
 
-Source page 24 · title permission w14 · duration 8.5 s · REVIEW_REQUIRED.
+Source page 24 · title permission w14 · duration 8.5 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Stephen hospital when supported by the image. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Hold a wide view of Stephen hospital. Reveal A crash damages Stephen’s hands.
@@ -2474,7 +2474,7 @@ Source page 24 · title permission w14 · duration 8.5 s · REVIEW_REQUIRED.
 
 #### w14-2 · Surgery fails
 
-Source page 24 · title permission w14 · duration 8.5 s · REVIEW_REQUIRED.
+Source page 24 · title permission w14 · duration 8.5 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Stephen reflection when supported by the image. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Hold Stephen reflection in context. Reveal Surgery fails.
@@ -2494,7 +2494,7 @@ Source page 24 · title permission w14 · duration 8.5 s · HOLD_SOURCE_FIDELITY
 
 #### w14-4 · The Ancient One demonstrates other dimensions
 
-Source page 24 · title permission w14 · duration 7.0 s · REVIEW_REQUIRED.
+Source page 24 · title permission w14 · duration 7.0 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Ancient One and Stephen when supported by the image. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Hold a wide view of Ancient One and Stephen. Reveal The Ancient One demonstrates other dimensions.
@@ -2504,7 +2504,7 @@ Source page 24 · title permission w14 · duration 7.0 s · REVIEW_REQUIRED.
 
 #### w14-5 · Stephen trains
 
-Source page 24 · title permission w14 · duration 7.0 s · REVIEW_REQUIRED.
+Source page 24 · title permission w14 · duration 7.0 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Stephen training when supported by the image. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Hold a wide view of Stephen training. Reveal Stephen trains.
@@ -2514,7 +2514,7 @@ Source page 24 · title permission w14 · duration 7.0 s · REVIEW_REQUIRED.
 
 #### w14-6 · Kaecilius attacks the sanctums
 
-Source page 24 · title permission w14 · duration 7.0 s · REVIEW_REQUIRED.
+Source page 24 · title permission w14 · duration 7.0 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame sanctum aftermath when supported by the image. Source setting New York · Sanctum Sanctorum.
 - Progression [2.0, 5.0] s. Hold a wide view of sanctum aftermath. Reveal Kaecilius attacks the sanctums.
@@ -2524,7 +2524,7 @@ Source page 24 · title permission w14 · duration 7.0 s · REVIEW_REQUIRED.
 
 #### w14-7 · The Ancient One dies
 
-Source page 24 · title permission w14 · duration 8.5 s · REVIEW_REQUIRED.
+Source page 24 · title permission w14 · duration 8.5 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Stephen response when supported by the image. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Hold Stephen response in context. Reveal The Ancient One dies.
@@ -2534,7 +2534,7 @@ Source page 24 · title permission w14 · duration 8.5 s · REVIEW_REQUIRED.
 
 #### w14-8 · Stephen traps Dormammu in a loop
 
-Source page 24 · title permission w14 · duration 7.0 s · REVIEW_REQUIRED.
+Source page 24 · title permission w14 · duration 7.0 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Stephen and Dormammu when supported by the image. Source setting Dark Dimension · Time loop.
 - Progression [2.0, 5.0] s. Hold a wide view of Stephen and Dormammu. Reveal Stephen traps Dormammu in a loop.
@@ -2544,7 +2544,7 @@ Source page 24 · title permission w14 · duration 7.0 s · REVIEW_REQUIRED.
 
 #### w14-9 · Dormammu bargains
 
-Source page 24 · title permission w14 · duration 8.5 s · REVIEW_REQUIRED.
+Source page 24 · title permission w14 · duration 8.5 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Dormammu response when supported by the image. Source setting Dark Dimension · Time loop.
 - Progression [2.0, 5.0] s. Hold Dormammu response in context. Reveal Dormammu bargains.
@@ -2554,7 +2554,7 @@ Source page 24 · title permission w14 · duration 8.5 s · REVIEW_REQUIRED.
 
 #### w14-10 · Mordo walks away
 
-Source page 24 · title permission w14 · duration 8.5 s · REVIEW_REQUIRED.
+Source page 24 · title permission w14 · duration 8.5 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Mordo departure when supported by the image. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Hold a wide view of Mordo departure. Reveal Mordo walks away.
@@ -2566,7 +2566,7 @@ Source page 24 · title permission w14 · duration 8.5 s · REVIEW_REQUIRED.
 
 #### w14-s1 · Stephen locates a bullet
 
-Source page 24 · title permission w14 · duration 7.0 s · REVIEW_REQUIRED.
+Source page 24 · title permission w14 · duration 7.0 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Stephen discovery when supported by the image. Source setting Operating room.
 - Progression [2.0, 5.0] s. Hold Stephen discovery in context. Reveal Stephen locates a bullet.
@@ -2576,7 +2576,7 @@ Source page 24 · title permission w14 · duration 7.0 s · REVIEW_REQUIRED.
 
 #### w14-s2 · Pangborn plays basketball
 
-Source page 24 · title permission w14 · duration 7.0 s · REVIEW_REQUIRED.
+Source page 24 · title permission w14 · duration 7.0 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Pangborn basketball when supported by the image. Source setting Court.
 - Progression [2.0, 5.0] s. Hold a wide view of Pangborn basketball. Reveal Pangborn plays basketball.
@@ -2586,7 +2586,7 @@ Source page 24 · title permission w14 · duration 7.0 s · REVIEW_REQUIRED.
 
 #### w14-s3 · Wong guards restricted books
 
-Source page 24 · title permission w14 · duration 7.0 s · REVIEW_REQUIRED.
+Source page 24 · title permission w14 · duration 7.0 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Wong library when supported by the image. Source setting Library.
 - Progression [2.0, 5.0] s. Hold a wide view of Wong library. Reveal Wong guards restricted books.
@@ -2596,7 +2596,7 @@ Source page 24 · title permission w14 · duration 7.0 s · REVIEW_REQUIRED.
 
 #### w14-s4 · Stephen opens a route home
 
-Source page 24 · title permission w14 · duration 8.5 s · REVIEW_REQUIRED.
+Source page 24 · title permission w14 · duration 8.5 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Stephen arrival when supported by the image. Source setting Everest.
 - Progression [2.0, 5.0] s. Hold a wide view of Stephen arrival. Reveal Stephen opens a route home.
@@ -2606,7 +2606,7 @@ Source page 24 · title permission w14 · duration 8.5 s · REVIEW_REQUIRED.
 
 #### w14-s5 · The cloak chooses Stephen
 
-Source page 24 · title permission w14 · duration 7.0 s · REVIEW_REQUIRED.
+Source page 24 · title permission w14 · duration 7.0 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Stephen and cloak when supported by the image. Source setting Sanctum.
 - Progression [2.0, 5.0] s. Hold a wide view of Stephen and cloak. Reveal The cloak chooses Stephen.
@@ -2616,7 +2616,7 @@ Source page 24 · title permission w14 · duration 7.0 s · REVIEW_REQUIRED.
 
 #### w14-s6 · Time slows around a final conversation
 
-Source page 24 · title permission w14 · duration 8.5 s · REVIEW_REQUIRED.
+Source page 24 · title permission w14 · duration 8.5 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Stephen conversation when supported by the image. Source setting Hospital balcony.
 - Progression [2.0, 5.0] s. Hold Stephen conversation in context. Reveal Time slows around a final conversation.
@@ -2626,7 +2626,7 @@ Source page 24 · title permission w14 · duration 8.5 s · REVIEW_REQUIRED.
 
 #### w14-s7 · A street rebuilds in reverse
 
-Source page 24 · title permission w14 · duration 7.0 s · REVIEW_REQUIRED.
+Source page 24 · title permission w14 · duration 7.0 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame street restoration when supported by the image. Source setting Hong Kong.
 - Progression [2.0, 5.0] s. Hold a wide view of street restoration. Reveal A street rebuilds in reverse.
@@ -2646,7 +2646,7 @@ Score progression 0s mystery → 7.0s tension → 14.0s arrival → 22.5s wonder
 
 #### w15-1 · Rocket steals batteries
 
-Source page 25 · title permission w15 · duration 7.0 s · REVIEW_REQUIRED.
+Source page 25 · title permission w15 · duration 7.0 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Rocket departure when supported by the image. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Hold a wide view of Rocket departure. Reveal Rocket steals batteries.
@@ -2656,7 +2656,7 @@ Source page 25 · title permission w15 · duration 7.0 s · REVIEW_REQUIRED.
 
 #### w15-2 · The Sovereign pursue the Guardians
 
-Source page 25 · title permission w15 · duration 7.0 s · REVIEW_REQUIRED.
+Source page 25 · title permission w15 · duration 7.0 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Sovereign response when supported by the image. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Hold a wide view of Sovereign response. Reveal The Sovereign pursue the Guardians.
@@ -2666,7 +2666,7 @@ Source page 25 · title permission w15 · duration 7.0 s · REVIEW_REQUIRED.
 
 #### w15-3 · Ego saves Quill
 
-Source page 25 · title permission w15 · duration 8.5 s · REVIEW_REQUIRED.
+Source page 25 · title permission w15 · duration 8.5 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Ego and Quill when supported by the image. Source setting Ego · Living planet.
 - Progression [2.0, 5.0] s. Hold a wide view of Ego and Quill. Reveal Ego saves Quill.
@@ -2686,7 +2686,7 @@ Source page 25 · title permission w15 · duration 7.0 s · HOLD_SOURCE_FIDELITY
 
 #### w15-5 · Nebula confronts Gamora
 
-Source page 25 · title permission w15 · duration 8.5 s · REVIEW_REQUIRED.
+Source page 25 · title permission w15 · duration 8.5 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Nebula and Gamora when supported by the image. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Hold a wide view of Nebula and Gamora. Reveal Nebula confronts Gamora.
@@ -2696,7 +2696,7 @@ Source page 25 · title permission w15 · duration 8.5 s · REVIEW_REQUIRED.
 
 #### w15-6 · Ego admits causing Meredith’s illness
 
-Source page 25 · title permission w15 · duration 7.0 s · REVIEW_REQUIRED.
+Source page 25 · title permission w15 · duration 7.0 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Ego and Quill when supported by the image. Source setting Ego · Living planet.
 - Progression [2.0, 5.0] s. Hold a wide view of Ego and Quill. Reveal Ego admits causing Meredith’s illness.
@@ -2706,7 +2706,7 @@ Source page 25 · title permission w15 · duration 7.0 s · REVIEW_REQUIRED.
 
 #### w15-7 · Quill resists expansion
 
-Source page 25 · title permission w15 · duration 8.5 s · REVIEW_REQUIRED.
+Source page 25 · title permission w15 · duration 8.5 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Quill response when supported by the image. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Hold Quill response in context. Reveal Quill resists expansion.
@@ -2716,7 +2716,7 @@ Source page 25 · title permission w15 · duration 8.5 s · REVIEW_REQUIRED.
 
 #### w15-8 · Groot plants explosives
 
-Source page 25 · title permission w15 · duration 7.0 s · REVIEW_REQUIRED.
+Source page 25 · title permission w15 · duration 7.0 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Groot departure when supported by the image. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Hold a wide view of Groot departure. Reveal Groot plants explosives.
@@ -2726,7 +2726,7 @@ Source page 25 · title permission w15 · duration 7.0 s · REVIEW_REQUIRED.
 
 #### w15-9 · Ego dies
 
-Source page 25 · title permission w15 · duration 8.5 s · REVIEW_REQUIRED.
+Source page 25 · title permission w15 · duration 8.5 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Ego aftermath when supported by the image. Source setting Ego · Living planet.
 - Progression [2.0, 5.0] s. Hold a wide view of Ego aftermath. Reveal Ego dies.
@@ -2736,7 +2736,7 @@ Source page 25 · title permission w15 · duration 8.5 s · REVIEW_REQUIRED.
 
 #### w15-10 · Yondu gives Quill his suit
 
-Source page 25 · title permission w15 · duration 8.5 s · REVIEW_REQUIRED.
+Source page 25 · title permission w15 · duration 8.5 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Yondu and Quill when supported by the image. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Hold a wide view of Yondu and Quill. Reveal Yondu gives Quill his suit.
@@ -2746,7 +2746,7 @@ Source page 25 · title permission w15 · duration 8.5 s · REVIEW_REQUIRED.
 
 #### w15-11 · Yondu freezes
 
-Source page 25 · title permission w15 · duration 8.5 s · REVIEW_REQUIRED.
+Source page 25 · title permission w15 · duration 8.5 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Yondu farewell when supported by the image. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Hold Yondu farewell in context. Reveal Yondu freezes.
@@ -2758,7 +2758,7 @@ Source page 25 · title permission w15 · duration 8.5 s · REVIEW_REQUIRED.
 
 #### w15-s1 · Groot dances through a battle
 
-Source page 25 · title permission w15 · duration 7.0 s · REVIEW_REQUIRED.
+Source page 25 · title permission w15 · duration 7.0 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Groot dance when supported by the image. Source setting Platform.
 - Progression [2.0, 5.0] s. Hold a wide view of Groot dance. Reveal Groot dances through a battle.
@@ -2768,7 +2768,7 @@ Source page 25 · title permission w15 · duration 7.0 s · REVIEW_REQUIRED.
 
 #### w15-s2 · Mantis reveals Quill’s feelings
 
-Source page 25 · title permission w15 · duration 7.0 s · REVIEW_REQUIRED.
+Source page 25 · title permission w15 · duration 7.0 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Mantis and Quill when supported by the image. Source setting Ship.
 - Progression [2.0, 5.0] s. Hold a wide view of Mantis and Quill. Reveal Mantis reveals Quill’s feelings.
@@ -2778,7 +2778,7 @@ Source page 25 · title permission w15 · duration 7.0 s · REVIEW_REQUIRED.
 
 #### w15-s3 · Rocket traps Ravagers
 
-Source page 25 · title permission w15 · duration 8.5 s · REVIEW_REQUIRED.
+Source page 25 · title permission w15 · duration 8.5 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Rocket response when supported by the image. Source setting Forest.
 - Progression [2.0, 5.0] s. Hold Rocket response in context. Reveal Rocket traps Ravagers.
@@ -2788,7 +2788,7 @@ Source page 25 · title permission w15 · duration 8.5 s · REVIEW_REQUIRED.
 
 #### w15-s4 · Groot retrieves the wrong objects
 
-Source page 25 · title permission w15 · duration 7.0 s · REVIEW_REQUIRED.
+Source page 25 · title permission w15 · duration 7.0 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Groot and companions when supported by the image. Source setting Cell.
 - Progression [2.0, 5.0] s. Hold a wide view of Groot and companions. Reveal Groot retrieves the wrong objects.
@@ -2798,7 +2798,7 @@ Source page 25 · title permission w15 · duration 7.0 s · REVIEW_REQUIRED.
 
 #### w15-s5 · Quill plays catch with Ego
 
-Source page 25 · title permission w15 · duration 8.5 s · REVIEW_REQUIRED.
+Source page 25 · title permission w15 · duration 8.5 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Quill and Ego when supported by the image. Source setting Palace.
 - Progression [2.0, 5.0] s. Hold a wide view of Quill and Ego. Reveal Quill plays catch with Ego.
@@ -2808,7 +2808,7 @@ Source page 25 · title permission w15 · duration 8.5 s · REVIEW_REQUIRED.
 
 #### w15-s6 · Gamora finds skeletons
 
-Source page 25 · title permission w15 · duration 7.0 s · REVIEW_REQUIRED.
+Source page 25 · title permission w15 · duration 7.0 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame Gamora discovery when supported by the image. Source setting Cavern.
 - Progression [2.0, 5.0] s. Hold Gamora discovery in context. Reveal Gamora finds skeletons.
@@ -2818,7 +2818,7 @@ Source page 25 · title permission w15 · duration 7.0 s · REVIEW_REQUIRED.
 
 #### w15-s7 · Ravagers illuminate Yondu’s farewell
 
-Source page 25 · title permission w15 · duration 7.0 s · REVIEW_REQUIRED.
+Source page 25 · title permission w15 · duration 7.0 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
 - Start [0, 2.0] s. Establish the source setting. Frame farewell gathering when supported by the image. Source setting Space.
 - Progression [2.0, 5.0] s. Hold a wide view of farewell gathering. Reveal Ravagers illuminate Yondu’s farewell.

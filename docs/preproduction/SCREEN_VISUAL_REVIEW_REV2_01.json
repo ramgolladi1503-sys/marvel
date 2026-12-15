@@ -1,0 +1,294 @@
+{
+  "scope": "Revision 2 screens 01–18",
+  "method": "Manual visual comparison of existing desktop and mobile PNG captures with SCREEN_CONTRACTS.json and the circular 2D cutaway reference. Only remaining actionable gaps listed.",
+  "limits": "Static captures and contact sheets only. No live interaction, timing, sound, permission enforcement, accessibility, or founder approval verified. Held studies require review before display.",
+  "rows": [
+    {
+      "id": "01",
+      "screenshots": {
+        "desktop": {
+          "path": "screens/01/desktop.png",
+          "sha256": "c0f41c5364577731ac1cca0ee8a714f42b9050cd5bdf6daeaf80b6c2380a2101"
+        },
+        "mobile": {
+          "path": "screens/01/mobile.png",
+          "sha256": "8fb938f22599dda7a2ec22ef9ab6d60a78ea749a4b4e43a54b7d6231885d96ce"
+        }
+      },
+      "actions": []
+    },
+    {
+      "id": "02",
+      "screenshots": {
+        "desktop": {
+          "path": "screens/02/desktop.png",
+          "sha256": "be395ae4e25f078cf5011ad8df23e930e203ec6c090dcbddca347413f32085d4"
+        },
+        "mobile": {
+          "path": "screens/02/mobile.png",
+          "sha256": "2ce503cc877d9b9b48b549265bd40f34fd54ac92c90c3e9bd514ed162f7addac"
+        }
+      },
+      "actions": [
+        "Add a sparse star stage around the three isolated nodes and show the wordmark reveal as a separate timed frame."
+      ]
+    },
+    {
+      "id": "03",
+      "screenshots": {
+        "desktop": {
+          "path": "screens/03/desktop.png",
+          "sha256": "6b467d26e5180298f18e8ea05e994d7d4cf3f4633dc88e9b2c083cc28190a8eb"
+        },
+        "mobile": {
+          "path": "screens/03/mobile.png",
+          "sha256": "9ae53ab40220072dc951e74f6eacf61b0ff82ee01a863576e20e102e6f988efb"
+        }
+      },
+      "actions": [
+        "Remove the duplicated static route list or link its rows to the corresponding route controls."
+      ]
+    },
+    {
+      "id": "04",
+      "screenshots": {
+        "desktop": {
+          "path": "screens/04/desktop.png",
+          "sha256": "101abb2117a62126375fe191c785a4b13f5126ef9aa152d401f6e66406454b6c"
+        },
+        "mobile": {
+          "path": "screens/04/mobile.png",
+          "sha256": "cf83f978f8f324591d53b9b7ee14fdd8df61d5963a8b498d5fe33737b1829c06"
+        }
+      },
+      "actions": [
+        "Add the selected-title count alongside the checkboxes and show the applied/empty states."
+      ]
+    },
+    {
+      "id": "05",
+      "screenshots": {
+        "desktop": {
+          "path": "screens/05/desktop.png",
+          "sha256": "7fb963b23a7f24cf620d42342c1e5b83fc690ee0e6c00f43a5e0d5b671a4e7e2"
+        },
+        "mobile": {
+          "path": "screens/05/mobile.png",
+          "sha256": "77b0b6ef35bc9fb89e5aafe299d01ad4c5e20a917a6a87059629f689ca552547"
+        }
+      },
+      "actions": [
+        "Replace the explanatory saved-journey rows with a concrete neutral saved-location card and a clear-progress confirmation frame."
+      ]
+    },
+    {
+      "id": "06",
+      "screenshots": {
+        "desktop": {
+          "path": "screens/06/desktop.png",
+          "sha256": "0dc41b543907c16c1fcc1984307d8aad8bb8885070d7b073487d45bc3213c2a7"
+        },
+        "mobile": {
+          "path": "screens/06/mobile.png",
+          "sha256": "7571e27c01e3534abb9d99c6cb383d641e77f0d9e1881d0a159ab3788a84610b"
+        }
+      },
+      "actions": [
+        "Add an Earth node and distinct Titan/TVA studies when reviewed assets exist. The current atlas shows only Asgard, Wakanda and Manhattan."
+      ]
+    },
+    {
+      "id": "07",
+      "screenshots": {
+        "desktop": {
+          "path": "screens/07/desktop.png",
+          "sha256": "b1ac099a4ed92c17e294777712ff1d3ea9bdd69cdb4b51145c044d2bb4956456"
+        },
+        "mobile": {
+          "path": "screens/07/mobile.png",
+          "sha256": "37c673c8a0335e0bbb206dad4504b493a8904001726876f228fe25a04e394459"
+        }
+      },
+      "actions": [
+        "Provide reviewed Jotunheim and Sakaar studies or keep the holds. Show a clear selected node and a route preview for each."
+      ]
+    },
+    {
+      "id": "08",
+      "screenshots": {
+        "desktop": {
+          "path": "screens/08/desktop.png",
+          "sha256": "3aa38af7b76fad1afdbbe26dcb30741e15315eaccf9346eb0f5d8b2eae41c3c4"
+        },
+        "mobile": {
+          "path": "screens/08/mobile.png",
+          "sha256": "76e3c0df551931a5da88e91d57921feb0adaeb7a4d17b73c785629191ebd3665"
+        }
+      },
+      "actions": [
+        "Provide a reviewed Malibu study or retain the hold. Add a separate compound anchor and an Earth overview."
+      ]
+    },
+    {
+      "id": "09",
+      "screenshots": {
+        "desktop": {
+          "path": "screens/09/desktop.png",
+          "sha256": "3dfd7c8dcd461c88fac6736fede2cd8a9ef56f562ef88ff1214fa306e11d7d69"
+        },
+        "mobile": {
+          "path": "screens/09/mobile.png",
+          "sha256": "0838e7f964af9ef180182f327a9bde40334e0cc87dcd8ae35bea9e50040f7004"
+        }
+      },
+      "actions": [
+        "Show the historical-state choices alongside the world study before the visit action."
+      ]
+    },
+    {
+      "id": "10",
+      "screenshots": {
+        "desktop": {
+          "path": "screens/10/desktop.png",
+          "sha256": "0ecb504bbfcad8b747c66e98efc304b5f419728885f23e4b2c86be179e904b7e"
+        },
+        "mobile": {
+          "path": "screens/10/mobile.png",
+          "sha256": "f858859ab3d91c6e35d7265e46562b6da7acf9315f1816b5d7ada527db0091d4"
+        }
+      },
+      "actions": [
+        "Provide a reviewed destination interior and a separate threshold frame. The destination remains held in this capture."
+      ]
+    },
+    {
+      "id": "11",
+      "screenshots": {
+        "desktop": {
+          "path": "screens/11/desktop.png",
+          "sha256": "c3ec5e6861ce8eab0baed043bd2fd889581e5477be2ef3441a48be85a8607f82"
+        },
+        "mobile": {
+          "path": "screens/11/mobile.png",
+          "sha256": "c64e774161ae87dfc8bb52222750906877821403531104e2106cee66c6f76272"
+        }
+      },
+      "actions": [
+        "Place the Landmark, Interior and Scene markers at visible points on an eye-level arrival study."
+      ]
+    },
+    {
+      "id": "12",
+      "screenshots": {
+        "desktop": {
+          "path": "screens/12/desktop.png",
+          "sha256": "5b9b036224046d0980c72e0b53cc1b5fe94d134cde35969be069431df94f8f07"
+        },
+        "mobile": {
+          "path": "screens/12/mobile.png",
+          "sha256": "bab86250e941603551c53f28441f1925123dfd15ffcde81481398a507e43ede7"
+        }
+      },
+      "actions": [
+        "Replace the static Search/Format/Progress rows with visible input and filter controls plus sample result rows."
+      ]
+    },
+    {
+      "id": "13",
+      "screenshots": {
+        "desktop": {
+          "path": "screens/13/desktop.png",
+          "sha256": "4c83dd3f6a1afbfc57c54f91e274c755c49243637e439e2062b9bcc1d56a9956"
+        },
+        "mobile": {
+          "path": "screens/13/mobile.png",
+          "sha256": "4f1b9780b632eba5cc491c782df465f273337b2f71c4775366ee48a17c1d3c43"
+        }
+      },
+      "actions": [
+        "Show a selected title and its source-specific ordered stops. Separate start and resume actions in the preview."
+      ]
+    },
+    {
+      "id": "14",
+      "screenshots": {
+        "desktop": {
+          "path": "screens/14/desktop.png",
+          "sha256": "b0cd1d4d619ff23fe9f555ae6e659185b52ced2837b19f34699a021a9cefec4a"
+        },
+        "mobile": {
+          "path": "screens/14/mobile.png",
+          "sha256": "9742f0376ae96abdc4cf926cf8a55cd6e7ee7af16f4367e1a3d3d007990974e7"
+        }
+      },
+      "actions": [
+        "Replace the generic safe destination label with a permitted example title in the confirmation panel."
+      ]
+    },
+    {
+      "id": "15",
+      "screenshots": {
+        "desktop": {
+          "path": "screens/15/desktop.png",
+          "sha256": "fd8f6f1441287692bb9564d9390a4823ffade3b2a5daab701d31d6147cb33c8d"
+        },
+        "mobile": {
+          "path": "screens/15/mobile.png",
+          "sha256": "97d5730bbe803837cec7fd75cf7bf0c1fda3c387f82fda192caddb0fb2ff48f1"
+        }
+      },
+      "actions": [
+        "Supply a reviewed scene study with place/date only where source evidence supports them. The capture shows a hold placeholder."
+      ]
+    },
+    {
+      "id": "16",
+      "screenshots": {
+        "desktop": {
+          "path": "screens/16/desktop.png",
+          "sha256": "8018f221f3ebf1f960b2646c8026eec44e0cc1f2b15e23707044a9fd090c73a4"
+        },
+        "mobile": {
+          "path": "screens/16/mobile.png",
+          "sha256": "18ddfdc18c429a3714291bbd296b231d397f042811bfd2deae5a923e68163c27"
+        }
+      },
+      "actions": [
+        "Show distinct establish and focus frames plus progress and pause controls. Both image frames remain held."
+      ]
+    },
+    {
+      "id": "17",
+      "screenshots": {
+        "desktop": {
+          "path": "screens/17/desktop.png",
+          "sha256": "f424a43ea925546262546eb6cd02457d63d990f1fc48ed274c8631f66c198f39"
+        },
+        "mobile": {
+          "path": "screens/17/mobile.png",
+          "sha256": "333d05b7cd954e35239b6af6a6296ec1e6c7eec9bcec14813e3105f435529eaf"
+        }
+      },
+      "actions": [
+        "Supply a reviewed object study with a visible focus marker and contextual relationship panel. The capture shows a hold placeholder."
+      ]
+    },
+    {
+      "id": "18",
+      "screenshots": {
+        "desktop": {
+          "path": "screens/18/desktop.png",
+          "sha256": "e81ae1c786d45e57c44dc16b6df70a9e05d1eed14ba0dd078ee272f504fbcc34"
+        },
+        "mobile": {
+          "path": "screens/18/mobile.png",
+          "sha256": "8804d43bf95688d4727bcce587b3dfa8640a15d99e34232dc9a457f6cb0f051d"
+        }
+      },
+      "actions": [
+        "Supply reviewed same-landmark before/after studies with distinct labels and a comparison control. Both images remain held."
+      ]
+    }
+  ],
+  "evidenceArchive": "qa/board-rev2-evidence.zip"
+}

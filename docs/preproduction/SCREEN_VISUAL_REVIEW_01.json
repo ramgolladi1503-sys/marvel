@@ -1,0 +1,333 @@
+{
+  "scope": "Screen states 01–18",
+  "method": "Manual visual inspection of desktop and mobile board PNGs, including contact sheets. Compared with SCREEN_CONTRACTS.json and the requested circular 2D cutaway aesthetic.",
+  "limits": "Static boards only. No browser interaction, transition, accessibility, timing, audio, or founder approval verified. Images are board evidence and do not establish final product readiness.",
+  "rows": [
+    {
+      "id": "01",
+      "title": "Out of darkness",
+      "contractVisual": "Black canvas; a distant gold line and small star field emerge. No information wall.",
+      "evidence": {
+        "desktop": {
+          "path": "screens/01/desktop.png",
+          "sha256": "6b6fac074ccd02d52f7b90c1f42b2db169118307d90e2c7f9095744813078f86"
+        },
+        "mobile": {
+          "path": "screens/01/mobile.png",
+          "sha256": "96b415111f4b542a10a173ead5e30d38e6e32901b2bed7bbb4883d1e83b9ed05"
+        }
+      },
+      "observation": "Asgard cutaway dominates the intro on both layouts.",
+      "action": "Remove the realm image from the opening. Show the distant gold line and sparse stars; reserve realm art for the reveal.",
+      "status": "VISUAL_REVIEW_REQUIRED"
+    },
+    {
+      "id": "02",
+      "title": "The universe takes shape",
+      "contractVisual": "A few distant geometric realms appear on a neutral star stage. Loreverse wordmark briefly appears.",
+      "evidence": {
+        "desktop": {
+          "path": "screens/02/desktop.png",
+          "sha256": "a9a0e1acf30ee73c6c382baec7e7d8d5b3462fc0f2e4ca278cea9c991735bf3d"
+        },
+        "mobile": {
+          "path": "screens/02/mobile.png",
+          "sha256": "6cd65a7a010ddc61a8904487e007879241e70ee07d9067e0d02f41b1c4aa59e5"
+        }
+      },
+      "observation": "Three labeled circular realm images appear in a small horizontal row.",
+      "action": "Give the trio more of the desktop stage and stack or scroll larger nodes on mobile. Add a neutral star field behind the reveal.",
+      "status": "VISUAL_REVIEW_REQUIRED"
+    },
+    {
+      "id": "03",
+      "title": "Where did you leave off?",
+      "contractVisual": "Quiet universe in background; centered question with four entry routes.",
+      "evidence": {
+        "desktop": {
+          "path": "screens/03/desktop.png",
+          "sha256": "4bc462fa3d55c740dab1b9ae292b294f7a02c856cb085fe2e67df441df16b2a9"
+        },
+        "mobile": {
+          "path": "screens/03/mobile.png",
+          "sha256": "1a623661d97202c2f38dece2e4f47c76e7a23d3a5f81d5d5bc8628392f511f08"
+        }
+      },
+      "observation": "Welcome back card and a second welcome panel appear on desktop.",
+      "action": "Use the contract question and four entry routes in one clear decision panel. Keep the mobile route choices together.",
+      "status": "VISUAL_REVIEW_REQUIRED"
+    },
+    {
+      "id": "04",
+      "title": "Title permissions",
+      "contractVisual": "Compact overlay of source titles with safe labels, checkboxes, count and cancel.",
+      "evidence": {
+        "desktop": {
+          "path": "screens/04/desktop.png",
+          "sha256": "1ca61f1ad9d4717bc305a5b64b3bc88fa9e6eca6d614b88091663a9529f00beb"
+        },
+        "mobile": {
+          "path": "screens/04/mobile.png",
+          "sha256": "7910164b46a8c1d6a92e429d83b2fab8eddee055c4d0c0701e1a38784ea35407"
+        }
+      },
+      "observation": "Desktop shows a compact Title 001–003 list; mobile shows the list separately above the controls.",
+      "action": "Replace placeholder titles with a safe-label title list, checkbox states and count. Keep Apply and Cancel adjacent to the list on mobile.",
+      "status": "VISUAL_REVIEW_REQUIRED"
+    },
+    {
+      "id": "05",
+      "title": "Resume your journey",
+      "contractVisual": "A small saved-location card on neutral canvas; title label only if permitted.",
+      "evidence": {
+        "desktop": {
+          "path": "screens/05/desktop.png",
+          "sha256": "5255a4015a782df10ee9951ba0058fc771c0d159ea2fa636fe1c8491f10944fa"
+        },
+        "mobile": {
+          "path": "screens/05/mobile.png",
+          "sha256": "182a77f02f86ea50518c4a4f54302ef1887f8b04af9a14b0c90c6dac9f2a79b1"
+        }
+      },
+      "observation": "Saved view panel uses Atlas / last destination and Position saved locally placeholders.",
+      "action": "Show a neutral saved-location card with explicit empty and permitted states. Keep resume and clear confirmation visible together on mobile.",
+      "status": "VISUAL_REVIEW_REQUIRED"
+    },
+    {
+      "id": "06",
+      "title": "The atlas hub",
+      "contractVisual": "Full-screen 3D editorial multiverse: Earth, Asgard, Titan, TVA and other domains; minimal chrome.",
+      "evidence": {
+        "desktop": {
+          "path": "screens/06/desktop.png",
+          "sha256": "e083e58f1d69b59a28ae76acb1d0afa7788c7eb2c8bbb0e3be5b89cb5342383f"
+        },
+        "mobile": {
+          "path": "screens/06/mobile.png",
+          "sha256": "bd6250470446feb02bff3ec078bd456ed1d41de685f602adbfe876c856dab141"
+        }
+      },
+      "observation": "Three small circular assets sit in a row beside text; mobile separates them from the controls.",
+      "action": "Expand the atlas with distinct selectable realm nodes and labeled routes. Show selection and keep the controls close to the stage on mobile.",
+      "status": "VISUAL_REVIEW_REQUIRED"
+    },
+    {
+      "id": "07",
+      "title": "Choose a cosmic realm",
+      "contractVisual": "Focus a realm with name and safe route preview; neighbouring realms dim without vanishing.",
+      "evidence": {
+        "desktop": {
+          "path": "screens/07/desktop.png",
+          "sha256": "bfc271faece059c62cc74f0439032cb74e052dd76484b2000b6847bc19cdd0e3"
+        },
+        "mobile": {
+          "path": "screens/07/mobile.png",
+          "sha256": "83f742cf63877e6d9a3c5c27e323f9bd94b067976e0a2873da481e953ccf8d43"
+        }
+      },
+      "observation": "The realm selection board shows only a large Asgard image.",
+      "action": "Add neighboring realm nodes and a visibly selected state with safe route preview. Show the same selection on mobile.",
+      "status": "VISUAL_REVIEW_REQUIRED"
+    },
+    {
+      "id": "08",
+      "title": "Earth and its regions",
+      "contractVisual": "Earth fills the left/centre; selectable location anchors for New York, Malibu, Wakanda, compound.",
+      "evidence": {
+        "desktop": {
+          "path": "screens/08/desktop.png",
+          "sha256": "2b4a73530298ae884a39de89429e16257eb875a6c3c4e41d2b73df3f911f55c9"
+        },
+        "mobile": {
+          "path": "screens/08/mobile.png",
+          "sha256": "ac7a2c078feced050b5b54159deba268abcea5874c31266b0cc98a64a6b7dfb5"
+        }
+      },
+      "observation": "The image is a Manhattan cutaway.",
+      "action": "Provide an Earth overview with separately labeled New York, Malibu, Wakanda and compound anchors. Retain a readable selected-region card on mobile.",
+      "status": "VISUAL_REVIEW_REQUIRED"
+    },
+    {
+      "id": "09",
+      "title": "A world before entering",
+      "contractVisual": "Large orbitable location silhouette; side strip with name, available histories and visit button.",
+      "evidence": {
+        "desktop": {
+          "path": "screens/09/desktop.png",
+          "sha256": "82a95f4b8f26b23db71f5b6deb59fec0024a54809f6185eec017d63e35467d61"
+        },
+        "mobile": {
+          "path": "screens/09/mobile.png",
+          "sha256": "ba8c56ffe063592331e218d6df05dca85a919525634c6ab72ef43aa458ad04f5"
+        }
+      },
+      "observation": "The board repeats the large Asgard cutaway with generic world controls.",
+      "action": "Add a named historical-state strip and visit action beside the selected world. Show the available histories before the action on mobile.",
+      "status": "VISUAL_REVIEW_REQUIRED"
+    },
+    {
+      "id": "10",
+      "title": "Threshold crossing",
+      "contractVisual": "Full-frame approach along a gateway or safe camera rail; destination fills the frame.",
+      "evidence": {
+        "desktop": {
+          "path": "screens/10/desktop.png",
+          "sha256": "91bd85ccdf474f00a56d37f18b850394c28f5ffcab626562e4df88ef6a2a040a"
+        },
+        "mobile": {
+          "path": "screens/10/mobile.png",
+          "sha256": "7fa0f1e3d39bf9d43bda8919f08119dadf938d9a6854476ca7236ab46db99166"
+        }
+      },
+      "observation": "The Asgard image repeats from the overview with an arrival button.",
+      "action": "Draw a threshold approach sequence with start and destination frames, plus skip and cancel states. Preserve a large focal area on mobile.",
+      "status": "VISUAL_REVIEW_REQUIRED"
+    },
+    {
+      "id": "11",
+      "title": "Arrival: explore the place",
+      "contractVisual": "Eye-level scene; three discreet physical hotspots, small place breadcrumb, bottom controls.",
+      "evidence": {
+        "desktop": {
+          "path": "screens/11/desktop.png",
+          "sha256": "377e18f84e040190161f307e1b261031725f4374df5a4a09c87579c0f8441832"
+        },
+        "mobile": {
+          "path": "screens/11/mobile.png",
+          "sha256": "fc1d96c81edf63becb366515105475d1f80503eba699b444d0b2254625d2e1fd"
+        }
+      },
+      "observation": "The same Asgard cutaway is shown with generic controls.",
+      "action": "Provide an eye-level arrival composition with three labeled physical hotspots and a breadcrumb. Use a mobile hotspot list linked to the scene.",
+      "status": "VISUAL_REVIEW_REQUIRED"
+    },
+    {
+      "id": "12",
+      "title": "The source story library",
+      "contractVisual": "Searchable list of 205 films, specials and episodes; filters and progress, no future plot summaries.",
+      "evidence": {
+        "desktop": {
+          "path": "screens/12/desktop.png",
+          "sha256": "ca0a3408dd9e0774e417d380afe9b38405e2c2d319a3b78dbd79d39cc34708e4"
+        },
+        "mobile": {
+          "path": "screens/12/mobile.png",
+          "sha256": "473baf41b6dbaac6286fbabda03cbd694927332a5a527a0eb7032ac2b413e6dd"
+        }
+      },
+      "observation": "The source library displays generic Film, Episode and Special entries.",
+      "action": "Replace example rows with safe title labels, search input, format and progress filters. Keep the result count and filters legible on mobile.",
+      "status": "VISUAL_REVIEW_REQUIRED"
+    },
+    {
+      "id": "13",
+      "title": "Story route preview",
+      "contractVisual": "Title card with ordered beats shown as neutral numbered stops; observations separate.",
+      "evidence": {
+        "desktop": {
+          "path": "screens/13/desktop.png",
+          "sha256": "c8849189a4b623782ee6cf67eab607bb8a8088b2bf6a3979d4685ec2acff0ce0"
+        },
+        "mobile": {
+          "path": "screens/13/mobile.png",
+          "sha256": "9be82705319100561632d2551e2eaee4677bca305a6258bbdcd10b293b190022"
+        }
+      },
+      "observation": "The route panel uses three generic numbered beats and companion observations.",
+      "action": "Show title-specific ordered stops with safe labels and separate observation controls. Distinguish start from resume in the mobile card.",
+      "status": "VISUAL_REVIEW_REQUIRED"
+    },
+    {
+      "id": "14",
+      "title": "Spoiler gate",
+      "contractVisual": "Neutral confirmation overlay; destination title safe label and clear Continue / Cancel.",
+      "evidence": {
+        "desktop": {
+          "path": "screens/14/desktop.png",
+          "sha256": "c6769b68955b3b7d34269c82ec28b02568965f1b964e15bfbbe1623477ca4d76"
+        },
+        "mobile": {
+          "path": "screens/14/mobile.png",
+          "sha256": "0767db40609d7fd578f7e3b7f43eef105aeb59dfe622c1b11068420caf417d25"
+        }
+      },
+      "observation": "A generic Reveal this title overlay appears without a visible destination label.",
+      "action": "Show the permitted safe title label, Continue and Cancel in one dialog. Keep the mobile dialog centered with both actions visible.",
+      "status": "VISUAL_REVIEW_REQUIRED"
+    },
+    {
+      "id": "15",
+      "title": "Establish the scene",
+      "contractVisual": "Full-screen environment, small location/date label where evidenced, one visual focal point.",
+      "evidence": {
+        "desktop": {
+          "path": "screens/15/desktop.png",
+          "sha256": "c8439849491e1a584935ef5d5437ca6d952068354c79e004a660c914e93b8018"
+        },
+        "mobile": {
+          "path": "screens/15/mobile.png",
+          "sha256": "8d754924ecb9081daea74d8cfc89dfb688c804cd92e764fec30cd0f85de72536"
+        }
+      },
+      "observation": "A circular interior with a walking figure appears behind the scene controls.",
+      "action": "Add the evidenced place and date label and one clear scene focal point. Keep Play camera and Inspect distinct on mobile.",
+      "status": "VISUAL_REVIEW_REQUIRED"
+    },
+    {
+      "id": "16",
+      "title": "Directed scene movement",
+      "contractVisual": "Camera travels toward a physical focal point; overlay reduced to progress and pause.",
+      "evidence": {
+        "desktop": {
+          "path": "screens/16/desktop.png",
+          "sha256": "17bf84b72a98f1f46f118a6a892a17a247b72d5ae5dbe3ef1d718e7946a3699f"
+        },
+        "mobile": {
+          "path": "screens/16/mobile.png",
+          "sha256": "3e077a8811e596754d2140dc8642a592e96f32b8a53bf38f8bb71de3fca60bdc"
+        }
+      },
+      "observation": "The board repeats the arrival image and presents generic scene controls.",
+      "action": "Add start, focus and hold frames with a visible progress indicator and Pause or Skip controls. Show the mobile crop at each phase.",
+      "status": "VISUAL_REVIEW_REQUIRED"
+    },
+    {
+      "id": "17",
+      "title": "Inspect an object",
+      "contractVisual": "Isolated visual focus on artifact with world still visible; contextual panel on edge.",
+      "evidence": {
+        "desktop": {
+          "path": "screens/17/desktop.png",
+          "sha256": "f0e3c1c86236a005f230b134b5741ad199f35126061baf6d129678efaf16e3c5"
+        },
+        "mobile": {
+          "path": "screens/17/mobile.png",
+          "sha256": "842033faa52a6aeb286e6cbde1f2355b9d1c5db1e9156d054a4f4188638f41b4"
+        }
+      },
+      "observation": "A person holding a document fills the cutaway; the selected object is not marked.",
+      "action": "Identify the selected document with a visible focus marker and a contextual information panel. Show relationship navigation and close on mobile.",
+      "status": "VISUAL_REVIEW_REQUIRED"
+    },
+    {
+      "id": "18",
+      "title": "Historical consequence",
+      "contractVisual": "Same landmark framed in before/after views; slider or toggle with distinct state labels.",
+      "evidence": {
+        "desktop": {
+          "path": "screens/18/desktop.png",
+          "sha256": "ce7dc6424abe6df87ec8c0678d53e503ebcf43e26c86b435a446d387d51e6122"
+        },
+        "mobile": {
+          "path": "screens/18/mobile.png",
+          "sha256": "63360b9aeb93bb20c5f988c08dc902269a56b039ab04b60279ff9baecceb40cb"
+        }
+      },
+      "observation": "The comparison board has no visible before or after artwork.",
+      "action": "Provide paired views of the same landmark with distinct time labels, a toggle or slider and permission-safe state handling. Show both mobile states.",
+      "status": "VISUAL_REVIEW_REQUIRED"
+    }
+  ],
+  "reviewedRevision": "9bd6de6",
+  "evidenceNote": "Screenshot hashes refer to the pre-revision-2 boards at this Git commit."
+}

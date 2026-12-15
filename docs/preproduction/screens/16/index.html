@@ -1,4 +1,92 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Directed scene movement</title><link rel="stylesheet" href="../board.css"><body><main class="board "><img class="world" src="../../../../docs/preproduction/cinematic-art/series/diorama/w39.4-s1.png" alt="Interpretive cinematic diorama"><div class="veil"></div><header><span class="brand">LOREVERSE</span><span>THE VISITOR’S ODYSSEY</span></header><section><div class="eyebrow">Story mode · 16</div><div class="rule"></div><h1>Camera movement</h1><p class="desc">Follow the camera toward the focal point.</p><div class="chips"><button class="chip" data-edge="16-01">Discover</button><button class="chip" data-edge="16-02">Next story beat</button><button class="chip" data-edge="16-03">Back</button></div></section><div class="study">2D DIORAMA · REVIEW REQUIRED</div><footer><span>PRIVATE DESIGN BOARD</span><span>STATE 16 · REV 1</span></footer></main>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Directed scene movement</title><style>
+:root{color-scheme:dark;--bg:#050811;--gold:#e2b867;--cyan:#76e4ef;--muted:#b6c3ce}
+*{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:#f4f0e6;font-family:Arial,sans-serif}
+body{min-height:100vh}.fv-board{position:relative;min-height:100vh;overflow:hidden;background:var(--bg);display:grid;grid-template-rows:70px 1fr 48px}
+.fv-board header,.fv-board footer{display:flex;align-items:center;justify-content:space-between;padding:0 5%;border-bottom:1px solid #e2b86736;color:var(--gold);font-size:12px;letter-spacing:.17em;z-index:2}
+.fv-brand{font:24px Georgia,serif;letter-spacing:.24em}.fv-board footer{border-top:1px solid #e2b86736;border-bottom:0;color:var(--muted);font-size:10px}
+.fv-content{position:relative;display:grid;grid-template-columns:minmax(290px, .8fr) minmax(0,1.2fr);align-items:center;gap:3%;padding:3% 6% 5%;min-height:0}
+.fv-copy{position:relative;z-index:1}.fv-small{color:var(--gold);font-size:12px;letter-spacing:.2em;text-transform:uppercase}
+.fv-rule{width:48px;height:2px;background:var(--gold);margin:20px 0}.fv-copy h1{font:normal clamp(38px,5vw,78px)/1.05 Georgia,serif;letter-spacing:-.035em;margin:0 0 22px}
+.fv-copy p{color:#dedbd3;font-size:clamp(16px,1.5vw,22px);line-height:1.5}.fv-actions{display:flex;flex-wrap:wrap;gap:9px;margin-top:24px}
+.fv-actions button{border:1px solid #74879a;background:#142335;color:#f4f0e6;padding:12px 15px;border-radius:3px;cursor:pointer;font:inherit;font-size:14px}
+.fv-actions button:first-child{background:var(--gold);border-color:var(--gold);color:#050811;font-weight:bold}
+.fv-actions button:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}
+.fv-stage{position:relative;min-width:0}.fv-figure{margin:0;min-width:0;text-align:center}.fv-figure img{width:100%;height:auto;object-fit:contain;display:block}
+.fv-figure figcaption{font:16px Georgia,serif;color:var(--gold);padding:8px 2px}.fv-artnote{text-align:center;color:var(--cyan);font-size:10px;letter-spacing:.12em;text-transform:uppercase;line-height:1.5;margin-top:14px}
+.fv-nodes,.fv-pair{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;align-items:center}.fv-pair{grid-template-columns:repeat(2,minmax(0,1fr))}
+.fv-select .fv-figure:first-child{border-bottom:2px solid var(--cyan)}.fv-panel{padding:22px;border:1px solid #e2b86755;background:linear-gradient(135deg,#192b40,#0b1728);box-shadow:0 15px 50px #0006}
+.fv-permissions label{display:block;padding:10px 3px}.fv-permissions input{accent-color:var(--gold);margin-right:10px}.fv-permissions p{font-size:13px;color:var(--muted)}
+.fv-row{padding:13px 4px;color:#e5e3da;border-bottom:1px solid #7890a438}.fv-row:last-child{border:0}.fv-panel .fv-small{margin-bottom:10px}
+.fv-markers{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;color:var(--cyan);font-size:12px}.fv-markers span{border:1px solid #76e4ef66;padding:6px}
+.fv-world-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;align-items:center}
+.fv-unavailable{min-height:95px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:8px;border:1px dashed #66849777;background:#0c1522;padding:12px;text-align:center}
+.fv-unavailable span{font-size:10px;color:var(--muted);text-transform:uppercase;letter-spacing:.1em}.fv-unavailable strong{font:normal 18px Georgia,serif;color:var(--gold)}
+.fv-library label,.fv-transport label{display:block;color:var(--muted);font-size:13px;margin:10px 0}
+.fv-library input,.fv-library select{display:block;width:100%;background:#0b1728;color:#f4f0e6;border:1px solid #74879a;border-radius:3px;padding:9px;margin-top:5px;font:inherit}
+.fv-filters,.fv-route{display:flex;gap:8px;flex-wrap:wrap}.fv-filters label{flex:1;min-width:90px}.fv-route{margin:18px 0;align-items:center}
+.fv-route span{border:1px solid #76e4ef66;color:var(--cyan);padding:8px;font-size:13px}
+.fv-result{border-bottom:1px solid #7890a438;padding:10px 0}.fv-result[hidden]{display:none}
+.fv-transport{margin-top:12px}.fv-transport input{width:100%;accent-color:var(--cyan)}
+.fv-transport button{background:#142335;color:#f4f0e6;border:1px solid #74879a;padding:8px 12px;border-radius:3px;cursor:pointer}
+.fv-transport button:disabled{opacity:.55;cursor:default}.fv-transport output{color:var(--cyan);font-size:13px;margin-left:8px}
+.fv-object{position:relative}.fv-locator{display:inline-block;margin:8px 0;padding:6px 10px;border:1px solid var(--cyan);color:var(--cyan);font-size:12px}
+.fv-horizon{height:190px;position:relative;overflow:hidden;background-image:radial-gradient(1px 1px at 17% 21%,#d7e9ef 90%,transparent),radial-gradient(1px 1px at 53% 48%,#d7e9ef 90%,transparent),radial-gradient(1px 1px at 82% 12%,#d7e9ef 90%,transparent);background-size:93px 71px,139px 83px,117px 91px}
+.fv-horizon:after{content:'';position:absolute;left:5%;right:5%;top:65%;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);box-shadow:0 0 18px var(--gold)}
+@media(max-width:700px){.fv-board{grid-template-rows:56px 1fr 34px}.fv-board header,.fv-board footer{padding:0 18px;font-size:9px}.fv-brand{font-size:17px}.fv-board header span:last-child{display:none}
+.fv-content{display:flex;flex-direction:column;justify-content:center;align-items:stretch;gap:22px;padding:20px 6% 26px}.fv-stage{order:0}.fv-copy{order:1}.fv-copy h1{font-size:38px;margin-bottom:12px}.fv-copy p{font-size:16px}.fv-rule{margin:10px 0}.fv-actions{margin-top:12px;gap:6px}.fv-actions button{font-size:13px;padding:10px 12px}
+.fv-panel{padding:12px}.fv-permissions label{display:block;padding:10px 3px}.fv-permissions input{accent-color:var(--gold);margin-right:10px}.fv-permissions p{font-size:13px;color:var(--muted)}
+.fv-row{padding:7px 3px;font-size:14px}.fv-figure figcaption{font-size:12px}.fv-artnote{font-size:8px;margin-top:6px}.fv-horizon{height:120px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+</style></head><body><main class="fv-board"><header><span class="fv-brand">LOREVERSE</span><span>THE VISITOR’S ODYSSEY</span></header><div class="fv-content"><section class="fv-copy"><div class="fv-small">Story mode · 16</div><div class="fv-rule"></div><h1>Directed scene movement</h1><p>Pause, skip or complete camera move.</p><div class="fv-actions"><button type="button" data-edge="16-01">Discover</button><button type="button" data-edge="16-02">Next story beat</button><button type="button" data-edge="16-03">Back</button></div></section><div class="fv-stage"><div class="fv-pair"><div class="fv-unavailable"><span>Study held for review</span><strong>01 · Establish</strong></div><div class="fv-unavailable"><span>Study held for review</span><strong>02 · Focus</strong></div></div><div class="fv-panel fv-transport"><label for="fv-timeline">Camera preview</label><input id="fv-timeline" type="range" min="0" max="100" value="0"><div><button id="fv-play" type="button">Play preview</button> <button id="fv-pause" type="button" disabled>Pause</button> <output id="fv-time">0%</output></div></div></div></div><footer><span>PRIVATE DESIGN BOARD</span><span>STATE 16 · REVIEW REQUIRED</span></footer></main>
+<script>
+(() => {
+  const search = document.querySelector('#fv-search');
+  if (search) {
+    const format = document.querySelector('#fv-format');
+    const progress = document.querySelector('#fv-progress');
+    const filter = () => {
+      let count = 0;
+      document.querySelectorAll('.fv-result').forEach(row => {
+        const visible = row.textContent.toLowerCase().includes(search.value.trim().toLowerCase())
+          && (format.value === 'All' || row.dataset.format === format.value)
+          && (progress.value === 'All' || row.dataset.progress === progress.value);
+        row.hidden = !visible;
+        if (visible) count++;
+      });
+      document.querySelector('#fv-count').textContent = count + ' sample results';
+    };
+    search.addEventListener('input', filter);
+    format.addEventListener('change', filter);
+    progress.addEventListener('change', filter);
+  }
+  const timeline = document.querySelector('#fv-timeline');
+  if (timeline) {
+    const play = document.querySelector('#fv-play');
+    const pause = document.querySelector('#fv-pause');
+    let timer = null;
+    const update = () => document.querySelector('#fv-time').textContent = timeline.value + '%';
+    const stop = () => {
+      if (timer !== null) clearInterval(timer);
+      timer = null;
+      play.disabled = false;
+      pause.disabled = true;
+    };
+    timeline.addEventListener('input', update);
+    play.addEventListener('click', () => {
+      stop();
+      if (+timeline.value >= 100) timeline.value = 0;
+      play.disabled = true;
+      pause.disabled = false;
+      timer = setInterval(() => {
+        timeline.value = Math.min(100, +timeline.value + 2);
+        update();
+        if (+timeline.value >= 100) stop();
+      }, 100);
+    });
+    pause.addEventListener('click', stop);
+  }
+})();
+</script>
 <script>
 document.querySelectorAll('[data-edge]').forEach(b=>b.addEventListener('click',()=>{
  if(window.parent!==window)window.parent.postMessage({type:'loreverse-edge',id:b.dataset.edge},location.origin);

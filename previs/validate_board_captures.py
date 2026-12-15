@@ -25,6 +25,10 @@ captures = read(OUT / 'qa/BOARD_CAPTURES.json')
 edges = read(OUT / 'TRANSITIONS.json')
 seals = read(ROOT / 'cinematic/reviewed-art.json')
 policy = read(ROOT / 'cinematic/art_policy.json')
+index = read(OUT / 'CINEMATIC_INDEX.json')
+rows = [r for e in index['events'].values() for r in e['art']]
+rows += [r for group in index['worlds'].values() for r in group]
+eligible = {r['image'] for r in rows if r['status'] != 'HOLD_SOURCE_FIDELITY_REVIEW'}
 assert len(screens) == 36 and len(edges) == 107
 assert len(captures) == 72
 assert {(c['screen'], c['device']) for c in captures} == {
@@ -35,6 +39,8 @@ for capture in captures:
     assert tuple(capture['viewport']) == expected
     path = OUT / 'screens' / capture['screen'] / (capture['device'] + '.png')
     assert digest(path) == capture['sha256']
+    if capture.get('boardSha256'):
+        assert digest(OUT / 'screens' / capture['screen'] / 'index.html') == capture['boardSha256']
     with Image.open(path) as image:
         assert image.size == expected
         image.load()
@@ -47,7 +53,7 @@ for screen in screens:
         path = (board.parent / src).resolve()
         assert path.is_relative_to(ROOT)
         rel = str(path.relative_to(ROOT))
-        assert rel in seals and rel not in policy['blockedPaths']
+        assert rel in seals and rel in eligible and rel not in policy['blockedPaths']
         assert digest(path) == seals[rel] and seals[rel] not in policy['blockedSha256']
         art_links += 1
 for edge in edges:

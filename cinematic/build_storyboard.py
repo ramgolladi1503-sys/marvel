@@ -13,6 +13,9 @@ screens = read(out / 'SCREEN_MANIFEST.json')
 transitions = read(out / 'TRANSITIONS.json')
 panel_manifest = out / 'cinematic-panels/manifest.json'
 rendered = read(panel_manifest)['events'] if panel_manifest.exists() else {}
+director = read(out / 'CINEMATIC_DIRECTOR.json')
+directed = {s['id']: s for p in director['paths'] for s in p['recap'] + p['observations']}
+assert set(directed) == set(index['events'])
 paths = []
 for chapter in source:
     panels = []
@@ -33,9 +36,9 @@ for chapter in source:
                 'camera': {'startScale': direction['camera']['startScale'] if slot < 3 else direction['camera']['endScale'],
                            'endScale': direction['camera']['startScale'] if slot == 1 else direction['camera']['endScale'],
                            'mode': 'STILL' if slot != 2 else '2D_SCALE'},
-                'directorCue': direction.get('moves', {}).get(eid),
-                'sound': {'default': 'OFF', 'revealHz': direction['sound']['reveal'],
-                          'ambientHz': direction['ambientHz']['scene']},
+                'directorCue': directed[eid].get('cameraProposal') or direction.get('moves', {}).get(eid),
+                'sound': {k: directed[eid]['sound'][k] for k in
+                          ('track', 'file', 'default', 'fadeInSeconds', 'fadeOutSeconds')},
                 'visitorAction': 'Reveal moment' if slot == 2 else 'Continue when ready' if slot == 3 else 'Inspect scene',
                 'permission': chapter['id'], 'sourcePage': event['sourcePage'],
                 'sourceUrl': event['sourceUrl'],

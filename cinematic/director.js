@@ -1,6 +1,7 @@
 'use strict';
 const $=id=>document.getElementById(id), el=(tag,t,cls)=>{const e=document.createElement(tag);if(t!=null)e.textContent=t;if(cls)e.className=cls;return e;};
 const btn=(t,fn)=>{const b=el('button',t);b.onclick=fn;return b;};
+let showHeld=false;
 let plan, map, chosen, scene, player, reelPlayer, runToken=0, frameMove, fadeTimer, revealTimer;
 function stop(){clearTimeout(revealTimer);if(reelPlayer){reelPlayer.pause();reelPlayer.removeAttribute('src');reelPlayer.load();reelPlayer=null;}clearInterval(fadeTimer);if(frameMove){frameMove.cancel();frameMove=null;}if(player){player.pause();player.removeAttribute('src');player.load();player=null;}}
 function links(){
@@ -37,8 +38,10 @@ function render(keepRun=false){
  const beat=el('h2',s.sourceBeat);beat.hidden=true;beat.id='revealed-beat';
  reveal.setAttribute('aria-controls','revealed-beat');
  c.append(reveal,beat,el('p',s.id+' · '+s.kind+' · source page '+s.sourcePage,'muted'));
- const image=map.images.find(x=>x.eventId===s.id&&x.status==='INDEXED'&&x.file===s.art);
- if(image && s.artStatus!=='HOLD_SOURCE_FIDELITY_REVIEW'){
+ const image=map.images.find(x=>x.eventId===s.id&&x.file===s.art&&
+  (x.status==='INDEXED'||showHeld&&x.status==='HOLD_SOURCE_FIDELITY_REVIEW'));
+ if(image && (showHeld || s.artStatus!=='HOLD_SOURCE_FIDELITY_REVIEW')){
+  if(s.artStatus==='HOLD_SOURCE_FIDELITY_REVIEW')c.append(el('p','SOURCE HOLD · Private candidate review only','eyebrow'));
   const img=el('img',null,'preview');img.src='../'+image.file;img.alt='Reviewed interpretive artwork for '+s.id;c.append(img);
   const frames=el('div',null,'sequence framing');c.append(el('p','Framing proposal · same artwork','eyebrow'),frames);
   ['Establish','Approach','Hold'].forEach((phase,i)=>{
@@ -90,6 +93,9 @@ async function playRail(full){
  }
  if(token===runToken){stop();const status=$('preview-status');if(status)status.textContent='Preview complete';}
 }
+$('review-held').onclick=()=>{showHeld=!showHeld;
+ $('review-held').textContent=showHeld?'Held studies on':'Held studies off';
+ $('review-held').setAttribute('aria-pressed',String(showHeld));if(scene)render();};
 $('search').oninput=links;
 Promise.all(['../docs/preproduction/CINEMATIC_DIRECTOR.json','../docs/preproduction/CINEMATIC_ART_MAP.json'].map(x=>fetch(x,{signal:AbortSignal.timeout(20000)}).then(r=>{if(!r.ok)throw Error(r.status);return r.json();})))
 .then(([p,m])=>{plan=p;map=m;chosen=plan.paths[0];scene=chosen.recap[0];

@@ -1,8 +1,11 @@
 """Generate editable private screen compositions and explicit proposed edge specifications."""
 from pathlib import Path
-import json, html
+import json, html, re, sys, hashlib
 from board_components import component
 R=Path(__file__).resolve().parents[1]; O=R/'docs/preproduction'; S=O/'screens'
+sys.path.insert(0, str(R))
+from cinematic.screen_visual_first18 import render as first_boards
+from cinematic.screen_visual_last18 import render as last_boards
 screens=json.loads((R/'previs/input/screen_work_orders.json').read_text())['screens']
 # Study images are captured geometry, never a substitute for the eventual live scene.
 art={'02':'universe_stage','06':'universe_stage','07':'asgard','08':'earth_828','09':'asgard','10':'bifrost_observatory','11':'asgard','15':'afghanistan_cave','16':'stark_workshop','17':'arc_reactor','18':'new_york_portal_off','19':'stark_workshop','20':'timeline_tree','23':'timeline_tree','24':'arc_reactor','25':'timeline_tree','28':'stark_workshop','33':'asgard','34':'asgard','35':'asgard'}
@@ -95,6 +98,32 @@ html,body,.board{background:#050811}
 (S/'board.css').write_text(css)
 # The active visual direction uses reviewed 2D artwork only.
 cin=json.loads((O/'CINEMATIC_INDEX.json').read_text())
+seals=json.loads((R/'cinematic/reviewed-art.json').read_text())
+policy=json.loads((R/'cinematic/art_policy.json').read_text())
+artrows=[r for e in cin['events'].values() for r in e['art']]+[r for group in cin['worlds'].values() for r in group]
+allowed={r['image']:r['sha256'] for r in artrows if r['status']!='HOLD_SOURCE_FIDELITY_REVIEW'
+         and r['image'] not in policy['blockedPaths'] and r['sha256'] not in policy['blockedSha256']}
+verified={}
+def safe_studies(body):
+ used=[]
+ def replace(match):
+  tag=match.group(0)
+  src=re.search(r'src="([^"]+)"',tag)
+  if not src:return tag
+  rel=src.group(1).removeprefix('../../../../')
+  if rel not in verified:
+   path=(R/rel).resolve()
+   valid=(path.is_relative_to(R) and path.is_file() and rel in allowed
+          and seals.get(rel)==allowed[rel])
+   if valid:
+    with path.open('rb') as f:valid=hashlib.file_digest(f,'sha256').hexdigest()==allowed[rel]
+   verified[rel]=valid
+  if not verified[rel]:
+   return '<span class="study-placeholder" style="display:block;padding:14px;color:#76e4ef">Study held for review</span>'
+  used.append(rel)
+  return tag
+ return re.sub(r'<img\b[^>]*>',replace,body),list(dict.fromkeys(used))
+
 def world_image(key):
  rows=[r for r in cin['worlds'].get(key,[]) if r.get('status')!='HOLD_SOURCE_FIDELITY_REVIEW']
  return rows[0]['image'] if rows else None
@@ -133,8 +162,10 @@ document.querySelectorAll('[data-edge]').forEach(b=>b.addEventListener('click',(
   if aid:
    panel=panel.replace('</aside>',f'<img class="panel-art" src="../../../../{aid}" alt="Interpretive study"></aside>')
  body=f'''<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{esc(s['title'])}</title><link rel="stylesheet" href="../board.css"><body><main class="board {cls}">{world}<div class="veil"></div>{panel}<header><span class="brand">LOREVERSE</span><span>THE VISITOR’S ODYSSEY</span></header><section><div class="eyebrow">{esc(s['act'])} · {i}</div><div class="rule"></div><h1>{esc(items[0])}</h1><p class="desc">{esc(descriptions[i])}</p><div class="chips">{chips}</div></section><div class="study">{label}</div><footer><span>PRIVATE DESIGN BOARD</span><span>STATE {i} · REV 1</span></footer></main>{click_script}</body></html>'''
+ body=(first_boards if int(i)<=18 else last_boards)(s,body)
+ body,used_art=safe_studies(body)
  (d/'index.html').write_text(body)
  edges=[{'id':e['edge_id'],'source':i,'target':e['target'],'action':e['label'],'motion':'cut after destination ready; preserve source until ready','timing_ms':0,'status':'PROPOSED_REVIEW_REQUIRED','return':'restore saved context where applicable'} for e in s['edge_work_orders']]
- manifest.append({'id':i,'title':s['title'],'board':f'screens/{i}/index.html','desktop':f'screens/{i}/desktop.png','mobile':f'screens/{i}/mobile.png','study_asset':aid,'visual_approval':'PENDING','edges':edges,'camera_brief':s['camera']})
+ manifest.append({'id':i,'title':s['title'],'board':f'screens/{i}/index.html','desktop':f'screens/{i}/desktop.png','mobile':f'screens/{i}/mobile.png','study_asset':used_art[0] if used_art else None,'study_assets':used_art,'visual_approval':'PENDING','edges':edges,'camera_brief':s['camera']})
 (O/'SCREEN_MANIFEST.json').write_text(json.dumps(manifest,indent=2))
 print('Generated',len(manifest),'editable screen boards')

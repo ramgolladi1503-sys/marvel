@@ -1,0 +1,54 @@
+{
+  "scope": "Static desktop/mobile visual review",
+  "status": "HOLD",
+  "screens": [
+    {
+      "id": "06",
+      "finding": "Titan and TVA explicitly unavailable. Node selection and routes need further work.",
+      "captures": {
+        "desktop": "3fd92ebdfb1924214a314030a298c6ac54ebc5870049a363194126b70ec62723",
+        "mobile": "e266a14e563640e2f3f3063623a7fc4dc8df543309949f6835f4855d006ac7c0"
+      }
+    },
+    {
+      "id": "12",
+      "finding": "Search and filter controls visible. Results remain examples.",
+      "captures": {
+        "desktop": "d735a4947fcc7d7ecc1f76b420d92dd7d33db93389448bf273185118aa522432",
+        "mobile": "d1369e1ddcd9b3d097d7d3c01bcd2cd8f2020db6a63c71efed5da663ef381f7f"
+      }
+    },
+    {
+      "id": "13",
+      "finding": "Source IDs and separate observations visible. Human-readable safe stop labels remain open.",
+      "captures": {
+        "desktop": "3601ebe88ae7c24cccd4ef39e6f6ac36cda8fe478a3d463a1f7d540bc72893bc",
+        "mobile": "c8a020b7e7a22d5ecbc0913964e305a4f9d747e5c7dc96997ab08f1f89ab8239"
+      }
+    },
+    {
+      "id": "16",
+      "finding": "Play, pause and progress visible. Actual image movement remains held.",
+      "captures": {
+        "desktop": "1691390b4a54605eac67dfe625b61d6130ecb97ed780a1f5ad755fa77431695f",
+        "mobile": "bed0f5fc7701049568694dfa78a57e08719c7f4ceed2e0611b536d21392d4ad4"
+      }
+    },
+    {
+      "id": "17",
+      "finding": "Locator pending and details visible. Reviewed object image and marker remain open.",
+      "captures": {
+        "desktop": "852141a82ecd0c82392f9bcbdec392abca4cb1a9f85890144d2c9b98a8bd787c",
+        "mobile": "681086d7b8a5a6f9738113f386b684b94dc81e3aed60ca1143fb96a901d7e7d1"
+      }
+    },
+    {
+      "id": "18",
+      "finding": "Comparison disabled pending reviewed same-landmark pair.",
+      "captures": {
+        "desktop": "08620fd93e19e12b340b32ab7c7725dcc4eeddd2b72da37597745929631d135f",
+        "mobile": "3c168d546c52d05e3ead5c322242eb413b94097ad695a3fccb7b3ac013fe2485"
+      }
+    }
+  ]
+}

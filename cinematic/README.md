@@ -137,3 +137,16 @@ Validate with `../.venv/bin/python cinematic/audio/validate_reels.py`.
 Listening and mix approval remain pending. Existing reels are replaced only
 after each individual encode succeeds. The manifest is replaced after all
 selected encodes finish. If interrupted, rerun the full command before review.
+
+## Screen evidence and held candidates
+
+The atlas and director desk can show held source candidates after explicitly
+selecting Held studies. This private review control defaults off. Held images
+remain ineligible for screen-board artwork and have no verified focal marker.
+
+Rebuild boards with `../.venv/bin/python previs/boards.py`. With the local
+server running on port 8767, capture all boards using
+`../.venv/bin/python previs/capture_boards.py` or select individual states
+with repeated `--screen 06 --screen 12` arguments. Validate captures with
+`../.venv/bin/python previs/validate_board_captures.py`. The revision-2
+captures and HTML are preserved in `docs/preproduction/qa/board-rev2-evidence.zip`.
