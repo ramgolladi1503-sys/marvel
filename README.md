@@ -1,3 +1,32 @@
+# Loreverse · private cinematic pre-production
+
+The current creative direction uses 2D circular-diorama artwork and
+interactive editorial framing. The original 3D/WebGL studies remain in this
+repository as historical, incomplete work.
+
+From the repository root, run
+
+```sh
+python3 -m http.server 8767 --bind 127.0.0.1
+```
+
+Open http://127.0.0.1:8767/cinematic/index.html for the private atlas.
+The director desk, sound library, panel viewer and screen review are linked
+from the review pages. The app contains spoilers and is intended for local
+review. It is not a public authentication boundary.
+
+See [cinematic/README.md](cinematic/README.md) for rebuild and validation
+commands, [current coverage](docs/preproduction/CINEMATIC_COVERAGE.json) and
+[unresolved work](docs/preproduction/CINEMATIC_UNRESOLVED.md). Source handoff
+instructions and work orders are in [handoff](handoff/README.md). Original
+input archives remain outside Git.
+
+**Status · HOLD.** Founder approval, source fidelity, distinct shots and rights
+review remain open. The cropped frames are 2D proposals. The original 3D
+requirements remain incomplete.
+
+## Historical R7–R16 package
+
 # Loreverse R7–R16 · working production package
 
 **Private only.** Run `python3 serve.py` or `Open_Loreverse.command`; opens localhost. Python 3.9+ (3.13 tested for server), no npm dependencies. Chrome/Safari require WebGL2. Models are genuine GLBs; no image fallback. If browser WebGL fails, the application shows an explicit message. Local server gates data for the visitor flow but is not a public authorization system. Source files in this package contain spoilers.

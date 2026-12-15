@@ -1,0 +1,45 @@
+{
+  "status": "IMMUTABLE_INPUTS",
+  "archives": [
+    {
+      "id": "repo",
+      "file": "inputs/loreverse-r3-glb-3308fd4.zip",
+      "sha256": "1e79f5317dafa3eb6be256f315e3bbc0e89a3cabd3e63827c080c23347e37e1e",
+      "bytes": 33928845,
+      "extract_to": "reference",
+      "purpose": "Original repository snapshot, narrative Bible, design contracts, assets and R3 code"
+    },
+    {
+      "id": "r5",
+      "file": "inputs/R5_reference_documents.zip",
+      "sha256": "15018434b335b3157f12065b01522cf6ea3856c3d17ee9cc2ddb13313b892989",
+      "bytes": 14288871,
+      "extract_to": "reference",
+      "purpose": "R5 reference documents extracted without changes; R7 supplies inherited models"
+    },
+    {
+      "id": "r6",
+      "file": "inputs/Loreverse_R6_Shooting_Bible.zip",
+      "sha256": "de6148c835c97275d14398b5d129ff3394fdd622130d107e5bf83501a1d3dccf",
+      "bytes": 1949989,
+      "extract_to": "reference",
+      "purpose": "Original R6 shooting manuscript and registry"
+    },
+    {
+      "id": "r7_r16",
+      "file": "inputs/Loreverse_R7_R16_Production_Package.zip",
+      "sha256": "28eba3be4cb635ac02b636f0a60a5488027f67d3c11e7fc960ff70d10f48a3a6",
+      "bytes": 76577388,
+      "extract_to": "reference",
+      "purpose": "Latest production runtime, all 86 models, registries, code and QA"
+    },
+    {
+      "id": "s0",
+      "file": "inputs/Loreverse_Website_Storyboard_Package.zip",
+      "sha256": "bc445d63bb7dfb346a66c4bd673dfb332295553fac9d7898b8d43e134bb7d83c",
+      "bytes": 14016350,
+      "extract_to": "reference/website_storyboard",
+      "purpose": "Complete schematic website storyboard, visual panels and registry"
+    }
+  ]
+}

@@ -1,0 +1,2288 @@
+{
+  "status": "WORK_ORDERS_NOT_DELIVERED",
+  "screen_count": 36,
+  "edge_count": 107,
+  "screens": [
+    {
+      "id": "01",
+      "act": "Arrival",
+      "title": "Out of darkness",
+      "kind": "dark",
+      "visual": "Black canvas; a distant gold line and small star field emerge. No information wall.",
+      "camera": "0–4s, fade in; no compulsory camera sweep.",
+      "action": "Enter or Skip intro.",
+      "result": "Neutral orientation; no spoiler content.",
+      "controls": "Skip intro · Sound off · Reduce motion",
+      "choices": [
+        {
+          "label": "Enter",
+          "target": "02"
+        },
+        {
+          "label": "Skip intro",
+          "target": "03"
+        }
+      ],
+      "ref": "",
+      "panel": "panels/01.svg",
+      "existing_asset_candidates": [
+        "universe_stage"
+      ],
+      "production_requirement": "neutral star stage; illuminated route geometry",
+      "additional_work": "Build neutral live opening, with safe skip and reduced-motion still.",
+      "desktop_target": "screens/01/desktop.png",
+      "mobile_target": "screens/01/mobile.png",
+      "design_status": "TODO",
+      "webgl_status": "REVIEW_REQUIRED",
+      "creative_approval": "PENDING",
+      "edge_work_orders": [
+        {
+          "edge_id": "01-01",
+          "label": "Enter",
+          "target": "02",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        },
+        {
+          "edge_id": "01-02",
+          "label": "Skip intro",
+          "target": "03",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "act": "Arrival",
+      "title": "The universe takes shape",
+      "kind": "universe",
+      "visual": "A few distant geometric realms appear on a neutral star stage. Loreverse wordmark briefly appears.",
+      "camera": "4–8s, slow pullback to a stable wide shot.",
+      "action": "Continue, or skip immediately.",
+      "result": "Open the visitor entry choices.",
+      "controls": "Continue · Skip",
+      "choices": [
+        {
+          "label": "Continue",
+          "target": "03"
+        },
+        {
+          "label": "Skip",
+          "target": "03"
+        }
+      ],
+      "ref": "",
+      "panel": "panels/02.svg",
+      "existing_asset_candidates": [
+        "universe_stage",
+        "asgard",
+        "wakanda",
+        "new_york_2012"
+      ],
+      "production_requirement": "opening trio as recognizable 3D silhouettes",
+      "additional_work": "Create spoiler-safe neutral variants if existing state reveals plot; separate silhouettes.",
+      "desktop_target": "screens/02/desktop.png",
+      "mobile_target": "screens/02/mobile.png",
+      "design_status": "TODO",
+      "webgl_status": "REVIEW_REQUIRED",
+      "creative_approval": "PENDING",
+      "edge_work_orders": [
+        {
+          "edge_id": "02-01",
+          "label": "Continue",
+          "target": "03",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        },
+        {
+          "edge_id": "02-02",
+          "label": "Skip",
+          "target": "03",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "act": "Arrival",
+      "title": "Where did you leave off?",
+      "kind": "onboard",
+      "visual": "Quiet universe in background; centered question with four entry routes.",
+      "camera": "Camera stops; no movement while deciding.",
+      "action": "Choose Start fresh, After Endgame, Select watched titles, or Explore without spoilers.",
+      "result": "Set a route preference, not blanket consent.",
+      "controls": "Start fresh · After Endgame · Watched titles · Explore safely",
+      "choices": [
+        {
+          "label": "Start fresh",
+          "target": "06"
+        },
+        {
+          "label": "After Endgame",
+          "target": "04"
+        },
+        {
+          "label": "Select watched titles",
+          "target": "04"
+        },
+        {
+          "label": "Explore safely",
+          "target": "06"
+        }
+      ],
+      "ref": "",
+      "panel": "panels/03.svg",
+      "existing_asset_candidates": [
+        "universe_stage"
+      ],
+      "production_requirement": "reuse neutral stage; four route choices",
+      "additional_work": "No additional environment; focus on hierarchy and choice clarity.",
+      "desktop_target": "screens/03/desktop.png",
+      "mobile_target": "screens/03/mobile.png",
+      "design_status": "TODO",
+      "webgl_status": "REVIEW_REQUIRED",
+      "creative_approval": "PENDING",
+      "edge_work_orders": [
+        {
+          "edge_id": "03-01",
+          "label": "Start fresh",
+          "target": "06",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        },
+        {
+          "edge_id": "03-02",
+          "label": "After Endgame",
+          "target": "04",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        },
+        {
+          "edge_id": "03-03",
+          "label": "Select watched titles",
+          "target": "04",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        },
+        {
+          "edge_id": "03-04",
+          "label": "Explore safely",
+          "target": "06",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "act": "Arrival",
+      "title": "Title permissions",
+      "kind": "list",
+      "visual": "Compact overlay of source titles with safe labels, checkboxes, count and cancel.",
+      "camera": "Hold neutral background.",
+      "action": "Grant individual title permissions; presets must show reviewable titles.",
+      "result": "Save explicit permissions locally; no locked content fetch before consent.",
+      "controls": "Apply · Cancel",
+      "choices": [
+        {
+          "label": "Apply",
+          "target": "06"
+        },
+        {
+          "label": "Cancel",
+          "target": "03"
+        }
+      ],
+      "ref": "",
+      "panel": "panels/04.svg",
+      "existing_asset_candidates": [
+        "universe_stage"
+      ],
+      "production_requirement": "neutral backdrop and title consent UI",
+      "additional_work": "No destination previews before permission; safe title labels.",
+      "desktop_target": "screens/04/desktop.png",
+      "mobile_target": "screens/04/mobile.png",
+      "design_status": "TODO",
+      "webgl_status": "REVIEW_REQUIRED",
+      "creative_approval": "PENDING",
+      "edge_work_orders": [
+        {
+          "edge_id": "04-01",
+          "label": "Apply",
+          "target": "06",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        },
+        {
+          "edge_id": "04-02",
+          "label": "Cancel",
+          "target": "03",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "act": "Arrival",
+      "title": "Resume your journey",
+      "kind": "resume",
+      "visual": "A small saved-location card on neutral canvas; title label only if permitted.",
+      "camera": "Hold; restore only after visitor chooses.",
+      "action": "Resume, start over, or clear progress.",
+      "result": "Restore prior permitted route, camera and scene; Reset requires confirmation.",
+      "controls": "Resume · Start over · Clear",
+      "choices": [
+        {
+          "label": "Resume",
+          "target": "16"
+        },
+        {
+          "label": "Start over",
+          "target": "03"
+        },
+        {
+          "label": "Clear progress",
+          "target": "36"
+        }
+      ],
+      "ref": "",
+      "panel": "panels/05.svg",
+      "existing_asset_candidates": [
+        "universe_stage"
+      ],
+      "production_requirement": "saved neutral or permitted scene thumbnail",
+      "additional_work": "Restore context and pose, no unpermitted snapshot.",
+      "desktop_target": "screens/05/desktop.png",
+      "mobile_target": "screens/05/mobile.png",
+      "design_status": "TODO",
+      "webgl_status": "REVIEW_REQUIRED",
+      "creative_approval": "PENDING",
+      "edge_work_orders": [
+        {
+          "edge_id": "05-01",
+          "label": "Resume",
+          "target": "16",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        },
+        {
+          "edge_id": "05-02",
+          "label": "Start over",
+          "target": "03",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        },
+        {
+          "edge_id": "05-03",
+          "label": "Clear progress",
+          "target": "36",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "act": "Universe",
+      "title": "The atlas hub",
+      "kind": "universe",
+      "visual": "Full-screen 3D editorial multiverse: Earth, Asgard, Titan, TVA and other domains; minimal chrome.",
+      "camera": "Slow orbit only on request; focus on selection.",
+      "action": "Select a world, browse stories, follow character or artifact.",
+      "result": "Switch exploration mode without destroying history.",
+      "controls": "Map · Stories · Characters · Artifacts · Search",
+      "choices": [
+        {
+          "label": "Earth",
+          "target": "08"
+        },
+        {
+          "label": "Other realms",
+          "target": "07"
+        },
+        {
+          "label": "Stories",
+          "target": "12"
+        },
+        {
+          "label": "Characters",
+          "target": "22"
+        },
+        {
+          "label": "Artifacts",
+          "target": "24"
+        },
+        {
+          "label": "Search",
+          "target": "26"
+        },
+        {
+          "label": "Resume",
+          "target": "05"
+        }
+      ],
+      "ref": "R7 geography roots; positions editorial, not astronomical",
+      "panel": "panels/06.svg",
+      "existing_asset_candidates": [
+        "universe_stage",
+        "asgard",
+        "wakanda",
+        "new_york_2012",
+        "titan",
+        "tva"
+      ],
+      "production_requirement": "multiverse atlas with geometry and routes",
+      "additional_work": "Build neutral Earth globe and realm nodes; no spoilers in visible models. Route curves actual geometry.",
+      "desktop_target": "screens/06/desktop.png",
+      "mobile_target": "screens/06/mobile.png",
+      "design_status": "TODO",
+      "webgl_status": "REVIEW_REQUIRED",
+      "creative_approval": "PENDING",
+      "edge_work_orders": [
+        {
+          "edge_id": "06-01",
+          "label": "Earth",
+          "target": "08",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        },
+        {
+          "edge_id": "06-02",
+          "label": "Other realms",
+          "target": "07",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        },
+        {
+          "edge_id": "06-03",
+          "label": "Stories",
+          "target": "12",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        },
+        {
+          "edge_id": "06-04",
+          "label": "Characters",
+          "target": "22",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        },
+        {
+          "edge_id": "06-05",
+          "label": "Artifacts",
+          "target": "24",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        },
+        {
+          "edge_id": "06-06",
+          "label": "Search",
+          "target": "26",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        },
+        {
+          "edge_id": "06-07",
+          "label": "Resume",
+          "target": "05",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "act": "Universe",
+      "title": "Choose a cosmic realm",
+      "kind": "universe",
+      "visual": "Focus a realm with name and safe route preview; neighbouring realms dim without vanishing.",
+      "camera": "Ease to selected node, then wait.",
+      "action": "Choose Asgard, Titan, TVA or another indexed domain.",
+      "result": "Open world-level preview; no automatic story reveal.",
+      "controls": "Enter realm · Back · Map",
+      "choices": [
+        {
+          "label": "Enter realm",
+          "target": "09"
+        },
+        {
+          "label": "TVA / timelines",
+          "target": "25"
+        },
+        {
+          "label": "Back to map",
+          "target": "06"
+        }
+      ],
+      "ref": "",
+      "panel": "panels/07.svg",
+      "existing_asset_candidates": [
+        "asgard",
+        "titan",
+        "tva",
+        "knowhere",
+        "xandar",
+        "sakaar"
+      ],
+      "production_requirement": "focused cosmic realm and approach anchor",
+      "additional_work": "Curated realm variants; verify pivots, route target and safe thumbnails.",
+      "desktop_target": "screens/07/desktop.png",
+      "mobile_target": "screens/07/mobile.png",
+      "design_status": "TODO",
+      "webgl_status": "REVIEW_REQUIRED",
+      "creative_approval": "PENDING",
+      "edge_work_orders": [
+        {
+          "edge_id": "07-01",
+          "label": "Enter realm",
+          "target": "09",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        },
+        {
+          "edge_id": "07-02",
+          "label": "TVA / timelines",
+          "target": "25",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        },
+        {
+          "edge_id": "07-03",
+          "label": "Back to map",
+          "target": "06",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "act": "Spatial travel",
+      "title": "Earth and its regions",
+      "kind": "planet",
+      "visual": "Earth fills the left/centre; selectable location anchors for New York, Malibu, Wakanda, compound.",
+      "camera": "Approach planet; stable overview with optional orbit.",
+      "action": "Select a region or city.",
+      "result": "Display a safe world preview.",
+      "controls": "Orbit · World labels · Back",
+      "choices": [
+        {
+          "label": "Malibu / New York / Wakanda",
+          "target": "09"
+        },
+        {
+          "label": "Back",
+          "target": "06"
+        }
+      ],
+      "ref": "L1 Earth; named places from R7, editorial placement only",
+      "panel": "panels/08.svg",
+      "existing_asset_candidates": [
+        "malibu_house",
+        "new_york_2012",
+        "wakanda",
+        "avengers_compound"
+      ],
+      "production_requirement": "Earth globe, geographic nodes and city-level transitions",
+      "additional_work": "New orbitable Earth and scale hierarchy; geography positions editorial where uncertain.",
+      "desktop_target": "screens/08/desktop.png",
+      "mobile_target": "screens/08/mobile.png",
+      "design_status": "TODO",
+      "webgl_status": "REVIEW_REQUIRED",
+      "creative_approval": "PENDING",
+      "edge_work_orders": [
+        {
+          "edge_id": "08-01",
+          "label": "Malibu / New York / Wakanda",
+          "target": "09",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        },
+        {
+          "edge_id": "08-02",
+          "label": "Back",
+          "target": "06",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        }
+      ]
+    },
+    {
+      "id": "09",
+      "act": "Spatial travel",
+      "title": "A world before entering",
+      "kind": "world",
+      "visual": "Large orbitable location silhouette; side strip with name, available histories and visit button.",
+      "camera": "Orbit slowly, focus landmark on selection.",
+      "action": "Enter, choose historical state, or return.",
+      "result": "Load permitted location assets; no state change until explicit selection.",
+      "controls": "Enter · Histories · Back",
+      "choices": [
+        {
+          "label": "Enter",
+          "target": "10"
+        },
+        {
+          "label": "Choose history",
+          "target": "12"
+        },
+        {
+          "label": "Back",
+          "target": "06"
+        }
+      ],
+      "ref": "",
+      "panel": "panels/09.svg",
+      "existing_asset_candidates": [
+        "asgard",
+        "wakanda",
+        "new_york_2012",
+        "malibu_house",
+        "titan"
+      ],
+      "production_requirement": "world miniature and historical state selector",
+      "additional_work": "Distinct landmark details and entry locator, inspect all relevant worlds.",
+      "desktop_target": "screens/09/desktop.png",
+      "mobile_target": "screens/09/mobile.png",
+      "design_status": "TODO",
+      "webgl_status": "REVIEW_REQUIRED",
+      "creative_approval": "PENDING",
+      "edge_work_orders": [
+        {
+          "edge_id": "09-01",
+          "label": "Enter",
+          "target": "10",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        },
+        {
+          "edge_id": "09-02",
+          "label": "Choose history",
+          "target": "12",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        },
+        {
+          "edge_id": "09-03",
+          "label": "Back",
+          "target": "06",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "act": "Spatial travel",
+      "title": "Threshold crossing",
+      "kind": "threshold",
+      "visual": "Full-frame approach along a gateway or safe camera rail; destination fills the frame.",
+      "camera": "3–6s proposed; use cut-after-ready if transforms are unverified.",
+      "action": "Skip movement or cancel.",
+      "result": "Arrive only when destination loads; cancel restores prior pose.",
+      "controls": "Skip · Cancel",
+      "choices": [
+        {
+          "label": "Arrive",
+          "target": "11"
+        },
+        {
+          "label": "Cancel",
+          "target": "09"
+        },
+        {
+          "label": "Loading / error",
+          "target": "31"
+        }
+      ],
+      "ref": "",
+      "panel": "panels/10.svg",
+      "existing_asset_candidates": [
+        "bifrost_observatory",
+        "asgard",
+        "portal_ring"
+      ],
+      "production_requirement": "gateway and entry rail",
+      "additional_work": "Build threshold geometry; continuous only if transforms agree; cancel mid-flight.",
+      "desktop_target": "screens/10/desktop.png",
+      "mobile_target": "screens/10/mobile.png",
+      "design_status": "TODO",
+      "webgl_status": "REVIEW_REQUIRED",
+      "creative_approval": "PENDING",
+      "edge_work_orders": [
+        {
+          "edge_id": "10-01",
+          "label": "Arrive",
+          "target": "11",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        },
+        {
+          "edge_id": "10-02",
+          "label": "Cancel",
+          "target": "09",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        },
+        {
+          "edge_id": "10-03",
+          "label": "Loading / error",
+          "target": "31",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        }
+      ]
+    },
+    {
+      "id": "11",
+      "act": "Spatial travel",
+      "title": "Arrival: explore the place",
+      "kind": "interior",
+      "visual": "Eye-level scene; three discreet physical hotspots, small place breadcrumb, bottom controls.",
+      "camera": "Stop at safe anchor; drag to inspect.",
+      "action": "Pick landmark, interior doorway or scene entry.",
+      "result": "Open an object or story; do not require a story to explore available neutral geometry.",
+      "controls": "Inspect · Story · Map · Back",
+      "choices": [
+        {
+          "label": "Inspect object",
+          "target": "17"
+        },
+        {
+          "label": "Start story",
+          "target": "13"
+        },
+        {
+          "label": "Interior / room",
+          "target": "15"
+        },
+        {
+          "label": "Map",
+          "target": "06"
+        }
+      ],
+      "ref": "",
+      "panel": "panels/11.svg",
+      "existing_asset_candidates": [
+        "asgard",
+        "wakanda",
+        "new_york_2012",
+        "stark_workshop"
+      ],
+      "production_requirement": "eye-level world arrival and physical hotspots",
+      "additional_work": "Build actual entry/interior geometry and occlusion-aware locators; no toy scale.",
+      "desktop_target": "screens/11/desktop.png",
+      "mobile_target": "screens/11/mobile.png",
+      "design_status": "TODO",
+      "webgl_status": "REVIEW_REQUIRED",
+      "creative_approval": "PENDING",
+      "edge_work_orders": [
+        {
+          "edge_id": "11-01",
+          "label": "Inspect object",
+          "target": "17",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        },
+        {
+          "edge_id": "11-02",
+          "label": "Start story",
+          "target": "13",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        },
+        {
+          "edge_id": "11-03",
+          "label": "Interior / room",
+          "target": "15",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        },
+        {
+          "edge_id": "11-04",
+          "label": "Map",
+          "target": "06",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        }
+      ]
+    },
+    {
+      "id": "12",
+      "act": "Story mode",
+      "title": "The source story library",
+      "kind": "list",
+      "visual": "Searchable list of 205 films, specials and episodes; filters and progress, no future plot summaries.",
+      "camera": "Static UI with subdued stage.",
+      "action": "Select a title or filter by watched status.",
+      "result": "Gate title before retrieving its scene details.",
+      "controls": "Filter · Search · Back",
+      "choices": [
+        {
+          "label": "Select title",
+          "target": "13"
+        },
+        {
+          "label": "Search",
+          "target": "26"
+        },
+        {
+          "label": "Back",
+          "target": "06"
+        }
+      ],
+      "ref": "205 source units; use source order, not invented chronology",
+      "panel": "panels/12.svg",
+      "existing_asset_candidates": [
+        "universe_stage"
+      ],
+      "production_requirement": "safe story library UI",
+      "additional_work": "Neutral backdrop; 205 safe labels; no locked payloads.",
+      "desktop_target": "screens/12/desktop.png",
+      "mobile_target": "screens/12/mobile.png",
+      "design_status": "TODO",
+      "webgl_status": "REVIEW_REQUIRED",
+      "creative_approval": "PENDING",
+      "edge_work_orders": [
+        {
+          "edge_id": "12-01",
+          "label": "Select title",
+          "target": "13",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        },
+        {
+          "edge_id": "12-02",
+          "label": "Search",
+          "target": "26",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        },
+        {
+          "edge_id": "12-03",
+          "label": "Back",
+          "target": "06",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        }
+      ]
+    },
+    {
+      "id": "13",
+      "act": "Story mode",
+      "title": "Story route preview",
+      "kind": "route",
+      "visual": "Title card with ordered beats shown as neutral numbered stops; observations separate.",
+      "camera": "No camera motion until Start.",
+      "action": "Start, resume or open companion observations.",
+      "result": "If locked, go through title-specific permission; otherwise load first permitted stop.",
+      "controls": "Start · Resume · Companion views",
+      "choices": [
+        {
+          "label": "Start / resume",
+          "target": "14"
+        },
+        {
+          "label": "Companion observations",
+          "target": "21"
+        },
+        {
+          "label": "Back",
+          "target": "12"
+        }
+      ],
+      "ref": "",
+      "panel": "panels/13.svg",
+      "existing_asset_candidates": [
+        "universe_stage"
+      ],
+      "production_requirement": "title route preview and observation branch",
+      "additional_work": "Neutral numbered path; permitted thumbnails only.",
+      "desktop_target": "screens/13/desktop.png",
+      "mobile_target": "screens/13/mobile.png",
+      "design_status": "TODO",
+      "webgl_status": "REVIEW_REQUIRED",
+      "creative_approval": "PENDING",
+      "edge_work_orders": [
+        {
+          "edge_id": "13-01",
+          "label": "Start / resume",
+          "target": "14",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        },
+        {
+          "edge_id": "13-02",
+          "label": "Companion observations",
+          "target": "21",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        },
+        {
+          "edge_id": "13-03",
+          "label": "Back",
+          "target": "12",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        }
+      ]
+    },
+    {
+      "id": "14",
+      "act": "Story mode",
+      "title": "Spoiler gate",
+      "kind": "modal",
+      "visual": "Neutral confirmation overlay; destination title safe label and clear Continue / Cancel.",
+      "camera": "Freeze outgoing scene and suppress destination preview.",
+      "action": "Allow this title or cancel.",
+      "result": "Continue fetches only approved payload; cancel restores exact prior context.",
+      "controls": "Allow this title · Cancel",
+      "choices": [
+        {
+          "label": "Allow",
+          "target": "15"
+        },
+        {
+          "label": "Cancel / restore",
+          "target": "13"
+        }
+      ],
+      "ref": "",
+      "panel": "panels/14.svg",
+      "existing_asset_candidates": [],
+      "production_requirement": "spoiler gate over frozen outgoing state",
+      "additional_work": "No new destination geometry or preview; test exact restore.",
+      "desktop_target": "screens/14/desktop.png",
+      "mobile_target": "screens/14/mobile.png",
+      "design_status": "TODO",
+      "webgl_status": "REVIEW_REQUIRED",
+      "creative_approval": "PENDING",
+      "edge_work_orders": [
+        {
+          "edge_id": "14-01",
+          "label": "Allow",
+          "target": "15",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        },
+        {
+          "edge_id": "14-02",
+          "label": "Cancel / restore",
+          "target": "13",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        }
+      ]
+    },
+    {
+      "id": "15",
+      "act": "Story mode",
+      "title": "Establish the scene",
+      "kind": "interior",
+      "visual": "Full-screen environment, small location/date label where evidenced, one visual focal point.",
+      "camera": "Execute reviewed establish frame; otherwise show neutral slate.",
+      "action": "Play camera or inspect independently.",
+      "result": "Load scene set, state, props and locator; incomplete scenes cannot masquerade as final.",
+      "controls": "Play · Orbit · Back",
+      "choices": [
+        {
+          "label": "Play shot",
+          "target": "16"
+        },
+        {
+          "label": "Inspect",
+          "target": "17"
+        },
+        {
+          "label": "Unavailable geometry",
+          "target": "32"
+        }
+      ],
+      "ref": "",
+      "panel": "panels/15.svg",
+      "existing_asset_candidates": [
+        "afghanistan_cave",
+        "stark_workshop",
+        "titan",
+        "avengers_compound_ruined"
+      ],
+      "production_requirement": "scene-specific establish frame",
+      "additional_work": "All 2,139 events governed by event work orders; samples are not entire set.",
+      "desktop_target": "screens/15/desktop.png",
+      "mobile_target": "screens/15/mobile.png",
+      "design_status": "TODO",
+      "webgl_status": "REVIEW_REQUIRED",
+      "creative_approval": "PENDING",
+      "edge_work_orders": [
+        {
+          "edge_id": "15-01",
+          "label": "Play shot",
+          "target": "16",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        },
+        {
+          "edge_id": "15-02",
+          "label": "Inspect",
+          "target": "17",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        },
+        {
+          "edge_id": "15-03",
+          "label": "Unavailable geometry",
+          "target": "32",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        }
+      ]
+    },
+    {
+      "id": "16",
+      "act": "Story mode",
+      "title": "Directed scene movement",
+      "kind": "interior",
+      "visual": "Camera travels toward a physical focal point; overlay reduced to progress and pause.",
+      "camera": "Execute R9 rail; allow skip and reduced-motion end frame.",
+      "action": "Pause, skip or complete camera move.",
+      "result": "Stop and wait for explicit visitor action; never auto-reveal.",
+      "controls": "Pause · Replay · Skip · Back",
+      "choices": [
+        {
+          "label": "Discover",
+          "target": "17"
+        },
+        {
+          "label": "Next story beat",
+          "target": "19"
+        },
+        {
+          "label": "Back",
+          "target": "33"
+        }
+      ],
+      "ref": "R11 14 pilot camera sequences measured in local model units",
+      "panel": "panels/16.svg",
+      "existing_asset_candidates": [
+        "afghanistan_cave",
+        "stark_workshop",
+        "malibu_house",
+        "titan"
+      ],
+      "production_requirement": "live authored shot camera rail",
+      "additional_work": "Executable R11 pilot first, then all spatial event rails; no collisions.",
+      "desktop_target": "screens/16/desktop.png",
+      "mobile_target": "screens/16/mobile.png",
+      "design_status": "TODO",
+      "webgl_status": "REVIEW_REQUIRED",
+      "creative_approval": "PENDING",
+      "edge_work_orders": [
+        {
+          "edge_id": "16-01",
+          "label": "Discover",
+          "target": "17",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        },
+        {
+          "edge_id": "16-02",
+          "label": "Next story beat",
+          "target": "19",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        },
+        {
+          "edge_id": "16-03",
+          "label": "Back",
+          "target": "33",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        }
+      ]
+    },
+    {
+      "id": "17",
+      "act": "Discovery",
+      "title": "Inspect an object",
+      "kind": "object",
+      "visual": "Isolated visual focus on artifact with world still visible; contextual panel on edge.",
+      "camera": "Small local dolly or turntable; never through geometry.",
+      "action": "Select object, inspect meaning or open relationships.",
+      "result": "Show permitted facts and links; close restores original camera.",
+      "controls": "Close · Connections · Evidence",
+      "choices": [
+        {
+          "label": "Reveal significance",
+          "target": "18"
+        },
+        {
+          "label": "Artifact history",
+          "target": "24"
+        },
+        {
+          "label": "Evidence",
+          "target": "28"
+        },
+        {
+          "label": "Close",
+          "target": "16"
+        }
+      ],
+      "ref": "",
+      "panel": "panels/17.svg",
+      "existing_asset_candidates": [
+        "arc_reactor",
+        "early_electromagnet",
+        "tesseract",
+        "mjolnir",
+        "jarvis_interface"
+      ],
+      "production_requirement": "physical object pick and inspect",
+      "additional_work": "Add named instance locators, separate object orbit and restoration.",
+      "desktop_target": "screens/17/desktop.png",
+      "mobile_target": "screens/17/mobile.png",
+      "design_status": "TODO",
+      "webgl_status": "REVIEW_REQUIRED",
+      "creative_approval": "PENDING",
+      "edge_work_orders": [
+        {
+          "edge_id": "17-01",
+          "label": "Reveal significance",
+          "target": "18",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        },
+        {
+          "edge_id": "17-02",
+          "label": "Artifact history",
+          "target": "24",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        },
+        {
+          "edge_id": "17-03",
+          "label": "Evidence",
+          "target": "28",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        },
+        {
+          "edge_id": "17-04",
+          "label": "Close",
+          "target": "16",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        }
+      ]
+    },
+    {
+      "id": "18",
+      "act": "Discovery",
+      "title": "Historical consequence",
+      "kind": "compare",
+      "visual": "Same landmark framed in before/after views; slider or toggle with distinct state labels.",
+      "camera": "Lock comparable camera pose; cut between verified states.",
+      "action": "Choose before or after; only reveal allowed title.",
+      "result": "Show history, not player-created outcome; if missing state show explicit gap.",
+      "controls": "Before · After · Next",
+      "choices": [
+        {
+          "label": "Next",
+          "target": "19"
+        },
+        {
+          "label": "Related timeline",
+          "target": "25"
+        },
+        {
+          "label": "Back",
+          "target": "17"
+        }
+      ],
+      "ref": "R10 state pairs: New York and compound studies; severed Bifrost unbuilt",
+      "panel": "panels/18.svg",
+      "existing_asset_candidates": [
+        "new_york_portal_off",
+        "new_york_2012",
+        "avengers_compound",
+        "avengers_compound_ruined",
+        "asgard"
+      ],
+      "production_requirement": "same-camera historical state comparisons",
+      "additional_work": "Severed Bifrost missing; build geometry. Verify common coordinate frames.",
+      "desktop_target": "screens/18/desktop.png",
+      "mobile_target": "screens/18/mobile.png",
+      "design_status": "TODO",
+      "webgl_status": "REVIEW_REQUIRED",
+      "creative_approval": "PENDING",
+      "edge_work_orders": [
+        {
+          "edge_id": "18-01",
+          "label": "Next",
+          "target": "19",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        },
+        {
+          "edge_id": "18-02",
+          "label": "Related timeline",
+          "target": "25",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        },
+        {
+          "edge_id": "18-03",
+          "label": "Back",
+          "target": "17",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        }
+      ]
+    },
+    {
+      "id": "19",
+      "act": "Story mode",
+      "title": "Advance the story",
+      "kind": "route",
+      "visual": "A thin bottom sequence rail reveals previous/current/next permitted beats; environment remains visible.",
+      "camera": "Hold until next choice, then same-set rail or intentional cut.",
+      "action": "Next, previous, or branch.",
+      "result": "Preserve recap ordering and keep observations distinct.",
+      "controls": "Previous · Next · Connections",
+      "choices": [
+        {
+          "label": "Next scene",
+          "target": "15"
+        },
+        {
+          "label": "Related story",
+          "target": "20"
+        },
+        {
+          "label": "Previous",
+          "target": "33"
+        },
+        {
+          "label": "Finish chapter",
+          "target": "29"
+        }
+      ],
+      "ref": "",
+      "panel": "panels/19.svg",
+      "existing_asset_candidates": [],
+      "production_requirement": "contextual sequence rail overlay on current world",
+      "additional_work": "Reuse currently permitted event scene. Do not preload next locked title.",
+      "desktop_target": "screens/19/desktop.png",
+      "mobile_target": "screens/19/mobile.png",
+      "design_status": "TODO",
+      "webgl_status": "REVIEW_REQUIRED",
+      "creative_approval": "PENDING",
+      "edge_work_orders": [
+        {
+          "edge_id": "19-01",
+          "label": "Next scene",
+          "target": "15",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        },
+        {
+          "edge_id": "19-02",
+          "label": "Related story",
+          "target": "20",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        },
+        {
+          "edge_id": "19-03",
+          "label": "Previous",
+          "target": "33",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        },
+        {
+          "edge_id": "19-04",
+          "label": "Finish chapter",
+          "target": "29",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        }
+      ]
+    },
+    {
+      "id": "20",
+      "act": "Discovery",
+      "title": "Follow a relationship",
+      "kind": "graph",
+      "visual": "Current event in center; explicit labelled connections to other records, locked targets masked.",
+      "camera": "Pull out to an editorial node view; not a geographic flight.",
+      "action": "Pick a related event or stay.",
+      "result": "Explain relationship if both titles permitted; otherwise gate without disclosing outcome.",
+      "controls": "Follow · Stay",
+      "choices": [
+        {
+          "label": "Follow connection",
+          "target": "14"
+        },
+        {
+          "label": "Stay",
+          "target": "19"
+        }
+      ],
+      "ref": "50 source cross-story connections; 1,383 source links",
+      "panel": "panels/20.svg",
+      "existing_asset_candidates": [
+        "universe_stage",
+        "timeline_tree"
+      ],
+      "production_requirement": "editorial relationship graph on neutral stage",
+      "additional_work": "New labeled graph nodes/edges as live geometry or accessible editable UI; no geographic interpretation.",
+      "desktop_target": "screens/20/desktop.png",
+      "mobile_target": "screens/20/mobile.png",
+      "design_status": "TODO",
+      "webgl_status": "REVIEW_REQUIRED",
+      "creative_approval": "PENDING",
+      "edge_work_orders": [
+        {
+          "edge_id": "20-01",
+          "label": "Follow connection",
+          "target": "14",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        },
+        {
+          "edge_id": "20-02",
+          "label": "Stay",
+          "target": "19",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        }
+      ]
+    },
+    {
+      "id": "21",
+      "act": "Story mode",
+      "title": "Companion observations",
+      "kind": "list",
+      "visual": "Separate gallery/list of supplementary scene observations, not inserted into recap chronology.",
+      "camera": "Hold, then intentional cut to selected observation.",
+      "action": "Open an observation or return to ordered story.",
+      "result": "Show source-linked observation with its own permission and scene status.",
+      "controls": "Open · Back to story",
+      "choices": [
+        {
+          "label": "Open observation",
+          "target": "15"
+        },
+        {
+          "label": "Back to story",
+          "target": "13"
+        }
+      ],
+      "ref": "551 observations separate from 1,588 ordered recap beats",
+      "panel": "panels/21.svg",
+      "existing_asset_candidates": [],
+      "production_requirement": "companion observation gallery",
+      "additional_work": "Use each approved observation render or neutral label; never insert into recap.",
+      "desktop_target": "screens/21/desktop.png",
+      "mobile_target": "screens/21/mobile.png",
+      "design_status": "TODO",
+      "webgl_status": "REVIEW_REQUIRED",
+      "creative_approval": "PENDING",
+      "edge_work_orders": [
+        {
+          "edge_id": "21-01",
+          "label": "Open observation",
+          "target": "15",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        },
+        {
+          "edge_id": "21-02",
+          "label": "Back to story",
+          "target": "13",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        }
+      ]
+    },
+    {
+      "id": "22",
+      "act": "Character mode",
+      "title": "Choose a character",
+      "kind": "characters",
+      "visual": "Searchable cast/character index; no actor scans or unapproved likenesses; abstract silhouette studies.",
+      "camera": "Static browse; focus selected record.",
+      "action": "Select character or filter by title.",
+      "result": "Open character journey; appearances need source evidence.",
+      "controls": "Search · Filter · Back",
+      "choices": [
+        {
+          "label": "Choose character",
+          "target": "23"
+        },
+        {
+          "label": "Back",
+          "target": "06"
+        }
+      ],
+      "ref": "731 character entries; 300 versions and related mantles",
+      "panel": "panels/22.svg",
+      "existing_asset_candidates": [],
+      "production_requirement": "character browse and selected silhouette",
+      "additional_work": "Create original character studies only when appropriate; no actor scans, no false cast presence.",
+      "desktop_target": "screens/22/desktop.png",
+      "mobile_target": "screens/22/mobile.png",
+      "design_status": "TODO",
+      "webgl_status": "REVIEW_REQUIRED",
+      "creative_approval": "PENDING",
+      "edge_work_orders": [
+        {
+          "edge_id": "22-01",
+          "label": "Choose character",
+          "target": "23",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        },
+        {
+          "edge_id": "22-02",
+          "label": "Back",
+          "target": "06",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        }
+      ]
+    },
+    {
+      "id": "23",
+      "act": "Character mode",
+      "title": "Character journey & variants",
+      "kind": "graph",
+      "visual": "Character node with separate variant and event strands; allowed event nodes only.",
+      "camera": "Zoom into selected variant; retain original timeline context.",
+      "action": "Select a variant, appearance or related person.",
+      "result": "Gate linked event; never merge alternate histories by name.",
+      "controls": "Variants · Appearances · Back",
+      "choices": [
+        {
+          "label": "Visit event",
+          "target": "14"
+        },
+        {
+          "label": "Related person",
+          "target": "22"
+        },
+        {
+          "label": "Back",
+          "target": "06"
+        }
+      ],
+      "ref": "",
+      "panel": "panels/23.svg",
+      "existing_asset_candidates": [
+        "timeline_tree"
+      ],
+      "production_requirement": "variant graph and character focus",
+      "additional_work": "Build character/costume rigs or editorial studies per scene evidence; keep variant IDs distinct.",
+      "desktop_target": "screens/23/desktop.png",
+      "mobile_target": "screens/23/mobile.png",
+      "design_status": "TODO",
+      "webgl_status": "REVIEW_REQUIRED",
+      "creative_approval": "PENDING",
+      "edge_work_orders": [
+        {
+          "edge_id": "23-01",
+          "label": "Visit event",
+          "target": "14",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        },
+        {
+          "edge_id": "23-02",
+          "label": "Related person",
+          "target": "22",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        },
+        {
+          "edge_id": "23-03",
+          "label": "Back",
+          "target": "06",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        }
+      ]
+    },
+    {
+      "id": "24",
+      "act": "Artifact mode",
+      "title": "The artifact atlas",
+      "kind": "object",
+      "visual": "Orbitable artifact (e.g. arc reactor or Tesseract study) and a compact history rail.",
+      "camera": "Local 360° inspection; optional focus on history node.",
+      "action": "Select a permitted historical association.",
+      "result": "Jump to event only after title permission; not implied physical travel.",
+      "controls": "Inspect · History · Back",
+      "choices": [
+        {
+          "label": "Follow history",
+          "target": "14"
+        },
+        {
+          "label": "Compare timelines",
+          "target": "25"
+        },
+        {
+          "label": "Back",
+          "target": "06"
+        }
+      ],
+      "ref": "",
+      "panel": "panels/24.svg",
+      "existing_asset_candidates": [
+        "arc_reactor",
+        "tesseract",
+        "mjolnir",
+        "captain_shield",
+        "infinity_gauntlet",
+        "eye_of_agamotto"
+      ],
+      "production_requirement": "orbitable artifact and historical links",
+      "additional_work": "Detailed artifact geometry; link exact historical versions, gate title transitions.",
+      "desktop_target": "screens/24/desktop.png",
+      "mobile_target": "screens/24/mobile.png",
+      "design_status": "TODO",
+      "webgl_status": "REVIEW_REQUIRED",
+      "creative_approval": "PENDING",
+      "edge_work_orders": [
+        {
+          "edge_id": "24-01",
+          "label": "Follow history",
+          "target": "14",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        },
+        {
+          "edge_id": "24-02",
+          "label": "Compare timelines",
+          "target": "25",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        },
+        {
+          "edge_id": "24-03",
+          "label": "Back",
+          "target": "06",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        }
+      ]
+    },
+    {
+      "id": "25",
+      "act": "Timeline mode",
+      "title": "Parallel histories",
+      "kind": "timeline",
+      "visual": "Two or more clearly labeled independent continuity rails; no unlabeled merged chronology.",
+      "camera": "Move laterally between timeline lanes, then intentional transition.",
+      "action": "Select source history; compare where supported.",
+      "result": "Keep original and alternate events isolated; gate separately.",
+      "controls": "Select branch · Compare · Back",
+      "choices": [
+        {
+          "label": "Enter branch",
+          "target": "14"
+        },
+        {
+          "label": "Back",
+          "target": "06"
+        }
+      ],
+      "ref": "New York original vs second visit; TVA and Loom links per R6",
+      "panel": "panels/25.svg",
+      "existing_asset_candidates": [
+        "timeline_tree",
+        "tva",
+        "temporal_loom",
+        "new_york_2012",
+        "statesman"
+      ],
+      "production_requirement": "parallel timeline rails and gated worlds",
+      "additional_work": "Separate original and second-visit routes; no inferred shared memories; geometry rails.",
+      "desktop_target": "screens/25/desktop.png",
+      "mobile_target": "screens/25/mobile.png",
+      "design_status": "TODO",
+      "webgl_status": "REVIEW_REQUIRED",
+      "creative_approval": "PENDING",
+      "edge_work_orders": [
+        {
+          "edge_id": "25-01",
+          "label": "Enter branch",
+          "target": "14",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        },
+        {
+          "edge_id": "25-02",
+          "label": "Back",
+          "target": "06",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        }
+      ]
+    },
+    {
+      "id": "26",
+      "act": "Discovery",
+      "title": "Universal search",
+      "kind": "list",
+      "visual": "Full-width search overlay with tabs for stories, places, people and objects; safe labels only.",
+      "camera": "Freeze and dim current scene.",
+      "action": "Enter query and select a result.",
+      "result": "Route by result type, respecting permission and availability.",
+      "controls": "Search · Filters · Close",
+      "choices": [
+        {
+          "label": "Story result",
+          "target": "13"
+        },
+        {
+          "label": "Place result",
+          "target": "09"
+        },
+        {
+          "label": "Character result",
+          "target": "23"
+        },
+        {
+          "label": "Artifact result",
+          "target": "24"
+        },
+        {
+          "label": "Close",
+          "target": "33"
+        }
+      ],
+      "ref": "",
+      "panel": "panels/26.svg",
+      "existing_asset_candidates": [],
+      "production_requirement": "search overlay above saved state",
+      "additional_work": "No new model; accessible safe result states, restore context.",
+      "desktop_target": "screens/26/desktop.png",
+      "mobile_target": "screens/26/mobile.png",
+      "design_status": "TODO",
+      "webgl_status": "REVIEW_REQUIRED",
+      "creative_approval": "PENDING",
+      "edge_work_orders": [
+        {
+          "edge_id": "26-01",
+          "label": "Story result",
+          "target": "13",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        },
+        {
+          "edge_id": "26-02",
+          "label": "Place result",
+          "target": "09",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        },
+        {
+          "edge_id": "26-03",
+          "label": "Character result",
+          "target": "23",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        },
+        {
+          "edge_id": "26-04",
+          "label": "Artifact result",
+          "target": "24",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        },
+        {
+          "edge_id": "26-05",
+          "label": "Close",
+          "target": "33",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        }
+      ]
+    },
+    {
+      "id": "27",
+      "act": "Discovery",
+      "title": "Curated routes",
+      "kind": "route",
+      "visual": "Editorial journeys grouped by theme, with estimated stop counts and permitted route names.",
+      "camera": "Neutral stage; no automatic travel.",
+      "action": "Choose Stark, Asgard, Loki or another reviewed route.",
+      "result": "Enter first allowed stop; missing stops remain explicit.",
+      "controls": "Start route · Back",
+      "choices": [
+        {
+          "label": "Start route",
+          "target": "13"
+        },
+        {
+          "label": "Back",
+          "target": "06"
+        }
+      ],
+      "ref": "R6 curated routes; R11 Stark has 14 tested blocking stops",
+      "panel": "panels/27.svg",
+      "existing_asset_candidates": [
+        "universe_stage"
+      ],
+      "production_requirement": "curated route cards and safe preview",
+      "additional_work": "Link approved Stark, Asgard, Loki and other R6 routes; no lock bypass.",
+      "desktop_target": "screens/27/desktop.png",
+      "mobile_target": "screens/27/mobile.png",
+      "design_status": "TODO",
+      "webgl_status": "REVIEW_REQUIRED",
+      "creative_approval": "PENDING",
+      "edge_work_orders": [
+        {
+          "edge_id": "27-01",
+          "label": "Start route",
+          "target": "13",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        },
+        {
+          "edge_id": "27-02",
+          "label": "Back",
+          "target": "06",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        }
+      ]
+    },
+    {
+      "id": "28",
+      "act": "Discovery",
+      "title": "Source and evidence",
+      "kind": "evidence",
+      "visual": "Compact source sheet layered over scene; event ID, source link, evidence status, model-study disclosure.",
+      "camera": "Pause camera; no visual distraction.",
+      "action": "Inspect evidence or close.",
+      "result": "Keep source facts distinct from proposed staging and model interpretation.",
+      "controls": "Open source · Close",
+      "choices": [
+        {
+          "label": "Close",
+          "target": "17"
+        },
+        {
+          "label": "Back to scene",
+          "target": "16"
+        }
+      ],
+      "ref": "",
+      "panel": "panels/28.svg",
+      "existing_asset_candidates": [],
+      "production_requirement": "source/evidence sheet over current scene",
+      "additional_work": "No new model; distinguish evidence vs proposed interpretation.",
+      "desktop_target": "screens/28/desktop.png",
+      "mobile_target": "screens/28/mobile.png",
+      "design_status": "TODO",
+      "webgl_status": "REVIEW_REQUIRED",
+      "creative_approval": "PENDING",
+      "edge_work_orders": [
+        {
+          "edge_id": "28-01",
+          "label": "Close",
+          "target": "17",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        },
+        {
+          "edge_id": "28-02",
+          "label": "Back to scene",
+          "target": "16",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        }
+      ]
+    },
+    {
+      "id": "29",
+      "act": "Return",
+      "title": "Chapter completion",
+      "kind": "route",
+      "visual": "Quiet final frame and progress summary; related journeys are safe labels, not spoilers.",
+      "camera": "Hold; fade only on choice.",
+      "action": "Continue, choose related route or return to atlas.",
+      "result": "Save completed permitted stops; never autoplay next title.",
+      "controls": "Explore related · Atlas · Replay",
+      "choices": [
+        {
+          "label": "Related route",
+          "target": "27"
+        },
+        {
+          "label": "Atlas",
+          "target": "06"
+        },
+        {
+          "label": "Replay",
+          "target": "13"
+        }
+      ],
+      "ref": "",
+      "panel": "panels/29.svg",
+      "existing_asset_candidates": [],
+      "production_requirement": "chapter completion hold and safe exit",
+      "additional_work": "Reuse actual final permitted frame, no premature next reveal.",
+      "desktop_target": "screens/29/desktop.png",
+      "mobile_target": "screens/29/mobile.png",
+      "design_status": "TODO",
+      "webgl_status": "REVIEW_REQUIRED",
+      "creative_approval": "PENDING",
+      "edge_work_orders": [
+        {
+          "edge_id": "29-01",
+          "label": "Related route",
+          "target": "27",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        },
+        {
+          "edge_id": "29-02",
+          "label": "Atlas",
+          "target": "06",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        },
+        {
+          "edge_id": "29-03",
+          "label": "Replay",
+          "target": "13",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        }
+      ]
+    },
+    {
+      "id": "30",
+      "act": "Return",
+      "title": "Journey journal",
+      "kind": "list",
+      "visual": "Recent permitted scenes, bookmarks and saved routes.",
+      "camera": "Static panel; no scene fetch until chosen.",
+      "action": "Resume, bookmark or remove saved visit.",
+      "result": "Restore saved permitted event and camera when valid.",
+      "controls": "Resume · Remove · Map",
+      "choices": [
+        {
+          "label": "Resume",
+          "target": "05"
+        },
+        {
+          "label": "Map",
+          "target": "06"
+        },
+        {
+          "label": "Settings",
+          "target": "36"
+        }
+      ],
+      "ref": "",
+      "panel": "panels/30.svg",
+      "existing_asset_candidates": [],
+      "production_requirement": "journal and progress UI",
+      "additional_work": "Permitted saved frame or neutral placeholder; check reset and bookmark state.",
+      "desktop_target": "screens/30/desktop.png",
+      "mobile_target": "screens/30/mobile.png",
+      "design_status": "TODO",
+      "webgl_status": "REVIEW_REQUIRED",
+      "creative_approval": "PENDING",
+      "edge_work_orders": [
+        {
+          "edge_id": "30-01",
+          "label": "Resume",
+          "target": "05",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        },
+        {
+          "edge_id": "30-02",
+          "label": "Map",
+          "target": "06",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        },
+        {
+          "edge_id": "30-03",
+          "label": "Settings",
+          "target": "36",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        }
+      ]
+    },
+    {
+      "id": "31",
+      "act": "Resilience",
+      "title": "Loading and recovery",
+      "kind": "loading",
+      "visual": "Stable outgoing scene or neutral progress indicator; no decorative fake geometry.",
+      "camera": "Hold last safe camera; cancel pending request.",
+      "action": "Retry, cancel, choose low detail.",
+      "result": "Resume only if request is current; dispose stale resources.",
+      "controls": "Retry · Cancel · Low detail",
+      "choices": [
+        {
+          "label": "Retry",
+          "target": "10"
+        },
+        {
+          "label": "Cancel",
+          "target": "33"
+        },
+        {
+          "label": "Low detail / fallback",
+          "target": "34"
+        }
+      ],
+      "ref": "",
+      "panel": "panels/31.svg",
+      "existing_asset_candidates": [],
+      "production_requirement": "loading/recovery",
+      "additional_work": "Stable outgoing scene or neutral indicator, no false destination drawing.",
+      "desktop_target": "screens/31/desktop.png",
+      "mobile_target": "screens/31/mobile.png",
+      "design_status": "TODO",
+      "webgl_status": "REVIEW_REQUIRED",
+      "creative_approval": "PENDING",
+      "edge_work_orders": [
+        {
+          "edge_id": "31-01",
+          "label": "Retry",
+          "target": "10",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        },
+        {
+          "edge_id": "31-02",
+          "label": "Cancel",
+          "target": "33",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        },
+        {
+          "edge_id": "31-03",
+          "label": "Low detail / fallback",
+          "target": "34",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        }
+      ]
+    },
+    {
+      "id": "32",
+      "act": "Resilience",
+      "title": "Unbuilt or unverified scene",
+      "kind": "missing",
+      "visual": "Neutral slate: scene not produced yet; explicit status; optional permitted source description.",
+      "camera": "No fake fly-through or generic model presented as exact set.",
+      "action": "Read permitted source, skip to another available event, or report gap.",
+      "result": "Preserve story route and truthful status.",
+      "controls": "Read source · Next · Back",
+      "choices": [
+        {
+          "label": "Evidence",
+          "target": "28"
+        },
+        {
+          "label": "Next",
+          "target": "19"
+        },
+        {
+          "label": "Back",
+          "target": "33"
+        }
+      ],
+      "ref": "",
+      "panel": "panels/32.svg",
+      "existing_asset_candidates": [],
+      "production_requirement": "explicit missing geometry slate",
+      "additional_work": "Design clear unbuilt state. Count as recovery UI, not completed event geometry.",
+      "desktop_target": "screens/32/desktop.png",
+      "mobile_target": "screens/32/mobile.png",
+      "design_status": "TODO",
+      "webgl_status": "REVIEW_REQUIRED",
+      "creative_approval": "PENDING",
+      "edge_work_orders": [
+        {
+          "edge_id": "32-01",
+          "label": "Evidence",
+          "target": "28",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        },
+        {
+          "edge_id": "32-02",
+          "label": "Next",
+          "target": "19",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        },
+        {
+          "edge_id": "32-03",
+          "label": "Back",
+          "target": "33",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        }
+      ]
+    },
+    {
+      "id": "33",
+      "act": "Return",
+      "title": "Backtrack with continuity",
+      "kind": "route",
+      "visual": "Previous location breadcrumb and restored camera framing; no forced reset to home.",
+      "camera": "Return to exact saved camera if valid; otherwise labelled safe cut.",
+      "action": "Back, forward where available, or atlas.",
+      "result": "Restore title, state, camera, and prior focus; cancel stale loads.",
+      "controls": "Back · Atlas · Journal",
+      "choices": [
+        {
+          "label": "Restored scene",
+          "target": "16"
+        },
+        {
+          "label": "Atlas",
+          "target": "06"
+        },
+        {
+          "label": "Journal",
+          "target": "30"
+        }
+      ],
+      "ref": "",
+      "panel": "panels/33.svg",
+      "existing_asset_candidates": [],
+      "production_requirement": "backtracking and restored camera",
+      "additional_work": "Reuse saved actual scene, snapshot test before and after return.",
+      "desktop_target": "screens/33/desktop.png",
+      "mobile_target": "screens/33/mobile.png",
+      "design_status": "TODO",
+      "webgl_status": "REVIEW_REQUIRED",
+      "creative_approval": "PENDING",
+      "edge_work_orders": [
+        {
+          "edge_id": "33-01",
+          "label": "Restored scene",
+          "target": "16",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        },
+        {
+          "edge_id": "33-02",
+          "label": "Atlas",
+          "target": "06",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        },
+        {
+          "edge_id": "33-03",
+          "label": "Journal",
+          "target": "30",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        }
+      ]
+    },
+    {
+      "id": "34",
+      "act": "Resilience",
+      "title": "Still / low-motion mode",
+      "kind": "world",
+      "visual": "Accessible still study or text-only source view explicitly labeled; no claim of live 3D.",
+      "camera": "No forced motion.",
+      "action": "Continue, try WebGL again, or use keyboard navigation.",
+      "result": "Respect low-motion and device constraints while preserving story access.",
+      "controls": "Continue · Try 3D · Settings",
+      "choices": [
+        {
+          "label": "Continue",
+          "target": "15"
+        },
+        {
+          "label": "Try 3D",
+          "target": "31"
+        },
+        {
+          "label": "Settings",
+          "target": "36"
+        }
+      ],
+      "ref": "",
+      "panel": "panels/34.svg",
+      "existing_asset_candidates": [],
+      "production_requirement": "explicit still/text fallback",
+      "additional_work": "Use a verified permitted render labeled STILL; accessible alternate path, no live 3D claim.",
+      "desktop_target": "screens/34/desktop.png",
+      "mobile_target": "screens/34/mobile.png",
+      "design_status": "TODO",
+      "webgl_status": "REVIEW_REQUIRED",
+      "creative_approval": "PENDING",
+      "edge_work_orders": [
+        {
+          "edge_id": "34-01",
+          "label": "Continue",
+          "target": "15",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        },
+        {
+          "edge_id": "34-02",
+          "label": "Try 3D",
+          "target": "31",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        },
+        {
+          "edge_id": "34-03",
+          "label": "Settings",
+          "target": "36",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        }
+      ]
+    },
+    {
+      "id": "35",
+      "act": "Resilience",
+      "title": "Mobile exploration",
+      "kind": "mobile",
+      "visual": "Full-height canvas, thumb-friendly bottom sheet, one focused realm, no desktop panel wall.",
+      "camera": "Shorter optional motion; drag orbit, pinch zoom; no gesture-only actions.",
+      "action": "Tap object, open bottom sheet, or navigate via buttons.",
+      "result": "Same state machine and gates; adapt layout, not narrative.",
+      "controls": "Map · Inspect · Next · Back",
+      "choices": [
+        {
+          "label": "Inspect",
+          "target": "17"
+        },
+        {
+          "label": "Next",
+          "target": "19"
+        },
+        {
+          "label": "Map",
+          "target": "06"
+        }
+      ],
+      "ref": "",
+      "panel": "panels/35.svg",
+      "existing_asset_candidates": [
+        "universe_stage",
+        "asgard",
+        "stark_workshop"
+      ],
+      "production_requirement": "portrait adaptation of actual scene",
+      "additional_work": "One focused realm, reachable controls, touch and bottom sheet; no forced separate route.",
+      "desktop_target": "screens/35/desktop.png",
+      "mobile_target": "screens/35/mobile.png",
+      "design_status": "TODO",
+      "webgl_status": "REVIEW_REQUIRED",
+      "creative_approval": "PENDING",
+      "edge_work_orders": [
+        {
+          "edge_id": "35-01",
+          "label": "Inspect",
+          "target": "17",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        },
+        {
+          "edge_id": "35-02",
+          "label": "Next",
+          "target": "19",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        },
+        {
+          "edge_id": "35-03",
+          "label": "Map",
+          "target": "06",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        }
+      ]
+    },
+    {
+      "id": "36",
+      "act": "Return",
+      "title": "Settings and end of visit",
+      "kind": "settings",
+      "visual": "Neutral settings screen: motion, sound, detail, permissions, local progress and credits.",
+      "camera": "Static, return to previous position on close.",
+      "action": "Change preference, review permissions, or confirm reset.",
+      "result": "Revoking title clears inaccessible data; no silent reset or autoplay.",
+      "controls": "Save · Close · Reset confirmation",
+      "choices": [
+        {
+          "label": "Save / close",
+          "target": "33"
+        },
+        {
+          "label": "Return to entry",
+          "target": "03"
+        },
+        {
+          "label": "Map",
+          "target": "06"
+        }
+      ],
+      "ref": "",
+      "panel": "panels/36.svg",
+      "existing_asset_candidates": [],
+      "production_requirement": "settings, permission review and reset",
+      "additional_work": "No new model; confirm reset, motion/sound/detail controls and credits.",
+      "desktop_target": "screens/36/desktop.png",
+      "mobile_target": "screens/36/mobile.png",
+      "design_status": "TODO",
+      "webgl_status": "REVIEW_REQUIRED",
+      "creative_approval": "PENDING",
+      "edge_work_orders": [
+        {
+          "edge_id": "36-01",
+          "label": "Save / close",
+          "target": "33",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        },
+        {
+          "edge_id": "36-02",
+          "label": "Return to entry",
+          "target": "03",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        },
+        {
+          "edge_id": "36-03",
+          "label": "Map",
+          "target": "06",
+          "status": "TODO",
+          "design_artifact": null,
+          "webgl_evidence": null
+        }
+      ]
+    }
+  ]
+}
