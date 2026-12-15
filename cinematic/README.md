@@ -126,3 +126,14 @@ Rebuild with `../.venv/bin/python cinematic/build_director.py`.
 Individual camera and sound proposals remain subject to visual and mix review.
 The director's Reveal story beat control and timed preview expose the story
 on selection or at the proposed reveal time.
+
+## Score assembly
+
+Authored scene tracks now drive the active director score, with pilot and
+Westview overrides retained. Rebuild timed reels using
+`../.venv/bin/python cinematic/audio/render_reels.py --workers 4`.
+The worker setting defaults to one and is capped at four local encoders.
+Validate with `../.venv/bin/python cinematic/audio/validate_reels.py`.
+Listening and mix approval remain pending. Existing reels are replaced only
+after each individual encode succeeds. The manifest is replaced after all
+selected encodes finish. If interrupted, rerun the full command before review.

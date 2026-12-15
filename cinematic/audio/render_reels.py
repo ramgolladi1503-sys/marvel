@@ -5,6 +5,7 @@ import json
 import shutil
 import subprocess
 import wave
+from concurrent.futures import ThreadPoolExecutor, as_completed
 import numpy as np
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -26,6 +27,8 @@ for track in manifest['tracks']:
 
 parser = argparse.ArgumentParser()
 parser.add_argument('--path-id', action='append', default=[], help='Render only these path IDs')
+parser.add_argument('--workers', type=int, default=1, choices=range(1, 5),
+                    help='Concurrent local encoders, capped at four')
 args = parser.parse_args()
 known = {p['id'] for p in plan['paths']}
 if not set(args.path_id) <= known:
@@ -38,9 +41,7 @@ if args.path_id:
         raise RuntimeError('Partial rendering requires a complete existing manifest')
 else:
     rows = []
-for path in plan['paths']:
-    if args.path_id and path['id'] not in args.path_id:
-        continue
+def render(path):
     scenes = path['recap']
     chunks, previous, cursor = [], None, 0
     for i, scene in enumerate(scenes):
@@ -61,7 +62,7 @@ for path in plan['paths']:
         chunks.append((samples * 32767).astype('<i2'))
         previous = name
     if not chunks:
-        continue
+        return None
     target = REELS / (path['id'] + '.m4a')
     temp = REELS / (path['id'] + '.partial.m4a')
     command = [ffmpeg, '-v','error','-y','-f','s16le','-ar',str(rate),'-ac','2',
@@ -78,11 +79,23 @@ for path in plan['paths']:
         proc.kill()
         if temp.exists(): temp.unlink()
         raise
-    rows.append({'pathId':path['id'], 'file':target.name, 'durationSeconds':path['durationSeconds'],
-                 'cues':path['soundArc']})
+    return {'pathId':path['id'], 'file':target.name, 'durationSeconds':path['durationSeconds'],
+            'cues':path['soundArc']}
+
+selected = [p for p in plan['paths'] if not args.path_id or p['id'] in args.path_id]
+with ThreadPoolExecutor(max_workers=args.workers) as pool:
+    futures = [pool.submit(render, path) for path in selected]
+    for completed, future in enumerate(as_completed(futures), 1):
+        row = future.result()
+        if row:
+            rows.append(row)
+        if completed % 20 == 0:
+            print('Encoded', completed, 'of', len(selected), flush=True)
 rows.sort(key=lambda r: next(i for i,p in enumerate(plan['paths']) if p['id'] == r['pathId']))
-(REELS / 'manifest.json').write_text(json.dumps({
+manifest_temp = REELS / 'manifest.partial.json'
+manifest_temp.write_text(json.dumps({
     'status':'ORIGINAL_PROPOSED_SCORE_ASSEMBLY', 'format':'AAC stereo M4A',
     'note':'Timed reuse of original score studies. Listening and creative approval remain pending.',
     'paths':rows},indent=2)+'\n')
-print('Rendered',len(args.path_id) if args.path_id else len(rows),'timed score reels')
+manifest_temp.replace(REELS / 'manifest.json')
+print('Rendered', len(selected), 'timed score reels')

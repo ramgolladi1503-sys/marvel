@@ -13,6 +13,12 @@ probe = shutil.which('ffprobe')
 if not probe:
     raise RuntimeError('ffprobe is required')
 paths = {p['id']:p for p in plan['paths']}
+pilot = json.loads((root / 'cinematic/pilot_direction.json').read_text())
+westview = json.loads((root / 'cinematic/westview_direction.json').read_text())['scenes']
+for path in paths.values():
+    for scene in path['recap'] + path['observations']:
+        if scene['id'] not in pilot and scene['id'] not in westview and 'soundProposal' in scene:
+            assert scene['sound']['track'] == scene['soundProposal']['track'], scene['id']
 assert len(manifest['paths']) == len(paths) == 205
 
 def check(row):
@@ -30,7 +36,7 @@ def check(row):
 
 with ThreadPoolExecutor(max_workers=4) as pool:
     results = list(pool.map(check,manifest['paths']))
-report = {'status':'PASS','scope':'AAC stereo format and recap duration alignment',
+report = {'status':'PASS','scope':'AAC stereo format, recap duration and authored cue alignment',
           'reels':len(results),'listeningReview':'PENDING','paths':results}
 (out / 'cinematic-qa/reel-audit.json').write_text(json.dumps(report,indent=2)+'\n')
 print('Validated',len(results),'timed score reels')

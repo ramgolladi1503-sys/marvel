@@ -68,7 +68,9 @@ def framing(eid):
 def direct(eid, prev, nxt, offset):
     c = contracts[eid]; s = c['source']; detail = s['source_detail']
     override = overrides.get(eid, {})
-    cue = override.get('track', grammar.get('sceneScoreOverrides', {}).get(eid, choose(detail)))
+    fallback = grammar.get('sceneScoreOverrides', {}).get(eid, choose(detail))
+    cue = (override['track'] if override else fallback if eid in pilot
+           else individual[eid]['sound']['track'] if eid in individual else fallback)
     mode = ('emotional' if cue in ('reflection','resolve','arrival') else
             'temporal' if cue in ('wonder','tension') else 'observational')
     timing = grammar['timing']
