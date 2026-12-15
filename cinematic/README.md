@@ -190,3 +190,16 @@ No migration of existing artwork is required. Regenerate the queue with
 `../.venv/bin/python cinematic/build_art_queue.py` after changing the indexed
 artwork, then rerun its check and the coverage audit. Keep private review
 records on the project volume. No release or deployment is authorized.
+
+Private visual briefs are compiled with
+
+```sh
+../.venv/bin/python cinematic/build_visual_brief_index.py
+../.venv/bin/python cinematic/build_visual_brief_index.py --check
+../.venv/bin/python cinematic/test_visual_briefs_browser.py
+```
+
+Each batch is checked against source detail hashes, source pages and queue
+positions. The index rejects duplicate IDs and gaps in the covered queue prefix.
+Direction proposals appear in the director's desk. Manual-review entries carry
+no proposed staging. These records do not generate artwork or authorize release.

@@ -3,6 +3,7 @@ const $=id=>document.getElementById(id), el=(tag,t,cls)=>{const e=document.creat
 const btn=(t,fn)=>{const b=el('button',t);b.onclick=fn;return b;};
 let showHeld=false;
 let plan, map, chosen, scene, player, reelPlayer, runToken=0, frameMove, fadeTimer, revealTimer;
+let visualBriefs={};
 let sfxMap=null, sfxEnabled=false, sfxPlayer=null, sfxTimer;
 const sfxNames=new Set(['transition-soft','ambience-room','ambience-city','ambience-open','detail-paper','detail-mechanism']);
 function stopSfx(){
@@ -46,6 +47,14 @@ function render(keepRun=false){
   reelPlayer,el('p','Original score studies arranged to the proposed recap timing.','muted'));c.append(reel);
  rail('Ordered recap',chosen.recap);rail('Separate observations',chosen.observations);
  const s=scene,approach=plan.grammar.approaches[s.approach];
+ const brief=visualBriefs[s.id];
+ if(brief){
+  if(brief.status==='DIRECTION_PROPOSAL'){
+   c.append(section('Private visual proposal',brief.composition+' Camera · '+brief.camera+' Interaction · '+brief.interaction+' Sound · '+brief.soundOrReviewReason));
+  }else if(brief.status==='MANUAL_REVIEW'){
+   c.append(section('Visual direction · manual review',brief.soundOrReviewReason));
+  }
+ }
  const controls=el('div',null,'actions');
  controls.append(btn('Preview shot + score',()=>playRail(false)),
   btn('Preview recap + score',()=>playRail(true)),
@@ -115,6 +124,11 @@ $('review-held').onclick=()=>{showHeld=!showHeld;
  $('review-held').textContent=showHeld?'Held studies on':'Held studies off';
  $('review-held').setAttribute('aria-pressed',String(showHeld));if(scene)render();};
 $('search').oninput=links;
+fetch('../docs/preproduction/CINEMATIC_VISUAL_BRIEFS.json',{signal:AbortSignal.timeout(20000)})
+ .then(r=>{if(!r.ok)throw Error(r.status);return r.json();})
+ .then(m=>{if(m.version!==1||m.approval!=='PRIVATE_PROPOSALS_ONLY'||!m.events)throw Error('Invalid briefs');
+  visualBriefs=m.events;if(scene)render();})
+ .catch(()=>{/* Optional private proposals are unavailable. */});
 fetch('../docs/preproduction/cinematic-sfx/scene-cues.json',{signal:AbortSignal.timeout(20000)})
  .then(r=>{if(!r.ok)throw Error(r.status);return r.json();})
  .then(m=>{
