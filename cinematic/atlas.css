@@ -55,3 +55,7 @@ input[type=search],input[type=range]{width:min(100%,520px);background:var(--pane
 
 .focal{position:absolute;z-index:4;transform:translate(-50%,-50%);border:2px solid var(--gold);border-radius:50%;width:34px;height:34px;padding:0;background:#05081199;box-shadow:0 0 0 5px #e6b65e44;color:var(--gold)}
 .focal::after{content:"+";font-size:21px;line-height:1}
+
+.nav-link{font-size:13px;text-decoration:none;color:var(--text);background:#101a28;border:1px solid var(--line);border-radius:5px;padding:9px 15px}
+.nav-link:hover{border-color:var(--cyan)}
+@media(max-width:650px){.nav-link{font-size:12px;padding:6px 8px}}
