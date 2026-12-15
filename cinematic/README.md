@@ -203,3 +203,20 @@ Each batch is checked against source detail hashes, source pages and queue
 positions. The index rejects duplicate IDs and gaps in the covered queue prefix.
 Direction proposals appear in the director's desk. Manual-review entries carry
 no proposed staging. These records do not generate artwork or authorize release.
+
+### Private motion studies
+
+The atlas and director's desk link to `motion.html`. Four six-second
+H.264/AAC clips use existing held stills, a centered 2D zoom and proposed
+original score. They remain unapproved and do not demonstrate 3D geometry.
+Playback is opt-in.
+
+```sh
+../.venv/bin/python cinematic/render_motion_studies.py --render
+../.venv/bin/python cinematic/validate_motion_studies.py
+../.venv/bin/python cinematic/test_motion_browser.py
+```
+
+Rendering requires ffmpeg and ffprobe. Re-rendering replaces the four private
+clips and their hash manifest. Review source fidelity and sound before any
+further use. The original source images remain on hold.

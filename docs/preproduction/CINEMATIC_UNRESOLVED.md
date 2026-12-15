@@ -63,3 +63,11 @@ The remaining proposals have no independent founder approval.
 The artwork release gate currently authorizes no production release.
 The scene effects are silent by default. The director's desk offers an
 explicit opt-in sound control. Audio and framing remain review proposals.
+
+### Private motion studies
+
+Four held stills have six-second 2D motion previews with proposed score.
+The clips are linked from the motion study viewer and remain unapproved.
+The validation checks verify file hashes and stream metadata. Browser playback
+checks verify the controls and dimensions. Source fidelity and listening
+approval remain outstanding.
