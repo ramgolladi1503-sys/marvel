@@ -1186,135 +1186,135 @@ Source page 17 · title permission w7 · duration 7.0 s · REVIEW_REQUIRED.
 
 #### w7-5 · Helicopters destroy his home
 
-Source page 17 · title permission w7 · duration 8.5 s · UNBUILT.
+Source page 17 · title permission w7 · duration 8.5 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Malibu · Stark cliff residence.
 - Progression [2.0, 5.0] s. Frame the relationship in Malibu · Stark cliff residence. Keep the source subject in view. Use a gentle push and extend the reaction hold. Reveal Helicopters destroy his home.
 - End [5.0, 8.5] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [arrival](cinematic-audio/arrival.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next w7-6.
+- Artwork docs/preproduction/cinematic-art/stark/diorama/w7-5-horizontal.png. Next w7-6.
 
 #### w7-6 · Harley helps Tony
 
-Source page 17 · title permission w7 · duration 7.0 s · UNBUILT.
+Source page 17 · title permission w7 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Frame the source setting with a stable horizon. Keep Harley as the attention anchor. Use a restrained push and a clean cut. Reveal Harley helps Tony.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next w7-7.
+- Artwork docs/preproduction/cinematic-art/stark/diorama/w7-6-horizontal.png. Next w7-7.
 
 #### w7-7 · Tony exposes Trevor’s performance
 
-Source page 17 · title permission w7 · duration 7.0 s · UNBUILT.
+Source page 17 · title permission w7 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Frame the source setting with a stable horizon. Keep the source subject in view. Use a restrained push and a clean cut. Reveal Tony exposes Trevor’s performance.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next w7-8.
+- Artwork docs/preproduction/cinematic-art/stark/diorama/w7-7-horizontal.png. Next w7-8.
 
 #### w7-8 · Killian captures Pepper
 
-Source page 17 · title permission w7 · duration 7.0 s · UNBUILT.
+Source page 17 · title permission w7 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Frame the source setting with a stable horizon. Keep the source subject in view. Use a restrained push and a clean cut. Reveal Killian captures Pepper.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next w7-9.
+- Artwork docs/preproduction/cinematic-art/stark/diorama/w7-8-horizontal.png. Next w7-9.
 
 #### w7-9 · Pepper gains Extremis
 
-Source page 17 · title permission w7 · duration 7.0 s · UNBUILT.
+Source page 17 · title permission w7 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Frame the source setting with a stable horizon. Keep the source subject in view. Use a restrained push and a clean cut. Reveal Pepper gains Extremis.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next w7-10.
+- Artwork docs/preproduction/cinematic-art/stark/diorama/w7-9-horizontal.png. Next w7-10.
 
 #### w7-10 · Pepper defeats Killian
 
-Source page 17 · title permission w7 · duration 7.0 s · UNBUILT.
+Source page 17 · title permission w7 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Frame the source setting with a stable horizon. Keep the source subject in view. Use a restrained push and a clean cut. Reveal Pepper defeats Killian.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Fade score; return to the story index.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next end of this rail.
+- Artwork docs/preproduction/cinematic-art/stark/diorama/w7-10-horizontal.png. Next end of this rail.
 
 ### Separate observations
 
 #### w7-s1 · Killian waits alone
 
-Source page 17 · title permission w7 · duration 7.0 s · UNBUILT.
+Source page 17 · title permission w7 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Bern rooftop.
 - Progression [2.0, 5.0] s. Frame Bern rooftop with a stable horizon. Keep the source subject in view. Use a restrained push and a clean cut. Reveal Killian waits alone.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Fade score; return to the story index.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next end of this rail.
+- Artwork docs/preproduction/cinematic-art/stark/diorama/w7-s1-horizontal.png. Next end of this rail.
 
 #### w7-s2 · Rhodey discusses the attacks
 
-Source page 17 · title permission w7 · duration 7.0 s · UNBUILT.
+Source page 17 · title permission w7 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Restaurant.
 - Progression [2.0, 5.0] s. Establish Restaurant in a wide frame. Keep the source subject in view. Reveal the beat on the cut, then hold. Reveal Rhodey discusses the attacks.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Fade score; return to the story index.
 - Sound [tension](cinematic-audio/tension.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next end of this rail.
+- Artwork docs/preproduction/cinematic-art/stark/diorama/w7-s2-horizontal.png. Next end of this rail.
 
 #### w7-s3 · Harley finds the armour
 
-Source page 17 · title permission w7 · duration 7.0 s · UNBUILT.
+Source page 17 · title permission w7 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Garage.
 - Progression [2.0, 5.0] s. Frame Garage with a stable horizon. Keep Harley as the attention anchor. Use a restrained push and a clean cut. Reveal Harley finds the armour.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Fade score; return to the story index.
 - Sound [discovery](cinematic-audio/discovery.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next end of this rail.
+- Artwork docs/preproduction/cinematic-art/stark/diorama/w7-s3-horizontal.png. Next end of this rail.
 
 #### w7-s4 · Trevor steps out of character
 
-Source page 17 · title permission w7 · duration 7.0 s · UNBUILT.
+Source page 17 · title permission w7 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Miami mansion.
 - Progression [2.0, 5.0] s. Frame Miami mansion with a stable horizon. Keep the source subject in view. Use a restrained push and a clean cut. Reveal Trevor steps out of character.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Fade score; return to the story index.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next end of this rail.
+- Artwork docs/preproduction/cinematic-art/stark/diorama/w7-s4-horizontal.png. Next end of this rail.
 
 #### w7-s5 · Savin takes the president
 
-Source page 17 · title permission w7 · duration 7.0 s · UNBUILT.
+Source page 17 · title permission w7 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Airliner.
 - Progression [2.0, 5.0] s. Frame Airliner with a stable horizon. Keep Savin as the attention anchor. Use a restrained push and a clean cut. Reveal Savin takes the president.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Fade score; return to the story index.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next end of this rail.
+- Artwork docs/preproduction/cinematic-art/stark/diorama/w7-s5-horizontal.png. Next end of this rail.
 
 #### w7-s6 · Tony calls in spare suits
 
-Source page 17 · title permission w7 · duration 7.0 s · UNBUILT.
+Source page 17 · title permission w7 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Docks.
 - Progression [2.0, 5.0] s. Frame Docks with a stable horizon. Keep the source subject in view. Use a restrained push and a clean cut. Reveal Tony calls in spare suits.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Fade score; return to the story index.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next end of this rail.
+- Artwork docs/preproduction/cinematic-art/stark/diorama/w7-s6-horizontal.png. Next end of this rail.
 
 #### w7-s7 · Surgeons remove the fragments
 
-Source page 17 · title permission w7 · duration 7.0 s · UNBUILT.
+Source page 17 · title permission w7 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Operating room.
 - Progression [2.0, 5.0] s. Frame Operating room with a stable horizon. Keep the source subject in view. Use a restrained push and a clean cut. Reveal Surgeons remove the fragments.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Fade score; return to the story index.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next end of this rail.
+- Artwork docs/preproduction/cinematic-art/stark/diorama/w7-s7-horizontal.png. Next end of this rail.
 
 ## w8 · Thor: The Dark World
 
@@ -1866,23 +1866,23 @@ Score progression 0s transition.
 
 #### w11-1 · Avengers recover the sceptre
 
-Source page 21 · title permission w11 · duration 7.0 s · UNBUILT.
+Source page 21 · title permission w11 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Frame the source setting with a stable horizon. Keep the source subject in view. Use a restrained push and a clean cut. Reveal Avengers recover the sceptre.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next w11-2.
+- Artwork docs/preproduction/cinematic-art/stark/diorama/w11-1-horizontal.png. Next w11-2.
 
 #### w11-2 · Wanda shows Tony a nightmare
 
-Source page 21 · title permission w11 · duration 7.0 s · UNBUILT.
+Source page 21 · title permission w11 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Frame the source setting with a stable horizon. Keep the source subject in view. Use a restrained push and a clean cut. Reveal Wanda shows Tony a nightmare.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next w11-3.
+- Artwork docs/preproduction/cinematic-art/stark/diorama/w11-2-horizontal.png. Next w11-3.
 
 #### w11-3 · Tony enlists Bruce
 
@@ -1896,105 +1896,105 @@ Source page 21 · title permission w11 · duration 7.0 s · REVIEW_REQUIRED.
 
 #### w11-4 · Ultron awakens
 
-Source page 21 · title permission w11 · duration 7.0 s · UNBUILT.
+Source page 21 · title permission w11 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Frame the source setting with a stable horizon. Keep the source subject in view. Use a restrained push and a clean cut. Reveal Ultron awakens.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next w11-5.
+- Artwork docs/preproduction/cinematic-art/stark/diorama/w11-4-horizontal.png. Next w11-5.
 
 #### w11-5 · Ultron recruits the twins
 
-Source page 21 · title permission w11 · duration 7.0 s · UNBUILT.
+Source page 21 · title permission w11 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Frame the source setting with a stable horizon. Keep the source subject in view. Use a restrained push and a clean cut. Reveal Ultron recruits the twins.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next w11-6.
+- Artwork docs/preproduction/cinematic-art/stark/diorama/w11-5-horizontal.png. Next w11-6.
 
 #### w11-6 · Wanda reads his intentions
 
-Source page 21 · title permission w11 · duration 7.0 s · UNBUILT.
+Source page 21 · title permission w11 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Frame the source setting with a stable horizon. Keep the source subject in view. Use a restrained push and a clean cut. Reveal Wanda reads his intentions.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next w11-7.
+- Artwork docs/preproduction/cinematic-art/stark/diorama/w11-6-horizontal.png. Next w11-7.
 
 #### w11-7 · The twins defect
 
-Source page 21 · title permission w11 · duration 7.0 s · UNBUILT.
+Source page 21 · title permission w11 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Frame the source setting with a stable horizon. Keep the source subject in view. Use a restrained push and a clean cut. Reveal The twins defect.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next w11-8.
+- Artwork docs/preproduction/cinematic-art/stark/diorama/w11-7-horizontal.png. Next w11-8.
 
 #### w11-8 · Thor energizes Vision
 
-Source page 21 · title permission w11 · duration 7.0 s · UNBUILT.
+Source page 21 · title permission w11 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Frame the source setting with a stable horizon. Keep the source subject in view. Use a restrained push and a clean cut. Reveal Thor energizes Vision.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next w11-9.
+- Artwork docs/preproduction/cinematic-art/stark/diorama/w11-8-horizontal.png. Next w11-9.
 
 #### w11-9 · Ultron lifts Sokovia
 
-Source page 21 · title permission w11 · duration 7.0 s · UNBUILT.
+Source page 21 · title permission w11 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Sokovia · Lifted city.
 - Progression [2.0, 5.0] s. Frame Sokovia · Lifted city with a stable horizon. Keep the source subject in view. Use a restrained push and a clean cut. Reveal Ultron lifts Sokovia.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next w11-10.
+- Artwork docs/preproduction/cinematic-art/stark/diorama/w11-9-horizontal.png. Next w11-10.
 
 #### w11-10 · Pietro shields Clint
 
-Source page 21 · title permission w11 · duration 7.0 s · UNBUILT.
+Source page 21 · title permission w11 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Sokovia · Lifted city.
 - Progression [2.0, 5.0] s. Frame Sokovia · Lifted city with a stable horizon. Keep the source subject in view. Use a restrained push and a clean cut. Reveal Pietro shields Clint.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next w11-11.
+- Artwork docs/preproduction/cinematic-art/stark/diorama/w11-10-horizontal.png. Next w11-11.
 
 #### w11-11 · Avengers destroy the falling city
 
-Source page 21 · title permission w11 · duration 7.0 s · UNBUILT.
+Source page 21 · title permission w11 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Sokovia · Lifted city.
 - Progression [2.0, 5.0] s. Frame Sokovia · Lifted city with a stable horizon. Keep the source subject in view. Use a restrained push and a clean cut. Reveal Avengers destroy the falling city.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Fade score; return to the story index.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next end of this rail.
+- Artwork docs/preproduction/cinematic-art/stark/diorama/w11-11-horizontal.png. Next end of this rail.
 
 ### Separate observations
 
 #### w11-s1 · Steve shifts the hammer slightly
 
-Source page 21 · title permission w11 · duration 7.0 s · UNBUILT.
+Source page 21 · title permission w11 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Party.
 - Progression [2.0, 5.0] s. Frame Party with a stable horizon. Keep the source subject in view. Use a restrained push and a clean cut. Reveal Steve shifts the hammer slightly.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Fade score; return to the story index.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next end of this rail.
+- Artwork docs/preproduction/cinematic-art/stark/diorama/w11-s1-horizontal.png. Next end of this rail.
 
 #### w11-s2 · Ultron injures Klaue
 
-Source page 21 · title permission w11 · duration 7.0 s · UNBUILT.
+Source page 21 · title permission w11 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Salvage yard.
 - Progression [2.0, 5.0] s. Frame Salvage yard with a stable horizon. Keep the source subject in view. Use a restrained push and a clean cut. Reveal Ultron injures Klaue.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Fade score; return to the story index.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next end of this rail.
+- Artwork docs/preproduction/cinematic-art/stark/diorama/w11-s2-horizontal.png. Next end of this rail.
 
 #### w11-s3 · Tony calls Veronica
 
@@ -2008,33 +2008,33 @@ Source page 21 · title permission w11 · duration 7.0 s · UNBUILT.
 
 #### w11-s4 · The team meets Clint’s family
 
-Source page 21 · title permission w11 · duration 8.5 s · UNBUILT.
+Source page 21 · title permission w11 · duration 8.5 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Farm.
 - Progression [2.0, 5.0] s. Frame the relationship in Farm. Keep The team as the attention anchor. Use a gentle push and extend the reaction hold. Reveal The team meets Clint’s family.
 - End [5.0, 8.5] s. Hold the consequence, then wait for the visitor. Fade score; return to the story index.
 - Sound [arrival](cinematic-audio/arrival.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next end of this rail.
+- Artwork docs/preproduction/cinematic-art/stark/diorama/w11-s4-horizontal.png. Next end of this rail.
 
 #### w11-s5 · Thor examines a vision
 
-Source page 21 · title permission w11 · duration 7.0 s · UNBUILT.
+Source page 21 · title permission w11 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Cave.
 - Progression [2.0, 5.0] s. Frame Cave with a stable horizon. Keep the source subject in view. Use a restrained push and a clean cut. Reveal Thor examines a vision.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Fade score; return to the story index.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next end of this rail.
+- Artwork docs/preproduction/cinematic-art/stark/diorama/w11-s5-horizontal.png. Next end of this rail.
 
 #### w11-s6 · Vision hands Thor his hammer
 
-Source page 21 · title permission w11 · duration 7.0 s · UNBUILT.
+Source page 21 · title permission w11 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Lab.
 - Progression [2.0, 5.0] s. Frame Lab with a stable horizon. Keep the source subject in view. Use a restrained push and a clean cut. Reveal Vision hands Thor his hammer.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Fade score; return to the story index.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next end of this rail.
+- Artwork docs/preproduction/cinematic-art/stark/diorama/w11-s6-horizontal.png. Next end of this rail.
 
 #### w11-s7 · Vision discusses mortality with Ultron
 
@@ -2056,33 +2056,33 @@ Score progression 0s transition → 7.0s resolve → 15.5s discovery → 29.5s t
 
 #### w12-1 · Scott loses his job
 
-Source page 22 · title permission w12 · duration 7.0 s · UNBUILT.
+Source page 22 · title permission w12 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Frame the source setting with a stable horizon. Keep Scott as the attention anchor. Use a restrained push and a clean cut. Reveal Scott loses his job.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next w12-2.
+- Artwork docs/preproduction/cinematic-art/stark/diorama/w12-1-horizontal.png. Next w12-2.
 
 #### w12-2 · Scott accepts a burglary
 
-Source page 22 · title permission w12 · duration 8.5 s · UNBUILT.
+Source page 22 · title permission w12 · duration 8.5 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Frame the relationship in the source setting. Keep Scott as the attention anchor. Use a gentle push and extend the reaction hold. Reveal Scott accepts a burglary.
 - End [5.0, 8.5] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [resolve](cinematic-audio/resolve.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next w12-3.
+- Artwork docs/preproduction/cinematic-art/stark/diorama/w12-2-horizontal.png. Next w12-3.
 
 #### w12-3 · Scott finds a shrinking suit
 
-Source page 22 · title permission w12 · duration 7.0 s · UNBUILT.
+Source page 22 · title permission w12 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Frame the source setting with a stable horizon. Keep Scott as the attention anchor. Use a restrained push and a clean cut. Reveal Scott finds a shrinking suit.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [discovery](cinematic-audio/discovery.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next w12-4.
+- Artwork docs/preproduction/cinematic-art/stark/diorama/w12-3-horizontal.png. Next w12-4.
 
 #### w12-4 · Hank reveals the test
 
@@ -2096,135 +2096,135 @@ Source page 22 · title permission w12 · duration 7.0 s · REVIEW_REQUIRED.
 
 #### w12-5 · Hope trains Scott
 
-Source page 22 · title permission w12 · duration 7.0 s · UNBUILT.
+Source page 22 · title permission w12 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Frame the source setting with a stable horizon. Keep the source subject in view. Use a restrained push and a clean cut. Reveal Hope trains Scott.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next w12-6.
+- Artwork docs/preproduction/cinematic-art/stark/diorama/w12-5-horizontal.png. Next w12-6.
 
 #### w12-6 · Cross threatens Cassie
 
-Source page 22 · title permission w12 · duration 7.0 s · UNBUILT.
+Source page 22 · title permission w12 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Establish the source setting in a wide frame. Keep the source subject in view. Reveal the beat on the cut, then hold. Reveal Cross threatens Cassie.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [tension](cinematic-audio/tension.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next w12-7.
+- Artwork docs/preproduction/cinematic-art/stark/diorama/w12-6-horizontal.png. Next w12-7.
 
 #### w12-7 · Scott shrinks beyond the regulator
 
-Source page 22 · title permission w12 · duration 7.0 s · UNBUILT.
+Source page 22 · title permission w12 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Frame the source setting with a stable horizon. Keep the source subject in view. Use a restrained push and a clean cut. Reveal Scott shrinks beyond the regulator.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next w12-8.
+- Artwork docs/preproduction/cinematic-art/stark/diorama/w12-7-horizontal.png. Next w12-8.
 
 #### w12-8 · Yellowjacket’s suit fails
 
-Source page 22 · title permission w12 · duration 7.0 s · UNBUILT.
+Source page 22 · title permission w12 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Frame the source setting with a stable horizon. Keep the source subject in view. Use a restrained push and a clean cut. Reveal Yellowjacket’s suit fails.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next w12-9.
+- Artwork docs/preproduction/cinematic-art/stark/diorama/w12-8-horizontal.png. Next w12-9.
 
 #### w12-9 · Scott enlarges himself
 
-Source page 22 · title permission w12 · duration 7.0 s · UNBUILT.
+Source page 22 · title permission w12 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Frame the source setting with a stable horizon. Keep the source subject in view. Use a restrained push and a clean cut. Reveal Scott enlarges himself.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next w12-10.
+- Artwork docs/preproduction/cinematic-art/stark/diorama/w12-9-horizontal.png. Next w12-10.
 
 #### w12-10 · Hank revisits Janet’s fate
 
-Source page 22 · title permission w12 · duration 8.5 s · UNBUILT.
+Source page 22 · title permission w12 · duration 8.5 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Frame the relationship in the source setting. Keep the source subject in view. Use a gentle push and extend the reaction hold. Reveal Hank revisits Janet’s fate.
 - End [5.0, 8.5] s. Hold the consequence, then wait for the visitor. Fade score; return to the story index.
 - Sound [arrival](cinematic-audio/arrival.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next end of this rail.
+- Artwork docs/preproduction/cinematic-art/stark/diorama/w12-10-horizontal.png. Next end of this rail.
 
 ### Separate observations
 
 #### w12-s1 · Scott takes a farewell punch
 
-Source page 22 · title permission w12 · duration 8.5 s · UNBUILT.
+Source page 22 · title permission w12 · duration 8.5 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Prison.
 - Progression [2.0, 5.0] s. Frame the relationship in Prison. Keep Scott as the attention anchor. Use a gentle push and extend the reaction hold. Reveal Scott takes a farewell punch.
 - End [5.0, 8.5] s. Hold the consequence, then wait for the visitor. Fade score; return to the story index.
 - Sound [resolve](cinematic-audio/resolve.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next end of this rail.
+- Artwork docs/preproduction/cinematic-art/stark/diorama/w12-s1-horizontal.png. Next end of this rail.
 
 #### w12-s2 · Cassie receives an unusual toy
 
-Source page 22 · title permission w12 · duration 7.0 s · UNBUILT.
+Source page 22 · title permission w12 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Birthday.
 - Progression [2.0, 5.0] s. Frame Birthday with a stable horizon. Keep the source subject in view. Use a restrained push and a clean cut. Reveal Cassie receives an unusual toy.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Fade score; return to the story index.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next end of this rail.
+- Artwork docs/preproduction/cinematic-art/stark/diorama/w12-s2-horizontal.png. Next end of this rail.
 
 #### w12-s3 · Scott finds a suit in the safe
 
-Source page 22 · title permission w12 · duration 7.0 s · UNBUILT.
+Source page 22 · title permission w12 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting House.
 - Progression [2.0, 5.0] s. Frame House with a stable horizon. Keep Scott as the attention anchor. Use a restrained push and a clean cut. Reveal Scott finds a suit in the safe.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Fade score; return to the story index.
 - Sound [discovery](cinematic-audio/discovery.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next end of this rail.
+- Artwork docs/preproduction/cinematic-art/stark/diorama/w12-s3-horizontal.png. Next end of this rail.
 
 #### w12-s4 · Hope demonstrates a punch
 
-Source page 22 · title permission w12 · duration 7.0 s · UNBUILT.
+Source page 22 · title permission w12 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Training room.
 - Progression [2.0, 5.0] s. Frame Training room with a stable horizon. Keep the source subject in view. Use a restrained push and a clean cut. Reveal Hope demonstrates a punch.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Fade score; return to the story index.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next end of this rail.
+- Artwork docs/preproduction/cinematic-art/stark/diorama/w12-s4-horizontal.png. Next end of this rail.
 
 #### w12-s5 · Sam spots Scott
 
-Source page 22 · title permission w12 · duration 7.0 s · UNBUILT.
+Source page 22 · title permission w12 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Avengers compound.
 - Progression [2.0, 5.0] s. Frame Avengers compound with a stable horizon. Keep the source subject in view. Use a restrained push and a clean cut. Reveal Sam spots Scott.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Fade score; return to the story index.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next end of this rail.
+- Artwork docs/preproduction/cinematic-art/stark/diorama/w12-s5-horizontal.png. Next end of this rail.
 
 #### w12-s6 · A toy train changes size
 
-Source page 22 · title permission w12 · duration 7.0 s · UNBUILT.
+Source page 22 · title permission w12 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Bedroom.
 - Progression [2.0, 5.0] s. Frame Bedroom with a stable horizon. Keep the source subject in view. Use a restrained push and a clean cut. Reveal A toy train changes size.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Fade score; return to the story index.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next end of this rail.
+- Artwork docs/preproduction/cinematic-art/stark/diorama/w12-s6-horizontal.png. Next end of this rail.
 
 #### w12-s7 · Hank shows Hope a prototype
 
-Source page 22 · title permission w12 · duration 7.0 s · UNBUILT.
+Source page 22 · title permission w12 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Vault.
 - Progression [2.0, 5.0] s. Frame Vault with a stable horizon. Keep the source subject in view. Use a restrained push and a clean cut. Reveal Hank shows Hope a prototype.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Fade score; return to the story index.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next end of this rail.
+- Artwork docs/preproduction/cinematic-art/stark/diorama/w12-s7-horizontal.png. Next end of this rail.
 
 ## w13 · Captain America: Civil War
 
@@ -2236,13 +2236,13 @@ Score progression 0s transition → 63.0s tension → 70.0s transition.
 
 #### w13-1 · Lagos blast kills civilians
 
-Source page 23 · title permission w13 · duration 7.0 s · UNBUILT.
+Source page 23 · title permission w13 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Frame the source setting with a stable horizon. Keep the source subject in view. Use a restrained push and a clean cut. Reveal Lagos blast kills civilians.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next w13-2.
+- Artwork docs/preproduction/cinematic-art/stark/diorama/w13-1-horizontal.png. Next w13-2.
 
 #### w13-2 · Governments demand oversight
 
@@ -2256,93 +2256,93 @@ Source page 23 · title permission w13 · duration 7.0 s · REVIEW_REQUIRED.
 
 #### w13-3 · Steve refuses to sign
 
-Source page 23 · title permission w13 · duration 7.0 s · UNBUILT.
+Source page 23 · title permission w13 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Frame the source setting with a stable horizon. Keep the source subject in view. Use a restrained push and a clean cut. Reveal Steve refuses to sign.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next w13-4.
+- Artwork docs/preproduction/cinematic-art/stark/diorama/w13-3-horizontal.png. Next w13-4.
 
 #### w13-4 · Zemo frames Bucky
 
-Source page 23 · title permission w13 · duration 7.0 s · UNBUILT.
+Source page 23 · title permission w13 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Frame the source setting with a stable horizon. Keep the source subject in view. Use a restrained push and a clean cut. Reveal Zemo frames Bucky.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next w13-5.
+- Artwork docs/preproduction/cinematic-art/stark/diorama/w13-4-horizontal.png. Next w13-5.
 
 #### w13-5 · T’Challa pursues Bucky
 
-Source page 23 · title permission w13 · duration 7.0 s · UNBUILT.
+Source page 23 · title permission w13 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Frame the source setting with a stable horizon. Keep the source subject in view. Use a restrained push and a clean cut. Reveal T’Challa pursues Bucky.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next w13-6.
+- Artwork docs/preproduction/cinematic-art/stark/diorama/w13-5-horizontal.png. Next w13-6.
 
 #### w13-6 · Zemo triggers conditioning
 
-Source page 23 · title permission w13 · duration 7.0 s · UNBUILT.
+Source page 23 · title permission w13 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Frame the source setting with a stable horizon. Keep the source subject in view. Use a restrained push and a clean cut. Reveal Zemo triggers conditioning.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next w13-7.
+- Artwork docs/preproduction/cinematic-art/stark/diorama/w13-6-horizontal.png. Next w13-7.
 
 #### w13-7 · Steve intervenes
 
-Source page 23 · title permission w13 · duration 7.0 s · UNBUILT.
+Source page 23 · title permission w13 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Frame the source setting with a stable horizon. Keep the source subject in view. Use a restrained push and a clean cut. Reveal Steve intervenes.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next w13-8.
+- Artwork docs/preproduction/cinematic-art/stark/diorama/w13-7-horizontal.png. Next w13-8.
 
 #### w13-8 · Teams clash at Leipzig
 
-Source page 23 · title permission w13 · duration 7.0 s · UNBUILT.
+Source page 23 · title permission w13 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Leipzig · Airport confrontation.
 - Progression [2.0, 5.0] s. Frame Leipzig · Airport confrontation with a stable horizon. Keep the source subject in view. Use a restrained push and a clean cut. Reveal Teams clash at Leipzig.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next w13-9.
+- Artwork docs/preproduction/cinematic-art/stark/diorama/w13-8-horizontal.png. Next w13-9.
 
 #### w13-9 · Zemo shows the murder footage
 
-Source page 23 · title permission w13 · duration 7.0 s · UNBUILT.
+Source page 23 · title permission w13 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Frame the source setting with a stable horizon. Keep the source subject in view. Use a restrained push and a clean cut. Reveal Zemo shows the murder footage.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next w13-10.
+- Artwork docs/preproduction/cinematic-art/stark/diorama/w13-9-horizontal.png. Next w13-10.
 
 #### w13-10 · Tony attacks Bucky
 
-Source page 23 · title permission w13 · duration 7.0 s · UNBUILT.
+Source page 23 · title permission w13 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Establish the source setting in a wide frame. Keep the source subject in view. Reveal the beat on the cut, then hold. Reveal Tony attacks Bucky.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [tension](cinematic-audio/tension.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next w13-11.
+- Artwork docs/preproduction/cinematic-art/stark/diorama/w13-10-horizontal.png. Next w13-11.
 
 #### w13-11 · Steve abandons his shield
 
-Source page 23 · title permission w13 · duration 7.0 s · UNBUILT.
+Source page 23 · title permission w13 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Setting unresolved; isolated artifact insert only.
 - Progression [2.0, 5.0] s. Frame Setting unresolved; isolated artifact insert only with a stable horizon. Keep the source subject in view. Use a restrained push and a clean cut. Reveal Steve abandons his shield.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Fade score; return to the story index.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next end of this rail.
+- Artwork docs/preproduction/cinematic-art/stark/diorama/w13-11-horizontal.png. Next end of this rail.
 
 ### Separate observations
 
@@ -6556,13 +6556,13 @@ Source page 45 · title permission w35 · duration 7.0 s · UNBUILT.
 
 #### w35-10 · Sam invokes Betty
 
-Source page 45 · title permission w35 · duration 7.0 s · UNBUILT.
+Source page 45 · title permission w35 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Frame the source setting with a stable horizon. Keep the source subject in view. Use a restrained push and a clean cut. Reveal Sam invokes Betty.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next w35-11.
+- Artwork docs/preproduction/cinematic-art/worlds/diorama/sam-invokes-betty.png. Next w35-11.
 
 #### w35-11 · Ross regains control
 
@@ -7326,13 +7326,13 @@ Source page 49 · title permission w39.1 · duration 7.0 s · UNBUILT.
 
 #### w39.1-7 · Someone watches the broadcast
 
-Source page 49 · title permission w39.1 · duration 7.0 s · UNBUILT.
+Source page 49 · title permission w39.1 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Frame the source setting with a stable horizon. Keep the source subject in view. Use a restrained push and a clean cut. Reveal Someone watches the broadcast.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Fade score; return to the story index.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next end of this rail.
+- Artwork docs/preproduction/cinematic-art/series/diorama/w39.1-7.png. Next end of this rail.
 
 ### Separate observations
 
@@ -7356,23 +7356,23 @@ Score progression 0s transition → 14.0s wonder → 21.0s transition.
 
 #### w39.2-1 · A toy helicopter appears
 
-Source page 50 · title permission w39.2 · duration 7.0 s · UNBUILT.
+Source page 50 · title permission w39.2 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Frame the source setting with a stable horizon. Keep the source subject in view. Use a restrained push and a clean cut. Reveal A toy helicopter appears.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next w39.2-2.
+- Artwork docs/preproduction/cinematic-art/series/diorama/w39.2-1.png. Next w39.2-2.
 
 #### w39.2-2 · Vision swallows gum
 
-Source page 50 · title permission w39.2 · duration 7.0 s · UNBUILT.
+Source page 50 · title permission w39.2 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Frame the source setting with a stable horizon. Keep the source subject in view. Use a restrained push and a clean cut. Reveal Vision swallows gum.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next w39.2-3.
+- Artwork docs/preproduction/cinematic-art/series/diorama/w39.2-2.png. Next w39.2-3.
 
 #### w39.2-3 · His act exposes real magic
 
@@ -7446,13 +7446,13 @@ Score progression 0s transition → 21.0s reflection → 29.5s transition.
 
 #### w39.3-1 · Wanda’s pregnancy accelerates
 
-Source page 51 · title permission w39.3 · duration 7.0 s · UNBUILT.
+Source page 51 · title permission w39.3 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Frame the source setting with a stable horizon. Keep the source subject in view. Use a restrained push and a clean cut. Reveal Wanda’s pregnancy accelerates.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next w39.3-2.
+- Artwork docs/preproduction/cinematic-art/series/diorama/w39.3-1.png. Next w39.3-2.
 
 #### w39.3-2 · The house malfunctions
 
@@ -7476,13 +7476,13 @@ Source page 51 · title permission w39.3 · duration 7.0 s · UNBUILT.
 
 #### w39.3-4 · Wanda remembers Pietro
 
-Source page 51 · title permission w39.3 · duration 8.5 s · UNBUILT.
+Source page 51 · title permission w39.3 · duration 8.5 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Frame the relationship in the source setting. Keep the source subject in view. Use a gentle push and extend the reaction hold. Reveal Wanda remembers Pietro.
 - End [5.0, 8.5] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [reflection](cinematic-audio/reflection.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next w39.3-5.
+- Artwork docs/preproduction/cinematic-art/series/diorama/w39.3-4.png. Next w39.3-5.
 
 #### w39.3-5 · Geraldine mentions Ultron
 
@@ -7572,7 +7572,7 @@ Source page 52 · title permission w39.4 · duration 7.0 s · REVIEW_REQUIRED.
 - Progression [2.0, 5.0] s. Frame the source setting with a stable horizon. Keep the source subject in view. Use a restrained push and a clean cut. Reveal Darcy detects a broadcast.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork docs/preproduction/cinematic-art/worlds/diorama/darcy-detects-broadcast.png. Next w39.4-6.
+- Artwork docs/preproduction/cinematic-art/series/diorama/w39.4-5.png. Next w39.4-6.
 
 #### w39.4-6 · Agents identify residents
 
@@ -7598,13 +7598,13 @@ Source page 52 · title permission w39.4 · duration 7.0 s · UNBUILT.
 
 #### w39.4-s1 · Monica searches for Maria
 
-Source page 52 · title permission w39.4 · duration 7.0 s · UNBUILT.
+Source page 52 · title permission w39.4 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Hospital.
 - Progression [2.0, 5.0] s. Frame Hospital with a stable horizon. Keep the source subject in view. Use a restrained push and a clean cut. Reveal Monica searches for Maria.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Fade score; return to the story index.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next end of this rail.
+- Artwork docs/preproduction/cinematic-art/series/diorama/w39.4-s1.png. Next end of this rail.
 
 ## w39.5 · WandaVision • S1 E05 / On a Very Special Episode…
 
@@ -7666,13 +7666,13 @@ Source page 53 · title permission w39.5 · duration 7.0 s · UNBUILT.
 
 #### w39.5-6 · Vision questions Wanda
 
-Source page 53 · title permission w39.5 · duration 7.0 s · UNBUILT.
+Source page 53 · title permission w39.5 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Frame the source setting with a stable horizon. Keep the source subject in view. Use a restrained push and a clean cut. Reveal Vision questions Wanda.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next w39.5-7.
+- Artwork docs/preproduction/cinematic-art/series/diorama/w39.5-6.png. Next w39.5-7.
 
 #### w39.5-7 · A different Pietro arrives
 
@@ -7688,13 +7688,13 @@ Source page 53 · title permission w39.5 · duration 8.5 s · UNBUILT.
 
 #### w39.5-s1 · Agnes requests another take
 
-Source page 53 · title permission w39.5 · duration 7.0 s · UNBUILT.
+Source page 53 · title permission w39.5 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Kitchen.
 - Progression [2.0, 5.0] s. Frame Kitchen with a stable horizon. Keep the source subject in view. Use a restrained push and a clean cut. Reveal Agnes requests another take.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Fade score; return to the story index.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next end of this rail.
+- Artwork docs/preproduction/cinematic-art/series/diorama/w39.5-s1.png. Next end of this rail.
 
 ## w39.6 · WandaVision • S1 E06 / All-New Halloween Spooktacular!
 
@@ -7836,13 +7836,13 @@ Source page 55 · title permission w39.7 · duration 7.0 s · UNBUILT.
 
 #### w39.7-6 · Agnes leads Wanda downstairs
 
-Source page 55 · title permission w39.7 · duration 7.0 s · UNBUILT.
+Source page 55 · title permission w39.7 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Frame the source setting with a stable horizon. Keep the source subject in view. Use a restrained push and a clean cut. Reveal Agnes leads Wanda downstairs.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next w39.7-7.
+- Artwork docs/preproduction/cinematic-art/series/diorama/w39.7-6.png. Next w39.7-7.
 
 #### w39.7-7 · Agatha reveals herself
 
@@ -7916,13 +7916,13 @@ Source page 56 · title permission w39.8 · duration 7.0 s · UNBUILT.
 
 #### w39.8-5 · Wanda travels to their lot
 
-Source page 56 · title permission w39.8 · duration 8.5 s · UNBUILT.
+Source page 56 · title permission w39.8 · duration 8.5 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Frame the relationship in the source setting. Keep Wanda as the attention anchor. Use a gentle push and extend the reaction hold. Reveal Wanda travels to their lot.
 - End [5.0, 8.5] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [arrival](cinematic-audio/arrival.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next w39.8-6.
+- Artwork docs/preproduction/cinematic-art/series/diorama/w39.8-5.png. Next w39.8-6.
 
 #### w39.8-6 · Grief creates the Hex
 
@@ -7986,13 +7986,13 @@ Source page 57 · title permission w39.9 · duration 7.0 s · UNBUILT.
 
 #### w39.9-3 · Vision debates his counterpart
 
-Source page 57 · title permission w39.9 · duration 7.0 s · UNBUILT.
+Source page 57 · title permission w39.9 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Frame the source setting with a stable horizon. Keep the source subject in view. Use a restrained push and a clean cut. Reveal Vision debates his counterpart.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next w39.9-4.
+- Artwork docs/preproduction/cinematic-art/series/diorama/w39.9-3.png. Next w39.9-4.
 
 #### w39.9-4 · White Vision recovers memories
 
@@ -8086,23 +8086,23 @@ Source page 58 · title permission w40.1 · duration 7.0 s · UNBUILT.
 
 #### w40.1-3 · Bucky conceals his connection to Yori’s loss
 
-Source page 58 · title permission w40.1 · duration 8.5 s · UNBUILT.
+Source page 58 · title permission w40.1 · duration 8.5 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Frame the relationship in the source setting. Keep the source subject in view. Use a gentle push and extend the reaction hold. Reveal Bucky conceals his connection to Yori’s loss.
 - End [5.0, 8.5] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [reflection](cinematic-audio/reflection.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next w40.1-4.
+- Artwork docs/preproduction/cinematic-art/worlds/diorama/bucky-yori-diner.png. Next w40.1-4.
 
 #### w40.1-4 · Sarah struggles to finance the boat
 
-Source page 58 · title permission w40.1 · duration 7.0 s · UNBUILT.
+Source page 58 · title permission w40.1 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Frame the source setting with a stable horizon. Keep the source subject in view. Use a restrained push and a clean cut. Reveal Sarah struggles to finance the boat.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next w40.1-5.
+- Artwork docs/preproduction/cinematic-art/worlds/diorama/sarah-boat-finance.png. Next w40.1-5.
 
 #### w40.1-5 · Torres tracks the Flag Smashers
 
@@ -9186,13 +9186,13 @@ Source page 70 · title permission w42.1 · duration 7.0 s · UNBUILT.
 
 #### w42.1-3 · Kate discovers an auction
 
-Source page 70 · title permission w42.1 · duration 7.0 s · UNBUILT.
+Source page 70 · title permission w42.1 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Frame the source setting with a stable horizon. Keep Kate as the attention anchor. Use a restrained push and a clean cut. Reveal Kate discovers an auction.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [mystery](cinematic-audio/mystery.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next w42.1-4.
+- Artwork docs/preproduction/cinematic-art/worlds/diorama/kate-discovers-auction.png. Next w42.1-4.
 
 #### w42.1-4 · An attack interrupts proceedings
 
@@ -9256,13 +9256,13 @@ Score progression 0s transition → 7.0s tension → 14.0s transition.
 
 #### w42.2-1 · Clint shelters Kate
 
-Source page 71 · title permission w42.2 · duration 7.0 s · UNBUILT.
+Source page 71 · title permission w42.2 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Frame the source setting with a stable horizon. Keep the source subject in view. Use a restrained push and a clean cut. Reveal Clint shelters Kate.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next w42.2-2.
+- Artwork docs/preproduction/cinematic-art/series/diorama/w42.2-1.png. Next w42.2-2.
 
 #### w42.2-2 · A firefighter takes the suit
 
@@ -9436,13 +9436,13 @@ Score progression 0s transition → 14.0s arrival → 22.5s tension → 29.5s tr
 
 #### w42.4-1 · Eleanor asks Clint to protect Kate
 
-Source page 73 · title permission w42.4 · duration 7.0 s · UNBUILT.
+Source page 73 · title permission w42.4 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Frame the source setting with a stable horizon. Keep the source subject in view. Use a restrained push and a clean cut. Reveal Eleanor asks Clint to protect Kate.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next w42.4-2.
+- Artwork docs/preproduction/cinematic-art/series/diorama/w42.4-1.png. Next w42.4-2.
 
 #### w42.4-2 · Kate recognizes Ronin’s identity
 
@@ -9486,13 +9486,13 @@ Source page 73 · title permission w42.4 · duration 7.0 s · UNBUILT.
 
 #### w42.4-6 · Clint sends Kate away
 
-Source page 73 · title permission w42.4 · duration 7.0 s · UNBUILT.
+Source page 73 · title permission w42.4 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Frame the source setting with a stable horizon. Keep the source subject in view. Use a restrained push and a clean cut. Reveal Clint sends Kate away.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Fade score; return to the story index.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next end of this rail.
+- Artwork docs/preproduction/cinematic-art/series/diorama/w42.4-6.png. Next end of this rail.
 
 ### Separate observations
 
@@ -9516,23 +9516,23 @@ Score progression 0s arrival → 8.5s discovery → 15.5s arrival → 24.0s tens
 
 #### w42.5-1 · Yelena returns from the Blip
 
-Source page 74 · title permission w42.5 · duration 8.5 s · UNBUILT.
+Source page 74 · title permission w42.5 · duration 8.5 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Frame the relationship in the source setting. Keep Yelena as the attention anchor. Use a gentle push and extend the reaction hold. Reveal Yelena returns from the Blip.
 - End [5.0, 8.5] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [arrival](cinematic-audio/arrival.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next w42.5-2.
+- Artwork docs/preproduction/cinematic-art/series/diorama/w42.5-1.png. Next w42.5-2.
 
 #### w42.5-2 · Yelena learns Natasha died
 
-Source page 74 · title permission w42.5 · duration 7.0 s · UNBUILT.
+Source page 74 · title permission w42.5 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Frame the source setting with a stable horizon. Keep Yelena as the attention anchor. Use a restrained push and a clean cut. Reveal Yelena learns Natasha died.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [discovery](cinematic-audio/discovery.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next w42.5-3.
+- Artwork docs/preproduction/cinematic-art/series/diorama/w42.5-2.png. Next w42.5-3.
 
 #### w42.5-3 · Yelena visits Kate
 
@@ -9736,13 +9736,13 @@ Source page 76 · title permission w43.1 · duration 7.0 s · UNBUILT.
 
 #### w43.1-4 · Steven finds a strange phone
 
-Source page 76 · title permission w43.1 · duration 7.0 s · UNBUILT.
+Source page 76 · title permission w43.1 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Frame the source setting with a stable horizon. Keep Steven as the attention anchor. Use a restrained push and a clean cut. Reveal Steven finds a strange phone.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [discovery](cinematic-audio/discovery.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next w43.1-5.
+- Artwork docs/preproduction/cinematic-art/series/diorama/w43.1-4.png. Next w43.1-5.
 
 #### w43.1-5 · A jackal invades the museum
 
@@ -9796,13 +9796,13 @@ Score progression 0s transition → 14.0s discovery → 21.0s transition.
 
 #### w43.2-1 · Security footage isolates Steven
 
-Source page 77 · title permission w43.2 · duration 7.0 s · UNBUILT.
+Source page 77 · title permission w43.2 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Frame the source setting with a stable horizon. Keep the source subject in view. Use a restrained push and a clean cut. Reveal Security footage isolates Steven.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next w43.2-2.
+- Artwork docs/preproduction/cinematic-art/series/diorama/w43.2-1.png. Next w43.2-2.
 
 #### w43.2-2 · Steven loses his job
 
@@ -9958,13 +9958,13 @@ Source page 78 · title permission w43.3 · duration 7.0 s · UNBUILT.
 
 #### w43.3-s1 · Steven assembles fragments of cloth
 
-Source page 78 · title permission w43.3 · duration 7.0 s · UNBUILT.
+Source page 78 · title permission w43.3 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Desert.
 - Progression [2.0, 5.0] s. Frame Desert with a stable horizon. Keep the source subject in view. Use a restrained push and a clean cut. Reveal Steven assembles fragments of cloth.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Fade score; return to the story index.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next end of this rail.
+- Artwork docs/preproduction/cinematic-art/series/diorama/w43.3-s1.png. Next end of this rail.
 
 ## w43.4 · Moon Knight • S1 E04 / The Tomb
 
@@ -9996,13 +9996,13 @@ Source page 79 · title permission w43.4 · duration 7.0 s · UNBUILT.
 
 #### w43.4-3 · Layla confronts Marc about her father
 
-Source page 79 · title permission w43.4 · duration 7.0 s · UNBUILT.
+Source page 79 · title permission w43.4 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Establish the source setting in a wide frame. Keep Layla as the attention anchor. Reveal the beat on the cut, then hold. Reveal Layla confronts Marc about her father.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [tension](cinematic-audio/tension.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next w43.4-4.
+- Artwork docs/preproduction/cinematic-art/series/diorama/w43.4-3.png. Next w43.4-4.
 
 #### w43.4-4 · Harrow shoots Marc
 
@@ -10026,13 +10026,13 @@ Source page 79 · title permission w43.4 · duration 7.0 s · REVIEW_REQUIRED.
 
 #### w43.4-6 · Marc finds Steven
 
-Source page 79 · title permission w43.4 · duration 7.0 s · UNBUILT.
+Source page 79 · title permission w43.4 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Frame the source setting with a stable horizon. Keep Marc as the attention anchor. Use a restrained push and a clean cut. Reveal Marc finds Steven.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Fade score; return to the story index.
 - Sound [discovery](cinematic-audio/discovery.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next end of this rail.
+- Artwork docs/preproduction/cinematic-art/series/diorama/w43.4-6.png. Next end of this rail.
 
 ### Separate observations
 
@@ -10086,13 +10086,13 @@ Source page 80 · title permission w43.5 · duration 8.5 s · UNBUILT.
 
 #### w43.5-4 · Steven understands their childhood
 
-Source page 80 · title permission w43.5 · duration 7.0 s · UNBUILT.
+Source page 80 · title permission w43.5 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Frame the source setting with a stable horizon. Keep the source subject in view. Use a restrained push and a clean cut. Reveal Steven understands their childhood.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next w43.5-5.
+- Artwork docs/preproduction/cinematic-art/series/diorama/w43.5-4.png. Next w43.5-5.
 
 #### w43.5-5 · The dead attack
 
@@ -10266,13 +10266,13 @@ Source page 82 · title permission w44.1 · duration 7.0 s · REVIEW_REQUIRED.
 
 #### w44.1-3 · Bruno helps her escape
 
-Source page 82 · title permission w44.1 · duration 7.0 s · UNBUILT.
+Source page 82 · title permission w44.1 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Frame the source setting with a stable horizon. Keep Bruno as the attention anchor. Use a restrained push and a clean cut. Reveal Bruno helps her escape.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next w44.1-4.
+- Artwork docs/preproduction/cinematic-art/series/diorama/w44.1-3.png. Next w44.1-4.
 
 #### w44.1-4 · Kamala wears the bangle
 
@@ -10318,13 +10318,13 @@ Source page 82 · title permission w44.1 · duration 7.0 s · UNBUILT.
 
 #### w44.1-s1 · Kamala finds the bracelet
 
-Source page 82 · title permission w44.1 · duration 7.0 s · UNBUILT.
+Source page 82 · title permission w44.1 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Attic.
 - Progression [2.0, 5.0] s. Frame Attic with a stable horizon. Keep Kamala as the attention anchor. Use a restrained push and a clean cut. Reveal Kamala finds the bracelet.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Fade score; return to the story index.
 - Sound [discovery](cinematic-audio/discovery.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next end of this rail.
+- Artwork docs/preproduction/cinematic-art/series/diorama/w44.1-s1.png. Next end of this rail.
 
 ## w44.2 · Ms. Marvel • S1 E02 / Crushed
 
@@ -10408,13 +10408,13 @@ Source page 83 · title permission w44.2 · duration 7.0 s · UNBUILT.
 
 #### w44.2-s1 · Kamala speaks with Kamran
 
-Source page 83 · title permission w44.2 · duration 7.0 s · UNBUILT.
+Source page 83 · title permission w44.2 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Party.
 - Progression [2.0, 5.0] s. Frame Party with a stable horizon. Keep the source subject in view. Use a restrained push and a clean cut. Reveal Kamala speaks with Kamran.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Fade score; return to the story index.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next end of this rail.
+- Artwork docs/preproduction/cinematic-art/series/diorama/w44.2-s1.png. Next end of this rail.
 
 ## w44.3 · Ms. Marvel • S1 E03 / Destined
 
@@ -10426,13 +10426,13 @@ Score progression 0s transition → 14.0s tension → 21.0s transition → 28.0s
 
 #### w44.3-1 · Najma explains the Noor dimension
 
-Source page 84 · title permission w44.3 · duration 7.0 s · UNBUILT.
+Source page 84 · title permission w44.3 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Frame the source setting with a stable horizon. Keep the source subject in view. Use a restrained push and a clean cut. Reveal Najma explains the Noor dimension.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next w44.3-2.
+- Artwork docs/preproduction/cinematic-art/series/diorama/w44.3-1.png. Next w44.3-2.
 
 #### w44.3-2 · Kamala seeks Bruno’s advice
 
@@ -10456,13 +10456,13 @@ Source page 84 · title permission w44.3 · duration 7.0 s · UNBUILT.
 
 #### w44.3-4 · Kamala postpones help
 
-Source page 84 · title permission w44.3 · duration 7.0 s · UNBUILT.
+Source page 84 · title permission w44.3 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Frame the source setting with a stable horizon. Keep the source subject in view. Use a restrained push and a clean cut. Reveal Kamala postpones help.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next w44.3-5.
+- Artwork docs/preproduction/cinematic-art/series/diorama/w44.3-4.png. Next w44.3-5.
 
 #### w44.3-5 · Najma attacks the wedding
 
@@ -10522,7 +10522,7 @@ Source page 85 · title permission w44.4 · duration 7.0 s · REVIEW_REQUIRED.
 - Progression [2.0, 5.0] s. Frame the source setting with a stable horizon. Keep Kamala as the attention anchor. Use a restrained push and a clean cut. Reveal Kamala travels to Karachi.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [karachi-arrival](cinematic-audio/karachi-arrival.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork docs/preproduction/cinematic-art/worlds/diorama/karachi-arrival-no-flags.png. Next w44.4-2.
+- Artwork docs/preproduction/cinematic-art/series/diorama/w44.4-1.png. Next w44.4-2.
 
 #### w44.4-2 · Kareem tests her
 
@@ -10536,13 +10536,13 @@ Source page 85 · title permission w44.4 · duration 7.0 s · UNBUILT.
 
 #### w44.4-3 · Waleed explains the veil
 
-Source page 85 · title permission w44.4 · duration 7.0 s · UNBUILT.
+Source page 85 · title permission w44.4 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Frame the source setting with a stable horizon. Keep the source subject in view. Use a restrained push and a clean cut. Reveal Waleed explains the veil.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next w44.4-4.
+- Artwork docs/preproduction/cinematic-art/series/diorama/w44.4-3.png. Next w44.4-4.
 
 #### w44.4-4 · The ClanDestines escape
 
@@ -10716,13 +10716,13 @@ Source page 87 · title permission w44.6 · duration 7.0 s · REVIEW_REQUIRED.
 
 #### w44.6-3 · Kamran learns of Najma’s death
 
-Source page 87 · title permission w44.6 · duration 8.5 s · UNBUILT.
+Source page 87 · title permission w44.6 · duration 8.5 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Frame the relationship in the source setting. Keep Kamran as the attention anchor. Use a gentle push and extend the reaction hold. Reveal Kamran learns of Najma’s death.
 - End [5.0, 8.5] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [reflection](cinematic-audio/reflection.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next w44.6-4.
+- Artwork docs/preproduction/cinematic-art/series/diorama/w44.6-3.png. Next w44.6-4.
 
 #### w44.6-4 · His powers surge
 
@@ -10756,13 +10756,13 @@ Source page 87 · title permission w44.6 · duration 7.0 s · UNBUILT.
 
 #### w44.6-7 · Carol appears in Kamala’s room
 
-Source page 87 · title permission w44.6 · duration 7.0 s · UNBUILT.
+Source page 87 · title permission w44.6 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Frame the source setting with a stable horizon. Keep the source subject in view. Use a restrained push and a clean cut. Reveal Carol appears in Kamala’s room.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Fade score; return to the story index.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next end of this rail.
+- Artwork docs/preproduction/cinematic-art/series/diorama/w44.6-7.png. Next end of this rail.
 
 ### Separate observations
 
@@ -10826,13 +10826,13 @@ Source page 88 · title permission w45.1 · duration 7.0 s · UNBUILT.
 
 #### w45.1-5 · Jen disputes his assumptions
 
-Source page 88 · title permission w45.1 · duration 7.0 s · UNBUILT.
+Source page 88 · title permission w45.1 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Frame the source setting with a stable horizon. Keep the source subject in view. Use a restrained push and a clean cut. Reveal Jen disputes his assumptions.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next w45.1-6.
+- Artwork docs/preproduction/cinematic-art/series/diorama/w45.1-5.png. Next w45.1-6.
 
 #### w45.1-6 · Titania disrupts court
 
@@ -10896,13 +10896,13 @@ Source page 89 · title permission w45.2 · duration 7.0 s · REVIEW_REQUIRED.
 
 #### w45.2-3 · Jen must represent Blonsky
 
-Source page 89 · title permission w45.2 · duration 7.0 s · UNBUILT.
+Source page 89 · title permission w45.2 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Frame the source setting with a stable horizon. Keep the source subject in view. Use a restrained push and a clean cut. Reveal Jen must represent Blonsky.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next w45.2-4.
+- Artwork docs/preproduction/cinematic-art/series/diorama/w45.2-3.png. Next w45.2-4.
 
 #### w45.2-4 · Jen visits prison
 
@@ -10916,13 +10916,13 @@ Source page 89 · title permission w45.2 · duration 8.5 s · REVIEW_REQUIRED.
 
 #### w45.2-5 · Bruce accepts her choice
 
-Source page 89 · title permission w45.2 · duration 8.5 s · UNBUILT.
+Source page 89 · title permission w45.2 · duration 8.5 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Frame the relationship in the source setting. Keep Bruce as the attention anchor. Use a gentle push and extend the reaction hold. Reveal Bruce accepts her choice.
 - End [5.0, 8.5] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [resolve](cinematic-audio/resolve.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next w45.2-6.
+- Artwork docs/preproduction/cinematic-art/series/diorama/w45.2-5.png. Next w45.2-6.
 
 #### w45.2-6 · Fight footage appears
 
@@ -10956,13 +10956,13 @@ Score progression 0s transition → 35.0s tension → 42.0s transition.
 
 #### w45.3-1 · Jen summons Wong
 
-Source page 90 · title permission w45.3 · duration 7.0 s · UNBUILT.
+Source page 90 · title permission w45.3 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Frame the source setting with a stable horizon. Keep the source subject in view. Use a restrained push and a clean cut. Reveal Jen summons Wong.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next w45.3-2.
+- Artwork docs/preproduction/cinematic-art/series/diorama/w45.3-1.png. Next w45.3-2.
 
 #### w45.3-2 · Wong explains the prison escape
 
@@ -10986,23 +10986,23 @@ Source page 90 · title permission w45.3 · duration 7.0 s · UNBUILT.
 
 #### w45.3-4 · Dennis sues a shapeshifter
 
-Source page 90 · title permission w45.3 · duration 7.0 s · UNBUILT.
+Source page 90 · title permission w45.3 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Frame the source setting with a stable horizon. Keep the source subject in view. Use a restrained push and a clean cut. Reveal Dennis sues a shapeshifter.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next w45.3-5.
+- Artwork docs/preproduction/cinematic-art/series/diorama/w45.3-4.png. Next w45.3-5.
 
 #### w45.3-5 · Jen supplies testimony
 
-Source page 90 · title permission w45.3 · duration 7.0 s · UNBUILT.
+Source page 90 · title permission w45.3 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Frame the source setting with a stable horizon. Keep the source subject in view. Use a restrained push and a clean cut. Reveal Jen supplies testimony.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next w45.3-6.
+- Artwork docs/preproduction/cinematic-art/series/diorama/w45.3-5.png. Next w45.3-6.
 
 #### w45.3-6 · Attackers seek Jen’s blood
 
@@ -11066,13 +11066,13 @@ Source page 91 · title permission w45.4 · duration 7.0 s · UNBUILT.
 
 #### w45.4-3 · Wong seeks an injunction
 
-Source page 91 · title permission w45.4 · duration 7.0 s · UNBUILT.
+Source page 91 · title permission w45.4 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Frame the source setting with a stable horizon. Keep Wong as the attention anchor. Use a restrained push and a clean cut. Reveal Wong seeks an injunction.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next w45.4-4.
+- Artwork docs/preproduction/cinematic-art/series/diorama/w45.4-3.png. Next w45.4-4.
 
 #### w45.4-4 · Jen dates in Hulk form
 
@@ -11166,13 +11166,13 @@ Source page 92 · title permission w45.5 · duration 7.0 s · REVIEW_REQUIRED.
 
 #### w45.5-4 · Jen keeps her name
 
-Source page 92 · title permission w45.5 · duration 7.0 s · UNBUILT.
+Source page 92 · title permission w45.5 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Frame the source setting with a stable horizon. Keep the source subject in view. Use a restrained push and a clean cut. Reveal Jen keeps her name.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next w45.5-5.
+- Artwork docs/preproduction/cinematic-art/series/diorama/w45.5-4.png. Next w45.5-5.
 
 #### w45.5-5 · Nikki finds a designer
 
@@ -11198,13 +11198,13 @@ Source page 92 · title permission w45.5 · duration 7.0 s · REVIEW_REQUIRED.
 
 #### w45.5-s1 · Former dates discuss the profile
 
-Source page 92 · title permission w45.5 · duration 7.0 s · UNBUILT.
+Source page 92 · title permission w45.5 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Court.
 - Progression [2.0, 5.0] s. Frame Court with a stable horizon. Keep the source subject in view. Use a restrained push and a clean cut. Reveal Former dates discuss the profile.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Fade score; return to the story index.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next end of this rail.
+- Artwork docs/preproduction/cinematic-art/series/diorama/w45.5-s1.png. Next end of this rail.
 
 ## w45.6 · She-Hulk: Attorney at Law • S1 E06 / Just Jen
 
@@ -11226,13 +11226,13 @@ Source page 93 · title permission w45.6 · duration 7.0 s · REVIEW_REQUIRED.
 
 #### w45.6-2 · Julie asks for human Jen
 
-Source page 93 · title permission w45.6 · duration 7.0 s · UNBUILT.
+Source page 93 · title permission w45.6 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Frame the source setting with a stable horizon. Keep the source subject in view. Use a restrained push and a clean cut. Reveal Julie asks for human Jen.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next w45.6-3.
+- Artwork docs/preproduction/cinematic-art/series/diorama/w45.6-2.png. Next w45.6-3.
 
 #### w45.6-3 · Titania attacks
 
@@ -11256,13 +11256,13 @@ Source page 93 · title permission w45.6 · duration 7.0 s · UNBUILT.
 
 #### w45.6-5 · Jen connects with Josh
 
-Source page 93 · title permission w45.6 · duration 7.0 s · UNBUILT.
+Source page 93 · title permission w45.6 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Frame the source setting with a stable horizon. Keep the source subject in view. Use a restrained push and a clean cut. Reveal Jen connects with Josh.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next w45.6-6.
+- Artwork docs/preproduction/cinematic-art/series/diorama/w45.6-5.png. Next w45.6-6.
 
 #### w45.6-6 · Nikki and Mallory investigate a divorce
 
@@ -11288,13 +11288,13 @@ Source page 93 · title permission w45.6 · duration 7.0 s · UNBUILT.
 
 #### w45.6-s1 · Jen dances
 
-Source page 93 · title permission w45.6 · duration 7.0 s · UNBUILT.
+Source page 93 · title permission w45.6 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Reception.
 - Progression [2.0, 5.0] s. Frame Reception with a stable horizon. Keep the source subject in view. Use a restrained push and a clean cut. Reveal Jen dances.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Fade score; return to the story index.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next end of this rail.
+- Artwork docs/preproduction/cinematic-art/series/diorama/w45.6-s1.png. Next end of this rail.
 
 ## w45.7 · She-Hulk: Attorney at Law • S1 E07 / The Retreat
 
@@ -11316,13 +11316,13 @@ Source page 94 · title permission w45.7 · duration 7.0 s · REVIEW_REQUIRED.
 
 #### w45.7-2 · Jen grows anxious
 
-Source page 94 · title permission w45.7 · duration 7.0 s · UNBUILT.
+Source page 94 · title permission w45.7 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Frame the source setting with a stable horizon. Keep the source subject in view. Use a restrained push and a clean cut. Reveal Jen grows anxious.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next w45.7-3.
+- Artwork docs/preproduction/cinematic-art/series/diorama/w45.7-2.png. Next w45.7-3.
 
 #### w45.7-3 · A monitor alert brings Jen to the retreat
 
@@ -11368,13 +11368,13 @@ Source page 94 · title permission w45.7 · duration 7.0 s · UNBUILT.
 
 #### w45.7-s1 · Jen reads her messages aloud
 
-Source page 94 · title permission w45.7 · duration 7.0 s · UNBUILT.
+Source page 94 · title permission w45.7 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Retreat.
 - Progression [2.0, 5.0] s. Frame Retreat with a stable horizon. Keep the source subject in view. Use a restrained push and a clean cut. Reveal Jen reads her messages aloud.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Fade score; return to the story index.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next end of this rail.
+- Artwork docs/preproduction/cinematic-art/series/diorama/w45.7-s1.png. Next end of this rail.
 
 ## w45.8 · She-Hulk: Attorney at Law • S1 E08 / Ribbit and Rip it
 
@@ -11776,13 +11776,13 @@ Source page 98 · title permission w47 · duration 7.0 s · REVIEW_REQUIRED.
 
 #### w47-7 · Mantis reveals kinship
 
-Source page 98 · title permission w47 · duration 7.0 s · UNBUILT.
+Source page 98 · title permission w47 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Frame the source setting with a stable horizon. Keep Mantis as the attention anchor. Use a restrained push and a clean cut. Reveal Mantis reveals kinship.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Fade score; return to the story index.
 - Sound [discovery](cinematic-audio/discovery.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next end of this rail.
+- Artwork docs/preproduction/cinematic-art/series/diorama/w47-7.png. Next end of this rail.
 
 ### Separate observations
 
@@ -12356,13 +12356,13 @@ Source page 105 · title permission w49.1 · duration 7.0 s · UNBUILT.
 
 #### w49.1-2 · Mobius seeks OB
 
-Source page 105 · title permission w49.1 · duration 7.0 s · UNBUILT.
+Source page 105 · title permission w49.1 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Frame the source setting with a stable horizon. Keep Mobius as the attention anchor. Use a restrained push and a clean cut. Reveal Mobius seeks OB.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next w49.1-3.
+- Artwork docs/preproduction/cinematic-art/worlds/diorama/mobius-seeks-ob.png. Next w49.1-3.
 
 #### w49.1-3 · Past OB builds an extractor
 
@@ -12876,13 +12876,13 @@ Source page 111 · title permission w51.1 · duration 7.0 s · UNBUILT.
 
 #### w51.1-2 · Her father takes her to New York
 
-Source page 111 · title permission w51.1 · duration 7.0 s · UNBUILT.
+Source page 111 · title permission w51.1 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Frame the source setting with a stable horizon. Keep Her father as the attention anchor. Use a restrained push and a clean cut. Reveal Her father takes her to New York.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next w51.1-3.
+- Artwork docs/preproduction/cinematic-art/series/diorama/w51.1-2.png. Next w51.1-3.
 
 #### w51.1-3 · Ronin kills her father
 
@@ -12916,13 +12916,13 @@ Source page 111 · title permission w51.1 · duration 7.0 s · UNBUILT.
 
 #### w51.1-6 · Maya returns to Tamaha
 
-Source page 111 · title permission w51.1 · duration 8.5 s · UNBUILT.
+Source page 111 · title permission w51.1 · duration 8.5 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Frame the relationship in the source setting. Keep Maya as the attention anchor. Use a gentle push and extend the reaction hold. Reveal Maya returns to Tamaha.
 - End [5.0, 8.5] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [arrival](cinematic-audio/arrival.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next w51.1-7.
+- Artwork docs/preproduction/cinematic-art/series/diorama/w51.1-6.png. Next w51.1-7.
 
 #### w51.1-7 · Henry refuses her plan
 
@@ -13016,13 +13016,13 @@ Source page 112 · title permission w51.2 · duration 7.0 s · UNBUILT.
 
 #### w51.2-7 · Bonnie hears about Maya
 
-Source page 112 · title permission w51.2 · duration 7.0 s · UNBUILT.
+Source page 112 · title permission w51.2 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Frame the source setting with a stable horizon. Keep the source subject in view. Use a restrained push and a clean cut. Reveal Bonnie hears about Maya.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Fade score; return to the story index.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next end of this rail.
+- Artwork docs/preproduction/cinematic-art/series/diorama/w51.2-7.png. Next end of this rail.
 
 ### Separate observations
 
@@ -13108,13 +13108,13 @@ Source page 113 · title permission w51.3 · duration 8.5 s · REVIEW_REQUIRED.
 
 #### w51.3-s1 · Bonnie discovers her cousin
 
-Source page 113 · title permission w51.3 · duration 7.0 s · UNBUILT.
+Source page 113 · title permission w51.3 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Rink.
 - Progression [2.0, 5.0] s. Frame Rink with a stable horizon. Keep Bonnie as the attention anchor. Use a restrained push and a clean cut. Reveal Bonnie discovers her cousin.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Fade score; return to the story index.
 - Sound [mystery](cinematic-audio/mystery.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next end of this rail.
+- Artwork docs/preproduction/cinematic-art/series/diorama/w51.3-s1.png. Next end of this rail.
 
 ## w51.4 · Echo • S1 E04 / Taloa
 
@@ -13136,13 +13136,13 @@ Source page 114 · title permission w51.4 · duration 7.0 s · UNBUILT.
 
 #### w51.4-2 · Maya weighs a return
 
-Source page 114 · title permission w51.4 · duration 7.0 s · UNBUILT.
+Source page 114 · title permission w51.4 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Frame the source setting with a stable horizon. Keep the source subject in view. Use a restrained push and a clean cut. Reveal Maya weighs a return.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next w51.4-3.
+- Artwork docs/preproduction/cinematic-art/series/diorama/w51.4-2.png. Next w51.4-3.
 
 #### w51.4-3 · Chula shares family history
 
@@ -13156,23 +13156,23 @@ Source page 114 · title permission w51.4 · duration 7.0 s · REVIEW_REQUIRED.
 
 #### w51.4-4 · Maya questions her inheritance
 
-Source page 114 · title permission w51.4 · duration 7.0 s · UNBUILT.
+Source page 114 · title permission w51.4 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Frame the source setting with a stable horizon. Keep the source subject in view. Use a restrained push and a clean cut. Reveal Maya questions her inheritance.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next w51.4-5.
+- Artwork docs/preproduction/cinematic-art/series/diorama/w51.4-4.png. Next w51.4-5.
 
 #### w51.4-5 · Fisk waits for an answer
 
-Source page 114 · title permission w51.4 · duration 7.0 s · UNBUILT.
+Source page 114 · title permission w51.4 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Frame the source setting with a stable horizon. Keep the source subject in view. Use a restrained push and a clean cut. Reveal Fisk waits for an answer.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next w51.4-6.
+- Artwork docs/preproduction/cinematic-art/series/diorama/w51.4-5.png. Next w51.4-6.
 
 #### w51.4-6 · Maya leaves without him
 
@@ -13306,23 +13306,23 @@ Source page 116 · title permission w52.1 · duration 7.0 s · UNBUILT.
 
 #### w52.1-2 · A teenager interrupts the investigation
 
-Source page 116 · title permission w52.1 · duration 7.0 s · UNBUILT.
+Source page 116 · title permission w52.1 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Frame the source setting with a stable horizon. Keep the source subject in view. Use a restrained push and a clean cut. Reveal A teenager interrupts the investigation.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [mystery](cinematic-audio/mystery.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next w52.1-3.
+- Artwork docs/preproduction/cinematic-art/worlds/diorama/agatha-teen-interruption.png. Next w52.1-3.
 
 #### w52.1-3 · Agatha escapes Wanda’s spell
 
-Source page 116 · title permission w52.1 · duration 7.0 s · UNBUILT.
+Source page 116 · title permission w52.1 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Frame the source setting with a stable horizon. Keep Agatha as the attention anchor. Use a restrained push and a clean cut. Reveal Agatha escapes Wanda’s spell.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next w52.1-4.
+- Artwork docs/preproduction/cinematic-art/worlds/diorama/agatha-awakens.png. Next w52.1-4.
 
 #### w52.1-4 · Rio arrives
 
@@ -14846,23 +14846,23 @@ Score progression 0s transition → 7.0s arrival → 15.5s transition.
 
 #### w54.1-1 · MIT expels Riri
 
-Source page 134 · title permission w54.1 · duration 7.0 s · UNBUILT.
+Source page 134 · title permission w54.1 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Frame the source setting with a stable horizon. Keep the source subject in view. Use a restrained push and a clean cut. Reveal MIT expels Riri.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next w54.1-2.
+- Artwork docs/preproduction/cinematic-art/worlds/diorama/riri-mit-expulsion.png. Next w54.1-2.
 
 #### w54.1-2 · Riri returns to Chicago
 
-Source page 134 · title permission w54.1 · duration 8.5 s · UNBUILT.
+Source page 134 · title permission w54.1 · duration 8.5 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Frame the relationship in the source setting. Keep Riri as the attention anchor. Use a gentle push and extend the reaction hold. Reveal Riri returns to Chicago.
 - End [5.0, 8.5] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [arrival](cinematic-audio/arrival.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next w54.1-3.
+- Artwork docs/preproduction/cinematic-art/worlds/diorama/riri-returns-chicago.png. Next w54.1-3.
 
 #### w54.1-3 · Parker offers money
 
@@ -15366,23 +15366,23 @@ Source page 140 · title permission w55 · duration 7.0 s · UNBUILT.
 
 #### w55-2 · Rogue runs away
 
-Source page 140 · title permission w55 · duration 7.0 s · UNBUILT.
+Source page 140 · title permission w55 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Frame the source setting with a stable horizon. Keep the source subject in view. Use a restrained push and a clean cut. Reveal Rogue runs away.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next w55-3.
+- Artwork docs/preproduction/cinematic-art/worlds/diorama/rogue-runs-away.png. Next w55-3.
 
 #### w55-3 · Rogue meets Logan
 
-Source page 140 · title permission w55 · duration 8.5 s · UNBUILT.
+Source page 140 · title permission w55 · duration 8.5 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Frame the relationship in the source setting. Keep Rogue as the attention anchor. Use a gentle push and extend the reaction hold. Reveal Rogue meets Logan.
 - End [5.0, 8.5] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [arrival](cinematic-audio/arrival.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next w55-4.
+- Artwork docs/preproduction/cinematic-art/worlds/diorama/rogue-meets-logan.png. Next w55-4.
 
 #### w55-4 · Sabretooth attacks
 
@@ -15506,13 +15506,13 @@ Source page 141 · title permission w56 · duration 7.0 s · UNBUILT.
 
 #### w56-2 · Peter develops abilities
 
-Source page 141 · title permission w56 · duration 7.0 s · UNBUILT.
+Source page 141 · title permission w56 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Frame the source setting with a stable horizon. Keep the source subject in view. Use a restrained push and a clean cut. Reveal Peter develops abilities.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next w56-3.
+- Artwork docs/preproduction/cinematic-art/worlds/diorama/peter-develops-abilities.png. Next w56-3.
 
 #### w56-3 · Peter lets a thief pass
 
@@ -15656,13 +15656,13 @@ Source page 142 · title permission w57 · duration 7.0 s · UNBUILT.
 
 #### w57-2 · Stryker wins authorization
 
-Source page 142 · title permission w57 · duration 7.0 s · UNBUILT.
+Source page 142 · title permission w57 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Frame the source setting with a stable horizon. Keep the source subject in view. Use a restrained push and a clean cut. Reveal Stryker wins authorization.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next w57-3.
+- Artwork docs/preproduction/cinematic-art/worlds/diorama/stryker-authorization.png. Next w57-3.
 
 #### w57-3 · Troops raid the school
 
@@ -15796,13 +15796,13 @@ Source page 143 · title permission w58 · duration 7.0 s · UNBUILT.
 
 #### w58-2 · Peter abandons the suit
 
-Source page 143 · title permission w58 · duration 7.0 s · UNBUILT.
+Source page 143 · title permission w58 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Frame the source setting with a stable horizon. Keep the source subject in view. Use a restrained push and a clean cut. Reveal Peter abandons the suit.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next w58-3.
+- Artwork docs/preproduction/cinematic-art/worlds/diorama/peter-abandons-costume.png. Next w58-3.
 
 #### w58-3 · Otto’s experiment fails
 
@@ -15926,13 +15926,13 @@ Score progression 0s arrival → 8.5s transition → 22.5s discovery → 29.5s t
 
 #### w59-1 · A cosmic storm arrives early
 
-Source page 144 · title permission w59 · duration 8.5 s · UNBUILT.
+Source page 144 · title permission w59 · duration 8.5 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Frame the relationship in the source setting. Keep A cosmic storm as the attention anchor. Use a gentle push and extend the reaction hold. Reveal A cosmic storm arrives early.
 - End [5.0, 8.5] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [arrival](cinematic-audio/arrival.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next w59-2.
+- Artwork docs/preproduction/cinematic-art/worlds/diorama/cosmic-storm-arrives.png. Next w59-2.
 
 #### w59-2 · Five travellers change
 
@@ -16066,13 +16066,13 @@ Score progression 0s transition → 14.0s arrival → 22.5s transition → 36.5s
 
 #### w60-1 · A cure becomes available
 
-Source page 145 · title permission w60 · duration 7.0 s · UNBUILT.
+Source page 145 · title permission w60 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Frame the source setting with a stable horizon. Keep the source subject in view. Use a restrained push and a clean cut. Reveal A cure becomes available.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next w60-2.
+- Artwork docs/preproduction/cinematic-art/worlds/diorama/mutant-cure-announcement.png. Next w60-2.
 
 #### w60-2 · Magneto mobilizes resistance
 
@@ -16086,13 +16086,13 @@ Source page 145 · title permission w60 · duration 7.0 s · UNBUILT.
 
 #### w60-3 · Jean returns
 
-Source page 145 · title permission w60 · duration 8.5 s · UNBUILT.
+Source page 145 · title permission w60 · duration 8.5 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Frame the relationship in the source setting. Keep Jean as the attention anchor. Use a gentle push and extend the reaction hold. Reveal Jean returns.
 - End [5.0, 8.5] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [arrival](cinematic-audio/arrival.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next w60-4.
+- Artwork docs/preproduction/cinematic-art/worlds/diorama/jean-returns-lake.png. Next w60-4.
 
 #### w60-4 · Scott disappears
 
@@ -16376,13 +16376,13 @@ Source page 147 · title permission w62 · duration 7.0 s · UNBUILT.
 
 #### w62-2 · Reed tracks cosmic anomalies
 
-Source page 147 · title permission w62 · duration 7.0 s · UNBUILT.
+Source page 147 · title permission w62 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Establish the source setting in a wide frame. Keep the source subject in view. Reveal the beat on the cut, then hold. Reveal Reed tracks cosmic anomalies.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [wonder](cinematic-audio/wonder.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next w62-3.
+- Artwork docs/preproduction/cinematic-art/worlds/diorama/reed-tracks-anomalies.png. Next w62-3.
 
 #### w62-3 · Johnny touches the Surfer
 
@@ -16666,13 +16666,13 @@ Source page 149 · title permission w64 · duration 7.0 s · UNBUILT.
 
 #### w64-3 · The two recruit mutants
 
-Source page 149 · title permission w64 · duration 7.0 s · UNBUILT.
+Source page 149 · title permission w64 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Frame the source setting with a stable horizon. Keep the source subject in view. Use a restrained push and a clean cut. Reveal The two recruit mutants.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next w64-4.
+- Artwork docs/preproduction/cinematic-art/worlds/diorama/charles-erik-recruit.png. Next w64-4.
 
 #### w64-4 · Shaw attacks the facility
 
@@ -16796,13 +16796,13 @@ Score progression 0s arrival → 8.5s transition → 50.5s reflection → 59.0s 
 
 #### w65-1 · Peter visits Oscorp
 
-Source page 150 · title permission w65 · duration 8.5 s · UNBUILT.
+Source page 150 · title permission w65 · duration 8.5 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Frame the relationship in the source setting. Keep the source subject in view. Use a gentle push and extend the reaction hold. Reveal Peter visits Oscorp.
 - End [5.0, 8.5] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [arrival](cinematic-audio/arrival.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next w65-2.
+- Artwork docs/preproduction/cinematic-art/worlds/diorama/peter-visits-oscorp.png. Next w65-2.
 
 #### w65-2 · A spider bites him
 
@@ -16946,33 +16946,33 @@ Score progression 0s transition → 42.0s arrival → 50.5s transition.
 
 #### w66-1 · Yukio brings Logan to Japan
 
-Source page 151 · title permission w66 · duration 7.0 s · UNBUILT.
+Source page 151 · title permission w66 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Frame the source setting with a stable horizon. Keep the source subject in view. Use a restrained push and a clean cut. Reveal Yukio brings Logan to Japan.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next w66-2.
+- Artwork docs/preproduction/cinematic-art/worlds/diorama/yukio-brings-logan-japan.png. Next w66-2.
 
 #### w66-2 · Yashida offers mortality
 
-Source page 151 · title permission w66 · duration 7.0 s · UNBUILT.
+Source page 151 · title permission w66 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Frame the source setting with a stable horizon. Keep the source subject in view. Use a restrained push and a clean cut. Reveal Yashida offers mortality.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next w66-3.
+- Artwork docs/preproduction/cinematic-art/worlds/diorama/yashida-offers-mortality.png. Next w66-3.
 
 #### w66-3 · Logan refuses
 
-Source page 151 · title permission w66 · duration 7.0 s · UNBUILT.
+Source page 151 · title permission w66 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Frame the source setting with a stable horizon. Keep the source subject in view. Use a restrained push and a clean cut. Reveal Logan refuses.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next w66-4.
+- Artwork docs/preproduction/cinematic-art/worlds/diorama/logan-refuses-estate.png. Next w66-4.
 
 #### w66-4 · A parasite slows healing
 
@@ -17386,13 +17386,13 @@ Score progression 0s transition → 35.0s wonder → 42.0s transition → 49.0s 
 
 #### w69-1 · Young scientists cross dimensions
 
-Source page 154 · title permission w69 · duration 7.0 s · UNBUILT.
+Source page 154 · title permission w69 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Frame the source setting with a stable horizon. Keep the source subject in view. Use a restrained push and a clean cut. Reveal Young scientists cross dimensions.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next w69-2.
+- Artwork docs/preproduction/cinematic-art/worlds/diorama/young-scientists-cross-dimensions.png. Next w69-2.
 
 #### w69-2 · An accident strands Victor
 
@@ -17816,13 +17816,13 @@ Score progression 0s transition → 7.0s arrival → 15.5s tension → 22.5s tra
 
 #### w72-1 · Gabriela seeks transport
 
-Source page 157 · title permission w72 · duration 7.0 s · UNBUILT.
+Source page 157 · title permission w72 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Frame the source setting with a stable horizon. Keep Gabriela as the attention anchor. Use a restrained push and a clean cut. Reveal Gabriela seeks transport.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next w72-2.
+- Artwork docs/preproduction/cinematic-art/worlds/diorama/gabriela-seeks-transport.png. Next w72-2.
 
 #### w72-2 · Logan meets Laura
 
@@ -18146,13 +18146,13 @@ Source page 159 · title permission w74 · duration 7.0 s · UNBUILT.
 
 #### w74-2 · Eddie loses his job
 
-Source page 159 · title permission w74 · duration 7.0 s · UNBUILT.
+Source page 159 · title permission w74 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Frame the source setting with a stable horizon. Keep Eddie as the attention anchor. Use a restrained push and a clean cut. Reveal Eddie loses his job.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next w74-3.
+- Artwork docs/preproduction/cinematic-art/worlds/diorama/eddie-loses-job.png. Next w74-3.
 
 #### w74-3 · Dora brings Eddie inside
 
@@ -18286,23 +18286,23 @@ Source page 160 · title permission w75 · duration 7.0 s · UNBUILT.
 
 #### w75-2 · Her childhood memories resurface
 
-Source page 160 · title permission w75 · duration 7.0 s · UNBUILT.
+Source page 160 · title permission w75 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Frame the source setting with a stable horizon. Keep the source subject in view. Use a restrained push and a clean cut. Reveal Her childhood memories resurface.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next w75-3.
+- Artwork docs/preproduction/cinematic-art/worlds/diorama/jean-childhood-memory.png. Next w75-3.
 
 #### w75-3 · Jean searches for her father
 
-Source page 160 · title permission w75 · duration 7.0 s · UNBUILT.
+Source page 160 · title permission w75 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Frame the source setting with a stable horizon. Keep the source subject in view. Use a restrained push and a clean cut. Reveal Jean searches for her father.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next w75-4.
+- Artwork docs/preproduction/cinematic-art/worlds/diorama/jean-searches-for-father.png. Next w75-4.
 
 #### w75-4 · Raven tries to help
 
@@ -19056,25 +19056,25 @@ Source page 166 · title permission w79.3 · duration 7.0 s · UNBUILT.
 
 #### w79.3-5 · Both actors advance
 
-Source page 166 · title permission w79.3 · duration 7.0 s · UNBUILT.
+Source page 166 · title permission w79.3 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Frame the source setting with a stable horizon. Keep the source subject in view. Use a restrained push and a clean cut. Reveal Both actors advance.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Fade score; return to the story index.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next end of this rail.
+- Artwork docs/preproduction/cinematic-art/series/diorama/w79.3-5.png. Next end of this rail.
 
 ### Separate observations
 
 #### w79.3-s1 · Trevor rethinks the assignment
 
-Source page 166 · title permission w79.3 · duration 7.0 s · UNBUILT.
+Source page 166 · title permission w79.3 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Family visit.
 - Progression [2.0, 5.0] s. Frame Family visit with a stable horizon. Keep the source subject in view. Use a restrained push and a clean cut. Reveal Trevor rethinks the assignment.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Fade score; return to the story index.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next end of this rail.
+- Artwork docs/preproduction/cinematic-art/series/diorama/w79.3-s1.png. Next end of this rail.
 
 ## w79.4 · Wonder Man • S1 E04 / Doorman
 
@@ -19386,13 +19386,13 @@ Score progression 0s transition.
 
 #### w79.8-1 · Trevor claims responsibility
 
-Source page 171 · title permission w79.8 · duration 7.0 s · UNBUILT.
+Source page 171 · title permission w79.8 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Frame the source setting with a stable horizon. Keep the source subject in view. Use a restrained push and a clean cut. Reveal Trevor claims responsibility.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next w79.8-2.
+- Artwork docs/preproduction/cinematic-art/series/diorama/w79.8-1.png. Next w79.8-2.
 
 #### w79.8-2 · Simon keeps his role
 
@@ -20596,13 +20596,13 @@ Source page 186 · title permission w82.6 · duration 7.0 s · REVIEW_REQUIRED.
 
 #### w82.6-2 · Tommy confronts his memories
 
-Source page 186 · title permission w82.6 · duration 7.0 s · UNBUILT.
+Source page 186 · title permission w82.6 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Establish the source setting in a wide frame. Keep Tommy as the attention anchor. Reveal the beat on the cut, then hold. Reveal Tommy confronts his memories.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [tension](cinematic-audio/tension.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next w82.6-3.
+- Artwork docs/preproduction/cinematic-art/series/diorama/w82.6-2.png. Next w82.6-3.
 
 #### w82.6-3 · Ultron shares Jocasta’s Mindspace
 
@@ -20616,13 +20616,13 @@ Source page 186 · title permission w82.6 · duration 7.0 s · UNBUILT.
 
 #### w82.6-4 · The pair develop feelings
 
-Source page 186 · title permission w82.6 · duration 7.0 s · UNBUILT.
+Source page 186 · title permission w82.6 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Location not supplied in source beat.
 - Progression [2.0, 5.0] s. Frame the source setting with a stable horizon. Keep the source subject in view. Use a restrained push and a clean cut. Reveal The pair develop feelings.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next w82.6-5.
+- Artwork docs/preproduction/cinematic-art/series/diorama/w82.6-4.png. Next w82.6-5.
 
 #### w82.6-5 · They kiss
 
@@ -20638,13 +20638,13 @@ Source page 186 · title permission w82.6 · duration 7.0 s · UNBUILT.
 
 #### w82.6-s1 · Jocasta experiences affection
 
-Source page 186 · title permission w82.6 · duration 7.0 s · UNBUILT.
+Source page 186 · title permission w82.6 · duration 7.0 s · REVIEW_REQUIRED.
 
 - Start [0, 2.0] s. Establish the source setting for this beat. Source setting Mindspace.
 - Progression [2.0, 5.0] s. Frame Mindspace with a stable horizon. Keep the source subject in view. Use a restrained push and a clean cut. Reveal Jocasta experiences affection.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Fade score; return to the story index.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
-- Artwork UNBUILT. Next end of this rail.
+- Artwork docs/preproduction/cinematic-art/series/diorama/w82.6-s1.png. Next end of this rail.
 
 ## w82.7 · VisionQuest • S1 E07 / Immolation
 
