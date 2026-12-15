@@ -18,7 +18,9 @@ window.studyReady=false;
  const replacement=await (await fetch('../assets/preproduction/workshop-replacement/manifest.json')).json();
  const sculpt=await (await fetch('../assets/preproduction/workshop-sculpt/manifest.json')).json();
  const awards=await (await fetch('../assets/preproduction/awards-hall/manifest.json')).json();
- const a=[...manifest.assets,extra,workshop,asgard,wakanda,manhattan,cave,severed,armor,framed,press,road,replacement,sculpt,awards].find(x=>x.id===id);
+ const evidenceTable=await (await fetch('../assets/preproduction/evidence-table/manifest.json')).json();
+ const sealed=await (await fetch('../assets/preproduction/sealed-prop/manifest.json')).json();
+ const a=[...manifest.assets,extra,workshop,asgard,wakanda,manhattan,cave,severed,armor,framed,press,road,replacement,sculpt,awards,evidenceTable,sealed].find(x=>x.id===id);
  if(!a||!Number.isFinite(angle))throw Error('Unknown asset or invalid angle');
  let calls=0;
  const original=WebGL2RenderingContext.prototype.drawElements;
@@ -30,6 +32,8 @@ window.studyReady=false;
  r.set([{asset:a,mesh,matrix:M.model(c.map(x=>-x)),center:[0,0,0]}],rad);
  r.fov=.82;
  if(['workshop_replacement_v1','workshop_sculpt_v1'].includes(id)){r.lampPos=M.sub([-1,3.4,4.1],c);r.lampPower=4}
+ if(id==='stark_sealed_prop_v1'){r.lampPos=M.sub([1,1,1.5],c);r.lampPower=2.8}
+ if(id==='stark_evidence_table_v1'){r.lampPos=M.sub([0,1.7,1],c);r.lampPower=1.8}
  if(id==='stark_awards_hall_v1'){r.lampPos=M.sub([0,5,-7],c);r.lampPower=5}
  if(id==='stark_press_room_v1'){r.lampPos=M.sub([0,4,-4],c);r.lampPower=2.8}
  if(id==='framed_reactor_v1'){r.lampPos=M.sub([0,3.1,-2.8],c);r.lampPower=4}
@@ -66,10 +70,10 @@ window.studyReady=false;
  const panel=document.createElement('div');panel.style='position:absolute;bottom:16px;left:16px;background:#07111eea;color:#f4f0e6;padding:14px;font:14px system-ui;border:1px solid #e2b867;max-width:90%';
  panel.innerHTML='<strong>Private geometry study</strong> <button id="play">Play camera</button> <button id="reset">Reset view</button> <label><input id="wire" type="checkbox"> Wireframe</label><p>Drag to orbit · scroll to zoom · visual approval pending</p>';
  document.body.append(panel);
- const initial=eye.slice(),initialTarget=target.slice();let drag=null,token=0;
+ const initial=eye.slice(),initialTarget=target.slice();let drag=null,token=0,disclosure=null;const initialLamp=r.lampPower;
  const canvas=r.canvas;
  const mix=(a,b,t)=>a.map((v,i)=>v+(b[i]-v)*t);
- panel.querySelector('#reset').onclick=()=>{token++;eye=initial.slice();target=initialTarget.slice();draw()};
+ panel.querySelector('#reset').onclick=()=>{if(typeof disclosure!=='undefined'&&disclosure)disclosure.hidden=true;r.lampPower=initialLamp;token++;eye=initial.slice();target=initialTarget.slice();draw()};
  panel.querySelector('#wire').onchange=e=>{r.wire=e.target.checked;draw()};
  panel.querySelector('#play').onclick=()=>{
   const my=++token,start=performance.now(),from=eye.slice(),at=target.slice();
@@ -99,7 +103,8 @@ window.studyReady=false;
  }
  if(contract?.interaction){
   const inspect=document.createElement('button');inspect.textContent=contract.interaction.label;panel.append(inspect);
-  inspect.onclick=()=>{token++;eye=M.sub(contract.interaction.eye,c);target=M.sub(contract.interaction.target,c);draw()};
+  inspect.onclick=()=>{token++;eye=M.sub(contract.interaction.eye,c);target=M.sub(contract.interaction.target,c);if(disclosure)disclosure.hidden=false;if(Number.isFinite(contract.interaction.lightPower))r.lampPower=contract.interaction.lightPower;draw()};
+  if(contract.interaction.reveal){disclosure=document.createElement('p');disclosure.hidden=true;disclosure.setAttribute('role','status');disclosure.textContent=contract.interaction.reveal;panel.append(disclosure);inspect.setAttribute('aria-label',contract.interaction.label)}
  }
  canvas.onpointerdown=e=>{token++;drag=[e.clientX,e.clientY];canvas.setPointerCapture(e.pointerId)};
  canvas.onpointermove=e=>{if(!drag)return;let d=M.sub(eye,target),rad=Math.hypot(...d),az=Math.atan2(d[0],d[2])-(e.clientX-drag[0])*.008,el=Math.max(-1.35,Math.min(1.35,Math.asin(d[1]/rad)+(e.clientY-drag[1])*.007));eye=M.add(target,[rad*Math.cos(el)*Math.sin(az),rad*Math.sin(el),rad*Math.cos(el)*Math.cos(az)]);drag=[e.clientX,e.clientY];draw()};

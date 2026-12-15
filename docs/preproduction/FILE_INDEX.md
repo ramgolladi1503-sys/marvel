@@ -552,3 +552,70 @@ Files changed in this checkpoint, with their purpose. Editable contents are in t
 - `previs/scenes.json` — Modeling or browser tooling.
 - `previs/stage.js` — Modeling or browser tooling.
 - `previs/verify_journey_v2.py` — Modeling or browser tooling.
+
+## Evidence and sealed prop checkpoint
+
+- `assets/preproduction/evidence-table/basalt-albedo.png` — Editable study, texture or provenance.
+- `assets/preproduction/evidence-table/basalt-normal.png` — Editable study, texture or provenance.
+- `assets/preproduction/evidence-table/evidence-table.glb` — Editable study, texture or provenance.
+- `assets/preproduction/evidence-table/manifest.json` — Editable study, texture or provenance.
+- `assets/preproduction/evidence-table/metal-albedo.png` — Editable study, texture or provenance.
+- `assets/preproduction/evidence-table/metal-normal.png` — Editable study, texture or provenance.
+- `assets/preproduction/evidence-table/moss-albedo.png` — Editable study, texture or provenance.
+- `assets/preproduction/evidence-table/moss-normal.png` — Editable study, texture or provenance.
+- `assets/preproduction/evidence-table/paper-fibre-albedo.png` — Editable study, texture or provenance.
+- `assets/preproduction/evidence-table/paper-fibre-normal.png` — Editable study, texture or provenance.
+- `assets/preproduction/evidence-table/sandstone-albedo.png` — Editable study, texture or provenance.
+- `assets/preproduction/evidence-table/sandstone-normal.png` — Editable study, texture or provenance.
+- `assets/preproduction/evidence-table/walnut-albedo.png` — Editable study, texture or provenance.
+- `assets/preproduction/evidence-table/walnut-normal.png` — Editable study, texture or provenance.
+- `assets/preproduction/evidence-table/water-albedo.png` — Editable study, texture or provenance.
+- `assets/preproduction/evidence-table/water-normal.png` — Editable study, texture or provenance.
+- `assets/preproduction/sealed-prop/basalt-albedo.png` — Editable study, texture or provenance.
+- `assets/preproduction/sealed-prop/basalt-normal.png` — Editable study, texture or provenance.
+- `assets/preproduction/sealed-prop/manifest.json` — Editable study, texture or provenance.
+- `assets/preproduction/sealed-prop/metal-albedo.png` — Editable study, texture or provenance.
+- `assets/preproduction/sealed-prop/metal-normal.png` — Editable study, texture or provenance.
+- `assets/preproduction/sealed-prop/moss-albedo.png` — Editable study, texture or provenance.
+- `assets/preproduction/sealed-prop/moss-normal.png` — Editable study, texture or provenance.
+- `assets/preproduction/sealed-prop/paper-fibre-albedo.png` — Editable study, texture or provenance.
+- `assets/preproduction/sealed-prop/paper-fibre-normal.png` — Editable study, texture or provenance.
+- `assets/preproduction/sealed-prop/sandstone-albedo.png` — Editable study, texture or provenance.
+- `assets/preproduction/sealed-prop/sandstone-normal.png` — Editable study, texture or provenance.
+- `assets/preproduction/sealed-prop/sealed-prop.glb` — Editable study, texture or provenance.
+- `assets/preproduction/sealed-prop/walnut-albedo.png` — Editable study, texture or provenance.
+- `assets/preproduction/sealed-prop/walnut-normal.png` — Editable study, texture or provenance.
+- `assets/preproduction/sealed-prop/water-albedo.png` — Editable study, texture or provenance.
+- `assets/preproduction/sealed-prop/water-normal.png` — Editable study, texture or provenance.
+- `docs/preproduction/ACCEPTANCE.json` — Review evidence, mapping or documentation.
+- `docs/preproduction/COVERAGE.json` — Review evidence, mapping or documentation.
+- `docs/preproduction/EVENT_QUEUE.json` — Review evidence, mapping or documentation.
+- `docs/preproduction/ISSUES.md` — Review evidence, mapping or documentation.
+- `docs/preproduction/NEXT.md` — Review evidence, mapping or documentation.
+- `docs/preproduction/STATUS.md` — Review evidence, mapping or documentation.
+- `docs/preproduction/book-data.js` — Review evidence, mapping or documentation.
+- `docs/preproduction/book.js` — Review evidence, mapping or documentation.
+- `docs/preproduction/events/w1-8/1.png` — Review evidence, mapping or documentation.
+- `docs/preproduction/events/w1-8/2.png` — Review evidence, mapping or documentation.
+- `docs/preproduction/events/w1-8/3.png` — Review evidence, mapping or documentation.
+- `docs/preproduction/events/w1-8/manifest.json` — Review evidence, mapping or documentation.
+- `docs/preproduction/events/w1-9/1.png` — Review evidence, mapping or documentation.
+- `docs/preproduction/events/w1-9/2.png` — Review evidence, mapping or documentation.
+- `docs/preproduction/events/w1-9/3.png` — Review evidence, mapping or documentation.
+- `docs/preproduction/events/w1-9/manifest.json` — Review evidence, mapping or documentation.
+- `docs/preproduction/qa/EVIDENCE_REVEAL_TEST.json` — Review evidence, mapping or documentation.
+- `docs/preproduction/qa/JOURNEY_V2_TESTS.json` — Review evidence, mapping or documentation.
+- `docs/preproduction/qa/STUDY_GLBS.json` — Review evidence, mapping or documentation.
+- `docs/preproduction/reference-art/evidence-table.png` — Review evidence, mapping or documentation.
+- `docs/preproduction/reference-art/provenance.json` — Review evidence, mapping or documentation.
+- `docs/preproduction/reference-art/sealed-prop.png` — Review evidence, mapping or documentation.
+- `previs/book.py` — Modeling or browser tooling.
+- `previs/build_evidence_table.py` — Modeling or browser tooling.
+- `previs/build_sealed_prop.py` — Modeling or browser tooling.
+- `previs/capture_evidence_event.py` — Modeling or browser tooling.
+- `previs/capture_sealed_event.py` — Modeling or browser tooling.
+- `previs/coverage.py` — Modeling or browser tooling.
+- `previs/scenes.json` — Modeling or browser tooling.
+- `previs/stage.js` — Modeling or browser tooling.
+- `previs/verify_evidence_reveal.py` — Modeling or browser tooling.
+- `previs/verify_journey_v2.py` — Modeling or browser tooling.

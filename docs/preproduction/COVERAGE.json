@@ -19,23 +19,23 @@
     "events": 2139,
     "recap": 1588,
     "observations": 551,
-    "events_with_proposed_frames": 9,
+    "events_with_proposed_frames": 11,
     "individually_reviewed": 0
   },
   "panels": {
     "required": 6417,
-    "captured_proposals": 27,
+    "captured_proposals": 33,
     "approved_actual": 0,
-    "unbuilt": 6390
+    "unbuilt": 6384
   },
   "assets": {
     "inherited_inventoried": 86,
     "inherited_browser_views_pass": 172,
-    "original_studies": 14,
+    "original_studies": 16,
     "cinematic_approved": 0
   },
   "event_webgl_evidence": {
-    "proposed": 9,
+    "proposed": 11,
     "certified": 0,
     "reason": "Captured geometry remains subject to source, artistic and technical review."
   },
@@ -45,7 +45,8 @@
     "qa/GEOMETRY_BROWSER.json",
     "qa/STUDY_GLBS.json",
     "qa/JOURNEY_V2_TESTS.json",
-    "qa/BOARD_CAPTURES.json"
+    "qa/BOARD_CAPTURES.json",
+    "qa/EVIDENCE_REVEAL_TEST.json"
   ],
   "limitations": [
     "No independent visual sign-off",

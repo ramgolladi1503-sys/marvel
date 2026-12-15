@@ -1,0 +1,200 @@
+{
+  "referenceArt": "reference-art/sealed-prop.png",
+  "eventId": "w1-9",
+  "kind": "recap",
+  "sourceDetail": "Stane steals the reactor",
+  "sourcePage": 11,
+  "sourceUrl": "https://en.wikipedia.org/wiki/Iron_Man_(2008_film)#Plot",
+  "sceneId": "study-sealed-prop-w1-9",
+  "asset": {
+    "id": "stark_sealed_prop_v1",
+    "file": "assets/preproduction/sealed-prop/sealed-prop.glb",
+    "sha256": "985a8bbdd9326aa2f58ed5ba2f0b4b02b2c2eb363766c7a8d2420ed23ada5102",
+    "bounds": [
+      [
+        -0.55,
+        -0.55,
+        -0.06
+      ],
+      [
+        0.55,
+        0.55,
+        0.17500000000000002
+      ]
+    ],
+    "up_axis": "Y",
+    "approach_axis": "+Z",
+    "units": "study metres, non-canonical",
+    "status": "SOURCE_LINKED_STUDY_REVIEW_REQUIRED",
+    "provenance": "Original procedural geometry and textures; underlying franchise rights unresolved",
+    "locators": {
+      "artifact": [
+        0,
+        0,
+        0.175
+      ]
+    },
+    "limitations": [
+      "Sealed prop interpretation only; variant and setting unverified",
+      "No speech animation",
+      "Visual approval pending"
+    ],
+    "source": "previs/build_sealed_prop.py",
+    "candidateEvents": [
+      "w1-9"
+    ]
+  },
+  "cameraContract": "previs/scenes.json",
+  "sceneKey": "stark_sealed_prop_v1",
+  "intent": "Frame a sealed fictional prop without asserting the theft setting.",
+  "interaction": {
+    "label": "Reveal theft",
+    "locator": [
+      0,
+      0,
+      0.175
+    ],
+    "eye": [
+      0.35,
+      0.25,
+      1.4
+    ],
+    "target": [
+      0,
+      0,
+      0.12
+    ],
+    "reveal": "Stane steals the reactor.",
+    "lightPower": 0.8
+  },
+  "limitations": [
+    "Prop variant and setting unverified",
+    "Sealed decorative interpretation only",
+    "No hands or theft action depicted"
+  ],
+  "panels": [
+    {
+      "slot": 1,
+      "phase": "establish",
+      "camera": {
+        "time": 0,
+        "eye": [
+          1,
+          0.65,
+          2.2
+        ],
+        "target": [
+          0,
+          0,
+          0.08
+        ]
+      },
+      "evidence": {
+        "id": "stark_sealed_prop_v1",
+        "eye": [
+          1,
+          0.65,
+          2.1425
+        ],
+        "width": 1440,
+        "height": 900,
+        "drawElements": 4,
+        "nonclearPixels": 154365,
+        "glError": 0,
+        "triangles": 15360,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)"
+      },
+      "frame": "1.png",
+      "sha256": "7858b91de18a70c0265909b1c76ee9112dece05cc17b20ab69110c29080000cf",
+      "browser": "159.0.8154.59",
+      "viewport": [
+        1440,
+        900
+      ],
+      "dpr": 1,
+      "status": "CAPTURED_REVIEW_REQUIRED"
+    },
+    {
+      "slot": 2,
+      "phase": "approach",
+      "camera": {
+        "time": 2.6,
+        "eye": [
+          0.4,
+          0.3,
+          1.5
+        ],
+        "target": [
+          0,
+          0,
+          0.12
+        ]
+      },
+      "evidence": {
+        "id": "stark_sealed_prop_v1",
+        "eye": [
+          0.4,
+          0.3,
+          1.4425
+        ],
+        "width": 1440,
+        "height": 900,
+        "drawElements": 4,
+        "nonclearPixels": 414826,
+        "glError": 0,
+        "triangles": 15360,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)"
+      },
+      "frame": "2.png",
+      "sha256": "3bd7235d2a5721ac4b188bd218d5f1aefb3a05381e5ce074dc81c7c0fc889131",
+      "browser": "159.0.8154.59",
+      "viewport": [
+        1440,
+        900
+      ],
+      "dpr": 1,
+      "status": "CAPTURED_REVIEW_REQUIRED"
+    },
+    {
+      "slot": 3,
+      "phase": "hold",
+      "camera": {
+        "time": 4,
+        "eye": [
+          0.35,
+          0.25,
+          1.4
+        ],
+        "target": [
+          0,
+          0,
+          0.12
+        ]
+      },
+      "evidence": {
+        "id": "stark_sealed_prop_v1",
+        "eye": [
+          0.35,
+          0.25,
+          1.3424999999999998
+        ],
+        "width": 1440,
+        "height": 900,
+        "drawElements": 4,
+        "nonclearPixels": 489598,
+        "glError": 0,
+        "triangles": 15360,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)"
+      },
+      "frame": "3.png",
+      "sha256": "7b13a39e62a6dd4c78e551b3ed2bebf6f55dc4086d79234bd8bff4603be64bd6",
+      "browser": "159.0.8154.59",
+      "viewport": [
+        1440,
+        900
+      ],
+      "dpr": 1,
+      "status": "CAPTURED_REVIEW_REQUIRED"
+    }
+  ]
+}

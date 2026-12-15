@@ -14,7 +14,7 @@ data={
  'panels':{'required':3*len(q),'captured_proposals':captured,'approved_actual':0,'unbuilt':3*len(q)-captured},
  'assets':{'inherited_inventoried':86,'inherited_browser_views_pass':sum(x['status']=='GEOMETRY_RENDER_PASS' for x in g),'original_studies':len(read(O/'qa/STUDY_GLBS.json')),'cinematic_approved':0},
  'event_webgl_evidence':{'proposed':len(manifests),'certified':0,'reason':'Captured geometry remains subject to source, artistic and technical review.'},
- 'tests':['qa/REVIEW_TESTS.json','qa/PILOT_LOCAL_TESTS.json','qa/GEOMETRY_BROWSER.json','qa/STUDY_GLBS.json','qa/JOURNEY_V2_TESTS.json','qa/BOARD_CAPTURES.json'],
+ 'tests':['qa/REVIEW_TESTS.json','qa/PILOT_LOCAL_TESTS.json','qa/GEOMETRY_BROWSER.json','qa/STUDY_GLBS.json','qa/JOURNEY_V2_TESTS.json','qa/BOARD_CAPTURES.json','qa/EVIDENCE_REVEAL_TEST.json'],
  'limitations':['No independent visual sign-off','Incomplete event-level visual coverage','No physical-device performance certification']
 }
 (O/'COVERAGE.json').write_text(json.dumps(data,indent=2))

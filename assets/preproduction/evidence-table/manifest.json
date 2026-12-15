@@ -1,0 +1,38 @@
+{
+  "id": "stark_evidence_table_v1",
+  "file": "assets/preproduction/evidence-table/evidence-table.glb",
+  "sha256": "65dcaa075d8196172e36a5278afd8c7bd54cf429ba631df7bf9dfec24f55a93e",
+  "bounds": [
+    [
+      -1.2,
+      -0.21750000000000003,
+      -0.85
+    ],
+    [
+      1.2,
+      0.20563876054093064,
+      0.85
+    ]
+  ],
+  "up_axis": "Y",
+  "approach_axis": "+Z",
+  "units": "study metres, non-canonical",
+  "status": "SOURCE_LINKED_STUDY_REVIEW_REQUIRED",
+  "provenance": "Original procedural geometry and textures; underlying franchise rights unresolved",
+  "locators": {
+    "evidence": [
+      -0.09,
+      0.14,
+      -0.05
+    ]
+  },
+  "limitations": [
+    "Neutral insert only; location and document content unresolved",
+    "No speech animation",
+    "Visual approval pending"
+  ],
+  "source": "previs/build_evidence_table.py",
+  "candidateEvents": [
+    "w1-8"
+  ]
+}

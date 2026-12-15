@@ -1064,5 +1064,154 @@
       "No speech animation",
       "Visual approval pending"
     ]
+  },
+  "stark_evidence_table_v1": {
+    "sceneId": "study-neutral-evidence-w1-8",
+    "eventId": "w1-8",
+    "status": "PROPOSED_STUDY",
+    "coordinates": "glTF Y-up study metres",
+    "keys": [
+      {
+        "time": 0,
+        "eye": [
+          1.5,
+          1.6,
+          1.7
+        ],
+        "target": [
+          -0.1,
+          0.1,
+          -0.05
+        ]
+      },
+      {
+        "time": 3.25,
+        "eye": [
+          0.62,
+          1.08,
+          1.0
+        ],
+        "target": [
+          -0.09,
+          0.14,
+          -0.05
+        ]
+      },
+      {
+        "time": 5,
+        "eye": [
+          0.52,
+          1.0,
+          0.92
+        ],
+        "target": [
+          -0.09,
+          0.14,
+          -0.05
+        ]
+      }
+    ],
+    "interaction": {
+      "label": "Reveal discovery",
+      "locator": [
+        -0.09,
+        0.14,
+        -0.05
+      ],
+      "eye": [
+        0.52,
+        1,
+        0.92
+      ],
+      "target": [
+        -0.09,
+        0.14,
+        -0.05
+      ],
+      "reveal": "Pepper uncovers Stane\u2019s deals."
+    },
+    "fallback": "Source description",
+    "sound": "Muted",
+    "transition": "Explicit Next to w1-9 after current-title permission; destination remains a neutral slate if unavailable.",
+    "limitations": [
+      "Location and document contents are unspecified",
+      "Neutral tabletop insert only; no character rig",
+      "No event certification"
+    ]
+  },
+  "stark_sealed_prop_v1": {
+    "sceneId": "study-sealed-prop-w1-9",
+    "eventId": "w1-9",
+    "status": "PROPOSED_STUDY",
+    "coordinates": "glTF Y-up study metres",
+    "keys": [
+      {
+        "time": 0,
+        "eye": [
+          1,
+          0.65,
+          2.2
+        ],
+        "target": [
+          0,
+          0,
+          0.08
+        ]
+      },
+      {
+        "time": 2.6,
+        "eye": [
+          0.4,
+          0.3,
+          1.5
+        ],
+        "target": [
+          0,
+          0,
+          0.12
+        ]
+      },
+      {
+        "time": 4,
+        "eye": [
+          0.35,
+          0.25,
+          1.4
+        ],
+        "target": [
+          0,
+          0,
+          0.12
+        ]
+      }
+    ],
+    "interaction": {
+      "label": "Reveal theft",
+      "locator": [
+        0,
+        0,
+        0.175
+      ],
+      "eye": [
+        0.35,
+        0.25,
+        1.4
+      ],
+      "target": [
+        0,
+        0,
+        0.12
+      ],
+      "reveal": "Stane steals the reactor.",
+      "lightPower": 0.8
+    },
+    "fallback": "Source description",
+    "sound": "Muted",
+    "transition": "Explicit Next to w1-10 after current-title permission; neutral slate if unavailable.",
+    "limitations": [
+      "Prop variant and setting unverified",
+      "Sealed decorative interpretation only",
+      "No hands or theft action depicted"
+    ]
   }
 }

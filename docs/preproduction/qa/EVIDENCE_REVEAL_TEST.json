@@ -1,0 +1,45 @@
+{
+  "status": "PASS",
+  "scope": "Neutral evidence insert reveal, camera focus and reset only",
+  "evidence": {
+    "id": "stark_evidence_table_v1",
+    "eye": [
+      1.5,
+      1.6059306197295349,
+      1.7
+    ],
+    "width": 1100,
+    "height": 760,
+    "drawElements": 8,
+    "nonclearPixels": 292144,
+    "glError": 0,
+    "triangles": 2376,
+    "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)"
+  },
+  "before": {
+    "eye": [
+      1.5,
+      1.6059306197295349,
+      1.7
+    ],
+    "target": [
+      -0.1,
+      0.1059306197295347,
+      -0.05
+    ]
+  },
+  "after": {
+    "eye": [
+      0.52,
+      1.0059306197295348,
+      0.92
+    ],
+    "target": [
+      -0.09,
+      0.1459306197295347,
+      -0.05
+    ]
+  },
+  "pageErrors": [],
+  "browser": "159.0.8154.59"
+}

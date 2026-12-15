@@ -1,0 +1,199 @@
+{
+  "referenceArt": "reference-art/evidence-table.png",
+  "eventId": "w1-8",
+  "kind": "recap",
+  "sourceDetail": "Pepper uncovers Stane\u2019s deals",
+  "sourcePage": 11,
+  "sourceUrl": "https://en.wikipedia.org/wiki/Iron_Man_(2008_film)#Plot",
+  "sceneId": "study-neutral-evidence-w1-8",
+  "asset": {
+    "id": "stark_evidence_table_v1",
+    "file": "assets/preproduction/evidence-table/evidence-table.glb",
+    "sha256": "65dcaa075d8196172e36a5278afd8c7bd54cf429ba631df7bf9dfec24f55a93e",
+    "bounds": [
+      [
+        -1.2,
+        -0.21750000000000003,
+        -0.85
+      ],
+      [
+        1.2,
+        0.20563876054093064,
+        0.85
+      ]
+    ],
+    "up_axis": "Y",
+    "approach_axis": "+Z",
+    "units": "study metres, non-canonical",
+    "status": "SOURCE_LINKED_STUDY_REVIEW_REQUIRED",
+    "provenance": "Original procedural geometry and textures; underlying franchise rights unresolved",
+    "locators": {
+      "evidence": [
+        -0.09,
+        0.14,
+        -0.05
+      ]
+    },
+    "limitations": [
+      "Neutral insert only; location and document content unresolved",
+      "No speech animation",
+      "Visual approval pending"
+    ],
+    "source": "previs/build_evidence_table.py",
+    "candidateEvents": [
+      "w1-8"
+    ]
+  },
+  "cameraContract": "previs/scenes.json",
+  "sceneKey": "stark_evidence_table_v1",
+  "intent": "Frame a neutral document insert without asserting location or contents.",
+  "interaction": {
+    "label": "Reveal discovery",
+    "locator": [
+      -0.09,
+      0.14,
+      -0.05
+    ],
+    "eye": [
+      0.52,
+      1,
+      0.92
+    ],
+    "target": [
+      -0.09,
+      0.14,
+      -0.05
+    ],
+    "reveal": "Pepper uncovers Stane\u2019s deals."
+  },
+  "limitations": [
+    "Location and document contents are unspecified",
+    "Neutral tabletop insert only; no character rig",
+    "No event certification"
+  ],
+  "panels": [
+    {
+      "slot": 1,
+      "phase": "establish",
+      "camera": {
+        "time": 0,
+        "eye": [
+          1.5,
+          1.6,
+          1.7
+        ],
+        "target": [
+          -0.1,
+          0.1,
+          -0.05
+        ]
+      },
+      "evidence": {
+        "id": "stark_evidence_table_v1",
+        "eye": [
+          1.5,
+          1.6059306197295349,
+          1.7
+        ],
+        "width": 1440,
+        "height": 900,
+        "drawElements": 8,
+        "nonclearPixels": 409506,
+        "glError": 0,
+        "triangles": 2376,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)"
+      },
+      "frame": "1.png",
+      "sha256": "e3aedd950321cdd0dc2baac975d5074f435c566b4ed9794b32cc6b7936c4e7ff",
+      "browser": "159.0.8154.59",
+      "viewport": [
+        1440,
+        900
+      ],
+      "dpr": 1,
+      "status": "CAPTURED_REVIEW_REQUIRED"
+    },
+    {
+      "slot": 2,
+      "phase": "approach",
+      "camera": {
+        "time": 3.25,
+        "eye": [
+          0.62,
+          1.08,
+          1.0
+        ],
+        "target": [
+          -0.09,
+          0.14,
+          -0.05
+        ]
+      },
+      "evidence": {
+        "id": "stark_evidence_table_v1",
+        "eye": [
+          0.62,
+          1.0859306197295349,
+          1
+        ],
+        "width": 1440,
+        "height": 900,
+        "drawElements": 8,
+        "nonclearPixels": 796231,
+        "glError": 0,
+        "triangles": 2376,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)"
+      },
+      "frame": "2.png",
+      "sha256": "1dfe8c8303582d4347f684468c5c2255b4a3367aefd67e1a597c9fafdf727ed3",
+      "browser": "159.0.8154.59",
+      "viewport": [
+        1440,
+        900
+      ],
+      "dpr": 1,
+      "status": "CAPTURED_REVIEW_REQUIRED"
+    },
+    {
+      "slot": 3,
+      "phase": "hold",
+      "camera": {
+        "time": 5,
+        "eye": [
+          0.52,
+          1.0,
+          0.92
+        ],
+        "target": [
+          -0.09,
+          0.14,
+          -0.05
+        ]
+      },
+      "evidence": {
+        "id": "stark_evidence_table_v1",
+        "eye": [
+          0.52,
+          1.0059306197295348,
+          0.92
+        ],
+        "width": 1440,
+        "height": 900,
+        "drawElements": 8,
+        "nonclearPixels": 829162,
+        "glError": 0,
+        "triangles": 2376,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)"
+      },
+      "frame": "3.png",
+      "sha256": "916138d88e05ad024bce88539bcc85f80b1874a5ce5f30554aceee020b6599be",
+      "browser": "159.0.8154.59",
+      "viewport": [
+        1440,
+        900
+      ],
+      "dpr": 1,
+      "status": "CAPTURED_REVIEW_REQUIRED"
+    }
+  ]
+}
