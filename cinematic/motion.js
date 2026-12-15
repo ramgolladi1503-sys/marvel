@@ -5,7 +5,11 @@ const title = document.getElementById('title');
 const detail = document.getElementById('detail');
 const director = document.getElementById('director');
 const status = document.getElementById('status');
-let rows = [];
+let rows = [], current = -1, sourceEvents = {};
+const previous = document.getElementById('previous');
+const next = document.getElementById('next');
+const reveal = document.getElementById('reveal');
+const beat = document.getElementById('beat');
 
 function validRow(row) {
   return row && typeof row.eventId === 'string' &&
@@ -20,7 +24,14 @@ function validRow(row) {
 
 function selectStudy(index) {
   const row = rows[index];
-  if (!row) return;
+  if (!row || !sourceEvents[row.eventId]) return;
+  current = index;
+  beat.hidden = true;
+  beat.textContent = '';
+  reveal.disabled = false;
+  reveal.setAttribute('aria-expanded', 'false');
+  previous.disabled = index === 0;
+  next.disabled = index === rows.length - 1;
   player.pause();
   player.removeAttribute('src');
   player.load();
@@ -40,16 +51,33 @@ player.addEventListener('playing', () => {
   status.textContent = 'Playing held study. Founder approval remains pending.';
 });
 studies.addEventListener('change', () => selectStudy(studies.selectedIndex));
+previous.addEventListener('click', () => {
+  if (current > 0) { studies.selectedIndex = current - 1; selectStudy(current - 1); }
+});
+next.addEventListener('click', () => {
+  if (current + 1 < rows.length) { studies.selectedIndex = current + 1; selectStudy(current + 1); }
+});
+reveal.addEventListener('click', () => {
+  const source = sourceEvents[rows[current]?.eventId];
+  if (!source) return;
+  beat.textContent = source.detail + ' · Source page ' + source.sourcePage;
+  beat.hidden = false;
+  reveal.setAttribute('aria-expanded', 'true');
+});
 
-fetch('../docs/preproduction/cinematic-motion/manifest.json', {signal: AbortSignal.timeout(20000)})
-  .then(response => {
-    if (!response.ok) throw Error('Manifest unavailable');
-    return response.json();
-  })
-  .then(manifest => {
+Promise.all([
+  fetch('../docs/preproduction/cinematic-motion/manifest.json', {signal: AbortSignal.timeout(20000)}),
+  fetch('../docs/preproduction/CINEMATIC_INDEX.json', {signal: AbortSignal.timeout(20000)})
+].map(async response => {
+  const r = await response;
+  if (!r.ok) throw Error('Study data unavailable');
+  return r.json();
+})).then(([manifest, index]) => {
+  sourceEvents = index.events || {};
     if (manifest.version !== 1 || manifest.mode !== 'PRIVATE_2D_MOTION_STUDY' ||
         !Array.isArray(manifest.rows) || !manifest.rows.length ||
-        !manifest.rows.every(validRow) ||
+        !manifest.rows.every(row => validRow(row) && sourceEvents[row.eventId]?.id === row.eventId &&
+          typeof sourceEvents[row.eventId].detail === 'string' && Number.isInteger(sourceEvents[row.eventId].sourcePage)) ||
         new Set(manifest.rows.map(row => row.eventId)).size !== manifest.rows.length) {
       throw Error('Invalid manifest');
     }
@@ -67,5 +95,6 @@ fetch('../docs/preproduction/cinematic-motion/manifest.json', {signal: AbortSign
     title.textContent = 'Studies unavailable';
     status.textContent = 'The private motion manifest could not be validated.';
     studies.disabled = true;
+    previous.disabled = next.disabled = reveal.disabled = true;
     director.hidden = true;
   });

@@ -9,7 +9,10 @@ a{color:#96e7ce}h1{font:500 clamp(30px,5vw,52px)/1.1 Georgia,serif;margin:12px 0
 .stage{background:#111d2c;border:1px solid #354255;border-radius:12px;overflow:hidden;padding:14px}
 video{width:100%;display:block;background:#050811;aspect-ratio:16/9}
 label{display:block}select{width:100%;font:inherit;color:inherit;background:#111d2c;border:1px solid #435369;border-radius:8px;padding:10px}
-a:focus-visible,select:focus-visible,video:focus-visible{outline:3px solid #96e7ce;outline-offset:3px}
+a:focus-visible,button:focus-visible,select:focus-visible,video:focus-visible{outline:3px solid #96e7ce;outline-offset:3px}
+button{font:inherit;color:inherit;background:#182738;border:1px solid #435369;border-radius:8px;padding:8px 12px;cursor:pointer}
+button:disabled{opacity:.45;cursor:default}.controls{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+#beat{border-left:3px solid #e2b867;padding:8px 12px;color:#f4f0e6}
 @media(max-width:700px){.layout{grid-template-columns:1fr}}
 </style></head><body>
 <header><strong>LOREVERSE · Motion studies</strong><a href="index.html">Cinematic atlas</a></header>
@@ -18,5 +21,6 @@ a:focus-visible,select:focus-visible,video:focus-visible{outline:3px solid #96e7
 <div class="layout"><aside><label for="studies">Select a scene</label><select id="studies" size="8" disabled></select></aside>
 <section class="stage"><h2 id="title">Loading studies</h2><p id="detail"></p>
 <video id="player" controls playsinline preload="none" aria-label="Motion study video"></video>
-<p><a id="director" hidden>Open scene in director’s desk</a></p><p id="status" role="status" aria-live="polite"></p></section></div>
+<div class="controls"><button id="previous" disabled>Previous study</button><button id="next" disabled>Next study</button><button id="reveal" disabled aria-controls="beat" aria-expanded="false">Reveal story beat</button></div>
+<p id="beat" hidden></p><p><a id="director" hidden>Open scene in director’s desk</a></p><p id="status" role="status" aria-live="polite"></p></section></div>
 </main><script src="motion.js"></script></body></html>

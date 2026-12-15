@@ -16,6 +16,12 @@ class QuietHandler(SimpleHTTPRequestHandler):
     def log_message(self, format, *args):
         pass
 
+    def copyfile(self, source, output):
+        try:
+            super().copyfile(source, output)
+        except (BrokenPipeError, ConnectionResetError):
+            pass  # Browser may cancel a prior video request when selecting another study.
+
 
 def run():
     manifest = json.loads((ROOT / 'docs/preproduction/cinematic-motion/manifest.json').read_text())
@@ -32,6 +38,16 @@ def run():
                     page.goto(f'http://127.0.0.1:{server.server_port}/cinematic/motion.html')
                     page.locator('#studies:not([disabled])').wait_for(timeout=60000)
                     assert page.locator('#studies option').count() == len(manifest['rows'])
+                    assert page.locator('#previous').is_disabled()
+                    assert not page.locator('#beat').is_visible()
+                    page.locator('#reveal').click()
+                    assert page.locator('#beat').is_visible()
+                    assert page.locator('#reveal').get_attribute('aria-expanded') == 'true'
+                    page.locator('#next').click()
+                    assert not page.locator('#beat').is_visible()
+                    assert page.locator('#reveal').get_attribute('aria-expanded') == 'false'
+                    page.locator('#previous').click()
+                    assert page.locator('#studies').evaluate('(s) => s.selectedIndex') == 0
                     for index, row in enumerate(manifest['rows']):
                         page.locator('#studies').select_option(index=index)
                         video = page.locator('#player')
@@ -45,6 +61,9 @@ def run():
                         assert video.evaluate('(v) => v.videoHeight') == row['height']
                         assert 'Playing held study' in page.locator('#status').inner_text()
                         video.evaluate('(v) => v.pause()')
+                    assert page.locator('#next').is_disabled()
+                    page.locator('#reveal').click()
+                    assert page.locator('#beat').is_visible()
                     assert not errors, errors
                     print(f"PASS: {len(manifest['rows'])} real clips played, dimensions and links verified, no autoplay")
                 finally:

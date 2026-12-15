@@ -220,3 +220,9 @@ Playback is opt-in.
 Rendering requires ffmpeg and ffprobe. Re-rendering replaces the eight private
 clips and their hash manifest. Review source fidelity and sound before any
 further use. The original source images remain on hold.
+
+The motion viewer supports previous and next study navigation and an
+explicit story-beat reveal. The revealed wording comes from the indexed
+source record and is reset when changing studies. Study order is a review
+order across different stories. Use the director's desk for each story's
+ordered recap.
