@@ -1,0 +1,26 @@
+# Independent art review batch 8
+
+Private review only. All candidates remain held. Contact sheets were inspected against indexed event details. Source hashes were verified and blocked paths and hashes excluded. No obvious national flags were visible at contact-sheet scale. Full-resolution inspection of small details, symbols and identities remains necessary. No production approval is granted.
+
+| Event | Indexed detail | Source image | SHA256 | Visible content and uncertainty |
+| --- | --- | --- | --- | --- |
+| w42.2-3 | Clint joins a role-playing event | `docs/preproduction/cinematic-art/series/diorama/w42.2-3.png` | `b9c5fe87f6cfc053253b903fdcaabd72dca646eaceee7b6bcefc64b377cc5f56` | Costumed gathering. Participation plausible; role-playing action unclear. |
+| w42.5-1 | Yelena returns from the Blip | `docs/preproduction/cinematic-art/series/diorama/w42.5-1.png` | `59a49cf634e39b5a01730a019ea80041a5d9d1f26a531efe46fc81ede36d2656` | Person at mirror. Return from the Blip needs a distinct transition. |
+| w42.6-6 | Kate turns Eleanor in | `docs/preproduction/cinematic-art/series/diorama/w42.6-6.png` | `9e3fdbd86980b80ca836b8485093cafa2ec0cb0d5780d672737724d0ab47881c` | Group meeting in hallway. Kate’s decision is unclear. |
+| w43.2-4 | Harrow describes Ammit | `docs/preproduction/cinematic-art/series/diorama/w43.2-4.png` | `5d718fe0f5641d2678a775a5b76a55666013045c3a59d332071d99ff1e27166b` | Two people seated. Explanation of Ammit requires dialogue. |
+| w43.3-3 | The council questions Harrow | `docs/preproduction/cinematic-art/series/diorama/w43.3-3.png` | `339fba2367cebea9a174cd078471c2faae22d50453dda3330f10828742f23cc1` | Council gathered in hall. Questioning is not explicit. |
+| w43.4-2 | Steven finds Ammit’s statue | `docs/preproduction/cinematic-art/series/diorama/w43.4-2.png` | `5bde930697ebb59319f16dc46318c11e3eec9d24bfa9207aa583ebf1265d2382` | Person examining an object. Statue identity needs verification. |
+| w43.5-4 | Steven understands their childhood | `docs/preproduction/cinematic-art/series/diorama/w43.5-4.png` | `0c39b740fcedef020440461ed4c8e97337f31110fe962052240be049cfb6ba61` | Two people looking at photographs. Childhood realization is suggested. |
+| w43.5-s1 | Marc remembers a childhood adventure film | `docs/preproduction/cinematic-art/series/diorama/w43.5-s1.png` | `fa13295f769267196811057336e5ca80a155c92a3b4dc84c167c97cf4b2f4f0f` | Person seated in living room. Childhood film is not identifiable. |
+| w45.1-3 | Jen transforms | `docs/preproduction/cinematic-art/series/diorama/w45.1-3.png` | `62658a214d536dfda0bd109432a1e3dcc27819dacdd871153a0962b218a22360` | Green-skinned figure in room. Transformation process not shown. |
+| w45.2-3 | Jen must represent Blonsky | `docs/preproduction/cinematic-art/series/diorama/w45.2-3.png` | `8a8eb8b8a2f5578a78c8e25a0edafd205970573bcd97d355f2fb79713681c733` | Two people at office desk. Representation terms not evident. |
+| w45.2-4 | Jen visits prison | `docs/preproduction/cinematic-art/series/diorama/w45.2-4.png` | `247de1b0c5217545139bcd3ad46bf7fb56273ad9c0addfeb3afbcb4e7ef382f6` | Two people at table. Prison context and identities need confirmation. |
+| w45.3-1 | Jen summons Wong | `docs/preproduction/cinematic-art/series/diorama/w45.3-1.png` | `ed0d93d68e4301a60baf3088cf615f8c32654aeffb2701940fb0cfa8a43003e1` | Two people in office. Summoning Wong needs a clearer cue. |
+| w45.3-4 | Dennis sues a shapeshifter | `docs/preproduction/cinematic-art/series/diorama/w45.3-4.png` | `1dd8756f84b9983db10cbede534ce35d7a02f54d4d9294098aabce300b48f616` | Office conversation. Lawsuit and shapeshifter identity are unclear. |
+| w45.4-2 | Madisynn reaches Wong | `docs/preproduction/cinematic-art/series/diorama/w45.4-2.png` | `18b2f0f5f46e03ade31b7b71523487e08ab1a967c8aa960d38746651d1d0ca85` | Two figures indoors. Arrival and identity need verification. |
+| w45.4-4 | Jen dates in Hulk form | `docs/preproduction/cinematic-art/series/diorama/w45.4-4.png` | `b3a8c2bcf297e9ca367c7854469015306495c33fb103a3b881eb23f18c1daad5` | Two people on a date. Setting and identities need confirmation. |
+| w45.4-6 | Jen helps Wong | `docs/preproduction/cinematic-art/series/diorama/w45.4-6.png` | `3a81c35868e7f70dab2ce8611e94c0e720f06403de818860c9023818abe83f93` | Two figures in conversation. Nature of help is unclear. |
+| w45.4-7 | Titania serves papers | `docs/preproduction/cinematic-art/series/diorama/w45.4-7.png` | `8c8b5be68e2d7789c282b35a95d0c8d387517d090209ed8a29c0724895c14638` | Person handing papers across desk. Service of papers plausible. |
+| w82.5-5 | Vision wakes beside Lisa | `docs/preproduction/cinematic-art/series/diorama/w82.5-5.png` | `6488729d547a4934191c759fdf04465cf2a65c2ffbe3f2703ba337c6a80a4f38` | Two figures in bed. Waking is suggested; Lisa’s identity unverified. |
+| w82.6-1 | Vision explains the sitcom | `docs/preproduction/cinematic-art/series/diorama/w82.6-1.png` | `85852b391d7f46ffbefe476ba8d1f0ed51ae6519906c7c92ac3a48ef8fe92a6f` | Two people beside television. Sitcom explanation requires dialogue. |
+| w82.6-4 | The pair develop feelings | `docs/preproduction/cinematic-art/series/diorama/w82.6-4.png` | `2905891bc9ceac2007a6b8be91441b99c8edf5b68bfc71ee3a0a41422a5a6169` | Two metallic figures on sofa. Developing feelings is not explicit. |

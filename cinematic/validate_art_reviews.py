@@ -12,7 +12,7 @@ ROW = re.compile(r'^\| (w[^ |]+) \|.*?\x60(docs/preproduction/cinematic-art/[^\x
 def validate():
     index = json.loads((BASE / 'CINEMATIC_INDEX.json').read_text())['events']
     policy = json.loads((ROOT / 'cinematic/art_policy.json').read_text())
-    files = [BASE / 'NEXT_ART_REVIEW.md', *sorted(BASE.glob('ART_REVIEW_BATCH_*.md'))]
+    files = [BASE / 'NEXT_ART_REVIEW.md', *sorted(BASE.glob('ART_REVIEW_*.md'))]
     seen, duplicates, rows = set(), [], 0
     for file in files:
         for line in file.read_text().splitlines():

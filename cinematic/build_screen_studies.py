@@ -84,6 +84,12 @@ def build():
         else:
             board = board.replace('<body>', STYLE + '<body>', 1)
         if sid == '24':
+            board = board.replace('</body>', '''<style>
+            @media(max-width:700px){
+              .lv-last18 .controlpanel.lv-panel{max-height:60%;scrollbar-width:thin}
+            }
+            </style></body>''', 1)
+            board = board.replace('aria-label="Artifact history"', 'aria-label="Artifact history" tabindex="0"')
             board = board.replace('Artifact study unavailable', 'Artifact study · held')
             board = board.replace('No verified artifact image selected', 'Coin identity requires source review')
         if sid == '16':

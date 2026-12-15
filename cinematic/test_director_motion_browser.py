@@ -1,0 +1,49 @@
+"""Verify opt-in held motion in the timed director preview."""
+from functools import partial
+from http.server import ThreadingHTTPServer
+from threading import Thread
+from playwright.sync_api import sync_playwright
+from test_motion_browser import ROOT, CHROME, QuietHandler
+
+
+def run():
+    with ThreadingHTTPServer(('127.0.0.1', 0), partial(QuietHandler, directory=str(ROOT))) as server:
+        thread = Thread(target=server.serve_forever, daemon=True)
+        thread.start()
+        try:
+            with sync_playwright() as pw:
+                browser = pw.chromium.launch(executable_path=CHROME, headless=True)
+                try:
+                    url = f'http://127.0.0.1:{server.server_port}/cinematic/director.html?scene=w39.1-1'
+                    page = browser.new_page()
+                    errors = []
+                    page.on('pageerror', lambda e: errors.append(str(e)))
+                    page.goto(url)
+                    page.locator('#review-held').wait_for(timeout=60000)
+                    page.locator('#review-held').click()
+                    page.get_by_role('button', name='Preview shot + score').click()
+                    page.locator('video.preview').wait_for(timeout=30000)
+                    page.wait_for_function("document.querySelector('video.preview')?.currentTime > .1")
+                    assert page.locator('video.preview').evaluate('(v) => v.muted')
+                    page.get_by_role('button', name='Stop preview').click()
+                    assert not page.locator('video.preview').count()
+                    assert page.locator('img.preview').count() == 1
+                    assert not errors, errors
+                    reduced = browser.new_page(reduced_motion='reduce')
+                    reduced.goto(url)
+                    reduced.locator('#review-held').wait_for(timeout=60000)
+                    reduced.locator('#review-held').click()
+                    reduced.get_by_role('button', name='Preview shot + score').click()
+                    reduced.wait_for_timeout(800)
+                    assert not reduced.locator('video.preview').count()
+                    reduced.get_by_role('button', name='Stop preview').click()
+                    print('PASS: held muted motion, stop restores still, reduced motion respected')
+                finally:
+                    browser.close()
+        finally:
+            server.shutdown()
+            thread.join(timeout=5)
+
+
+if __name__ == '__main__':
+    run()

@@ -35,6 +35,12 @@ def run():
                     page.locator('#mobile').click()
                     assert page.locator('#mobile').get_attribute('aria-pressed') == 'true'
                     assert page.locator('#board').evaluate('(f) => f.offsetWidth') == 390
+                    mobile = browser.new_page(viewport={'width': 390, 'height': 844})
+                    mobile.goto(f'http://127.0.0.1:{server.server_port}/docs/preproduction/screens/24/study.html')
+                    panel = mobile.get_by_label('Artifact history')
+                    assert panel.get_attribute('tabindex') == '0'
+                    assert panel.evaluate('(p) => p.scrollHeight <= p.clientHeight + 1')
+                    mobile.close()
                     page.locator('#screen').select_option(index=35)
                     assert page.locator('#next').is_disabled()
                     assert not errors, errors

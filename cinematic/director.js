@@ -3,7 +3,7 @@ const $=id=>document.getElementById(id), el=(tag,t,cls)=>{const e=document.creat
 const btn=(t,fn)=>{const b=el('button',t);b.onclick=fn;return b;};
 let showHeld=false;
 let plan, map, chosen, scene, player, reelPlayer, runToken=0, frameMove, fadeTimer, revealTimer;
-let visualBriefs={};
+let visualBriefs={}, motionStudies={}, motionVideo=null, motionUrl=null, motionStill=null;
 let sfxMap=null, sfxEnabled=false, sfxPlayer=null, sfxTimer;
 const sfxNames=new Set(['transition-soft','ambience-room','ambience-city','ambience-open','detail-paper','detail-mechanism']);
 function stopSfx(){
@@ -21,7 +21,33 @@ function playSfx(id){
  a.play().then(()=>{if(sfxPlayer===a)sfxTimer=setTimeout(stopSfx,4000);})
   .catch(()=>{if(sfxPlayer===a){stopSfx();$('sfx-status').textContent='Sound could not play; select the scene sound button to retry.';}});
 }
-function stop(){stopSfx();clearTimeout(revealTimer);if(reelPlayer){reelPlayer.pause();reelPlayer.removeAttribute('src');reelPlayer.load();reelPlayer=null;}clearInterval(fadeTimer);if(frameMove){frameMove.cancel();frameMove=null;}if(player){player.pause();player.removeAttribute('src');player.load();player=null;}}
+function stopMotion(){
+ if(motionVideo){if(motionVideo.isConnected&&motionStill)motionVideo.replaceWith(motionStill);
+  motionStill=null;motionVideo.pause();motionVideo.removeAttribute('src');motionVideo.load();motionVideo=null;}
+ if(motionUrl){URL.revokeObjectURL(motionUrl);motionUrl=null;}
+}
+async function playHeldMotion(shot,token){
+ const row=motionStudies[shot.id], img=document.querySelector('img.preview');
+ if(!showHeld||!row||!img||matchMedia('(prefers-reduced-motion: reduce)').matches||
+    row.status!=='HOLD_SOURCE_FIDELITY_REVIEW'||row.image!==shot.art||
+    !map.images.some(a=>a.eventId===shot.id&&a.file===row.image&&a.sha256===row.sha256)||
+    row.clip!=='cinematic-motion/'+shot.id+'.mp4'||!/^[a-f0-9]{64}$/.test(row.clipSha256))return;
+ try{
+  const response=await fetch('../docs/preproduction/'+row.clip,{signal:AbortSignal.timeout(15000)});
+  if(!response.ok)throw Error('Unavailable');
+  const bytes=await response.arrayBuffer();
+  const hash=[...new Uint8Array(await crypto.subtle.digest('SHA-256',bytes))]
+   .map(x=>x.toString(16).padStart(2,'0')).join('');
+  if(hash!==row.clipSha256||token!==runToken||scene!==shot||!img.isConnected)return;
+  motionUrl=URL.createObjectURL(new Blob([bytes],{type:'video/mp4'}));
+  motionVideo=el('video',null,'preview');motionVideo.muted=true;motionVideo.playsInline=true;
+  motionVideo.setAttribute('aria-label','Held 2D motion study');motionVideo.src=motionUrl;
+  motionStill=img;img.replaceWith(motionVideo);
+  await motionVideo.play();
+ }catch(_){if(token===runToken&&scene===shot)stopMotion();const status=$('preview-status');if(status&&token===runToken)
+   status.textContent='Motion unavailable · Showing the still.';}
+}
+function stop(){stopMotion();stopSfx();clearTimeout(revealTimer);if(reelPlayer){reelPlayer.pause();reelPlayer.removeAttribute('src');reelPlayer.load();reelPlayer=null;}clearInterval(fadeTimer);if(frameMove){frameMove.cancel();frameMove=null;}if(player){player.pause();player.removeAttribute('src');player.load();player=null;}}
 function links(){
  const list=$('paths');list.replaceChildren();
  plan.paths.filter(p=>p.title.toLowerCase().includes($('search').value.toLowerCase())).forEach(p=>list.append(btn(p.title,()=>{chosen=p;scene=p.recap[0]||p.observations[0];render();})));
@@ -102,6 +128,7 @@ async function playRail(full){
   if(token!==runToken)return;
   scene=shot;render(true);
   const status=$('preview-status');if(status)status.textContent='Playing '+shot.id;
+  playHeldMotion(shot,token);
   const a=player;a.volume=0;
   a.play().then(()=>{if(token===runToken)rampVolume(a,.16,600);})
    .catch(()=>{if(status)status.textContent='Score playback unavailable';});
@@ -124,6 +151,11 @@ $('review-held').onclick=()=>{showHeld=!showHeld;
  $('review-held').textContent=showHeld?'Held studies on':'Held studies off';
  $('review-held').setAttribute('aria-pressed',String(showHeld));if(scene)render();};
 $('search').oninput=links;
+fetch('../docs/preproduction/cinematic-motion/manifest.json',{signal:AbortSignal.timeout(20000)})
+ .then(r=>{if(!r.ok)throw Error(r.status);return r.json();})
+ .then(m=>{if(m.version!==1||m.mode!=='PRIVATE_2D_MOTION_STUDY'||!Array.isArray(m.rows))throw Error('Invalid motion manifest');
+  motionStudies=Object.fromEntries(m.rows.map(r=>[r.eventId,r]));})
+ .catch(()=>{/* Optional motion studies remain unavailable. */});
 fetch('../docs/preproduction/CINEMATIC_VISUAL_BRIEFS.json',{signal:AbortSignal.timeout(20000)})
  .then(r=>{if(!r.ok)throw Error(r.status);return r.json();})
  .then(m=>{if(m.version!==1||m.approval!=='PRIVATE_PROPOSALS_ONLY'||!m.events)throw Error('Invalid briefs');

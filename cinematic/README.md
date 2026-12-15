@@ -306,3 +306,15 @@ to existing slot IDs. No migration is required. Roll out for private review only
 after the checks pass. Revert the shot-study changes to return to the prior
 viewer. The `enabled` key controls rendering and fails closed when disabled.
 Validation reports success or exits with an error. Playback remains opt-in.
+
+The director’s timed preview can play the 15 hash-verified held motion studies
+with the proposed score when held artwork is enabled. The clips are muted to
+avoid doubling the score. Reduced-motion users retain the still. Stop preview
+to restore the image. Run
+`../.venv/bin/python cinematic/test_director_motion_browser.py` to check this
+behavior. Other scenes retain their existing still or unavailable state.
+
+To recapture a single screen study, run
+`../.venv/bin/python cinematic/capture_screen_studies.py --screen 24`.
+The remaining evidence rows are preserved. Validate with
+`../.venv/bin/python cinematic/validate_screen_study_evidence.py`.

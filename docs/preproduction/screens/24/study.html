@@ -12,7 +12,7 @@
 .private-study img{transform-origin:center}
 @media(max-width:700px){.private-study img{height:clamp(125px,24vh,210px)}
 .private-studies{gap:5px}.private-study figcaption{font-size:9px}}
-</style><body><main class="board lv-last18 "><div class="line"></div><div class="veil"></div><aside class="controlpanel lv-panel" aria-label="Artifact history"><div class="private-studies"><figure class="private-study"><img src="../../../../docs/preproduction/cinematic-art/series/diorama/w42.4-s1.png" alt="Held interpretive study w42.4-s1"><figcaption>HOLD · w42.4-s1 · source review</figcaption></figure></div><div class="eyebrow">Artifact history</div><div class="lv-row locked"><span>Artifact study · held</span><small>Coin identity requires source review</small></div><div class="lv-row "><span>Historical version</span><small>Select a permitted source association</small></div><div class="lv-row "><span>History rail</span><small>Version and source remain distinct</small></div></aside><header><span class="brand">LOREVERSE</span><span>THE VISITOR’S ODYSSEY</span></header><section><div class="eyebrow">Artifact mode · 24</div><div class="rule"></div><h1>Artifact atlas</h1><p class="desc">Inspect an artifact and follow its history.</p><div class="chips"><button class="chip" data-edge="24-01">Follow history</button><button class="chip" data-edge="24-02">Compare timelines</button><button class="chip" data-edge="24-03">Back</button></div></section><div class="study">EDITORIAL COMPOSITION · PROPOSED</div><footer><span>PRIVATE HELD STUDY BOARD</span><span>STATE 24 · REV 1</span></footer></main>
+</style><body><main class="board lv-last18 "><div class="line"></div><div class="veil"></div><aside class="controlpanel lv-panel" aria-label="Artifact history" tabindex="0"><div class="private-studies"><figure class="private-study"><img src="../../../../docs/preproduction/cinematic-art/series/diorama/w42.4-s1.png" alt="Held interpretive study w42.4-s1"><figcaption>HOLD · w42.4-s1 · source review</figcaption></figure></div><div class="eyebrow">Artifact history</div><div class="lv-row locked"><span>Artifact study · held</span><small>Coin identity requires source review</small></div><div class="lv-row "><span>Historical version</span><small>Select a permitted source association</small></div><div class="lv-row "><span>History rail</span><small>Version and source remain distinct</small></div></aside><header><span class="brand">LOREVERSE</span><span>THE VISITOR’S ODYSSEY</span></header><section><div class="eyebrow">Artifact mode · 24</div><div class="rule"></div><h1>Artifact atlas</h1><p class="desc">Inspect an artifact and follow its history.</p><div class="chips"><button class="chip" data-edge="24-01">Follow history</button><button class="chip" data-edge="24-02">Compare timelines</button><button class="chip" data-edge="24-03">Back</button></div></section><div class="study">EDITORIAL COMPOSITION · PROPOSED</div><footer><span>PRIVATE HELD STUDY BOARD</span><span>STATE 24 · REV 1</span></footer></main>
 <script>
 document.querySelectorAll('[data-edge]').forEach(b=>b.addEventListener('click',()=>{
  if(window.parent!==window)window.parent.postMessage({type:'loreverse-edge',id:b.dataset.edge},location.origin);
@@ -64,4 +64,8 @@ document.querySelectorAll('[data-edge]').forEach(b=>b.addEventListener('click',(
  .lv-screen35 .lv-panel .lv-study{display:none}
 }
 </style>
-</body></html>
+<style>
+            @media(max-width:700px){
+              .lv-last18 .controlpanel.lv-panel{max-height:60%;scrollbar-width:thin}
+            }
+            </style></body></html>
