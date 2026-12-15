@@ -86,6 +86,7 @@ css="""*{box-sizing:border-box}html,body{margin:0;background:#07111e;color:#f4f0
 (S/'board.css').write_text(css)
 css += """
 html,body,.board{background:#050811}
+.chip{color:#f4f0e6;font-family:inherit;cursor:pointer}.chip:hover,.chip:focus-visible{outline:2px solid #69e2f4;outline-offset:2px}
 .world,.world.hero{object-fit:contain;mix-blend-mode:normal;mask-image:none}
 .veil{background:linear-gradient(90deg,#050811f5 0%,#05081199 24%,transparent 60%),linear-gradient(0deg,#050811 0%,transparent 20%)}
 @media(max-width:600px){.veil{background:linear-gradient(0deg,#050811 0%,#050811 43%,transparent 65%)}}
@@ -109,14 +110,22 @@ for s in screens:
  i=s['id']; d=S/i;d.mkdir(exist_ok=True)
  aid=screen_art.get(i); img='../../../../'+aid if aid else None
  cls='sheet' if i in sheet else 'list' if i in lists else 'rail' if i in rails else ''
- items=copy[i]; chips=''.join(f'<span class="chip">{esc(x)}</span>' for x in items[1:])
+ items=copy[i]
+ chips=''.join(f'<button class="chip" data-edge="{esc(e["edge_id"])}">{esc(e["label"])}</button>' for e in s['edge_work_orders'])
+ click_script = '''
+<script>
+document.querySelectorAll('[data-edge]').forEach(b=>b.addEventListener('click',()=>{
+ if(window.parent!==window)window.parent.postMessage({type:'loreverse-edge',id:b.dataset.edge},location.origin);
+ else location.href='../../../../previs/navigation-review.html?screen=SCREEN_ID';
+}));
+</script>'''.replace('SCREEN_ID',i)
  world=f'<img class="world" src="{img}" alt="Interpretive cinematic diorama">' if img else '<div class="line"></div>'
  if i in ('02','06') and all(world_image(w) for w in ('asgard','wakanda','manhattan-2012')):
   world='<div class="realms">'+''.join(f'<figure><img src="../../../../{world_image(w)}" alt="{n} diorama"><figcaption>{n}</figcaption></figure>' for w,n in [('asgard','Asgard'),('wakanda','Wakanda'),('manhattan-2012','Manhattan · 2012')])+'</div>'
  label='2D DIORAMA · REVIEW REQUIRED' if img or i in ('02','06') else 'EDITORIAL COMPOSITION · PROPOSED'
  panel=component(i)
  if panel:world=''
- body=f'''<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{esc(s['title'])}</title><link rel="stylesheet" href="../board.css"><body><main class="board {cls}">{world}<div class="veil"></div>{panel}<header><span class="brand">LOREVERSE</span><span>THE VISITOR’S ODYSSEY</span></header><section><div class="eyebrow">{esc(s['act'])} · {i}</div><div class="rule"></div><h1>{esc(items[0])}</h1><p class="desc">{esc(descriptions[i])}</p><div class="chips">{chips}</div></section><div class="study">{label}</div><footer><span>PRIVATE DESIGN BOARD</span><span>STATE {i} · REV 1</span></footer></main></body></html>'''
+ body=f'''<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{esc(s['title'])}</title><link rel="stylesheet" href="../board.css"><body><main class="board {cls}">{world}<div class="veil"></div>{panel}<header><span class="brand">LOREVERSE</span><span>THE VISITOR’S ODYSSEY</span></header><section><div class="eyebrow">{esc(s['act'])} · {i}</div><div class="rule"></div><h1>{esc(items[0])}</h1><p class="desc">{esc(descriptions[i])}</p><div class="chips">{chips}</div></section><div class="study">{label}</div><footer><span>PRIVATE DESIGN BOARD</span><span>STATE {i} · REV 1</span></footer></main>{click_script}</body></html>'''
  (d/'index.html').write_text(body)
  edges=[{'id':e['edge_id'],'source':i,'target':e['target'],'action':e['label'],'motion':'cut after destination ready; preserve source until ready','timing_ms':0,'status':'PROPOSED_REVIEW_REQUIRED','return':'restore saved context where applicable'} for e in s['edge_work_orders']]
  manifest.append({'id':i,'title':s['title'],'board':f'screens/{i}/index.html','desktop':f'screens/{i}/desktop.png','mobile':f'screens/{i}/mobile.png','study_asset':aid,'visual_approval':'PENDING','edges':edges,'camera_brief':s['camera']})

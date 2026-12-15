@@ -61,6 +61,10 @@
   try{const next=await load(boardUrl(id));frame.remove();frame=next;frame.className='';state=id;study=false;update();status('Reviewing '+id);return true}
   catch(e){status(e.message);return false}finally{busy=false}
  }
+ addEventListener('message',event=>{
+  if(event.origin!==location.origin||event.source!==frame.contentWindow||event.data?.type!=='loreverse-edge')return;
+  if(typeof event.data.id==='string')navigate(event.data.id);
+ });
  $('screen').onchange=()=>jump($('screen').value);
  $('spatial').textContent='Open cinematic review';
  $('spatial').onclick=async()=>{
@@ -82,5 +86,6 @@
  $('board').onclick=()=>jump(state);
  // Explicit permission actions used by the review controls.
  window.navReview={navigate,jump,state:()=>state,grant:id=>{if(titles.some(t=>t.id===id))grants.add(id)},select:id=>{selected=id;$('title').value=id},isBusy:()=>busy};
+ const initial=new URLSearchParams(location.search).get('screen');if(screen(initial))state=initial;
  frame.src=boardUrl(state);update();status('Review ready');
 })().catch(e=>document.getElementById('status').textContent=e.message);
