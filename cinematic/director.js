@@ -42,6 +42,7 @@ async function playHeldMotion(shot,token){
   motionUrl=URL.createObjectURL(new Blob([bytes],{type:'video/mp4'}));
   motionVideo=el('video',null,'preview');motionVideo.muted=true;motionVideo.playsInline=true;
   motionVideo.setAttribute('aria-label','Held 2D motion study');motionVideo.src=motionUrl;
+  if(frameMove){frameMove.cancel();frameMove=null;}
   motionStill=img;img.replaceWith(motionVideo);
   await motionVideo.play();
  }catch(_){if(token===runToken&&scene===shot)stopMotion();const status=$('preview-status');if(status&&token===runToken)
@@ -136,9 +137,11 @@ async function playRail(full){
    if(b){b.hidden=false;const trigger=document.querySelector('[aria-controls="revealed-beat"]');if(trigger)trigger.hidden=true;playSfx(shot.id);}
   },shot.progression.time[0]*1000);
   const img=document.querySelector('img.preview');
-  if(img&&!shot.cameraProposal&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
-   frameMove=img.animate([{transform:'scale(.94)'},{transform:'scale(1)',offset:.7},{transform:'scale(1)'}],
+  if(img&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
+   // Preserve the full still when an object-level focus has not been verified.
+   frameMove=img.animate([{transform:'scale(.96)'},{transform:'scale(1)',offset:.7},{transform:'scale(1)'}],
     {duration:shot.durationSeconds*1000,easing:'ease-in-out',fill:'forwards'});
+   if(status)status.textContent='Playing '+shot.id+' · Full-frame 2D framing proposal';
   }
   await new Promise(r=>setTimeout(r,(shot.durationSeconds-shot.sound.fadeOutSeconds)*1000));
   if(token!==runToken)return;

@@ -29,6 +29,12 @@ def run():
                     assert not page.locator('video.preview').count()
                     assert page.locator('img.preview').count() == 1
                     assert not errors, errors
+                    page.goto(url.replace('w39.1-1', 'w39.1-2'))
+                    page.locator('#review-held').click()
+                    page.get_by_role('button', name='Preview shot + score').click()
+                    page.wait_for_function("document.querySelector('img.preview')?.getAnimations().length > 0")
+                    assert 'Full-frame 2D framing proposal' in page.locator('#preview-status').inner_text()
+                    page.get_by_role('button', name='Stop preview').click()
                     reduced = browser.new_page(reduced_motion='reduce')
                     reduced.goto(url)
                     reduced.locator('#review-held').wait_for(timeout=60000)

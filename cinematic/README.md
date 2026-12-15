@@ -318,3 +318,9 @@ To recapture a single screen study, run
 `../.venv/bin/python cinematic/capture_screen_studies.py --screen 24`.
 The remaining evidence rows are preserved. Validate with
 `../.venv/bin/python cinematic/validate_screen_study_evidence.py`.
+
+For other held stills, the director’s preview uses a subtle full-frame 2D
+scale and a final hold. It avoids an unverified object-level focus. The status
+identifies this framing proposal. Reduced-motion mode retains the full still.
+Missing artwork stays unavailable. The visual treatment requires editorial
+review and does not establish action or spatial movement.
