@@ -90,3 +90,17 @@ appropriate. The original screens remain available. The alternate boards have
 The screen viewer demonstrates proposed navigation. It does not implement
 production permissions. Source fidelity, interaction review and founder
 approval remain outstanding.
+
+### Shot-study review and evidence
+
+The private story viewer now includes 45 alternate 2D framing crops linked to
+15 events and their existing slot IDs. These crops reuse the same still for
+each event. They do not show independent action. The independent findings in
+`SHOT_STUDY_REVIEW.md` identify ambiguous focal details. All remain held.
+Six actual desktop and mobile browser captures are recorded under
+`shot-study-qa/`. Run `cinematic/validate_shot_evidence.py` with the project
+virtual environment to verify their hashes and dimensions.
+
+Additional contact-sheet reviews are recorded in `NEXT_ART_REVIEW.md` and
+`ART_REVIEW_BATCH_*.md`. Some review batches overlap. These observations
+require full-resolution confirmation and do not change release status.
