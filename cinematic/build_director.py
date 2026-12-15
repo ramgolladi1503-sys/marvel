@@ -14,6 +14,7 @@ index = read(OUT / 'CINEMATIC_INDEX.json')
 score = read(OUT / 'cinematic-audio/manifest.json')
 tracks = {t['id']: t for t in score['tracks']}
 pilot = read(ROOT / 'cinematic/pilot_direction.json')
+boards = {x['event_id']: x for x in read(ROOT / 'data/R8_storyboards.json')}
 assert set(grammar['soundRules']) <= set(tracks)
 
 def choose(detail):
@@ -41,6 +42,17 @@ def camera_direction(mode, detail, location):
         return 'Frame the relationship in ' + place + '. ' + focus + 'Use a gentle push and extend the reaction hold.'
     return 'Frame ' + place + ' with a stable horizon. ' + focus + 'Use a restrained push and a clean cut.'
 
+def framing(eid):
+    board = boards[eid]
+    opening = next((p['caption'] for p in board['panels'] if p['phase'] == 'establish'), '').lower()
+    if any(x in opening for x in ('high angle', 'high over', 'overhead', 'aerial')):
+        return 'elevated wide'
+    if any(x in opening for x in ('close-up', 'close up', 'isolated prop', 'insert')):
+        return 'detail'
+    if any(x in opening for x in ('eye-level', 'eye level')):
+        return 'eye-level'
+    return 'wide'
+
 def direct(eid, prev, nxt, offset):
     c = contracts[eid]; s = c['source']; detail = s['source_detail']
     cue = grammar.get('sceneScoreOverrides', {}).get(eid, choose(detail))
@@ -57,7 +69,8 @@ def direct(eid, prev, nxt, offset):
         'previousInRail': prev, 'nextInRail': nxt, 'offsetSeconds': round(offset, 2),
         'durationSeconds': duration, 'approach': mode,
         'opening': {'time': [0, timing['establish']],
-                    'direction': 'Establish the source setting for this beat.',
+                    'direction': 'Establish the source setting in a ' + framing(eid) + ' frame.',
+                    'sourceStoryboardStatus': boards[eid]['direction_status'],
                     'setting': s.get('location')},
         'progression': {'time': [timing['establish'], timing['establish']+timing['approach']],
                         'direction': pilot.get(eid, camera_direction(mode, detail, s.get('location'))),
@@ -70,8 +83,10 @@ def direct(eid, prev, nxt, offset):
                   'entrySeconds': 0, 'fadeInSeconds': .6, 'fadeOutSeconds': .8,
                   'stems': tracks[cue]['stems'], 'default': 'OFF'},
         'art': art[0]['image'] if art else None,
-        'artStatus': 'REVIEW_REQUIRED' if art else 'UNBUILT',
-        'sourceCamera': c.get('camera'), 'sourceInteraction': interactions.get(eid, {}),
+        'artStatus': 'REVIEW_REQUIRED' if art else 'UNBUILT_RESTRICTED' if index['events'][eid].get('blockReason') else 'UNBUILT',
+        'blockReason': index['events'][eid].get('blockReason'),
+        'sourceCamera': c.get('camera'), 'sourceStoryboardId': eid,
+        'sourceStoryboardStatus': boards[eid]['direction_status'], 'sourceInteraction': interactions.get(eid, {}),
         'status': 'DIRECTOR_PROPOSAL_REVIEW_REQUIRED'
     }
 
@@ -91,6 +106,7 @@ for ch in registry:
     paths.append({'id':ch['id'], 'title':ch['title'], 'opening':ch['story'][0] if ch['story'] else None,
                   'ending':ch['story'][-1] if ch['story'] else None,
                   'durationSeconds':round(offset,2), 'soundArc':sound_arc,
+                  'scoreReel':'cinematic-reels/'+ch['id']+'.m4a',
                   'progression': [{'id': scenes[i]['id'], 'beat': scenes[i]['sourceBeat']}
                                   for i in sorted(set([0, len(scenes)//2, len(scenes)-1]))] if scenes else [],
                   'recap':scenes, 'observations':observations,

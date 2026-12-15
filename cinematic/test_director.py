@@ -29,13 +29,20 @@ with sync_playwright() as p:
     page.on('pageerror', lambda e: errors.append(str(e)))
     page.goto('http://127.0.0.1:8767/cinematic/director.html')
     page.get_by_role('button', name='Play cue').click()
-    page.wait_for_function("document.querySelector('audio')?.currentTime > 0.1")
+    page.wait_for_function("Array.from(document.querySelectorAll('audio')).some(a=>a.src.endsWith('.wav') && a.currentTime>0.1)")
     checks.append('Director cue plays in Chrome')
+    page.get_by_role('button', name='Play recap score').click()
+    page.wait_for_function("Array.from(document.querySelectorAll('audio')).some(a=>a.src.endsWith('.m4a') && a.currentTime>0.1)")
+    checks.append('Timed recap score plays in Chrome')
     page.get_by_role('button', name='Preview shot + score').click()
     page.wait_for_function("document.querySelector('#preview-status')?.textContent.startsWith('Playing')")
     page.get_by_role('button', name='Stop preview').click()
     assert page.locator('#preview-status').inner_text() == 'Stopped'
     checks.append('Shot preview starts and stops')
+    page.get_by_role('button', name='Preview recap + score').click()
+    page.wait_for_function("document.querySelector('#preview-status')?.textContent === 'Playing w1-2'", timeout=15000)
+    page.get_by_role('button', name='Stop preview').click()
+    checks.append('Recap preview advances in source order')
     page.get_by_role('searchbox').fill('Iron Man (2008')
     assert page.locator('#paths button').count() == 1
     assert not errors

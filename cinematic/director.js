@@ -1,8 +1,8 @@
 'use strict';
 const $=id=>document.getElementById(id), el=(tag,t,cls)=>{const e=document.createElement(tag);if(t!=null)e.textContent=t;if(cls)e.className=cls;return e;};
 const btn=(t,fn)=>{const b=el('button',t);b.onclick=fn;return b;};
-let plan, map, chosen, scene, player, runToken=0, frameMove, fadeTimer;
-function stop(){clearInterval(fadeTimer);if(frameMove){frameMove.cancel();frameMove=null;}if(player){player.pause();player.removeAttribute('src');player.load();player=null;}}
+let plan, map, chosen, scene, player, reelPlayer, runToken=0, frameMove, fadeTimer;
+function stop(){if(reelPlayer){reelPlayer.pause();reelPlayer.removeAttribute('src');reelPlayer.load();reelPlayer=null;}clearInterval(fadeTimer);if(frameMove){frameMove.cancel();frameMove=null;}if(player){player.pause();player.removeAttribute('src');player.load();player=null;}}
 function links(){
  const list=$('paths');list.replaceChildren();
  plan.paths.filter(p=>p.title.toLowerCase().includes($('search').value.toLowerCase())).forEach(p=>list.append(btn(p.title,()=>{chosen=p;scene=p.recap[0]||p.observations[0];render();})));
@@ -20,6 +20,12 @@ function render(keepRun=false){
  const arc=el('div',null,'sheet');arc.append(el('div','Score progression','eyebrow'));
  chosen.soundArc.forEach(cue=>arc.append(btn(cue.atSeconds+'s · '+cue.track,()=>{scene=chosen.recap.find(s=>s.id===cue.eventId);render();})));
  c.append(arc);
+ const reel=el('div',null,'sheet');reel.append(el('div','Timed recap score','eyebrow'));
+ reelPlayer=el('audio');reelPlayer.controls=true;reelPlayer.preload='none';
+ reelPlayer.src='../docs/preproduction/cinematic-reels/'+encodeURIComponent(chosen.id)+'.m4a';
+ reelPlayer.addEventListener('play',()=>{if(player)player.pause();});
+ reel.append(btn('Play recap score',()=>{if(reelPlayer)reelPlayer.play().catch(()=>reel.append(el('p','Score playback unavailable.')));}),
+  reelPlayer,el('p','Original score studies arranged to the proposed recap timing.','muted'));c.append(reel);
  rail('Ordered recap',chosen.recap);rail('Separate observations',chosen.observations);
  const s=scene,approach=plan.grammar.approaches[s.approach];
  const controls=el('div',null,'actions');
@@ -30,14 +36,14 @@ function render(keepRun=false){
  c.append(el('h2',s.sourceBeat),el('p',s.id+' · '+s.kind+' · source page '+s.sourcePage,'muted'));
  const image=map.images.find(x=>x.eventId===s.id&&x.status==='INDEXED');
  if(image){const img=el('img',null,'preview');img.src='../'+image.file;img.alt='Reviewed interpretive artwork for '+s.id;c.append(img);}
- else c.append(el('p','Artwork awaiting review or indexing.','muted'));
+ else c.append(el('p',s.blockReason||'Artwork awaiting review or indexing.','muted'));
  c.append(section('Start · 0–'+s.opening.time[1]+' s',s.opening.direction+' '+(s.location||'Location unspecified.')));
  c.append(section('Progression · '+s.progression.time.join('–')+' s',s.progression.direction+' Reveal: '+s.progression.reveal+'.'));
  c.append(section('End · '+s.ending.time.join('–')+' s',s.ending.direction+' '+s.ending.transition));
  c.append(section('Camera reference · '+approach.reference,approach.principle));
  if(s.sourceInteraction?.discover)c.append(section('Source interaction proposal',s.sourceInteraction.discover));
  const audio=el('div',null,'sheet');audio.append(el('div','Original score · '+s.sound.track,'eyebrow'));
- player=el('audio');player.controls=true;player.preload='none';player.src='../docs/preproduction/'+s.sound.file;player.loop=true;
+ player=el('audio');player.addEventListener('play',()=>{if(reelPlayer)reelPlayer.pause();});player.controls=true;player.preload='none';player.src='../docs/preproduction/'+s.sound.file;player.loop=true;
  audio.append(btn('Play cue',()=>{if(player)player.play().catch(()=>audio.append(el('p','Audio playback unavailable.')));}),player,el('p','Preview the proposed cue. Playback is opt-in. Stems are available in the score manifest.','muted'));c.append(audio);
  const source=el('a','Source outline');source.href=s.sourceUrl;source.target='_blank';source.rel='noopener noreferrer';c.append(source);
  const open=el('a','Open scene in atlas');open.href='index.html?event='+encodeURIComponent(s.id);c.append(' · ',open);

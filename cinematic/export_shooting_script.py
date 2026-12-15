@@ -19,6 +19,7 @@ for path in plan['paths']:
     lines += [f"## {path['id']} · {path['title']}", '',
               f"Proposed recap duration {path['durationSeconds']} s. "
               f"Opening {path['opening'] or 'none'}. Ending {path['ending'] or 'none'}.", '',
+              f"[Timed recap score]({path['scoreReel']})", '',
               'Score progression ' + ' → '.join(f"{c['atSeconds']}s {c['track']}" for c in path['soundArc']) + '.', '']
     for label, scenes in [('Ordered recap', path['recap']), ('Separate observations', path['observations'])]:
         if not scenes:

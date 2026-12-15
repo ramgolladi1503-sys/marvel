@@ -1,0 +1,71 @@
+"""Assemble timed original score studies for each proposed recap."""
+from pathlib import Path
+import json
+import shutil
+import subprocess
+import wave
+import numpy as np
+
+ROOT = Path(__file__).resolve().parents[2]
+OUT = ROOT / 'docs/preproduction'
+SCORES = OUT / 'cinematic-audio'
+REELS = OUT / 'cinematic-reels'
+REELS.mkdir(exist_ok=True)
+plan = json.loads((OUT / 'CINEMATIC_DIRECTOR.json').read_text())
+manifest = json.loads((SCORES / 'manifest.json').read_text())
+ffmpeg = shutil.which('ffmpeg')
+if not ffmpeg:
+    raise RuntimeError('ffmpeg is required for local score encoding')
+rate = manifest['sampleRate']
+tracks = {}
+for track in manifest['tracks']:
+    with wave.open(str(SCORES / track['mix'])) as f:
+        assert f.getnchannels() == 2 and f.getsampwidth() == 2 and f.getframerate() == rate
+        tracks[track['id']] = np.frombuffer(f.readframes(f.getnframes()), dtype='<i2').astype(np.float32).reshape(-1,2) / 32768
+
+rows = []
+for path in plan['paths']:
+    scenes = path['recap']
+    chunks, previous, cursor = [], None, 0
+    for i, scene in enumerate(scenes):
+        name = scene['sound']['track']
+        track = tracks[name]
+        n = round(scene['durationSeconds'] * rate)
+        if name != previous:
+            cursor = 0
+        samples = track[(np.arange(n) + cursor) % len(track)].copy()
+        cursor = (cursor + n) % len(track)
+        if name != previous:
+            fade = min(n, round(scene['sound']['fadeInSeconds'] * rate))
+            samples[:fade] *= np.linspace(0,1,fade, dtype=np.float32)[:,None]
+        following = scenes[i+1]['sound']['track'] if i+1 < len(scenes) else None
+        if following != name:
+            fade = min(n, round((1.6 if following is None else scene['sound']['fadeOutSeconds']) * rate))
+            samples[-fade:] *= np.linspace(1,0,fade, dtype=np.float32)[:,None]
+        chunks.append((samples * 32767).astype('<i2'))
+        previous = name
+    if not chunks:
+        continue
+    target = REELS / (path['id'] + '.m4a')
+    temp = REELS / (path['id'] + '.partial.m4a')
+    command = [ffmpeg, '-v','error','-y','-f','s16le','-ar',str(rate),'-ac','2',
+               '-i','pipe:0','-c:a','aac','-b:a','160k','-movflags','+faststart',str(temp)]
+    proc = subprocess.Popen(command, stdin=subprocess.PIPE)
+    try:
+        for chunk in chunks:
+            proc.stdin.write(chunk.tobytes())
+        proc.stdin.close()
+        if proc.wait() != 0:
+            raise RuntimeError('Score encoding failed for '+path['id'])
+        temp.replace(target)
+    except BaseException:
+        proc.kill()
+        if temp.exists(): temp.unlink()
+        raise
+    rows.append({'pathId':path['id'], 'file':target.name, 'durationSeconds':path['durationSeconds'],
+                 'cues':path['soundArc']})
+(REELS / 'manifest.json').write_text(json.dumps({
+    'status':'ORIGINAL_PROPOSED_SCORE_ASSEMBLY', 'format':'AAC stereo M4A',
+    'note':'Timed reuse of original score studies. Listening and creative approval remain pending.',
+    'paths':rows},indent=2)+'\n')
+print('Rendered',len(rows),'timed score reels')
