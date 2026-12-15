@@ -30,8 +30,8 @@ Score progression 0s stark-awakening → 7.0s cave-resolve → 14.0s transition 
 
 Source page 11 · title permission w1 · duration 7.0 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
-- Start [0, 2.0] s. Establish the source setting. Frame Tony aftermath wide when supported by the image. Source setting Afghanistan road / convoy; build a location-specific roadside set, not the generic airfield..
-- Progression [2.0, 5.0] s. Hold a wide view of Tony aftermath. Reveal Convoy ambush wounds Tony.
+- Start [0, 2.0] s. Establish the source setting in a elevated wide frame. Source setting Afghanistan road / convoy; build a location-specific roadside set, not the generic airfield..
+- Progression [2.0, 5.0] s. Open on the empty stretch of road. Ease toward the stopped convoy and hold on the aftermath. Reveal Convoy ambush wounds Tony.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [stark-awakening](cinematic-audio/stark-awakening.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
 - Artwork docs/preproduction/cinematic-art/stark/diorama/w1-1.png. Next w1-2.
@@ -40,8 +40,8 @@ Source page 11 · title permission w1 · duration 7.0 s · HOLD_SOURCE_FIDELITY_
 
 Source page 11 · title permission w1 · duration 7.0 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
-- Start [0, 2.0] s. Establish the source setting. Frame Tony and Yinsen wide when supported by the image. Source setting Afghanistan · Captivity cave.
-- Progression [2.0, 5.0] s. Hold a wide view of Tony and Yinsen. Reveal Yinsen fits an electromagnet.
+- Start [0, 2.0] s. Establish the source setting in a wide frame. Source setting Afghanistan · Captivity cave.
+- Progression [2.0, 5.0] s. Frame Yinsen and Tony together in the cave. Let the eye settle on Yinsen, then hold their exchange. Reveal Yinsen fits an electromagnet.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [cave-resolve](cinematic-audio/cave-resolve.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
 - Artwork docs/preproduction/cinematic-art/stark/diorama/w1-2-horizontal.png. Next w1-3.
@@ -50,8 +50,8 @@ Source page 11 · title permission w1 · duration 7.0 s · HOLD_SOURCE_FIDELITY_
 
 Source page 11 · title permission w1 · duration 7.0 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
-- Start [0, 2.0] s. Establish the source setting. Frame Raza reaction hold when supported by the image. Source setting Location not supplied in source beat.
-- Progression [2.0, 5.0] s. Hold Raza reaction in context. Reveal Raza demands a missile.
+- Start [0, 2.0] s. Establish the source setting in a wide frame. Source setting Location not supplied in source beat.
+- Progression [2.0, 5.0] s. Keep the confrontation in a restrained two-person composition. Hold on Tony's reaction to the demand. Reveal Raza demands a missile.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
 - Artwork docs/preproduction/cinematic-art/stark/diorama/w1-3-horizontal.png. Next w1-4.
@@ -60,8 +60,8 @@ Source page 11 · title permission w1 · duration 7.0 s · HOLD_SOURCE_FIDELITY_
 
 Source page 11 · title permission w1 · duration 7.0 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
-- Start [0, 2.0] s. Establish the source setting. Frame Tony workshop context wide when supported by the image. Source setting Afghanistan · Captivity cave.
-- Progression [2.0, 5.0] s. Hold a wide view of Tony workshop context. Reveal Tony secretly builds armour.
+- Start [0, 2.0] s. Establish the source setting in a wide frame. Source setting Afghanistan · Captivity cave.
+- Progression [2.0, 5.0] s. Begin with Tony's isolation. Move attention to his determined expression and the concealed work area. Reveal Tony secretly builds armour.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [cave-resolve](cinematic-audio/cave-resolve.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
 - Artwork docs/preproduction/cinematic-art/stark/diorama/w1-4-horizontal.png. Next w1-5.
@@ -70,8 +70,8 @@ Source page 11 · title permission w1 · duration 7.0 s · HOLD_SOURCE_FIDELITY_
 
 Source page 11 · title permission w1 · duration 7.0 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
-- Start [0, 2.0] s. Establish the source setting. Frame Yinsen farewell hold when supported by the image. Source setting Location not supplied in source beat.
-- Progression [2.0, 5.0] s. Hold Yinsen farewell in context. Reveal Yinsen buys launch time.
+- Start [0, 2.0] s. Establish the source setting in a wide frame. Source setting Location not supplied in source beat.
+- Progression [2.0, 5.0] s. Hold on Yinsen's decision. Leave the action outside the frame and cut to its consequence. Reveal Yinsen buys launch time.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [cave-resolve](cinematic-audio/cave-resolve.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
 - Artwork docs/preproduction/cinematic-art/stark/diorama/w1-5-horizontal.png. Next w1-6.
@@ -80,8 +80,8 @@ Source page 11 · title permission w1 · duration 7.0 s · HOLD_SOURCE_FIDELITY_
 
 Source page 11 · title permission w1 · duration 7.0 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
-- Start [0, 2.0] s. Establish the source setting. Frame Tony departure wide when supported by the image. Source setting Afghanistan · Captivity cave.
-- Progression [2.0, 5.0] s. Hold a wide view of Tony departure. Reveal Tony escapes.
+- Start [0, 2.0] s. Establish the source setting in a wide frame. Source setting Afghanistan · Captivity cave.
+- Progression [2.0, 5.0] s. Open to the wide landscape. Let Tony's arrival into the open frame carry the release. Reveal Tony escapes.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
 - Artwork docs/preproduction/cinematic-art/stark/diorama/w1-6-horizontal.png. Next w1-7.
@@ -90,8 +90,8 @@ Source page 11 · title permission w1 · duration 7.0 s · HOLD_SOURCE_FIDELITY_
 
 Source page 11 · title permission w1 · duration 7.0 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
-- Start [0, 2.0] s. Establish the source setting. Frame Tony press room wide when supported by the image. Source setting Press conference set required; Malibu association is contextual, not confirmed scene location..
-- Progression [2.0, 5.0] s. Hold a wide view of Tony press room. Reveal Tony stops weapons sales.
+- Start [0, 2.0] s. Establish the source setting in a wide frame. Source setting Press conference set required; Malibu association is contextual, not confirmed scene location..
+- Progression [2.0, 5.0] s. Begin with the public setting. Settle on Tony as the announcement changes the room. Reveal Tony stops weapons sales.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
 - Artwork docs/preproduction/cinematic-art/stark/diorama/w1-7-horizontal.png. Next w1-8.
@@ -100,8 +100,8 @@ Source page 11 · title permission w1 · duration 7.0 s · HOLD_SOURCE_FIDELITY_
 
 Source page 11 · title permission w1 · duration 7.0 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
-- Start [0, 2.0] s. Establish the source setting. Frame Pepper discovery hold when supported by the image. Source setting Location not supplied in source beat.
-- Progression [2.0, 5.0] s. Hold Pepper discovery in context. Reveal Pepper uncovers Stane’s deals.
+- Start [0, 2.0] s. Establish the source setting in a wide frame. Source setting Location not supplied in source beat.
+- Progression [2.0, 5.0] s. Frame Pepper with the records. Hold on her reaction as the discovery becomes clear. Reveal Pepper uncovers Stane’s deals.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [mystery](cinematic-audio/mystery.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
 - Artwork docs/preproduction/cinematic-art/stark/diorama/w1-8-horizontal.png. Next w1-9.
@@ -110,8 +110,8 @@ Source page 11 · title permission w1 · duration 7.0 s · HOLD_SOURCE_FIDELITY_
 
 Source page 11 · title permission w1 · duration 7.0 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
-- Start [0, 2.0] s. Establish the source setting. Frame Stane reaction hold when supported by the image. Source setting Setting unresolved; isolated artifact insert only.
-- Progression [2.0, 5.0] s. Hold Stane reaction in context. Reveal Stane steals the reactor.
+- Start [0, 2.0] s. Establish the source setting in a wide frame. Source setting Setting unresolved; isolated artifact insert only.
+- Progression [2.0, 5.0] s. Use an empty focal space to suggest the reactor's absence. Cut after the loss is understood. Reveal Stane steals the reactor.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
 - Artwork docs/preproduction/cinematic-art/stark/diorama/w1-9-horizontal.png. Next w1-10.
@@ -120,8 +120,8 @@ Source page 11 · title permission w1 · duration 7.0 s · HOLD_SOURCE_FIDELITY_
 
 Source page 11 · title permission w1 · duration 7.0 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
-- Start [0, 2.0] s. Establish the source setting. Frame Pepper control room wide when supported by the image. Source setting Location not supplied in source beat.
-- Progression [2.0, 5.0] s. Hold a wide view of Pepper control room. Reveal Pepper overloads the plant.
+- Start [0, 2.0] s. Establish the source setting in a wide frame. Source setting Location not supplied in source beat.
+- Progression [2.0, 5.0] s. Establish the plant as a whole. Hold on Pepper's response and the changed surroundings. Reveal Pepper overloads the plant.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
 - Artwork docs/preproduction/cinematic-art/stark/diorama/w1-10-horizontal.png. Next w1-11.
@@ -130,8 +130,8 @@ Source page 11 · title permission w1 · duration 7.0 s · HOLD_SOURCE_FIDELITY_
 
 Source page 11 · title permission w1 · duration 7.0 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
-- Start [0, 2.0] s. Establish the source setting. Frame Tony press room wide when supported by the image. Source setting Location not supplied in source beat.
-- Progression [2.0, 5.0] s. Hold a wide view of Tony press room. Reveal Tony goes public.
+- Start [0, 2.0] s. Establish the source setting in a wide frame. Source setting Location not supplied in source beat.
+- Progression [2.0, 5.0] s. Begin behind the press audience. Settle on Tony at the lectern and hold through the reveal. Reveal Tony goes public.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Fade score; return to the story index.
 - Sound [public-reveal](cinematic-audio/public-reveal.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
 - Artwork docs/preproduction/cinematic-art/stark/diorama/w1-11-horizontal.png. Next end of this rail.
@@ -142,8 +142,8 @@ Source page 11 · title permission w1 · duration 7.0 s · HOLD_SOURCE_FIDELITY_
 
 Source page 11 · title permission w1 · duration 8.5 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
-- Start [0, 2.0] s. Establish the source setting. Frame Rhodey award setting wide when supported by the image. Source setting Casino.
-- Progression [2.0, 5.0] s. Hold a wide view of Rhodey award setting. Reveal Rhodey accepts an award for the absent Tony.
+- Start [0, 2.0] s. Establish the source setting in a wide frame. Source setting Casino.
+- Progression [2.0, 5.0] s. Establish the ceremony floor. Ease toward the award handoff between the two figures, then hold on Rhodey. Reveal Rhodey accepts an award for the absent Tony.
 - End [5.0, 8.5] s. Hold the consequence, then wait for the visitor. Fade score; return to the story index.
 - Sound [resolve](cinematic-audio/resolve.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
 - Artwork docs/preproduction/cinematic-art/stark/diorama/w1-s1-horizontal.png. Next end of this rail.
@@ -152,8 +152,8 @@ Source page 11 · title permission w1 · duration 8.5 s · HOLD_SOURCE_FIDELITY_
 
 Source page 11 · title permission w1 · duration 7.0 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
-- Start [0, 2.0] s. Establish the source setting. Frame Pepper and Tony wide when supported by the image. Source setting Workshop; reactor replacement.
-- Progression [2.0, 5.0] s. Hold a wide view of Pepper and Tony. Reveal Pepper replaces Tony’s chest device.
+- Start [0, 2.0] s. Establish the source setting in a eye-level frame. Source setting Workshop; reactor replacement.
+- Progression [2.0, 5.0] s. Begin on the workshop pair. Ease toward Pepper’s gesture and hold the exchange. The replacement needs a separate reviewed shot. Reveal Pepper replaces Tony’s chest device.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Fade score; return to the story index.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
 - Artwork docs/preproduction/cinematic-art/stark/diorama/w1-s2-horizontal.png. Next end of this rail.
@@ -162,8 +162,8 @@ Source page 11 · title permission w1 · duration 7.0 s · HOLD_SOURCE_FIDELITY_
 
 Source page 11 · title permission w1 · duration 7.0 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
-- Start [0, 2.0] s. Establish the source setting. Frame Tony workshop wide when supported by the image. Source setting Garage / workshop.
-- Progression [2.0, 5.0] s. Hold a wide view of Tony workshop. Reveal Tony tests boot thrust.
+- Start [0, 2.0] s. Establish the source setting in a wide frame. Source setting Garage / workshop.
+- Progression [2.0, 5.0] s. Establish the workshop as a setting. Hold on Tony's surprised reaction. Reveal Tony tests boot thrust.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Fade score; return to the story index.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
 - Artwork docs/preproduction/cinematic-art/stark/diorama/w1-s3-horizontal.png. Next end of this rail.
@@ -172,8 +172,8 @@ Source page 11 · title permission w1 · duration 7.0 s · HOLD_SOURCE_FIDELITY_
 
 Source page 11 · title permission w1 · duration 7.0 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
-- Start [0, 2.0] s. Establish the source setting. Frame Tony response hold when supported by the image. Source setting Gulmira.
-- Progression [2.0, 5.0] s. Hold Tony response in context. Reveal Tony identifies hostile targets among civilians.
+- Start [0, 2.0] s. Establish the source setting in a wide frame. Source setting Gulmira.
+- Progression [2.0, 5.0] s. Keep the civilians visible in the composition. Hold on the moment of recognition. Reveal Tony identifies hostile targets among civilians.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Fade score; return to the story index.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
 - Artwork docs/preproduction/cinematic-art/stark/diorama/w1-s4-horizontal.png. Next end of this rail.
@@ -182,8 +182,8 @@ Source page 11 · title permission w1 · duration 7.0 s · HOLD_SOURCE_FIDELITY_
 
 Source page 11 · title permission w1 · duration 7.0 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
-- Start [0, 2.0] s. Establish the source setting. Frame Stane response hold when supported by the image. Source setting Freeway.
-- Progression [2.0, 5.0] s. Hold Stane response in context. Reveal Stane lifts a car.
+- Start [0, 2.0] s. Establish the source setting in a wide frame. Source setting Freeway.
+- Progression [2.0, 5.0] s. Use the street aftermath as context. Hold on the witnesses' reactions. Reveal Stane lifts a car.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Fade score; return to the story index.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
 - Artwork docs/preproduction/cinematic-art/stark/diorama/w1-s5-horizontal.png. Next end of this rail.
@@ -192,8 +192,8 @@ Source page 11 · title permission w1 · duration 7.0 s · HOLD_SOURCE_FIDELITY_
 
 Source page 11 · title permission w1 · duration 7.0 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
-- Start [0, 2.0] s. Establish the source setting. Frame Stane expression hold when supported by the image. Source setting Rooftop.
-- Progression [2.0, 5.0] s. Hold Stane expression in context. Reveal Icing disrupts Stane’s suit.
+- Start [0, 2.0] s. Establish the source setting in a wide frame. Source setting Rooftop.
+- Progression [2.0, 5.0] s. Frame the icy aftermath. Let the change in the scene communicate the consequence. Reveal Icing disrupts Stane’s suit.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Fade score; return to the story index.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
 - Artwork docs/preproduction/cinematic-art/stark/diorama/w1-s6-horizontal.png. Next end of this rail.
@@ -202,8 +202,8 @@ Source page 11 · title permission w1 · duration 7.0 s · HOLD_SOURCE_FIDELITY_
 
 Source page 11 · title permission w1 · duration 7.0 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
-- Start [0, 2.0] s. Establish the source setting. Frame Pepper and reactor wide when supported by the image. Source setting Workshop; framed old reactor.
-- Progression [2.0, 5.0] s. Hold a wide view of Pepper and reactor. Reveal Pepper frames the old reactor.
+- Start [0, 2.0] s. Establish the source setting in a wide frame. Source setting Workshop; framed old reactor.
+- Progression [2.0, 5.0] s. Begin with the pair at the desk. Ease toward the framed keepsake and hold on its blue center before the return to the story. Reveal Pepper frames the old reactor.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Fade score; return to the story index.
 - Sound [public-reveal](cinematic-audio/public-reveal.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
 - Artwork docs/preproduction/cinematic-art/stark/diorama/w1-s7-horizontal.png. Next end of this rail.
@@ -19576,8 +19576,8 @@ Source page 169 · title permission w79.6 · duration 7.0 s · HOLD_SOURCE_FIDEL
 
 Source page 169 · title permission w79.6 · duration 7.0 s · HOLD_SOURCE_FIDELITY_REVIEW.
 
-- Start [0, 2.0] s. Establish the source setting. Frame They when supported by the image. Source setting Location not supplied in source beat.
-- Progression [2.0, 5.0] s. Establish They in context; ease toward their visible response Reveal They test their partnership.
+- Start [0, 2.0] s. Establish the source setting. Frame the actors’ partnership when supported by the image. Source setting Location not supplied in source beat.
+- Progression [2.0, 5.0] s. Frame the actors together if visible; hold on their partnership as the beat reveals. Reveal They test their partnership.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
 - Artwork docs/preproduction/cinematic-art/series/diorama/w79.6-2.png. Next w79.6-3.
@@ -20610,8 +20610,8 @@ Source page 181 · title permission w82.1 · duration 7.0 s · UNBUILT.
 
 Source page 181 · title permission w82.1 · duration 7.0 s · UNBUILT.
 
-- Start [0, 2.0] s. Establish the source setting. Frame The when supported by the image. Source setting Location not supplied in source beat.
-- Progression [2.0, 5.0] s. Establish The in context; ease toward their visible response Reveal The search becomes personal.
+- Start [0, 2.0] s. Establish the source setting. Frame the personal stakes of the search when supported by the image. Source setting Location not supplied in source beat.
+- Progression [2.0, 5.0] s. Hold the search context; reveal the personal stakes through the source beat. Reveal The search becomes personal.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Fade score; return to the story index.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
 - Artwork UNBUILT. Next end of this rail.
@@ -20724,8 +20724,8 @@ Score progression 0s transition → 7.0s reflection → 15.5s transition → 22.
 
 Source page 183 · title permission w82.3 · duration 7.0 s · UNBUILT.
 
-- Start [0, 2.0] s. Establish the source setting. Frame A when supported by the image. Source setting Location not supplied in source beat.
-- Progression [2.0, 5.0] s. Establish A in context; ease toward their visible response Reveal A reboot changes Vision’s connections.
+- Start [0, 2.0] s. Establish the source setting. Frame Vision’s changed connections when supported by the image. Source setting Location not supplied in source beat.
+- Progression [2.0, 5.0] s. Frame Vision in context if visible; hold on the changed connections as the beat reveals. Reveal A reboot changes Vision’s connections.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
 - Artwork UNBUILT. Next w82.3-2.
@@ -20980,8 +20980,8 @@ Source page 186 · title permission w82.6 · duration 7.0 s · HOLD_SOURCE_FIDEL
 
 Source page 186 · title permission w82.6 · duration 7.0 s · UNBUILT.
 
-- Start [0, 2.0] s. Establish the source setting. Frame They when supported by the image. Source setting Location not supplied in source beat.
-- Progression [2.0, 5.0] s. Hold the context for They; ease toward the clearest visible cue Reveal They kiss.
+- Start [0, 2.0] s. Establish the source setting. Frame the pair when supported by the image. Source setting Location not supplied in source beat.
+- Progression [2.0, 5.0] s. Hold the pair in context if visible; reveal the kiss on the source beat. Reveal They kiss.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Fade score; return to the story index.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
 - Artwork UNBUILT. Next end of this rail.
@@ -21236,8 +21236,8 @@ Source page 189 · title permission w83 · duration 7.0 s · UNBUILT.
 
 Source page 189 · title permission w83 · duration 7.0 s · UNBUILT.
 
-- Start [0, 2.0] s. Establish the source setting. Frame He when supported by the image. Source setting Location not supplied in source beat.
-- Progression [2.0, 5.0] s. Establish He in context; ease toward their visible response Reveal He reaches Earth-42.
+- Start [0, 2.0] s. Establish the source setting. Frame Miles reaching Earth-42 when supported by the image. Source setting Location not supplied in source beat.
+- Progression [2.0, 5.0] s. Frame Miles in context if visible; reveal the Earth-42 arrival on the beat. Reveal He reaches Earth-42.
 - End [5.0, 7.0] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [transition](cinematic-audio/transition.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
 - Artwork UNBUILT. Next w83-8.
@@ -21246,8 +21246,8 @@ Source page 189 · title permission w83 · duration 7.0 s · UNBUILT.
 
 Source page 189 · title permission w83 · duration 8.5 s · UNBUILT.
 
-- Start [0, 2.0] s. Establish the source setting. Frame He when supported by the image. Source setting Location not supplied in source beat.
-- Progression [2.0, 5.0] s. Establish He in context; ease toward their visible response Reveal He meets his counterpart.
+- Start [0, 2.0] s. Establish the source setting. Frame Miles and his counterpart when supported by the image. Source setting Location not supplied in source beat.
+- Progression [2.0, 5.0] s. Frame the meeting if visible; hold on the counterpart reveal. Reveal He meets his counterpart.
 - End [5.0, 8.5] s. Hold the consequence, then wait for the visitor. Dissolve after the next image is ready.
 - Sound [arrival](cinematic-audio/arrival.wav). Fade in 0.6 s and out 0.8 s. Play only after consent.
 - Artwork UNBUILT. Next w83-9.

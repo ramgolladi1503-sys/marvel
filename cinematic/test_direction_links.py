@@ -25,6 +25,7 @@ class DirectionLinks(unittest.TestCase):
                 source = contracts[eid]['source']
                 self.assertEqual(row['sourceDetail'], source['source_detail'])
                 self.assertEqual(row['permission'], source['unit'])
+                self.assertNotIn(row['camera']['focus'].strip().lower(), {'the','a','an','he','she','they','it'})
                 self.assertIn(row['sound']['track'], tracks)
                 self.assertEqual(row['sound']['default'], 'OFF')
                 audio.add(row['sound']['file'])
