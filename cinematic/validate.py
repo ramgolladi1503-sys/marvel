@@ -1,0 +1,43 @@
+"""Validate local source linkage and review seals. This cannot judge artwork."""
+from pathlib import Path
+import hashlib
+import json
+
+root = Path(__file__).resolve().parents[1]
+out = root / 'docs/preproduction'
+read = lambda p: json.loads(p.read_text())
+sha = lambda p: hashlib.sha256(p.read_bytes()).hexdigest()
+index = read(out / 'CINEMATIC_INDEX.json')
+board = read(out / 'CINEMATIC_STORYBOARD.json')
+policy = read(root / 'cinematic/art_policy.json')
+seals = read(root / 'cinematic/reviewed-art.json')
+contracts = read(root / 'data/R15_scene_contracts.json')
+edges = read(out / 'TRANSITIONS.json')
+assert len(index['chapters']) == len(board['paths']) == 205
+assert len(index['events']) == len(contracts) == 2139
+assert set(index['events']) == set(contracts)
+assert len(board['screens']) == 36 and len(board['transitions']) == len(edges) == 107
+panels = [p for path in board['paths'] for p in path['panels']]
+assert len(panels) == 6417 and len({p['id'] for p in panels}) == 6417
+assert {p['eventId'] for p in panels} == set(contracts)
+rows = [r for e in index['events'].values() for r in e['art']]
+rows += [r for group in index['worlds'].values() for r in group]
+for row in rows:
+    path = (root / row['image']).resolve()
+    assert path.is_relative_to(root) and path.is_file()
+    assert row['image'] not in policy['blockedPaths']
+    assert row['sha256'] not in policy['blockedSha256']
+    assert row['flagReview'] == 'PASS' and row['style'] == 'CIRCULAR_DIORAMA'
+    assert sha(path) == row['sha256'] == seals[row['image']]
+for p in panels:
+    if p['image']:
+        assert seals[p['image']] == p['imageSha256']
+    else:
+        assert p['status'] == 'UNBUILT'
+result = {'status': 'PASS', 'scope': 'Source linkage and local review seals only',
+          'screens': 36, 'navigationChoices': 107, 'paths': 205, 'events': 2139,
+          'panelSlots': 6417, 'indexedArtRows': len(rows),
+          'limitations': ['Visual quality and flag absence require human inspection.',
+                          'Founder approval is pending.']}
+(out / 'cinematic-qa/validation.json').write_text(json.dumps(result, indent=2) + '\n')
+print(json.dumps(result, indent=2))

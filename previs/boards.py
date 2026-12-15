@@ -91,26 +91,29 @@ html,body,.board{background:#050811}
 @media(max-width:600px){.veil{background:linear-gradient(0deg,#050811 0%,#050811 43%,transparent 65%)}}
 """
 (S/'board.css').write_text(css)
-diromap=read_dioramas=json.loads((O/'DIORAMA_INDEX.json').read_text()) if (O/'DIORAMA_INDEX.json').exists() else {}
-screen_art={'02':'asgard_arrival_v2','06':'asgard_arrival_v2','07':'asgard_arrival_v2',
- '08':'manhattan_2012_v2','09':'asgard_arrival_v2','10':'asgard_severed_v1',
- '11':'asgard_arrival_v2','18':'asgard_severed_v1','33':'asgard_arrival_v2',
- '34':'asgard_arrival_v2','35':'wakanda_valley_v2'}
+# The active visual direction uses reviewed 2D artwork only.
+cin=json.loads((O/'CINEMATIC_INDEX.json').read_text())
+def world_image(key):
+ rows=cin['worlds'].get(key,[])
+ return rows[0]['image'] if rows else None
+def event_image(key):
+ rows=cin['events'].get(key,{}).get('art',[])
+ return rows[0]['image'] if rows else None
+screen_art={'07':world_image('asgard'),'08':world_image('manhattan-2012'),
+ '09':world_image('asgard'),'11':world_image('asgard'),'33':world_image('asgard'),
+ '34':world_image('asgard'),'35':world_image('wakanda'),
+ '15':event_image('w1-2'),'16':event_image('w1-2'),'17':event_image('w1-2')}
 sheet={'03','04','05','14','28','31','32','36'}; lists={'12','21','22','26','27','30'}; rails={'19','25','29','33'}
 manifest=[]
 for s in screens:
  i=s['id']; d=S/i;d.mkdir(exist_ok=True)
- aid=art.get(i); img=None
- # references are explicitly geometry studies, not approved scene visuals
- if screen_art.get(i) in diromap:
-  img='../../../../'+diromap[screen_art[i]]['preview']
- hero={'07':('asgard_arrival_v2','asgard-v2-0'),'09':('asgard_arrival_v2','asgard-v2-0'),'10':('asgard_severed_v1','events/w4-9/1'),'11':('asgard_arrival_v2','asgard-v2-1.35'),'15':('stark_cave_device_v1','events/w1-2/1'),'16':('stark_cave_device_v1','events/w1-2/2'),'17':('stark_cave_device_v1','events/w1-2/3'),'33':('asgard_arrival_v2','asgard-v2-0'),'34':('asgard_arrival_v2','asgard-v2-0')}
+ aid=screen_art.get(i); img='../../../../'+aid if aid else None
  cls='sheet' if i in sheet else 'list' if i in lists else 'rail' if i in rails else ''
  items=copy[i]; chips=''.join(f'<span class="chip">{esc(x)}</span>' for x in items[1:])
- world=f'<img class="world" src="{img}" alt="Inherited geometry study">' if img else '<div class="line"></div>'
- if i in ('02','06') and all(a in diromap for a in ('asgard_arrival_v2','wakanda_valley_v2','manhattan_2012_v2')):
-  world='<div class="realms">'+''.join(f'<figure><img src="../../../../{diromap[a]["preview"]}" alt="{n} diorama"><figcaption>{n}</figcaption></figure>' for a,n in [('asgard_arrival_v2','Asgard'),('wakanda_valley_v2','Wakanda'),('manhattan_2012_v2','New York · 2012')])+'</div>'
- label='CYCLES DIORAMA · REVIEW REQUIRED' if img else 'EDITORIAL COMPOSITION · PROPOSED'
+ world=f'<img class="world" src="{img}" alt="Interpretive cinematic diorama">' if img else '<div class="line"></div>'
+ if i in ('02','06') and all(world_image(w) for w in ('asgard','wakanda','manhattan-2012')):
+  world='<div class="realms">'+''.join(f'<figure><img src="../../../../{world_image(w)}" alt="{n} diorama"><figcaption>{n}</figcaption></figure>' for w,n in [('asgard','Asgard'),('wakanda','Wakanda'),('manhattan-2012','Manhattan · 2012')])+'</div>'
+ label='2D DIORAMA · REVIEW REQUIRED' if img or i in ('02','06') else 'EDITORIAL COMPOSITION · PROPOSED'
  panel=component(i)
  if panel:world=''
  body=f'''<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{esc(s['title'])}</title><link rel="stylesheet" href="../board.css"><body><main class="board {cls}">{world}<div class="veil"></div>{panel}<header><span class="brand">LOREVERSE</span><span>THE VISITOR’S ODYSSEY</span></header><section><div class="eyebrow">{esc(s['act'])} · {i}</div><div class="rule"></div><h1>{esc(items[0])}</h1><p class="desc">{esc(descriptions[i])}</p><div class="chips">{chips}</div></section><div class="study">{label}</div><footer><span>PRIVATE DESIGN BOARD</span><span>STATE {i} · REV 1</span></footer></main></body></html>'''

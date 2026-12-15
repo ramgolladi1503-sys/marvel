@@ -1,0 +1,11 @@
+# Cinematic review · unresolved
+
+The active review uses 2D diorama artwork. See `CINEMATIC_COVERAGE.json` for the current counts and `CINEMATIC_STORYBOARD.json` for every source-linked slot.
+
+- Most source events still lack reviewed diorama artwork. Generate the next source-specific scene from the event contract, inspect it for flags and visual fidelity, then record its provenance and seal its hash.
+- A single image reused across establish, approach and hold is a framing proposal. Independent shots remain unbuilt.
+- Some candidate images use an upright circular frame. These need horizontal cutaway revisions to match the reference.
+- Screen compositions and transition strips remain proposals. Several interface states use editorial placeholders and require individual design review.
+- The Sanctum request study has no approved circular replacement. The image tool rejected the attempted generation. Keep that slot unbuilt until a permissible source-grounded concept is available.
+- Flag review checks the exact reviewed image bytes. It does not establish story accuracy, visual approval or rights clearance.
+- Founder approval remains pending. No final website release is authorized by this package.

@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Loreverse · Cinematic atlas</title>
+<link rel="stylesheet" href="atlas.css">
+<body>
+<header>
+ <button id="brand" class="brand">LOREVERSE</button>
+ <nav aria-label="Main navigation">
+  <button id="atlas">Atlas</button><button id="library">Stories</button>
+  <button id="sound" aria-pressed="false">Sound off</button>
+  <button id="motion" aria-pressed="false">Motion on</button>
+  <button id="permissions">Permissions</button>
+ </nav>
+</header>
+<main id="main" tabindex="-1">
+ <section class="stage" aria-label="Cinematic artwork">
+  <div class="image-stack"><img id="art-a" alt=""><img id="art-b" alt=""></div>
+  <div id="stage-label" class="stage-label"></div>
+  <button id="image-action" class="image-action" aria-label="Inspect scene" hidden></button>
+  <button id="focal" class="focal" hidden></button>
+  <p id="no-art" hidden>Artwork is awaiting a source-specific diorama.</p>
+ </section>
+ <section id="content" class="content" aria-live="polite"></section>
+</main>
+<footer><button id="back">← Back</button><span id="status" role="status">Loading atlas</span><span class="private">Private visual review</span></footer>
+<dialog id="gate"><h2>Reveal this title?</h2><p id="gate-title"></p><p>Story details stay hidden until you allow this title.</p><div class="actions"><button id="deny">Cancel</button><button id="allow" class="primary">Allow title</button></div></dialog>
+<dialog id="permissions-dialog"><h2>Title permissions</h2><p>Manage the titles revealed in this review session.</p><div id="permission-list"></div><div class="actions"><button id="permissions-close">Done</button></div></dialog>
+<script src="atlas.js"></script>
+</body></html>

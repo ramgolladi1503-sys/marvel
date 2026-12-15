@@ -1,0 +1,164 @@
+{
+  "version": 1,
+  "camera": {
+    "durationMs": 3800,
+    "startScale": 0.94,
+    "endScale": 1.0
+  },
+  "sound": {
+    "atlas": 360,
+    "scene": 520,
+    "reveal": 620,
+    "asgard": 392,
+    "wakanda": 440,
+    "manhattan-2012": 330
+  },
+  "beats": {
+    "w1-1": "A roadside attack leaves Tony wounded.",
+    "w1-2": "Yinsen gives Tony a chance to survive.",
+    "w1-3": "In captivity, Tony faces Raza's demand.",
+    "w1-4": "Tony secretly builds his armour.",
+    "w1-5": "Yinsen buys Tony time to escape.",
+    "w1-6": "Tony escapes captivity.",
+    "w1-7": "Tony announces an end to weapons sales.",
+    "w1-8": "Pepper uncovers Stane's dealings.",
+    "w1-9": "Stane takes the reactor.",
+    "w1-10": "Pepper acts against Stane at the plant.",
+    "w1-11": "Tony reveals his identity in public.",
+    "w1-s1": "Rhodey accepts an award for the absent Tony.",
+    "w1-s2": "Pepper helps Tony replace his chest device.",
+    "w1-s7": "Pepper frames the old reactor."
+  },
+  "sequence": [
+    {
+      "world": "asgard",
+      "move": "Establish the palace and bridge",
+      "cue": "Low sustained gold-toned chime"
+    },
+    {
+      "world": "wakanda",
+      "move": "Dissolve to the valley and city",
+      "cue": "Bright, restrained chime"
+    },
+    {
+      "world": "manhattan-2012",
+      "move": "Dissolve to the 2012 skyline",
+      "cue": "Lower short pulse"
+    }
+  ],
+  "interaction": "Select the image or Reveal moment to read the short beat. Next follows source order. Related titles require independent permission.",
+  "status": "PROPOSED_REVIEW_REQUIRED",
+  "focalPoints": {
+    "w1-2": {
+      "x": 0.36,
+      "y": 0.29,
+      "label": "Yinsen",
+      "image": "w1-2-horizontal.png"
+    },
+    "w1-11": {
+      "x": 0.5,
+      "y": 0.19,
+      "label": "Tony",
+      "image": "w1-11-horizontal.png"
+    }
+  },
+  "moves": {
+    "w1-1": {
+      "label": "Establish the roadside and its aftermath",
+      "durationMs": 4200,
+      "cueHz": 330
+    },
+    "w1-2": {
+      "label": "Settle on Yinsen and Tony",
+      "durationMs": 3400,
+      "cueHz": 392
+    },
+    "w1-3": {
+      "label": "Hold on the tension in captivity",
+      "durationMs": 4200,
+      "cueHz": 440
+    },
+    "w1-4": {
+      "label": "Settle on Tony\u2019s private resolve",
+      "durationMs": 3400,
+      "cueHz": 330
+    },
+    "w1-5": {
+      "label": "Hold on Yinsen\u2019s choice",
+      "durationMs": 4200,
+      "cueHz": 392
+    },
+    "w1-6": {
+      "label": "Reveal the open landscape",
+      "durationMs": 3400,
+      "cueHz": 440
+    },
+    "w1-7": {
+      "label": "Settle on the public announcement",
+      "durationMs": 4200,
+      "cueHz": 330
+    },
+    "w1-8": {
+      "label": "Hold on Pepper\u2019s discovery",
+      "durationMs": 3400,
+      "cueHz": 392
+    },
+    "w1-9": {
+      "label": "Settle on the consequence of the theft",
+      "durationMs": 4200,
+      "cueHz": 440
+    },
+    "w1-10": {
+      "label": "Hold on the changing plant",
+      "durationMs": 3400,
+      "cueHz": 330
+    },
+    "w1-11": {
+      "label": "Settle on Tony at the lectern",
+      "durationMs": 4200,
+      "cueHz": 392
+    },
+    "w1-s1": {
+      "label": "Establish the award ceremony",
+      "durationMs": 3400,
+      "cueHz": 440
+    },
+    "w1-s2": {
+      "label": "Hold on the quiet exchange",
+      "durationMs": 4200,
+      "cueHz": 330
+    },
+    "w1-s3": {
+      "label": "Establish the workshop test",
+      "durationMs": 3400,
+      "cueHz": 392
+    },
+    "w1-s4": {
+      "label": "Hold on the crowded setting",
+      "durationMs": 4200,
+      "cueHz": 440
+    },
+    "w1-s5": {
+      "label": "Establish the street aftermath",
+      "durationMs": 3400,
+      "cueHz": 330
+    },
+    "w1-s6": {
+      "label": "Hold on the icy aftermath",
+      "durationMs": 4200,
+      "cueHz": 392
+    },
+    "w1-s7": {
+      "label": "Settle on the framed keepsake",
+      "durationMs": 3400,
+      "cueHz": 440
+    }
+  },
+  "ambientHz": {
+    "asgard": 110,
+    "wakanda": 130.81,
+    "manhattan-2012": 98,
+    "scene": 110,
+    "default": 110
+  }
+}
