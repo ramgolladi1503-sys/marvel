@@ -1,0 +1,2420 @@
+{
+  "status": "PRIVATE_UNAPPROVED_2D_STUDIES",
+  "records": [
+    {
+      "id": "w65-s4",
+      "title": "Peter gives a child his mask",
+      "unit": "w65",
+      "kind": "observation",
+      "location": "Bridge",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-07a/w65-s4.png",
+      "sha256": "95aba7a00ea0b263cc4eee228470059caf53a706e23ef9a399399070933642a6",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-07a/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Peter and the child with the mask when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Bridge"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Establish the full composition, ease toward peter and the child with the mask, then hold for the visitor. Crop only if the focal subject is visible.",
+        "reveal": "Peter gives a child his mask",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          8.5
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "arrival",
+        "file": "cinematic-audio/arrival.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "arrival-pad.wav",
+          "keys": "arrival-keys.wav",
+          "pulse": "arrival-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "focus": "Peter and the child with the mask",
+        "direction": "Establish the full composition, ease toward peter and the child with the mask, then hold for the visitor. Crop only if the focal subject is visible.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "durationSeconds": 8.5,
+      "sourceUrl": "https://en.wikipedia.org/wiki/The_Amazing_Spider-Man_(film)#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "id": "w40.3-s1",
+      "title": "A phone call breaks Sam’s cover",
+      "unit": "w40.3",
+      "kind": "observation",
+      "location": "Bar",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-07a/w40.3-s1.png",
+      "sha256": "5c010c966084347dda3b456d0fb49199349160aadad29ebe05cd2fa8217c85ba",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-07a/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Sam’s cover when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Bar"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Frame A phone call in context, then favor Sam’s cover if visible",
+        "reveal": "A phone call breaks Sam’s cover",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          7.0
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "discovery",
+        "file": "cinematic-audio/discovery.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "discovery-pad.wav",
+          "keys": "discovery-keys.wav",
+          "pulse": "discovery-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "focus": "Sam’s cover",
+        "direction": "Frame A phone call in context, then favor Sam’s cover if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "durationSeconds": 7.0,
+      "sourceUrl": "https://en.wikipedia.org/wiki/The_Falcon_and_the_Winter_Soldier#Episodes",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "id": "w70-s1",
+      "title": "Wade meets Vanessa",
+      "unit": "w70",
+      "kind": "observation",
+      "location": "Bar",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-07b/w70-s1.png",
+      "sha256": "017665f19b72dee1b9e2641ff3aef6320a8ec9e8add5b303184d6ba64965a9c9",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-07b/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Wade and Vanessa meeting when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Bar"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Establish the full composition, ease toward wade and vanessa meeting, then hold for the visitor. Crop only if the focal subject is visible.",
+        "reveal": "Wade meets Vanessa",
+        "attentionAnchor": "Wade",
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          7.0
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "wonder",
+        "file": "cinematic-audio/wonder.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "wonder-pad.wav",
+          "keys": "wonder-keys.wav",
+          "pulse": "wonder-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "focus": "Wade and Vanessa meeting",
+        "direction": "Establish the full composition, ease toward wade and vanessa meeting, then hold for the visitor. Crop only if the focal subject is visible.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "durationSeconds": 7.0,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Deadpool_(film)#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "id": "w83-s2",
+      "title": "Miles’s parents attend a meeting",
+      "unit": "w83",
+      "kind": "observation",
+      "location": "School",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-07b/w83-s2.png",
+      "sha256": "0bf3d664ae937278516b1b6b04f33cc8abd2888549808f9b268f1f60eaec0290",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-07b/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Full composition when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "School"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Hold the full composition. Ease toward a visible response only after the image has been reviewed.",
+        "reveal": "Miles’s parents attend a meeting",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          7.0
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "discovery",
+        "file": "cinematic-audio/discovery.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "discovery-pad.wav",
+          "keys": "discovery-keys.wav",
+          "pulse": "discovery-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "focus": "Full composition",
+        "direction": "Hold the full composition. Ease toward a visible response only after the image has been reviewed.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "durationSeconds": 7.0,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Spider-Man:_Across_the_Spider-Verse#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "id": "w33-s6",
+      "title": "Beast examines Monica",
+      "unit": "w33",
+      "kind": "observation",
+      "location": "Hospital",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-08a/w33-s6.png",
+      "sha256": "5837f96c6a0eeb4451bb330cb77ae91c3e320a01535a8e7176741e0ce9ddea3b",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-08a/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish Beast examining Monica.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Hospital"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Ease toward the interaction.",
+        "reveal": "Beast examines Monica",
+        "attentionAnchor": null,
+        "visitorAction": "Select Monica to reveal the observation."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          7.0
+        ],
+        "direction": "Hold Monica and Beast together.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "discovery",
+        "file": "cinematic-audio/discovery.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "discovery-pad.wav",
+          "keys": "discovery-keys.wav",
+          "pulse": "discovery-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "focus": "Monica and Beast",
+        "direction": "Hold both figures in the hospital, favor Monica’s expression",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "durationSeconds": 7.0,
+      "sourceUrl": "https://en.wikipedia.org/wiki/The_Marvels#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "id": "w56-s4",
+      "title": "MJ kisses a masked Peter",
+      "unit": "w56",
+      "kind": "observation",
+      "location": "Alley",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-08a/w56-s4.png",
+      "sha256": "075610b473b54a415edabf71ffd781ee8ea86f8e6a630575b809722c442338d5",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-08a/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame MJ and the masked Peter when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Alley"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Establish the full composition, ease toward mj and the masked peter, then hold for the visitor. Crop only if the focal subject is visible.",
+        "reveal": "MJ kisses a masked Peter",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          8.5
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "reflection",
+        "file": "cinematic-audio/reflection.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "reflection-pad.wav",
+          "keys": "reflection-keys.wav",
+          "pulse": "reflection-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "focus": "MJ and the masked Peter",
+        "direction": "Establish the full composition, ease toward mj and the masked peter, then hold for the visitor. Crop only if the focal subject is visible.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "durationSeconds": 8.5,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Spider-Man_(2002_film)#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "id": "w83-s5",
+      "title": "Gwen reconciles with her father",
+      "unit": "w83",
+      "kind": "observation",
+      "location": "Apartment",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-08b/w83-s5.png",
+      "sha256": "66f05c7ad586b7731026f70255589894d580075d65a154b16744263bf74ee566",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-08b/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Gwen when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Apartment"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Establish Gwen in context; ease toward their visible response",
+        "reveal": "Gwen reconciles with her father",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          8.5
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "reflection",
+        "file": "cinematic-audio/reflection.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "reflection-pad.wav",
+          "keys": "reflection-keys.wav",
+          "pulse": "reflection-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "focus": "Gwen",
+        "direction": "Establish Gwen in context; ease toward their visible response",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "durationSeconds": 8.5,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Spider-Man:_Across_the_Spider-Verse#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "id": "w10-s6",
+      "title": "Quill challenges Ronan to dance",
+      "unit": "w10",
+      "kind": "observation",
+      "location": "Xandar",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-09a/w10-s6.png",
+      "sha256": "ca0a75a74757991eb389de4f8bb5a328227c8183f520c37767bcc0ca1f7cfe00",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-09a/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Quill and Ronan when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Xandar"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Hold a wide view of Quill and Ronan.",
+        "reveal": "Quill challenges Ronan to dance",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          7.0
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "transition",
+        "file": "cinematic-audio/transition.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "transition-pad.wav",
+          "keys": "transition-keys.wav",
+          "pulse": "transition-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "focus": "Quill and Ronan",
+        "direction": "Hold a wide view of Quill and Ronan.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "durationSeconds": 7.0,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_(film)#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "id": "w16-s4",
+      "title": "Peter catches the elevator",
+      "unit": "w16",
+      "kind": "observation",
+      "location": "Monument",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-09a/w16-s4.png",
+      "sha256": "eeeaf8d2bdcc68afe6adf9b20a7a9a7e2bd01c33128d6bd841483b766b38af5b",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-09a/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Peter’s reaction when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Monument"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Frame the monument broadly, settle on Peter without depicting action",
+        "reveal": "Peter catches the elevator",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          8.5
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "arrival",
+        "file": "cinematic-audio/arrival.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "arrival-pad.wav",
+          "keys": "arrival-keys.wav",
+          "pulse": "arrival-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "focus": "Peter’s reaction",
+        "direction": "Frame the monument broadly, settle on Peter without depicting action",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "durationSeconds": 8.5,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Spider-Man:_Homecoming#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "id": "w10-1",
+      "title": "Quill steals the Orb",
+      "unit": "w10",
+      "kind": "recap",
+      "location": "Morag · Orb temple ruins",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-09c/w10-1.png",
+      "sha256": "2cf8e9cc3f805b33949b44c224f65ced1266a1e9554a41909e0be908b51d6d51",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-09c/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Quill ruins when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Morag · Orb temple ruins"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Hold a wide view of Quill ruins.",
+        "reveal": "Quill steals the Orb",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          7.0
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Dissolve after the next image is ready."
+      },
+      "sound": {
+        "track": "discovery",
+        "file": "cinematic-audio/discovery.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "discovery-pad.wav",
+          "keys": "discovery-keys.wav",
+          "pulse": "discovery-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "focus": "Quill ruins",
+        "direction": "Hold a wide view of Quill ruins.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "durationSeconds": 7.0,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_(film)#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "id": "w9-s2",
+      "title": "Fury turns up injured",
+      "unit": "w9",
+      "kind": "observation",
+      "location": "Apartment",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-09c/w9-s2.png",
+      "sha256": "6e95724b7cfe57744dd6743fb37a3e35c2cc724229200dcaf927978a4142c1b9",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-09c/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Fury recovery when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Apartment"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Hold a wide view of Fury recovery.",
+        "reveal": "Fury turns up injured",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          7.0
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "wonder",
+        "file": "cinematic-audio/wonder.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "wonder-pad.wav",
+          "keys": "wonder-keys.wav",
+          "pulse": "wonder-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "focus": "Fury recovery",
+        "direction": "Hold a wide view of Fury recovery.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "durationSeconds": 7.0,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Captain_America:_The_Winter_Soldier#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "id": "w17-4",
+      "title": "Hela breaks Mjolnir",
+      "unit": "w17",
+      "kind": "recap",
+      "location": "Setting unresolved; isolated artifact insert only",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-10a/w17-4.png",
+      "sha256": "531aef8822fea94dd67dec6411e9347b4cd8965a68f58c4eed7c29df19b6713c",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-10a/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame isolated aftermath when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Setting unresolved; isolated artifact insert only"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Hold an abstract contextual insert; omit object mechanics",
+        "reveal": "Hela breaks Mjolnir",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          8.5
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Dissolve after the next image is ready."
+      },
+      "sound": {
+        "track": "reflection",
+        "file": "cinematic-audio/reflection.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "reflection-pad.wav",
+          "keys": "reflection-keys.wav",
+          "pulse": "reflection-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "focus": "isolated aftermath",
+        "direction": "Hold an abstract contextual insert; omit object mechanics",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "durationSeconds": 8.5,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Thor:_Ragnarok#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "id": "w22-14",
+      "title": "Steve gives Sam the shield",
+      "unit": "w22",
+      "kind": "recap",
+      "location": "Setting unresolved; isolated artifact insert only",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-10a/w22-14.png",
+      "sha256": "2ae24db0e4b2b83e7cbda49020b3b67c25d392a1b8df018eab93e7cd517d9c8c",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-10a/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Steve and Sam when supported by the image.",
+        "sourceStoryboardStatus": "INDIVIDUALLY_AUTHORED_PROPOSAL",
+        "setting": "Setting unresolved; isolated artifact insert only"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Hold the two figures in context, favor Sam’s response",
+        "reveal": "Steve gives Sam the shield",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          7.0
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "public-reveal",
+        "file": "cinematic-audio/public-reveal.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "public-reveal-pad.wav",
+          "keys": "public-reveal-keys.wav",
+          "pulse": "public-reveal-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "focus": "Steve and Sam",
+        "direction": "Hold the two figures in context, favor Sam’s response",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "durationSeconds": 7.0,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Avengers:_Endgame#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "id": "w10-s4",
+      "title": "Gamora confronts Nebula",
+      "unit": "w10",
+      "kind": "observation",
+      "location": "Knowhere",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-10b-a/w10-s4.png",
+      "sha256": "43f2fd580e521109bbdb4b240e935579fd2b06dde06e7e21d5dfdb070362c275",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-10b-a/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Gamora and Nebula when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Knowhere"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Hold a wide view of Gamora and Nebula.",
+        "reveal": "Gamora confronts Nebula",
+        "attentionAnchor": "Gamora",
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          7.0
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "mystery",
+        "file": "cinematic-audio/mystery.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "mystery-pad.wav",
+          "keys": "mystery-keys.wav",
+          "pulse": "mystery-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "focus": "Gamora and Nebula",
+        "direction": "Hold a wide view of Gamora and Nebula.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "durationSeconds": 7.0,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_(film)#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "id": "w18-s1",
+      "title": "Erik identifies a stolen object",
+      "unit": "w18",
+      "kind": "observation",
+      "location": "Museum",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-10b-a/w18-s1.png",
+      "sha256": "f1dc907485cdb346faea982205582add72f393fd6b2a3253bd270b3a37ab1776",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-10b-a/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame museum visitor when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Museum"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Hold the gallery, ease toward the visitor’s expression",
+        "reveal": "Erik identifies a stolen object",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          7.0
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "mystery",
+        "file": "cinematic-audio/mystery.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "mystery-pad.wav",
+          "keys": "mystery-keys.wav",
+          "pulse": "mystery-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "focus": "museum visitor",
+        "direction": "Hold the gallery, ease toward the visitor’s expression",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "durationSeconds": 7.0,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Black_Panther_(film)#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "id": "w23-s5",
+      "title": "Illusions conceal an approaching train",
+      "unit": "w23",
+      "kind": "observation",
+      "location": "Berlin",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-10b-b/w23-s5.png",
+      "sha256": "56519c9096a2897c41805784ed339909e921cd1a4d2c8c7c9725d2ecf248b302",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-10b-b/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Peter’s response when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Berlin"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Hold the Berlin context, favor Peter’s face over action",
+        "reveal": "Illusions conceal an approaching train",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          7.0
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "tension",
+        "file": "cinematic-audio/tension.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "tension-pad.wav",
+          "keys": "tension-keys.wav",
+          "pulse": "tension-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "focus": "Peter’s response",
+        "direction": "Hold the Berlin context, favor Peter’s face over action",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "durationSeconds": 7.0,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Spider-Man:_Far_From_Home#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "id": "w25-s2",
+      "title": "A passenger records the fight",
+      "unit": "w25",
+      "kind": "observation",
+      "location": "Bus",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-10b-b/w25-s2.png",
+      "sha256": "d707f96e3f361eb25178e0a72fbe085508d3a507b1904048b196e81e7f0d0225",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-10b-b/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame the passenger when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Bus"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Hold the bus context, favor the passenger’s expression",
+        "reveal": "A passenger records the fight",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          7.0
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "transition",
+        "file": "cinematic-audio/transition.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "transition-pad.wav",
+          "keys": "transition-keys.wav",
+          "pulse": "transition-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "focus": "the passenger",
+        "direction": "Hold the bus context, favor the passenger’s expression",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "durationSeconds": 7.0,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Shang-Chi_and_the_Legend_of_the_Ten_Rings#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "id": "w48.5-s1",
+      "title": "Fury puts on an eyepatch",
+      "unit": "w48.5",
+      "kind": "observation",
+      "location": "Mausoleum",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-10b-c/w48.5-s1.png",
+      "sha256": "299bc78f92b1df4e879dfaeb752e25f05ba4b10f28c625ab7131178f60c73114",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-10b-c/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Fury face when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Mausoleum"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Hold Fury face in context.",
+        "reveal": "Fury puts on an eyepatch",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          8.5
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "resolve",
+        "file": "cinematic-audio/resolve.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "resolve-pad.wav",
+          "keys": "resolve-keys.wav",
+          "pulse": "resolve-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "focus": "Fury face",
+        "direction": "Hold Fury face in context.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "durationSeconds": 8.5,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Secret_Invasion_(miniseries)#Episodes",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "id": "w56-s3",
+      "title": "Spider-Man catches MJ",
+      "unit": "w56",
+      "kind": "observation",
+      "location": "Festival",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-10b-c/w56-s3.png",
+      "sha256": "8797abef50177e4514b677fd87ed41850e9bec8341265e581e03b2186614ac79",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-10b-c/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Peter and MJ when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Festival"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Establish the full composition, ease toward peter and mj, then hold for the visitor. Crop only if the focal subject is visible.",
+        "reveal": "Spider-Man catches MJ",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          7.0
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "wonder",
+        "file": "cinematic-audio/wonder.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "wonder-pad.wav",
+          "keys": "wonder-keys.wav",
+          "pulse": "wonder-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "focus": "Peter and MJ",
+        "direction": "Establish the full composition, ease toward peter and mj, then hold for the visitor. Crop only if the focal subject is visible.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "durationSeconds": 7.0,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Spider-Man_(2002_film)#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "id": "w22-s1",
+      "title": "Clint loses his family",
+      "unit": "w22",
+      "kind": "observation",
+      "location": "Farm",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-10c-b/w22-s1.png",
+      "sha256": "4a72f170a0ddfe879418f60d8c8cfdf83658c7006b13ffa5b1cffe78b4f3ba4b",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-10c-b/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Clint’s family context when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Farm"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Begin on the farm, hold on Clint’s response",
+        "reveal": "Clint loses his family",
+        "attentionAnchor": "Clint",
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          8.5
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "reflection",
+        "file": "cinematic-audio/reflection.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "reflection-pad.wav",
+          "keys": "reflection-keys.wav",
+          "pulse": "reflection-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "focus": "Clint’s family context",
+        "direction": "Begin on the farm, hold on Clint’s response",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "durationSeconds": 8.5,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Avengers:_Endgame#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "id": "w24-s3",
+      "title": "The sisters fight before talking",
+      "unit": "w24",
+      "kind": "observation",
+      "location": "Apartment",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-10c-b/w24-s3.png",
+      "sha256": "3fd135b47a6ec8ce91138095705a6c0c1e969225c58aac2cdef3b22e6701ac94",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-10c-b/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame the sisters’ conversation when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Apartment"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Hold both sisters in the apartment, favor their expressions",
+        "reveal": "The sisters fight before talking",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          7.0
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "tension",
+        "file": "cinematic-audio/tension.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "tension-pad.wav",
+          "keys": "tension-keys.wav",
+          "pulse": "tension-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "focus": "the sisters’ conversation",
+        "direction": "Hold both sisters in the apartment, favor their expressions",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "durationSeconds": 7.0,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Black_Widow_(2021_film)#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "id": "w57-s2",
+      "title": "Colossus shields students",
+      "unit": "w57",
+      "kind": "observation",
+      "location": "School",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-10c-c/w57-s2.png",
+      "sha256": "f0df7a0456cdadcd11d9453508de5228f1e0715f0cd136ac896bfa5ee492c021",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-10c-c/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Colossus beside students when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "School"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Establish the full composition, ease toward colossus beside students, then hold for the visitor. Crop only if the focal subject is visible.",
+        "reveal": "Colossus shields students",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          8.5
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "resolve",
+        "file": "cinematic-audio/resolve.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "resolve-pad.wav",
+          "keys": "resolve-keys.wav",
+          "pulse": "resolve-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "focus": "Colossus beside students",
+        "direction": "Establish the full composition, ease toward colossus beside students, then hold for the visitor. Crop only if the focal subject is visible.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "durationSeconds": 8.5,
+      "sourceUrl": "https://en.wikipedia.org/wiki/X2_(film)#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "id": "w65-s2",
+      "title": "Peter breaks a backboard",
+      "unit": "w65",
+      "kind": "observation",
+      "location": "School",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-10c-c/w65-s2.png",
+      "sha256": "f72a6b430d17ca896df1b5892e720f5abac381468708f2c78139bd2ccaf8b7e9",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-10c-c/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Peter beside the backboard when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "School"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Establish the full composition, ease toward peter beside the backboard, then hold for the visitor. Crop only if the focal subject is visible.",
+        "reveal": "Peter breaks a backboard",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          7.0
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "wonder",
+        "file": "cinematic-audio/wonder.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "wonder-pad.wav",
+          "keys": "wonder-keys.wav",
+          "pulse": "wonder-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "focus": "Peter beside the backboard",
+        "direction": "Establish the full composition, ease toward peter beside the backboard, then hold for the visitor. Crop only if the focal subject is visible.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "durationSeconds": 7.0,
+      "sourceUrl": "https://en.wikipedia.org/wiki/The_Amazing_Spider-Man_(film)#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "id": "w17-s1",
+      "title": "Thor takes Surtur’s crown",
+      "unit": "w17",
+      "kind": "observation",
+      "location": "Cavern",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-11a/w17-s1.png",
+      "sha256": "7324b087300a8fa6d4ca527bdfa8b04513472557d898c12709ec8bb96ddd9455",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-11a/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Thor in the cavern when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Cavern"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Begin with cavern scale, settle on Thor’s face",
+        "reveal": "Thor takes Surtur’s crown",
+        "attentionAnchor": "Thor",
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          7.0
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "wonder",
+        "file": "cinematic-audio/wonder.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "wonder-pad.wav",
+          "keys": "wonder-keys.wav",
+          "pulse": "wonder-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "focus": "Thor in the cavern",
+        "direction": "Begin with cavern scale, settle on Thor’s face",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "durationSeconds": 7.0,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Thor:_Ragnarok#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "id": "w17-s4",
+      "title": "Thor recognizes his opponent",
+      "unit": "w17",
+      "kind": "observation",
+      "location": "Arena",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-11a/w17-s4.png",
+      "sha256": "b71226a2bba51aa04529f38b700d2f7157afecc0526449e06d007cef10f182b4",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-11a/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Thor’s recognition when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Arena"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Hold the broad arena, settle on Thor’s surprised expression",
+        "reveal": "Thor recognizes his opponent",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          7.0
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "public-reveal",
+        "file": "cinematic-audio/public-reveal.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "public-reveal-pad.wav",
+          "keys": "public-reveal-keys.wav",
+          "pulse": "public-reveal-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "focus": "Thor’s recognition",
+        "direction": "Hold the broad arena, settle on Thor’s surprised expression",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "durationSeconds": 7.0,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Thor:_Ragnarok#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "id": "w21-s7",
+      "title": "Fury revises his initiative’s name",
+      "unit": "w21",
+      "kind": "observation",
+      "location": "Office",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-11b/w21-s7.png",
+      "sha256": "b0906ee857f1a57a65dda2486786bd827f96c97989e9003c41c1468e6fc110bf",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-11b/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Fury’s revision when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Office"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Hold the office and desk context, favor Fury’s reaction",
+        "reveal": "Fury revises his initiative’s name",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          8.5
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "resolve",
+        "file": "cinematic-audio/resolve.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "resolve-pad.wav",
+          "keys": "resolve-keys.wav",
+          "pulse": "resolve-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "focus": "Fury’s revision",
+        "direction": "Hold the office and desk context, favor Fury’s reaction",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "durationSeconds": 8.5,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Captain_Marvel_(film)#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "id": "w27-s5",
+      "title": "Otto regains control",
+      "unit": "w27",
+      "kind": "observation",
+      "location": "Apartment",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-11b/w27-s5.png",
+      "sha256": "4637b09a42e89d95c195a7288efa862f8882ad5fa4149218807d0672ece053c4",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-11b/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Otto’s response when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Apartment"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Hold both figures in the apartment, favor Otto’s expression",
+        "reveal": "Otto regains control",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          8.5
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "reflection",
+        "file": "cinematic-audio/reflection.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "reflection-pad.wav",
+          "keys": "reflection-keys.wav",
+          "pulse": "reflection-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "focus": "Otto’s response",
+        "direction": "Hold both figures in the apartment, favor Otto’s expression",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "durationSeconds": 8.5,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Spider-Man:_No_Way_Home#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "id": "w49.6-6",
+      "title": "Loki destroys the Loom",
+      "unit": "w49.6",
+      "kind": "recap",
+      "location": "TVA / Loom later chapter",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-11c/w49.6-6.png",
+      "sha256": "ecdd5ffa531fb66243d4ecc7a6214ae3ec8043dbcb4ec0e491a127a0721271ac",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-11c/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Loki consequence when supported by the image.",
+        "sourceStoryboardStatus": "INDIVIDUALLY_AUTHORED_PROPOSAL",
+        "setting": "TVA / Loom later chapter"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Hold a wide view of Loki consequence.",
+        "reveal": "Loki destroys the Loom",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          7.0
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Dissolve after the next image is ready."
+      },
+      "sound": {
+        "track": "wonder",
+        "file": "cinematic-audio/wonder.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "wonder-pad.wav",
+          "keys": "wonder-keys.wav",
+          "pulse": "wonder-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "focus": "Loki consequence",
+        "direction": "Hold a wide view of Loki consequence.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "durationSeconds": 7.0,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Loki_season_2#Episodes",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "id": "w49.6-7",
+      "title": "Loki sustains the branches",
+      "unit": "w49.6",
+      "kind": "recap",
+      "location": "TVA / branching tree later chapter",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-11c/w49.6-7.png",
+      "sha256": "53bafb05eed6a869446cd0484679c365ef4c42f3ceec723934140f2eb573f969",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-11c/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame branches / Loki when supported by the image.",
+        "sourceStoryboardStatus": "INDIVIDUALLY_AUTHORED_PROPOSAL",
+        "setting": "TVA / branching tree later chapter"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Hold a wide view of branches, then ease toward Loki.",
+        "reveal": "Loki sustains the branches",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          7.0
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "wonder",
+        "file": "cinematic-audio/wonder.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "wonder-pad.wav",
+          "keys": "wonder-keys.wav",
+          "pulse": "wonder-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "focus": "branches / Loki",
+        "direction": "Hold a wide view of branches, then ease toward Loki.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "durationSeconds": 7.0,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Loki_season_2#Episodes",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "id": "w18-s3",
+      "title": "Klaue recognizes Ross",
+      "unit": "w18",
+      "kind": "observation",
+      "location": "Casino",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-12a/w18-s3.png",
+      "sha256": "1c9e52f94b6f02d4d8b5cce391afd5431151cb494692738fae76e437ad1a36bc",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-12a/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Klaue and Ross when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Casino"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Frame both figures in the casino, favor the recognition reaction",
+        "reveal": "Klaue recognizes Ross",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          7.0
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "mystery",
+        "file": "cinematic-audio/mystery.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "mystery-pad.wav",
+          "keys": "mystery-keys.wav",
+          "pulse": "mystery-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "focus": "Klaue and Ross",
+        "direction": "Frame both figures in the casino, favor the recognition reaction",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "durationSeconds": 7.0,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Black_Panther_(film)#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "id": "w20-s5",
+      "title": "Luis describes the past under pressure",
+      "unit": "w20",
+      "kind": "observation",
+      "location": "Road",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-12a/w20-s5.png",
+      "sha256": "9ea9bdddf0f71cc2a0d50a0681ea963a5ee8ccad63455030f2bc976e99e85d55",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-12a/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Luis recounting when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Road"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Hold the conversational context, settle on Luis’s expression",
+        "reveal": "Luis describes the past under pressure",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          7.0
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "transition",
+        "file": "cinematic-audio/transition.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "transition-pad.wav",
+          "keys": "transition-keys.wav",
+          "pulse": "transition-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "focus": "Luis recounting",
+        "direction": "Hold the conversational context, settle on Luis’s expression",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "durationSeconds": 7.0,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ant-Man_and_the_Wasp#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "id": "w32-s5",
+      "title": "Drax understands the children",
+      "unit": "w32",
+      "kind": "observation",
+      "location": "Ship",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-12b/w32-s5.png",
+      "sha256": "a568509a358678bd5bfd3944365e5b1f95824c8f57bc94a711115c18ad5b1eae",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-12b/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish Drax listening to the children.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Ship"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Move toward Drax’s attentive response.",
+        "reveal": "Drax understands the children",
+        "attentionAnchor": null,
+        "visitorAction": "Select Drax to reveal the observation."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          8.5
+        ],
+        "direction": "Hold the conversation in context.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "reflection",
+        "file": "cinematic-audio/reflection.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "reflection-pad.wav",
+          "keys": "reflection-keys.wav",
+          "pulse": "reflection-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "focus": "Drax and the children",
+        "direction": "Hold the ship context, favor Drax’s listening expression",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "durationSeconds": 8.5,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_Vol._3#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "id": "w33-s2",
+      "title": "Fury observes displaced heroes",
+      "unit": "w33",
+      "kind": "observation",
+      "location": "Station",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-12b/w33-s2.png",
+      "sha256": "8224a1cf171608ae8515a163e46f887b2578bbe6c9843ee85ee011673fcbb4ea",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-12b/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish Fury observing the displaced heroes.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Station"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Ease toward Fury’s response.",
+        "reveal": "Fury observes displaced heroes",
+        "attentionAnchor": null,
+        "visitorAction": "Select Fury to reveal the observation."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          7.0
+        ],
+        "direction": "Hold the observation context.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "mystery",
+        "file": "cinematic-audio/mystery.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "mystery-pad.wav",
+          "keys": "mystery-keys.wav",
+          "pulse": "mystery-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "focus": "Fury watching",
+        "direction": "Hold the station context, favor Fury’s listening face",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "durationSeconds": 7.0,
+      "sourceUrl": "https://en.wikipedia.org/wiki/The_Marvels#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "id": "w78-s4",
+      "title": "May supplies equipment",
+      "unit": "w78",
+      "kind": "observation",
+      "location": "Hideout",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-12c/w78-s4.png",
+      "sha256": "2c8f8fdd4eaa01c83b51fce56eb9fbdadbfa8547ec0ec923bf196494c83524c5",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-12c/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame May when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Hideout"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Establish May in context; ease toward their visible response",
+        "reveal": "May supplies equipment",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          7.0
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "discovery",
+        "file": "cinematic-audio/discovery.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "discovery-pad.wav",
+          "keys": "discovery-keys.wav",
+          "pulse": "discovery-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "focus": "May",
+        "direction": "Establish May in context; ease toward their visible response",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "durationSeconds": 7.0,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Spider-Man:_Into_the_Spider-Verse#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "id": "w82.3-s1",
+      "title": "The programs remember JARVIS",
+      "unit": "w82.3",
+      "kind": "observation",
+      "location": "Memorial",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-12c/w82.3-s1.png",
+      "sha256": "68d3464e2fbcf1803765025f6d532b7fd54796bd1cf4ad7361f55b0a0f496eea",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-12c/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Full composition when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Memorial"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Hold the full composition. Ease toward a visible response only after the image has been reviewed.",
+        "reveal": "The programs remember JARVIS",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          7.0
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "wonder",
+        "file": "cinematic-audio/wonder.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "wonder-pad.wav",
+          "keys": "wonder-keys.wav",
+          "pulse": "wonder-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "focus": "Full composition",
+        "direction": "Hold the full composition. Ease toward a visible response only after the image has been reviewed.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "durationSeconds": 7.0,
+      "sourceUrl": "https://en.wikipedia.org/wiki/VisionQuest#Episodes",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+"""Build a lightweight private review index from held wave manifests."""
+import argparse
+import hashlib
+import json
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+BASE = ROOT / 'docs/preproduction'
+CHECKPOINTS = BASE / 'nonproduction-art-checkpoints'
+OUTPUT = BASE / 'CHECKPOINT_REVIEW_INDEX.json'
+
+
+def read(path):
+    return json.loads(path.read_text())
+
+
+def build():
+    contracts = read(ROOT / 'data/R15_scene_contracts.json')
+    director = read(BASE / 'CINEMATIC_DIRECTOR.json')
+    scenes = {s['id']: s for p in director['paths'] for key in ('recap', 'observations') for s in p[key]}
+    blocked = read(ROOT / 'cinematic/blocked-scenes.json')
+    policy = read(ROOT / 'cinematic/art_policy.json')
+    rows, seen = [], set()
+    for manifest in sorted(CHECKPOINTS.glob('next-art-wave-20261217-*/manifest.json')):
+        data = read(manifest)
+        records = data.get('records') or data.get('images')
+        if not isinstance(records, list):
+            continue
+        for record in records:
+            eid = record.get('eventId') or record.get('event_id') or record.get('id')
+            filename = record.get('file') or record.get('image') or record.get('filename')
+            digest = record.get('sha256')
+            if not eid or not filename or not digest:
+                continue
+            image = (manifest.parent / filename).resolve()
+            if not image.is_relative_to(manifest.parent.resolve()) or image.suffix.lower() != '.png':
+                raise ValueError('Invalid image path: ' + eid)
+            if eid in seen or eid in blocked or eid not in contracts or eid not in scenes:
+                raise ValueError('Duplicate, blocked or unknown event: ' + eid)
+            if digest in policy['blockedSha256'] or str(image.relative_to(ROOT)) in policy['blockedPaths']:
+                raise ValueError('Blocked image: ' + eid)
+            if hashlib.sha256(image.read_bytes()).hexdigest() != digest:
+                raise ValueError('Image hash mismatch: ' + eid)
+            seen.add(eid)
+            scene = scenes[eid]
+            rows.append({
+                'id': eid, 'title': scene['sourceBeat'], 'unit': scene['unit'],
+                'kind': scene['kind'], 'location': scene['location'],
+                'image': str(image.relative_to(ROOT)), 'sha256': digest,
+                'manifest': str(manifest.relative_to(ROOT)),
+                'opening': scene['opening'], 'progression': scene['progression'],
+                'ending': scene['ending'], 'sound': scene['sound'],
+                'cameraProposal': scene.get('cameraProposal'),
+                'durationSeconds': scene['durationSeconds'], 'sourceUrl': scene['sourceUrl'],
+                'status': 'HOLD_SOURCE_FIDELITY_REVIEW',
+            })
+    return {'status': 'PRIVATE_UNAPPROVED_2D_STUDIES', 'records': rows}
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--check', action='store_true')
+    args = parser.parse_args()
+    content = json.dumps(build(), indent=2, ensure_ascii=False) + '\n'
+    if args.check:
+        if not OUTPUT.is_file() or OUTPUT.read_text() != content:
+            raise SystemExit('Checkpoint review index is out of date')
+    else:
+        OUTPUT.write_text(content)
+    print('Checkpoint review index verified' if args.check else 'Checkpoint review index written')
+
+
+if __name__ == '__main__':
+    main()

@@ -1,0 +1,38 @@
+{
+  "w32-s5": {
+    "source": {
+      "id": "w32-s5",
+      "unit": "w32",
+      "title": "Guardians of the Galaxy Vol. 3",
+      "kind": "observation",
+      "source_detail": "Drax understands the children",
+      "source_cue": "Ship",
+      "source_page": 42,
+      "plot_source": "https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_Vol._3#Plot",
+      "location": "Ship",
+      "model_status": "BLOCKING_ONLY",
+      "primary_asset": "set_spacecraft"
+    },
+    "source_file": "data/R15_scene_contracts.json",
+    "json_pointer": "/w32-s5/source",
+    "limits": "Source cue only; exact set, staging and likeness unverified. Interpretation is provisional."
+  },
+  "w33-s2": {
+    "source": {
+      "id": "w33-s2",
+      "unit": "w33",
+      "title": "The Marvels",
+      "kind": "observation",
+      "source_detail": "Fury observes displaced heroes",
+      "source_cue": "Station",
+      "source_page": 43,
+      "plot_source": "https://en.wikipedia.org/wiki/The_Marvels#Plot",
+      "location": "Station",
+      "model_status": "BLOCKING_ONLY",
+      "primary_asset": "set_train"
+    },
+    "source_file": "data/R15_scene_contracts.json",
+    "json_pointer": "/w33-s2/source",
+    "limits": "Source cue only; exact set, staging and likeness unverified. Interpretation is provisional."
+  }
+}

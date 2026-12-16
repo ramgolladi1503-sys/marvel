@@ -1,0 +1,597 @@
+{
+  "batch": "next-art-wave-20261217-12a",
+  "source_commit": "36afa9e5a6b454dc8552b60055380a5a3af9378b",
+  "selection_audit": {
+    "selected_ids": [
+      "w18-s3",
+      "w20-s5"
+    ],
+    "other_manifests_scanned": 18,
+    "selected_absent_from_map_manifests_blocklist": true,
+    "selected_have_no_index_art": true
+  },
+  "source_file_sha256": {
+    "docs/preproduction/CINEMATIC_INDEX.json": "701f99a546e4acb6a8d85829d039477632daeab15f40753d7221e70f03593462",
+    "docs/preproduction/CINEMATIC_ART_MAP.json": "2148feff575d6801b9db5756c64f8296ecb1841d0ed906f695bbc1cbd814bfd8",
+    "cinematic/blocked-scenes.json": "f2569bed55fed9e031e0b7a8456aa82e731946ea60497f00c30d3ef5a072a28b",
+    "data/R15_scene_contracts.json": "fc720a899f5af9b02560a5c980d8ee314e7e271931b19e1f16c804b65aae6ed0",
+    "data/R7_event_bill_of_materials.csv": "5f76e961a1d5eeb9616cdeca57a00696c98d6fad5b5767f5a8d8db6fc50693a6",
+    "data/r6_shooting_registry.json": "ebdffae1d55ddb08d574bfb5fb4973a38152f855afb6747e07c757f99b5d29f0",
+    "docs/PRODUCTION_BIBLE.md": "00804ac4ad46e3f11e098fde5078a79a616fa89607d08c9fcf6a3d2de806af58"
+  },
+  "records": [
+    {
+      "id": "w18-s3",
+      "title": "Black Panther (film)",
+      "unit": "w18",
+      "source_beat": "Klaue recognizes Ross",
+      "location_cue": "Casino",
+      "kind": "observation",
+      "filename": "w18-s3.png",
+      "sha256": "1c9e52f94b6f02d4d8b5cce391afd5431151cb494692738fae76e437ad1a36bc",
+      "size_bytes": 1956515,
+      "dimensions_px": [
+        1672,
+        941
+      ],
+      "format": "PNG",
+      "prompt": "Cinematic stylized digital diorama-node illustration, wide 16:9. Source beat: Klaue recognizes Ross. Two anonymous adult figures in ordinary unbranded clothing, facing each other across a small gap; one visibly pauses in recognition. No actor likeness or distinctive costume. Source location cue Casino is provisional: use only a small neutral gaming table with plain unmarked surface, no cards, signage, architecture or recognizable set. Compose on a broad horizontal open-top floating circular cutaway platform, three-quarter elevated view, thick rocky sidewall, crisp cyan left and gold right rim, dramatic studio rim lighting, finely sculpted materials and controlled shadows. Entire scene within the disk, centered with generous margin on a flat solid #050811 background. No flags, national or religious symbols, logos, readable text, watermark, weapons, upright rings, arches, domes, tunnels or extra people. Source-guided illustrative proposal only.",
+      "source_mapping": {
+        "index_pointer": "/events/w18-s3",
+        "source_page": 28,
+        "source_url": "https://en.wikipedia.org/wiki/Black_Panther_(film)#Plot",
+        "R7": {
+          "event_id": "w18-s3",
+          "title": "Black Panther (film)",
+          "source_unit": "w18",
+          "source_page": "28",
+          "event": "Klaue recognizes Ross",
+          "location": "Casino",
+          "primary_asset": "set_venue",
+          "existing_assets": "set_venue",
+          "model_status": "BLOCKING_ONLY",
+          "geometry_requirement": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+          "character_rig_status": "REVIEW_REQUIRED",
+          "animation_status": "UNBUILT",
+          "state_status": "REVIEW_REQUIRED",
+          "art_status": "NOT_APPROVED",
+          "priority": "P2"
+        },
+        "R15": {
+          "id": "w18-s3",
+          "unit": "w18",
+          "title": "Black Panther (film)",
+          "kind": "observation",
+          "order": null,
+          "observation_index": 3,
+          "source_detail": "Klaue recognizes Ross",
+          "source_cue": "Casino",
+          "source_page": 28,
+          "plot_source": "https://en.wikipedia.org/wiki/Black_Panther_(film)#Plot",
+          "location": "Casino",
+          "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+          "model_status": "BLOCKING_ONLY",
+          "primary_asset": "set_venue",
+          "related_props": [],
+          "other_associated_assets": [],
+          "manifest_asset_associations": [],
+          "preview": "qa/set_venue.png",
+          "visible_set_policy": "Provisional study set_venue; not an exact set. Preview in production mode only.",
+          "opening_frame": "Begin with context visible and discovery marker concealed. Proposed context: Casino.",
+          "camera_movement": "Dolly to the candidate evidence zone; switch from obscured to visible only after consent. R5 blocking direction: Oblique wide, then controlled dolly; isolate the discovered object or evidence marker for “Klaue recognizes Ross”; hold the revealed state; expose source and related decisions.",
+          "hold_frame": "Hold on the evidence; distinguish observed fact from interpretation. Source focus: Klaue recognizes Ross.",
+          "atmosphere": "Small light shift on reveal; never use color alone.",
+          "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+          "exit_transition": "Companion observation gallery only; Next → w18-s4. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination). Never insert into recap chronology without editorial review.",
+          "build_requirements": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+          "source_links": [],
+          "next": "w18-s4",
+          "previous": "w18-s2",
+          "return": "w18",
+          "camera_blocking": {
+            "style": "Reveal / discovery",
+            "duration_seconds": 5.0,
+            "easing": "smoothstep",
+            "lens_fov_deg": 47,
+            "keyframes": [
+              {
+                "time": 0,
+                "azimuth_rad": 0.6,
+                "elevation_rad": 0.35,
+                "distance_radius": 2.3,
+                "target_normalized": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "time": 3.25,
+                "azimuth_rad": 0.82,
+                "elevation_rad": 0.18,
+                "distance_radius": 1.0,
+                "target_normalized": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "time": 5.0,
+                "azimuth_rad": 0.82,
+                "elevation_rad": 0.18,
+                "distance_radius": 1.0,
+                "target_normalized": [
+                  0,
+                  0,
+                  0
+                ]
+              }
+            ],
+            "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+            "reduced_motion": "Cut directly to final keyframe."
+          },
+          "shot_beats": [
+            {
+              "phase": "Establish",
+              "start": 0,
+              "end": 1.25
+            },
+            {
+              "phase": "Approach / focus",
+              "start": 1.25,
+              "end": 3.25
+            },
+            {
+              "phase": "Hold for visitor",
+              "start": 3.25,
+              "end": 5.0
+            }
+          ],
+          "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+          "camera_executable_status": "NOT_CERTIFIED_SEMANTIC_LOCATOR_OR_PATH",
+          "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+          "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+          "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+          "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+        },
+        "R6": {
+          "id": "w18-s3",
+          "unit": "w18",
+          "title": "Black Panther (film)",
+          "kind": "observation",
+          "order": null,
+          "observation_index": 3,
+          "source_detail": "Klaue recognizes Ross",
+          "source_cue": "Casino",
+          "source_page": 28,
+          "plot_source": "https://en.wikipedia.org/wiki/Black_Panther_(film)#Plot",
+          "location": "Casino",
+          "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+          "model_status": "BLOCKING_ONLY",
+          "primary_asset": "set_venue",
+          "related_props": [],
+          "other_associated_assets": [],
+          "manifest_asset_associations": [],
+          "preview": "qa/set_venue.png",
+          "visible_set_policy": "Provisional study set_venue; not an exact set. Preview in production mode only.",
+          "opening_frame": "Begin with context visible and discovery marker concealed. Proposed context: Casino.",
+          "camera_movement": "Dolly to the candidate evidence zone; switch from obscured to visible only after consent. R5 blocking direction: Oblique wide, then controlled dolly; isolate the discovered object or evidence marker for “Klaue recognizes Ross”; hold the revealed state; expose source and related decisions.",
+          "hold_frame": "Hold on the evidence; distinguish observed fact from interpretation. Source focus: Klaue recognizes Ross.",
+          "atmosphere": "Small light shift on reveal; never use color alone.",
+          "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+          "exit_transition": "Companion observation gallery only; Next → w18-s4. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination). Never insert into recap chronology without editorial review.",
+          "build_requirements": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+          "source_links": [],
+          "next": "w18-s4",
+          "previous": "w18-s2",
+          "return": "w18",
+          "camera_blocking": {
+            "style": "Reveal / discovery",
+            "duration_seconds": 5.0,
+            "easing": "smoothstep",
+            "lens_fov_deg": 47,
+            "keyframes": [
+              {
+                "time": 0,
+                "azimuth_rad": 0.6,
+                "elevation_rad": 0.35,
+                "distance_radius": 2.3,
+                "target_normalized": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "time": 3.25,
+                "azimuth_rad": 0.82,
+                "elevation_rad": 0.18,
+                "distance_radius": 1.0,
+                "target_normalized": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "time": 5.0,
+                "azimuth_rad": 0.82,
+                "elevation_rad": 0.18,
+                "distance_radius": 1.0,
+                "target_normalized": [
+                  0,
+                  0,
+                  0
+                ]
+              }
+            ],
+            "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+            "reduced_motion": "Cut directly to final keyframe."
+          },
+          "shot_beats": [
+            {
+              "phase": "Establish",
+              "start": 0,
+              "end": 1.25
+            },
+            {
+              "phase": "Approach / focus",
+              "start": 1.25,
+              "end": 3.25
+            },
+            {
+              "phase": "Hold for visitor",
+              "start": 3.25,
+              "end": 5.0
+            }
+          ],
+          "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+          "camera_executable_status": "NOT_CERTIFIED_SEMANTIC_LOCATOR_OR_PATH",
+          "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+          "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+          "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+          "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+        }
+      },
+      "citations": [
+        {
+          "file": "docs/preproduction/CINEMATIC_INDEX.json",
+          "pointer": "/events/w18-s3"
+        },
+        {
+          "file": "data/R7_event_bill_of_materials.csv",
+          "line": 314
+        },
+        {
+          "file": "data/R15_scene_contracts.json",
+          "line": 58824
+        },
+        {
+          "file": "data/r6_shooting_registry.json",
+          "line": 37850
+        }
+      ],
+      "background_samples": {
+        "top_left": [
+          3,
+          7,
+          15
+        ],
+        "top_right": [
+          3,
+          6,
+          15
+        ],
+        "bottom_left": [
+          2,
+          7,
+          13
+        ],
+        "bottom_right": [
+          2,
+          7,
+          15
+        ]
+      },
+      "exact_corners_match_050811": false,
+      "manual_review": "Open horizontal disk, thick rocky edge, cyan left/gold right. No flags, symbols, logos, readable text or watermarks observed.",
+      "limitations": [
+        "Provisional set and generic figures; exact staging and likeness unverified.",
+        "Background samples differ from requested #050811.",
+        "Source camera and interactions are drafts. No executable scene or audio generated.",
+        "Independent source, rights and founder review outstanding."
+      ],
+      "disposition": "PROPOSED_DIRECTION_HOLD",
+      "approval": "NONE"
+    },
+    {
+      "id": "w20-s5",
+      "title": "Ant-Man and the Wasp",
+      "unit": "w20",
+      "source_beat": "Luis describes the past under pressure",
+      "location_cue": "Road",
+      "kind": "observation",
+      "filename": "w20-s5.png",
+      "sha256": "9ea9bdddf0f71cc2a0d50a0681ea963a5ee8ccad63455030f2bc976e99e85d55",
+      "size_bytes": 2461631,
+      "dimensions_px": [
+        1672,
+        941
+      ],
+      "format": "PNG",
+      "prompt": "Cinematic stylized digital diorama-node illustration, wide 16:9. Source beat: Luis describes the past under pressure. Show one anonymous adult man speaking with expressive open hands, seated on a plain low stool; his tense posture conveys pressure without depicting anyone threatening him. Source cue Road: a small neutral stretch of roadside paving within the platform, no specific landmark, vehicles or architecture. No additional figures or invented objects. Broad horizontal open-top floating circular cutaway platform, three-quarter elevated view, thick rocky sidewall, crisp cyan-left and gold-right rim, dramatic studio rim lighting, finely sculpted materials and controlled shadows. Entire scene inside disk, centered with generous margin on flat solid #050811 background. No flags, national or religious symbols, logos, readable text, watermarks, weapons, upright rings, arches, domes or tunnels. Source-guided illustrative proposal only.",
+      "source_mapping": {
+        "index_pointer": "/events/w20-s5",
+        "source_page": 30,
+        "source_url": "https://en.wikipedia.org/wiki/Ant-Man_and_the_Wasp#Plot",
+        "R7": {
+          "event_id": "w20-s5",
+          "title": "Ant-Man and the Wasp",
+          "source_unit": "w20",
+          "source_page": "30",
+          "event": "Luis describes the past under pressure",
+          "location": "Road",
+          "primary_asset": "set_street",
+          "existing_assets": "set_street",
+          "model_status": "BLOCKING_ONLY",
+          "geometry_requirement": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+          "character_rig_status": "REVIEW_REQUIRED",
+          "animation_status": "UNBUILT",
+          "state_status": "REVIEW_REQUIRED",
+          "art_status": "NOT_APPROVED",
+          "priority": "P2"
+        },
+        "R15": {
+          "id": "w20-s5",
+          "unit": "w20",
+          "title": "Ant-Man and the Wasp",
+          "kind": "observation",
+          "order": null,
+          "observation_index": 5,
+          "source_detail": "Luis describes the past under pressure",
+          "source_cue": "Road",
+          "source_page": 30,
+          "plot_source": "https://en.wikipedia.org/wiki/Ant-Man_and_the_Wasp#Plot",
+          "location": "Road",
+          "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+          "model_status": "BLOCKING_ONLY",
+          "primary_asset": "set_street",
+          "related_props": [],
+          "other_associated_assets": [],
+          "manifest_asset_associations": [],
+          "preview": "qa/set_street.png",
+          "visible_set_policy": "Provisional study set_street; not an exact set. Preview in production mode only.",
+          "opening_frame": "Establish the full context with a readable horizon and one quiet focal zone. Proposed context: Road.",
+          "camera_movement": "Arc gently toward the evidence zone; stop before revealing its annotation. R5 blocking direction: Wide setting or neutral production slate; small parallax arc toward cue marker for “Luis describes the past under pressure”; pause for evidence, then allow explicit next.",
+          "hold_frame": "Keep a single visible marker and pause; no inferred character movement. Source focus: Luis describes the past under pressure.",
+          "atmosphere": "Neutral ambience appropriate to a reviewed set; no film score.",
+          "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+          "exit_transition": "Companion observation gallery only; Next → w20-s6. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination). Never insert into recap chronology without editorial review.",
+          "build_requirements": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+          "source_links": [],
+          "next": "w20-s6",
+          "previous": "w20-s4",
+          "return": "w20",
+          "camera_blocking": {
+            "style": "Observation / context",
+            "duration_seconds": 4.5,
+            "easing": "smoothstep",
+            "lens_fov_deg": 47,
+            "keyframes": [
+              {
+                "time": 0,
+                "azimuth_rad": 0.65,
+                "elevation_rad": 0.42,
+                "distance_radius": 2.35,
+                "target_normalized": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "time": 2.9250000000000003,
+                "azimuth_rad": 0.25,
+                "elevation_rad": 0.24,
+                "distance_radius": 1.65,
+                "target_normalized": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "time": 4.5,
+                "azimuth_rad": 0.25,
+                "elevation_rad": 0.24,
+                "distance_radius": 1.65,
+                "target_normalized": [
+                  0,
+                  0,
+                  0
+                ]
+              }
+            ],
+            "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+            "reduced_motion": "Cut directly to final keyframe."
+          },
+          "shot_beats": [
+            {
+              "phase": "Establish",
+              "start": 0,
+              "end": 1.12
+            },
+            {
+              "phase": "Approach / focus",
+              "start": 1.12,
+              "end": 2.93
+            },
+            {
+              "phase": "Hold for visitor",
+              "start": 2.93,
+              "end": 4.5
+            }
+          ],
+          "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+          "camera_executable_status": "NOT_CERTIFIED_SEMANTIC_LOCATOR_OR_PATH",
+          "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+          "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+          "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+          "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+        },
+        "R6": {
+          "id": "w20-s5",
+          "unit": "w20",
+          "title": "Ant-Man and the Wasp",
+          "kind": "observation",
+          "order": null,
+          "observation_index": 5,
+          "source_detail": "Luis describes the past under pressure",
+          "source_cue": "Road",
+          "source_page": 30,
+          "plot_source": "https://en.wikipedia.org/wiki/Ant-Man_and_the_Wasp#Plot",
+          "location": "Road",
+          "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+          "model_status": "BLOCKING_ONLY",
+          "primary_asset": "set_street",
+          "related_props": [],
+          "other_associated_assets": [],
+          "manifest_asset_associations": [],
+          "preview": "qa/set_street.png",
+          "visible_set_policy": "Provisional study set_street; not an exact set. Preview in production mode only.",
+          "opening_frame": "Establish the full context with a readable horizon and one quiet focal zone. Proposed context: Road.",
+          "camera_movement": "Arc gently toward the evidence zone; stop before revealing its annotation. R5 blocking direction: Wide setting or neutral production slate; small parallax arc toward cue marker for “Luis describes the past under pressure”; pause for evidence, then allow explicit next.",
+          "hold_frame": "Keep a single visible marker and pause; no inferred character movement. Source focus: Luis describes the past under pressure.",
+          "atmosphere": "Neutral ambience appropriate to a reviewed set; no film score.",
+          "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+          "exit_transition": "Companion observation gallery only; Next → w20-s6. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination). Never insert into recap chronology without editorial review.",
+          "build_requirements": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+          "source_links": [],
+          "next": "w20-s6",
+          "previous": "w20-s4",
+          "return": "w20",
+          "camera_blocking": {
+            "style": "Observation / context",
+            "duration_seconds": 4.5,
+            "easing": "smoothstep",
+            "lens_fov_deg": 47,
+            "keyframes": [
+              {
+                "time": 0,
+                "azimuth_rad": 0.65,
+                "elevation_rad": 0.42,
+                "distance_radius": 2.35,
+                "target_normalized": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "time": 2.9250000000000003,
+                "azimuth_rad": 0.25,
+                "elevation_rad": 0.24,
+                "distance_radius": 1.65,
+                "target_normalized": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "time": 4.5,
+                "azimuth_rad": 0.25,
+                "elevation_rad": 0.24,
+                "distance_radius": 1.65,
+                "target_normalized": [
+                  0,
+                  0,
+                  0
+                ]
+              }
+            ],
+            "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+            "reduced_motion": "Cut directly to final keyframe."
+          },
+          "shot_beats": [
+            {
+              "phase": "Establish",
+              "start": 0,
+              "end": 1.12
+            },
+            {
+              "phase": "Approach / focus",
+              "start": 1.12,
+              "end": 2.93
+            },
+            {
+              "phase": "Hold for visitor",
+              "start": 2.93,
+              "end": 4.5
+            }
+          ],
+          "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+          "camera_executable_status": "NOT_CERTIFIED_SEMANTIC_LOCATOR_OR_PATH",
+          "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+          "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+          "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+          "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+        }
+      },
+      "citations": [
+        {
+          "file": "docs/preproduction/CINEMATIC_INDEX.json",
+          "pointer": "/events/w20-s5"
+        },
+        {
+          "file": "data/R7_event_bill_of_materials.csv",
+          "line": 353
+        },
+        {
+          "file": "data/R15_scene_contracts.json",
+          "line": 66274
+        },
+        {
+          "file": "data/r6_shooting_registry.json",
+          "line": 41992
+        }
+      ],
+      "background_samples": {
+        "top_left": [
+          3,
+          6,
+          16
+        ],
+        "top_right": [
+          3,
+          6,
+          14
+        ],
+        "bottom_left": [
+          2,
+          7,
+          14
+        ],
+        "bottom_right": [
+          3,
+          8,
+          16
+        ]
+      },
+      "exact_corners_match_050811": false,
+      "manual_review": "Open horizontal disk, thick rocky edge, cyan left/gold right. No flags, symbols, logos, readable text or watermarks observed.",
+      "limitations": [
+        "Provisional set and generic figures; exact staging and likeness unverified.",
+        "Background samples differ from requested #050811.",
+        "Source camera and interactions are drafts. No executable scene or audio generated.",
+        "Independent source, rights and founder review outstanding."
+      ],
+      "disposition": "PROPOSED_DIRECTION_HOLD",
+      "approval": "NONE"
+    }
+  ],
+  "batchStatus": "HELD_FOR_INDEPENDENT_REVIEW",
+  "productionModified": false,
+  "productionApprovalGranted": false
+}
