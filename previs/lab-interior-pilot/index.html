@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lab interior · private spatial study</title>
+<link rel="stylesheet" href="../stark-workshop-pilot/style.css">
+<style>#stage{position:relative}#marker{position:absolute;transform:translate(-50%,-50%);border-radius:50%;width:38px;height:38px;padding:0;background:#163d49;color:white;border:2px solid #f6bf75;z-index:2} [hidden]{display:none!important}</style></head>
+<body><main>
+<header><p class="eyebrow">Loreverse · private spatial study</p><h1>Lab interior</h1>
+<p>Interpretive lab context. Geometry and staging await review.</p></header>
+<section id="consent"><h2>Title permission</h2><p>Allow The Incredible Hulk (film) study to load.</p><button id="allow">Allow title and load</button></section>
+<section id="viewer" hidden><div id="stage"><canvas id="canvas" tabindex="0" aria-label="Interactive interior geometry"></canvas>
+<button id="marker" aria-label="Reveal scene context" hidden>1</button></div>
+<div class="controls"><button id="play">Play camera</button><button id="reset">Reset view</button>
+<button id="inspect" disabled>Inspect interior area</button><button id="next" disabled>Next scene</button><button id="back" hidden>Return</button></div>
+<p id="status" role="status" aria-live="polite"></p><p id="reveal" hidden></p>
+<p class="hint">Drag or use arrow keys to orbit. Select the interior marker for source context. Navigation is visitor-paced.</p></section>
+<p id="error" role="alert" hidden></p></main><script src="../../renderer.js"></script><script src="viewer.js"></script></body></html>

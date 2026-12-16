@@ -22,6 +22,6 @@ frames=[]
 for f in [1,86,132]:
  p=root/f'cycles-{f:02}.png';assert p.read_bytes().startswith(b'\x89PNG\r\n\x1a\n')
  frames.append({'file':p.name,'sha256':sha(p.read_bytes())})
-report={'sourceEvent':'w1-s1','source':'data/R15_scene_contracts.json','scope':'Interpretive casino ballroom and abstract award. Exact venue, award design and people unverified or unmodeled.','inputLegacySha256':'7ede1158d72d238ad4a35b2ed5a31c721dbf269828db0cce31cb9f3ba43ea749','glb':'award-venue.glb','sha256':sha(raw),'boundsYUp':[mins,maxs],'triangles':tri,'primitiveCount':len(prims),'embeddedPngs':len(g['images']),'identityTransforms':True,'cyclesFrames':frames,'visualApproval':'PENDING','rights':'UNVERIFIED'}
+report={'sourceEvent':'w1-s1','source':'data/R15_scene_contracts.json','scope':'Interpretive casino ballroom and abstract award. Exact venue, award design and people unverified or unmodeled.','inputLegacySha256':'7ede1158d72d238ad4a35b2ed5a31c721dbf269828db0cce31cb9f3ba43ea749','glb':'award-venue.glb','sha256':sha(raw),'boundsYUp':[mins,maxs],'triangles':tri,'primitiveCount':len(prims),'embeddedPngs':len(g['images']),'identityTransforms':True,'cyclesFrames':frames,'presentation':'Circular floating cutaway with cyan and gold rim geometry.','visualApproval':'PENDING','rights':'UNVERIFIED'}
 (root/'validation.json').write_text(json.dumps(report,indent=2)+'\n')
 print(json.dumps(report,indent=2))

@@ -19,13 +19,13 @@ See `cinematic/blocked-scenes.json` for the current restricted or tool-blocked s
 - The panel compositor produces real WebP crops and links them to the source
   still and storyboard slots. See `cinematic-panels/manifest.json` and
   `cinematic-qa/panel-integrity.json`. The latest coverage rebuild
-  records 779 illustrated events, 818 held image files, 1,360 events without
-  indexed art, 2,337 framing crops, and zero approved panels. The crops do not
+  records 792 illustrated events, 831 held image files, 1,347 events without
+  indexed art, 2,376 framing crops, and zero approved panels. The crops do not
   provide independent camera viewpoints. No independent shots are approved.
   The Stark opening trio has bounded 2D crop proposals in
   `cinematic/pilot_camera.json`; they animate one still and do not represent
   spatial exploration. Those images remain on source-fidelity hold.
-- Review notes cover a subset of eligible event-image pairs. All 779 illustrated
+- Review notes cover a subset of eligible event-image pairs. All 792 illustrated
   events remain on source-fidelity hold. Some prior reviews used thumbnails.
   See `ART_REVIEW_PROGRESS.md` for the current note counts. None establishes
   founder approval.
@@ -56,8 +56,8 @@ exclude held images.
 
 ### Direction queue and review
 
-The private visual brief index includes 1,360 events without indexed artwork and
-326 events with authored candidates on hold in the current queue. A held
+The private visual brief index includes 1,347 events without indexed artwork and
+339 events with authored candidates on hold in the current queue. A held
 candidate remains in the queue to preserve its authored direction.
 Its direction proposals are drafts and need source, composition, flag and
 rights review before any image generation or release. Manual-review entries
@@ -87,7 +87,7 @@ The private story review view preserves all 205 paths and 2,139 source
 records, with observations separated from ordered recaps. It provides
 source-beat reveals, opt-in hash-verified held media, proposed score auditions
 and 2D framing previews. Fifteen scenes have rendered motion clips.
-The other indexed images remain held and 1,360 events have no indexed art.
+The other indexed images remain held and 1,347 events have no indexed art.
 The view does not fill those visual gaps or establish founder approval.
 Desktop and mobile browser evidence is in `cinematic-qa/story-cut-evidence.json`.
 
@@ -122,6 +122,8 @@ The current `cinematic/blocked-scenes.json` lists 35 IDs, including four with in
 
 Keep `w49.5-s1` held for a logo review. The foreground car has an oval hood badge and background vehicles have small badges. `w49.3-1` leaves the handbook action implicit and `w49.5-6` shows a corridor without a clear jump. These observations do not grant approval.
 
-Additional checkpoint-only studies remain excluded or ambiguous, including w70-s2, w71-s1, w72-s2 and w83-s4. They add no indexed coverage or approval. The consolidated hash audit passed. Full crop integrity and linkage validation passed for 2,337 frames. Independent shot approval remains pending.
+Additional checkpoint-only studies remain excluded or ambiguous, including w70-s2, w71-s1, w72-s2 and w83-s4. They add no indexed coverage or approval. The consolidated hash audit passed. Full crop integrity and linkage validation passed for 2,376 frames. Independent shot approval remains pending.
 
 Latest blocked output w6-s8 remains unbuilt. Excluded studies w5-8, w5-9 and w6-5 remain outside coverage. See `cinematic/generated_study_exclusions.json`.
+
+The combined batch excluded w10-1, w10-9, w10-s6, w17-8, w18-s3, w20-6, w20-s2, w21-s7 and w16-s3. The last has a blank dial that does not establish the source delay.

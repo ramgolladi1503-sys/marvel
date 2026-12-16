@@ -1,0 +1,1040 @@
+{
+  "scope": "Private candidates only. No source, rights or founder approval.",
+  "records": [
+    {
+      "eventId": "w25-s1",
+      "file": "w25-s1.png",
+      "sha256": "1f74ba5ea682e89fa70bba2e4d1ebfa3f00c6df97b6048c6a1741d4ca7cd990f",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "source": {
+        "id": "w25-s1",
+        "unit": "w25",
+        "title": "Shang-Chi and the Legend of the Ten Rings",
+        "kind": "observation",
+        "order": null,
+        "observation_index": 1,
+        "source_detail": "Katy and Shaun take a car out",
+        "source_cue": "Hotel",
+        "source_page": 35,
+        "plot_source": "https://en.wikipedia.org/wiki/Shang-Chi_and_the_Legend_of_the_Ten_Rings#Plot",
+        "location": "Hotel",
+        "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+        "model_status": "BLOCKING_ONLY",
+        "primary_asset": "set_office",
+        "related_props": [],
+        "other_associated_assets": [],
+        "manifest_asset_associations": [],
+        "preview": "qa/set_office.png",
+        "visible_set_policy": "Provisional study set_office; not an exact set. Preview in production mode only.",
+        "opening_frame": "Establish the full context with a readable horizon and one quiet focal zone. Proposed context: Hotel.",
+        "camera_movement": "Arc gently toward the evidence zone; stop before revealing its annotation. R5 blocking direction: Wide setting or neutral production slate; small parallax arc toward cue marker for “Katy and Shaun take a car out”; pause for evidence, then allow explicit next.",
+        "hold_frame": "Keep a single visible marker and pause; no inferred character movement. Source focus: Katy and Shaun take a car out.",
+        "atmosphere": "Neutral ambience appropriate to a reviewed set; no film score.",
+        "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+        "exit_transition": "Companion observation gallery only; Next → w25-s2. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination). Never insert into recap chronology without editorial review.",
+        "build_requirements": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+        "source_links": [],
+        "next": "w25-s2",
+        "previous": null,
+        "return": "w25",
+        "camera_blocking": {
+          "style": "Observation / context",
+          "duration_seconds": 4.5,
+          "easing": "smoothstep",
+          "lens_fov_deg": 47,
+          "keyframes": [
+            {
+              "time": 0,
+              "azimuth_rad": 0.65,
+              "elevation_rad": 0.42,
+              "distance_radius": 2.35,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 2.9250000000000003,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 4.5,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+          "reduced_motion": "Cut directly to final keyframe."
+        },
+        "shot_beats": [
+          {
+            "phase": "Establish",
+            "start": 0,
+            "end": 1.12
+          },
+          {
+            "phase": "Approach / focus",
+            "start": 1.12,
+            "end": 2.93
+          },
+          {
+            "phase": "Hold for visitor",
+            "start": 2.93,
+            "end": 4.5
+          }
+        ],
+        "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+        "camera_executable_status": "NOT_CERTIFIED_SEMANTIC_LOCATOR_OR_PATH",
+        "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+        "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+        "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+        "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+      },
+      "existingArtworkSha256": [],
+      "replacementReviewRequired": false,
+      "prompt": "Use case: stylized-concept. Private held cinematic storyboard study. Katy and Shaun take a car out from a hotel. Two young adult friends in an unbranded car at a warmly lit hotel entrance, quiet departure, sculpted urban architecture. Interpretive staging. Centered floating circular cutaway diorama platform, highly realistic sculpted 3D digital render, richly detailed materials and smooth geometric sculpting, crisp glowing cyan and gold rim edges, dramatic studio rim lighting, isolated on pure solid #050811 background, wide composition, sharp focus. No text, letters, logos, flags, banners, national symbols, weapons or watermarks.",
+      "visualReview": "Full-size inspected for visible flags, readable text, logos and weapons. No obvious instances observed.",
+      "limitations": "Hotel departure interpretation. Character identity and exact location unverified.",
+      "checkpoint": "navigation-held-w25-w29-20261216",
+      "status": "CANDIDATE_REVIEW_REQUIRED",
+      "approval": "NONE"
+    },
+    {
+      "eventId": "w25-s3",
+      "file": "w25-s3.png",
+      "sha256": "e3a75aba52e27151ac639f800c407b6c0105411512de768bb8a143bd4cedef0d",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "source": {
+        "id": "w25-s3",
+        "unit": "w25",
+        "title": "Shang-Chi and the Legend of the Ten Rings",
+        "kind": "observation",
+        "order": null,
+        "observation_index": 3,
+        "source_detail": "Wong helps his opponent recover",
+        "source_cue": "Club",
+        "source_page": 35,
+        "plot_source": "https://en.wikipedia.org/wiki/Shang-Chi_and_the_Legend_of_the_Ten_Rings#Plot",
+        "location": "Club",
+        "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+        "model_status": "BLOCKING_ONLY",
+        "primary_asset": "set_diner",
+        "related_props": [],
+        "other_associated_assets": [],
+        "manifest_asset_associations": [],
+        "preview": "qa/set_diner.png",
+        "visible_set_policy": "Provisional study set_diner; not an exact set. Preview in production mode only.",
+        "opening_frame": "Establish the full context with a readable horizon and one quiet focal zone. Proposed context: Club.",
+        "camera_movement": "Arc gently toward the evidence zone; stop before revealing its annotation. R5 blocking direction: Wide setting or neutral production slate; small parallax arc toward cue marker for “Wong helps his opponent recover”; pause for evidence, then allow explicit next.",
+        "hold_frame": "Keep a single visible marker and pause; no inferred character movement. Source focus: Wong helps his opponent recover.",
+        "atmosphere": "Neutral ambience appropriate to a reviewed set; no film score.",
+        "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+        "exit_transition": "Companion observation gallery only; Next → w25-s4. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination). Never insert into recap chronology without editorial review.",
+        "build_requirements": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+        "source_links": [],
+        "next": "w25-s4",
+        "previous": "w25-s2",
+        "return": "w25",
+        "camera_blocking": {
+          "style": "Observation / context",
+          "duration_seconds": 4.5,
+          "easing": "smoothstep",
+          "lens_fov_deg": 47,
+          "keyframes": [
+            {
+              "time": 0,
+              "azimuth_rad": 0.65,
+              "elevation_rad": 0.42,
+              "distance_radius": 2.35,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 2.9250000000000003,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 4.5,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+          "reduced_motion": "Cut directly to final keyframe."
+        },
+        "shot_beats": [
+          {
+            "phase": "Establish",
+            "start": 0,
+            "end": 1.12
+          },
+          {
+            "phase": "Approach / focus",
+            "start": 1.12,
+            "end": 2.93
+          },
+          {
+            "phase": "Hold for visitor",
+            "start": 2.93,
+            "end": 4.5
+          }
+        ],
+        "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+        "camera_executable_status": "NOT_CERTIFIED_SEMANTIC_LOCATOR_OR_PATH",
+        "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+        "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+        "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+        "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+      },
+      "existingArtworkSha256": [],
+      "replacementReviewRequired": false,
+      "prompt": "Use case: stylized-concept. Private held cinematic storyboard study. Wong helps an opponent recover at a club. Two adults seated in a calm backstage lounge, one offers the other a glass of water, ornate club interior, no injuries or fighting. Interpretive staging. Centered floating circular cutaway diorama platform, highly realistic sculpted 3D digital render, richly detailed materials and smooth geometric sculpting, crisp glowing cyan and gold rim edges, dramatic studio rim lighting, isolated on pure solid #050811 background, wide composition, sharp focus. No text, letters, logos, flags, banners, national symbols, weapons or watermarks.",
+      "visualReview": "Full-size inspected for visible flags, readable text, logos and weapons. No obvious instances observed.",
+      "limitations": "Recovery is represented by a gesture of care. Exact action and identities unverified.",
+      "checkpoint": "navigation-held-w25-w29-20261216",
+      "status": "CANDIDATE_REVIEW_REQUIRED",
+      "approval": "NONE"
+    },
+    {
+      "eventId": "w26-s3",
+      "file": "w26-s3.png",
+      "sha256": "dac041a5a750f89f077f448d7831dc54cc5d5753ec32690be45e110e9380167d",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "source": {
+        "id": "w26-s3",
+        "unit": "w26",
+        "title": "Eternals (film)",
+        "kind": "observation",
+        "order": null,
+        "observation_index": 3,
+        "source_detail": "Kingo performs a musical number",
+        "source_cue": "Film set",
+        "source_page": 36,
+        "plot_source": "https://en.wikipedia.org/wiki/Eternals_(film)#Plot",
+        "location": "Film set",
+        "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+        "model_status": "MISSING_NAMED_OR_SPECIAL_SET",
+        "primary_asset": null,
+        "related_props": [],
+        "other_associated_assets": [],
+        "manifest_asset_associations": [],
+        "preview": null,
+        "visible_set_policy": "Neutral production slate only; no location geometry or camera path asserted.",
+        "opening_frame": "Establish the full context with a readable horizon and one quiet focal zone. Proposed context: Film set.",
+        "camera_movement": "Arc gently toward the evidence zone; stop before revealing its annotation. R5 blocking direction: Wide setting or neutral production slate; small parallax arc toward cue marker for “Kingo performs a musical number”; pause for evidence, then allow explicit next.",
+        "hold_frame": "Keep a single visible marker and pause; no inferred character movement. Source focus: Kingo performs a musical number.",
+        "atmosphere": "Neutral ambience appropriate to a reviewed set; no film score.",
+        "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+        "exit_transition": "Companion observation gallery only; Next → w26-s4. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination). Never insert into recap chronology without editorial review.",
+        "build_requirements": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+        "source_links": [],
+        "next": "w26-s4",
+        "previous": "w26-s2",
+        "return": "w26",
+        "camera_blocking": {
+          "style": "Observation / context",
+          "duration_seconds": 4.5,
+          "easing": "smoothstep",
+          "lens_fov_deg": 47,
+          "keyframes": [
+            {
+              "time": 0,
+              "azimuth_rad": 0.65,
+              "elevation_rad": 0.42,
+              "distance_radius": 2.35,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 2.9250000000000003,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 4.5,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+          "reduced_motion": "Cut directly to final keyframe."
+        },
+        "shot_beats": [
+          {
+            "phase": "Establish",
+            "start": 0,
+            "end": 1.12
+          },
+          {
+            "phase": "Approach / focus",
+            "start": 1.12,
+            "end": 2.93
+          },
+          {
+            "phase": "Hold for visitor",
+            "start": 2.93,
+            "end": 4.5
+          }
+        ],
+        "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+        "camera_executable_status": "NO_MODEL_NO_CAMERA_EXECUTION",
+        "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+        "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+        "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+        "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+      },
+      "existingArtworkSha256": [],
+      "replacementReviewRequired": false,
+      "prompt": "Use case: stylized-concept. Private held cinematic storyboard study. Kingo performs a musical number on a film set. A charismatic adult performer in an elegant plain vintage costume under warm studio lights, period film-set curtains and camera silhouettes, poised mid-dance, no lettering. Interpretive staging. Centered floating circular cutaway diorama platform, highly realistic sculpted 3D digital render, richly detailed materials and smooth geometric sculpting, crisp glowing cyan and gold rim edges, dramatic studio rim lighting, isolated on pure solid #050811 background, wide composition, sharp focus. No text, letters, logos, flags, banners, national symbols, weapons or watermarks.",
+      "visualReview": "Full-size inspected for visible flags, readable text, logos and weapons. No obvious instances observed.",
+      "limitations": "Single posed frame cannot establish musical performance or identity.",
+      "checkpoint": "navigation-held-w25-w29-20261216",
+      "status": "CANDIDATE_REVIEW_REQUIRED",
+      "approval": "NONE"
+    },
+    {
+      "eventId": "w27-s1",
+      "file": "w27-s1.png",
+      "sha256": "d4bbfb93bd65730beaabb45ce5ab64c2c8af773a48b2bd9ed9e77b69b3a4f856",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "source": {
+        "id": "w27-s1",
+        "unit": "w27",
+        "title": "Spider-Man: No Way Home",
+        "kind": "observation",
+        "order": null,
+        "observation_index": 1,
+        "source_detail": "Matt catches a brick",
+        "source_cue": "Apartment",
+        "source_page": 37,
+        "plot_source": "https://en.wikipedia.org/wiki/Spider-Man:_No_Way_Home#Plot",
+        "location": "Apartment",
+        "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+        "model_status": "BLOCKING_ONLY",
+        "primary_asset": "set_apartment",
+        "related_props": [],
+        "other_associated_assets": [],
+        "manifest_asset_associations": [],
+        "preview": "qa/set_apartment.png",
+        "visible_set_policy": "Provisional study set_apartment; not an exact set. Preview in production mode only.",
+        "opening_frame": "Establish the full context with a readable horizon and one quiet focal zone. Proposed context: Apartment.",
+        "camera_movement": "Arc gently toward the evidence zone; stop before revealing its annotation. R5 blocking direction: Wide setting or neutral production slate; small parallax arc toward cue marker for “Matt catches a brick”; pause for evidence, then allow explicit next.",
+        "hold_frame": "Keep a single visible marker and pause; no inferred character movement. Source focus: Matt catches a brick.",
+        "atmosphere": "Neutral ambience appropriate to a reviewed set; no film score.",
+        "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+        "exit_transition": "Companion observation gallery only; Next → w27-s2. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination). Never insert into recap chronology without editorial review.",
+        "build_requirements": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+        "source_links": [],
+        "next": "w27-s2",
+        "previous": null,
+        "return": "w27",
+        "camera_blocking": {
+          "style": "Observation / context",
+          "duration_seconds": 4.5,
+          "easing": "smoothstep",
+          "lens_fov_deg": 47,
+          "keyframes": [
+            {
+              "time": 0,
+              "azimuth_rad": 0.65,
+              "elevation_rad": 0.42,
+              "distance_radius": 2.35,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 2.9250000000000003,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 4.5,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+          "reduced_motion": "Cut directly to final keyframe."
+        },
+        "shot_beats": [
+          {
+            "phase": "Establish",
+            "start": 0,
+            "end": 1.12
+          },
+          {
+            "phase": "Approach / focus",
+            "start": 1.12,
+            "end": 2.93
+          },
+          {
+            "phase": "Hold for visitor",
+            "start": 2.93,
+            "end": 4.5
+          }
+        ],
+        "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+        "camera_executable_status": "NOT_CERTIFIED_SEMANTIC_LOCATOR_OR_PATH",
+        "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+        "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+        "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+        "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+      },
+      "existingArtworkSha256": [],
+      "replacementReviewRequired": false,
+      "prompt": "Use case: stylized-concept. Private held cinematic storyboard study. Matt catches a falling brick in an apartment. A calm adult in everyday clothes catches a single small loose brick beside a damaged interior window, cozy apartment, no injury or violence. Interpretive staging. Centered floating circular cutaway diorama platform, highly realistic sculpted 3D digital render, richly detailed materials and smooth geometric sculpting, crisp glowing cyan and gold rim edges, dramatic studio rim lighting, isolated on pure solid #050811 background, wide composition, sharp focus. No text, letters, logos, flags, banners, national symbols, weapons or watermarks.",
+      "visualReview": "Full-size inspected for visible flags, readable text, logos and weapons. No obvious instances observed.",
+      "limitations": "Brick held near window; motion and identity unverified.",
+      "checkpoint": "navigation-held-w25-w29-20261216",
+      "status": "CANDIDATE_REVIEW_REQUIRED",
+      "approval": "NONE"
+    },
+    {
+      "eventId": "w27-s2",
+      "file": "w27-s2.png",
+      "sha256": "6ef85830e5207b96fb2d0257bcf5853e3ee1d26bf3d270d1878f47a32653db75",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "source": {
+        "id": "w27-s2",
+        "unit": "w27",
+        "title": "Spider-Man: No Way Home",
+        "kind": "observation",
+        "order": null,
+        "observation_index": 2,
+        "source_detail": "Peter saves an admissions official",
+        "source_cue": "Bridge",
+        "source_page": 37,
+        "plot_source": "https://en.wikipedia.org/wiki/Spider-Man:_No_Way_Home#Plot",
+        "location": "Bridge",
+        "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+        "model_status": "MISSING_NAMED_OR_SPECIAL_SET",
+        "primary_asset": null,
+        "related_props": [],
+        "other_associated_assets": [],
+        "manifest_asset_associations": [],
+        "preview": null,
+        "visible_set_policy": "Neutral production slate only; no location geometry or camera path asserted.",
+        "opening_frame": "Establish the pre-event context and keep a fixed landmark. Proposed context: Bridge.",
+        "camera_movement": "Move to a safe observation angle; after reveal compare proposed before/after states with matching pose. R5 blocking direction: Wide spatial orientation; measured arc around action marker, no invented choreography for “Peter saves an admissions official”; reveal before/after state only when both assets exist.",
+        "hold_frame": "Hold on result; do not animate unsupported actions. Source focus: Peter saves an admissions official.",
+        "atmosphere": "State change rather than continuous spectacle; no invented action audio.",
+        "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+        "exit_transition": "Companion observation gallery only; Next → w27-s3. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination). Never insert into recap chronology without editorial review.",
+        "build_requirements": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+        "source_links": [],
+        "next": "w27-s3",
+        "previous": "w27-s1",
+        "return": "w27",
+        "camera_blocking": {
+          "style": "Action / change",
+          "duration_seconds": 5.0,
+          "easing": "smoothstep",
+          "lens_fov_deg": 47,
+          "keyframes": [
+            {
+              "time": 0,
+              "azimuth_rad": 0.8,
+              "elevation_rad": 0.4,
+              "distance_radius": 2.3,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 3.25,
+              "azimuth_rad": -0.45,
+              "elevation_rad": 0.23,
+              "distance_radius": 1.45,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 5.0,
+              "azimuth_rad": -0.45,
+              "elevation_rad": 0.23,
+              "distance_radius": 1.45,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+          "reduced_motion": "Cut directly to final keyframe."
+        },
+        "shot_beats": [
+          {
+            "phase": "Establish",
+            "start": 0,
+            "end": 1.25
+          },
+          {
+            "phase": "Approach / focus",
+            "start": 1.25,
+            "end": 3.25
+          },
+          {
+            "phase": "Hold for visitor",
+            "start": 3.25,
+            "end": 5.0
+          }
+        ],
+        "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+        "camera_executable_status": "NO_MODEL_NO_CAMERA_EXECUTION",
+        "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+        "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+        "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+        "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+      },
+      "existingArtworkSha256": [],
+      "replacementReviewRequired": false,
+      "prompt": "Use case: stylized-concept. Private held cinematic storyboard study. Peter saves an admissions official on a bridge. A young adult in plain casual clothes helps an older person back onto the safe pedestrian walkway of a city bridge. Quiet relief, warm evening skyline, no injury or violence. Interpretive staging. Centered floating circular cutaway diorama platform, highly realistic sculpted 3D digital render, richly detailed materials and smooth geometric sculpting, crisp glowing cyan and gold rim edges, dramatic studio rim lighting, isolated on pure solid #050811 background, wide composition, sharp focus. No text, letters, logos, flags, banners, national symbols, weapons or watermarks.",
+      "visualReview": "Full-size inspected for visible flags, readable text, logos and weapons. No obvious instances observed.",
+      "limitations": "Bridge assistance interpretation. Official role and exact action unverified.",
+      "checkpoint": "navigation-held-w25-w29-20261216",
+      "status": "CANDIDATE_REVIEW_REQUIRED",
+      "approval": "NONE"
+    },
+    {
+      "eventId": "w27-s4",
+      "file": "w27-s4.png",
+      "sha256": "18364646cb91696052ba09c50606df5906b11b4fe225d9be67563a47ce39f238",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "source": {
+        "id": "w27-s4",
+        "unit": "w27",
+        "title": "Spider-Man: No Way Home",
+        "kind": "observation",
+        "order": null,
+        "observation_index": 4,
+        "source_detail": "Peter uses geometry",
+        "source_cue": "Mirror Dimension",
+        "source_page": 37,
+        "plot_source": "https://en.wikipedia.org/wiki/Spider-Man:_No_Way_Home#Plot",
+        "location": "Mirror Dimension",
+        "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+        "model_status": "MISSING_NAMED_OR_SPECIAL_SET",
+        "primary_asset": null,
+        "related_props": [],
+        "other_associated_assets": [],
+        "manifest_asset_associations": [],
+        "preview": null,
+        "visible_set_policy": "Neutral production slate only; no location geometry or camera path asserted.",
+        "opening_frame": "Establish the full context with a readable horizon and one quiet focal zone. Proposed context: Mirror Dimension.",
+        "camera_movement": "Arc gently toward the evidence zone; stop before revealing its annotation. R5 blocking direction: Wide setting or neutral production slate; small parallax arc toward cue marker for “Peter uses geometry”; pause for evidence, then allow explicit next.",
+        "hold_frame": "Keep a single visible marker and pause; no inferred character movement. Source focus: Peter uses geometry.",
+        "atmosphere": "Neutral ambience appropriate to a reviewed set; no film score.",
+        "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+        "exit_transition": "Companion observation gallery only; Next → w27-s5. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination). Never insert into recap chronology without editorial review.",
+        "build_requirements": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+        "source_links": [],
+        "next": "w27-s5",
+        "previous": "w27-s3",
+        "return": "w27",
+        "camera_blocking": {
+          "style": "Observation / context",
+          "duration_seconds": 4.5,
+          "easing": "smoothstep",
+          "lens_fov_deg": 47,
+          "keyframes": [
+            {
+              "time": 0,
+              "azimuth_rad": 0.65,
+              "elevation_rad": 0.42,
+              "distance_radius": 2.35,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 2.9250000000000003,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 4.5,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+          "reduced_motion": "Cut directly to final keyframe."
+        },
+        "shot_beats": [
+          {
+            "phase": "Establish",
+            "start": 0,
+            "end": 1.12
+          },
+          {
+            "phase": "Approach / focus",
+            "start": 1.12,
+            "end": 2.93
+          },
+          {
+            "phase": "Hold for visitor",
+            "start": 2.93,
+            "end": 4.5
+          }
+        ],
+        "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+        "camera_executable_status": "NO_MODEL_NO_CAMERA_EXECUTION",
+        "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+        "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+        "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+        "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+      },
+      "existingArtworkSha256": [],
+      "replacementReviewRequired": false,
+      "prompt": "Use case: stylized-concept. Private held cinematic storyboard study. Peter uses geometry in the Mirror Dimension. A young adult in ordinary clothes stands in an impossible reflective architectural space with folding glass planes and geometric city facades, contemplative, no conflict. Interpretive staging. Centered floating circular cutaway diorama platform, highly realistic sculpted 3D digital render, richly detailed materials and smooth geometric sculpting, crisp glowing cyan and gold rim edges, dramatic studio rim lighting, isolated on pure solid #050811 background, wide composition, sharp focus. No text, letters, logos, flags, banners, national symbols, weapons or watermarks.",
+      "visualReview": "Full-size inspected for visible flags, readable text, logos and weapons. No obvious instances observed.",
+      "limitations": "Reflective geometry suggests the dimension; specific action unverified.",
+      "checkpoint": "navigation-held-w25-w29-20261216",
+      "status": "CANDIDATE_REVIEW_REQUIRED",
+      "approval": "NONE"
+    },
+    {
+      "eventId": "w27-s5",
+      "file": "w27-s5.png",
+      "sha256": "3ff9267e19fb4605437d1ab857be9141b1ac3b9b3b445558212e507df816a2a4",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "source": {
+        "id": "w27-s5",
+        "unit": "w27",
+        "title": "Spider-Man: No Way Home",
+        "kind": "observation",
+        "order": null,
+        "observation_index": 5,
+        "source_detail": "Otto regains control",
+        "source_cue": "Apartment",
+        "source_page": 37,
+        "plot_source": "https://en.wikipedia.org/wiki/Spider-Man:_No_Way_Home#Plot",
+        "location": "Apartment",
+        "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+        "model_status": "BLOCKING_ONLY",
+        "primary_asset": "set_apartment",
+        "related_props": [],
+        "other_associated_assets": [],
+        "manifest_asset_associations": [],
+        "preview": "qa/set_apartment.png",
+        "visible_set_policy": "Provisional study set_apartment; not an exact set. Preview in production mode only.",
+        "opening_frame": "Establish the full context with a readable horizon and one quiet focal zone. Proposed context: Apartment.",
+        "camera_movement": "Arc gently toward the evidence zone; stop before revealing its annotation. R5 blocking direction: Wide setting or neutral production slate; small parallax arc toward cue marker for “Otto regains control”; pause for evidence, then allow explicit next.",
+        "hold_frame": "Keep a single visible marker and pause; no inferred character movement. Source focus: Otto regains control.",
+        "atmosphere": "Neutral ambience appropriate to a reviewed set; no film score.",
+        "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+        "exit_transition": "Companion observation gallery only; Next → w27-s6. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination). Never insert into recap chronology without editorial review.",
+        "build_requirements": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+        "source_links": [],
+        "next": "w27-s6",
+        "previous": "w27-s4",
+        "return": "w27",
+        "camera_blocking": {
+          "style": "Observation / context",
+          "duration_seconds": 4.5,
+          "easing": "smoothstep",
+          "lens_fov_deg": 47,
+          "keyframes": [
+            {
+              "time": 0,
+              "azimuth_rad": 0.65,
+              "elevation_rad": 0.42,
+              "distance_radius": 2.35,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 2.9250000000000003,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 4.5,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+          "reduced_motion": "Cut directly to final keyframe."
+        },
+        "shot_beats": [
+          {
+            "phase": "Establish",
+            "start": 0,
+            "end": 1.12
+          },
+          {
+            "phase": "Approach / focus",
+            "start": 1.12,
+            "end": 2.93
+          },
+          {
+            "phase": "Hold for visitor",
+            "start": 2.93,
+            "end": 4.5
+          }
+        ],
+        "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+        "camera_executable_status": "NOT_CERTIFIED_SEMANTIC_LOCATOR_OR_PATH",
+        "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+        "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+        "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+        "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+      },
+      "existingArtworkSha256": [],
+      "replacementReviewRequired": false,
+      "prompt": "Use case: stylized-concept. Private held cinematic storyboard study. Otto regains control in an apartment. A middle-aged man with dark hair and glasses sits upright at a modest apartment table, expression shifts to calm composure, warm practical lamp and cool night window. No machinery. Interpretive staging. Centered floating circular cutaway diorama platform, highly realistic sculpted 3D digital render, richly detailed materials and smooth geometric sculpting, crisp glowing cyan and gold rim edges, dramatic studio rim lighting, isolated on pure solid #050811 background, wide composition, sharp focus. No text, letters, logos, flags, banners, national symbols, weapons or watermarks.",
+      "visualReview": "Full-size inspected for visible flags, readable text, logos and weapons. No obvious instances observed.",
+      "limitations": "Calm portrait suggests recovery of control; exact event and identity unverified.",
+      "checkpoint": "navigation-held-w25-w29-20261216",
+      "status": "CANDIDATE_REVIEW_REQUIRED",
+      "approval": "NONE"
+    },
+    {
+      "eventId": "w27-s6",
+      "file": "w27-s6.png",
+      "sha256": "8fac0498243bf23831cd83528bbb2d8b22ea0f7e7e8aaba1abeeee284fc30b3b",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "source": {
+        "id": "w27-s6",
+        "unit": "w27",
+        "title": "Spider-Man: No Way Home",
+        "kind": "observation",
+        "order": null,
+        "observation_index": 6,
+        "source_detail": "A visiting Peter catches MJ",
+        "source_cue": "Statue",
+        "source_page": 37,
+        "plot_source": "https://en.wikipedia.org/wiki/Spider-Man:_No_Way_Home#Plot",
+        "location": "Statue",
+        "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+        "model_status": "MISSING_NAMED_OR_SPECIAL_SET",
+        "primary_asset": null,
+        "related_props": [],
+        "other_associated_assets": [],
+        "manifest_asset_associations": [],
+        "preview": null,
+        "visible_set_policy": "Neutral production slate only; no location geometry or camera path asserted.",
+        "opening_frame": "Establish the full context with a readable horizon and one quiet focal zone. Proposed context: Statue.",
+        "camera_movement": "Arc gently toward the evidence zone; stop before revealing its annotation. R5 blocking direction: Wide setting or neutral production slate; small parallax arc toward cue marker for “A visiting Peter catches MJ”; pause for evidence, then allow explicit next.",
+        "hold_frame": "Keep a single visible marker and pause; no inferred character movement. Source focus: A visiting Peter catches MJ.",
+        "atmosphere": "Neutral ambience appropriate to a reviewed set; no film score.",
+        "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+        "exit_transition": "Companion observation gallery only; Next → w27-s7. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination). Never insert into recap chronology without editorial review.",
+        "build_requirements": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+        "source_links": [],
+        "next": "w27-s7",
+        "previous": "w27-s5",
+        "return": "w27",
+        "camera_blocking": {
+          "style": "Observation / context",
+          "duration_seconds": 4.5,
+          "easing": "smoothstep",
+          "lens_fov_deg": 47,
+          "keyframes": [
+            {
+              "time": 0,
+              "azimuth_rad": 0.65,
+              "elevation_rad": 0.42,
+              "distance_radius": 2.35,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 2.9250000000000003,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 4.5,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+          "reduced_motion": "Cut directly to final keyframe."
+        },
+        "shot_beats": [
+          {
+            "phase": "Establish",
+            "start": 0,
+            "end": 1.12
+          },
+          {
+            "phase": "Approach / focus",
+            "start": 1.12,
+            "end": 2.93
+          },
+          {
+            "phase": "Hold for visitor",
+            "start": 2.93,
+            "end": 4.5
+          }
+        ],
+        "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+        "camera_executable_status": "NO_MODEL_NO_CAMERA_EXECUTION",
+        "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+        "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+        "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+        "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+      },
+      "existingArtworkSha256": [],
+      "replacementReviewRequired": false,
+      "prompt": "Use case: stylized-concept. Private held cinematic storyboard study. A visiting Peter catches MJ near a statue. A young adult gently helps a young woman regain balance on a stone observation platform beside an anonymous abstract stone sculpture, city lights in the distance, no injury or conflict. Interpretive staging. Centered floating circular cutaway diorama platform, highly realistic sculpted 3D digital render, richly detailed materials and smooth geometric sculpting, crisp glowing cyan and gold rim edges, dramatic studio rim lighting, isolated on pure solid #050811 background, wide composition, sharp focus. No text, letters, logos, flags, banners, national symbols, weapons or watermarks.",
+      "visualReview": "Full-size inspected for visible flags, readable text, logos and weapons. No obvious instances observed.",
+      "limitations": "Anonymous sculpture and assistance are interpretive. Exact location and identities unverified.",
+      "checkpoint": "navigation-held-w25-w29-20261216",
+      "status": "CANDIDATE_REVIEW_REQUIRED",
+      "approval": "NONE"
+    },
+    {
+      "eventId": "w29-s3",
+      "file": "w29-s3.png",
+      "sha256": "f7ddf98934812d02cc3c99943937b1af0f449b2d1cd1ecc96477fe9c0e0333ff",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "source": {
+        "id": "w29-s3",
+        "unit": "w29",
+        "title": "Thor: Love and Thunder",
+        "kind": "observation",
+        "order": null,
+        "observation_index": 3,
+        "source_detail": "Zeus exposes Thor’s disguise",
+        "source_cue": "Hall",
+        "source_page": 39,
+        "plot_source": "https://en.wikipedia.org/wiki/Thor:_Love_and_Thunder#Plot",
+        "location": "Hall",
+        "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+        "model_status": "BLOCKING_ONLY",
+        "primary_asset": "set_office",
+        "related_props": [],
+        "other_associated_assets": [],
+        "manifest_asset_associations": [],
+        "preview": "qa/set_office.png",
+        "visible_set_policy": "Provisional study set_office; not an exact set. Preview in production mode only.",
+        "opening_frame": "Begin with context visible and discovery marker concealed. Proposed context: Hall.",
+        "camera_movement": "Dolly to the candidate evidence zone; switch from obscured to visible only after consent. R5 blocking direction: Oblique wide, then controlled dolly; isolate the discovered object or evidence marker for “Zeus exposes Thor’s disguise”; hold the revealed state; expose source and related decisions.",
+        "hold_frame": "Hold on the evidence; distinguish observed fact from interpretation. Source focus: Zeus exposes Thor’s disguise.",
+        "atmosphere": "Small light shift on reveal; never use color alone.",
+        "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+        "exit_transition": "Companion observation gallery only; Next → w29-s4. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination). Never insert into recap chronology without editorial review.",
+        "build_requirements": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+        "source_links": [],
+        "next": "w29-s4",
+        "previous": "w29-s2",
+        "return": "w29",
+        "camera_blocking": {
+          "style": "Reveal / discovery",
+          "duration_seconds": 5.0,
+          "easing": "smoothstep",
+          "lens_fov_deg": 47,
+          "keyframes": [
+            {
+              "time": 0,
+              "azimuth_rad": 0.6,
+              "elevation_rad": 0.35,
+              "distance_radius": 2.3,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 3.25,
+              "azimuth_rad": 0.82,
+              "elevation_rad": 0.18,
+              "distance_radius": 1.0,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 5.0,
+              "azimuth_rad": 0.82,
+              "elevation_rad": 0.18,
+              "distance_radius": 1.0,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+          "reduced_motion": "Cut directly to final keyframe."
+        },
+        "shot_beats": [
+          {
+            "phase": "Establish",
+            "start": 0,
+            "end": 1.25
+          },
+          {
+            "phase": "Approach / focus",
+            "start": 1.25,
+            "end": 3.25
+          },
+          {
+            "phase": "Hold for visitor",
+            "start": 3.25,
+            "end": 5.0
+          }
+        ],
+        "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+        "camera_executable_status": "NOT_CERTIFIED_SEMANTIC_LOCATOR_OR_PATH",
+        "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+        "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+        "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+        "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+      },
+      "existingArtworkSha256": [],
+      "replacementReviewRequired": false,
+      "prompt": "Use case: stylized-concept. Private held cinematic storyboard study. Zeus exposes Thor's disguise in a grand hall. An imposing older ruler in plain golden ceremonial robes recognizes a tall traveler in simple borrowed cloth, both stand peacefully in an ornate luminous hall, no weapons or emblems. Interpretive staging. Centered floating circular cutaway diorama platform, highly realistic sculpted 3D digital render, richly detailed materials and smooth geometric sculpting, crisp glowing cyan and gold rim edges, dramatic studio rim lighting, isolated on pure solid #050811 background, wide composition, sharp focus. No text, letters, logos, flags, banners, national symbols, weapons or watermarks.",
+      "visualReview": "Full-size inspected for visible flags, readable text, logos and weapons. No obvious instances observed.",
+      "limitations": "Recognition is suggested by gesture; exact hall, identity and costume unverified.",
+      "checkpoint": "navigation-held-w25-w29-20261216",
+      "status": "CANDIDATE_REVIEW_REQUIRED",
+      "approval": "NONE"
+    }
+  ]
+}

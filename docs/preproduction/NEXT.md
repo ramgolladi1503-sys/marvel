@@ -4,15 +4,15 @@ The active direction uses 2D circular diorama artwork. Historical 3D files remai
 
 ## Current status
 
-The cinematic index covers 2,139 source events, 205 paths, 36 screens and 107 mapped navigation edges. Artwork is indexed for 779 events through 818 held files. Another 1,360 events lack indexed artwork. The 2,337 proposed framing crops reuse stills. Of 6,417 slots, 4,080 remain unbuilt. No independent shots or panels are approved.
+The cinematic index covers 2,139 source events, 205 paths, 36 screens and 107 mapped navigation edges. Artwork is indexed for 792 events through 831 held files. Another 1,347 events lack indexed artwork. The 2,376 proposed framing crops reuse stills. Of 6,417 slots, 4,041 remain unbuilt. No independent shots or panels are approved.
 
-The consolidated hash audit passed source and file checks with no missing files or hash mismatches. Its output is in the persistent checkpoint `qa-root-batch/rebuild-w4-w9.log`. The postvalidation log is `qa-root-batch/postvalidate-w4-w9.log`. Full crop integrity and linkage validation passed for 2,337 frames across 779 events. This does not approve independent shots. Browser review evidence covers specific 2D interactions and screen captures in `cinematic-qa/`. Historical WebGL evidence in `../../qa/r5/` and `../../qa/pilot_browser_results.json` does not certify current event coverage.
+The consolidated hash audit passed source and file checks with no missing files or hash mismatches. Its output is in the persistent checkpoint `qa-root-batch/rebuild-combined-w10-w22.log`. The postvalidation log is `qa-root-batch/postvalidate-combined-w10-w22.log`. Full crop integrity and linkage validation passed for 2,376 frames across 792 events. This does not approve independent shots. Browser review evidence covers specific 2D interactions and screen captures in `cinematic-qa/`. Historical WebGL evidence in `../../qa/r5/` and `../../qa/pilot_browser_results.json` does not certify current event coverage.
 
 Generated images remain below native 8K. Additional checkpoint-only studies remain excluded or ambiguous and do not add coverage. Examples include w70-s2, w71-s1, w72-s2 and w83-s4. Tool-blocked outputs remain excluded. Source fidelity, rights and founder approval remain open.
 
 ## Next executable work
 
-1. Use `CINEMATIC_ART_QUEUE.json` and `CINEMATIC_VISUAL_BRIEFS.json` to select an eligible unillustrated event. The queue retains 326 authored candidates on hold alongside 1,360 events without indexed artwork. Review the source and location before generation. Preserve IDs, source pages, prompts, hashes and visual limitations.
+1. Use `CINEMATIC_ART_QUEUE.json` and `CINEMATIC_VISUAL_BRIEFS.json` to select an eligible unillustrated event. The queue retains 339 authored candidates on hold alongside 1,347 events without indexed artwork. Review the source and location before generation. Preserve IDs, source pages, prompts, hashes and visual limitations.
 2. Inspect each generated image at full size for source fidelity and prohibited visual elements. Record the result and uncertainty. Keep blocked scenes excluded.
 3. Rebuild the source-linked index, live map, queue, brief index, panels, director and storyboard with the existing scripts in `cinematic/`. Run source and review-note validators. Run the full panel validator after changes and reconcile the reports.
 4. Continue independent visual review and soundtrack listening. Present the complete private package for founder and rights review after the remaining gates are satisfied.
@@ -41,7 +41,7 @@ A further source-linked batch is held outside production in
 `../checkpoints/cinematic-20261215-203218/generated-staging-art-w10-w17-20261216/`.
 The six eligible IDs are w10-5, w10-s5, w16-1, w16-s5, w16-s7 and w17-s3.
 Four IDs remain excluded for identity ambiguity or mismatch. This batch is not
-included in the current 779-event coverage. No founder approval is recorded.
+included in the current 792-event coverage. No founder approval is recorded.
 
 From the production root, the next executable task is
 
@@ -67,3 +67,5 @@ Their geometry and staging still require artistic and rights review. See
 `SPATIAL_COVERAGE.md` and `../../spatial/index.html`. The navigation preview
 covers revised study boards and permission gates. Cinematic camera transitions
 and production recovery remain unverified.
+
+The combined w10–w22 intake added thirteen held studies, including the separately reviewed w16-s6. Excluded outputs remain in the checkpoint and exclusion registry.

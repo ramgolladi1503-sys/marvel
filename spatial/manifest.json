@@ -26,42 +26,42 @@
       "founderApproval": "NONE",
       "viewer": {
         "path": "previs/award-venue-pilot/index.html",
-        "sha256": "e0b16503b05e3d66ec0e64e8b2fbcfdfcb48cf3927ede99cb8c581b34c8ae4bf",
-        "bytes": 1730
+        "sha256": "67d93df165b6e1c45515be178533df16a212988bc75f5768b246e2ab0ce09fa6",
+        "bytes": 1749
       },
       "contract": {
         "path": "previs/award-venue-pilot/study.json",
-        "sha256": "58aa6295141ac44c7b243b25b95917781507e9422c9d23be92e1edd622db998d",
+        "sha256": "703cf4dcb58ccd214c2adc59a3848f43da108d272e83dee5671a696fb16518d9",
         "bytes": 4301
       },
       "assets": [
         {
           "path": "spatial/award-venue/award-venue.glb",
-          "sha256": "6f2c5012ad7a3a944d67ad56b8c430d17d8e2de007ae6f6720b5abcc833d62d1",
-          "bytes": 5975472
+          "sha256": "0281fb342a9ae9eec16265f92d91ef39f1467bf7567d577e96ca5fba7b6d40cc",
+          "bytes": 7146064
         }
       ],
       "editable": [
         {
           "path": "spatial/award-venue/award-venue.blend",
-          "sha256": "d8c96190bbe0e8476c14986a214076479e7ade822e78f610b828d97fdf34c4af",
-          "bytes": 3676081
+          "sha256": "6ae6bae02748b4b664ec7077aded9c5d3cc65ccebc9cfbb41e27d411900acc4d",
+          "bytes": 4111087
         }
       ],
       "camera": {
         "type": "Blender Z-up rail converted to glTF Y-up",
         "path": {
           "path": "spatial/award-venue/camera-rail.json",
-          "sha256": "0bc0b63ce0e20d9c0073d8b0689593cb022beb6933d8ce5fa977942840fa34e6",
-          "bytes": 469
+          "sha256": "7e3e457e6b5731141e99437e4b5216d85584aa0370715fd24755d6e2644d2407",
+          "bytes": 467
         },
         "note": "Interpretive ballroom and award locator. Explicit link to w1-s2 companion study."
       },
       "evidence": {
         "report": {
           "path": "previs/award-venue-pilot/evidence/browser-results.json",
-          "sha256": "c5041e74255820db46b55ba84fcfea82efcb35212163053a7eba4f2d6ef09781",
-          "bytes": 1119
+          "sha256": "50fe37ef0dd38a511b1a5a1b74b3536b93cae3cfb3371a4640e8c00b35d9eab0",
+          "bytes": 1121
         },
         "status": "PASS",
         "browser": "159.0.8154.59",
@@ -78,41 +78,41 @@
         "captures": [
           {
             "path": "previs/award-venue-pilot/evidence/01-establish.png",
-            "sha256": "c4df5d9efe6a6c695b836245949272d7312757d1f22a444df407c56cfd958560",
-            "bytes": 603438
+            "sha256": "bd1e7475e1a6822b07cb0a8c45e2228518084b17d72f0455d709867d3fe446fe",
+            "bytes": 197753
           },
           {
             "path": "previs/award-venue-pilot/evidence/02-camera-end.png",
-            "sha256": "7beb980a7989350488ce231e2d6c47086a9e714da007e2c61b58d086217f5546",
-            "bytes": 589955
+            "sha256": "32e569dd6772b4459f244ca5de7bb3f6835cc946c3a60db627d426b6bc1c82fb",
+            "bytes": 510761
           },
           {
             "path": "previs/award-venue-pilot/evidence/03-mobile.png",
-            "sha256": "e46b3986c1d3c86119d2a91b0b84661649f860ce17d186ae5fd5acd98a8d6e5e",
-            "bytes": 183403
+            "sha256": "3a67cbefd5c0e8a2c6c5ec4e2e1ef97e80570cf7110875caedc317a1a501a243",
+            "bytes": 193285
           }
         ]
       },
       "validation": {
         "path": "spatial/award-venue/validation.json",
-        "sha256": "b61f26c1e4c43ea6ab7d3f95396facc27ac0a185fe0829d058734d35bf41b0e8",
-        "bytes": 1088
+        "sha256": "8fc831cf58646f9c920638c1a27e95b043c4936ba96ce44a97df132300ce4512",
+        "bytes": 1236
       },
       "renders": [
         {
           "path": "spatial/award-venue/cycles-01.png",
-          "sha256": "880c3888c1ce36043535ffef2ab2fe1373bd889f31747806d51c6a612905fca7",
-          "bytes": 1223890
+          "sha256": "93b8659076dbf10df10f223152384b7dd60f810ae79accd3e9c68e1693cf84d0",
+          "bytes": 992448
         },
         {
           "path": "spatial/award-venue/cycles-86.png",
-          "sha256": "2ba10e176957781928263581a13651f05220c17efc1f1edba0af68a3c286b6b7",
-          "bytes": 1091855
+          "sha256": "419193cfb18d42dc4d544f2651c76c0f8caa0e4217918693a5bc7491888e0c56",
+          "bytes": 1341854
         },
         {
           "path": "spatial/award-venue/cycles-132.png",
-          "sha256": "83b8944ff19fadaba53fcb59f90e71137259c121e16809ced4e1c18eb7b034bc",
-          "bytes": 961269
+          "sha256": "942284089f3ddb4db014b767d24afa3f358b89182d3b5746b62dea9108018a8c",
+          "bytes": 1211020
         }
       ],
       "limitations": [
@@ -678,6 +678,345 @@
       ],
       "limitations": [
         "Interpretive apartment. Exact layout and furnishings remain unverified. The character and breathing action are unmodeled.",
+        "The next event has an unavailable slate. Visual fidelity and rights remain under review."
+      ]
+    },
+    {
+      "id": "campus-courtyard",
+      "eventIds": [
+        "w2-s3"
+      ],
+      "sourceLocators": [
+        {
+          "id": "w2-s3",
+          "unit": "w2",
+          "title": "The Incredible Hulk (film)",
+          "kind": "observation",
+          "source_page": 12,
+          "plot_source": "https://en.wikipedia.org/wiki/The_Incredible_Hulk_(film)#Plot"
+        }
+      ],
+      "status": "PRIVATE_STUDY_REVIEW_REQUIRED",
+      "founderApproval": "NONE",
+      "viewer": {
+        "path": "previs/campus-courtyard-pilot/index.html",
+        "sha256": "85a419385d771f81fa90c9bd6929287d94b9e465c24068810bb7ac875c50e6f8",
+        "bytes": 1656
+      },
+      "contract": {
+        "path": "previs/campus-courtyard-pilot/study.json",
+        "sha256": "887fa684042e203ec2e2861c16eb1b67926269bb4a584a971ee6be056d92b6c1",
+        "bytes": 4655
+      },
+      "assets": [
+        {
+          "path": "spatial/campus-courtyard/campus-courtyard.glb",
+          "sha256": "3085606a9d9ffaf04efe8c2d2dd60a2e6227c9f27580140d5679525aed1350fe",
+          "bytes": 8269036
+        }
+      ],
+      "editable": [
+        {
+          "path": "spatial/campus-courtyard/campus-courtyard.blend",
+          "sha256": "48b3c57aa880e79df920a6579d43bdc20f36de8f4aab50afa472e421e9f11c0d",
+          "bytes": 4568669
+        }
+      ],
+      "camera": {
+        "type": "Blender Z-up rail converted to glTF Y-up",
+        "path": {
+          "path": "spatial/campus-courtyard/camera-rail.json",
+          "sha256": "a5c0910f199181b98119fc3ee5f4ea525ef0cb240c3dd4c26f49128e3dc51774",
+          "bytes": 473
+        },
+        "note": "Interpretive courtyard. The bench is a proposed locator."
+      },
+      "evidence": {
+        "report": {
+          "path": "previs/campus-courtyard-pilot/evidence/browser-results.json",
+          "sha256": "e7290b8a474b2bbe40aef7e88e39a8ad20d4da9c024be4584653191cd1c2330b",
+          "bytes": 1112
+        },
+        "status": "PASS",
+        "browser": "159.0.8154.59",
+        "checks": {
+          "consentBeforeGeometry": true,
+          "drawAndFramebuffer": true,
+          "cameraPlayback": true,
+          "markerAndInspectionGate": true,
+          "explicitSlateAndReturn": true,
+          "keyboardOrbit": true,
+          "reducedMotion": true,
+          "mobileFit": true
+        },
+        "captures": [
+          {
+            "path": "previs/campus-courtyard-pilot/evidence/01-establish.png",
+            "sha256": "229b2d8890c3b53ff37fdd3ed9b3d98193b9001c25a1b2680a276e564aed32bc",
+            "bytes": 580309
+          },
+          {
+            "path": "previs/campus-courtyard-pilot/evidence/02-camera-end.png",
+            "sha256": "0fb7683871540166d77690130fb9344253b30b6fd31dd00ffd59ac9e84592fc3",
+            "bytes": 739265
+          },
+          {
+            "path": "previs/campus-courtyard-pilot/evidence/03-mobile.png",
+            "sha256": "97dd6c8d6e81901a43d4fe2b4a4b717d5e8e431a37d3d4d07399b174c46043a9",
+            "bytes": 226269
+          }
+        ]
+      },
+      "validation": {
+        "path": "spatial/campus-courtyard/validation.json",
+        "sha256": "f7afd2dc47d9a6d0f387fa5fa742839e161d130e7ec52d351d4cbcaa459be2c0",
+        "bytes": 1074
+      },
+      "renders": [
+        {
+          "path": "spatial/campus-courtyard/cycles-001.png",
+          "sha256": "3921bc9ca7d9942c8fdf0525a247d98063b07a219b01d12c91b16bbe4f82aa53",
+          "bytes": 1218082
+        },
+        {
+          "path": "spatial/campus-courtyard/cycles-079.png",
+          "sha256": "3cc995451d7eb99b4220d15d8545474fb1e07758da5be992942777dec69c60a0",
+          "bytes": 1185620
+        },
+        {
+          "path": "spatial/campus-courtyard/cycles-120.png",
+          "sha256": "e2962ca6c3aa20c440dd5934192bf1eda52bff1c4872f41d5c0edf8ac0d18278",
+          "bytes": 1054590
+        }
+      ],
+      "limitations": [
+        "Interpretive campus courtyard. Exact location, staging and characters remain unverified or unmodeled.",
+        "The next event has an unavailable slate. Visual fidelity and rights remain under review."
+      ]
+    },
+    {
+      "id": "storm-cavern",
+      "eventIds": [
+        "w2-s4"
+      ],
+      "sourceLocators": [
+        {
+          "id": "w2-s4",
+          "unit": "w2",
+          "title": "The Incredible Hulk (film)",
+          "kind": "observation",
+          "source_page": 12,
+          "plot_source": "https://en.wikipedia.org/wiki/The_Incredible_Hulk_(film)#Plot"
+        }
+      ],
+      "status": "PRIVATE_STUDY_REVIEW_REQUIRED",
+      "founderApproval": "NONE",
+      "viewer": {
+        "path": "previs/storm-cavern-pilot/index.html",
+        "sha256": "c14e951c0772dc0c91be51e35ce710113cde03fb64e9759ae9b75ddee16333fb",
+        "bytes": 1649
+      },
+      "contract": {
+        "path": "previs/storm-cavern-pilot/study.json",
+        "sha256": "c295bb4a04cff6bbaa13b185e55c20df5d7d8814f2fa1dc721d44b3a8130891d",
+        "bytes": 4674
+      },
+      "assets": [
+        {
+          "path": "spatial/storm-cavern/storm-cavern.glb",
+          "sha256": "a75bca432631003f8099edb4f1a66ab4e08cf95f02915575cecd896a62dfe4ad",
+          "bytes": 5667840
+        }
+      ],
+      "editable": [
+        {
+          "path": "spatial/storm-cavern/storm-cavern.blend",
+          "sha256": "16036404c7932c0785255edfd8174e87df3e807ba6f4aa15ebaa6e4d15528065",
+          "bytes": 4420105
+        }
+      ],
+      "camera": {
+        "type": "Blender Z-up rail converted to glTF Y-up",
+        "path": {
+          "path": "spatial/storm-cavern/camera-rail.json",
+          "sha256": "f8bf6fc77a9cf0c292d370f038ecaac18e2589ffd4c077b187bfaebff5cfe21a",
+          "bytes": 474
+        },
+        "note": "Interpretive cavern. The dry shelf is a proposed locator."
+      },
+      "evidence": {
+        "report": {
+          "path": "previs/storm-cavern-pilot/evidence/browser-results.json",
+          "sha256": "f971c968e90e91a2b897f33fdf7a98229cab6d1f1a9a591b333efd023d9299fa",
+          "bytes": 1110
+        },
+        "status": "PASS",
+        "browser": "159.0.8154.59",
+        "checks": {
+          "consentBeforeGeometry": true,
+          "drawAndFramebuffer": true,
+          "cameraPlayback": true,
+          "markerAndInspectionGate": true,
+          "explicitSlateAndReturn": true,
+          "keyboardOrbit": true,
+          "reducedMotion": true,
+          "mobileFit": true
+        },
+        "captures": [
+          {
+            "path": "previs/storm-cavern-pilot/evidence/01-establish.png",
+            "sha256": "30133c180c9efe078174b352c6c1f0a3a1f8473999f2972271bbdd404c1be7ca",
+            "bytes": 552887
+          },
+          {
+            "path": "previs/storm-cavern-pilot/evidence/02-camera-end.png",
+            "sha256": "596561c89040cd75ce9c6cce20d9344ee98a3b81bacd88c954fb7a6f11f3345a",
+            "bytes": 789251
+          },
+          {
+            "path": "previs/storm-cavern-pilot/evidence/03-mobile.png",
+            "sha256": "f7299132cb4f455c6888f0e00d283160c5540ab82d522d6f90738162c336f2c3",
+            "bytes": 261347
+          }
+        ]
+      },
+      "validation": {
+        "path": "spatial/storm-cavern/validation.json",
+        "sha256": "4323401e0a008ed84baf462902b585aca79060a1e928ddab203668c3549a1cb8",
+        "bytes": 1143
+      },
+      "renders": [
+        {
+          "path": "spatial/storm-cavern/cycles-001.png",
+          "sha256": "3b483b7bb102e7ebf07b6d4b6e1e96fd5977f1b6b4afd2c6183030a867db4874",
+          "bytes": 1190432
+        },
+        {
+          "path": "spatial/storm-cavern/cycles-071.png",
+          "sha256": "2843364d151795fc06876589a8df75adecdc72950c12a9925429567c975c632d",
+          "bytes": 1238564
+        },
+        {
+          "path": "spatial/storm-cavern/cycles-108.png",
+          "sha256": "81c9140dc50edde14b0ccc78ee6cdda41eeaa5aaecaac070d937d24f666ab6d5",
+          "bytes": 1225713
+        }
+      ],
+      "limitations": [
+        "Interpretive storm shelter. Exact location and staging remain unverified. Characters and sheltering action are unmodeled.",
+        "The next event has an unavailable slate. Visual fidelity and rights remain under review."
+      ]
+    },
+    {
+      "id": "lab-interior",
+      "eventIds": [
+        "w2-s5"
+      ],
+      "sourceLocators": [
+        {
+          "id": "w2-s5",
+          "unit": "w2",
+          "title": "The Incredible Hulk (film)",
+          "kind": "observation",
+          "source_page": 12,
+          "plot_source": "https://en.wikipedia.org/wiki/The_Incredible_Hulk_(film)#Plot"
+        }
+      ],
+      "status": "PRIVATE_STUDY_REVIEW_REQUIRED",
+      "founderApproval": "NONE",
+      "viewer": {
+        "path": "previs/lab-interior-pilot/index.html",
+        "sha256": "fd8b64aef285d664ec8025d04ffc36b6db94cc917ea78ac4fb322606db28ca84",
+        "bytes": 1650
+      },
+      "contract": {
+        "path": "previs/lab-interior-pilot/study.json",
+        "sha256": "abbebc9c083f0c81208ff7eb7864cc8553e7bd9b7fbe7156cffbe5b3feaa8fc7",
+        "bytes": 4660
+      },
+      "assets": [
+        {
+          "path": "spatial/lab-interior/lab-interior.glb",
+          "sha256": "bbab91ad03f7b780d89fde47f807fd914ad284a220b0f09653dae73213b2b38b",
+          "bytes": 2852652
+        }
+      ],
+      "editable": [
+        {
+          "path": "spatial/lab-interior/lab-interior.blend",
+          "sha256": "d1b00cff5911c8d78b907e3a289de4212a37ac733defd7c27fd56d3b9cfbe63d",
+          "bytes": 1863776
+        }
+      ],
+      "camera": {
+        "type": "Blender Z-up rail converted to glTF Y-up",
+        "path": {
+          "path": "spatial/lab-interior/camera-rail.json",
+          "sha256": "631f9fd361add503333ea18067b01baa914796bcd43aa0a805484abfdfbed5cd",
+          "bytes": 467
+        },
+        "note": "Architectural cutaway only. The bare island is an interpretive locator."
+      },
+      "evidence": {
+        "report": {
+          "path": "previs/lab-interior-pilot/evidence/browser-results.json",
+          "sha256": "a4572c713ed61bf2389bbce9f8347f557d904980df8d6d154d7e4346ca331020",
+          "bytes": 1110
+        },
+        "status": "PASS",
+        "browser": "159.0.8154.59",
+        "checks": {
+          "consentBeforeGeometry": true,
+          "drawAndFramebuffer": true,
+          "cameraPlayback": true,
+          "markerAndInspectionGate": true,
+          "explicitSlateAndReturn": true,
+          "keyboardOrbit": true,
+          "reducedMotion": true,
+          "mobileFit": true
+        },
+        "captures": [
+          {
+            "path": "previs/lab-interior-pilot/evidence/01-establish.png",
+            "sha256": "1a18209a8e1436b829553b5ced159e63878fb1bd861e8ed32bffaa1be49136a7",
+            "bytes": 375079
+          },
+          {
+            "path": "previs/lab-interior-pilot/evidence/02-camera-end.png",
+            "sha256": "c43463d7de14edf842ebed3c3cdbdec8908c342052a3d618c0965adf15c93ded",
+            "bytes": 537455
+          },
+          {
+            "path": "previs/lab-interior-pilot/evidence/03-mobile.png",
+            "sha256": "f4b4257e6b4318ef298a04cb7c83819c79c6513c9c9946c41209fcc066ced9e5",
+            "bytes": 201337
+          }
+        ]
+      },
+      "validation": {
+        "path": "spatial/lab-interior/validation.json",
+        "sha256": "8849304013121f8d34d004f3b128c79bd33fdcd9f3f587b7a69b70aead366dd4",
+        "bytes": 1160
+      },
+      "renders": [
+        {
+          "path": "spatial/lab-interior/cycles-001.png",
+          "sha256": "604cb3d9844dd458e0a38f5bb5dba6318335a0c02375ab5a864c19a3e81333fd",
+          "bytes": 837551
+        },
+        {
+          "path": "spatial/lab-interior/cycles-071.png",
+          "sha256": "9daa3659256bee55c2ae2a04b4a2b895d3ad74dc3718aceb14f9ae63adb981a0",
+          "bytes": 984591
+        },
+        {
+          "path": "spatial/lab-interior/cycles-108.png",
+          "sha256": "dcbecb2e9aed1304f2cc5acdd6d8808690529e3faa57ec442caf8d06182626bf",
+          "bytes": 1017593
+        }
+      ],
+      "limitations": [
+        "Architectural interior only. Exact location and staging remain unverified. Characters, samples and discovery are unmodeled.",
         "The next event has an unavailable slate. Visual fidelity and rights remain under review."
       ]
     }

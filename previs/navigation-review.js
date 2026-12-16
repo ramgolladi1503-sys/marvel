@@ -7,6 +7,7 @@
   get('../data/r6_shooting_registry.json')]);
  const titles=new Map(registry.chapters.map(t=>[t.id,t])), grants=new Set(),history=[];
  const byId=new Map(screens.screens.map(s=>[s.screen,s]));
+ const boardCache=new Map(), sampleCache=new Map();let artIndex;
  const storyScreens=new Set(['15','16','17','18','19','20','21']);
  let state='01',selected='',busy=false,frame=$('current'),pending=null;
  const motion=matchMedia('(prefers-reduced-motion: reduce)');
@@ -14,9 +15,10 @@
  const status=t=>$('status').textContent=t;
  const url=id=>'../docs/preproduction/screens/'+id+'/study.html';
  const titleName=id=>titles.get(id)?.title||id;
+ function hasEventArt(id){return (byId.get(id)?.displayedArt||[]).some(a=>a.eventId)}
  function required(id){
-  const units=new Set((byId.get(id)?.displayedArt||[]).map(a=>a.eventId?.split('-')[0]).filter(Boolean));
-  if(storyScreens.has(id)&&selected)units.add(selected);
+  const units=new Set();
+  if((storyScreens.has(id)||hasEventArt(id))&&selected)units.add(selected);
   return [...units].filter(id=>!grants.has(id));
  }
  function permission(id,mode,duration){
@@ -53,7 +55,52 @@
   try{return {id:state,scroll:frame.contentWindow.scrollY,focus:frame.contentDocument.activeElement?.dataset?.edge||null}}
   catch{return {id:state,scroll:0,focus:null}}
  }
- function load(id){
+ function escapeHtml(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+ async function sample(unit){
+  if(!unit)return null;
+  if(!sampleCache.has(unit))sampleCache.set(unit,(async()=>{
+   const [index,policy,blockedScenes]=await Promise.all([
+    (artIndex??=get('../docs/preproduction/CINEMATIC_INDEX.json')),get('../cinematic/art_policy.json'),get('../cinematic/blocked-scenes.json')]);
+   const blocked=new Set(policy.blockedSha256),paths=new Set(policy.blockedPaths);
+   for(const event of Object.values(index.events)){
+    if(event.unit!==unit||Object.hasOwn(blockedScenes,event.id))continue;
+    const art=event.art.find(a=>a.status==='HOLD_SOURCE_FIDELITY_REVIEW'&&a.flagReview==='PASS'&&
+      /^docs\/preproduction\/cinematic-art\/[A-Za-z0-9_./-]+\.png$/.test(a.image)&&!a.image.split('/').includes('..')&&
+      !blocked.has(a.sha256)&&!paths.has(a.image));
+    if(!art)continue;
+    const response=await fetch(new URL('../'+art.image,location.href),{signal:AbortSignal.timeout(20000)});
+    if(!response.ok)continue;
+    const bytes=await response.arrayBuffer();
+    const hash=[...new Uint8Array(await crypto.subtle.digest('SHA-256',bytes))].map(n=>n.toString(16).padStart(2,'0')).join('');
+    if(hash!==art.sha256)continue;
+    return {event:event.id,url:URL.createObjectURL(new Blob([bytes],{type:'image/png'}))};
+   }
+   return null;
+  })().catch(()=>null));
+  return sampleCache.get(unit);
+ }
+ async function boardSource(id,unit){
+  if(!hasEventArt(id))return url(id);
+  if(!boardCache.has(id))boardCache.set(id,fetch(url(id),{signal:AbortSignal.timeout(20000)}).then(r=>{
+   if(!r.ok)throw Error('Study board unavailable');return r.text()
+  }));
+  const text=await boardCache.get(id);
+  const art=unit&&grants.has(unit)?await sample(unit):null;
+  let first=true;
+  const replacement=art
+   ?'<figure class="private-study" data-source-event="'+escapeHtml(art.event)+'"><img src="'+art.url+'" alt="Held title sample '+escapeHtml(art.event)+'"><figcaption>HOLD · title sample '+escapeHtml(art.event)+' · source review</figcaption></figure>'
+   :'<figure class="private-study"><figcaption>Source-matched visual unavailable · study held</figcaption></figure>';
+  const base=new URL('.',new URL(url(id),location.href)).href;
+  const baseTag='<base href="'+escapeHtml(base)+'">';
+  let html=text.replace(/<figure class="private-study">[\s\S]*?<\/figure>/g,()=>{
+   if(first){first=false;return replacement}return ''
+  });
+  html=html.includes('<head>')?html.replace('<head>','<head>'+baseTag):
+   html.replace(/<html[^>]*>/,m=>m+'<head>'+baseTag+'</head>');
+  return URL.createObjectURL(new Blob([html],{type:'text/html'}));
+ }
+ async function load(id,unit){
+  const src=await boardSource(id,unit);
   return new Promise((resolve,reject)=>{
    const f=document.createElement('iframe');f.title='Proposed destination';f.className='next';
    const timer=setTimeout(()=>{f.remove();reject(Error('Destination timed out'))},15000);
@@ -62,16 +109,16 @@
     catch(e){f.remove();reject(e)}
    };
    f.onerror=()=>{clearTimeout(timer);f.remove();reject(Error('Destination unavailable'))};
-   f.src=url(id);stage.append(f);
+   f.src=src;f.dataset.objectUrl=src.startsWith('blob:')?src:'';stage.append(f);
   });
  }
  const wait=ms=>new Promise(r=>setTimeout(r,ms));
  async function go(id,mode='cut',duration=0){
   if(!byId.has(id)||busy)return false;
   if(!permission(id,mode,duration)){ $('screen').value=state;return false }
-  busy=true;const outgoing=snapshot();status('Preparing '+id);
+  busy=true;$('title').disabled=true;const outgoing=snapshot();status('Preparing '+id);
   try{
-   const next=await load(id);
+   const next=await load(id,selected);
    let restore=null;
    if(mode==='restore'){
     const index=history.findLastIndex(h=>h.id===id);
@@ -86,13 +133,13 @@
     next.classList.add('ready');await wait(ms);
    }
    if(!restore)history.push(outgoing);
-   frame.remove();frame=next;frame.className='';frame.title='Current study screen';state=id;
+   if(frame.dataset.objectUrl)URL.revokeObjectURL(frame.dataset.objectUrl);frame.remove();frame=next;frame.className='';frame.title='Current study screen';state=id;
    if(restore){try{frame.contentWindow.scrollTo(0,restore.scroll);
     if(restore.focus)frame.contentDocument.querySelector('[data-edge="'+CSS.escape(restore.focus)+'"]')?.focus()}catch{}}
    update();status(id+' · '+(mode==='rail'?'board zoom preview':mode==='restore'?(restore?'restored prior board position':'cut to requested board; no saved position'):mode==='panel'?'panel slide preview':mode+' · board routing'));
    return true
   }catch(e){status(e.message+' · Current board retained. Retry the action.');return false}
-  finally{busy=false}
+  finally{busy=false;$('title').disabled=false}
  }
  async function navigate(id){
   const e=edges.find(x=>x.id===id&&x.source===state);

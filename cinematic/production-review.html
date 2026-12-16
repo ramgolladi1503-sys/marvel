@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Loreverse · Production review</title>
+<link rel="stylesheet" href="production-review.css">
+</head>
+<body>
+<main>
+<header><p class="eyebrow">Private pre-production</p><h1>Production review</h1>
+<p>Source-linked studies, direction and evidence. Creative and founder approval remain pending.</p>
+<a href="review.html">Review hub</a><p id="coverage-summary"></p><p id="direction-summary"></p></header>
+<nav aria-label="Review areas"><button id="stories-tab" aria-pressed="true">Story scenes</button>
+<button id="screens-tab" aria-pressed="false">Screens and transitions</button></nav>
+<p id="error" role="alert" hidden></p>
+<section id="stories">
+<label for="search">Find a story</label><input id="search" type="search" placeholder="Title or source ID">
+<label for="path">Story path</label><select id="path"></select>
+<div id="gate"><p id="gate-text"></p><button id="allow">Allow title and open scenes</button></div>
+<div id="scene-controls" hidden><label for="event">Source event</label><select id="event"></select>
+<button id="lock">Close title</button></div>
+<article id="scene" hidden>
+<h2 id="heading"></h2><p id="status" role="status"></p><p id="source"></p><a id="source-link" target="_blank" rel="noopener noreferrer">Open narrative source</a>
+<section><h3>Proposed sequence</h3><p id="direction-status"></p><ol id="beats"></ol><p id="action"></p></section>
+<section><h3>Visual studies</h3><p id="visual-status"></p>
+<div id="frames" class="buttons"></div>
+<label class="sound-option"><input id="cut-sound" type="checkbox"> Include proposed scene score</label>
+<div class="buttons"><button id="play-cuts" disabled>Play framing cuts</button>
+<button id="stop-cuts" disabled>Stop cuts</button></div>
+<p id="cut-audio-status" role="status"></p>
+<p id="cut-status" role="status">Framing cuts use 2D crops. Motion is limited to cuts.</p>
+<img id="image" hidden alt="">
+<div id="art-links"></div></section>
+<section><h3>Sound</h3><p id="sound-note"></p><button id="sound">Load proposed scene score</button>
+<button id="reel">Load proposed story reel</button>
+<audio id="audio" controls preload="none" hidden></audio></section>
+<section><h3>Declared assets</h3><div id="assets"></div></section>
+<section><h3>Spatial evidence</h3><div id="spatial"></div></section>
+<section><h3>Review tools</h3><div id="tools" class="buttons"></div>
+<details><summary>Source interaction and camera data</summary><pre id="data"></pre></details></section>
+</article>
+</section>
+<section id="screens" hidden>
+<label for="screen">Screen state</label><select id="screen"></select>
+<p id="screen-status"></p><div id="screen-captures" class="buttons"></div><a id="screen-link">Open permission-aware desktop and mobile preview</a>
+<h2>Outgoing transitions</h2><div id="edges"></div><div id="transition-detail" aria-live="polite"></div>
+<p>Transition choreography is proposed. Browser navigation evidence covers private board routing and selected animation checks.</p>
+<a id="navigation-link" href="../previs/navigation-review.html">Open private navigation preview</a>
+<a href="../docs/preproduction/qa/NAVIGATION_REVIEW_TEST.json">Navigation test evidence</a>
+</section>
+<footer>Local review only. Held imagery may reuse a still across framing slots. Spatial links cover the named study scope.</footer>
+</main><script src="production-review.js"></script>
+</body></html>

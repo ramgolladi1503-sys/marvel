@@ -7,6 +7,7 @@
     "cancelPreservesStateAndPermissions": true,
     "sourcePermissionBeforeHeldBoard": true,
     "allDeclaredRoutes": true,
+    "w10ToW17SourceMatchedSamplesOrSlate": true,
     "animatedPreviewAndConsentCancel": true,
     "restoredBoardFocus": true,
     "spatialLinksExplicit": true,
@@ -14,10 +15,13 @@
   },
   "scope": "Private study-board UI routing. No cinematic camera or production approval.",
   "sources": {
-    "previs/navigation-review.js": "0478adfdeb61136b1d3779546a092ee4d017db7e8b2a278943e489e5a5949c82",
+    "previs/navigation-review.js": "7de41f11fe257400682fe714a31eae5f6b9680c280b28531e0dd6d769b66f4ef",
     "previs/navigation-review.html": "e404129b972b903866f1fad19f3fba717045076753f501880053fc9b261278ae",
     "docs/preproduction/SCREEN_STUDIES.json": "bf90e2c72d77806bacec9c09ec93b0487f7eba149083251d5724f2496f4e6d75",
-    "docs/preproduction/TRANSITIONS.json": "98313afe2c5f5f6d68ee11f9da519464df147716ecbc89f4d9ea7d93c033f0d4"
+    "docs/preproduction/TRANSITIONS.json": "98313afe2c5f5f6d68ee11f9da519464df147716ecbc89f4d9ea7d93c033f0d4",
+    "docs/preproduction/CINEMATIC_INDEX.json": "e856e1d22bf527fc69bc4b5e37593f39eacab1e9587ef4b146af39ef73bf7c76",
+    "cinematic/art_policy.json": "6bdad70a04ece5706418182ef682d4b154e27a767a6a51ebff7ac6b005a0272f",
+    "cinematic/blocked-scenes.json": "f2569bed55fed9e031e0b7a8456aa82e731946ea60497f00c30d3ef5a072a28b"
   },
   "edges": [
     {

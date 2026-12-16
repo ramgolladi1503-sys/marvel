@@ -1,7 +1,7 @@
 # Open issues
 
 1. The active visual direction uses 2D circular dioramas. Artwork remains on source-fidelity hold. Review identity, location, continuity and depicted action. Check exact image bytes for flags, national symbols, logos, readable text, weapons and injury before intake.
-2. The consolidated index records 779 events with held artwork and 1,360 without indexed artwork. The 2,337 proposed framing slots reuse stills. The remaining 4,080 slots are unbuilt. Independent shots and artistic approval remain outstanding.
+2. The consolidated index records 792 events with held artwork and 1,347 without indexed artwork. The 2,376 proposed framing slots reuse stills. The remaining 4,041 slots are unbuilt. Independent shots and artistic approval remain outstanding.
 3. Screen boards and navigation transitions remain proposals. Accessibility, complete live transition verification and physical-device performance remain open.
 4. Historical 3D work has structural and limited browser evidence. Its location fidelity, artistic upgrades, animation, collision and picking remain incomplete. Preserve the historical evidence with its original scope.
 5. Rights review, independent visual approval and founder sign-off remain open. Generated artwork is below native 8K. No Octane render is recorded.

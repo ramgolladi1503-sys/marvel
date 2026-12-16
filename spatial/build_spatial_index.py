@@ -175,6 +175,51 @@ def main():
             validation="spatial/apartment-breathing/validation.json",
             renders=[f"spatial/apartment-breathing/cycles-{n:03d}.png" for n in (1, 71, 108)])
 
+    campus_report = ROOT / "previs/campus-courtyard-pilot/evidence/browser-results.json"
+    if campus_report.exists():
+        campus = read("previs/campus-courtyard-pilot/study.json")
+        add("campus-courtyard", ["w2-s3"], "previs/campus-courtyard-pilot",
+            "previs/campus-courtyard-pilot/study.json",
+            [{"path": campus["file"], "sha256": campus["sha256"]}],
+            {"type": "Blender Z-up rail converted to glTF Y-up", "path": file_record(
+                "spatial/campus-courtyard/camera-rail.json"),
+             "note": "Interpretive courtyard. The bench is a proposed locator."},
+            ["spatial/campus-courtyard/campus-courtyard.blend"],
+            ["Interpretive campus courtyard. Exact location, staging and characters remain unverified or unmodeled.",
+             "The next event has an unavailable slate. Visual fidelity and rights remain under review."],
+            validation="spatial/campus-courtyard/validation.json",
+            renders=[f"spatial/campus-courtyard/cycles-{n:03d}.png" for n in (1, 79, 120)])
+
+    cavern_report = ROOT / "previs/storm-cavern-pilot/evidence/browser-results.json"
+    if cavern_report.exists():
+        cavern = read("previs/storm-cavern-pilot/study.json")
+        add("storm-cavern", ["w2-s4"], "previs/storm-cavern-pilot",
+            "previs/storm-cavern-pilot/study.json",
+            [{"path": cavern["file"], "sha256": cavern["sha256"]}],
+            {"type": "Blender Z-up rail converted to glTF Y-up", "path": file_record(
+                "spatial/storm-cavern/camera-rail.json"),
+             "note": "Interpretive cavern. The dry shelf is a proposed locator."},
+            ["spatial/storm-cavern/storm-cavern.blend"],
+            ["Interpretive storm shelter. Exact location and staging remain unverified. Characters and sheltering action are unmodeled.",
+             "The next event has an unavailable slate. Visual fidelity and rights remain under review."],
+            validation="spatial/storm-cavern/validation.json",
+            renders=[f"spatial/storm-cavern/cycles-{n:03d}.png" for n in (1, 71, 108)])
+
+    lab_report = ROOT / "previs/lab-interior-pilot/evidence/browser-results.json"
+    if lab_report.exists():
+        lab = read("previs/lab-interior-pilot/study.json")
+        add("lab-interior", ["w2-s5"], "previs/lab-interior-pilot",
+            "previs/lab-interior-pilot/study.json",
+            [{"path": lab["file"], "sha256": lab["sha256"]}],
+            {"type": "Blender Z-up rail converted to glTF Y-up", "path": file_record(
+                "spatial/lab-interior/camera-rail.json"),
+             "note": "Architectural cutaway only. The bare island is an interpretive locator."},
+            ["spatial/lab-interior/lab-interior.blend"],
+            ["Architectural interior only. Exact location and staging remain unverified. Characters, samples and discovery are unmodeled.",
+             "The next event has an unavailable slate. Visual fidelity and rights remain under review."],
+            validation="spatial/lab-interior/validation.json",
+            renders=[f"spatial/lab-interior/cycles-{n:03d}.png" for n in (1, 71, 108)])
+
     # Additional studies are admitted only when explicitly integrated with a validated report.
     result = {"schemaVersion": 1, "source": pinned(SOURCE, source_hash),
               "scope": "Private spatial pilots only; no production or founder approval implied.",

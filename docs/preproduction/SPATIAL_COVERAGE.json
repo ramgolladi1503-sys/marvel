@@ -4,20 +4,20 @@
   "sources": {
     "data/R15_scene_contracts.json": "fc720a899f5af9b02560a5c980d8ee314e7e271931b19e1f16c804b65aae6ed0",
     "spatial/ASSET_AUDIT.json": "29356a3a92fc29e02c77a1f3affe6f09682105476a87ff8206dfe93b347d9a79",
-    "spatial/manifest.json": "609868ec4429d6532e01346c9a5353b745925121492a80af7e312cc817c78c18",
-    "docs/preproduction/CINEMATIC_ART_MAP.json": "74ee950ad8612ffe94af054897a234bc98382b8f370eda2ad51e653a54abb33d"
+    "spatial/manifest.json": "4d1961816fe04b79f2834ee6906ba5bcd6259a38f00d9578c0c6330bf9cef2bc",
+    "docs/preproduction/CINEMATIC_ART_MAP.json": "032d2019fdf25fee02116646149bf3a1cac37914686f1d5100bc3adfc6248aa5"
   },
   "counts": {
     "events": 2139,
     "legacyPrimaryLinked": 549,
     "primaryWithDeclaredEventLink": 121,
-    "partialSceneStudyEvents": 6,
-    "eventsWithSpatialStudyLink": 7,
-    "eventsWithHeldArtwork": 779,
+    "partialSceneStudyEvents": 9,
+    "eventsWithSpatialStudyLink": 10,
+    "eventsWithHeldArtwork": 792,
     "approvedEvents": 0,
     "legacyStructuralPass": 86,
     "legacyAssetCount": 86,
-    "spatialStudies": 6
+    "spatialStudies": 9
   },
   "events": {
     "w1-1": {
@@ -568,8 +568,15 @@
       "proposedPrimaryLegacyAsset": "models/set_school.glb",
       "primaryHasDeclaredEventLink": false,
       "declaredAssetIds": [],
-      "spatialStudyIds": [],
-      "spatialStudyLinks": [],
+      "spatialStudyIds": [
+        "campus-courtyard"
+      ],
+      "spatialStudyLinks": [
+        {
+          "id": "campus-courtyard",
+          "role": "partial-scene-study"
+        }
+      ],
       "heldArtwork": [
         "docs/preproduction/cinematic-art/series/diorama/w2-s3.png",
         "docs/preproduction/cinematic-art/stark/diorama/w2-s3-horizontal.png"
@@ -586,8 +593,15 @@
       "proposedPrimaryLegacyAsset": "models/set_cavern.glb",
       "primaryHasDeclaredEventLink": false,
       "declaredAssetIds": [],
-      "spatialStudyIds": [],
-      "spatialStudyLinks": [],
+      "spatialStudyIds": [
+        "storm-cavern"
+      ],
+      "spatialStudyLinks": [
+        {
+          "id": "storm-cavern",
+          "role": "partial-scene-study"
+        }
+      ],
       "heldArtwork": [
         "docs/preproduction/cinematic-art/series/diorama/w2-s4.png",
         "docs/preproduction/cinematic-art/stark/diorama/w2-s4-horizontal.png"
@@ -604,8 +618,15 @@
       "proposedPrimaryLegacyAsset": "models/set_lab.glb",
       "primaryHasDeclaredEventLink": false,
       "declaredAssetIds": [],
-      "spatialStudyIds": [],
-      "spatialStudyLinks": [],
+      "spatialStudyIds": [
+        "lab-interior"
+      ],
+      "spatialStudyLinks": [
+        {
+          "id": "lab-interior",
+          "role": "partial-scene-study"
+        }
+      ],
       "heldArtwork": [
         "docs/preproduction/cinematic-art/stark/diorama/w2-s5-horizontal.png"
       ],
@@ -2480,7 +2501,9 @@
       ],
       "spatialStudyIds": [],
       "spatialStudyLinks": [],
-      "heldArtwork": [],
+      "heldArtwork": [
+        "docs/preproduction/cinematic-art/generated-20261215/diorama/w10-5.png"
+      ],
       "indexedArtwork": [],
       "archivedArtwork": [],
       "visualApproval": "NONE"
@@ -2625,7 +2648,9 @@
       "declaredAssetIds": [],
       "spatialStudyIds": [],
       "spatialStudyLinks": [],
-      "heldArtwork": [],
+      "heldArtwork": [
+        "docs/preproduction/cinematic-art/generated-20261215/diorama/w10-s5.png"
+      ],
       "indexedArtwork": [],
       "archivedArtwork": [],
       "visualApproval": "NONE"
@@ -4053,7 +4078,9 @@
       "declaredAssetIds": [],
       "spatialStudyIds": [],
       "spatialStudyLinks": [],
-      "heldArtwork": [],
+      "heldArtwork": [
+        "docs/preproduction/cinematic-art/generated-20261215/diorama/w16-1.png"
+      ],
       "indexedArtwork": [],
       "archivedArtwork": [],
       "visualApproval": "NONE"
@@ -4262,7 +4289,9 @@
       "declaredAssetIds": [],
       "spatialStudyIds": [],
       "spatialStudyLinks": [],
-      "heldArtwork": [],
+      "heldArtwork": [
+        "docs/preproduction/cinematic-art/generated-20261215/diorama/w16-s5.png"
+      ],
       "indexedArtwork": [],
       "archivedArtwork": [],
       "visualApproval": "NONE"
@@ -4275,7 +4304,9 @@
       "declaredAssetIds": [],
       "spatialStudyIds": [],
       "spatialStudyLinks": [],
-      "heldArtwork": [],
+      "heldArtwork": [
+        "docs/preproduction/cinematic-art/generated-20261215/diorama/w16-s6.png"
+      ],
       "indexedArtwork": [],
       "archivedArtwork": [],
       "visualApproval": "NONE"
@@ -4288,7 +4319,9 @@
       "declaredAssetIds": [],
       "spatialStudyIds": [],
       "spatialStudyLinks": [],
-      "heldArtwork": [],
+      "heldArtwork": [
+        "docs/preproduction/cinematic-art/generated-20261215/diorama/w16-s7.png"
+      ],
       "indexedArtwork": [],
       "archivedArtwork": [],
       "visualApproval": "NONE"
@@ -4490,7 +4523,9 @@
       "declaredAssetIds": [],
       "spatialStudyIds": [],
       "spatialStudyLinks": [],
-      "heldArtwork": [],
+      "heldArtwork": [
+        "docs/preproduction/cinematic-art/generated-20261215/diorama/w17-s3.png"
+      ],
       "indexedArtwork": [],
       "archivedArtwork": [],
       "visualApproval": "NONE"
@@ -5087,7 +5122,9 @@
       "declaredAssetIds": [],
       "spatialStudyIds": [],
       "spatialStudyLinks": [],
-      "heldArtwork": [],
+      "heldArtwork": [
+        "docs/preproduction/cinematic-art/generated-20261215/diorama/w19-s7.png"
+      ],
       "indexedArtwork": [],
       "archivedArtwork": [],
       "visualApproval": "NONE"
@@ -5160,7 +5197,9 @@
       "declaredAssetIds": [],
       "spatialStudyIds": [],
       "spatialStudyLinks": [],
-      "heldArtwork": [],
+      "heldArtwork": [
+        "docs/preproduction/cinematic-art/generated-20261215/diorama/w20-5.png"
+      ],
       "indexedArtwork": [],
       "archivedArtwork": [],
       "visualApproval": "NONE"
@@ -5402,7 +5441,9 @@
       "declaredAssetIds": [],
       "spatialStudyIds": [],
       "spatialStudyLinks": [],
-      "heldArtwork": [],
+      "heldArtwork": [
+        "docs/preproduction/cinematic-art/generated-20261215/diorama/w21-4.png"
+      ],
       "indexedArtwork": [],
       "archivedArtwork": [],
       "visualApproval": "NONE"
@@ -5458,7 +5499,9 @@
       "declaredAssetIds": [],
       "spatialStudyIds": [],
       "spatialStudyLinks": [],
-      "heldArtwork": [],
+      "heldArtwork": [
+        "docs/preproduction/cinematic-art/generated-20261215/diorama/w21-8.png"
+      ],
       "indexedArtwork": [],
       "archivedArtwork": [],
       "visualApproval": "NONE"
@@ -5570,7 +5613,9 @@
       "declaredAssetIds": [],
       "spatialStudyIds": [],
       "spatialStudyLinks": [],
-      "heldArtwork": [],
+      "heldArtwork": [
+        "docs/preproduction/cinematic-art/generated-20261215/diorama/w21-s6.png"
+      ],
       "indexedArtwork": [],
       "archivedArtwork": [],
       "visualApproval": "NONE"
@@ -5682,7 +5727,9 @@
       ],
       "spatialStudyIds": [],
       "spatialStudyLinks": [],
-      "heldArtwork": [],
+      "heldArtwork": [
+        "docs/preproduction/cinematic-art/generated-20261215/diorama/w22-6.png"
+      ],
       "indexedArtwork": [],
       "archivedArtwork": [],
       "visualApproval": "NONE"

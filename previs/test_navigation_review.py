@@ -80,6 +80,39 @@ def main():
                                      'destination': edge['destination'], 'mode': edge['mode'],
                                      'status': 'REDUCED_MOTION_ROUTING_PASS'})
                     checks['allDeclaredRoutes'] = True
+                    # A selected title may only show a matching held sample or an
+                    # unavailable slate, including on boards without a head tag.
+                    index = json.loads((BASE / 'CINEMATIC_INDEX.json').read_text())['events']
+                    policy = json.loads((ROOT / 'cinematic/art_policy.json').read_text())
+                    blocked = json.loads((ROOT / 'cinematic/blocked-scenes.json').read_text())
+                    for unit in (f'w{n}' for n in range(10, 18)):
+                        page.select_option('#title', unit)
+                        page.locator('#grant').click()
+                        jump('15')
+                        board = page.frame_locator('#stage iframe')
+                        figure = board.locator('figure.private-study').first
+                        figure.wait_for()
+                        event = figure.get_attribute('data-source-event')
+                        eligible = any(
+                            e['unit'] == unit and e['id'] not in blocked and any(
+                                a['status'] == 'HOLD_SOURCE_FIDELITY_REVIEW'
+                                and a['flagReview'] == 'PASS'
+                                and a['image'].startswith('docs/preproduction/cinematic-art/')
+                                and '..' not in a['image'].split('/')
+                                and a['sha256'] not in policy['blockedSha256']
+                                and a['image'] not in policy['blockedPaths']
+                                for a in e['art'])
+                            for e in index.values())
+                        if eligible:
+                            assert event and event not in blocked and index[event]['unit'] == unit, (unit, event)
+                            assert figure.locator('img').evaluate('(i) => i.complete && i.naturalWidth > 0')
+                        else:
+                            assert event is None and 'unavailable' in figure.inner_text()
+                        board.locator('[data-edge="15-01"]').click()
+                        page.wait_for_function("navReview.state()==='16' && !navReview.isBusy()")
+                        jump('19')
+                        assert page.frame_locator('#stage iframe').locator('figure.private-study').count() == 1
+                    checks['w10ToW17SourceMatchedSamplesOrSlate'] = True
                     # Exercise non-reduced UI previews and return restoration.
                     page.uncheck('#reduced')
                     page.emulate_media(reduced_motion='no-preference')
@@ -115,7 +148,9 @@ def main():
                               'scope': 'Private study-board UI routing. No cinematic camera or production approval.',
                               'sources': {str(p.relative_to(ROOT)): sha(p) for p in [
                                   ROOT / 'previs/navigation-review.js', ROOT / 'previs/navigation-review.html',
-                                  BASE / 'SCREEN_STUDIES.json', BASE / 'TRANSITIONS.json']},
+                                  BASE / 'SCREEN_STUDIES.json', BASE / 'TRANSITIONS.json',
+                                  BASE / 'CINEMATIC_INDEX.json', ROOT / 'cinematic/art_policy.json',
+                                  ROOT / 'cinematic/blocked-scenes.json']},
                               'edges': rows}
                     (BASE / 'qa/NAVIGATION_REVIEW_TEST.json').write_text(json.dumps(result, indent=2) + '\n')
                     print('PASS', len(rows), 'routes', checks)

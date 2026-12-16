@@ -1,0 +1,1227 @@
+{
+  "scope": "Private candidates only. No source, rights or founder approval.",
+  "records": [
+    {
+      "eventId": "w28-s1",
+      "file": "w28-s1.png",
+      "sha256": "d0411541f977fd49326dc7c7d32d5d3acafd6062ad569113dfa210429967647b",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "source": {
+        "id": "w28-s1",
+        "unit": "w28",
+        "title": "Doctor Strange in the Multiverse of Madness",
+        "kind": "observation",
+        "order": null,
+        "observation_index": 1,
+        "source_detail": "Stephen sees Christine marry",
+        "source_cue": "Wedding",
+        "source_page": 38,
+        "plot_source": "https://en.wikipedia.org/wiki/Doctor_Strange_in_the_Multiverse_of_Madness#Plot",
+        "location": "Wedding",
+        "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+        "model_status": "BLOCKING_ONLY",
+        "primary_asset": "set_venue",
+        "related_props": [],
+        "other_associated_assets": [],
+        "manifest_asset_associations": [],
+        "preview": "qa/set_venue.png",
+        "visible_set_policy": "Provisional study set_venue; not an exact set. Preview in production mode only.",
+        "opening_frame": "Begin with context visible and discovery marker concealed. Proposed context: Wedding.",
+        "camera_movement": "Dolly to the candidate evidence zone; switch from obscured to visible only after consent. R5 blocking direction: Oblique wide, then controlled dolly; isolate the discovered object or evidence marker for “Stephen sees Christine marry”; hold the revealed state; expose source and related decisions.",
+        "hold_frame": "Hold on the evidence; distinguish observed fact from interpretation. Source focus: Stephen sees Christine marry.",
+        "atmosphere": "Small light shift on reveal; never use color alone.",
+        "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+        "exit_transition": "Companion observation gallery only; Next → w28-s2. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination). Never insert into recap chronology without editorial review.",
+        "build_requirements": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+        "source_links": [],
+        "next": "w28-s2",
+        "previous": null,
+        "return": "w28",
+        "camera_blocking": {
+          "style": "Reveal / discovery",
+          "duration_seconds": 5.0,
+          "easing": "smoothstep",
+          "lens_fov_deg": 47,
+          "keyframes": [
+            {
+              "time": 0,
+              "azimuth_rad": 0.6,
+              "elevation_rad": 0.35,
+              "distance_radius": 2.3,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 3.25,
+              "azimuth_rad": 0.82,
+              "elevation_rad": 0.18,
+              "distance_radius": 1.0,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 5.0,
+              "azimuth_rad": 0.82,
+              "elevation_rad": 0.18,
+              "distance_radius": 1.0,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+          "reduced_motion": "Cut directly to final keyframe."
+        },
+        "shot_beats": [
+          {
+            "phase": "Establish",
+            "start": 0,
+            "end": 1.25
+          },
+          {
+            "phase": "Approach / focus",
+            "start": 1.25,
+            "end": 3.25
+          },
+          {
+            "phase": "Hold for visitor",
+            "start": 3.25,
+            "end": 5.0
+          }
+        ],
+        "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+        "camera_executable_status": "NOT_CERTIFIED_SEMANTIC_LOCATOR_OR_PATH",
+        "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+        "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+        "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+        "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+      },
+      "existingArtworkSha256": [
+        "a8cdc180234afcd3aaac32ee2f21fd228094d49d1192a8cb188743f1dc26212e"
+      ],
+      "replacementReviewRequired": true,
+      "prompt": "Create a single high-fidelity stylized 3D digital diorama node for a cinematic interactive story atlas. Wedding ceremony setting with a refined floral arch, rows of delicate chairs, ivory fabric and a small central aisle. No people. The scene depicts a proposed wedding venue. A floating circular cutaway platform with sculpted visible layered sides, crisp glowing cyan rim on the left and gold rim on the right. Intricately crafted realistic materials, smooth geometric sculpting, subtle subsurface scattering, dramatic cyan and gold studio rim lighting, sharp focus, centered three-quarter camera, isolated on pure solid #050811 dark background. Blender Cycles / Octane quality aesthetic. Wide landscape composition with entire circular platform visible and generous margin. No text, logos, flags, symbols of nations, weapons or watermark. This is interpretive concept art.",
+      "visualReview": "Floral ceremony venue reads clearly. Exact wedding location and participants are unverified and absent.",
+      "limitations": [
+        "2D generated art only",
+        "No verified exact set or character likeness",
+        "Rights and founder approval pending",
+        "No flags, logos or weapons intentionally requested; visual check found none."
+      ],
+      "checkpoint": "image-batch-spatial-20261216",
+      "status": "CANDIDATE_REVIEW_REQUIRED",
+      "approval": "NONE"
+    },
+    {
+      "eventId": "w28-s2",
+      "file": "w28-s2.png",
+      "sha256": "f532c469970be2a4e462172a32d52254f87d5fec0212e89cd941526800beed1e",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "source": {
+        "id": "w28-s2",
+        "unit": "w28",
+        "title": "Doctor Strange in the Multiverse of Madness",
+        "kind": "observation",
+        "order": null,
+        "observation_index": 2,
+        "source_detail": "Wanda drops an illusion",
+        "source_cue": "Orchard",
+        "source_page": 38,
+        "plot_source": "https://en.wikipedia.org/wiki/Doctor_Strange_in_the_Multiverse_of_Madness#Plot",
+        "location": "Orchard",
+        "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+        "model_status": "BLOCKING_ONLY",
+        "primary_asset": "set_farm",
+        "related_props": [],
+        "other_associated_assets": [],
+        "manifest_asset_associations": [],
+        "preview": "qa/set_farm.png",
+        "visible_set_policy": "Provisional study set_farm; not an exact set. Preview in production mode only.",
+        "opening_frame": "Establish the full context with a readable horizon and one quiet focal zone. Proposed context: Orchard.",
+        "camera_movement": "Arc gently toward the evidence zone; stop before revealing its annotation. R5 blocking direction: Wide setting or neutral production slate; small parallax arc toward cue marker for “Wanda drops an illusion”; pause for evidence, then allow explicit next.",
+        "hold_frame": "Keep a single visible marker and pause; no inferred character movement. Source focus: Wanda drops an illusion.",
+        "atmosphere": "Neutral ambience appropriate to a reviewed set; no film score.",
+        "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+        "exit_transition": "Companion observation gallery only; Next → w28-s3. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination). Never insert into recap chronology without editorial review.",
+        "build_requirements": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+        "source_links": [],
+        "next": "w28-s3",
+        "previous": "w28-s1",
+        "return": "w28",
+        "camera_blocking": {
+          "style": "Observation / context",
+          "duration_seconds": 4.5,
+          "easing": "smoothstep",
+          "lens_fov_deg": 47,
+          "keyframes": [
+            {
+              "time": 0,
+              "azimuth_rad": 0.65,
+              "elevation_rad": 0.42,
+              "distance_radius": 2.35,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 2.9250000000000003,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 4.5,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+          "reduced_motion": "Cut directly to final keyframe."
+        },
+        "shot_beats": [
+          {
+            "phase": "Establish",
+            "start": 0,
+            "end": 1.12
+          },
+          {
+            "phase": "Approach / focus",
+            "start": 1.12,
+            "end": 2.93
+          },
+          {
+            "phase": "Hold for visitor",
+            "start": 2.93,
+            "end": 4.5
+          }
+        ],
+        "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+        "camera_executable_status": "NOT_CERTIFIED_SEMANTIC_LOCATOR_OR_PATH",
+        "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+        "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+        "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+        "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+      },
+      "existingArtworkSha256": [
+        "8fd1544b762a404666a5d77f1d65063b9ad1551dfbb336fe3a6253987495e0ae"
+      ],
+      "replacementReviewRequired": true,
+      "prompt": "Create a single high-fidelity stylized 3D digital diorama node for a cinematic interactive story atlas. An orchard in late afternoon with orderly fruit trees, a winding earth path, fallen apples and distant low hills. No people. A lush, sunlit orchard. A floating circular cutaway platform with sculpted visible layered sides, crisp glowing cyan rim on the left and gold rim on the right. Intricately crafted realistic materials, smooth geometric sculpting, subtle subsurface scattering, dramatic cyan and gold studio rim lighting, sharp focus, centered three-quarter camera, isolated on pure solid #050811 dark background. Blender Cycles / Octane quality aesthetic. Wide landscape composition with entire circular platform visible and generous margin. No text, logos, flags, symbols of nations, weapons or watermark. This is interpretive concept art.",
+      "visualReview": "Orchard is legible and rim is visible. The illusion and characters are unmodeled.",
+      "limitations": [
+        "2D generated art only",
+        "No verified exact set or character likeness",
+        "Rights and founder approval pending",
+        "No flags, logos or weapons intentionally requested; visual check found none."
+      ],
+      "checkpoint": "image-batch-spatial-20261216",
+      "status": "CANDIDATE_REVIEW_REQUIRED",
+      "approval": "NONE"
+    },
+    {
+      "eventId": "w29-s2",
+      "file": "w29-s2.png",
+      "sha256": "bbb411f2a518f7ec59f496d811d04ff8e74b9a0c73866d54f10bcfc43a79c90b",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "source": {
+        "id": "w29-s2",
+        "unit": "w29",
+        "title": "Thor: Love and Thunder",
+        "kind": "observation",
+        "order": null,
+        "observation_index": 2,
+        "source_detail": "Visitors watch a play",
+        "source_cue": "Tourist village",
+        "source_page": 39,
+        "plot_source": "https://en.wikipedia.org/wiki/Thor:_Love_and_Thunder#Plot",
+        "location": "Tourist village",
+        "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+        "model_status": "MISSING_NAMED_OR_SPECIAL_SET",
+        "primary_asset": null,
+        "related_props": [],
+        "other_associated_assets": [],
+        "manifest_asset_associations": [],
+        "preview": null,
+        "visible_set_policy": "Neutral production slate only; no location geometry or camera path asserted.",
+        "opening_frame": "Establish the full context with a readable horizon and one quiet focal zone. Proposed context: Tourist village.",
+        "camera_movement": "Arc gently toward the evidence zone; stop before revealing its annotation. R5 blocking direction: Wide setting or neutral production slate; small parallax arc toward cue marker for “Visitors watch a play”; pause for evidence, then allow explicit next.",
+        "hold_frame": "Keep a single visible marker and pause; no inferred character movement. Source focus: Visitors watch a play.",
+        "atmosphere": "Neutral ambience appropriate to a reviewed set; no film score.",
+        "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+        "exit_transition": "Companion observation gallery only; Next → w29-s3. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination). Never insert into recap chronology without editorial review.",
+        "build_requirements": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+        "source_links": [],
+        "next": "w29-s3",
+        "previous": "w29-s1",
+        "return": "w29",
+        "camera_blocking": {
+          "style": "Observation / context",
+          "duration_seconds": 4.5,
+          "easing": "smoothstep",
+          "lens_fov_deg": 47,
+          "keyframes": [
+            {
+              "time": 0,
+              "azimuth_rad": 0.65,
+              "elevation_rad": 0.42,
+              "distance_radius": 2.35,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 2.9250000000000003,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 4.5,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+          "reduced_motion": "Cut directly to final keyframe."
+        },
+        "shot_beats": [
+          {
+            "phase": "Establish",
+            "start": 0,
+            "end": 1.12
+          },
+          {
+            "phase": "Approach / focus",
+            "start": 1.12,
+            "end": 2.93
+          },
+          {
+            "phase": "Hold for visitor",
+            "start": 2.93,
+            "end": 4.5
+          }
+        ],
+        "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+        "camera_executable_status": "NO_MODEL_NO_CAMERA_EXECUTION",
+        "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+        "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+        "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+        "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+      },
+      "existingArtworkSha256": [
+        "e30ee49ea4ac0f72171076fb1fad13dcb59b620e507aa4d54059bfb67da7e419"
+      ],
+      "replacementReviewRequired": true,
+      "prompt": "Create a single high-fidelity stylized 3D digital diorama node for a cinematic interactive story atlas. A lively rustic fantasy tourist village with a small wooden outdoor theatre stage, fabric canopy, benches, timber and stone cottages, flowering plants. No people. A floating circular cutaway platform with sculpted visible layered sides, crisp glowing cyan rim on the left and gold rim on the right. Intricately crafted realistic materials, smooth geometric sculpting, subtle subsurface scattering, dramatic cyan and gold studio rim lighting, sharp focus, centered three-quarter camera, isolated on pure solid #050811 dark background. Blender Cycles / Octane quality aesthetic. Wide landscape composition with entire circular platform visible and generous margin. No text, logos, flags, symbols of nations, weapons or watermark. This is interpretive concept art.",
+      "visualReview": "Village and outdoor stage read clearly. The play and audience are absent. Architecture is interpretive.",
+      "limitations": [
+        "2D generated art only",
+        "No verified exact set or character likeness",
+        "Rights and founder approval pending",
+        "No flags, logos or weapons intentionally requested; visual check found none."
+      ],
+      "checkpoint": "image-batch-spatial-20261216",
+      "status": "CANDIDATE_REVIEW_REQUIRED",
+      "approval": "NONE"
+    },
+    {
+      "eventId": "w30-s6",
+      "file": "w30-s6.png",
+      "sha256": "acb95e2f7b29001361fbe7de8a0ebc65adeab7acf3ba6e310e17a8b9d5108d6c",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "source": {
+        "id": "w30-s6",
+        "unit": "w30",
+        "title": "Black Panther: Wakanda Forever",
+        "kind": "observation",
+        "order": null,
+        "observation_index": 6,
+        "source_detail": "Shuri burns funeral clothing",
+        "source_cue": "Beach",
+        "source_page": 40,
+        "plot_source": "https://en.wikipedia.org/wiki/Black_Panther:_Wakanda_Forever#Plot",
+        "location": "Beach",
+        "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+        "model_status": "BLOCKING_ONLY",
+        "primary_asset": "set_coast",
+        "related_props": [],
+        "other_associated_assets": [],
+        "manifest_asset_associations": [],
+        "preview": "qa/set_coast.png",
+        "visible_set_policy": "Provisional study set_coast; not an exact set. Preview in production mode only.",
+        "opening_frame": "Establish an uncluttered, respectful wide frame. Proposed context: Beach.",
+        "camera_movement": "Slow down and settle; avoid spectacle and unsupported reenactment. R5 blocking direction: Stable wide with environmental context; slow push or fixed eye-level hold for “Shuri burns funeral clothing”; hold silence; separate later consequence from source event.",
+        "hold_frame": "Use a static consequence annotation after reveal, then leave room for a quiet pause. Source focus: Shuri burns funeral clothing.",
+        "atmosphere": "Reduce motion and ambient sound; no gore or strobing.",
+        "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+        "exit_transition": "Companion observation gallery only; Next → w30-s7. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination). Never insert into recap chronology without editorial review.",
+        "build_requirements": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+        "source_links": [],
+        "next": "w30-s7",
+        "previous": "w30-s5",
+        "return": "w30",
+        "camera_blocking": {
+          "style": "Loss / consequence",
+          "duration_seconds": 6.0,
+          "easing": "smoothstep",
+          "lens_fov_deg": 47,
+          "keyframes": [
+            {
+              "time": 0,
+              "azimuth_rad": 0.35,
+              "elevation_rad": 0.18,
+              "distance_radius": 2.2,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 3.9000000000000004,
+              "azimuth_rad": 0.22,
+              "elevation_rad": 0.12,
+              "distance_radius": 1.42,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 6.0,
+              "azimuth_rad": 0.22,
+              "elevation_rad": 0.12,
+              "distance_radius": 1.42,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+          "reduced_motion": "Cut directly to final keyframe."
+        },
+        "shot_beats": [
+          {
+            "phase": "Establish",
+            "start": 0,
+            "end": 1.5
+          },
+          {
+            "phase": "Approach / focus",
+            "start": 1.5,
+            "end": 3.9
+          },
+          {
+            "phase": "Hold for visitor",
+            "start": 3.9,
+            "end": 6.0
+          }
+        ],
+        "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+        "camera_executable_status": "NOT_CERTIFIED_SEMANTIC_LOCATOR_OR_PATH",
+        "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+        "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+        "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+        "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+      },
+      "existingArtworkSha256": [
+        "548dde25f2572d96f8f6790354a980d6fc9b7ff294e3844770e1fbcd3d8281c0"
+      ],
+      "replacementReviewRequired": true,
+      "prompt": "Create a single high-fidelity stylized 3D digital diorama node for a cinematic interactive story atlas. A quiet ocean beach at sunset, a small contained memorial fire beside neatly folded ceremonial clothing, soft waves and dark volcanic shore. No people. A floating circular cutaway platform with sculpted visible layered sides, crisp glowing cyan rim on the left and gold rim on the right. Intricately crafted realistic materials, smooth geometric sculpting, subtle subsurface scattering, dramatic cyan and gold studio rim lighting, sharp focus, centered three-quarter camera, isolated on pure solid #050811 dark background. Blender Cycles / Octane quality aesthetic. Wide landscape composition with entire circular platform visible and generous margin. No text, logos, flags, symbols of nations, weapons or watermark. This is interpretive concept art.",
+      "visualReview": "Beach, fire and clothing read clearly. Garment design and ritual details are invented and require source review.",
+      "limitations": [
+        "2D generated art only",
+        "No verified exact set or character likeness",
+        "Rights and founder approval pending",
+        "No flags, logos or weapons intentionally requested; visual check found none."
+      ],
+      "checkpoint": "image-batch-spatial-20261216",
+      "status": "CANDIDATE_REVIEW_REQUIRED",
+      "approval": "NONE"
+    },
+    {
+      "eventId": "w30-s7",
+      "file": "w30-s7.png",
+      "sha256": "aa3b91abeb226735f8cd003ef4ba6b04738bd4d49fa4e5727d9e8616546da421",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "source": {
+        "id": "w30-s7",
+        "unit": "w30",
+        "title": "Black Panther: Wakanda Forever",
+        "kind": "observation",
+        "order": null,
+        "observation_index": 7,
+        "source_detail": "The boy shares his Wakandan name",
+        "source_cue": "Haiti",
+        "source_page": 40,
+        "plot_source": "https://en.wikipedia.org/wiki/Black_Panther:_Wakanda_Forever#Plot",
+        "location": "Haiti",
+        "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+        "model_status": "MISSING_NAMED_OR_SPECIAL_SET",
+        "primary_asset": null,
+        "related_props": [],
+        "other_associated_assets": [],
+        "manifest_asset_associations": [],
+        "preview": null,
+        "visible_set_policy": "Neutral production slate only; no location geometry or camera path asserted.",
+        "opening_frame": "Establish the full context with a readable horizon and one quiet focal zone. Proposed context: Haiti.",
+        "camera_movement": "Arc gently toward the evidence zone; stop before revealing its annotation. R5 blocking direction: Wide setting or neutral production slate; small parallax arc toward cue marker for “The boy shares his Wakandan name”; pause for evidence, then allow explicit next.",
+        "hold_frame": "Keep a single visible marker and pause; no inferred character movement. Source focus: The boy shares his Wakandan name.",
+        "atmosphere": "Neutral ambience appropriate to a reviewed set; no film score.",
+        "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+        "exit_transition": "Companion observation gallery only; End of this sequence. Offer return to chapter, companion gallery or independently allowed cross-story connection. Never insert into recap chronology without editorial review.",
+        "build_requirements": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+        "source_links": [],
+        "next": null,
+        "previous": "w30-s6",
+        "return": "w30",
+        "camera_blocking": {
+          "style": "Observation / context",
+          "duration_seconds": 4.5,
+          "easing": "smoothstep",
+          "lens_fov_deg": 47,
+          "keyframes": [
+            {
+              "time": 0,
+              "azimuth_rad": 0.65,
+              "elevation_rad": 0.42,
+              "distance_radius": 2.35,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 2.9250000000000003,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 4.5,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+          "reduced_motion": "Cut directly to final keyframe."
+        },
+        "shot_beats": [
+          {
+            "phase": "Establish",
+            "start": 0,
+            "end": 1.12
+          },
+          {
+            "phase": "Approach / focus",
+            "start": 1.12,
+            "end": 2.93
+          },
+          {
+            "phase": "Hold for visitor",
+            "start": 2.93,
+            "end": 4.5
+          }
+        ],
+        "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+        "camera_executable_status": "NO_MODEL_NO_CAMERA_EXECUTION",
+        "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+        "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+        "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+        "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+      },
+      "existingArtworkSha256": [
+        "dea678c51f7cdfe8f7eb8819e5b20d17c1a004ff424a6c0430ecc2283f3cfac4"
+      ],
+      "replacementReviewRequired": true,
+      "prompt": "Create a single high-fidelity stylized 3D digital diorama node for a cinematic interactive story atlas. A modest Haitian coastal courtyard with warm pastel plaster, tropical vegetation, weathered stone steps and a glimpse of blue sea, rooted in plausible Caribbean architecture. No people. A floating circular cutaway platform with sculpted visible layered sides, crisp glowing cyan rim on the left and gold rim on the right. Intricately crafted realistic materials, smooth geometric sculpting, subtle subsurface scattering, dramatic cyan and gold studio rim lighting, sharp focus, centered three-quarter camera, isolated on pure solid #050811 dark background. Blender Cycles / Octane quality aesthetic. Wide landscape composition with entire circular platform visible and generous margin. No text, logos, flags, symbols of nations, weapons or watermark. This is interpretive concept art.",
+      "visualReview": "Coastal courtyard reads clearly. The boy and encounter are absent. Architecture and coastline are unverified; upper foliage touches frame.",
+      "limitations": [
+        "2D generated art only",
+        "No verified exact set or character likeness",
+        "Rights and founder approval pending",
+        "No flags, logos or weapons intentionally requested; visual check found none."
+      ],
+      "checkpoint": "image-batch-spatial-20261216",
+      "status": "CANDIDATE_REVIEW_REQUIRED",
+      "approval": "NONE"
+    },
+    {
+      "eventId": "w28-s3",
+      "file": "w28-s3.png",
+      "sha256": "bc697bbb4c38c5dd60ccc1c9f8a00c6ef9ade16f027534cd2710052b543e871e",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "source": {
+        "id": "w28-s3",
+        "unit": "w28",
+        "title": "Doctor Strange in the Multiverse of Madness",
+        "kind": "observation",
+        "order": null,
+        "observation_index": 3,
+        "source_detail": "America explains dreams",
+        "source_cue": "Street",
+        "source_page": 38,
+        "plot_source": "https://en.wikipedia.org/wiki/Doctor_Strange_in_the_Multiverse_of_Madness#Plot",
+        "location": "Street",
+        "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+        "model_status": "BLOCKING_ONLY",
+        "primary_asset": "set_street",
+        "related_props": [],
+        "other_associated_assets": [],
+        "manifest_asset_associations": [],
+        "preview": "qa/set_street.png",
+        "visible_set_policy": "Provisional study set_street; not an exact set. Preview in production mode only.",
+        "opening_frame": "Establish the full context with a readable horizon and one quiet focal zone. Proposed context: Street.",
+        "camera_movement": "Arc gently toward the evidence zone; stop before revealing its annotation. R5 blocking direction: Wide setting or neutral production slate; small parallax arc toward cue marker for “America explains dreams”; pause for evidence, then allow explicit next.",
+        "hold_frame": "Keep a single visible marker and pause; no inferred character movement. Source focus: America explains dreams.",
+        "atmosphere": "Neutral ambience appropriate to a reviewed set; no film score.",
+        "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+        "exit_transition": "Companion observation gallery only; Next → w28-s4. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination). Never insert into recap chronology without editorial review.",
+        "build_requirements": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+        "source_links": [],
+        "next": "w28-s4",
+        "previous": "w28-s2",
+        "return": "w28",
+        "camera_blocking": {
+          "style": "Observation / context",
+          "duration_seconds": 4.5,
+          "easing": "smoothstep",
+          "lens_fov_deg": 47,
+          "keyframes": [
+            {
+              "time": 0,
+              "azimuth_rad": 0.65,
+              "elevation_rad": 0.42,
+              "distance_radius": 2.35,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 2.9250000000000003,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 4.5,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+          "reduced_motion": "Cut directly to final keyframe."
+        },
+        "shot_beats": [
+          {
+            "phase": "Establish",
+            "start": 0,
+            "end": 1.12
+          },
+          {
+            "phase": "Approach / focus",
+            "start": 1.12,
+            "end": 2.93
+          },
+          {
+            "phase": "Hold for visitor",
+            "start": 2.93,
+            "end": 4.5
+          }
+        ],
+        "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+        "camera_executable_status": "NOT_CERTIFIED_SEMANTIC_LOCATOR_OR_PATH",
+        "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+        "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+        "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+        "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+      },
+      "existingArtworkSha256": [
+        "b05bd95a97e50fac6c254ab924e8c696dd52bde059ec42e85a1c738678d2fc30"
+      ],
+      "replacementReviewRequired": true,
+      "prompt": "Create a single high-fidelity stylized 3D digital diorama node for a cinematic interactive story atlas. A quiet New York city street with a sidewalk, brownstone facades, a subtle warm evening glow and no people. The environment is a proposed street setting. A floating circular cutaway platform with sculpted visible layered sides, crisp glowing cyan rim on the left and gold rim on the right. Intricately crafted realistic materials, smooth geometric sculpting, subtle subsurface scattering, dramatic cyan and gold studio rim lighting, sharp focus, centered three-quarter camera, isolated on pure solid #050811 dark background. Blender Cycles / Octane quality aesthetic. Wide landscape composition with entire circular platform visible and generous margin. No text, logos, flags, symbols of nations, weapons or watermark. This is interpretive concept art.",
+      "visualReview": "Street context reads clearly. The source dialogue and characters are absent. Upper foliage touches frame; exact street is unverified.",
+      "limitations": [
+        "2D generated art only",
+        "No verified exact set or character likeness",
+        "Rights and founder approval pending",
+        "No flags, logos or weapons intentionally requested; visual check found none."
+      ],
+      "checkpoint": "image-batch-spatial-20261216b",
+      "status": "CANDIDATE_REVIEW_REQUIRED",
+      "approval": "NONE"
+    },
+    {
+      "eventId": "w28-s4",
+      "file": "w28-s4.png",
+      "sha256": "d5a21a442887edb20ade632ca599286ee0266a01cf9b888243790d87dd43a57b",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "source": {
+        "id": "w28-s4",
+        "unit": "w28",
+        "title": "Doctor Strange in the Multiverse of Madness",
+        "kind": "observation",
+        "order": null,
+        "observation_index": 4,
+        "source_detail": "America remembers her mothers",
+        "source_cue": "Memory Lane",
+        "source_page": 38,
+        "plot_source": "https://en.wikipedia.org/wiki/Doctor_Strange_in_the_Multiverse_of_Madness#Plot",
+        "location": "Memory Lane",
+        "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+        "model_status": "MISSING_NAMED_OR_SPECIAL_SET",
+        "primary_asset": null,
+        "related_props": [],
+        "other_associated_assets": [],
+        "manifest_asset_associations": [],
+        "preview": null,
+        "visible_set_policy": "Neutral production slate only; no location geometry or camera path asserted.",
+        "opening_frame": "Begin with context visible and discovery marker concealed. Proposed context: Memory Lane.",
+        "camera_movement": "Dolly to the candidate evidence zone; switch from obscured to visible only after consent. R5 blocking direction: Oblique wide, then controlled dolly; isolate the discovered object or evidence marker for “America remembers her mothers”; hold the revealed state; expose source and related decisions.",
+        "hold_frame": "Hold on the evidence; distinguish observed fact from interpretation. Source focus: America remembers her mothers.",
+        "atmosphere": "Small light shift on reveal; never use color alone.",
+        "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+        "exit_transition": "Companion observation gallery only; Next → w28-s5. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination). Never insert into recap chronology without editorial review.",
+        "build_requirements": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+        "source_links": [],
+        "next": "w28-s5",
+        "previous": "w28-s3",
+        "return": "w28",
+        "camera_blocking": {
+          "style": "Reveal / discovery",
+          "duration_seconds": 5.0,
+          "easing": "smoothstep",
+          "lens_fov_deg": 47,
+          "keyframes": [
+            {
+              "time": 0,
+              "azimuth_rad": 0.6,
+              "elevation_rad": 0.35,
+              "distance_radius": 2.3,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 3.25,
+              "azimuth_rad": 0.82,
+              "elevation_rad": 0.18,
+              "distance_radius": 1.0,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 5.0,
+              "azimuth_rad": 0.82,
+              "elevation_rad": 0.18,
+              "distance_radius": 1.0,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+          "reduced_motion": "Cut directly to final keyframe."
+        },
+        "shot_beats": [
+          {
+            "phase": "Establish",
+            "start": 0,
+            "end": 1.25
+          },
+          {
+            "phase": "Approach / focus",
+            "start": 1.25,
+            "end": 3.25
+          },
+          {
+            "phase": "Hold for visitor",
+            "start": 3.25,
+            "end": 5.0
+          }
+        ],
+        "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+        "camera_executable_status": "NO_MODEL_NO_CAMERA_EXECUTION",
+        "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+        "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+        "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+        "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+      },
+      "existingArtworkSha256": [
+        "51cd777e285341d1ec23e660b0accd5c5c833f820abdc45121917069d7b4f353"
+      ],
+      "replacementReviewRequired": true,
+      "prompt": "Create a single high-fidelity stylized 3D digital diorama node for a cinematic interactive story atlas. An abstract memory landscape with a luminous winding lane through soft pink flowering trees and distant dreamlike hills, warm glowing fragments of light, no people. A floating circular cutaway platform with sculpted visible layered sides, crisp glowing cyan rim on the left and gold rim on the right. Intricately crafted realistic materials, smooth geometric sculpting, subtle subsurface scattering, dramatic cyan and gold studio rim lighting, sharp focus, centered three-quarter camera, isolated on pure solid #050811 dark background. Blender Cycles / Octane quality aesthetic. Wide landscape composition with entire circular platform visible and generous margin. No text, logos, flags, symbols of nations, weapons or watermark. This is interpretive concept art.",
+      "visualReview": "Abstract memory landscape reads clearly. The source memory and its participants are absent; design is invented.",
+      "limitations": [
+        "2D generated art only",
+        "No verified exact set or character likeness",
+        "Rights and founder approval pending",
+        "No flags, logos or weapons intentionally requested; visual check found none."
+      ],
+      "checkpoint": "image-batch-spatial-20261216b",
+      "status": "CANDIDATE_REVIEW_REQUIRED",
+      "approval": "NONE"
+    },
+    {
+      "eventId": "w29-s7",
+      "file": "w29-s7.png",
+      "sha256": "643ded6404b54186445bb335721c6d56ac7f42b4e126fa3df29dfda7ec7c6f27",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "source": {
+        "id": "w29-s7",
+        "unit": "w29",
+        "title": "Thor: Love and Thunder",
+        "kind": "observation",
+        "order": null,
+        "observation_index": 7,
+        "source_detail": "Heimdall greets Jane",
+        "source_cue": "Valhalla",
+        "source_page": 39,
+        "plot_source": "https://en.wikipedia.org/wiki/Thor:_Love_and_Thunder#Plot",
+        "location": "Valhalla",
+        "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+        "model_status": "MISSING_NAMED_OR_SPECIAL_SET",
+        "primary_asset": null,
+        "related_props": [],
+        "other_associated_assets": [],
+        "manifest_asset_associations": [],
+        "preview": null,
+        "visible_set_policy": "Neutral production slate only; no location geometry or camera path asserted.",
+        "opening_frame": "Establish the full context with a readable horizon and one quiet focal zone. Proposed context: Valhalla.",
+        "camera_movement": "Arc gently toward the evidence zone; stop before revealing its annotation. R5 blocking direction: Wide setting or neutral production slate; small parallax arc toward cue marker for “Heimdall greets Jane”; pause for evidence, then allow explicit next.",
+        "hold_frame": "Keep a single visible marker and pause; no inferred character movement. Source focus: Heimdall greets Jane.",
+        "atmosphere": "Neutral ambience appropriate to a reviewed set; no film score.",
+        "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+        "exit_transition": "Companion observation gallery only; End of this sequence. Offer return to chapter, companion gallery or independently allowed cross-story connection. Never insert into recap chronology without editorial review.",
+        "build_requirements": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+        "source_links": [],
+        "next": null,
+        "previous": "w29-s6",
+        "return": "w29",
+        "camera_blocking": {
+          "style": "Observation / context",
+          "duration_seconds": 4.5,
+          "easing": "smoothstep",
+          "lens_fov_deg": 47,
+          "keyframes": [
+            {
+              "time": 0,
+              "azimuth_rad": 0.65,
+              "elevation_rad": 0.42,
+              "distance_radius": 2.35,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 2.9250000000000003,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 4.5,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+          "reduced_motion": "Cut directly to final keyframe."
+        },
+        "shot_beats": [
+          {
+            "phase": "Establish",
+            "start": 0,
+            "end": 1.12
+          },
+          {
+            "phase": "Approach / focus",
+            "start": 1.12,
+            "end": 2.93
+          },
+          {
+            "phase": "Hold for visitor",
+            "start": 2.93,
+            "end": 4.5
+          }
+        ],
+        "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+        "camera_executable_status": "NO_MODEL_NO_CAMERA_EXECUTION",
+        "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+        "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+        "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+        "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+      },
+      "existingArtworkSha256": [
+        "7672d81e189cb8d4313ba631f09b9ba4a136cd2e45f6e898a5ae62e18f1f31e5"
+      ],
+      "replacementReviewRequired": true,
+      "prompt": "Create a single high-fidelity stylized 3D digital diorama node for a cinematic interactive story atlas. A serene mythic afterlife landscape with golden palace terraces, lush grass, soft luminous sky and a path leading toward an elegant distant hall, no people. A floating circular cutaway platform with sculpted visible layered sides, crisp glowing cyan rim on the left and gold rim on the right. Intricately crafted realistic materials, smooth geometric sculpting, subtle subsurface scattering, dramatic cyan and gold studio rim lighting, sharp focus, centered three-quarter camera, isolated on pure solid #050811 dark background. Blender Cycles / Octane quality aesthetic. Wide landscape composition with entire circular platform visible and generous margin. No text, logos, flags, symbols of nations, weapons or watermark. This is interpretive concept art.",
+      "visualReview": "Mythic landscape reads clearly. The source encounter and characters are absent. Architecture is interpretive.",
+      "limitations": [
+        "2D generated art only",
+        "No verified exact set or character likeness",
+        "Rights and founder approval pending",
+        "No flags, logos or weapons intentionally requested; visual check found none."
+      ],
+      "checkpoint": "image-batch-spatial-20261216b",
+      "status": "CANDIDATE_REVIEW_REQUIRED",
+      "approval": "NONE"
+    },
+    {
+      "eventId": "w30-s3",
+      "file": "w30-s3.png",
+      "sha256": "13446b5abe9e6993a95a74c0b690ed95ce224871b8eaf0f99a5f6f1de61a251e",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "source": {
+        "id": "w30-s3",
+        "unit": "w30",
+        "title": "Black Panther: Wakanda Forever",
+        "kind": "observation",
+        "order": null,
+        "observation_index": 3,
+        "source_detail": "Riri meets her visitors",
+        "source_cue": "Dorm",
+        "source_page": 40,
+        "plot_source": "https://en.wikipedia.org/wiki/Black_Panther:_Wakanda_Forever#Plot",
+        "location": "Dorm",
+        "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+        "model_status": "BLOCKING_ONLY",
+        "primary_asset": "set_apartment",
+        "related_props": [],
+        "other_associated_assets": [],
+        "manifest_asset_associations": [],
+        "preview": "qa/set_apartment.png",
+        "visible_set_policy": "Provisional study set_apartment; not an exact set. Preview in production mode only.",
+        "opening_frame": "Establish the full context with a readable horizon and one quiet focal zone. Proposed context: Dorm.",
+        "camera_movement": "Arc gently toward the evidence zone; stop before revealing its annotation. R5 blocking direction: Wide setting or neutral production slate; small parallax arc toward cue marker for “Riri meets her visitors”; pause for evidence, then allow explicit next.",
+        "hold_frame": "Keep a single visible marker and pause; no inferred character movement. Source focus: Riri meets her visitors.",
+        "atmosphere": "Neutral ambience appropriate to a reviewed set; no film score.",
+        "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+        "exit_transition": "Companion observation gallery only; Next → w30-s4. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination). Never insert into recap chronology without editorial review.",
+        "build_requirements": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+        "source_links": [],
+        "next": "w30-s4",
+        "previous": "w30-s2",
+        "return": "w30",
+        "camera_blocking": {
+          "style": "Observation / context",
+          "duration_seconds": 4.5,
+          "easing": "smoothstep",
+          "lens_fov_deg": 47,
+          "keyframes": [
+            {
+              "time": 0,
+              "azimuth_rad": 0.65,
+              "elevation_rad": 0.42,
+              "distance_radius": 2.35,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 2.9250000000000003,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 4.5,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+          "reduced_motion": "Cut directly to final keyframe."
+        },
+        "shot_beats": [
+          {
+            "phase": "Establish",
+            "start": 0,
+            "end": 1.12
+          },
+          {
+            "phase": "Approach / focus",
+            "start": 1.12,
+            "end": 2.93
+          },
+          {
+            "phase": "Hold for visitor",
+            "start": 2.93,
+            "end": 4.5
+          }
+        ],
+        "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+        "camera_executable_status": "NOT_CERTIFIED_SEMANTIC_LOCATOR_OR_PATH",
+        "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+        "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+        "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+        "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+      },
+      "existingArtworkSha256": [
+        "ae871074de183c7e82f7732fa40882492120a9b0e0c828f81a1ee78aa1255242"
+      ],
+      "replacementReviewRequired": true,
+      "prompt": "Create a single high-fidelity stylized 3D digital diorama node for a cinematic interactive story atlas. A modest student dorm room with a bed, desk, books, warm bedside lamp and a window, carefully detailed lived-in interior, no people. A floating circular cutaway platform with sculpted visible layered sides, crisp glowing cyan rim on the left and gold rim on the right. Intricately crafted realistic materials, smooth geometric sculpting, subtle subsurface scattering, dramatic cyan and gold studio rim lighting, sharp focus, centered three-quarter camera, isolated on pure solid #050811 dark background. Blender Cycles / Octane quality aesthetic. Wide landscape composition with entire circular platform visible and generous margin. No text, logos, flags, symbols of nations, weapons or watermark. This is interpretive concept art.",
+      "visualReview": "Dorm interior reads clearly. Characters and the meeting are absent. Exact room and props are unverified.",
+      "limitations": [
+        "2D generated art only",
+        "No verified exact set or character likeness",
+        "Rights and founder approval pending",
+        "No flags, logos or weapons intentionally requested; visual check found none."
+      ],
+      "checkpoint": "image-batch-spatial-20261216b",
+      "status": "CANDIDATE_REVIEW_REQUIRED",
+      "approval": "NONE"
+    },
+    {
+      "eventId": "w30-s4",
+      "file": "w30-s4.png",
+      "sha256": "4445ca7c931d92211bcf5da66b55f83b0b38a3f5db8168c9eea7c05e87e8e393",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "source": {
+        "id": "w30-s4",
+        "unit": "w30",
+        "title": "Black Panther: Wakanda Forever",
+        "kind": "observation",
+        "order": null,
+        "observation_index": 4,
+        "source_detail": "Namor shows Shuri his home",
+        "source_cue": "Underwater city",
+        "source_page": 40,
+        "plot_source": "https://en.wikipedia.org/wiki/Black_Panther:_Wakanda_Forever#Plot",
+        "location": "Underwater city",
+        "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+        "model_status": "MANIFEST_ANCHOR_STUDY",
+        "primary_asset": "talokan",
+        "related_props": [],
+        "other_associated_assets": [],
+        "manifest_asset_associations": [
+          "talokan"
+        ],
+        "preview": "qa/talokan.png",
+        "visible_set_policy": "Existing environment/asset study talokan; event-specific staging, continuity and locator require review.",
+        "opening_frame": "Establish the full context with a readable horizon and one quiet focal zone. Proposed context: Underwater city.",
+        "camera_movement": "Arc gently toward the evidence zone; stop before revealing its annotation. R5 blocking direction: Wide setting or neutral production slate; small parallax arc toward cue marker for “Namor shows Shuri his home”; pause for evidence, then allow explicit next.",
+        "hold_frame": "Keep a single visible marker and pause; no inferred character movement. Source focus: Namor shows Shuri his home.",
+        "atmosphere": "Neutral ambience appropriate to a reviewed set; no film score.",
+        "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+        "exit_transition": "Companion observation gallery only; Next → w30-s5. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination). Never insert into recap chronology without editorial review.",
+        "build_requirements": "Review anchor, verify scale and sightlines; add event-specific acting, props, animation and before/after geometry as applicable.",
+        "source_links": [],
+        "next": "w30-s5",
+        "previous": "w30-s3",
+        "return": "w30",
+        "camera_blocking": {
+          "style": "Observation / context",
+          "duration_seconds": 4.5,
+          "easing": "smoothstep",
+          "lens_fov_deg": 47,
+          "keyframes": [
+            {
+              "time": 0,
+              "azimuth_rad": 0.65,
+              "elevation_rad": 0.42,
+              "distance_radius": 2.35,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 2.9250000000000003,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 4.5,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+          "reduced_motion": "Cut directly to final keyframe."
+        },
+        "shot_beats": [
+          {
+            "phase": "Establish",
+            "start": 0,
+            "end": 1.12
+          },
+          {
+            "phase": "Approach / focus",
+            "start": 1.12,
+            "end": 2.93
+          },
+          {
+            "phase": "Hold for visitor",
+            "start": 2.93,
+            "end": 4.5
+          }
+        ],
+        "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+        "camera_executable_status": "NOT_CERTIFIED_SEMANTIC_LOCATOR_OR_PATH",
+        "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+        "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+        "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+        "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+      },
+      "existingArtworkSha256": [
+        "9f118cd3062f513b6e24dc94712c0a5ba7b2b368601e39ef409012014b67abc7"
+      ],
+      "replacementReviewRequired": true,
+      "prompt": "Create a single high-fidelity stylized 3D digital diorama node for a cinematic interactive story atlas. A grand underwater city with luminous turquoise architecture, domed structures, coral gardens, layered stone terraces and shafts of sunlight through blue water, no people. A floating circular cutaway platform with sculpted visible layered sides, crisp glowing cyan rim on the left and gold rim on the right. Intricately crafted realistic materials, smooth geometric sculpting, subtle subsurface scattering, dramatic cyan and gold studio rim lighting, sharp focus, centered three-quarter camera, isolated on pure solid #050811 dark background. Blender Cycles / Octane quality aesthetic. Wide landscape composition with entire circular platform visible and generous margin. No text, logos, flags, symbols of nations, weapons or watermark. This is interpretive concept art.",
+      "visualReview": "Underwater city reads clearly. Characters and the visit are absent. Architecture and geography are interpretive.",
+      "limitations": [
+        "2D generated art only",
+        "No verified exact set or character likeness",
+        "Rights and founder approval pending",
+        "No flags, logos or weapons intentionally requested; visual check found none."
+      ],
+      "checkpoint": "image-batch-spatial-20261216b",
+      "status": "CANDIDATE_REVIEW_REQUIRED",
+      "approval": "NONE"
+    }
+  ]
+}

@@ -74,10 +74,21 @@ class Batch:
     co=me.vertices[me.loops[li].vertex_index].co
     uv.data[li].uv=((co.y if axis==0 else co.x)*.7,(co.y if axis==2 else co.z)*.7)
   return ob
+# Circular floating cutaway. The oval-free plan preserves the full seating footprint.
+cyan=material('Cyan perimeter light',(.035,.73,.88),.45,.24,3.0)
+amber=material('Gold perimeter light',(.95,.43,.055),.55,.25,3.0)
 b=Batch()
-b.box(0,0,-.43,21,27,.8,black,.16)
-b.box(0,0,-.04,20.8,26.8,.13,brass,.03)
-b.box(0,0,.025,20.4,26.4,.12,walnut,.03)
+b.radial(0,0,-2.05,[(0,13.8),(.20,14.7),(.64,15.8),(1.12,16.25),(1.48,16.45),(1.65,16.45)],black,192)
+b.radial(0,0,-.48,[(0,16.44),(.12,16.53),(.23,16.53)],brass,192)
+b.radial(0,0,-.25,[(0,16.48),(.13,16.45),(.18,16.35)],walnut,192)
+b.radial(0,0,-.075,[(0,16.35),(.16,16.33)],walnut,192)
+# Recessed mineral layers beneath the deck.
+for z,r in [(-1.75,14.65),(-1.38,15.35),(-.99,16.03)]:
+ b.tube([(r*cos(tau*i/192),r*sin(tau*i/192),z) for i in range(193)],.045,brass,6)
+for side,m in [(0,cyan),(1,amber)]:
+ b.tube([(16.52*cos(2.25+side*pi+pi*i/96),16.52*sin(2.25+side*pi+pi*i/96),-.23) for i in range(97)],.105,m,8)
+# Fine circular inlay on the continuous deck.
+b.tube([(15.65*cos(tau*i/192),15.65*sin(tau*i/192),.088) for i in range(193)],.026,brass,6)
 # Geometric carpet inlay along the central aisle.
 b.box(0,-3,.10,2.1,17,.06,wine,.02)
 for x in [-1.02,1.02]:b.box(x,-3,.14,.035,17,.015,brass,.005)
@@ -136,7 +147,7 @@ for side in [-1,1]:
   b.tube([(x,y-.8,4.8),(x,y+.8,4.8)],.035,brass,6)
  # Hanging tiered lamps at the room edges, clear of the camera path.
  x=side*7.8;y=1.5
- b.tube([(x,y,9),(x,y,6.4)],.045,brass)
+ b.tube([(side*9.98,y,5.8),(side*9.3,y,6.3),(x,y,6.4)],.045,brass)
  b.radial(x,y,5.8,[(0,.36),(.10,.49),(.18,.64),(.30,.65),(.45,.36),(.6,.21)],brass)
  b.radial(x,y,5.52,[(0,.12),(.15,.37),(.27,.42)],light)
  for j in range(16):
@@ -188,17 +199,25 @@ scene.render.resolution_x=1100;scene.render.resolution_y=700;scene.render.resolu
 world=bpy.data.worlds.new('Ballroom ambience');scene.world=world;world.use_nodes=True
 world.node_tree.nodes['Background'].inputs['Color'].default_value=(.16,.20,.26,1)
 world.node_tree.nodes['Background'].inputs['Strength'].default_value=.45
+# The camera sees a solid dark studio background while surfaces retain ambient fill.
+nodes=world.node_tree.nodes;links=world.node_tree.links
+darkbg=nodes.new('ShaderNodeBackground');darkbg.inputs['Color'].default_value=(.00152,.00243,.0056,1);darkbg.inputs['Strength'].default_value=1
+lp=nodes.new('ShaderNodeLightPath');mix=nodes.new('ShaderNodeMixShader')
+links.new(lp.outputs['Is Camera Ray'],mix.inputs[0]);links.new(nodes.get('Background').outputs[0],mix.inputs[1]);links.new(darkbg.outputs[0],mix.inputs[2])
+links.new(mix.outputs[0],nodes.get('World Output').inputs['Surface'])
 def area(name,loc,col,power,size,target):
  d=bpy.data.lights.new(name,'AREA');d.energy=power;d.color=col;d.shape='DISK';d.size=size
  o=bpy.data.objects.new(name,d);scene.collection.objects.link(o);o.location=loc;o.rotation_euler=(Vector(target)-o.location).to_track_quat('-Z','Y').to_euler()
+area('Cyan cutaway rim',(-18,-5,8),(.08,.65,1),2500,9,(0,0,0))
+area('Gold cutaway rim',(16,5,9),(1,.56,.16),3000,9,(0,0,0))
 area('Warm stage key',(0,5,9),(1,.65,.34),2800,6,(0,8,1))
 area('Cool aisle fill',(-6,-6,8),(.36,.70,1),1900,8,(0,3,1))
 area('Curtain wash',(6,6,7),(1,.43,.19),1400,5,(0,10,4))
-camdata=bpy.data.cameras.new('Ballroom camera');camdata.lens=40
+camdata=bpy.data.cameras.new('Ballroom camera');camdata.lens=37
 cam=bpy.data.objects.new('Ballroom camera',camdata);scene.collection.objects.link(cam);scene.camera=cam
 focus=bpy.data.objects.new('Focus | stage award',None);scene.collection.objects.link(focus)
 con=cam.constraints.new('TRACK_TO');con.target=focus;con.track_axis='TRACK_NEGATIVE_Z';con.up_axis='UP_Y'
-rail=[(1,(6,-15,5.8),(0,5,2.5)),(86,(2,-7,3.8),(0,7.3,2.7)),(132,(.5,-2,3.4),(0,7.8,3))]
+rail=[(1,(28,-34,24),(0,0,1.5)),(86,(14,-19,14),(0,2,2.5)),(132,(6,-13,6.5),(0,7.8,3))]
 for f,pos,look in rail:
  cam.location=pos;cam.keyframe_insert(data_path='location',frame=f)
  focus.location=look;focus.keyframe_insert(data_path='location',frame=f)
