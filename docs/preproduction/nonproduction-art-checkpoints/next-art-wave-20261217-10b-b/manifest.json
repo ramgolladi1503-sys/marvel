@@ -1,0 +1,203 @@
+{
+  "wave": "10b-b",
+  "created_local_date": "2026-12-17",
+  "checkpoint": "/Users/madhuram/Projects/Loreverse-working/docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-10b-b",
+  "source_checkout": "/Users/madhuram/Projects/Loreverse-working/",
+  "source_branch": "preprod/visual-wave-09-20261217",
+  "candidate_ids": [
+    "w23-s5",
+    "w25-s2"
+  ],
+  "preflight_exclusion_audit": {
+    "map_event_ids_checked": 833,
+    "blocked_scene_ids_checked": 35,
+    "prior_manifests_checked": 10,
+    "index_records_required_empty_art_and_ART_UNBUILT": true,
+    "assigned_or_blocked_hits": [],
+    "prior_manifest_hashes": {
+      "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-07a/manifest.json": "be73aa91a4835e88e6d7c19a18a2cc21542aea27ec1ce1a0ea1c14ba65711ca1",
+      "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-07b/manifest.json": "5ae3439b33b86f54b0c153bde46ae654239a0698c42f23559bcca9233f08bf15",
+      "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-08a/manifest.json": "75f8186afcee383a7be8ce3bfca7696a6f8dfa9fa558ea9846ceeb970b2ed293",
+      "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-08b/manifest.json": "7854e3099e7d3226cdd2f9b421f731feec96013913dd5096fc9f1a3c57513f6e",
+      "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-09a/manifest.json": "1d0537c73ad88eb10077e993ca206ba27fe9233a512a8dd4cadd59e84db1c6dc",
+      "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-09b-v2/manifest.json": "f71edb8a9fa5b2c3fe4000e327c8cec489be134a063cb3502832331d2d72e88d",
+      "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-09b/manifest.json": "d69a270a0423414768ebde3c4ca26071ed34a8b3f708052585b8450906f27380",
+      "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-09c/manifest.json": "78270e8633f305faa72d4a1f5361546e95f9381c65692552910d302c34495318",
+      "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-10a/manifest.json": "eff852c7dea23c93b5cd37b3a71cb37c5ea906a7926d6687db88d5e45324f6e1",
+      "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-10b-c/manifest.json": "3515664bd3723ef4e1bc5a47134f515466c2396508ea2bbdc99a4e4e3cd3ba95"
+    }
+  },
+  "source_hashes": {
+    "docs/preproduction/CINEMATIC_INDEX.json": "701f99a546e4acb6a8d85829d039477632daeab15f40753d7221e70f03593462",
+    "data/R15_scene_contracts.json": "fc720a899f5af9b02560a5c980d8ee314e7e271931b19e1f16c804b65aae6ed0",
+    "docs/preproduction/CINEMATIC_ART_MAP.json": "2148feff575d6801b9db5756c64f8296ecb1841d0ed906f695bbc1cbd814bfd8",
+    "cinematic/blocked-scenes.json": "f2569bed55fed9e031e0b7a8456aa82e731946ea60497f00c30d3ef5a072a28b"
+  },
+  "images": [
+    {
+      "event_id": "w23-s5",
+      "image": "w23-s5.png",
+      "dimensions_px": [
+        1672,
+        941
+      ],
+      "bytes": 2908063,
+      "sha256": "56519c9096a2897c41805784ed339909e921cd1a4d2c8c7c9725d2ecf248b302",
+      "prompt": "w23-s5.prompt.txt",
+      "prompt_sha256": "9d11bce0170e55a18d352f5a76d81cd67f93026a1b3ec39b372f48129044f4f9",
+      "generation": "built-in image_gen",
+      "generation_id": "exec-0a706d92-5cc6-462b-be9a-1acb2867a677",
+      "background_target": "#050811",
+      "background_sample_positions": [
+        [
+          0,
+          0
+        ],
+        [
+          1671,
+          0
+        ],
+        [
+          0,
+          940
+        ],
+        [
+          1671,
+          940
+        ],
+        [
+          836,
+          0
+        ],
+        [
+          836,
+          20
+        ]
+      ],
+      "background_sample_rgb": [
+        [
+          5,
+          7,
+          16
+        ],
+        [
+          4,
+          8,
+          18
+        ],
+        [
+          3,
+          8,
+          16
+        ],
+        [
+          3,
+          8,
+          17
+        ],
+        [
+          3,
+          7,
+          15
+        ],
+        [
+          3,
+          6,
+          15
+        ]
+      ],
+      "background_exact_match": false,
+      "release_status": "HOLD",
+      "founder_approval": "NONE"
+    },
+    {
+      "event_id": "w25-s2",
+      "image": "w25-s2.png",
+      "dimensions_px": [
+        1672,
+        941
+      ],
+      "bytes": 2340161,
+      "sha256": "d707f96e3f361eb25178e0a72fbe085508d3a507b1904048b196e81e7f0d0225",
+      "prompt": "w25-s2.prompt.txt",
+      "prompt_sha256": "30d8009125e19a4369a7233008741bc30a012ab198319f5c49f921193569c140",
+      "generation": "built-in image_gen",
+      "generation_id": "exec-61fd8bf5-859a-49bd-be1c-8a7b5e9c96b1",
+      "background_target": "#050811",
+      "background_sample_positions": [
+        [
+          0,
+          0
+        ],
+        [
+          1671,
+          0
+        ],
+        [
+          0,
+          940
+        ],
+        [
+          1671,
+          940
+        ],
+        [
+          836,
+          0
+        ],
+        [
+          836,
+          20
+        ]
+      ],
+      "background_sample_rgb": [
+        [
+          4,
+          8,
+          16
+        ],
+        [
+          4,
+          8,
+          16
+        ],
+        [
+          3,
+          8,
+          14
+        ],
+        [
+          3,
+          8,
+          15
+        ],
+        [
+          3,
+          6,
+          13
+        ],
+        [
+          3,
+          6,
+          13
+        ]
+      ],
+      "background_exact_match": false,
+      "release_status": "HOLD",
+      "founder_approval": "NONE"
+    }
+  ],
+  "limitations": [
+    "The generated background is dark but not a pixel-uniform exact #050811. Exact background gate FAIL. No pixel replacement was applied.",
+    "Both settings are provisional generic interpretations. No exact street, station, film train, bus route, city, or set design is claimed.",
+    "The bus passenger recording detail is in R15 but not in the checked public plot synopsis. Retain that source distinction for review.",
+    "These are generated 2D images, not genuine 3D models or browser-rendered WebGL scenes; no camera interaction or transition evidence is provided.",
+    "Visually inspected for obvious flags, national/religious symbols, logos and readable text; none apparent. Independent review is still required.",
+    "Character likeness and story fidelity remain unapproved."
+  ],
+  "release_state": "HOLD",
+  "founder_approval": "NONE",
+  "production_index_modified": false,
+  "code_modified": false,
+  "git_add_commit_performed": false
+}

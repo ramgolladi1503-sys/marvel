@@ -1,0 +1,324 @@
+{
+  "batch": "next-art-wave-20261217-10b-c",
+  "scope": "Two held source-guided raster storyboard proposals for unassigned events in units w44–w84; no production index changes.",
+  "style": "Broad horizontal open-top floating circular cutaway; elevated three-quarter view; thick rocky sidewall; cyan-left/gold-right rim; requested solid #050811; no flags, symbols, logos, readable text or unsupported venue claims.",
+  "assignment_checks": {
+    "persistent_manifests": "All manifests under docs/preproduction/nonproduction-art-checkpoints scanned before generation; selected IDs absent.",
+    "cinematic_art_map": "Both selected IDs absent from the events mapping and image rows.",
+    "blocked_scenes": "Neither selected ID occurs in cinematic/blocked-scenes.json.",
+    "art_queue": "Both DIRECTION_REQUIRED and have no blockReason."
+  },
+  "records": [
+    {
+      "eventId": "w48.5-s1",
+      "file": "w48.5-s1.png",
+      "promptFile": "w48.5-s1.prompt.txt",
+      "prompt": "Use case: stylized-concept\nAsset type: held storyboard proposal for Loreverse event w48.5-s1\nPrimary request: Illustrate only the source beat “Fury puts on an eyepatch.” Show one anonymous adult man in side profile, calmly fitting a plain matte-black eyepatch over one eye. Keep his face mostly in soft shadow and non-identifiable; use generic features, no actor likeness and no character-specific wardrobe. The patch is blank, with no emblem, text or ornament. Do not add other characters or action.\nScene/backdrop: A restrained generic mausoleum study using only low stone floor, a simple plain memorial block and sparse weathered masonry. No recognizable architecture, religious symbols, inscriptions, coffins, body remains or exact film-set layout. R15 describes the set as provisional and not exact.\nStyle/medium: Premium cinematic 2D stylized digital diorama with tactile sculptural 3D volume; broad floating circular cutaway platform, open top, elevated three-quarter view, thick rocky sidewall, crisp cyan luminous rim on the left and warm gold rim on the right.\nComposition/framing: Wide 16:9, full disk centered with generous dark margin. Figure remains fully on the broad horizontal disk. Keep the eyepatch gesture readable. No upright ring, arch, dome, tunnel, glass cloche, or enclosing walls.\nLighting/mood: Dramatic cyan/gold studio rim lighting, restrained interior bounce, sharp focus and controlled shadows.\nColor palette: Dark stone, muted charcoal, neutral cloth, cyan and warm gold accents.\nMaterials/textures: Weathered stone floor and sidewall, understated cloth, matte patch.\nConstraints: Background must be flat solid #050811, with no gradient, vignette, haze or texture. No flags (especially Pakistani flag), national or religious symbols, logos, readable text, watermarks, facial likeness or costume replica. Source event is an observation with BLOCKING_ONLY status; illustration is provisional, not a verified film frame or approved event state. Do not assert exact mausoleum details.\nAvoid: Any flag-like fabric, religious carving, inscriptions, extra characters, expressive injury, dramatic action, recognizable face, tall enclosure or scene-specific landmark.",
+      "sha256": "299bc78f92b1df4e879dfaeb752e25f05ba4b10f28c625ab7131178f60c73114",
+      "size_bytes": 2242371,
+      "dimensions_px": [
+        1672,
+        941
+      ],
+      "format": "PNG",
+      "sampled_background_rgb": {
+        "coordinates": [
+          [
+            0,
+            0
+          ],
+          [
+            1671,
+            0
+          ],
+          [
+            0,
+            940
+          ],
+          [
+            1671,
+            940
+          ],
+          [
+            836,
+            0
+          ],
+          [
+            0,
+            470
+          ],
+          [
+            1671,
+            470
+          ],
+          [
+            836,
+            940
+          ]
+        ],
+        "rgb": [
+          [
+            3,
+            6,
+            14
+          ],
+          [
+            4,
+            7,
+            16
+          ],
+          [
+            2,
+            7,
+            14
+          ],
+          [
+            3,
+            8,
+            16
+          ],
+          [
+            2,
+            6,
+            13
+          ],
+          [
+            1,
+            6,
+            11
+          ],
+          [
+            3,
+            5,
+            13
+          ],
+          [
+            2,
+            5,
+            13
+          ]
+        ]
+      },
+      "review": {
+        "flags_national_or_religious_symbols": "NONE_OBSERVED",
+        "logos_or_readable_text": "NONE_OBSERVED",
+        "watermarks": "NONE_OBSERVED",
+        "open_horizontal_cutaway_platform": "OBSERVED",
+        "thick_rocky_sidewall": "OBSERVED",
+        "upright_enclosure": "NONE_OBSERVED"
+      },
+      "source_citations": [
+        {
+          "file": "data/R15_scene_contracts.json",
+          "pointer": "/w48.5-s1/source",
+          "detail": "Observation; source beat “Fury puts on an eyepatch”; source cue Mausoleum; model status BLOCKING_ONLY; provisional set_temple."
+        },
+        {
+          "file": "data/R15_scene_contracts.json",
+          "pointer": "/w48.5-s1/source/visible_set_policy",
+          "detail": "Provisional set study, not exact location."
+        },
+        {
+          "file": "data/R15_scene_contracts.json",
+          "pointer": "/w48.5-s1/source/camera_movement",
+          "detail": "Wide setting or neutral slate, small arc to cue, no inferred movement."
+        },
+        {
+          "file": "data/source_atlas.json",
+          "pointer": "/events/w48.5-s1",
+          "detail": "Atlas beat and location cue."
+        },
+        {
+          "file": "data/r6_shooting_registry.json",
+          "pointer": "/scenes/w48.5-s1",
+          "detail": "R6 source identity, reveal and visitor interaction."
+        },
+        {
+          "file": "data/R7_asset_manifest.json",
+          "pointer": "/assets[id=set_temple]",
+          "detail": "Generic blocking kit; not a canon-specific or verified mausoleum."
+        },
+        {
+          "file": "docs/preproduction/CINEMATIC_ART_MAP.json",
+          "pointer": "/events/w48.5-s1 and /images",
+          "detail": "No image candidate."
+        },
+        {
+          "file": "docs/preproduction/CINEMATIC_ART_QUEUE.json",
+          "pointer": "/jobs[eventId=w48.5-s1]",
+          "detail": "DIRECTION_REQUIRED; no block reason."
+        },
+        {
+          "file": "cinematic/blocked-scenes.json",
+          "pointer": "/w48.5-s1",
+          "detail": "No blocked-scene record."
+        }
+      ],
+      "limitations": [
+        "Eyepatch and generic male profile may imply the named character because that is the source beat; no actor likeness or exact costume is claimed.",
+        "Mausoleum architecture and figure position are provisional interpretations; no exact film set is asserted.",
+        "Generated illustration is a proposed raster image, not a verified film frame, approved artwork or actual WebGL render.",
+        "The background prompt requested #050811. Exact corner and edge sample values are recorded; generated pixels may not exactly equal the target."
+      ],
+      "disposition": "PROPOSED_DIRECTION_HOLD",
+      "approval": "NONE"
+    },
+    {
+      "eventId": "w56-s3",
+      "file": "w56-s3.png",
+      "promptFile": "w56-s3.prompt.txt",
+      "prompt": "Use case: stylized-concept\nAsset type: held storyboard proposal for Loreverse event w56-s3\nPrimary request: Illustrate only the source beat “Spider-Man catches MJ.” Show two anonymous adults in a clear rescue catch: a fully masked, non-identifiable rescuer in a plain charcoal suit catches a falling adult woman in simple neutral clothing. The mask and outfit are unmarked, with no web pattern, logo, bright franchise color blocking or recognizable costume details. Crop faces completely; no injury or sexualized pose.\nScene/backdrop: A minimal generic public festival cue, represented only by an open paved event area and a few small warm string lights on thin poles. No banners, pennants, flags, signs, booths, landmarks or exact movie-set details. R15 labels the location only “Festival” and the venue study as provisional.\nStyle/medium: Premium cinematic 2D stylized digital diorama with believable sculptural 3D volume, tactile surfaces and subtle subsurface scattering; broad floating circular cutaway platform, open top, elevated three-quarter view, thick rocky sidewall, crisp cyan luminous rim on the left and warm gold rim on the right.\nComposition/framing: Wide 16:9, centered full disk with generous dark margin. The catch is the single focal point, fully contained on the broad horizontal disk. No upright ring, arch, dome, tunnel, glass cloche or enclosing walls.\nLighting/mood: Dramatic cyan/gold studio rim lighting with a restrained warm glow from a few distant bulbs; sharp focus and clear silhouettes.\nColor palette: Charcoal, muted slate and neutral fabric, with small warm light points and cyan/gold rim.\nMaterials/textures: Smooth paved surface, understated fabric, rocky cutaway edge.\nConstraints: Background must be flat solid #050811, with no gradient, vignette, haze or texture. No flags (especially Pakistani flag), national or religious symbols, logos, readable text, watermarks, recognizable likenesses or costume replication. Source event is an observation with BLOCKING_ONLY status; venue and staging are provisional. This is not a verified film frame or approved event state.\nAvoid: Web patterns, emblems, red/blue costume motifs, banners or flag-like fabric, extra people, extra action, exact venue architecture, weapons, injuries or enclosed set pieces.",
+      "sha256": "8797abef50177e4514b677fd87ed41850e9bec8341265e581e03b2186614ac79",
+      "size_bytes": 2434615,
+      "dimensions_px": [
+        1672,
+        941
+      ],
+      "format": "PNG",
+      "sampled_background_rgb": {
+        "coordinates": [
+          [
+            0,
+            0
+          ],
+          [
+            1671,
+            0
+          ],
+          [
+            0,
+            940
+          ],
+          [
+            1671,
+            940
+          ],
+          [
+            836,
+            0
+          ],
+          [
+            0,
+            470
+          ],
+          [
+            1671,
+            470
+          ],
+          [
+            836,
+            940
+          ]
+        ],
+        "rgb": [
+          [
+            3,
+            9,
+            15
+          ],
+          [
+            3,
+            9,
+            17
+          ],
+          [
+            3,
+            8,
+            15
+          ],
+          [
+            3,
+            9,
+            16
+          ],
+          [
+            2,
+            7,
+            14
+          ],
+          [
+            2,
+            7,
+            14
+          ],
+          [
+            3,
+            7,
+            14
+          ],
+          [
+            2,
+            6,
+            13
+          ]
+        ]
+      },
+      "review": {
+        "flags_national_or_religious_symbols": "NONE_OBSERVED",
+        "logos_or_readable_text": "NONE_OBSERVED",
+        "watermarks": "NONE_OBSERVED",
+        "open_horizontal_cutaway_platform": "OBSERVED",
+        "thick_rocky_sidewall": "OBSERVED",
+        "upright_enclosure": "NONE_OBSERVED"
+      },
+      "source_citations": [
+        {
+          "file": "data/R15_scene_contracts.json",
+          "pointer": "/w56-s3/source",
+          "detail": "Observation; source beat “Spider-Man catches MJ”; cue Festival; model status BLOCKING_ONLY; provisional set_venue."
+        },
+        {
+          "file": "data/R15_scene_contracts.json",
+          "pointer": "/w56-s3/source/visible_set_policy",
+          "detail": "Provisional venue study, not an exact film set."
+        },
+        {
+          "file": "data/R15_scene_contracts.json",
+          "pointer": "/w56-s3/source/camera_movement",
+          "detail": "Wide setting or neutral slate, small arc to cue, then visitor-paced hold."
+        },
+        {
+          "file": "data/source_atlas.json",
+          "pointer": "/events/w56-s3",
+          "detail": "Atlas beat and location cue."
+        },
+        {
+          "file": "data/r6_shooting_registry.json",
+          "pointer": "/scenes/w56-s3",
+          "detail": "R6 source identity, reveal and visitor interaction."
+        },
+        {
+          "file": "data/R7_asset_manifest.json",
+          "pointer": "/assets[id=set_venue]",
+          "detail": "Generic blocking kit; not a verified venue or film reconstruction."
+        },
+        {
+          "file": "docs/preproduction/CINEMATIC_ART_MAP.json",
+          "pointer": "/events/w56-s3 and /images",
+          "detail": "No image candidate."
+        },
+        {
+          "file": "docs/preproduction/CINEMATIC_ART_QUEUE.json",
+          "pointer": "/jobs[eventId=w56-s3]",
+          "detail": "DIRECTION_REQUIRED; no block reason."
+        },
+        {
+          "file": "cinematic/blocked-scenes.json",
+          "pointer": "/w56-s3",
+          "detail": "No blocked-scene record."
+        }
+      ],
+      "limitations": [
+        "Rescuer and woman are anonymous illustrations; the mask may still read as the named hero due to the source beat, but no exact costume or actor likeness is claimed.",
+        "Festival environment and catch pose are provisional; no exact venue, crowd, attraction or choreography is asserted.",
+        "Generated illustration is a proposed raster image, not a verified film frame, approved artwork or actual WebGL render.",
+        "The background prompt requested #050811. Exact corner and edge sample values are recorded; generated pixels may not exactly equal the target."
+      ],
+      "disposition": "PROPOSED_DIRECTION_HOLD",
+      "approval": "NONE"
+    }
+  ],
+  "review_status": "HOLD_SOURCE_FIDELITY_REVIEW",
+  "approval": "NONE",
+  "created_date": "2026-12-17"
+}

@@ -1,0 +1,560 @@
+{
+  "source_checkout": "/Users/madhuram/Projects/Loreverse-working/",
+  "source_branch": "preprod/visual-wave-09-20261217",
+  "source_hashes": {
+    "docs/preproduction/CINEMATIC_INDEX.json": "701f99a546e4acb6a8d85829d039477632daeab15f40753d7221e70f03593462",
+    "data/R15_scene_contracts.json": "fc720a899f5af9b02560a5c980d8ee314e7e271931b19e1f16c804b65aae6ed0",
+    "docs/preproduction/CINEMATIC_ART_MAP.json": "2148feff575d6801b9db5756c64f8296ecb1841d0ed906f695bbc1cbd814bfd8",
+    "cinematic/blocked-scenes.json": "f2569bed55fed9e031e0b7a8456aa82e731946ea60497f00c30d3ef5a072a28b"
+  },
+  "exclusion_manifests": {
+    "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-07a/manifest.json": "be73aa91a4835e88e6d7c19a18a2cc21542aea27ec1ce1a0ea1c14ba65711ca1",
+    "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-07b/manifest.json": "5ae3439b33b86f54b0c153bde46ae654239a0698c42f23559bcca9233f08bf15",
+    "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-08a/manifest.json": "75f8186afcee383a7be8ce3bfca7696a6f8dfa9fa558ea9846ceeb970b2ed293",
+    "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-08b/manifest.json": "7854e3099e7d3226cdd2f9b421f731feec96013913dd5096fc9f1a3c57513f6e",
+    "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-09a/manifest.json": "1d0537c73ad88eb10077e993ca206ba27fe9233a512a8dd4cadd59e84db1c6dc",
+    "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-09b-v2/manifest.json": "f71edb8a9fa5b2c3fe4000e327c8cec489be134a063cb3502832331d2d72e88d",
+    "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-09b/manifest.json": "d69a270a0423414768ebde3c4ca26071ed34a8b3f708052585b8450906f27380",
+    "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-09c/manifest.json": "78270e8633f305faa72d4a1f5361546e95f9381c65692552910d302c34495318",
+    "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-10a/manifest.json": "eff852c7dea23c93b5cd37b3a71cb37c5ea906a7926d6687db88d5e45324f6e1",
+    "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-10b-c/manifest.json": "3515664bd3723ef4e1bc5a47134f515466c2396508ea2bbdc99a4e4e3cd3ba95"
+  },
+  "scene_records": [
+    {
+      "event_id": "w23-s5",
+      "cinematic_index_event": {
+        "id": "w23-s5",
+        "unit": "w23",
+        "title": "Spider-Man: Far From Home",
+        "kind": "observation",
+        "detail": "Illusions conceal an approaching train",
+        "location": "Berlin",
+        "sourcePage": 33,
+        "sourceUrl": "https://en.wikipedia.org/wiki/Spider-Man:_Far_From_Home#Plot",
+        "sourceCamera": {
+          "status": "NO_MODEL",
+          "asset": null,
+          "source": {
+            "style": "Observation / context",
+            "duration_seconds": 4.5,
+            "easing": "smoothstep",
+            "lens_fov_deg": 47,
+            "keyframes": [
+              {
+                "time": 0,
+                "azimuth_rad": 0.65,
+                "elevation_rad": 0.42,
+                "distance_radius": 2.35,
+                "target_normalized": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "time": 2.9250000000000003,
+                "azimuth_rad": 0.25,
+                "elevation_rad": 0.24,
+                "distance_radius": 1.65,
+                "target_normalized": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "time": 4.5,
+                "azimuth_rad": 0.25,
+                "elevation_rad": 0.24,
+                "distance_radius": 1.65,
+                "target_normalized": [
+                  0,
+                  0,
+                  0
+                ]
+              }
+            ],
+            "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+            "reduced_motion": "Cut directly to final keyframe."
+          },
+          "collision_certified": false,
+          "semantic_locator": null,
+          "transition": "NEUTRAL_SLATE",
+          "reduced_motion": "final keyframe"
+        },
+        "sourceAudio": {
+          "direction": "Neutral ambience appropriate to a reviewed set; no film score.",
+          "audio_asset": null,
+          "default": "silent",
+          "rights": "original or cleared only",
+          "mix": "voice optional; no autoplay"
+        },
+        "geography": {
+          "place_id": "event:w23-s5",
+          "location_as_supplied": "Berlin",
+          "model_status": "MISSING_NAMED_OR_SPECIAL_SET",
+          "primary_asset": null,
+          "source_unit": "w23"
+        },
+        "interaction": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+        "next": "w23-s6",
+        "previous": "w23-s4",
+        "related": [],
+        "art": [],
+        "status": "ART_UNBUILT",
+        "blockReason": null
+      },
+      "R15_scene_contract": {
+        "source": {
+          "id": "w23-s5",
+          "unit": "w23",
+          "title": "Spider-Man: Far From Home",
+          "kind": "observation",
+          "order": null,
+          "observation_index": 5,
+          "source_detail": "Illusions conceal an approaching train",
+          "source_cue": "Berlin",
+          "source_page": 33,
+          "plot_source": "https://en.wikipedia.org/wiki/Spider-Man:_Far_From_Home#Plot",
+          "location": "Berlin",
+          "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+          "model_status": "MISSING_NAMED_OR_SPECIAL_SET",
+          "primary_asset": null,
+          "related_props": [],
+          "other_associated_assets": [],
+          "manifest_asset_associations": [],
+          "preview": null,
+          "visible_set_policy": "Neutral production slate only; no location geometry or camera path asserted.",
+          "opening_frame": "Establish the full context with a readable horizon and one quiet focal zone. Proposed context: Berlin.",
+          "camera_movement": "Arc gently toward the evidence zone; stop before revealing its annotation. R5 blocking direction: Wide setting or neutral production slate; small parallax arc toward cue marker for “Illusions conceal an approaching train”; pause for evidence, then allow explicit next.",
+          "hold_frame": "Keep a single visible marker and pause; no inferred character movement. Source focus: Illusions conceal an approaching train.",
+          "atmosphere": "Neutral ambience appropriate to a reviewed set; no film score.",
+          "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+          "exit_transition": "Companion observation gallery only; Next → w23-s6. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination). Never insert into recap chronology without editorial review.",
+          "build_requirements": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+          "source_links": [],
+          "next": "w23-s6",
+          "previous": "w23-s4",
+          "return": "w23",
+          "camera_blocking": {
+            "style": "Observation / context",
+            "duration_seconds": 4.5,
+            "easing": "smoothstep",
+            "lens_fov_deg": 47,
+            "keyframes": [
+              {
+                "time": 0,
+                "azimuth_rad": 0.65,
+                "elevation_rad": 0.42,
+                "distance_radius": 2.35,
+                "target_normalized": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "time": 2.9250000000000003,
+                "azimuth_rad": 0.25,
+                "elevation_rad": 0.24,
+                "distance_radius": 1.65,
+                "target_normalized": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "time": 4.5,
+                "azimuth_rad": 0.25,
+                "elevation_rad": 0.24,
+                "distance_radius": 1.65,
+                "target_normalized": [
+                  0,
+                  0,
+                  0
+                ]
+              }
+            ],
+            "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+            "reduced_motion": "Cut directly to final keyframe."
+          },
+          "shot_beats": [
+            {
+              "phase": "Establish",
+              "start": 0,
+              "end": 1.12
+            },
+            {
+              "phase": "Approach / focus",
+              "start": 1.12,
+              "end": 2.93
+            },
+            {
+              "phase": "Hold for visitor",
+              "start": 2.93,
+              "end": 4.5
+            }
+          ],
+          "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+          "camera_executable_status": "NO_MODEL_NO_CAMERA_EXECUTION",
+          "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+          "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+          "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+          "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+        },
+        "geography": {
+          "place_id": "event:w23-s5",
+          "location_as_supplied": "Berlin",
+          "model_status": "MISSING_NAMED_OR_SPECIAL_SET",
+          "primary_asset": null,
+          "source_unit": "w23"
+        },
+        "state_id": "state:w23-s5",
+        "camera": {
+          "status": "NO_MODEL",
+          "asset": null,
+          "source": {
+            "style": "Observation / context",
+            "duration_seconds": 4.5,
+            "easing": "smoothstep",
+            "lens_fov_deg": 47,
+            "keyframes": [
+              {
+                "time": 0,
+                "azimuth_rad": 0.65,
+                "elevation_rad": 0.42,
+                "distance_radius": 2.35,
+                "target_normalized": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "time": 2.9250000000000003,
+                "azimuth_rad": 0.25,
+                "elevation_rad": 0.24,
+                "distance_radius": 1.65,
+                "target_normalized": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "time": 4.5,
+                "azimuth_rad": 0.25,
+                "elevation_rad": 0.24,
+                "distance_radius": 1.65,
+                "target_normalized": [
+                  0,
+                  0,
+                  0
+                ]
+              }
+            ],
+            "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+            "reduced_motion": "Cut directly to final keyframe."
+          },
+          "collision_certified": false,
+          "semantic_locator": null,
+          "transition": "NEUTRAL_SLATE",
+          "reduced_motion": "final keyframe"
+        },
+        "interaction": {
+          "title_gate": "w23",
+          "discover": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+          "next": "w23-s6",
+          "previous": "w23-s4",
+          "related": [],
+          "object_binding": "REVIEW_REQUIRED",
+          "return_policy": "restore prior event and camera; no implicit next"
+        },
+        "audio": {
+          "direction": "Neutral ambience appropriate to a reviewed set; no film score.",
+          "audio_asset": null,
+          "default": "silent",
+          "rights": "original or cleared only",
+          "mix": "voice optional; no autoplay"
+        },
+        "production_status": "NOT_RELEASE_READY"
+      },
+      "external_source_check": {
+        "url": "https://en.wikipedia.org/wiki/Spider-Man:_Far_From_Home#Plot",
+        "page_section": "Plot",
+        "line_reference": "253",
+        "corroboration": "The plot summary says Peter travels to Berlin to warn Fury, Beck traps him in an elaborate illusion, and a train hits him.",
+        "scope_limit": "The summary does not identify a precise Berlin street, station, train model, or exact set."
+      }
+    },
+    {
+      "event_id": "w25-s2",
+      "cinematic_index_event": {
+        "id": "w25-s2",
+        "unit": "w25",
+        "title": "Shang-Chi and the Legend of the Ten Rings",
+        "kind": "observation",
+        "detail": "A passenger records the fight",
+        "location": "Bus",
+        "sourcePage": 35,
+        "sourceUrl": "https://en.wikipedia.org/wiki/Shang-Chi_and_the_Legend_of_the_Ten_Rings#Plot",
+        "sourceCamera": {
+          "status": "BOUNDS_BLOCKING_DRAFT",
+          "asset": "set_train",
+          "source": {
+            "style": "Observation / context",
+            "duration_seconds": 4.5,
+            "easing": "smoothstep",
+            "lens_fov_deg": 47,
+            "keyframes": [
+              {
+                "time": 0,
+                "azimuth_rad": 0.65,
+                "elevation_rad": 0.42,
+                "distance_radius": 2.35,
+                "target_normalized": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "time": 2.9250000000000003,
+                "azimuth_rad": 0.25,
+                "elevation_rad": 0.24,
+                "distance_radius": 1.65,
+                "target_normalized": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "time": 4.5,
+                "azimuth_rad": 0.25,
+                "elevation_rad": 0.24,
+                "distance_radius": 1.65,
+                "target_normalized": [
+                  0,
+                  0,
+                  0
+                ]
+              }
+            ],
+            "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+            "reduced_motion": "Cut directly to final keyframe."
+          },
+          "collision_certified": false,
+          "semantic_locator": null,
+          "transition": "CUT_AFTER_READY",
+          "reduced_motion": "final keyframe"
+        },
+        "sourceAudio": {
+          "direction": "Neutral ambience appropriate to a reviewed set; no film score.",
+          "audio_asset": null,
+          "default": "silent",
+          "rights": "original or cleared only",
+          "mix": "voice optional; no autoplay"
+        },
+        "geography": {
+          "place_id": "event:w25-s2",
+          "location_as_supplied": "Bus",
+          "model_status": "BLOCKING_ONLY",
+          "primary_asset": "set_train",
+          "source_unit": "w25"
+        },
+        "interaction": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+        "next": "w25-s3",
+        "previous": "w25-s1",
+        "related": [],
+        "art": [],
+        "status": "ART_UNBUILT",
+        "blockReason": null
+      },
+      "R15_scene_contract": {
+        "source": {
+          "id": "w25-s2",
+          "unit": "w25",
+          "title": "Shang-Chi and the Legend of the Ten Rings",
+          "kind": "observation",
+          "order": null,
+          "observation_index": 2,
+          "source_detail": "A passenger records the fight",
+          "source_cue": "Bus",
+          "source_page": 35,
+          "plot_source": "https://en.wikipedia.org/wiki/Shang-Chi_and_the_Legend_of_the_Ten_Rings#Plot",
+          "location": "Bus",
+          "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+          "model_status": "BLOCKING_ONLY",
+          "primary_asset": "set_train",
+          "related_props": [],
+          "other_associated_assets": [],
+          "manifest_asset_associations": [],
+          "preview": "qa/set_train.png",
+          "visible_set_policy": "Provisional study set_train; not an exact set. Preview in production mode only.",
+          "opening_frame": "Establish the full context with a readable horizon and one quiet focal zone. Proposed context: Bus.",
+          "camera_movement": "Arc gently toward the evidence zone; stop before revealing its annotation. R5 blocking direction: Wide setting or neutral production slate; small parallax arc toward cue marker for “A passenger records the fight”; pause for evidence, then allow explicit next.",
+          "hold_frame": "Keep a single visible marker and pause; no inferred character movement. Source focus: A passenger records the fight.",
+          "atmosphere": "Neutral ambience appropriate to a reviewed set; no film score.",
+          "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+          "exit_transition": "Companion observation gallery only; Next → w25-s3. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination). Never insert into recap chronology without editorial review.",
+          "build_requirements": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+          "source_links": [],
+          "next": "w25-s3",
+          "previous": "w25-s1",
+          "return": "w25",
+          "camera_blocking": {
+            "style": "Observation / context",
+            "duration_seconds": 4.5,
+            "easing": "smoothstep",
+            "lens_fov_deg": 47,
+            "keyframes": [
+              {
+                "time": 0,
+                "azimuth_rad": 0.65,
+                "elevation_rad": 0.42,
+                "distance_radius": 2.35,
+                "target_normalized": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "time": 2.9250000000000003,
+                "azimuth_rad": 0.25,
+                "elevation_rad": 0.24,
+                "distance_radius": 1.65,
+                "target_normalized": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "time": 4.5,
+                "azimuth_rad": 0.25,
+                "elevation_rad": 0.24,
+                "distance_radius": 1.65,
+                "target_normalized": [
+                  0,
+                  0,
+                  0
+                ]
+              }
+            ],
+            "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+            "reduced_motion": "Cut directly to final keyframe."
+          },
+          "shot_beats": [
+            {
+              "phase": "Establish",
+              "start": 0,
+              "end": 1.12
+            },
+            {
+              "phase": "Approach / focus",
+              "start": 1.12,
+              "end": 2.93
+            },
+            {
+              "phase": "Hold for visitor",
+              "start": 2.93,
+              "end": 4.5
+            }
+          ],
+          "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+          "camera_executable_status": "NOT_CERTIFIED_SEMANTIC_LOCATOR_OR_PATH",
+          "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+          "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+          "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+          "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+        },
+        "geography": {
+          "place_id": "event:w25-s2",
+          "location_as_supplied": "Bus",
+          "model_status": "BLOCKING_ONLY",
+          "primary_asset": "set_train",
+          "source_unit": "w25"
+        },
+        "state_id": "state:w25-s2",
+        "camera": {
+          "status": "BOUNDS_BLOCKING_DRAFT",
+          "asset": "set_train",
+          "source": {
+            "style": "Observation / context",
+            "duration_seconds": 4.5,
+            "easing": "smoothstep",
+            "lens_fov_deg": 47,
+            "keyframes": [
+              {
+                "time": 0,
+                "azimuth_rad": 0.65,
+                "elevation_rad": 0.42,
+                "distance_radius": 2.35,
+                "target_normalized": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "time": 2.9250000000000003,
+                "azimuth_rad": 0.25,
+                "elevation_rad": 0.24,
+                "distance_radius": 1.65,
+                "target_normalized": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "time": 4.5,
+                "azimuth_rad": 0.25,
+                "elevation_rad": 0.24,
+                "distance_radius": 1.65,
+                "target_normalized": [
+                  0,
+                  0,
+                  0
+                ]
+              }
+            ],
+            "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+            "reduced_motion": "Cut directly to final keyframe."
+          },
+          "collision_certified": false,
+          "semantic_locator": null,
+          "transition": "CUT_AFTER_READY",
+          "reduced_motion": "final keyframe"
+        },
+        "interaction": {
+          "title_gate": "w25",
+          "discover": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+          "next": "w25-s3",
+          "previous": "w25-s1",
+          "related": [],
+          "object_binding": "REVIEW_REQUIRED",
+          "return_policy": "restore prior event and camera; no implicit next"
+        },
+        "audio": {
+          "direction": "Neutral ambience appropriate to a reviewed set; no film score.",
+          "audio_asset": null,
+          "default": "silent",
+          "rights": "original or cleared only",
+          "mix": "voice optional; no autoplay"
+        },
+        "production_status": "NOT_RELEASE_READY"
+      },
+      "external_source_check": {
+        "url": "https://en.wikipedia.org/wiki/Shang-Chi_and_the_Legend_of_the_Ten_Rings#Plot",
+        "page_section": "Plot",
+        "line_reference": "238",
+        "corroboration": "The plot summary says Shang-Chi and Katy are attacked on a bus by Ten Rings assailants and a pendant is stolen.",
+        "scope_limit": "The plot summary does not describe the passenger recording detail; that remains an R15 source-record cue. It does not give a precise bus route, city, or exact bus design."
+      }
+    }
+  ]
+}
