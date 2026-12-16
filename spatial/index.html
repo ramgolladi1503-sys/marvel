@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Loreverse · Spatial review</title>
+<style>
+:root{color-scheme:dark;font:16px/1.55 system-ui,sans-serif;background:#050811;color:#e6edf8}
+*{box-sizing:border-box}body{margin:0}main{max-width:1100px;margin:auto;padding:clamp(20px,5vw,64px)}
+header{border-bottom:1px solid #334155;padding-bottom:24px}.eyebrow{color:#69d9e5;letter-spacing:.16em;text-transform:uppercase;font-size:.75rem;font-weight:700}
+h1{font-size:clamp(2rem,5vw,4rem);line-height:1.08;margin:.35em 0}h2{font-size:1.35rem}p{max-width:75ch}button,a{font:inherit}button{background:#143b48;color:#e6fbff;border:1px solid #59cbd8;border-radius:8px;padding:10px 16px;cursor:pointer}a{color:#82e1ef;overflow-wrap:anywhere}button:focus-visible,a:focus-visible{outline:3px solid #f2bd70;outline-offset:3px}
+#cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px;margin-top:24px}
+article{border:1px solid #304359;background:#0c1421;border-radius:14px;padding:20px;min-width:0}
+small,.muted{color:#aab9cb}.tag{color:#f2bd70;font-size:.8rem;font-weight:700}
+figure{margin:12px 0}img{display:block;width:100%;border-radius:8px}figcaption{font-size:.8rem;color:#aab9cb}details{margin-top:12px}code{overflow-wrap:anywhere;font-size:.8rem}ul{padding-left:22px}li{margin:5px 0}[hidden]{display:none!important}
+</style>
+</head>
+<body><main>
+<header><div class="eyebrow">Loreverse · Private review</div><h1>Spatial studies</h1>
+<p>Source-linked geometric studies and browser evidence. Each study requires separate spoiler consent. All studies await founder review.</p></header>
+<p class="muted">Select a study to reveal its title, source links and evidence. The review index does not grant production approval.</p>
+<section id="cards" aria-label="Spatial studies"></section>
+<p id="error" role="alert" hidden></p>
+<noscript>Enable JavaScript to reveal study details.</noscript>
+<script>
+'use strict';
+const slots = ['stark-workshop','asgard-crossing','new-york-2012','wakanda-exterior'];
+const cards=document.getElementById('cards');
+const el=(tag,text,cls)=>{const n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n};
+const link=(path,label)=>{const a=el('a',label);a.href='../'+path;return a};
+let manifestPromise;
+function manifest(){return manifestPromise??=fetch('manifest.json',{cache:'no-store',signal:AbortSignal.timeout(15000)}).then(r=>{if(!r.ok)throw Error('Manifest unavailable');return r.json()}).catch(e=>{manifestPromise=null;throw e})}
+slots.forEach((id,i)=>{
+ const card=el('article');cards.append(card);
+ function locked(){card.replaceChildren(el('div','Study '+(i+1),'eyebrow'),el('h2','Spoiler protected'));const b=el('button','Reveal study details');b.onclick=reveal;card.append(b)}
+ async function reveal(){
+  try{
+   const m=await manifest(),s=m.studies.find(x=>x.id===id);
+   if(!s){card.replaceChildren(el('div','Study '+(i+1),'eyebrow'),el('p','No verified study available yet.','muted'));return}
+   card.replaceChildren(el('div',s.eventIds.join(' · '),'eyebrow'),el('h2',s.sourceLocators[0].title),el('div','Founder approval pending','tag'));
+   const p=el('p',s.limitations.join(' '));card.append(p);
+   const nav=el('p');nav.append(link(s.viewer.path,'Open interactive study'));card.append(nav);
+   for(const c of s.evidence.captures){const f=el('figure'),im=el('img');im.alt='Browser capture for '+s.eventIds.join(', ');im.loading='lazy';im.src='../'+c.path;f.append(im,el('figcaption',c.path.split('/').pop()));card.append(f)}
+   const d=el('details');d.append(el('summary','Source, assets and verification'));
+   const list=el('ul');
+   function item(path,label){const li=el('li');li.append(link(path,label));list.append(li)}
+   item('data/R15_scene_contracts.json','Indexed source contracts');
+   item(s.contract.path,'Study contract');item(s.camera.path.path,'Camera sequence');
+   item(s.evidence.report.path,'Browser report');
+   if(s.validation)item(s.validation.path,'Geometry validation');
+   for(const a of [...s.assets,...s.editable,...s.renders]){item(a.path,a.path.split('/').pop());list.append(el('li','SHA-256 '+a.sha256,'muted'))}
+   for(const l of s.sourceLocators){list.append(el('li',l.id+' · source page '+l.source_page))}
+   d.append(list);card.append(d);
+   const b=el('button','Hide details');b.onclick=locked;card.append(b);
+  }catch(e){const error=document.getElementById('error');error.hidden=false;error.textContent='Review data unavailable. Check the local server and retry.'}
+ }
+ locked();
+});
+</script>
+</main></body></html>

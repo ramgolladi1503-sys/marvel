@@ -1,0 +1,878 @@
+{
+  "scope": "Human visual triage of existing contact sheets only. No full-resolution review or approval.",
+  "source": "data/R7_asset_manifest.json",
+  "rows": [
+    {
+      "id": "asgard",
+      "sourceSha256": "3129f4153bd9c99c199ac487a7bf98fd8ca81f5d3e965c349ddcffdfd0a481b9",
+      "contactSheet": "docs/preproduction/asset-review/sheet-01.png",
+      "priority": "P1",
+      "observed": "Waterfall strips appear detached in the second view; architecture reads small.",
+      "nextAction": "Review the landmark silhouette and ground connection at full size.",
+      "status": "CONTACT_SHEET_ONLY",
+      "approval": "NONE"
+    },
+    {
+      "id": "wakanda",
+      "sourceSha256": "629e6381c44c1fb273b4346416b05b98974b6cb47aaee21416953876681dff4a",
+      "contactSheet": "docs/preproduction/asset-review/sheet-01.png",
+      "priority": "P1",
+      "observed": "Mountain and building forms are simplified and low contrast.",
+      "nextAction": "Review skyline scale and layered terrain against approved references.",
+      "status": "CONTACT_SHEET_ONLY",
+      "approval": "NONE"
+    },
+    {
+      "id": "new_york_2012",
+      "sourceSha256": "121e16981917558827897aed663e02ef0439b42e384a9cc83ab93fdced07c6c4",
+      "contactSheet": "docs/preproduction/asset-review/sheet-01.png",
+      "priority": "P1",
+      "observed": "Repeated block towers and a floating disc dominate the silhouette.",
+      "nextAction": "Review street-level scale and state-specific skyline.",
+      "status": "CONTACT_SHEET_ONLY",
+      "approval": "NONE"
+    },
+    {
+      "id": "tva",
+      "sourceSha256": "58f68d639336bb93a56c978e7d45dddded992f51c936bbc0d9ecd830cdfc8efe",
+      "contactSheet": "docs/preproduction/asset-review/sheet-01.png",
+      "priority": "P2",
+      "observed": "The rear wall obscures the interior in the second view.",
+      "nextAction": "Check camera access and interior depth.",
+      "status": "CONTACT_SHEET_ONLY",
+      "approval": "NONE"
+    },
+    {
+      "id": "earth_828",
+      "sourceSha256": "1768f53b9de314be074d9c3e6d8378c2dcf5f66cd610689915bc6c330d9c64cf",
+      "contactSheet": "docs/preproduction/asset-review/sheet-01.png",
+      "priority": "P2",
+      "observed": "Repeated pale towers give little distinction at sheet scale.",
+      "nextAction": "Review the skyline and setting references.",
+      "status": "CONTACT_SHEET_ONLY",
+      "approval": "NONE"
+    },
+    {
+      "id": "malibu_house",
+      "sourceSha256": "92ee8bf103c9a792f49c44dbcba32919a111ae3f7d39604ebb9ebc65bd27464c",
+      "contactSheet": "docs/preproduction/asset-review/sheet-01.png",
+      "priority": "P2",
+      "observed": "A rectangular water plane extends beyond the landform.",
+      "nextAction": "Review shoreline continuity and camera framing.",
+      "status": "CONTACT_SHEET_ONLY",
+      "approval": "NONE"
+    },
+    {
+      "id": "stark_workshop",
+      "sourceSha256": "7ced51b793ab70d931b00dc4c11149eaba59089687a5d92a661bc20b88643e55",
+      "contactSheet": "docs/preproduction/asset-review/sheet-01.png",
+      "priority": "P1",
+      "observed": "Interior details are small and the side view closes off the room.",
+      "nextAction": "Review the event-specific close approach and set depth.",
+      "status": "CONTACT_SHEET_ONLY",
+      "approval": "NONE"
+    },
+    {
+      "id": "queens",
+      "sourceSha256": "f52aab49bb28b9412c641f134a09dce9c316608f2123b07583dd56e43e2dd79d",
+      "contactSheet": "docs/preproduction/asset-review/sheet-01.png",
+      "priority": "P2",
+      "observed": "Repeated red building blocks dominate both views.",
+      "nextAction": "Review street-level variation and continuity.",
+      "status": "CONTACT_SHEET_ONLY",
+      "approval": "NONE"
+    },
+    {
+      "id": "kamar_taj",
+      "sourceSha256": "cd362472e6ad4fa32c21b5df18ec7fbc014d17a41230ab7c02a194f93829bfbe",
+      "contactSheet": "docs/preproduction/asset-review/sheet-01.png",
+      "priority": "P2",
+      "observed": "Roof forms and mountain silhouettes are simplified.",
+      "nextAction": "Review architectural layers and arrival scale.",
+      "status": "CONTACT_SHEET_ONLY",
+      "approval": "NONE"
+    },
+    {
+      "id": "westview",
+      "sourceSha256": "02ece2b30661ee4e31d6c94d500fd43f4486e5902a2528baa059549c79bad058",
+      "contactSheet": "docs/preproduction/asset-review/sheet-01.png",
+      "priority": "P2",
+      "observed": "Housing repeats in a flat, evenly spaced pattern.",
+      "nextAction": "Review street variation and historical state.",
+      "status": "CONTACT_SHEET_ONLY",
+      "approval": "NONE"
+    },
+    {
+      "id": "knowhere",
+      "sourceSha256": "a19cb0f4f4614170a1b14b9ee202e9c1bbea4bf43bf7c12b1ebf4d85ab69cd5d",
+      "contactSheet": "docs/preproduction/asset-review/sheet-01.png",
+      "priority": "P2",
+      "observed": "The large shell has conspicuous dark openings.",
+      "nextAction": "Review surface continuity at full resolution.",
+      "status": "CONTACT_SHEET_ONLY",
+      "approval": "NONE"
+    },
+    {
+      "id": "xavier_school",
+      "sourceSha256": "b4747927d9ce7761dd6e431206e57eb032917f21edc74a6a1cfcab300e4998e8",
+      "contactSheet": "docs/preproduction/asset-review/sheet-01.png",
+      "priority": "P2",
+      "observed": "Sparse grounds and broad forms obscure finer architecture.",
+      "nextAction": "Review building and grounds scale.",
+      "status": "CONTACT_SHEET_ONLY",
+      "approval": "NONE"
+    },
+    {
+      "id": "quantum_realm",
+      "sourceSha256": "fffbee952a7ed2abe79ee088757b0bbfc32237174c7ab7916a9966c6cfbb5aad",
+      "contactSheet": "docs/preproduction/asset-review/sheet-02.png",
+      "priority": "P2",
+      "observed": "Bright forms cluster closely against a flat ground patch.",
+      "nextAction": "Review spatial depth and distinct color layers.",
+      "status": "CONTACT_SHEET_ONLY",
+      "approval": "NONE"
+    },
+    {
+      "id": "latveria",
+      "sourceSha256": "5e2c662d1980d9c76bd6e140859bd7c233cf04269a9d7b87b839ac702f0bdc55",
+      "contactSheet": "docs/preproduction/asset-review/sheet-02.png",
+      "priority": "P2",
+      "observed": "Castle and surrounding terrain are simplified silhouettes.",
+      "nextAction": "Review architectural identity and ground detail.",
+      "status": "CONTACT_SHEET_ONLY",
+      "approval": "NONE"
+    },
+    {
+      "id": "afghanistan_cave",
+      "sourceSha256": "5bf8644051abf39729de733b9400db6a9849401f2a734c7b6e662c84afe39eef",
+      "contactSheet": "docs/preproduction/asset-review/sheet-02.png",
+      "priority": "P1",
+      "observed": "Rock surfaces look angular and the floor reads flat.",
+      "nextAction": "Review interior lighting and close-range surface detail.",
+      "status": "CONTACT_SHEET_ONLY",
+      "approval": "NONE"
+    },
+    {
+      "id": "avengers_compound",
+      "sourceSha256": "0ea739f15edf575ce47351ef59de51ec4340077d5454d0fc9224677b9277f07a",
+      "contactSheet": "docs/preproduction/asset-review/sheet-02.png",
+      "priority": "P2",
+      "observed": "The building reads as a low repeated block.",
+      "nextAction": "Review facade articulation and event scale.",
+      "status": "CONTACT_SHEET_ONLY",
+      "approval": "NONE"
+    },
+    {
+      "id": "avengers_compound_ruined",
+      "sourceSha256": "f8f85486781b03cb983462549f963a014b38bba8b13ef9fb0d9115a6865518b3",
+      "contactSheet": "docs/preproduction/asset-review/sheet-02.png",
+      "priority": "P2",
+      "observed": "Small scattered forms read as a uniform debris field.",
+      "nextAction": "Review state-specific composition and material variation.",
+      "status": "CONTACT_SHEET_ONLY",
+      "approval": "NONE"
+    },
+    {
+      "id": "titan",
+      "sourceSha256": "538edcef1755c47c71f97795c6031cc8b374b17e669aaa0f9b9ff61572c05a04",
+      "contactSheet": "docs/preproduction/asset-review/sheet-02.png",
+      "priority": "P2",
+      "observed": "Arches stand above a thin, flat ground patch.",
+      "nextAction": "Review depth and environmental scale.",
+      "status": "CONTACT_SHEET_ONLY",
+      "approval": "NONE"
+    },
+    {
+      "id": "vormir",
+      "sourceSha256": "dcec3567aa28e2a2da5e1329e57143c913c915b1dd38c8057d77fe0ac99d0e5f",
+      "contactSheet": "docs/preproduction/asset-review/sheet-02.png",
+      "priority": "P2",
+      "observed": "Dark peaks dominate a sparse platform.",
+      "nextAction": "Review the focal setting and contrast.",
+      "status": "CONTACT_SHEET_ONLY",
+      "approval": "NONE"
+    },
+    {
+      "id": "thanos_garden",
+      "sourceSha256": "7c4b763fe8c9ac4acc9fc610aa8a5e1d60e95c5e5f4d4a7df80ff7b6fdd91e17",
+      "contactSheet": "docs/preproduction/asset-review/sheet-02.png",
+      "priority": "P2",
+      "observed": "The central structure is small against repeated peaks.",
+      "nextAction": "Review foreground and architecture scale.",
+      "status": "CONTACT_SHEET_ONLY",
+      "approval": "NONE"
+    },
+    {
+      "id": "stark_lakeside_cabin",
+      "sourceSha256": "0fa8e36a5ac6238c6372308439f5ab143958e05455aa323781ff76abc464b28a",
+      "contactSheet": "docs/preproduction/asset-review/sheet-02.png",
+      "priority": "P1",
+      "observed": "A rectangular water plane visibly exceeds the shoreline.",
+      "nextAction": "Review shore continuity and cabin context.",
+      "status": "CONTACT_SHEET_ONLY",
+      "approval": "NONE"
+    },
+    {
+      "id": "talokan",
+      "sourceSha256": "a74780c521f7de65185b9a3f647824a17730aceaf152c469e01f254d0ca2251d",
+      "contactSheet": "docs/preproduction/asset-review/sheet-02.png",
+      "priority": "P2",
+      "observed": "A large bright sphere dominates the distant settlement.",
+      "nextAction": "Review focal hierarchy and depth.",
+      "status": "CONTACT_SHEET_ONLY",
+      "approval": "NONE"
+    },
+    {
+      "id": "sokovia",
+      "sourceSha256": "a05d8cd4080f7195b19caf160e03c47abcc5fb0454eb1b882b5071d56ae5cec4",
+      "contactSheet": "docs/preproduction/asset-review/sheet-02.png",
+      "priority": "P2",
+      "observed": "Low red structures read as a compact block.",
+      "nextAction": "Review street variation and state.",
+      "status": "CONTACT_SHEET_ONLY",
+      "approval": "NONE"
+    },
+    {
+      "id": "sakaar",
+      "sourceSha256": "77ecb53aa03aeac75b6bea861591170ebb3ecc5c84497711f6048c70e649296e",
+      "contactSheet": "docs/preproduction/asset-review/sheet-02.png",
+      "priority": "P2",
+      "observed": "Tall colored blocks stand on a flat base.",
+      "nextAction": "Review urban scale and material diversity.",
+      "status": "CONTACT_SHEET_ONLY",
+      "approval": "NONE"
+    },
+    {
+      "id": "jotunheim",
+      "sourceSha256": "21b2d3ecfcece90cf02fadfb3d02f70143234a12c7ebb810137a953a88181784",
+      "contactSheet": "docs/preproduction/asset-review/sheet-03.png",
+      "priority": "P2",
+      "observed": "Blue peaks repeat across a shallow base.",
+      "nextAction": "Review terrain depth and surface variation.",
+      "status": "CONTACT_SHEET_ONLY",
+      "approval": "NONE"
+    },
+    {
+      "id": "xandar",
+      "sourceSha256": "acaeffa81180d4cb4fc92afb0f6b324004003adcec84c5dd2936f891d8c78220",
+      "contactSheet": "docs/preproduction/asset-review/sheet-03.png",
+      "priority": "P2",
+      "observed": "Repeated pale forms give the skyline a uniform rhythm.",
+      "nextAction": "Review distinct landmarks and scale.",
+      "status": "CONTACT_SHEET_ONLY",
+      "approval": "NONE"
+    },
+    {
+      "id": "sanctum",
+      "sourceSha256": "afd4c929c65e24e42ff5e20fbf3691fcacdc69dc3594f4dbfe0b4fa46cfbf1e9",
+      "contactSheet": "docs/preproduction/asset-review/sheet-03.png",
+      "priority": "P2",
+      "observed": "The back view is a mostly blank wall.",
+      "nextAction": "Review the open camera side and interior treatment.",
+      "status": "CONTACT_SHEET_ONLY",
+      "approval": "NONE"
+    },
+    {
+      "id": "leipzig_airport",
+      "sourceSha256": "ecabb09b40b969642f302af8614d97c01acd589851d9b24045b3ea791a00789b",
+      "contactSheet": "docs/preproduction/asset-review/sheet-03.png",
+      "priority": "P2",
+      "observed": "Broad flat slabs dominate the aerial view.",
+      "nextAction": "Review terminal scale and spatial context.",
+      "status": "CONTACT_SHEET_ONLY",
+      "approval": "NONE"
+    },
+    {
+      "id": "temporal_loom",
+      "sourceSha256": "f38a5eef5e9dfc8a98cef587a98a30bf563a36ac29a3632096e3a425c3f0c446",
+      "contactSheet": "docs/preproduction/asset-review/sheet-03.png",
+      "priority": "DEFERRED",
+      "observed": "Specialist review deferred.",
+      "nextAction": "No technical or visual promotion.",
+      "status": "DEFERRED",
+      "approval": "NONE"
+    },
+    {
+      "id": "statesman",
+      "sourceSha256": "8d46e8268b271ac7be2ce825453d76878f52dc26e4edfc4336671d7e367ad2ff",
+      "contactSheet": "docs/preproduction/asset-review/sheet-03.png",
+      "priority": "P2",
+      "observed": "The silhouette is compact with limited surface detail at sheet scale.",
+      "nextAction": "Review material and silhouette at full size.",
+      "status": "CONTACT_SHEET_ONLY",
+      "approval": "NONE"
+    },
+    {
+      "id": "sanctuary_ii",
+      "sourceSha256": "671b5dd2d35b94023925b699e2cd4e0708ea5153b839a75d48a09035bff57dc4",
+      "contactSheet": "docs/preproduction/asset-review/sheet-03.png",
+      "priority": "DEFERRED",
+      "observed": "Specialist review deferred.",
+      "nextAction": "No technical or visual promotion.",
+      "status": "DEFERRED",
+      "approval": "NONE"
+    },
+    {
+      "id": "benatar",
+      "sourceSha256": "8d84aad8d4b6bb670c8dc7399012872afe92b3b25791652d971cec93097bd75b",
+      "contactSheet": "docs/preproduction/asset-review/sheet-03.png",
+      "priority": "P2",
+      "observed": "The silhouette reads as a smooth compact form.",
+      "nextAction": "Review surface depth at full size.",
+      "status": "CONTACT_SHEET_ONLY",
+      "approval": "NONE"
+    },
+    {
+      "id": "dark_dimension",
+      "sourceSha256": "34d9368e0510b68b752bba1acd08b2d917fe189f59a9902174b98578a06373cc",
+      "contactSheet": "docs/preproduction/asset-review/sheet-03.png",
+      "priority": "P2",
+      "observed": "Colored clusters overlap against a small base.",
+      "nextAction": "Review depth and focal hierarchy.",
+      "status": "CONTACT_SHEET_ONLY",
+      "approval": "NONE"
+    },
+    {
+      "id": "arc_reactor",
+      "sourceSha256": "4900146a74aaf875ce4256f1d67cd816e8284d704fa65a5824170a02a6bc8f78",
+      "contactSheet": "docs/preproduction/asset-review/sheet-03.png",
+      "priority": "DEFERRED",
+      "observed": "Standalone prop review deferred.",
+      "nextAction": "No technical or visual promotion.",
+      "status": "DEFERRED",
+      "approval": "NONE"
+    },
+    {
+      "id": "jarvis_interface",
+      "sourceSha256": "2efdbba26b01929128029b63710508e292f0a9570af5a99482eb5096a6026a8b",
+      "contactSheet": "docs/preproduction/asset-review/sheet-03.png",
+      "priority": "DEFERRED",
+      "observed": "Standalone prop review deferred.",
+      "nextAction": "No technical or visual promotion.",
+      "status": "DEFERRED",
+      "approval": "NONE"
+    },
+    {
+      "id": "iron_armor_display",
+      "sourceSha256": "b3d76e696bfc60827b03692f1de1f13009e9cadb77e6cb04098f0550a2d852e4",
+      "contactSheet": "docs/preproduction/asset-review/sheet-03.png",
+      "priority": "DEFERRED",
+      "observed": "Specialist review deferred.",
+      "nextAction": "No technical or visual promotion.",
+      "status": "DEFERRED",
+      "approval": "NONE"
+    },
+    {
+      "id": "mjolnir",
+      "sourceSha256": "e5e94d0e3b4012c8811959d4b9da0e4e0f1322a3b92f559b7bdf750596f25503",
+      "contactSheet": "docs/preproduction/asset-review/sheet-04.png",
+      "priority": "DEFERRED",
+      "observed": "Specialist review deferred.",
+      "nextAction": "No technical or visual promotion.",
+      "status": "DEFERRED",
+      "approval": "NONE"
+    },
+    {
+      "id": "stormbreaker",
+      "sourceSha256": "a0c45c5913eb27994c3c9a001753ee6c204fe68c0b5e048a7a2671997d04255e",
+      "contactSheet": "docs/preproduction/asset-review/sheet-04.png",
+      "priority": "DEFERRED",
+      "observed": "Specialist review deferred.",
+      "nextAction": "No technical or visual promotion.",
+      "status": "DEFERRED",
+      "approval": "NONE"
+    },
+    {
+      "id": "captain_shield",
+      "sourceSha256": "7e5bcb100d58fa81b7ef969b15d46e8bd60fc148588391f6d716968c2eb57fee",
+      "contactSheet": "docs/preproduction/asset-review/sheet-04.png",
+      "priority": "DEFERRED",
+      "observed": "Specialist review deferred.",
+      "nextAction": "No technical or visual promotion.",
+      "status": "DEFERRED",
+      "approval": "NONE"
+    },
+    {
+      "id": "tesseract",
+      "sourceSha256": "e15637413b00129b7273d111b9d144112df188a39334da514afa5cece995e6a9",
+      "contactSheet": "docs/preproduction/asset-review/sheet-04.png",
+      "priority": "DEFERRED",
+      "observed": "Standalone prop review deferred.",
+      "nextAction": "No technical or visual promotion.",
+      "status": "DEFERRED",
+      "approval": "NONE"
+    },
+    {
+      "id": "infinity_gauntlet",
+      "sourceSha256": "02bb830d0addd5e099dbfb77b086f5450a17cf9a7be5eb1328f78ddac25be3e9",
+      "contactSheet": "docs/preproduction/asset-review/sheet-04.png",
+      "priority": "DEFERRED",
+      "observed": "Specialist review deferred.",
+      "nextAction": "No technical or visual promotion.",
+      "status": "DEFERRED",
+      "approval": "NONE"
+    },
+    {
+      "id": "eye_of_agamotto",
+      "sourceSha256": "97da11b94dc696d178efc8d85d39944f713a5e653379e48f577abbf57d1f34ef",
+      "contactSheet": "docs/preproduction/asset-review/sheet-04.png",
+      "priority": "DEFERRED",
+      "observed": "Standalone prop review deferred.",
+      "nextAction": "No technical or visual promotion.",
+      "status": "DEFERRED",
+      "approval": "NONE"
+    },
+    {
+      "id": "quantum_platform",
+      "sourceSha256": "26d0ec8bdca8499feb7e54df8de45fd13e7a562839cc371c5ec492267ddf7bc3",
+      "contactSheet": "docs/preproduction/asset-review/sheet-04.png",
+      "priority": "DEFERRED",
+      "observed": "Standalone prop review deferred.",
+      "nextAction": "No technical or visual promotion.",
+      "status": "DEFERRED",
+      "approval": "NONE"
+    },
+    {
+      "id": "portal_ring",
+      "sourceSha256": "852195eff34e5f9df36f4f5f79f302e9f1d1af3b5c36748802dac6c2f48ff583",
+      "contactSheet": "docs/preproduction/asset-review/sheet-04.png",
+      "priority": "DEFERRED",
+      "observed": "Standalone prop review deferred.",
+      "nextAction": "No technical or visual promotion.",
+      "status": "DEFERRED",
+      "approval": "NONE"
+    },
+    {
+      "id": "timeline_tree",
+      "sourceSha256": "42400188d115b454062254d7c867cc7c59a764e346166c2d92e292a2a419da16",
+      "contactSheet": "docs/preproduction/asset-review/sheet-04.png",
+      "priority": "DEFERRED",
+      "observed": "Standalone prop review deferred.",
+      "nextAction": "No technical or visual promotion.",
+      "status": "DEFERRED",
+      "approval": "NONE"
+    },
+    {
+      "id": "bifrost_observatory",
+      "sourceSha256": "34be05a8e19ca7320f1c3dc6f3573e034b7cc1048b80435c4c8a1e569f11987d",
+      "contactSheet": "docs/preproduction/asset-review/sheet-04.png",
+      "priority": "P2",
+      "observed": "Pavilion and path read as simple isolated forms.",
+      "nextAction": "Review architecture scale and surrounding context.",
+      "status": "CONTACT_SHEET_ONLY",
+      "approval": "NONE"
+    },
+    {
+      "id": "wakanda_battlefield",
+      "sourceSha256": "3bdd2f837f04d335412f7ec32b7eb3af102fb102b765ec8d80adfb6ba3919877",
+      "contactSheet": "docs/preproduction/asset-review/sheet-04.png",
+      "priority": "P2",
+      "observed": "Ground reads as a shallow green layered patch.",
+      "nextAction": "Review landscape depth and state-specific continuity.",
+      "status": "CONTACT_SHEET_ONLY",
+      "approval": "NONE"
+    },
+    {
+      "id": "wakanda_coast",
+      "sourceSha256": "6dc056724a8d3b4cc05fcc2f14a30f5ef2720b7e4591052917324ab209be9cdf",
+      "contactSheet": "docs/preproduction/asset-review/sheet-04.png",
+      "priority": "P2",
+      "observed": "Rectangular water extends beyond the landform.",
+      "nextAction": "Review coastline and water continuity.",
+      "status": "CONTACT_SHEET_ONLY",
+      "approval": "NONE"
+    },
+    {
+      "id": "stark_expo",
+      "sourceSha256": "3ed3e007d19a641315e6b655a5150f166ebcecac6891f7c06183acc83096957e",
+      "contactSheet": "docs/preproduction/asset-review/sheet-05.png",
+      "priority": "P2",
+      "observed": "The central dome sits on a broad plain platform.",
+      "nextAction": "Review pavilion scale and surrounding context.",
+      "status": "CONTACT_SHEET_ONLY",
+      "approval": "NONE"
+    },
+    {
+      "id": "shield_helicarrier",
+      "sourceSha256": "c707681a8b6b566113811590b8cf86587fb0361b79c85234ee729c62bb69304b",
+      "contactSheet": "docs/preproduction/asset-review/sheet-05.png",
+      "priority": "DEFERRED",
+      "observed": "Specialist review deferred.",
+      "nextAction": "No technical or visual promotion.",
+      "status": "DEFERRED",
+      "approval": "NONE"
+    },
+    {
+      "id": "pym_lab",
+      "sourceSha256": "4f5f15d6f63db273184fea50ea2b18dcc29fe6188f8af1582227cd2f35f47fc6",
+      "contactSheet": "docs/preproduction/asset-review/sheet-05.png",
+      "priority": "P2",
+      "observed": "The interior reads as a small open platform with sparse context.",
+      "nextAction": "Review room depth and camera access.",
+      "status": "CONTACT_SHEET_ONLY",
+      "approval": "NONE"
+    },
+    {
+      "id": "new_asgard",
+      "sourceSha256": "170243a0d110f0bfb866dd9e58c840fd9dc192695dd1e77e288cc859bd762fa3",
+      "contactSheet": "docs/preproduction/asset-review/sheet-05.png",
+      "priority": "P2",
+      "observed": "Water plane extends beyond the shoreline.",
+      "nextAction": "Review coastal continuity and architecture scale.",
+      "status": "CONTACT_SHEET_ONLY",
+      "approval": "NONE"
+    },
+    {
+      "id": "morag",
+      "sourceSha256": "c5e2fa7bbc71c6dd894df2ba92d69237bc28ce1d75894f9e23b9c65214b9419b",
+      "contactSheet": "docs/preproduction/asset-review/sheet-05.png",
+      "priority": "P2",
+      "observed": "Sparse upright forms stand on a thin irregular patch.",
+      "nextAction": "Review depth and foreground framing.",
+      "status": "CONTACT_SHEET_ONLY",
+      "approval": "NONE"
+    },
+    {
+      "id": "ego_planet",
+      "sourceSha256": "436582eff687c80e4644a5e7e3ed2cf59ecdd9f39cd19513f08f130e2419e1eb",
+      "contactSheet": "docs/preproduction/asset-review/sheet-05.png",
+      "priority": "P2",
+      "observed": "Bright rounded clusters dominate a flat patch.",
+      "nextAction": "Review scale and material variation.",
+      "status": "CONTACT_SHEET_ONLY",
+      "approval": "NONE"
+    },
+    {
+      "id": "wundagore",
+      "sourceSha256": "80ab0c634ee43a67b90b7e3edeb6e284f409904c121bc94be789a325148d630e",
+      "contactSheet": "docs/preproduction/asset-review/sheet-05.png",
+      "priority": "P2",
+      "observed": "Repeated peaks enclose a small central form.",
+      "nextAction": "Review layered terrain and silhouette.",
+      "status": "CONTACT_SHEET_ONLY",
+      "approval": "NONE"
+    },
+    {
+      "id": "collector_chamber",
+      "sourceSha256": "c5d0e96d960db605dcfa778991c2637c0fdadea745edd25991fb264fa7217f7f",
+      "contactSheet": "docs/preproduction/asset-review/sheet-05.png",
+      "priority": "P2",
+      "observed": "Repeated small forms line one wall of an open room.",
+      "nextAction": "Review spatial variation and interior depth.",
+      "status": "CONTACT_SHEET_ONLY",
+      "approval": "NONE"
+    },
+    {
+      "id": "universe_stage",
+      "sourceSha256": "86e4c9a12d1d227f84faecb02ee4bd9b71b7e42aaa776bb02364cac1a8376663",
+      "contactSheet": "docs/preproduction/asset-review/sheet-05.png",
+      "priority": "P1",
+      "observed": "The contact-sheet tile appears empty in both views.",
+      "nextAction": "Check source capture framing and visibility before reuse.",
+      "status": "CONTACT_SHEET_ONLY",
+      "approval": "NONE"
+    },
+    {
+      "id": "set_airport",
+      "sourceSha256": "8e353aadf9d8c61301e53b1ac91c2dfc3a0ccbd2082f5ca7a061fe2feed9b9ef",
+      "contactSheet": "docs/preproduction/asset-review/sheet-05.png",
+      "priority": "P2",
+      "observed": "The runway reads as a flat strip with sparse structures.",
+      "nextAction": "Review terminal context and scale.",
+      "status": "CONTACT_SHEET_ONLY",
+      "approval": "NONE"
+    },
+    {
+      "id": "set_apartment",
+      "sourceSha256": "04d9328bcdb63eb13966470c78e588342a8cc36c20167858d9acbfea83e26371",
+      "contactSheet": "docs/preproduction/asset-review/sheet-05.png",
+      "priority": "P2",
+      "observed": "Simple walls and boxes dominate the cutaway.",
+      "nextAction": "Review room dressing and camera access.",
+      "status": "CONTACT_SHEET_ONLY",
+      "approval": "NONE"
+    },
+    {
+      "id": "set_arena",
+      "sourceSha256": "4b851f573583bbcc25d1e3ae9a57404691cb0e32e93c9fd08d927644eef27c80",
+      "contactSheet": "docs/preproduction/asset-review/sheet-05.png",
+      "priority": "P2",
+      "observed": "The platform and concentric forms dominate the view.",
+      "nextAction": "Review seating depth and scale.",
+      "status": "CONTACT_SHEET_ONLY",
+      "approval": "NONE"
+    },
+    {
+      "id": "set_cavern",
+      "sourceSha256": "96d39304b3c3d7fb33dfcf9748f4dff40dffcf79cc2fa2a06a1cf98bbf7d7d60",
+      "contactSheet": "docs/preproduction/asset-review/sheet-06.png",
+      "priority": "P2",
+      "observed": "Rock clusters sit on a flat rectangular base.",
+      "nextAction": "Review ceiling, floor and interior framing.",
+      "status": "CONTACT_SHEET_ONLY",
+      "approval": "NONE"
+    },
+    {
+      "id": "set_cell",
+      "sourceSha256": "b2787d3dad20531112bcd7259d8e8240d1aa7cfc82f54fe7f70fafa49d788a7e",
+      "contactSheet": "docs/preproduction/asset-review/sheet-06.png",
+      "priority": "P2",
+      "observed": "The side view obscures the small interior.",
+      "nextAction": "Review camera clearance and set dressing.",
+      "status": "CONTACT_SHEET_ONLY",
+      "approval": "NONE"
+    },
+    {
+      "id": "set_cemetery",
+      "sourceSha256": "ed22b2a0c43407e5b6eb67e0715638504efe761da8bff66047f56c7907cfee51",
+      "contactSheet": "docs/preproduction/asset-review/sheet-06.png",
+      "priority": "P2",
+      "observed": "Rows repeat across a flat ground plane.",
+      "nextAction": "Review landscape variation and depth.",
+      "status": "CONTACT_SHEET_ONLY",
+      "approval": "NONE"
+    },
+    {
+      "id": "set_coast",
+      "sourceSha256": "244c9c61a1d8707fd92ac4a40fbae831e8f87ae3bc517998bf539e010b711dcd",
+      "contactSheet": "docs/preproduction/asset-review/sheet-06.png",
+      "priority": "P2",
+      "observed": "Water and ground meet at a hard straight edge.",
+      "nextAction": "Review shoreline continuity.",
+      "status": "CONTACT_SHEET_ONLY",
+      "approval": "NONE"
+    },
+    {
+      "id": "set_court",
+      "sourceSha256": "944ca5a27f8c0122b8ddb7315a0fc94ebae910b8e8598e3c4075a29027c8ea6b",
+      "contactSheet": "docs/preproduction/asset-review/sheet-06.png",
+      "priority": "P2",
+      "observed": "Repeated seating and a wall obscure the side view.",
+      "nextAction": "Review sightlines and architectural detail.",
+      "status": "CONTACT_SHEET_ONLY",
+      "approval": "NONE"
+    },
+    {
+      "id": "set_diner",
+      "sourceSha256": "64b136c32a460df963a2c240d851affeea99890d67c2436648fe6c2008b1229f",
+      "contactSheet": "docs/preproduction/asset-review/sheet-06.png",
+      "priority": "P2",
+      "observed": "Repeated furniture reads small behind a side wall.",
+      "nextAction": "Review interior dressing and camera access.",
+      "status": "CONTACT_SHEET_ONLY",
+      "approval": "NONE"
+    },
+    {
+      "id": "set_factory",
+      "sourceSha256": "dc613e4fff6dd3bcbfb0b76c0bb6363cb599ab84982733cedc9f43c0d95dfcd1",
+      "contactSheet": "docs/preproduction/asset-review/sheet-06.png",
+      "priority": "P2",
+      "observed": "Repeated structures dominate and the side wall occludes them.",
+      "nextAction": "Review interior variation and sightlines.",
+      "status": "CONTACT_SHEET_ONLY",
+      "approval": "NONE"
+    },
+    {
+      "id": "set_farm",
+      "sourceSha256": "54c474fa96994147aae43578547bb9ff3ddf74d3f9518dec3047380509d70f18",
+      "contactSheet": "docs/preproduction/asset-review/sheet-06.png",
+      "priority": "P2",
+      "observed": "Crop rows and a small building sit on a flat base.",
+      "nextAction": "Review ground variation and building scale.",
+      "status": "CONTACT_SHEET_ONLY",
+      "approval": "NONE"
+    },
+    {
+      "id": "set_forest",
+      "sourceSha256": "260827969ac4ef28f6efce6bf7afaf2ee8d65d8f75767c5954799d7fe0f73481",
+      "contactSheet": "docs/preproduction/asset-review/sheet-06.png",
+      "priority": "P2",
+      "observed": "Rounded canopy clusters repeat across the ground.",
+      "nextAction": "Review canopy variation and path depth.",
+      "status": "CONTACT_SHEET_ONLY",
+      "approval": "NONE"
+    },
+    {
+      "id": "set_gallery",
+      "sourceSha256": "b350c99932fdd7aec6784c214b1d551cb53f1abe2abd36014ea8d2adfe71c1a9",
+      "contactSheet": "docs/preproduction/asset-review/sheet-06.png",
+      "priority": "P2",
+      "observed": "Small displays sit in a broad plain room.",
+      "nextAction": "Review display hierarchy and viewing access.",
+      "status": "CONTACT_SHEET_ONLY",
+      "approval": "NONE"
+    },
+    {
+      "id": "set_hospital",
+      "sourceSha256": "0be544722642f2ec61b2a596f2d610b63ba5337923e5688fdbc8e295ca2f57e8",
+      "contactSheet": "docs/preproduction/asset-review/sheet-06.png",
+      "priority": "P2",
+      "observed": "Repeated beds are visible only from the open side.",
+      "nextAction": "Review interior scale and camera clearance.",
+      "status": "CONTACT_SHEET_ONLY",
+      "approval": "NONE"
+    },
+    {
+      "id": "set_lab",
+      "sourceSha256": "175636738556dd7d6dba341556fdb0c4265b30f5024fd34bde785d13891c8d9f",
+      "contactSheet": "docs/preproduction/asset-review/sheet-06.png",
+      "priority": "P2",
+      "observed": "Repeated stations are obscured by the side wall.",
+      "nextAction": "Review room depth and sightlines.",
+      "status": "CONTACT_SHEET_ONLY",
+      "approval": "NONE"
+    },
+    {
+      "id": "set_office",
+      "sourceSha256": "734f674dce22f2cb8dce92b1c4c6b5eb6fcd17313860a3165052154ea3c895d0",
+      "contactSheet": "docs/preproduction/asset-review/sheet-07.png",
+      "priority": "P2",
+      "observed": "Desk-like forms repeat and the side wall blocks the room.",
+      "nextAction": "Review dressing and camera access.",
+      "status": "CONTACT_SHEET_ONLY",
+      "approval": "NONE"
+    },
+    {
+      "id": "set_ruins",
+      "sourceSha256": "054cfc0709dd0df7d8e04fb00c39c1b929a531fd2eb0379e137fcd4daa8af33c",
+      "contactSheet": "docs/preproduction/asset-review/sheet-07.png",
+      "priority": "P2",
+      "observed": "Scattered blocks rest on a flat rectangular base.",
+      "nextAction": "Review depth and surface continuity.",
+      "status": "CONTACT_SHEET_ONLY",
+      "approval": "NONE"
+    },
+    {
+      "id": "set_school",
+      "sourceSha256": "4a978cfb68adb010d006aa26024434cf9ba1ce7e053de5a4fb2667b432714635",
+      "contactSheet": "docs/preproduction/asset-review/sheet-07.png",
+      "priority": "P2",
+      "observed": "Repeated rows fill the room and the side view is occluded.",
+      "nextAction": "Review sightlines and variation.",
+      "status": "CONTACT_SHEET_ONLY",
+      "approval": "NONE"
+    },
+    {
+      "id": "set_spacecraft",
+      "sourceSha256": "6b3ba774f867cdb52a95292bd8f0e85b8c41890f2bd7f2e49dc26c31fdedc9f7",
+      "contactSheet": "docs/preproduction/asset-review/sheet-07.png",
+      "priority": "P2",
+      "observed": "The central interior form is partly hidden in the side view.",
+      "nextAction": "Review room depth and camera access.",
+      "status": "CONTACT_SHEET_ONLY",
+      "approval": "NONE"
+    },
+    {
+      "id": "set_street",
+      "sourceSha256": "b5d03d86838b738154736994db495b28649d9777f20115be5ed032894715d066",
+      "contactSheet": "docs/preproduction/asset-review/sheet-07.png",
+      "priority": "P2",
+      "observed": "Repeated red blocks form a compact street.",
+      "nextAction": "Review facade variation and street scale.",
+      "status": "CONTACT_SHEET_ONLY",
+      "approval": "NONE"
+    },
+    {
+      "id": "set_temple",
+      "sourceSha256": "38d29bd32f8fa34fd7dd18f8464b6209182cdcad247de4e67ea99e563df968ab",
+      "contactSheet": "docs/preproduction/asset-review/sheet-07.png",
+      "priority": "P2",
+      "observed": "The structure is small on a broad flat base.",
+      "nextAction": "Review architectural scale and surroundings.",
+      "status": "CONTACT_SHEET_ONLY",
+      "approval": "NONE"
+    },
+    {
+      "id": "set_train",
+      "sourceSha256": "8c9e38df45b6bce26edcd984618dcc237010a3df0414a7cd31b6d6522ce06d21",
+      "contactSheet": "docs/preproduction/asset-review/sheet-07.png",
+      "priority": "P2",
+      "observed": "Two broad forms occupy an otherwise plain base.",
+      "nextAction": "Review interior or exterior context.",
+      "status": "CONTACT_SHEET_ONLY",
+      "approval": "NONE"
+    },
+    {
+      "id": "set_venue",
+      "sourceSha256": "7ede1158d72d238ad4a35b2ed5a31c721dbf269828db0cce31cb9f3ba43ea749",
+      "contactSheet": "docs/preproduction/asset-review/sheet-07.png",
+      "priority": "P2",
+      "observed": "Seating repeats across a room with an occluded side view.",
+      "nextAction": "Review stage sightlines and spatial depth.",
+      "status": "CONTACT_SHEET_ONLY",
+      "approval": "NONE"
+    },
+    {
+      "id": "early_electromagnet",
+      "sourceSha256": "acae16facb4eb0ec9c1ebbf4055ef35294a15a08c6ea8de56586870e11cc71d9",
+      "contactSheet": "docs/preproduction/asset-review/sheet-07.png",
+      "priority": "DEFERRED",
+      "observed": "Standalone prop review deferred.",
+      "nextAction": "No technical or visual promotion.",
+      "status": "DEFERRED",
+      "approval": "NONE"
+    },
+    {
+      "id": "framed_reactor_study",
+      "sourceSha256": "688fbee7fd478a61ed2dd620967653db65d336814450916accd6af7a66acf64b",
+      "contactSheet": "docs/preproduction/asset-review/sheet-07.png",
+      "priority": "DEFERRED",
+      "observed": "Standalone prop review deferred.",
+      "nextAction": "No technical or visual promotion.",
+      "status": "DEFERRED",
+      "approval": "NONE"
+    },
+    {
+      "id": "element_apparatus_study",
+      "sourceSha256": "9403ff635c180ec2d0964867f39852dca0f291e744a044d75c24336dde4e49a3",
+      "contactSheet": "docs/preproduction/asset-review/sheet-07.png",
+      "priority": "DEFERRED",
+      "observed": "Standalone prop review deferred.",
+      "nextAction": "No technical or visual promotion.",
+      "status": "DEFERRED",
+      "approval": "NONE"
+    },
+    {
+      "id": "memorial_reactor_study",
+      "sourceSha256": "b78e6b6f0e52a3d32fc0334cadc2ea74691698c0521645807911b76c309c8f19",
+      "contactSheet": "docs/preproduction/asset-review/sheet-07.png",
+      "priority": "DEFERRED",
+      "observed": "Standalone prop review deferred.",
+      "nextAction": "No technical or visual promotion.",
+      "status": "DEFERRED",
+      "approval": "NONE"
+    },
+    {
+      "id": "early_armour_study",
+      "sourceSha256": "697a7634dd1b30d9c5d433a2ebec812b8eb7f6059afe390324e000473eb484a9",
+      "contactSheet": "docs/preproduction/asset-review/sheet-08.png",
+      "priority": "DEFERRED",
+      "observed": "Specialist review deferred.",
+      "nextAction": "No technical or visual promotion.",
+      "status": "DEFERRED",
+      "approval": "NONE"
+    },
+    {
+      "id": "new_york_portal_off",
+      "sourceSha256": "d4faa7db2bdb6f45ccc5c91da7534f41c1fcd28c5d3d5ac504b30b8532e832bb",
+      "contactSheet": "docs/preproduction/asset-review/sheet-08.png",
+      "priority": "P1",
+      "observed": "Repeated skyline blocks read similarly to the other state.",
+      "nextAction": "Review state distinction and street-level context.",
+      "status": "CONTACT_SHEET_ONLY",
+      "approval": "NONE"
+    }
+  ],
+  "recommendedNext": [
+    "asgard",
+    "wakanda",
+    "new_york_2012",
+    "stark_workshop",
+    "afghanistan_cave"
+  ],
+  "limitations": [
+    "Contact-sheet scale cannot establish location fidelity or geometry quality.",
+    "Priorities are provisional and require full-size and source review.",
+    "Deferred items require a separate authorized review."
+  ]
+}

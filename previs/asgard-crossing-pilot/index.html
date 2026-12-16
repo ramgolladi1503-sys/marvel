@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Private crossing study</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<header><p class="eyebrow">Loreverse · private spatial study</p>
+<h1>Crossing comparison</h1>
+<p>Separate geometry states, shared camera. Creative and rights review remain open.</p></header>
+<section id="consent"><h2>Title permission</h2>
+<p>Allow the Thor film study to load.</p><button id="allow">Allow title and load</button></section>
+<section id="viewer" hidden>
+<div id="stage" tabindex="0" aria-label="Interactive crossing viewport">
+<canvas id="intact" aria-label="Intact geometry"></canvas>
+<canvas id="severed" aria-label="Severed geometry" hidden></canvas>
+<button id="marker" hidden aria-label="Reveal crossing consequence">Reveal</button>
+</div>
+<div class="controls">
+<button id="play">Play camera</button><button id="reset">Reset camera</button>
+<button id="compare" disabled>Show severed state</button>
+</div>
+<p id="status" role="status" aria-live="polite"></p>
+<p id="reveal" hidden></p>
+<p class="hint">Drag to orbit · scroll to zoom · arrow keys and +/− on the viewport.
+The comparison keeps the camera fixed.</p>
+</section>
+<p id="error" role="alert" hidden></p>
+</main>
+<script src="../../renderer.js"></script><script src="viewer.js"></script>
+</body></html>

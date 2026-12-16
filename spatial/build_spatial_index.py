@@ -1,0 +1,162 @@
+"""Build and verify the private spatial review manifest. No network access."""
+import argparse
+import hashlib
+import json
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+OUT = ROOT / "spatial/manifest.json"
+SOURCE = "data/R15_scene_contracts.json"
+
+
+def read(path):
+    return json.loads((ROOT / path).read_text())
+
+
+def digest(path):
+    h = hashlib.sha256()
+    with (ROOT / path).open("rb") as f:
+        for block in iter(lambda: f.read(1024 * 1024), b""):
+            h.update(block)
+    return h.hexdigest()
+
+
+def file_record(path):
+    p = (ROOT / path).resolve()
+    if not p.is_relative_to(ROOT) or not p.is_file():
+        raise ValueError(f"Missing or unsafe file {path}")
+    return {"path": path, "sha256": digest(path), "bytes": p.stat().st_size}
+
+
+def pinned(path, expected):
+    record = file_record(path)
+    if record["sha256"] != expected:
+        raise ValueError(f"Hash mismatch for {path}")
+    return record
+
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--check", action="store_true", help="Compare with the committed manifest")
+    args = parser.parse_args()
+    source = read(SOURCE)
+    source_hash = digest(SOURCE)
+    studies = []
+
+    def add(key, ids, pilot, contract, assets, rail, editable, limits, validation=None, renders=()):
+        data = read(contract)
+        if "sourceSha256" in data and data["sourceSha256"] != source_hash:
+            raise ValueError(f"Stale source contract {contract}")
+        for event in ids:
+            if event not in source:
+                raise ValueError(f"Unknown source event {event}")
+        if "sourceEvent" in data:
+            if data["sourceEvent"] != ids[0] or data["source"] != source[ids[0]]["source"]:
+                raise ValueError(f"Source mismatch {contract}")
+        evidence_path = f"{pilot}/evidence/browser-results.json"
+        evidence = read(evidence_path)
+        if evidence.get("status") != "PASS" or not all(evidence["checks"].values()):
+            raise ValueError(f"Unsuccessful browser evidence {evidence_path}")
+        captures = [
+            pinned(f"{pilot}/evidence/{name}.png", sha)
+            for name, sha in evidence["captures"].items()
+        ]
+        for a in assets:
+            if a["sha256"] not in json.dumps(evidence):
+                raise ValueError(f"Asset not represented in browser evidence {a['path']}")
+        validated = None
+        if validation:
+            v = read(validation)
+            if v["sourceEvent"] != ids[0]:
+                raise ValueError(f"Validation source mismatch {validation}")
+            validated = file_record(validation)
+        studies.append({
+            "id": key,
+            "eventIds": ids,
+            "sourceLocators": [
+                {k: source[e]["source"].get(k) for k in
+                 ("id", "unit", "title", "kind", "source_page", "plot_source")}
+                for e in ids
+            ],
+            "status": "PRIVATE_STUDY_REVIEW_REQUIRED",
+            "founderApproval": "NONE",
+            "viewer": file_record(f"{pilot}/index.html"),
+            "contract": file_record(contract),
+            "assets": [pinned(a["path"], a["sha256"]) for a in assets],
+            "editable": [file_record(p) for p in editable],
+            "camera": rail,
+            "evidence": {"report": file_record(evidence_path), "status": evidence["status"],
+                         "browser": evidence["browser"], "checks": evidence["checks"],
+                         "captures": captures},
+            "validation": validated,
+            "renders": [file_record(p) for p in renders],
+            "limitations": limits
+        })
+
+    stark = read("previs/stark-workshop-pilot/asset.json")
+    add("stark-workshop", ["w1-s2", "w1-s3"], "previs/stark-workshop-pilot",
+        "previs/stark-workshop-pilot/contract.json",
+        [{"path": stark["file"], "sha256": stark["sha256"]}],
+        {"type": "Executable blocking in viewer", "path": file_record("previs/stark-workshop-pilot/viewer.js"),
+         "note": "w1-s2 to w1-s3 explicit cut. Camera and marker are interpretive."},
+        ["spatial/stark-workshop/stark-workshop-editable.blend"],
+        ["Workshop blocking only. Actor staging and device action remain unapproved.",
+         "The next observation is not a completed depiction of the test."],
+        renders=[f"spatial/stark-workshop/cycles-frame-{n:02d}.png" for n in (1, 48, 72)])
+
+    asgard = read("previs/asgard-crossing-pilot/study.json")
+    add("asgard-crossing", ["w4-9"], "previs/asgard-crossing-pilot",
+        "previs/asgard-crossing-pilot/study.json", [{"path": a["file"], "sha256": a["sha256"]} for a in asgard["assets"].values()],
+        {"type": "Blender Z-up rail converted to glTF Y-up", "path": file_record(
+            "spatial/asgard-crossing/output/camera-rail.json"),
+         "note": "Same-pose state reveal. Camera path and geometry remain interpretive."},
+        ["spatial/asgard-crossing/output/asgard-crossing.blend"],
+        ["Two geometric states only. Narrative staging, scale and art direction need approval.",
+         "Camera collision and final production rendering are not certified."],
+        renders=[f"spatial/asgard-crossing/output/asgard-{state}.png" for state in ("intact", "severed")])
+
+    ny_report = ROOT / "previs/new-york-2012-pilot/evidence/browser-results.json"
+    if ny_report.exists():
+        ny = read("previs/new-york-2012-pilot/study.json")
+        add("new-york-2012", ["w6-8"], "previs/new-york-2012-pilot",
+            "previs/new-york-2012-pilot/study.json",
+            [{"path": ny["file"], "sha256": ny["sha256"]}],
+            {"type": "Blender Z-up rail converted to glTF Y-up", "path": file_record(
+                "spatial/new-york-2012/output/camera-rail.json"),
+             "note": "Skyline and tower locator only. Portal and people are unmodeled."},
+            ["spatial/new-york-2012/output/new-york-2012.blend"],
+            ["Interpretive skyline and tower locator only. Portal and people are unmodeled.",
+             "Visual fidelity, continuity and rights remain under review."],
+            validation="spatial/new-york-2012/validation.json",
+            renders=[f"spatial/new-york-2012/output/frame-{n:03d}.png" for n in (1, 48, 96)])
+
+    wakanda_report = ROOT / "previs/wakanda-exterior-pilot/evidence/browser-results.json"
+    if wakanda_report.exists():
+        w = read("previs/wakanda-exterior-pilot/study.json")
+        add("wakanda-exterior", ["w18-1"], "previs/wakanda-exterior-pilot",
+            "previs/wakanda-exterior-pilot/study.json",
+            [{"path": w["file"], "sha256": w["sha256"]}],
+            {"type": "Blender Z-up rail converted to glTF Y-up", "path": file_record(
+                "spatial/wakanda-exterior/camera-rail.json"),
+             "note": "Exterior context only. Ceremony and actors are unmodeled."},
+            ["spatial/wakanda-exterior/wakanda-exterior.blend"],
+            ["Interpretive exterior context only. Ceremony and actors remain unmodeled.",
+             "The next event has an explicit unavailable slate. Visual fidelity and rights remain under review."],
+            validation="spatial/wakanda-exterior/validation.json",
+            renders=[f"spatial/wakanda-exterior/cycles-{n:02d}.png" for n in (1, 36, 72)])
+
+    # Additional studies are admitted only when explicitly integrated with a validated report.
+    result = {"schemaVersion": 1, "source": pinned(SOURCE, source_hash),
+              "scope": "Private spatial pilots only; no production or founder approval implied.",
+              "studies": studies}
+    encoded = json.dumps(result, indent=2, ensure_ascii=False) + "\n"
+    if args.check:
+        if OUT.read_text() != encoded:
+            raise SystemExit("Manifest differs. Rebuild and review changes.")
+    else:
+        OUT.write_text(encoded)
+    print(f"PASS {len(studies)} studies, source, asset and capture hashes verified")
+
+
+if __name__ == "__main__":
+    main()

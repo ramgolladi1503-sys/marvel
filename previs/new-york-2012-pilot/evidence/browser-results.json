@@ -1,0 +1,40 @@
+{
+  "scope": "w6-8 skyline only",
+  "approval": "NONE",
+  "checks": {
+    "consentBeforeGeometry": true,
+    "drawAndFramebuffer": true,
+    "cameraPlayback": true,
+    "explicitInspectAndReturn": true,
+    "keyboardOrbit": true,
+    "reducedMotion": true,
+    "mobileFit": true
+  },
+  "captures": {
+    "01-establish": "158ce6f49216a88d039ae1b89f9ab1304601bb33830cd615e760a601132eca61",
+    "02-locator": "6984507a770f72c72fff05f39e271234d0e1193f9f4b1ce904b11aacdf8b9c72",
+    "03-mobile": "010e2bf03cc59cb9b397d6bb4f277683ab8ba16d9f9e8d7b5905e0c39c39fa62"
+  },
+  "browser": "159.0.8154.59",
+  "assetSha256": "8555acd10a8d40b0a03172c2573fa8e158bfaccf2bde48a3cf9b7d12ceaa614f",
+  "initial": {
+    "drawCalls": 36,
+    "triangles": 281812,
+    "glError": 0,
+    "nonclearPixels": 163878,
+    "checksum": 273649417,
+    "pose": {
+      "eye": [
+        21,
+        18,
+        31
+      ],
+      "target": [
+        0,
+        2.8,
+        -0.0
+      ]
+    }
+  },
+  "status": "PASS"
+}

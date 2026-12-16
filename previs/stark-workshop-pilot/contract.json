@@ -1,0 +1,237 @@
+{
+  "source": "data/R15_scene_contracts.json",
+  "sourceSha256": "fc720a899f5af9b02560a5c980d8ee314e7e271931b19e1f16c804b65aae6ed0",
+  "events": {
+    "w1-s2": {
+      "source": {
+        "id": "w1-s2",
+        "unit": "w1",
+        "title": "Iron Man (2008 film)",
+        "kind": "observation",
+        "order": null,
+        "observation_index": 2,
+        "source_detail": "Pepper replaces Tony’s chest device",
+        "source_cue": "Workshop",
+        "source_page": 11,
+        "plot_source": "https://en.wikipedia.org/wiki/Iron_Man_(2008_film)#Plot",
+        "location": "Workshop; reactor replacement",
+        "direction_status": "INDIVIDUALLY_AUTHORED_PROPOSAL",
+        "model_status": "AUTHORED_STUDY",
+        "primary_asset": "stark_workshop",
+        "related_props": [],
+        "other_associated_assets": [],
+        "manifest_asset_associations": [
+          "stark_workshop"
+        ],
+        "preview": "qa/stark_workshop.png",
+        "visible_set_policy": "Existing environment/asset study stark_workshop; event-specific staging, continuity and locator require review.",
+        "opening_frame": "Begin at workshop eye level facing a workbench, not an exterior island orbit.",
+        "camera_movement": "Dolly toward a reactor cradle; isolate two abstract device states for inspection without showing surgery.",
+        "hold_frame": "Hold on the stated discovery or consequence, then wait for an explicit visitor action.",
+        "atmosphere": "Restrained material illumination; no copied audio.",
+        "visitor_action": "Click Pepper's intervention marker, then inspect the reactor independently.",
+        "exit_transition": "Companion observation gallery only; Next → w1-s3. Same study retained; match framing only after history/state and locator review, otherwise use an explicit cut. Never insert into recap chronology without editorial review.",
+        "build_requirements": "Chest-device variants, cradle, actors and reviewed staging; no full-body injury depiction.",
+        "source_links": [],
+        "next": "w1-s3",
+        "previous": "w1-s1",
+        "return": "w1",
+        "camera_blocking": {
+          "style": "Artifact / mechanism",
+          "duration_seconds": 4.0,
+          "easing": "smoothstep",
+          "lens_fov_deg": 47,
+          "keyframes": [
+            {
+              "time": 0,
+              "azimuth_rad": 0.65,
+              "elevation_rad": 0.38,
+              "distance_radius": 2.4,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 2.6,
+              "azimuth_rad": 0.22,
+              "elevation_rad": 0.22,
+              "distance_radius": 1.18,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 4.0,
+              "azimuth_rad": 0.22,
+              "elevation_rad": 0.22,
+              "distance_radius": 1.18,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+          "reduced_motion": "Cut directly to final keyframe."
+        },
+        "shot_beats": [
+          {
+            "phase": "Establish",
+            "start": 0,
+            "end": 1.0
+          },
+          {
+            "phase": "Approach / focus",
+            "start": 1.0,
+            "end": 2.6
+          },
+          {
+            "phase": "Hold for visitor",
+            "start": 2.6,
+            "end": 4.0
+          }
+        ],
+        "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+        "camera_executable_status": "NOT_CERTIFIED_SEMANTIC_LOCATOR_OR_PATH",
+        "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+        "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+        "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+        "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+      },
+      "interaction": {
+        "title_gate": "w1",
+        "discover": "Click Pepper's intervention marker, then inspect the reactor independently.",
+        "next": "w1-s3",
+        "previous": "w1-s1",
+        "related": [],
+        "object_binding": "REVIEW_REQUIRED",
+        "return_policy": "restore prior event and camera; no implicit next"
+      },
+      "exit": "Companion observation gallery only; Next → w1-s3. Same study retained; match framing only after history/state and locator review, otherwise use an explicit cut. Never insert into recap chronology without editorial review.",
+      "productionStatus": "NOT_RELEASE_READY"
+    },
+    "w1-s3": {
+      "source": {
+        "id": "w1-s3",
+        "unit": "w1",
+        "title": "Iron Man (2008 film)",
+        "kind": "observation",
+        "order": null,
+        "observation_index": 3,
+        "source_detail": "Tony tests boot thrust",
+        "source_cue": "Garage",
+        "source_page": 11,
+        "plot_source": "https://en.wikipedia.org/wiki/Iron_Man_(2008_film)#Plot",
+        "location": "Garage / workshop",
+        "direction_status": "INDIVIDUALLY_AUTHORED_PROPOSAL",
+        "model_status": "AUTHORED_STUDY",
+        "primary_asset": "stark_workshop",
+        "related_props": [
+          "jarvis_interface",
+          "iron_armor_display"
+        ],
+        "other_associated_assets": [],
+        "manifest_asset_associations": [
+          "stark_workshop",
+          "jarvis_interface",
+          "iron_armor_display"
+        ],
+        "preview": "qa/stark_workshop.png",
+        "visible_set_policy": "Existing environment/asset study stark_workshop; event-specific staging, continuity and locator require review.",
+        "opening_frame": "Start at the garage floor, looking down the test area.",
+        "camera_movement": "Move laterally beside a boot-test rig; show a restrained light pulse and a static result marker, not an exact reenactment.",
+        "hold_frame": "Hold on the stated discovery or consequence, then wait for an explicit visitor action.",
+        "atmosphere": "Neutral ambience appropriate to a reviewed set; no film score.",
+        "visitor_action": "Click the boot rig to reveal the test; return to the workshop gallery.",
+        "exit_transition": "Companion observation gallery only; Next → w1-s4. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination). Never insert into recap chronology without editorial review.",
+        "build_requirements": "Boot rig, safe test-space geometry, Tony pose and trial animation.",
+        "source_links": [],
+        "next": "w1-s4",
+        "previous": "w1-s2",
+        "return": "w1",
+        "camera_blocking": {
+          "style": "Observation / context",
+          "duration_seconds": 4.5,
+          "easing": "smoothstep",
+          "lens_fov_deg": 47,
+          "keyframes": [
+            {
+              "time": 0,
+              "azimuth_rad": 0.65,
+              "elevation_rad": 0.42,
+              "distance_radius": 2.35,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 2.9250000000000003,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 4.5,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+          "reduced_motion": "Cut directly to final keyframe."
+        },
+        "shot_beats": [
+          {
+            "phase": "Establish",
+            "start": 0,
+            "end": 1.12
+          },
+          {
+            "phase": "Approach / focus",
+            "start": 1.12,
+            "end": 2.93
+          },
+          {
+            "phase": "Hold for visitor",
+            "start": 2.93,
+            "end": 4.5
+          }
+        ],
+        "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+        "camera_executable_status": "NOT_CERTIFIED_SEMANTIC_LOCATOR_OR_PATH",
+        "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+        "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+        "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+        "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+      },
+      "interaction": {
+        "title_gate": "w1",
+        "discover": "Click the boot rig to reveal the test; return to the workshop gallery.",
+        "next": "w1-s4",
+        "previous": "w1-s2",
+        "related": [],
+        "object_binding": "REVIEW_REQUIRED",
+        "return_policy": "restore prior event and camera; no implicit next"
+      },
+      "exit": "Companion observation gallery only; Next → w1-s4. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination). Never insert into recap chronology without editorial review.",
+      "productionStatus": "NOT_RELEASE_READY"
+    }
+  }
+}

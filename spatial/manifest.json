@@ -1,0 +1,459 @@
+{
+  "schemaVersion": 1,
+  "source": {
+    "path": "data/R15_scene_contracts.json",
+    "sha256": "fc720a899f5af9b02560a5c980d8ee314e7e271931b19e1f16c804b65aae6ed0",
+    "bytes": 15337661
+  },
+  "scope": "Private spatial pilots only; no production or founder approval implied.",
+  "studies": [
+    {
+      "id": "stark-workshop",
+      "eventIds": [
+        "w1-s2",
+        "w1-s3"
+      ],
+      "sourceLocators": [
+        {
+          "id": "w1-s2",
+          "unit": "w1",
+          "title": "Iron Man (2008 film)",
+          "kind": "observation",
+          "source_page": 11,
+          "plot_source": "https://en.wikipedia.org/wiki/Iron_Man_(2008_film)#Plot"
+        },
+        {
+          "id": "w1-s3",
+          "unit": "w1",
+          "title": "Iron Man (2008 film)",
+          "kind": "observation",
+          "source_page": 11,
+          "plot_source": "https://en.wikipedia.org/wiki/Iron_Man_(2008_film)#Plot"
+        }
+      ],
+      "status": "PRIVATE_STUDY_REVIEW_REQUIRED",
+      "founderApproval": "NONE",
+      "viewer": {
+        "path": "previs/stark-workshop-pilot/index.html",
+        "sha256": "dd6eb07da810ab7af463546970399ceb6acac41af84c8fe215fd4b82a42fd723",
+        "bytes": 1445
+      },
+      "contract": {
+        "path": "previs/stark-workshop-pilot/contract.json",
+        "sha256": "85923dc6b1e122393442de52ca20c4d3a5820f51020803135acb468cfb830ca4",
+        "bytes": 10404
+      },
+      "assets": [
+        {
+          "path": "spatial/stark-workshop/stark-workshop-detailed.glb",
+          "sha256": "edf45e64cc700277a172acc4246854f7fdac7529c5841a657147e778d208e2a9",
+          "bytes": 10655360
+        }
+      ],
+      "editable": [
+        {
+          "path": "spatial/stark-workshop/stark-workshop-editable.blend",
+          "sha256": "cf2fb4f047f77d4f523092d55616f2f83bfac3d087225382904d2d22d60d34b1",
+          "bytes": 6636940
+        }
+      ],
+      "camera": {
+        "type": "Executable blocking in viewer",
+        "path": {
+          "path": "previs/stark-workshop-pilot/viewer.js",
+          "sha256": "85422b62e57e2cf3622f259b3e780c32ff2414738d4195feca16e29b8a041f2d",
+          "bytes": 10020
+        },
+        "note": "w1-s2 to w1-s3 explicit cut. Camera and marker are interpretive."
+      },
+      "evidence": {
+        "report": {
+          "path": "previs/stark-workshop-pilot/evidence/browser-results.json",
+          "sha256": "6fd1d91fe30b857079366cbf536e643b38f6e8ee6619a78eeeb7197064f41997",
+          "bytes": 2001
+        },
+        "status": "PASS",
+        "browser": "159.0.8154.59",
+        "checks": {
+          "noGeometryBeforeConsent": true,
+          "realDrawAndFramebuffer": true,
+          "visibleTrianglePointerPicking": true,
+          "markerThenInspectGate": true,
+          "cameraPlaybackChangesFramebuffer": true,
+          "pointerOrbit": true,
+          "explicitCutAndReturn": true,
+          "noPageErrors": true,
+          "reducedMotionAndMobileFit": true
+        },
+        "captures": [
+          {
+            "path": "previs/stark-workshop-pilot/evidence/01-establish.png",
+            "sha256": "c4275d3f6406cc14363a8dc9a3b03b9e2c7f5d93dce36d24409136a9fcdd742e",
+            "bytes": 508683
+          },
+          {
+            "path": "previs/stark-workshop-pilot/evidence/02-inspected.png",
+            "sha256": "a79019c9b0058841c810c5b855b481c4bd5a1de4dc71d1022b3862a14f41751b",
+            "bytes": 535152
+          },
+          {
+            "path": "previs/stark-workshop-pilot/evidence/03-next-cut.png",
+            "sha256": "d5e10f06b1a3644f2e3dfe5881b2c9e0abf572444b8f2eb5af778511b0e9b956",
+            "bytes": 562321
+          }
+        ]
+      },
+      "validation": null,
+      "renders": [
+        {
+          "path": "spatial/stark-workshop/cycles-frame-01.png",
+          "sha256": "86023b299dc2f2992f650a9dc5d104497883c14b87d700a31c4978279aaa669e",
+          "bytes": 627986
+        },
+        {
+          "path": "spatial/stark-workshop/cycles-frame-48.png",
+          "sha256": "d8609ea509cbc27d36eda4b3ea9599720d5a6a4da783b3e8ba91539912e1d601",
+          "bytes": 627383
+        },
+        {
+          "path": "spatial/stark-workshop/cycles-frame-72.png",
+          "sha256": "4d9d52c85b93a81a3ead55a2b48d04e02877ba5784594b8db992d7de323e0037",
+          "bytes": 662190
+        }
+      ],
+      "limitations": [
+        "Workshop blocking only. Actor staging and device action remain unapproved.",
+        "The next observation is not a completed depiction of the test."
+      ]
+    },
+    {
+      "id": "asgard-crossing",
+      "eventIds": [
+        "w4-9"
+      ],
+      "sourceLocators": [
+        {
+          "id": "w4-9",
+          "unit": "w4",
+          "title": "Thor (film)",
+          "kind": "recap",
+          "source_page": 14,
+          "plot_source": "https://en.wikipedia.org/wiki/Thor_(film)#Plot"
+        }
+      ],
+      "status": "PRIVATE_STUDY_REVIEW_REQUIRED",
+      "founderApproval": "NONE",
+      "viewer": {
+        "path": "previs/asgard-crossing-pilot/index.html",
+        "sha256": "048da31df1111722532501f4c131c7b60aec16506a56bf4361edd86c82537376",
+        "bytes": 1419
+      },
+      "contract": {
+        "path": "previs/asgard-crossing-pilot/study.json",
+        "sha256": "043e30fc42181fd472f68e1b77ee0c297cb6a0e91b3af499dd600ef39f4a4e64",
+        "bytes": 6844
+      },
+      "assets": [
+        {
+          "path": "spatial/asgard-crossing/output/asgard-intact.glb",
+          "sha256": "e8cf9aab830e55a94f5f665daf80894b515b24ea4e7765655cd197d3d4c14b55",
+          "bytes": 10022364
+        },
+        {
+          "path": "spatial/asgard-crossing/output/asgard-severed.glb",
+          "sha256": "8c09a977a8a598d33edc49199b0c3540f19ff0594d91e8e2fbe65e3d8e1e6f2d",
+          "bytes": 10003124
+        }
+      ],
+      "editable": [
+        {
+          "path": "spatial/asgard-crossing/output/asgard-crossing.blend",
+          "sha256": "a8a07a4882d1e665ca1bf74bfcb2267206e48f3e961a08a9eac89e69e4f91a1a",
+          "bytes": 7901678
+        }
+      ],
+      "camera": {
+        "type": "Blender Z-up rail converted to glTF Y-up",
+        "path": {
+          "path": "spatial/asgard-crossing/output/camera-rail.json",
+          "sha256": "7a5fcd711b32bd4553dc57f499478c3e8ebe64d3bfa8f5bda7e91f47ba2a0afa",
+          "bytes": 668
+        },
+        "note": "Same-pose state reveal. Camera path and geometry remain interpretive."
+      },
+      "evidence": {
+        "report": {
+          "path": "previs/asgard-crossing-pilot/evidence/browser-results.json",
+          "sha256": "23d2dfc7582b2b66da665807616cf9c923cc252c382bc41543329ffae9c25117",
+          "bytes": 2015
+        },
+        "status": "PASS",
+        "browser": "159.0.8154.59",
+        "checks": {
+          "noStudyBeforeConsent": true,
+          "realIntactDrawAndFramebuffer": true,
+          "explicitRevealAndSamePoseDifferentFramebuffers": true,
+          "samePoseToggleBack": true,
+          "cameraPlaybackChangesFramebuffer": true,
+          "keyboardOrbit": true,
+          "noPageErrors": true,
+          "reducedMotionAndMobileFit": true
+        },
+        "captures": [
+          {
+            "path": "previs/asgard-crossing-pilot/evidence/01-intact.png",
+            "sha256": "6079049c5908f7d128c5c10abe1de2273eafd2d972aed714cb5278025fb6527e",
+            "bytes": 339705
+          },
+          {
+            "path": "previs/asgard-crossing-pilot/evidence/02-severed.png",
+            "sha256": "d02dc71b73c1e796aa5c5cb7781c18919db91672efecd0a1188e1b0d5f763e48",
+            "bytes": 346367
+          }
+        ]
+      },
+      "validation": null,
+      "renders": [
+        {
+          "path": "spatial/asgard-crossing/output/asgard-intact.png",
+          "sha256": "c9eacbe06be827f01b32832c6e0e049456bf404a5a534fc36b5c2b2a0c119c6e",
+          "bytes": 2147688
+        },
+        {
+          "path": "spatial/asgard-crossing/output/asgard-severed.png",
+          "sha256": "5d7bbb714ba6e36ec4f8176e5c156f1f9cfba791883ed6a532a71ddff6e90876",
+          "bytes": 2144897
+        }
+      ],
+      "limitations": [
+        "Two geometric states only. Narrative staging, scale and art direction need approval.",
+        "Camera collision and final production rendering are not certified."
+      ]
+    },
+    {
+      "id": "new-york-2012",
+      "eventIds": [
+        "w6-8"
+      ],
+      "sourceLocators": [
+        {
+          "id": "w6-8",
+          "unit": "w6",
+          "title": "The Avengers (2012 film)",
+          "kind": "recap",
+          "source_page": 16,
+          "plot_source": "https://en.wikipedia.org/wiki/The_Avengers_(2012_film)#Plot"
+        }
+      ],
+      "status": "PRIVATE_STUDY_REVIEW_REQUIRED",
+      "founderApproval": "NONE",
+      "viewer": {
+        "path": "previs/new-york-2012-pilot/index.html",
+        "sha256": "445bb57795cef542fa030962ecb6b46cc9ce2a45c769309f81b8dae93dbd0dde",
+        "bytes": 1351
+      },
+      "contract": {
+        "path": "previs/new-york-2012-pilot/study.json",
+        "sha256": "35a92f4fad8754bbad38b319e3165dcd5f403a7979648988d5a16b9afed9306e",
+        "bytes": 4621
+      },
+      "assets": [
+        {
+          "path": "spatial/new-york-2012/output/new-york-2012.glb",
+          "sha256": "8555acd10a8d40b0a03172c2573fa8e158bfaccf2bde48a3cf9b7d12ceaa614f",
+          "bytes": 21716336
+        }
+      ],
+      "editable": [
+        {
+          "path": "spatial/new-york-2012/output/new-york-2012.blend",
+          "sha256": "1f92b8515036c6c1ae7c001681a235382e9421d316740954d9ad4d78894dfd87",
+          "bytes": 6083840
+        }
+      ],
+      "camera": {
+        "type": "Blender Z-up rail converted to glTF Y-up",
+        "path": {
+          "path": "spatial/new-york-2012/output/camera-rail.json",
+          "sha256": "fb1975cc9b3cf7a36b1c7fe463626499da4bad39911784b128033a79b208cb2a",
+          "bytes": 562
+        },
+        "note": "Skyline and tower locator only. Portal and people are unmodeled."
+      },
+      "evidence": {
+        "report": {
+          "path": "previs/new-york-2012-pilot/evidence/browser-results.json",
+          "sha256": "c0aba724b4da60b369c5b7077127a1728da8111ffb8acbee69cc254e665b5ba8",
+          "bytes": 982
+        },
+        "status": "PASS",
+        "browser": "159.0.8154.59",
+        "checks": {
+          "consentBeforeGeometry": true,
+          "drawAndFramebuffer": true,
+          "cameraPlayback": true,
+          "explicitInspectAndReturn": true,
+          "keyboardOrbit": true,
+          "reducedMotion": true,
+          "mobileFit": true
+        },
+        "captures": [
+          {
+            "path": "previs/new-york-2012-pilot/evidence/01-establish.png",
+            "sha256": "158ce6f49216a88d039ae1b89f9ab1304601bb33830cd615e760a601132eca61",
+            "bytes": 566787
+          },
+          {
+            "path": "previs/new-york-2012-pilot/evidence/02-locator.png",
+            "sha256": "6984507a770f72c72fff05f39e271234d0e1193f9f4b1ce904b11aacdf8b9c72",
+            "bytes": 667473
+          },
+          {
+            "path": "previs/new-york-2012-pilot/evidence/03-mobile.png",
+            "sha256": "010e2bf03cc59cb9b397d6bb4f277683ab8ba16d9f9e8d7b5905e0c39c39fa62",
+            "bytes": 193411
+          }
+        ]
+      },
+      "validation": {
+        "path": "spatial/new-york-2012/validation.json",
+        "sha256": "7eddb8486960bcb79f34c71fc9dd385431a27bfb2b528c8b9a78b169c577585b",
+        "bytes": 1478
+      },
+      "renders": [
+        {
+          "path": "spatial/new-york-2012/output/frame-001.png",
+          "sha256": "305db33dd17d4f921beefda9772de9fdf439f7c2ddcc8298b746787ba0acb798",
+          "bytes": 2251049
+        },
+        {
+          "path": "spatial/new-york-2012/output/frame-048.png",
+          "sha256": "aa7708dbcfa81e713b00b320dd60759baf6659ffbcd61e28b5a312e4d2b68c0b",
+          "bytes": 2201036
+        },
+        {
+          "path": "spatial/new-york-2012/output/frame-096.png",
+          "sha256": "132cfa87aae1d92a8d29bfb953c4923899f6ad7f1a900b64374d8a4e7e418b73",
+          "bytes": 2172005
+        }
+      ],
+      "limitations": [
+        "Interpretive skyline and tower locator only. Portal and people are unmodeled.",
+        "Visual fidelity, continuity and rights remain under review."
+      ]
+    },
+    {
+      "id": "wakanda-exterior",
+      "eventIds": [
+        "w18-1"
+      ],
+      "sourceLocators": [
+        {
+          "id": "w18-1",
+          "unit": "w18",
+          "title": "Black Panther (film)",
+          "kind": "recap",
+          "source_page": 28,
+          "plot_source": "https://en.wikipedia.org/wiki/Black_Panther_(film)#Plot"
+        }
+      ],
+      "status": "PRIVATE_STUDY_REVIEW_REQUIRED",
+      "founderApproval": "NONE",
+      "viewer": {
+        "path": "previs/wakanda-exterior-pilot/index.html",
+        "sha256": "30f3bd2c415659451d9d8b180c7af6269912b16c7c4ab891d0244c1d465461d2",
+        "bytes": 1647
+      },
+      "contract": {
+        "path": "previs/wakanda-exterior-pilot/study.json",
+        "sha256": "941717eca5f1a3928797b97a94cb1bea231cdfe3c0c7789f5bfc24ab9e8c63e0",
+        "bytes": 4795
+      },
+      "assets": [
+        {
+          "path": "spatial/wakanda-exterior/wakanda-exterior.glb",
+          "sha256": "881ad579befc55aab2ea0dc7f7ec91aa45ef18120fad930ee547fe4a18443739",
+          "bytes": 20828560
+        }
+      ],
+      "editable": [
+        {
+          "path": "spatial/wakanda-exterior/wakanda-exterior.blend",
+          "sha256": "1398e64a7c729efcebcf13beb476c96b3c09a327ab4b78fef06a8b3565b1f77a",
+          "bytes": 13459393
+        }
+      ],
+      "camera": {
+        "type": "Blender Z-up rail converted to glTF Y-up",
+        "path": {
+          "path": "spatial/wakanda-exterior/camera-rail.json",
+          "sha256": "1822bb8508db1b7ab563b587de4d3638dcc4e5643e3666320f89fdcac375705c",
+          "bytes": 507
+        },
+        "note": "Exterior context only. Ceremony and actors are unmodeled."
+      },
+      "evidence": {
+        "report": {
+          "path": "previs/wakanda-exterior-pilot/evidence/browser-results.json",
+          "sha256": "fd70b239a9c21acbf41ab5df46bc59b446dab96cdb0d1214a7244d605610c5d5",
+          "bytes": 1162
+        },
+        "status": "PASS",
+        "browser": "159.0.8154.59",
+        "checks": {
+          "consentBeforeGeometry": true,
+          "drawAndFramebuffer": true,
+          "cameraPlayback": true,
+          "markerAndInspectionGate": true,
+          "explicitSlateAndReturn": true,
+          "keyboardOrbit": true,
+          "reducedMotion": true,
+          "mobileFit": true
+        },
+        "captures": [
+          {
+            "path": "previs/wakanda-exterior-pilot/evidence/01-establish.png",
+            "sha256": "7248c84f49f8f5e56d936905b8c4e27cc62ddb96425f11670a282240e17406a9",
+            "bytes": 440506
+          },
+          {
+            "path": "previs/wakanda-exterior-pilot/evidence/02-camera-end.png",
+            "sha256": "086e146f9f28bf7d47237c9aeacccb7697da5bb3a18f183cb2ff60ea9e40cd5c",
+            "bytes": 700876
+          },
+          {
+            "path": "previs/wakanda-exterior-pilot/evidence/03-mobile.png",
+            "sha256": "04ca046d9d92a5c4725805b4114eef304149e2662227433f4986ff047d6dc0da",
+            "bytes": 290061
+          }
+        ]
+      },
+      "validation": {
+        "path": "spatial/wakanda-exterior/validation.json",
+        "sha256": "edd63998af0dcbdc7ce4f1b5e9801af9311af23d80f80b9c8ae49ae3d6e3eb23",
+        "bytes": 1323
+      },
+      "renders": [
+        {
+          "path": "spatial/wakanda-exterior/cycles-01.png",
+          "sha256": "d0f4dad5888eb96b40717eb92636352b3843cdb5cb87db1e7ea6576337aff3e5",
+          "bytes": 878358
+        },
+        {
+          "path": "spatial/wakanda-exterior/cycles-36.png",
+          "sha256": "197391e7f5e46dc3f5c9722d5c4113864955ac0514cd422d81d5ce01169920d7",
+          "bytes": 1083208
+        },
+        {
+          "path": "spatial/wakanda-exterior/cycles-72.png",
+          "sha256": "93e0be0e66ddd388d47b81a94192f458e50b0e0233939e9542bcdbdf6361c979",
+          "bytes": 1228700
+        }
+      ],
+      "limitations": [
+        "Interpretive exterior context only. Ceremony and actors remain unmodeled.",
+        "The next event has an explicit unavailable slate. Visual fidelity and rights remain under review."
+      ]
+    }
+  ]
+}

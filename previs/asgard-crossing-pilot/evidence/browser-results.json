@@ -1,0 +1,88 @@
+{
+  "scope": "w4-9 two-state geometric study",
+  "approval": "NONE",
+  "checks": {
+    "noStudyBeforeConsent": true,
+    "realIntactDrawAndFramebuffer": true,
+    "explicitRevealAndSamePoseDifferentFramebuffers": true,
+    "samePoseToggleBack": true,
+    "cameraPlaybackChangesFramebuffer": true,
+    "keyboardOrbit": true,
+    "noPageErrors": true,
+    "reducedMotionAndMobileFit": true
+  },
+  "captures": {
+    "01-intact": "6079049c5908f7d128c5c10abe1de2273eafd2d972aed714cb5278025fb6527e",
+    "02-severed": "d02dc71b73c1e796aa5c5cb7781c18919db91672efecd0a1188e1b0d5f763e48"
+  },
+  "browser": "159.0.8154.59",
+  "initial": {
+    "event": "w4-9",
+    "state": "intact",
+    "alpha": 0,
+    "pose": {
+      "eye": [
+        12,
+        15,
+        20
+      ],
+      "target": [
+        0,
+        3,
+        -1
+      ]
+    },
+    "states": {
+      "intact": {
+        "drawCalls": 46,
+        "nonclearPixels": 179939,
+        "checksum": 354838019,
+        "glError": 0,
+        "triangles": 253820,
+        "width": 1201,
+        "height": 585,
+        "sha256": "e8cf9aab830e55a94f5f665daf80894b515b24ea4e7765655cd197d3d4c14b55"
+      }
+    }
+  },
+  "revealed": {
+    "event": "w4-9",
+    "state": "severed",
+    "alpha": 1,
+    "pose": {
+      "eye": [
+        12,
+        15,
+        20
+      ],
+      "target": [
+        0,
+        3,
+        -1
+      ]
+    },
+    "states": {
+      "intact": {
+        "drawCalls": 46,
+        "nonclearPixels": 179939,
+        "checksum": 354838019,
+        "glError": 0,
+        "triangles": 253820,
+        "width": 1201,
+        "height": 585,
+        "sha256": "e8cf9aab830e55a94f5f665daf80894b515b24ea4e7765655cd197d3d4c14b55"
+      },
+      "severed": {
+        "drawCalls": 46,
+        "nonclearPixels": 179939,
+        "checksum": 354293747,
+        "glError": 0,
+        "triangles": 253396,
+        "width": 1201,
+        "height": 585,
+        "sha256": "8c09a977a8a598d33edc49199b0c3540f19ff0594d91e8e2fbe65e3d8e1e6f2d"
+      }
+    }
+  },
+  "status": "PASS"
+}
