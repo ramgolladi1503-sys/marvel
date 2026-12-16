@@ -1,0 +1,673 @@
+{
+  "batch": "next-art-wave-20261217-16c",
+  "assignment_review": "Selected IDs have provisional study policies, no checkpoint or art map entry, no blocked record, and DIRECTION_REQUIRED without block reason.",
+  "records": [
+    {
+      "eventId": "w70-s2",
+      "file": "w70-s2.png",
+      "promptFile": "w70-s2.prompt.txt",
+      "sha256": "37d31e4cfba248bba818acec02b2589a815e2a42a00f36da7748a770816fc38d",
+      "size_bytes": 2484625,
+      "dimensions_px": [
+        1672,
+        941
+      ],
+      "source": {
+        "id": "w70-s2",
+        "unit": "w70",
+        "title": "Deadpool (film)",
+        "kind": "observation",
+        "order": null,
+        "observation_index": 2,
+        "source_detail": "Wade learns the business model",
+        "source_cue": "Workshop",
+        "source_page": 155,
+        "plot_source": "https://en.wikipedia.org/wiki/Deadpool_(film)#Plot",
+        "location": "Workshop",
+        "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+        "model_status": "BLOCKING_ONLY",
+        "primary_asset": "set_lab",
+        "related_props": [],
+        "other_associated_assets": [],
+        "manifest_asset_associations": [],
+        "preview": "qa/set_lab.png",
+        "visible_set_policy": "Provisional study set_lab; not an exact set. Preview in production mode only.",
+        "opening_frame": "Begin with context visible and discovery marker concealed. Proposed context: Workshop.",
+        "camera_movement": "Dolly to the candidate evidence zone; switch from obscured to visible only after consent. R5 blocking direction: Oblique wide, then controlled dolly; isolate the discovered object or evidence marker for “Wade learns the business model”; hold the revealed state; expose source and related decisions.",
+        "hold_frame": "Hold on the evidence; distinguish observed fact from interpretation. Source focus: Wade learns the business model.",
+        "atmosphere": "Small light shift on reveal; never use color alone.",
+        "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+        "exit_transition": "Companion observation gallery only; Next → w70-s3. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination). Never insert into recap chronology without editorial review.",
+        "build_requirements": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+        "source_links": [],
+        "next": "w70-s3",
+        "previous": "w70-s1",
+        "return": "w70",
+        "camera_blocking": {
+          "style": "Reveal / discovery",
+          "duration_seconds": 5.0,
+          "easing": "smoothstep",
+          "lens_fov_deg": 47,
+          "keyframes": [
+            {
+              "time": 0,
+              "azimuth_rad": 0.6,
+              "elevation_rad": 0.35,
+              "distance_radius": 2.3,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 3.25,
+              "azimuth_rad": 0.82,
+              "elevation_rad": 0.18,
+              "distance_radius": 1.0,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 5.0,
+              "azimuth_rad": 0.82,
+              "elevation_rad": 0.18,
+              "distance_radius": 1.0,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+          "reduced_motion": "Cut directly to final keyframe."
+        },
+        "shot_beats": [
+          {
+            "phase": "Establish",
+            "start": 0,
+            "end": 1.25
+          },
+          {
+            "phase": "Approach / focus",
+            "start": 1.25,
+            "end": 3.25
+          },
+          {
+            "phase": "Hold for visitor",
+            "start": 3.25,
+            "end": 5.0
+          }
+        ],
+        "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+        "camera_executable_status": "NOT_CERTIFIED_SEMANTIC_LOCATOR_OR_PATH",
+        "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+        "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+        "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+        "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+      },
+      "source_refs": [
+        {
+          "file": "data/R15_scene_contracts.json",
+          "pointer": "/w70-s2/source"
+        },
+        {
+          "file": "data/source_atlas.json",
+          "pointer": "/events/w70-s2"
+        },
+        {
+          "file": "data/r6_shooting_registry.json",
+          "pointer": "/scenes/w70-s2"
+        }
+      ],
+      "background_samples": [
+        {
+          "xy": [
+            0,
+            0
+          ],
+          "rgb": [
+            3,
+            8,
+            15
+          ]
+        },
+        {
+          "xy": [
+            1671,
+            0
+          ],
+          "rgb": [
+            12,
+            17,
+            28
+          ]
+        },
+        {
+          "xy": [
+            0,
+            940
+          ],
+          "rgb": [
+            3,
+            9,
+            15
+          ]
+        },
+        {
+          "xy": [
+            1671,
+            940
+          ],
+          "rgb": [
+            3,
+            9,
+            17
+          ]
+        },
+        {
+          "xy": [
+            836,
+            0
+          ],
+          "rgb": [
+            3,
+            6,
+            15
+          ]
+        },
+        {
+          "xy": [
+            0,
+            470
+          ],
+          "rgb": [
+            2,
+            16,
+            25
+          ]
+        },
+        {
+          "xy": [
+            1671,
+            470
+          ],
+          "rgb": [
+            11,
+            10,
+            11
+          ]
+        },
+        {
+          "xy": [
+            836,
+            940
+          ],
+          "rgb": [
+            2,
+            7,
+            14
+          ]
+        }
+      ],
+      "limitations": [
+        "Generic location and action staging are interpretive, not exact scene verification.",
+        "Background varies from exact #050811.",
+        "No approved state, likeness, rights clearance or WebGL evidence.",
+        "The blank book and discussion pose are interpretive."
+      ],
+      "visual_review": "Open horizontal disk and cyan/gold rim observed; no flags, logos, readable text or watermarks observed.",
+      "disposition": "PROPOSED_DIRECTION_HOLD",
+      "approval": "NONE"
+    },
+    {
+      "eventId": "w72-s2",
+      "file": "w72-s2.png",
+      "promptFile": "w72-s2.prompt.txt",
+      "sha256": "32a8ab2836179d037a13562453b0054ce8522f7a936b8f81ba6f0bd660868fbe",
+      "size_bytes": 2493833,
+      "dimensions_px": [
+        1672,
+        941
+      ],
+      "source": {
+        "id": "w72-s2",
+        "unit": "w72",
+        "title": "Logan (film)",
+        "kind": "observation",
+        "order": null,
+        "observation_index": 2,
+        "source_detail": "Caliban cares for Charles",
+        "source_cue": "Hideout",
+        "source_page": 157,
+        "plot_source": "https://en.wikipedia.org/wiki/Logan_(film)#Plot",
+        "location": "Hideout",
+        "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+        "model_status": "BLOCKING_ONLY",
+        "primary_asset": "set_cavern",
+        "related_props": [],
+        "other_associated_assets": [],
+        "manifest_asset_associations": [],
+        "preview": "qa/set_cavern.png",
+        "visible_set_policy": "Provisional study set_cavern; not an exact set. Preview in production mode only.",
+        "opening_frame": "Establish the full context with a readable horizon and one quiet focal zone. Proposed context: Hideout.",
+        "camera_movement": "Arc gently toward the evidence zone; stop before revealing its annotation. R5 blocking direction: Wide setting or neutral production slate; small parallax arc toward cue marker for “Caliban cares for Charles”; pause for evidence, then allow explicit next.",
+        "hold_frame": "Keep a single visible marker and pause; no inferred character movement. Source focus: Caliban cares for Charles.",
+        "atmosphere": "Neutral ambience appropriate to a reviewed set; no film score.",
+        "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+        "exit_transition": "Companion observation gallery only; Next → w72-s3. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination). Never insert into recap chronology without editorial review.",
+        "build_requirements": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+        "source_links": [],
+        "next": "w72-s3",
+        "previous": "w72-s1",
+        "return": "w72",
+        "camera_blocking": {
+          "style": "Observation / context",
+          "duration_seconds": 4.5,
+          "easing": "smoothstep",
+          "lens_fov_deg": 47,
+          "keyframes": [
+            {
+              "time": 0,
+              "azimuth_rad": 0.65,
+              "elevation_rad": 0.42,
+              "distance_radius": 2.35,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 2.9250000000000003,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 4.5,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+          "reduced_motion": "Cut directly to final keyframe."
+        },
+        "shot_beats": [
+          {
+            "phase": "Establish",
+            "start": 0,
+            "end": 1.12
+          },
+          {
+            "phase": "Approach / focus",
+            "start": 1.12,
+            "end": 2.93
+          },
+          {
+            "phase": "Hold for visitor",
+            "start": 2.93,
+            "end": 4.5
+          }
+        ],
+        "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+        "camera_executable_status": "NOT_CERTIFIED_SEMANTIC_LOCATOR_OR_PATH",
+        "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+        "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+        "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+        "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+      },
+      "source_refs": [
+        {
+          "file": "data/R15_scene_contracts.json",
+          "pointer": "/w72-s2/source"
+        },
+        {
+          "file": "data/source_atlas.json",
+          "pointer": "/events/w72-s2"
+        },
+        {
+          "file": "data/r6_shooting_registry.json",
+          "pointer": "/scenes/w72-s2"
+        }
+      ],
+      "background_samples": [
+        {
+          "xy": [
+            0,
+            0
+          ],
+          "rgb": [
+            6,
+            9,
+            17
+          ]
+        },
+        {
+          "xy": [
+            1671,
+            0
+          ],
+          "rgb": [
+            5,
+            9,
+            17
+          ]
+        },
+        {
+          "xy": [
+            0,
+            940
+          ],
+          "rgb": [
+            4,
+            9,
+            15
+          ]
+        },
+        {
+          "xy": [
+            1671,
+            940
+          ],
+          "rgb": [
+            4,
+            10,
+            17
+          ]
+        },
+        {
+          "xy": [
+            836,
+            0
+          ],
+          "rgb": [
+            3,
+            7,
+            14
+          ]
+        },
+        {
+          "xy": [
+            0,
+            470
+          ],
+          "rgb": [
+            5,
+            230,
+            246
+          ]
+        },
+        {
+          "xy": [
+            1671,
+            470
+          ],
+          "rgb": [
+            227,
+            123,
+            13
+          ]
+        },
+        {
+          "xy": [
+            836,
+            940
+          ],
+          "rgb": [
+            4,
+            7,
+            13
+          ]
+        }
+      ],
+      "limitations": [
+        "Generic location and action staging are interpretive, not exact scene verification.",
+        "Background varies from exact #050811.",
+        "No approved state, likeness, rights clearance or WebGL evidence.",
+        "The glass of water is an interpretive caregiving gesture."
+      ],
+      "visual_review": "Open horizontal disk and cyan/gold rim observed; no flags, logos, readable text or watermarks observed.",
+      "disposition": "PROPOSED_DIRECTION_HOLD",
+      "approval": "NONE"
+    },
+    {
+      "eventId": "w67-s3",
+      "file": "w67-s3.png",
+      "promptFile": "w67-s3.prompt.txt",
+      "sha256": "cb5d50974aed596bec27fa729607d0be9c7d7a0af18944c2c77493d2b1b80d1f",
+      "size_bytes": 2588743,
+      "dimensions_px": [
+        1536,
+        1024
+      ],
+      "source": {
+        "id": "w67-s3",
+        "unit": "w67",
+        "title": "The Amazing Spider-Man 2",
+        "kind": "observation",
+        "order": null,
+        "observation_index": 3,
+        "source_detail": "Max sees his image replaced",
+        "source_cue": "Square",
+        "source_page": 152,
+        "plot_source": "https://en.wikipedia.org/wiki/The_Amazing_Spider-Man_2#Plot",
+        "location": "Square",
+        "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+        "model_status": "BLOCKING_ONLY",
+        "primary_asset": "set_street",
+        "related_props": [],
+        "other_associated_assets": [],
+        "manifest_asset_associations": [],
+        "preview": "qa/set_street.png",
+        "visible_set_policy": "Provisional study set_street; not an exact set. Preview in production mode only.",
+        "opening_frame": "Begin with context visible and discovery marker concealed. Proposed context: Square.",
+        "camera_movement": "Dolly to the candidate evidence zone; switch from obscured to visible only after consent. R5 blocking direction: Oblique wide, then controlled dolly; isolate the discovered object or evidence marker for “Max sees his image replaced”; hold the revealed state; expose source and related decisions.",
+        "hold_frame": "Hold on the evidence; distinguish observed fact from interpretation. Source focus: Max sees his image replaced.",
+        "atmosphere": "Small light shift on reveal; never use color alone.",
+        "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+        "exit_transition": "Companion observation gallery only; Next → w67-s4. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination). Never insert into recap chronology without editorial review.",
+        "build_requirements": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+        "source_links": [],
+        "next": "w67-s4",
+        "previous": "w67-s2",
+        "return": "w67",
+        "camera_blocking": {
+          "style": "Reveal / discovery",
+          "duration_seconds": 5.0,
+          "easing": "smoothstep",
+          "lens_fov_deg": 47,
+          "keyframes": [
+            {
+              "time": 0,
+              "azimuth_rad": 0.6,
+              "elevation_rad": 0.35,
+              "distance_radius": 2.3,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 3.25,
+              "azimuth_rad": 0.82,
+              "elevation_rad": 0.18,
+              "distance_radius": 1.0,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 5.0,
+              "azimuth_rad": 0.82,
+              "elevation_rad": 0.18,
+              "distance_radius": 1.0,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+          "reduced_motion": "Cut directly to final keyframe."
+        },
+        "shot_beats": [
+          {
+            "phase": "Establish",
+            "start": 0,
+            "end": 1.25
+          },
+          {
+            "phase": "Approach / focus",
+            "start": 1.25,
+            "end": 3.25
+          },
+          {
+            "phase": "Hold for visitor",
+            "start": 3.25,
+            "end": 5.0
+          }
+        ],
+        "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+        "camera_executable_status": "NOT_CERTIFIED_SEMANTIC_LOCATOR_OR_PATH",
+        "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+        "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+        "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+        "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+      },
+      "source_refs": [
+        {
+          "file": "data/R15_scene_contracts.json",
+          "pointer": "/w67-s3/source"
+        },
+        {
+          "file": "data/source_atlas.json",
+          "pointer": "/events/w67-s3"
+        },
+        {
+          "file": "data/r6_shooting_registry.json",
+          "pointer": "/scenes/w67-s3"
+        }
+      ],
+      "background_samples": [
+        {
+          "xy": [
+            0,
+            0
+          ],
+          "rgb": [
+            5,
+            9,
+            18
+          ]
+        },
+        {
+          "xy": [
+            1535,
+            0
+          ],
+          "rgb": [
+            3,
+            8,
+            17
+          ]
+        },
+        {
+          "xy": [
+            0,
+            1023
+          ],
+          "rgb": [
+            3,
+            9,
+            16
+          ]
+        },
+        {
+          "xy": [
+            1535,
+            1023
+          ],
+          "rgb": [
+            4,
+            10,
+            19
+          ]
+        },
+        {
+          "xy": [
+            768,
+            0
+          ],
+          "rgb": [
+            3,
+            8,
+            16
+          ]
+        },
+        {
+          "xy": [
+            0,
+            512
+          ],
+          "rgb": [
+            2,
+            13,
+            22
+          ]
+        },
+        {
+          "xy": [
+            1535,
+            512
+          ],
+          "rgb": [
+            12,
+            11,
+            13
+          ]
+        },
+        {
+          "xy": [
+            768,
+            1023
+          ],
+          "rgb": [
+            3,
+            7,
+            15
+          ]
+        }
+      ],
+      "limitations": [
+        "Generic location and action staging are interpretive, not exact scene verification.",
+        "Background varies from exact #050811.",
+        "No approved state, likeness, rights clearance or WebGL evidence.",
+        "Image shows one displayed portrait, not the actual replacement sequence; identity and screen framing need review."
+      ],
+      "visual_review": "Open horizontal disk and cyan/gold rim observed; no flags, logos, readable text or watermarks observed.",
+      "disposition": "PROPOSED_DIRECTION_HOLD",
+      "approval": "NONE"
+    }
+  ],
+  "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+}

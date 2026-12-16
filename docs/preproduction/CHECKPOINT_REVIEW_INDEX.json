@@ -8,9 +8,9 @@
       "neutralSlate": 1590,
       "provisional": 425
     },
-    "playableHeldStudies": 49,
+    "playableHeldStudies": 56,
     "excludedCheckpointStudies": 8,
-    "provisionalEventsWithoutCheckpointStudy": 376,
+    "provisionalEventsWithoutCheckpointStudy": 369,
     "approvedPanels": 0
   },
   "records": [
@@ -83,6 +83,77 @@
       },
       "durationSeconds": 7.0,
       "sourceUrl": "https://en.wikipedia.org/wiki/The_Avengers_(2012_film)#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "id": "w8-s1",
+      "title": "Bor hides the Aether",
+      "unit": "w8",
+      "pathId": "w8",
+      "pathTitle": "Thor: The Dark World",
+      "kind": "observation",
+      "location": "Battlefield",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-16a/w8-s1.png",
+      "sha256": "e7f6eb48bfe2d4e422984b8fdee77f4bee748f3a194dfa6876ea6d2c58420d54",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-16a/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Bor archive when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Battlefield"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Hold a wide view of Bor archive.",
+        "reveal": "Bor hides the Aether",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          8.5
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "reflection",
+        "file": "cinematic-audio/reflection.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "reflection-pad.wav",
+          "keys": "reflection-keys.wav",
+          "pulse": "reflection-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "focus": "Bor archive",
+        "direction": "Hold a wide view of Bor archive.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "durationSeconds": 8.5,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Thor:_The_Dark_World#Plot",
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
     {
@@ -1790,6 +1861,77 @@
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
     {
+      "id": "w34-s3",
+      "title": "Paradox displays alternate futures",
+      "unit": "w34",
+      "pathId": "w34",
+      "pathTitle": "Deadpool & Wolverine",
+      "kind": "observation",
+      "location": "TVA",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-16b/w34-s3.png",
+      "sha256": "393c90b45f77d5a8137ce01b85818bf7597997dbf8291f243b7b98d2f7bd8bfb",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-16b/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish Paradox showing alternate futures.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "TVA"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Move toward the distinct possible scenes.",
+        "reveal": "Paradox displays alternate futures",
+        "attentionAnchor": null,
+        "visitorAction": "Select the alternatives to reveal the observation."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          7.0
+        ],
+        "direction": "Hold the alternatives together.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "mystery",
+        "file": "cinematic-audio/mystery.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "mystery-pad.wav",
+          "keys": "mystery-keys.wav",
+          "pulse": "mystery-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "focus": "Paradox’s presentation",
+        "direction": "Hold the TVA context, settle on Wade’s reaction",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "durationSeconds": 7.0,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Deadpool_&_Wolverine#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
       "id": "w34-s6",
       "title": "Laura challenges Logan’s despair",
       "unit": "w34",
@@ -2071,6 +2213,148 @@
       },
       "durationSeconds": 7.0,
       "sourceUrl": "https://en.wikipedia.org/wiki/Captain_America:_Brave_New_World#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "id": "w37-s4",
+      "title": "Sue gives birth",
+      "unit": "w37",
+      "pathId": "w37",
+      "pathTitle": "The Fantastic Four: First Steps",
+      "kind": "observation",
+      "location": "Spacecraft",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-16b/w37-s4.png",
+      "sha256": "a4aaf7ae5d7676d6101a50ee894e2134f5d5061ff32b5ad45de41bb7b2a9f6f1",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-16b/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish Sue after giving birth.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Spacecraft"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Move toward Sue and Franklin without depicting delivery.",
+        "reveal": "Sue gives birth",
+        "attentionAnchor": null,
+        "visitorAction": "Select Franklin to reveal the observation."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          8.5
+        ],
+        "direction": "Hold the aftermath.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "arrival",
+        "file": "cinematic-audio/arrival.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "arrival-pad.wav",
+          "keys": "arrival-keys.wav",
+          "pulse": "arrival-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "focus": "birth",
+        "direction": "Frame Sue in context, then favor birth if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "durationSeconds": 8.5,
+      "sourceUrl": "https://en.wikipedia.org/wiki/The_Fantastic_Four:_First_Steps#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "id": "w37-s6",
+      "title": "Harvey shelters civilians",
+      "unit": "w37",
+      "pathId": "w37",
+      "pathTitle": "The Fantastic Four: First Steps",
+      "kind": "observation",
+      "location": "Underground",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-16b/w37-s6.png",
+      "sha256": "4b54c538b0dd7c9fbe43878c710d0474ae8afbfce238e332212b480a8f3e1228",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-16b/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish Harvey sheltering civilians.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Underground"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Move toward Harvey and the sheltered group.",
+        "reveal": "Harvey shelters civilians",
+        "attentionAnchor": null,
+        "visitorAction": "Select Harvey to reveal the observation."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          8.5
+        ],
+        "direction": "Hold the protected group.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "resolve",
+        "file": "cinematic-audio/resolve.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "resolve-pad.wav",
+          "keys": "resolve-keys.wav",
+          "pulse": "resolve-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "focus": "civilians",
+        "direction": "Frame Harvey in context, then favor civilians if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "durationSeconds": 8.5,
+      "sourceUrl": "https://en.wikipedia.org/wiki/The_Fantastic_Four:_First_Steps#Plot",
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
     {
@@ -3068,6 +3352,77 @@
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
     {
+      "id": "w67-s3",
+      "title": "Max sees his image replaced",
+      "unit": "w67",
+      "pathId": "w67",
+      "pathTitle": "The Amazing Spider-Man 2",
+      "kind": "observation",
+      "location": "Square",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-16c/w67-s3.png",
+      "sha256": "cb5d50974aed596bec27fa729607d0be9c7d7a0af18944c2c77493d2b1b80d1f",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-16c/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Max looking at his image when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Square"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Establish the full composition, ease toward max looking at his image, then hold for the visitor. Crop only if the focal subject is visible.",
+        "reveal": "Max sees his image replaced",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          7.0
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "tension",
+        "file": "cinematic-audio/tension.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "tension-pad.wav",
+          "keys": "tension-keys.wav",
+          "pulse": "tension-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "focus": "Max looking at his image",
+        "direction": "Establish the full composition, ease toward max looking at his image, then hold for the visitor. Crop only if the focal subject is visible.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "durationSeconds": 7.0,
+      "sourceUrl": "https://en.wikipedia.org/wiki/The_Amazing_Spider-Man_2#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
       "id": "w70-s1",
       "title": "Wade meets Vanessa",
       "unit": "w70",
@@ -3136,6 +3491,148 @@
       },
       "durationSeconds": 7.0,
       "sourceUrl": "https://en.wikipedia.org/wiki/Deadpool_(film)#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "id": "w70-s2",
+      "title": "Wade learns the business model",
+      "unit": "w70",
+      "pathId": "w70",
+      "pathTitle": "Deadpool (film)",
+      "kind": "observation",
+      "location": "Workshop",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-16c/w70-s2.png",
+      "sha256": "37d31e4cfba248bba818acec02b2589a815e2a42a00f36da7748a770816fc38d",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-16c/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Wade listening to the explanation when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Workshop"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Establish the full composition, ease toward wade listening to the explanation, then hold for the visitor. Crop only if the focal subject is visible.",
+        "reveal": "Wade learns the business model",
+        "attentionAnchor": "Wade",
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          7.0
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "mystery",
+        "file": "cinematic-audio/mystery.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "mystery-pad.wav",
+          "keys": "mystery-keys.wav",
+          "pulse": "mystery-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "focus": "Wade listening to the explanation",
+        "direction": "Establish the full composition, ease toward wade listening to the explanation, then hold for the visitor. Crop only if the focal subject is visible.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "durationSeconds": 7.0,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Deadpool_(film)#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "id": "w72-s2",
+      "title": "Caliban cares for Charles",
+      "unit": "w72",
+      "pathId": "w72",
+      "pathTitle": "Logan (film)",
+      "kind": "observation",
+      "location": "Hideout",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-16c/w72-s2.png",
+      "sha256": "32a8ab2836179d037a13562453b0054ce8522f7a936b8f81ba6f0bd660868fbe",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-16c/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Caliban beside Charles when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Hideout"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Establish the full composition, ease toward caliban beside charles, then hold for the visitor. Crop only if the focal subject is visible.",
+        "reveal": "Caliban cares for Charles",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          8.5
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "reflection",
+        "file": "cinematic-audio/reflection.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "reflection-pad.wav",
+          "keys": "reflection-keys.wav",
+          "pulse": "reflection-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "focus": "Caliban beside Charles",
+        "direction": "Establish the full composition, ease toward caliban beside charles, then hold for the visitor. Crop only if the focal subject is visible.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "durationSeconds": 8.5,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Logan_(film)#Plot",
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
     {

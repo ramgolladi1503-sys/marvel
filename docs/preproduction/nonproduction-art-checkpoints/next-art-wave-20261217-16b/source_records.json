@@ -1,0 +1,59 @@
+{
+  "w34-s3": {
+    "source": {
+      "id": "w34-s3",
+      "unit": "w34",
+      "title": "Deadpool & Wolverine",
+      "kind": "observation",
+      "source_detail": "Paradox displays alternate futures",
+      "source_cue": "TVA",
+      "source_page": 44,
+      "plot_source": "https://en.wikipedia.org/wiki/Deadpool_&_Wolverine#Plot",
+      "location": "TVA",
+      "model_status": "CUE_MATCH_CANDIDATE",
+      "primary_asset": "tva",
+      "visible_set_policy": "Provisional study tva; not an exact set. Preview in production mode only."
+    },
+    "source_file": "data/R15_scene_contracts.json",
+    "json_pointer": "/w34-s3/source",
+    "limits": "Provisional study. Exact set, staging and likeness unverified."
+  },
+  "w37-s6": {
+    "source": {
+      "id": "w37-s6",
+      "unit": "w37",
+      "title": "The Fantastic Four: First Steps",
+      "kind": "observation",
+      "source_detail": "Harvey shelters civilians",
+      "source_cue": "Underground",
+      "source_page": 47,
+      "plot_source": "https://en.wikipedia.org/wiki/The_Fantastic_Four:_First_Steps#Plot",
+      "location": "Underground",
+      "model_status": "BLOCKING_ONLY",
+      "primary_asset": "set_cavern",
+      "visible_set_policy": "Provisional study set_cavern; not an exact set. Preview in production mode only."
+    },
+    "source_file": "data/R15_scene_contracts.json",
+    "json_pointer": "/w37-s6/source",
+    "limits": "Provisional study. Exact set, staging and likeness unverified."
+  },
+  "w37-s4": {
+    "source": {
+      "id": "w37-s4",
+      "unit": "w37",
+      "title": "The Fantastic Four: First Steps",
+      "kind": "observation",
+      "source_detail": "Sue gives birth",
+      "source_cue": "Spacecraft",
+      "source_page": 47,
+      "plot_source": "https://en.wikipedia.org/wiki/The_Fantastic_Four:_First_Steps#Plot",
+      "location": "Spacecraft",
+      "model_status": "BLOCKING_ONLY",
+      "primary_asset": "set_spacecraft",
+      "visible_set_policy": "Provisional study set_spacecraft; not an exact set. Preview in production mode only."
+    },
+    "source_file": "data/R15_scene_contracts.json",
+    "json_pointer": "/w37-s4/source",
+    "limits": "Provisional study. Exact set, staging and likeness unverified."
+  }
+}

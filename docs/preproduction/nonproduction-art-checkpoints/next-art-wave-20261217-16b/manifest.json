@@ -1,0 +1,311 @@
+{
+  "wave": "16b",
+  "candidate_ids": [
+    "w34-s3",
+    "w37-s6",
+    "w37-s4"
+  ],
+  "source_hashes": {
+    "data/R15_scene_contracts.json": "fc720a899f5af9b02560a5c980d8ee314e7e271931b19e1f16c804b65aae6ed0",
+    "docs/preproduction/CINEMATIC_INDEX.json": "701f99a546e4acb6a8d85829d039477632daeab15f40753d7221e70f03593462",
+    "docs/preproduction/CINEMATIC_ART_MAP.json": "2148feff575d6801b9db5756c64f8296ecb1841d0ed906f695bbc1cbd814bfd8",
+    "cinematic/blocked-scenes.json": "f2569bed55fed9e031e0b7a8456aa82e731946ea60497f00c30d3ef5a072a28b"
+  },
+  "prior_manifest_hashes": {
+    "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-07a/manifest.json": "be73aa91a4835e88e6d7c19a18a2cc21542aea27ec1ce1a0ea1c14ba65711ca1",
+    "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-07b/manifest.json": "5ae3439b33b86f54b0c153bde46ae654239a0698c42f23559bcca9233f08bf15",
+    "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-08a/manifest.json": "75f8186afcee383a7be8ce3bfca7696a6f8dfa9fa558ea9846ceeb970b2ed293",
+    "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-08b/manifest.json": "7854e3099e7d3226cdd2f9b421f731feec96013913dd5096fc9f1a3c57513f6e",
+    "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-09a/manifest.json": "1d0537c73ad88eb10077e993ca206ba27fe9233a512a8dd4cadd59e84db1c6dc",
+    "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-09b-v2/manifest.json": "f71edb8a9fa5b2c3fe4000e327c8cec489be134a063cb3502832331d2d72e88d",
+    "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-09b/manifest.json": "d69a270a0423414768ebde3c4ca26071ed34a8b3f708052585b8450906f27380",
+    "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-09c/manifest.json": "78270e8633f305faa72d4a1f5361546e95f9381c65692552910d302c34495318",
+    "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-10a/manifest.json": "eff852c7dea23c93b5cd37b3a71cb37c5ea906a7926d6687db88d5e45324f6e1",
+    "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-10b-a/manifest.json": "90a3359d91715b40947c2f22a8740ceade46931aef57dc75ac79cce67c56b050",
+    "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-10b-b/manifest.json": "a8083da1951e20f650f3709a6dc9277f65b8dec786319f9806159e1a935664f7",
+    "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-10b-c/manifest.json": "3515664bd3723ef4e1bc5a47134f515466c2396508ea2bbdc99a4e4e3cd3ba95",
+    "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-10c-b/manifest.json": "c7f5c5bb3cd552c65ffa1c7f2668a5ce3760ef300ae3790e7463936e9322657c",
+    "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-10c-c/manifest.json": "db0bbc5e086f3294c8d516d70587ae318ca1452905aaec4c17e5383c5deb9bea",
+    "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-11a/manifest.json": "e6198a4818f7db370c5bd1d26e77e35b9244382befd7312321a6fbbd52a9dc6e",
+    "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-11b/manifest.json": "14a547eaebebb61f644468b0e8002650ebfa5235cf01153386bd8c3e55639998",
+    "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-11c/manifest.json": "86c9abc0e5151d757dd958d34a15a29ee8ef1db853700c5df0d5cbb08b867cef",
+    "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-12a/manifest.json": "de5db75c3d96b6904af4c316895f32da2ee53a7394c95f84796efc41613a4e3e",
+    "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-12b/manifest.json": "80ac16edbf7981288489ec43c69cfc38a41865a980f23a0a8897c5e5b9473222",
+    "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-12c/manifest.json": "c0a4a87cf8d2a129604815a47d4cf1550ab4828ece285ec13971f784340ef5e6",
+    "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-13a/manifest.json": "ef4c0ec628b0a78a274ab543d8960015e58aff4a5a6c19578d72e82b8ceb81ba",
+    "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-13b/manifest.json": "2d6e287cdae5d6ed483e5ceeeb759dcd01d00aeb58ab6fc33accd83b3bed6976",
+    "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-13c/manifest.json": "69dbf5ce366083e84316d4c542461ea325abda206478546535c882f2ee88a037",
+    "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-14a/manifest.json": "d475757ad363aa9a68b13625f9132e80e4d811ec1dfd17accc72e06774d8fc4d",
+    "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-14b/manifest.json": "2e4aa9be3ebf9ff12b24080d57b4a486fae8ae04446419a99e42f0407b9694ef",
+    "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-14c/manifest.json": "78a6bb90849d758b261bc77ac0296c6129a2fc520fb7e60574f95c7c23c080e5",
+    "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-15a/manifest.json": "4f5bd713ccf705dd4d7b9a25470ca6644e16e5681a503ae6fae78e97c97931e6",
+    "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-15b/manifest.json": "f7e6b9cda67d6a0d24967307d649ca81c8bda4ce3d8f6554486c09a48646f598",
+    "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-15c/manifest.json": "b5cfade18daab57b050b36581171fd1aebd1a90f1a8da2d3b29ef223f28ceb99",
+    "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-16a/manifest.json": "047a9730c1fe2aadfea196f3398eb8cd3dbe7f6a3883742e3fb9b9e440c8ae12"
+  },
+  "selected_id_overlap": [],
+  "images": [
+    {
+      "event_id": "w34-s3",
+      "image": "w34-s3.png",
+      "bytes": 2481627,
+      "sha256": "393c90b45f77d5a8137ce01b85818bf7597997dbf8291f243b7b98d2f7bd8bfb",
+      "dimensions_px": [
+        1672,
+        941
+      ],
+      "prompt": "w34-s3.prompt.txt",
+      "prompt_sha256": "2254debeed7edbf7606dc27994b0fd649191b8dc5b7acf3c8cd4410c43feb6b6",
+      "generation_id": "exec-cb9dbcd3-5cf4-451f-a477-bc8c9fae0938.png",
+      "background_target": "#050811",
+      "background_sample_positions": [
+        [
+          0,
+          0
+        ],
+        [
+          1671,
+          0
+        ],
+        [
+          0,
+          940
+        ],
+        [
+          1671,
+          940
+        ],
+        [
+          836,
+          0
+        ],
+        [
+          836,
+          10
+        ],
+        [
+          836,
+          20
+        ]
+      ],
+      "background_sample_rgb": [
+        [
+          4,
+          9,
+          15
+        ],
+        [
+          5,
+          8,
+          16
+        ],
+        [
+          3,
+          8,
+          14
+        ],
+        [
+          4,
+          9,
+          16
+        ],
+        [
+          3,
+          6,
+          12
+        ],
+        [
+          3,
+          6,
+          13
+        ],
+        [
+          120,
+          155,
+          180
+        ]
+      ],
+      "background_exact_match": false,
+      "status": "HOLD",
+      "founder_approval": "NONE"
+    },
+    {
+      "event_id": "w37-s6",
+      "image": "w37-s6.png",
+      "bytes": 2892478,
+      "sha256": "4b54c538b0dd7c9fbe43878c710d0474ae8afbfce238e332212b480a8f3e1228",
+      "dimensions_px": [
+        1672,
+        941
+      ],
+      "prompt": "w37-s6.prompt.txt",
+      "prompt_sha256": "ff53930e0bb8fd480f7fa404cde8e9dc77ffa3043bb4834473a32cbf2e1abe29",
+      "generation_id": "exec-63795239-afd8-4bf6-b050-fded5a474096.png",
+      "background_target": "#050811",
+      "background_sample_positions": [
+        [
+          0,
+          0
+        ],
+        [
+          1671,
+          0
+        ],
+        [
+          0,
+          940
+        ],
+        [
+          1671,
+          940
+        ],
+        [
+          836,
+          0
+        ],
+        [
+          836,
+          10
+        ],
+        [
+          836,
+          20
+        ]
+      ],
+      "background_sample_rgb": [
+        [
+          2,
+          6,
+          14
+        ],
+        [
+          3,
+          7,
+          15
+        ],
+        [
+          2,
+          7,
+          14
+        ],
+        [
+          2,
+          7,
+          15
+        ],
+        [
+          2,
+          6,
+          13
+        ],
+        [
+          2,
+          5,
+          14
+        ],
+        [
+          2,
+          6,
+          13
+        ]
+      ],
+      "background_exact_match": false,
+      "status": "HOLD",
+      "founder_approval": "NONE"
+    },
+    {
+      "event_id": "w37-s4",
+      "image": "w37-s4.png",
+      "bytes": 2781559,
+      "sha256": "a4aaf7ae5d7676d6101a50ee894e2134f5d5061ff32b5ad45de41bb7b2a9f6f1",
+      "dimensions_px": [
+        1672,
+        941
+      ],
+      "prompt": "w37-s4.prompt.txt",
+      "prompt_sha256": "bb761f6d5b3777047a838815304d6f295d41d9e3b56473b6845f4a712af40565",
+      "generation_id": "exec-70ae3258-210a-4741-ab08-74ba5b829921.png",
+      "background_target": "#050811",
+      "background_sample_positions": [
+        [
+          0,
+          0
+        ],
+        [
+          1671,
+          0
+        ],
+        [
+          0,
+          940
+        ],
+        [
+          1671,
+          940
+        ],
+        [
+          836,
+          0
+        ],
+        [
+          836,
+          10
+        ],
+        [
+          836,
+          20
+        ]
+      ],
+      "background_sample_rgb": [
+        [
+          5,
+          8,
+          15
+        ],
+        [
+          4,
+          7,
+          14
+        ],
+        [
+          3,
+          8,
+          14
+        ],
+        [
+          4,
+          8,
+          16
+        ],
+        [
+          3,
+          7,
+          13
+        ],
+        [
+          4,
+          7,
+          14
+        ],
+        [
+          2,
+          5,
+          12
+        ]
+      ],
+      "background_exact_match": false,
+      "status": "HOLD",
+      "founder_approval": "NONE"
+    }
+  ],
+  "visual_review": "Open horizontal disks and cyan/gold rim observed. No flags, national/religious symbols, logos or readable text observed. Independent review required.",
+  "limitations": [
+    "Background sample mismatch fails exact gate; no pixel changes applied.",
+    "Source setting cues and narrative beats only; exact staging and likeness unverified.",
+    "Raster concepts only; no 3D, WebGL, camera, sound, interaction or browser evidence."
+  ],
+  "release_state": "HOLD",
+  "founder_approval": "NONE",
+  "production_index_modified": false,
+  "git_staged": false
+}
