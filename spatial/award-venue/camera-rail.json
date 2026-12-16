@@ -1,0 +1,13 @@
+{
+  "sourceEvent": "w1-s1",
+  "coordinateSystem": "Blender XYZ, metres. Convert to glTF Y-up as [x,z,-y].",
+  "fps": 24,
+  "durationFrames": 132,
+  "durationSeconds": 5.5,
+  "interpolation": "Blender Bezier. Browser uses smoothstep between keyframes.",
+  "frames": [
+    {"frame": 1, "position": [6,-15,5.8], "target": [0,5,2.5]},
+    {"frame": 86, "position": [2,-7,3.8], "target": [0,7.3,2.7]},
+    {"frame": 132, "position": [0.5,-2,3.4], "target": [0,7.8,3]}
+  ]
+}

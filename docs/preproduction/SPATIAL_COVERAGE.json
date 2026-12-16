@@ -4,20 +4,20 @@
   "sources": {
     "data/R15_scene_contracts.json": "fc720a899f5af9b02560a5c980d8ee314e7e271931b19e1f16c804b65aae6ed0",
     "spatial/ASSET_AUDIT.json": "29356a3a92fc29e02c77a1f3affe6f09682105476a87ff8206dfe93b347d9a79",
-    "spatial/manifest.json": "e1e1e208cf93aafac85930800dfa27f6d5d657a83cd47f2d3bab6d783e54b2b7",
+    "spatial/manifest.json": "8147e1425a9b154abb774f295cd82231a6bae8a8222da2691c507692b352aff1",
     "docs/preproduction/CINEMATIC_ART_MAP.json": "74ee950ad8612ffe94af054897a234bc98382b8f370eda2ad51e653a54abb33d"
   },
   "counts": {
     "events": 2139,
     "legacyPrimaryLinked": 549,
     "primaryWithDeclaredEventLink": 121,
-    "partialSceneStudyEvents": 4,
-    "eventsWithSpatialStudyLink": 5,
+    "partialSceneStudyEvents": 5,
+    "eventsWithSpatialStudyLink": 6,
     "eventsWithHeldArtwork": 779,
     "approvedEvents": 0,
     "legacyStructuralPass": 86,
     "legacyAssetCount": 86,
-    "spatialStudies": 4
+    "spatialStudies": 5
   },
   "events": {
     "w1-1": {
@@ -225,8 +225,15 @@
       "proposedPrimaryLegacyAsset": "models/set_venue.glb",
       "primaryHasDeclaredEventLink": false,
       "declaredAssetIds": [],
-      "spatialStudyIds": [],
-      "spatialStudyLinks": [],
+      "spatialStudyIds": [
+        "award-venue"
+      ],
+      "spatialStudyLinks": [
+        {
+          "id": "award-venue",
+          "role": "partial-scene-study"
+        }
+      ],
       "heldArtwork": [
         "docs/preproduction/cinematic-art/stark/diorama/w1-s1-horizontal.png"
       ],

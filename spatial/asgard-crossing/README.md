@@ -12,3 +12,12 @@ Completed tiles are resumable against the saved blend and render-script hashes.
 Use `--assemble-only` to verify and assemble existing tiles. The result is a
 geometric Cycles render. Tile denoising may leave subtle seams and requires
 visual review. The output has no founder approval.
+
+The first checkpoint's five tiles were adopted from a controlled earlier run
+using `--adopt-controlled-run` after checking their source pin, coordinates,
+dimensions and matching render logs. Their receipts record retrospective
+provenance. Use this option only for a checkpoint whose origin you personally
+verified. Ordinary resume requires matching tile receipts. Run the synthetic
+receipt and grid checks with
+
+    ../.venv/bin/python spatial/asgard-crossing/test_assemble_8k.py

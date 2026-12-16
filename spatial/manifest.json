@@ -8,6 +8,119 @@
   "scope": "Private spatial pilots only; no production or founder approval implied.",
   "studies": [
     {
+      "id": "award-venue",
+      "eventIds": [
+        "w1-s1"
+      ],
+      "sourceLocators": [
+        {
+          "id": "w1-s1",
+          "unit": "w1",
+          "title": "Iron Man (2008 film)",
+          "kind": "observation",
+          "source_page": 11,
+          "plot_source": "https://en.wikipedia.org/wiki/Iron_Man_(2008_film)#Plot"
+        }
+      ],
+      "status": "PRIVATE_STUDY_REVIEW_REQUIRED",
+      "founderApproval": "NONE",
+      "viewer": {
+        "path": "previs/award-venue-pilot/index.html",
+        "sha256": "e0b16503b05e3d66ec0e64e8b2fbcfdfcb48cf3927ede99cb8c581b34c8ae4bf",
+        "bytes": 1730
+      },
+      "contract": {
+        "path": "previs/award-venue-pilot/study.json",
+        "sha256": "58aa6295141ac44c7b243b25b95917781507e9422c9d23be92e1edd622db998d",
+        "bytes": 4301
+      },
+      "assets": [
+        {
+          "path": "spatial/award-venue/award-venue.glb",
+          "sha256": "6f2c5012ad7a3a944d67ad56b8c430d17d8e2de007ae6f6720b5abcc833d62d1",
+          "bytes": 5975472
+        }
+      ],
+      "editable": [
+        {
+          "path": "spatial/award-venue/award-venue.blend",
+          "sha256": "d8c96190bbe0e8476c14986a214076479e7ade822e78f610b828d97fdf34c4af",
+          "bytes": 3676081
+        }
+      ],
+      "camera": {
+        "type": "Blender Z-up rail converted to glTF Y-up",
+        "path": {
+          "path": "spatial/award-venue/camera-rail.json",
+          "sha256": "0bc0b63ce0e20d9c0073d8b0689593cb022beb6933d8ce5fa977942840fa34e6",
+          "bytes": 469
+        },
+        "note": "Interpretive ballroom and award locator. Explicit link to w1-s2 companion study."
+      },
+      "evidence": {
+        "report": {
+          "path": "previs/award-venue-pilot/evidence/browser-results.json",
+          "sha256": "c5041e74255820db46b55ba84fcfea82efcb35212163053a7eba4f2d6ef09781",
+          "bytes": 1119
+        },
+        "status": "PASS",
+        "browser": "159.0.8154.59",
+        "checks": {
+          "consentBeforeGeometry": true,
+          "drawAndFramebuffer": true,
+          "cameraPlayback": true,
+          "markerAndInspectionGate": true,
+          "explicitCompanionLinkAndReturn": true,
+          "keyboardOrbit": true,
+          "reducedMotion": true,
+          "mobileFit": true
+        },
+        "captures": [
+          {
+            "path": "previs/award-venue-pilot/evidence/01-establish.png",
+            "sha256": "c4df5d9efe6a6c695b836245949272d7312757d1f22a444df407c56cfd958560",
+            "bytes": 603438
+          },
+          {
+            "path": "previs/award-venue-pilot/evidence/02-camera-end.png",
+            "sha256": "7beb980a7989350488ce231e2d6c47086a9e714da007e2c61b58d086217f5546",
+            "bytes": 589955
+          },
+          {
+            "path": "previs/award-venue-pilot/evidence/03-mobile.png",
+            "sha256": "e46b3986c1d3c86119d2a91b0b84661649f860ce17d186ae5fd5acd98a8d6e5e",
+            "bytes": 183403
+          }
+        ]
+      },
+      "validation": {
+        "path": "spatial/award-venue/validation.json",
+        "sha256": "b61f26c1e4c43ea6ab7d3f95396facc27ac0a185fe0829d058734d35bf41b0e8",
+        "bytes": 1088
+      },
+      "renders": [
+        {
+          "path": "spatial/award-venue/cycles-01.png",
+          "sha256": "880c3888c1ce36043535ffef2ab2fe1373bd889f31747806d51c6a612905fca7",
+          "bytes": 1223890
+        },
+        {
+          "path": "spatial/award-venue/cycles-86.png",
+          "sha256": "2ba10e176957781928263581a13651f05220c17efc1f1edba0af68a3c286b6b7",
+          "bytes": 1091855
+        },
+        {
+          "path": "spatial/award-venue/cycles-132.png",
+          "sha256": "83b8944ff19fadaba53fcb59f90e71137259c121e16809ced4e1c18eb7b034bc",
+          "bytes": 961269
+        }
+      ],
+      "limitations": [
+        "Interpretive casino ballroom and abstract award. Exact venue, award design and actors remain unverified or unmodeled.",
+        "Visual approval and franchise rights remain unverified."
+      ]
+    },
+    {
       "id": "stark-workshop",
       "eventIds": [
         "w1-s2",

@@ -93,6 +93,21 @@ def main():
             "limitations": limits
         })
 
+    award_report = ROOT / "previs/award-venue-pilot/evidence/browser-results.json"
+    if award_report.exists():
+        award = read("previs/award-venue-pilot/study.json")
+        add("award-venue", ["w1-s1"], "previs/award-venue-pilot",
+            "previs/award-venue-pilot/study.json",
+            [{"path": award["file"], "sha256": award["sha256"]}],
+            {"type": "Blender Z-up rail converted to glTF Y-up", "path": file_record(
+                "spatial/award-venue/camera-rail.json"),
+             "note": "Interpretive ballroom and award locator. Explicit link to w1-s2 companion study."},
+            ["spatial/award-venue/award-venue.blend"],
+            ["Interpretive casino ballroom and abstract award. Exact venue, award design and actors remain unverified or unmodeled.",
+             "Visual approval and franchise rights remain unverified."],
+            validation="spatial/award-venue/validation.json",
+            renders=[f"spatial/award-venue/cycles-{n:02d}.png" for n in (1, 86, 132)])
+
     stark = read("previs/stark-workshop-pilot/asset.json")
     add("stark-workshop", ["w1-s2", "w1-s3"], "previs/stark-workshop-pilot",
         "previs/stark-workshop-pilot/contract.json",
