@@ -2415,6 +2415,420 @@
       "durationSeconds": 7.0,
       "sourceUrl": "https://en.wikipedia.org/wiki/VisionQuest#Episodes",
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "id": "w6-s2",
+      "title": "Natasha reverses an interrogation",
+      "unit": "w6",
+      "kind": "observation",
+      "location": "Warehouse",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-13a/w6-s2.png",
+      "sha256": "6e2805e1db6807b76601e8809b5375edc977842be93f9b2741dc5403b8ed3063",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-13a/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Natasha response when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Warehouse"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Hold Natasha response in context.",
+        "reveal": "Natasha reverses an interrogation",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          7.0
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "discovery",
+        "file": "cinematic-audio/discovery.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "discovery-pad.wav",
+          "keys": "discovery-keys.wav",
+          "pulse": "discovery-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "focus": "Natasha response",
+        "direction": "Hold Natasha response in context.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "durationSeconds": 7.0,
+      "sourceUrl": "https://en.wikipedia.org/wiki/The_Avengers_(2012_film)#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "id": "w20-s2",
+      "title": "Scott’s suit malfunctions",
+      "unit": "w20",
+      "kind": "observation",
+      "location": "School",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-13a/w20-s2.png",
+      "sha256": "72152c718277cd401144ad90bb661d26a781f5029b30bd12f58c14dc9d1c1c4a",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-13a/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Scott at school when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "School"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Hold the school context, favor Scott’s reaction",
+        "reveal": "Scott’s suit malfunctions",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          7.0
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "transition",
+        "file": "cinematic-audio/transition.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "transition-pad.wav",
+          "keys": "transition-keys.wav",
+          "pulse": "transition-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "focus": "Scott at school",
+        "direction": "Hold the school context, favor Scott’s reaction",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "durationSeconds": 7.0,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ant-Man_and_the_Wasp#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "id": "w35-s8",
+      "title": "Leaders debate control of adamantium",
+      "unit": "w35",
+      "kind": "observation",
+      "location": "Summit",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-13b/w35-s8.png",
+      "sha256": "bd9f1a0c8c07e24eb3ef898f3595b1efdb239f1e2302420ee8ecd962f163bb62",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-13b/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish Leaders discussing adamantium control.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Summit"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Move toward the discussion across the table.",
+        "reveal": "Leaders debate control of adamantium",
+        "attentionAnchor": null,
+        "visitorAction": "Select the table to reveal the observation."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          7.0
+        ],
+        "direction": "Hold the competing reactions.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "tension",
+        "file": "cinematic-audio/tension.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "tension-pad.wav",
+          "keys": "tension-keys.wav",
+          "pulse": "tension-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "focus": "the leaders’ discussion",
+        "direction": "Hold the summit, favor the speakers’ responses",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "durationSeconds": 7.0,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Captain_America:_Brave_New_World#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "id": "w34-s2",
+      "title": "Peter encourages Wade",
+      "unit": "w34",
+      "kind": "observation",
+      "location": "Dealership",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-13b/w34-s2.png",
+      "sha256": "0614b7a9841251740118b4827241f9bd9cc07ea017b79ac6753a6e9c3e121b84",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-13b/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish Peter encouraging Wade.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Dealership"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Ease toward Wade as Peter speaks.",
+        "reveal": "Peter encourages Wade",
+        "attentionAnchor": null,
+        "visitorAction": "Select Peter to reveal the observation."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          8.5
+        ],
+        "direction": "Hold their exchange.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "resolve",
+        "file": "cinematic-audio/resolve.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "resolve-pad.wav",
+          "keys": "resolve-keys.wav",
+          "pulse": "resolve-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "focus": "Peter and Wade",
+        "direction": "Hold both figures in the dealership, favor Wade’s face",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "durationSeconds": 8.5,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Deadpool_&_Wolverine#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "id": "w45.8-s1",
+      "title": "Matt identifies a heartbeat",
+      "unit": "w45.8",
+      "kind": "observation",
+      "location": "Hall",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-13c/w45.8-s1.png",
+      "sha256": "220b321d09086f4211598c2b873c3725ae166598f8f7014c67a423372da3c7d3",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-13c/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Matt listening when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Hall"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Hold Matt listening.",
+        "reveal": "Matt identifies a heartbeat",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          7.0
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "mystery",
+        "file": "cinematic-audio/mystery.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "mystery-pad.wav",
+          "keys": "mystery-keys.wav",
+          "pulse": "mystery-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "focus": "Matt listening",
+        "direction": "Hold Matt listening.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "durationSeconds": 7.0,
+      "sourceUrl": "https://en.wikipedia.org/wiki/She-Hulk:_Attorney_at_Law#Episodes",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "id": "w48.3-s1",
+      "title": "Fury finds a wedding ring",
+      "unit": "w48.3",
+      "kind": "observation",
+      "location": "House",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-13c/w48.3-s1.png",
+      "sha256": "db2ae39681678e99b16a05de54219a8e700b279a874ed49f7f534c68342838a3",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-13c/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame ring to Fury response when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "House"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Frame ring, then ease toward Fury response.",
+        "reveal": "Fury finds a wedding ring",
+        "attentionAnchor": "Fury",
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          8.5
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "reflection",
+        "file": "cinematic-audio/reflection.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "reflection-pad.wav",
+          "keys": "reflection-keys.wav",
+          "pulse": "reflection-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "focus": "ring to Fury response",
+        "direction": "Frame ring, then ease toward Fury response.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "durationSeconds": 8.5,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Secret_Invasion_(miniseries)#Episodes",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     }
   ]
 }

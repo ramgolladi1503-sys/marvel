@@ -21,6 +21,23 @@ The generated index, coverage, storyboard and browser evidence live in `docs/pre
 
 ## Review
 
+### Held checkpoint playback
+
+Open `http://127.0.0.1:8765/cinematic/checkpoint-review.html` after starting
+`python3 -m http.server 8765 --bind 127.0.0.1` from the repository root.
+The viewer reads the original checkpoint images in place, verifies their hashes,
+and links each study to the source beat, proposed framing, reveal and optional
+score. Framing is a 2D crop and its focus needs review for each image. The
+viewer grants no production or founder approval.
+
+After adding a completed checkpoint, run `python3 cinematic/build_checkpoint_review.py`.
+Use `--check` to verify the generated index. With the server running, run
+`python3 cinematic/check_checkpoint_browser.py` to check image loading, reveal,
+animation and scene navigation in isolated Chrome. Set `CHROME_PATH` to change
+the Chrome executable and `LOREVERSE_REVIEW_URL` to change the local server URL.
+The captured desktop view is `docs/preproduction/checkpoint-review-desktop.png`.
+No migration of production indexes is required.
+
 From the production directory, start a local server.
 
 ```sh

@@ -88,5 +88,7 @@ fetch('../docs/preproduction/CHECKPOINT_REVIEW_INDEX.json').then(r => {
   rows = data.records;
   rows.forEach((r,i) => { const o = document.createElement('option'); o.value = i; o.textContent = r.id + ' · ' + r.title; $('scene').append(o); });
   if (!rows.length) { $('status').textContent = 'No checkpoint scenes available.'; return; }
-  $('scene').disabled = false; select(0);
+  const requested = new URLSearchParams(location.search).get('scene');
+  const index = requested ? rows.findIndex(r => r.id === requested) : 0;
+  $('scene').disabled = false; select(index < 0 ? 0 : index);
 }).catch(e => { $('status').textContent = e.message; });

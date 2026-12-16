@@ -5,6 +5,13 @@ let showHeld=false;
 let plan, map, chosen, scene, player, reelPlayer, runToken=0, frameMove, fadeTimer, revealTimer;
 let visualBriefs={}, motionStudies={}, motionVideo=null, motionUrl=null, motionStill=null;
 let playbackConfig=null, dissolve=null, dissolveLayer=null, playing=false;
+let checkpointIds=new Set();
+function linkCheckpoint(){
+ const link=document.getElementById('checkpoint-link');
+ if(!link||!scene)return;
+ link.hidden=!checkpointIds.has(scene.id);
+ link.href='checkpoint-review.html?scene='+encodeURIComponent(scene.id);
+}
 function cameraKeyframes(proposal){
  if(!proposal||proposal.method!=='2D_STILL_CROP'||proposal.status!=='PROPOSED'||
     !Array.isArray(proposal.frames)||proposal.frames.length<2||!proposal.limits)return null;
@@ -172,6 +179,8 @@ function render(keepRun=false){
  audio.append(btn('Play cue',()=>{if(player)player.play().catch(()=>audio.append(el('p','Audio playback unavailable.')));}),player,el('p','Preview the proposed cue. Playback is opt-in. Stems are available in the score manifest.','muted'));c.append(audio);
  const source=el('a','Source outline');source.href=s.sourceUrl;source.target='_blank';source.rel='noopener noreferrer';c.append(source);
  const open=el('a','Open scene in atlas');open.href='index.html?event='+encodeURIComponent(s.id);c.append(' · ',open);
+ const checkpoint=el('a','Open held checkpoint');checkpoint.id='checkpoint-link';checkpoint.hidden=true;
+ c.append(' · ',checkpoint);linkCheckpoint();
 }
 function rampVolume(a,target,ms){
  clearInterval(fadeTimer);const start=a.volume,at=performance.now();
@@ -219,6 +228,10 @@ $('review-held').onclick=()=>{showHeld=!showHeld;
  $('review-held').textContent=showHeld?'Held studies on':'Held studies off';
  $('review-held').setAttribute('aria-pressed',String(showHeld));if(scene)render();};
 $('search').oninput=links;
+fetch('../docs/preproduction/CHECKPOINT_REVIEW_INDEX.json',{signal:AbortSignal.timeout(20000)})
+ .then(r=>{if(!r.ok)throw Error('Unavailable');return r.json();})
+ .then(m=>{checkpointIds=new Set(m.records.map(r=>r.id));linkCheckpoint();})
+ .catch(()=>{/* Checkpoint links remain hidden when unavailable. */});
 fetch('director_playback.json',{signal:AbortSignal.timeout(10000)})
  .then(r=>{if(!r.ok)throw Error('Unavailable');return r.json();})
  .then(c=>{
