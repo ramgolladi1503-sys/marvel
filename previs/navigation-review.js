@@ -8,6 +8,40 @@
  const titles=new Map(registry.chapters.map(t=>[t.id,t])), grants=new Set(),history=[];
  const byId=new Map(screens.screens.map(s=>[s.screen,s]));
  const boardCache=new Map(), sampleCache=new Map();let artIndex;
+ const compositionIndex=await get('../docs/preproduction/SCREEN_COMPOSITION_INDEX.json');
+ const compositions=new Map(compositionIndex.screens.map(r=>[r.screen,r]));
+ let compositionUrl='', compositionRequest=0, device='desktop';
+ const fixedTitle=new Set(['15','16','28']);
+ function closeComposition(){
+  compositionRequest++;$('composition-view').hidden=true;frame.hidden=false;
+  $('composition-image').removeAttribute('src');
+  if(compositionUrl)URL.revokeObjectURL(compositionUrl);compositionUrl='';
+ }
+ async function showComposition(){
+  if(fixedTitle.has(state)&&(!selected||!grants.has(selected)||selected!=='w39.1')){
+   status('This held composition requires the source title w39.1. Select and grant it first.');return;
+  }
+  const row=compositions.get(state);if(!row){status('No held composition for this screen.');return}
+  const capture=row.captures[device], request=++compositionRequest;
+  try{
+   const response=await fetch(new URL('../'+capture.file,location.href),{signal:AbortSignal.timeout(20000)});
+   if(!response.ok)throw Error('Capture unavailable');
+   const bytes=await response.arrayBuffer();
+   const hash=[...new Uint8Array(await crypto.subtle.digest('SHA-256',bytes))].map(n=>n.toString(16).padStart(2,'0')).join('');
+   if(hash!==capture.sha256)throw Error('Capture hash mismatch');
+   if(request!==compositionRequest)return;
+   if(compositionUrl)URL.revokeObjectURL(compositionUrl);
+   compositionUrl=URL.createObjectURL(new Blob([bytes],{type:'image/png'}));
+   $('composition-image').src=compositionUrl;$('composition-image').alt='Held '+device+' composition for '+state;
+   $('composition-label').textContent='Screen '+state+' · '+device+' held capture · UI study only, no live geometry';
+   $('composition-view').hidden=false;frame.hidden=true;
+   status('Held composition shown. Return to navigation for declared choices.');
+  }catch(e){status(e.message+' · Current board retained.')}
+ }
+ $('composition').onclick=()=>{device='desktop';showComposition()};
+ $('composition-desktop').onclick=()=>{device='desktop';showComposition()};
+ $('composition-mobile').onclick=()=>{device='mobile';showComposition()};
+ $('composition-close').onclick=()=>{closeComposition();status('Returned to navigation board.')};
  const storyScreens=new Set(['15','16','17','18','19','20','21']);
  let state='01',selected='',busy=false,frame=$('current'),pending=null;
  const motion=matchMedia('(prefers-reduced-motion: reduce)');
@@ -42,7 +76,7 @@
  }
  for(const t of titles.values()){const o=document.createElement('option');o.value=t.id;o.textContent=t.title;$('title').append(o)}
  for(const s of byId.values()){const o=document.createElement('option');o.value=s.screen;o.textContent=s.screen;$('screen').append(o)}
- $('title').onchange=()=>{selected=$('title').value;status('Source title selected. Grant permission explicitly.')};
+ $('title').onchange=()=>{closeComposition();selected=$('title').value;status('Source title selected. Grant permission explicitly.')};
  $('grant').onclick=()=>{if(!titles.has(selected)){status('Choose a source title first.');return}grants.add(selected);status('Permission granted for '+titleName(selected))};
  function update(){
   $('screen').value=state;$('choices').replaceChildren();$('spatial-links').replaceChildren();
@@ -116,7 +150,7 @@
  async function go(id,mode='cut',duration=0){
   if(!byId.has(id)||busy)return false;
   if(!permission(id,mode,duration)){ $('screen').value=state;return false }
-  busy=true;$('title').disabled=true;const outgoing=snapshot();status('Preparing '+id);
+  closeComposition();busy=true;$('title').disabled=true;const outgoing=snapshot();status('Preparing '+id);
   try{
    const next=await load(id,selected);
    let restore=null;

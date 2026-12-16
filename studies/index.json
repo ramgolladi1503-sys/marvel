@@ -1,0 +1,900 @@
+{
+  "scope": "Additional private studies. Hashes bind local files at indexing time. Stored browser evidence is not rerun by this index.",
+  "studyRevisions": 9,
+  "uniqueEvents": 3,
+  "approved": 0,
+  "sharedFiles": {
+    "interaction.js": "7c92c1a5430932c9deba4e6d0ae19d3825dbeeaafdef9fc50363c8607d88f75e",
+    "interaction_contracts.json": "f4e0ed3eefedcbc3bc9f4bf838d48b2bc491652a5efb330ea69350dadb1f9bdf",
+    "camera_contracts.json": "1435de01e7d2d9c03db2975fb6bf66781cfdcfbd805576a3ae49dd152f7bbb1c",
+    "revisions.json": "3f4a773c4841e10116526be3c6a2feeb360a23fcc9e0af83a84436b6a11b5091"
+  },
+  "studies": [
+    {
+      "id": "greenhouse-w52.8-s1",
+      "eventId": "w52.8-s1",
+      "status": "HOLD",
+      "limitations": [
+        "No character or planting animation",
+        "Invented greenhouse design, unverified set",
+        "Procedural Cycles bump omitted from browser export",
+        "No founder approval"
+      ],
+      "webglGeometry": {
+        "primitives": 7,
+        "triangles": 16144,
+        "embeddedImages": 0,
+        "normalMappedMaterials": 0
+      },
+      "files": {
+        "source.json": {
+          "sha256": "ea1e5d7c38c71feb394194b9506c579a5f104259852db33da54b85a0be0b6f4a",
+          "bytes": 7281
+        },
+        "build.py": {
+          "sha256": "dfabd83f48350e786b10457bce3ed6d78048e79b7363a626131a2bb471456399",
+          "bytes": 4953
+        },
+        "webgl.glb": {
+          "sha256": "4670963c87521553394270b4ef65e36971d2efe1859c7f611d5920ec6a16ce1e",
+          "bytes": 1053596
+        },
+        "webgl.json": {
+          "sha256": "6c0a96918ed8241e83705bced4e84f6c138e450f44a27538ea355374f7b0f6e2",
+          "bytes": 271
+        },
+        "preview.png": {
+          "sha256": "b8356f08585683a824c91774b915fbf51cf4e1e0d4baf2e134fb13d15c9cfda0",
+          "bytes": 1209210
+        },
+        "webgl-screenshot.png": {
+          "sha256": "b4b43d2f6ccb0a5d512525f4f555735ce4246d9c609cbdb07c09c9db00a87544",
+          "bytes": 134486
+        },
+        "webgl-evidence.json": {
+          "sha256": "6bb1bc7c8a1c9f4ea6a03e4667f4c5ee5508ce0bac2d60bebee364032b657e31",
+          "bytes": 479
+        },
+        "view.html": {
+          "sha256": "005be33fc4e29466c8945f28eaa2bbe4fc51570259a564b9c187c057b81b030e",
+          "bytes": 998
+        },
+        "view.js": {
+          "sha256": "23ab5b9a10dbf7c8b4ededd91ccc281bf9493d5cf91d5228e254789cb73a88ec",
+          "bytes": 3167
+        },
+        "capture.py": {
+          "sha256": "c3d9d444f0c25f9986ed8eeeaba0ce13d86fba4e2ca39b5db24f3a2c3bf19228",
+          "bytes": 2767
+        },
+        "greenhouse.blend": {
+          "sha256": "77d8baa776f4ea088be2ac9a8032a5f2fb58aab93b874dd0569aa4da8b8fb6c2",
+          "bytes": 303864
+        },
+        "export.py": {
+          "sha256": "b84521b1483af7ff6acd01d4e6545b795df5e8c76a7a868c21f629d41635cf1d",
+          "bytes": 971
+        }
+      },
+      "supersededBy": "greenhouse-w52.8-s1-r2",
+      "interactionAvailable": true
+    },
+    {
+      "id": "greenhouse-w52.8-s1-r2",
+      "eventId": "w52.8-s1",
+      "status": "HOLD",
+      "limitations": [
+        "Original stylized adult figure in a static planting pose",
+        "Invented greenhouse design, unverified set",
+        "Procedural Cycles bump omitted from browser export",
+        "No founder approval"
+      ],
+      "webglGeometry": {
+        "primitives": 11,
+        "triangles": 23624,
+        "embeddedImages": 0,
+        "normalMappedMaterials": 0
+      },
+      "files": {
+        "source.json": {
+          "sha256": "9aef6b18edd9320f7ac7b541abe93b326e1e04d2c6383322ad7eee378354bd34",
+          "bytes": 7303
+        },
+        "build.py": {
+          "sha256": "8b67d9dffd1bf414b61142c7072f848ea52a9e5a282c7fc1f1a3b0988c4e9cd5",
+          "bytes": 6428
+        },
+        "webgl.glb": {
+          "sha256": "b33fdd4331d8b25c6d3463a256568c29b65a8de1bcfec037c63cd2d23e30fe1f",
+          "bytes": 1250012
+        },
+        "webgl.json": {
+          "sha256": "dbcd49f1452057195b23cd57ff14835dc618a65bf38246cfa8b7fc8a7bd9e5ec",
+          "bytes": 272
+        },
+        "preview.png": {
+          "sha256": "ef02f78b3acf02553188fce3ee1c9c9ca549eb0e9ca0c585958eb8f0dd8b80f2",
+          "bytes": 1212521
+        },
+        "webgl-screenshot.png": {
+          "sha256": "ea09f809223faa4377aeebe9da0e3bc25e715e6bfac14e37e7bab1de82cbce77",
+          "bytes": 136608
+        },
+        "webgl-evidence.json": {
+          "sha256": "f4f9d47997f4fd33dde595fa6289444e5a94b90941a12e278d04e82b6d92c17d",
+          "bytes": 480
+        },
+        "view.html": {
+          "sha256": "005be33fc4e29466c8945f28eaa2bbe4fc51570259a564b9c187c057b81b030e",
+          "bytes": 998
+        },
+        "view.js": {
+          "sha256": "0dd36b80bbd53d0c8ce8f6b3883ec610ca5ff7d0dbb46df9a24fbf580ce1da30",
+          "bytes": 3170
+        },
+        "capture.py": {
+          "sha256": "48e0e1aa6a5ed6fb53cbb544a886f3726a92a5d46f147a38089688ed83042630",
+          "bytes": 2770
+        },
+        "greenhouse.blend": {
+          "sha256": "54943e98fa798174c20184d3c450637bdaeecdea058e2672ba8d68734f2077e1",
+          "bytes": 328045
+        },
+        "export.py": {
+          "sha256": "b84521b1483af7ff6acd01d4e6545b795df5e8c76a7a868c21f629d41635cf1d",
+          "bytes": 971
+        }
+      },
+      "supersededBy": "greenhouse-w52.8-s1-r3",
+      "interactionAvailable": true
+    },
+    {
+      "id": "greenhouse-w52.8-s1-r3",
+      "eventId": "w52.8-s1",
+      "status": "HOLD",
+      "limitations": [
+        "Original stylized adult figure in a static planting pose",
+        "Invented greenhouse design, unverified set",
+        "Portable procedural color and normal maps approximate Cycles materials",
+        "No founder approval"
+      ],
+      "webglGeometry": {
+        "primitives": 11,
+        "triangles": 33992,
+        "embeddedImages": 22,
+        "normalMappedMaterials": 11
+      },
+      "files": {
+        "source.json": {
+          "sha256": "f2f7f4b830699aca789f89b203c042add20d956c5063ecb992cccf8c395d866b",
+          "bytes": 7323
+        },
+        "build.py": {
+          "sha256": "8b67d9dffd1bf414b61142c7072f848ea52a9e5a282c7fc1f1a3b0988c4e9cd5",
+          "bytes": 6428
+        },
+        "webgl.glb": {
+          "sha256": "193fbdaf2bd4ad0f755a6f0c0be9fe24ba98befcef85e560397cfeaea2cb1c02",
+          "bytes": 5131964
+        },
+        "webgl.json": {
+          "sha256": "dbcd49f1452057195b23cd57ff14835dc618a65bf38246cfa8b7fc8a7bd9e5ec",
+          "bytes": 272
+        },
+        "preview.png": {
+          "sha256": "ef02f78b3acf02553188fce3ee1c9c9ca549eb0e9ca0c585958eb8f0dd8b80f2",
+          "bytes": 1212521
+        },
+        "webgl-screenshot.png": {
+          "sha256": "e359393a9abc02debff576fac20bba65c03b7cbddc8b864e381b1acd1a348cf2",
+          "bytes": 156107
+        },
+        "webgl-evidence.json": {
+          "sha256": "f10729d7bffd06a7228b3949bef8d45e3ef643a3184d447af3363124ecce2f10",
+          "bytes": 483
+        },
+        "view.html": {
+          "sha256": "005be33fc4e29466c8945f28eaa2bbe4fc51570259a564b9c187c057b81b030e",
+          "bytes": 998
+        },
+        "view.js": {
+          "sha256": "23ffa51c0f2d07622f8252b55f60e527653e8199ec3c31ce59e0890ee6738be7",
+          "bytes": 4073
+        },
+        "capture.py": {
+          "sha256": "a73e5305b7c8b274eadc16126a9f2a54b1e09d7665e1ad4d0c42c3d3b8657801",
+          "bytes": 2770
+        },
+        "greenhouse.blend": {
+          "sha256": "54943e98fa798174c20184d3c450637bdaeecdea058e2672ba8d68734f2077e1",
+          "bytes": 328045
+        },
+        "export.py": {
+          "sha256": "77bb021af5243e52af3ca6a566f2aeef81a6fde794bd33be3be7d6b6460a6e38",
+          "bytes": 4198
+        },
+        "textures/brass-fittings-color.png": {
+          "sha256": "abae1b3a394a91b74f9f82795381a03d56a57f2d95dbcbcba5a4843c7e92ce4b",
+          "bytes": 119186
+        },
+        "textures/brass-fittings-normal.png": {
+          "sha256": "74c380b79874037b17fb6136eab047de7bf709cb2bcacfef8cf1845a8eea82bd",
+          "bytes": 190368
+        },
+        "textures/dark-hair-color.png": {
+          "sha256": "36e6be57d8428c4633969cec4d5ac4da5d5ff97e72c9ccdb7ceda43bd814736d",
+          "bytes": 16934
+        },
+        "textures/dark-hair-normal.png": {
+          "sha256": "74c380b79874037b17fb6136eab047de7bf709cb2bcacfef8cf1845a8eea82bd",
+          "bytes": 190368
+        },
+        "textures/indigo-linen-color.png": {
+          "sha256": "f91caff78626395a53ddc1f488f3c7abb34431673d28d2881371743d8085547e",
+          "bytes": 196939
+        },
+        "textures/indigo-linen-normal.png": {
+          "sha256": "b80d5605aa78008c98fe9d3aa1a6e39ee00ed08215f04fe6bfd2fc5c9fbe7229",
+          "bytes": 529012
+        },
+        "textures/limestone-color.png": {
+          "sha256": "a650712dea419f289cd5d22633ca503a4371c69cc18577a0f54f82a84d610616",
+          "bytes": 89344
+        },
+        "textures/limestone-normal.png": {
+          "sha256": "74c380b79874037b17fb6136eab047de7bf709cb2bcacfef8cf1845a8eea82bd",
+          "bytes": 190368
+        },
+        "textures/material-color.png": {
+          "sha256": "bc97bc10d81b8568e0516408ab7115f3dfc15430c89afe8fbb956d4a255c3cfc",
+          "bytes": 96983
+        },
+        "textures/material-normal.png": {
+          "sha256": "74c380b79874037b17fb6136eab047de7bf709cb2bcacfef8cf1845a8eea82bd",
+          "bytes": 190368
+        },
+        "textures/new-growth-color.png": {
+          "sha256": "f322274672624dcefe3a49b42bfeba753bdc793a9b8420f3659b671015991e9a",
+          "bytes": 103240
+        },
+        "textures/new-growth-normal.png": {
+          "sha256": "74c380b79874037b17fb6136eab047de7bf709cb2bcacfef8cf1845a8eea82bd",
+          "bytes": 190368
+        },
+        "textures/ochre-apron-color.png": {
+          "sha256": "d8160a5d263f3e9dc6ea36a135709013dfb130821b8254498bba1f0b79a4b972",
+          "bytes": 82728
+        },
+        "textures/ochre-apron-normal.png": {
+          "sha256": "74c380b79874037b17fb6136eab047de7bf709cb2bcacfef8cf1845a8eea82bd",
+          "bytes": 190368
+        },
+        "textures/patinated-iron-color.png": {
+          "sha256": "78d174e2abf1fe1efd9fa600a1d824efcb76ec0e8d0f6d768be2a54589994a48",
+          "bytes": 52907
+        },
+        "textures/patinated-iron-normal.png": {
+          "sha256": "74c380b79874037b17fb6136eab047de7bf709cb2bcacfef8cf1845a8eea82bd",
+          "bytes": 190368
+        },
+        "textures/rich-soil-color.png": {
+          "sha256": "4fcd713183f510552317dc4bc05713157545a6b6003399d866c6b8e4ae8f7714",
+          "bytes": 26879
+        },
+        "textures/rich-soil-normal.png": {
+          "sha256": "74c380b79874037b17fb6136eab047de7bf709cb2bcacfef8cf1845a8eea82bd",
+          "bytes": 190368
+        },
+        "textures/sage-foliage-color.png": {
+          "sha256": "4cd47cdb8e280e62a5e2f108ed14cd894e84064d67570020270c68a9ce3f20fa",
+          "bytes": 70055
+        },
+        "textures/sage-foliage-normal.png": {
+          "sha256": "74c380b79874037b17fb6136eab047de7bf709cb2bcacfef8cf1845a8eea82bd",
+          "bytes": 190368
+        },
+        "textures/terracotta-color.png": {
+          "sha256": "58d1107f0aa50f7df7666021740b444922df0829d965b4296274e49a3463f8aa",
+          "bytes": 87136
+        },
+        "textures/terracotta-normal.png": {
+          "sha256": "74c380b79874037b17fb6136eab047de7bf709cb2bcacfef8cf1845a8eea82bd",
+          "bytes": 190368
+        },
+        "textures/warm-skin-color.png": {
+          "sha256": "74dcff7742776f6b2355682ee0feb2762fd7b791cf9907a7c6e710945e0cda41",
+          "bytes": 96272
+        },
+        "textures/warm-skin-normal.png": {
+          "sha256": "74c380b79874037b17fb6136eab047de7bf709cb2bcacfef8cf1845a8eea82bd",
+          "bytes": 190368
+        }
+      },
+      "interactionAvailable": true
+    },
+    {
+      "id": "library-w14-s3",
+      "eventId": "w14-s3",
+      "status": "HOLD",
+      "limitations": [
+        "No character or action model",
+        "Architectural interpretation, unverified set",
+        "No rights or founder approval"
+      ],
+      "webglGeometry": {
+        "primitives": 204,
+        "triangles": 41556,
+        "embeddedImages": 0,
+        "normalMappedMaterials": 0
+      },
+      "files": {
+        "source.json": {
+          "sha256": "f55cac4e927f19544259d566d0f043222bdac610cbb668c14522bd54bd43b3d4",
+          "bytes": 7318
+        },
+        "build.py": {
+          "sha256": "c93c81c253ef34484481958b3f13820285504e9e3000ac42b239d256454cc35c",
+          "bytes": 3635
+        },
+        "webgl.glb": {
+          "sha256": "a97f3a4dbf87d6282a3ea9b379107e346103a59024f4abf6b51ac26c3cf8d9d7",
+          "bytes": 2395420
+        },
+        "webgl.json": {
+          "sha256": "7a6cc5b2f78ec0781dd599af69d49f7366cd5554576d9a7f88a623c3ae9a3c97",
+          "bytes": 258
+        },
+        "preview.png": {
+          "sha256": "92edeeae3fbaf1c933b5eac604beb17267288afa708d4653037f2956d654a572",
+          "bytes": 1167768
+        },
+        "webgl-screenshot.png": {
+          "sha256": "bfb33ae825d4cc2a07b6fd7e7d1481a20c341e71969968f40e86dbfc6908acf0",
+          "bytes": 142592
+        },
+        "webgl-evidence.json": {
+          "sha256": "007c187a2f2679d6207ab08600ca3a28fa753d005c22bfbc2ce610819e285375",
+          "bytes": 481
+        },
+        "view.html": {
+          "sha256": "a906b9bb5bbab0a3e28c00908262fc5e1a4d3d55b9414d5ea3871f10c1b87060",
+          "bytes": 933
+        },
+        "view.js": {
+          "sha256": "ede6304ea407393b7d09b0d726c1ee1a71cfcab1807c94a3c4f262aa13e59d16",
+          "bytes": 2455
+        },
+        "capture.py": {
+          "sha256": "e7586dbcb960f2a1d992b3b2efe6a4c19fad6769d093452dc5b9dc295d9844e0",
+          "bytes": 2762
+        },
+        "library.blend": {
+          "sha256": "6e04bc64f99108cdfb7b27a926ce9239edb86bb80c3fdebbba63d2d84b20239e",
+          "bytes": 246481
+        },
+        "library.glb": {
+          "sha256": "9f9ec9f8b94239ce480afcbc6cd15b054ebc29789caac6944fd0e25d600f740c",
+          "bytes": 555392
+        }
+      },
+      "supersededBy": "library-w14-s3-r2",
+      "interactionAvailable": false
+    },
+    {
+      "id": "library-w14-s3-r2",
+      "eventId": "w14-s3",
+      "status": "HOLD",
+      "limitations": [
+        "No character or action model",
+        "Architectural interpretation, unverified set",
+        "No rights or founder approval"
+      ],
+      "webglGeometry": {
+        "primitives": 649,
+        "triangles": 125216,
+        "embeddedImages": 0,
+        "normalMappedMaterials": 0
+      },
+      "files": {
+        "source.json": {
+          "sha256": "f55cac4e927f19544259d566d0f043222bdac610cbb668c14522bd54bd43b3d4",
+          "bytes": 7318
+        },
+        "build.py": {
+          "sha256": "617084f82084a065f87e5b94efc66e069ac863db4f1be5382d2a22efef7fafaa",
+          "bytes": 4979
+        },
+        "webgl.glb": {
+          "sha256": "2b91c45b2eb9949d36f3ebf9e39cfe6a082c7d66f0a5b004b089093f1229efdb",
+          "bytes": 7946344
+        },
+        "webgl.json": {
+          "sha256": "6569bcde1c1d7c6994e1f36ffb63d13b1c5120c330c2bda5e9e10c895e96b9f0",
+          "bytes": 258
+        },
+        "preview.png": {
+          "sha256": "5b0f6285867ebef8d368b583a13f241ea1d41c0b5e5077160c29dcd55aee5b0f",
+          "bytes": 1250266
+        },
+        "webgl-screenshot.png": {
+          "sha256": "6bcdd711de5feedf9e85ac1b2f5d8498bab3435e8205fe5b0da6dfc34d725527",
+          "bytes": 183847
+        },
+        "webgl-evidence.json": {
+          "sha256": "2833a7eafbbee0788f82b7762244707f21da72cf920b3a5c6d70860b930e9d71",
+          "bytes": 481
+        },
+        "view.html": {
+          "sha256": "560942f94ad9f8c318272df645486d40e56252436df55077a3df163a74caf898",
+          "bytes": 987
+        },
+        "view.js": {
+          "sha256": "82df23d2a884d463e4d149c741e6386b837b25207091c48d34c9efb3d7b2376a",
+          "bytes": 3165
+        },
+        "capture.py": {
+          "sha256": "15c5bf6ae1eaafd141badc07b6d988c5edc7593d1ed45af61e30ee410ed4ead5",
+          "bytes": 2765
+        },
+        "library.blend": {
+          "sha256": "87eac6c9aa4330afe0b92761911585b2adece23b68c5230030c28c535c9664ea",
+          "bytes": 446072
+        },
+        "library.glb": {
+          "sha256": "99377164d01c3afdd59fcc7bcd13d29ec5072a8515d8a994dd3166d1e6a586aa",
+          "bytes": 1239940
+        },
+        "export.py": {
+          "sha256": "d5528cf13a02c445eb8b62ebeee7c4922c1583385f6b78f6d79bc64f3b534509",
+          "bytes": 602
+        }
+      },
+      "supersededBy": "library-w14-s3-r3",
+      "interactionAvailable": true
+    },
+    {
+      "id": "library-w14-s3-r3",
+      "eventId": "w14-s3",
+      "status": "HOLD",
+      "limitations": [
+        "No character or action model",
+        "Architectural interpretation, unverified set",
+        "No rights or founder approval"
+      ],
+      "webglGeometry": {
+        "primitives": 8,
+        "triangles": 103216,
+        "embeddedImages": 0,
+        "normalMappedMaterials": 0
+      },
+      "files": {
+        "source.json": {
+          "sha256": "f55cac4e927f19544259d566d0f043222bdac610cbb668c14522bd54bd43b3d4",
+          "bytes": 7318
+        },
+        "build.py": {
+          "sha256": "617084f82084a065f87e5b94efc66e069ac863db4f1be5382d2a22efef7fafaa",
+          "bytes": 4979
+        },
+        "webgl.glb": {
+          "sha256": "6c9d616df412158aa83b73a7ed485a8d60861db77c39662d700ece6d4cba09c7",
+          "bytes": 6400448
+        },
+        "webgl.json": {
+          "sha256": "6c6a6d08c831186b96df1d93ab8bb0b271562e161edc9fd2956a10c2b57c1950",
+          "bytes": 270
+        },
+        "preview.png": {
+          "sha256": "5b0f6285867ebef8d368b583a13f241ea1d41c0b5e5077160c29dcd55aee5b0f",
+          "bytes": 1250266
+        },
+        "webgl-screenshot.png": {
+          "sha256": "bc0248ab8b8518fe21c768c18e3f7d6596d9e95da549e9d033dca811690b3d7f",
+          "bytes": 164761
+        },
+        "webgl-evidence.json": {
+          "sha256": "0d86f7f98f9eb66a0fbb5d545d605407bdb709d0ae00b0478fa78404ca7ff693",
+          "bytes": 480
+        },
+        "view.html": {
+          "sha256": "560942f94ad9f8c318272df645486d40e56252436df55077a3df163a74caf898",
+          "bytes": 987
+        },
+        "view.js": {
+          "sha256": "ed482cacae285b746245685d170ebbeab94f5c6aef66dd30e738ada4b093d222",
+          "bytes": 3165
+        },
+        "capture.py": {
+          "sha256": "b3b1c76617bd137538e3a8c8ec13f68a31d03c111e7dad90719fe058b840c5e5",
+          "bytes": 2765
+        },
+        "library.blend": {
+          "sha256": "87eac6c9aa4330afe0b92761911585b2adece23b68c5230030c28c535c9664ea",
+          "bytes": 446072
+        },
+        "library.glb": {
+          "sha256": "99377164d01c3afdd59fcc7bcd13d29ec5072a8515d8a994dd3166d1e6a586aa",
+          "bytes": 1239940
+        },
+        "export.py": {
+          "sha256": "b84521b1483af7ff6acd01d4e6545b795df5e8c76a7a868c21f629d41635cf1d",
+          "bytes": 971
+        }
+      },
+      "supersededBy": "library-w14-s3-r4",
+      "interactionAvailable": true
+    },
+    {
+      "id": "library-w14-s3-r4",
+      "eventId": "w14-s3",
+      "status": "HOLD",
+      "limitations": [
+        "No character or action model",
+        "Architectural interpretation, unverified set",
+        "No rights or founder approval"
+      ],
+      "webglGeometry": {
+        "primitives": 8,
+        "triangles": 125216,
+        "embeddedImages": 14,
+        "normalMappedMaterials": 7
+      },
+      "files": {
+        "source.json": {
+          "sha256": "f55cac4e927f19544259d566d0f043222bdac610cbb668c14522bd54bd43b3d4",
+          "bytes": 7318
+        },
+        "build.py": {
+          "sha256": "617084f82084a065f87e5b94efc66e069ac863db4f1be5382d2a22efef7fafaa",
+          "bytes": 4979
+        },
+        "webgl.glb": {
+          "sha256": "b8cc94f60c8ba7a9ddc00ba9fc4a1d2d0f09ad6ec9c5c440107a8e502f711170",
+          "bytes": 10195348
+        },
+        "webgl.json": {
+          "sha256": "c8ba873ce50d82f6837bcd353fb2e64eb73f4f2ab3f816af3919cac7c1f4cf90",
+          "bytes": 256
+        },
+        "preview.png": {
+          "sha256": "5b0f6285867ebef8d368b583a13f241ea1d41c0b5e5077160c29dcd55aee5b0f",
+          "bytes": 1250266
+        },
+        "webgl-screenshot.png": {
+          "sha256": "830a711b9fbb05fdee7b1947f482e6e3aba92f2768fe7278865c9ef93c5af6ac",
+          "bytes": 230878
+        },
+        "webgl-evidence.json": {
+          "sha256": "099670640c7330193f5a34abaeccfa380011a09847734acea8b9cdfbbc841661",
+          "bytes": 479
+        },
+        "view.html": {
+          "sha256": "560942f94ad9f8c318272df645486d40e56252436df55077a3df163a74caf898",
+          "bytes": 987
+        },
+        "view.js": {
+          "sha256": "57af1c6a95f3baa15c416eefbee3a6a7d37c931cc4fb1bc6427a6991585d3058",
+          "bytes": 3831
+        },
+        "capture.py": {
+          "sha256": "16a66d918c14b198d64ceda246026b03d424b0e1eb20ef692924f56372df956d",
+          "bytes": 2765
+        },
+        "library.blend": {
+          "sha256": "87eac6c9aa4330afe0b92761911585b2adece23b68c5230030c28c535c9664ea",
+          "bytes": 446072
+        },
+        "library.glb": {
+          "sha256": "99377164d01c3afdd59fcc7bcd13d29ec5072a8515d8a994dd3166d1e6a586aa",
+          "bytes": 1239940
+        },
+        "export.py": {
+          "sha256": "f26e3928b7e38b42ecd34bec40c78cd07bb4fb6f16e936a6106b4b0ad75be60b",
+          "bytes": 4176
+        },
+        "textures/aged-brass-color.png": {
+          "sha256": "52d52d3915bcdd3be901398d915ab45909d17bcbcbca7e3aac1c119fc93a9c9d",
+          "bytes": 132223
+        },
+        "textures/aged-brass-normal.png": {
+          "sha256": "74c380b79874037b17fb6136eab047de7bf709cb2bcacfef8cf1845a8eea82bd",
+          "bytes": 190368
+        },
+        "textures/dark-carved-timber-color.png": {
+          "sha256": "f5348a0bab5c59ad809f6d05832363d5f2d71cb0ba625c90a2c33215e96a040c",
+          "bytes": 181586
+        },
+        "textures/dark-carved-timber-normal.png": {
+          "sha256": "b80d5605aa78008c98fe9d3aa1a6e39ee00ed08215f04fe6bfd2fc5c9fbe7229",
+          "bytes": 529012
+        },
+        "textures/dots-stroke-color.png": {
+          "sha256": "bc97bc10d81b8568e0516408ab7115f3dfc15430c89afe8fbb956d4a255c3cfc",
+          "bytes": 96983
+        },
+        "textures/dots-stroke-normal.png": {
+          "sha256": "74c380b79874037b17fb6136eab047de7bf709cb2bcacfef8cf1845a8eea82bd",
+          "bytes": 190368
+        },
+        "textures/leather-0-color.png": {
+          "sha256": "bc019e8db5c7a4c1c509e0ee49c07e1e50b5456734722e380ed4c62340bacc5e",
+          "bytes": 81383
+        },
+        "textures/leather-0-normal.png": {
+          "sha256": "fb842be68a2c2b330e37313d52572c44647fa25008ea95205613679104b7d113",
+          "bytes": 212499
+        },
+        "textures/leather-1-color.png": {
+          "sha256": "92995e581e06b0b0410bf9f81c735d31d2894841be2d230ae327ff4ad57e79eb",
+          "bytes": 51052
+        },
+        "textures/leather-1-normal.png": {
+          "sha256": "fb842be68a2c2b330e37313d52572c44647fa25008ea95205613679104b7d113",
+          "bytes": 212499
+        },
+        "textures/leather-2-color.png": {
+          "sha256": "27b6865ff1110b89eaa32a00a38922f3562884830822312ca51b1e8380640c25",
+          "bytes": 64822
+        },
+        "textures/leather-2-normal.png": {
+          "sha256": "fb842be68a2c2b330e37313d52572c44647fa25008ea95205613679104b7d113",
+          "bytes": 212499
+        },
+        "textures/leather-3-color.png": {
+          "sha256": "b7c66894d823990f2cfa7a30cd34afb604b82d09e9860933ef8b0e577043008b",
+          "bytes": 68479
+        },
+        "textures/leather-3-normal.png": {
+          "sha256": "fb842be68a2c2b330e37313d52572c44647fa25008ea95205613679104b7d113",
+          "bytes": 212499
+        },
+        "textures/material-color.png": {
+          "sha256": "bc97bc10d81b8568e0516408ab7115f3dfc15430c89afe8fbb956d4a255c3cfc",
+          "bytes": 96983
+        },
+        "textures/material-normal.png": {
+          "sha256": "74c380b79874037b17fb6136eab047de7bf709cb2bcacfef8cf1845a8eea82bd",
+          "bytes": 190368
+        },
+        "textures/warm-sandstone-color.png": {
+          "sha256": "b3d7057e3dc87a6b13761830f065655f116e4cd599e60e324bf62f1f66eeac39",
+          "bytes": 85745
+        },
+        "textures/warm-sandstone-normal.png": {
+          "sha256": "74c380b79874037b17fb6136eab047de7bf709cb2bcacfef8cf1845a8eea82bd",
+          "bytes": 190368
+        }
+      },
+      "supersededBy": "library-w14-s3-r5",
+      "interactionAvailable": true
+    },
+    {
+      "id": "library-w14-s3-r5",
+      "eventId": "w14-s3",
+      "status": "HOLD",
+      "limitations": [
+        "Original stylized adult custodian in a static guarding pose",
+        "No actor likeness or verified film set",
+        "Portable procedural maps approximate Cycles materials",
+        "No founder approval"
+      ],
+      "webglGeometry": {
+        "primitives": 12,
+        "triangles": 131816,
+        "embeddedImages": 20,
+        "normalMappedMaterials": 10
+      },
+      "files": {
+        "source.json": {
+          "sha256": "305d53f70573877bcfb6fcdc644cdb5e6d971b2fe7feb27fda93d4293175b3ca",
+          "bytes": 7394
+        },
+        "build.py": {
+          "sha256": "9299a20daea78d43f92d44f737576e7f89ac68b48a2e325da7bc9de5ffdedae4",
+          "bytes": 6222
+        },
+        "webgl.glb": {
+          "sha256": "84422bb9b60eb81dada57218d1ab9953cc77e1c18e65894929757bb746895e08",
+          "bytes": 11075824
+        },
+        "webgl.json": {
+          "sha256": "cfe3c31e6376d320ba3788272bd8aab78fdbf345132cbc4938ea4e4229dcd309",
+          "bytes": 257
+        },
+        "preview.png": {
+          "sha256": "358689123a149029cd31b9dd2ba135ef644b95e46e3e33742754ce5a6e0588cd",
+          "bytes": 1247178
+        },
+        "webgl-screenshot.png": {
+          "sha256": "6fe6c5be0748fab0f29f286aba91cba4935a4ddc920a01b14b3d2e727345ec13",
+          "bytes": 230510
+        },
+        "webgl-evidence.json": {
+          "sha256": "3b1470fc6bbab28bd07a9a18d8f4384e5f71d69c829a4bbd790a451caa5cabb0",
+          "bytes": 481
+        },
+        "view.html": {
+          "sha256": "560942f94ad9f8c318272df645486d40e56252436df55077a3df163a74caf898",
+          "bytes": 987
+        },
+        "view.js": {
+          "sha256": "8e7894c03b75d6acce579a00880ed6edf65fadd0aadd5c851785df7f2b4c1d3a",
+          "bytes": 4068
+        },
+        "capture.py": {
+          "sha256": "955087737d857cd913477ffd07412367c25fec07f2c8a8b7c715c3318d8878b2",
+          "bytes": 2765
+        },
+        "library.blend": {
+          "sha256": "e00a946eb8130f57c5ed29e974f32de8131842efe007767169c5deed02b9292b",
+          "bytes": 468963
+        },
+        "library.glb": {
+          "sha256": "5d047c5ac21b8181d0aab460211eec25ffde36425f935a00176fefcc88ec0b0e",
+          "bytes": 1386236
+        },
+        "export.py": {
+          "sha256": "f26e3928b7e38b42ecd34bec40c78cd07bb4fb6f16e936a6106b4b0ad75be60b",
+          "bytes": 4176
+        },
+        "textures/aged-brass-color.png": {
+          "sha256": "52d52d3915bcdd3be901398d915ab45909d17bcbcbca7e3aac1c119fc93a9c9d",
+          "bytes": 132223
+        },
+        "textures/aged-brass-normal.png": {
+          "sha256": "74c380b79874037b17fb6136eab047de7bf709cb2bcacfef8cf1845a8eea82bd",
+          "bytes": 190368
+        },
+        "textures/dark-carved-timber-color.png": {
+          "sha256": "f5348a0bab5c59ad809f6d05832363d5f2d71cb0ba625c90a2c33215e96a040c",
+          "bytes": 181586
+        },
+        "textures/dark-carved-timber-normal.png": {
+          "sha256": "b80d5605aa78008c98fe9d3aa1a6e39ee00ed08215f04fe6bfd2fc5c9fbe7229",
+          "bytes": 529012
+        },
+        "textures/dark-hair-color.png": {
+          "sha256": "9d60b96a3c1aec37cf17b9bb53f310937e3efb75b8a2090bdb18f1aeb00cbcb8",
+          "bytes": 15026
+        },
+        "textures/dark-hair-normal.png": {
+          "sha256": "74c380b79874037b17fb6136eab047de7bf709cb2bcacfef8cf1845a8eea82bd",
+          "bytes": 190368
+        },
+        "textures/indigo-linen-color.png": {
+          "sha256": "597e6c887a1dc32af1165a4cd29b806743d54e14d8ce1356240862f3e19a2728",
+          "bytes": 45442
+        },
+        "textures/indigo-linen-normal.png": {
+          "sha256": "74c380b79874037b17fb6136eab047de7bf709cb2bcacfef8cf1845a8eea82bd",
+          "bytes": 190368
+        },
+        "textures/leather-0-color.png": {
+          "sha256": "bc019e8db5c7a4c1c509e0ee49c07e1e50b5456734722e380ed4c62340bacc5e",
+          "bytes": 81383
+        },
+        "textures/leather-0-normal.png": {
+          "sha256": "fb842be68a2c2b330e37313d52572c44647fa25008ea95205613679104b7d113",
+          "bytes": 212499
+        },
+        "textures/leather-1-color.png": {
+          "sha256": "92995e581e06b0b0410bf9f81c735d31d2894841be2d230ae327ff4ad57e79eb",
+          "bytes": 51052
+        },
+        "textures/leather-1-normal.png": {
+          "sha256": "fb842be68a2c2b330e37313d52572c44647fa25008ea95205613679104b7d113",
+          "bytes": 212499
+        },
+        "textures/leather-2-color.png": {
+          "sha256": "27b6865ff1110b89eaa32a00a38922f3562884830822312ca51b1e8380640c25",
+          "bytes": 64822
+        },
+        "textures/leather-2-normal.png": {
+          "sha256": "fb842be68a2c2b330e37313d52572c44647fa25008ea95205613679104b7d113",
+          "bytes": 212499
+        },
+        "textures/leather-3-color.png": {
+          "sha256": "b7c66894d823990f2cfa7a30cd34afb604b82d09e9860933ef8b0e577043008b",
+          "bytes": 68479
+        },
+        "textures/leather-3-normal.png": {
+          "sha256": "fb842be68a2c2b330e37313d52572c44647fa25008ea95205613679104b7d113",
+          "bytes": 212499
+        },
+        "textures/material-color.png": {
+          "sha256": "bc97bc10d81b8568e0516408ab7115f3dfc15430c89afe8fbb956d4a255c3cfc",
+          "bytes": 96983
+        },
+        "textures/material-normal.png": {
+          "sha256": "74c380b79874037b17fb6136eab047de7bf709cb2bcacfef8cf1845a8eea82bd",
+          "bytes": 190368
+        },
+        "textures/warm-sandstone-color.png": {
+          "sha256": "b3d7057e3dc87a6b13761830f065655f116e4cd599e60e324bf62f1f66eeac39",
+          "bytes": 85745
+        },
+        "textures/warm-sandstone-normal.png": {
+          "sha256": "74c380b79874037b17fb6136eab047de7bf709cb2bcacfef8cf1845a8eea82bd",
+          "bytes": 190368
+        },
+        "textures/warm-skin-color.png": {
+          "sha256": "7fd81c6238fc17b68db77de4545ef6a35aa8b17fb368438a8b12d640752835fc",
+          "bytes": 90429
+        },
+        "textures/warm-skin-normal.png": {
+          "sha256": "74c380b79874037b17fb6136eab047de7bf709cb2bcacfef8cf1845a8eea82bd",
+          "bytes": 190368
+        }
+      },
+      "interactionAvailable": true
+    },
+    {
+      "id": "theatre-w61-s1",
+      "eventId": "w61-s1",
+      "status": "HOLD",
+      "limitations": [
+        "No character or review action",
+        "Invented theatre architecture, unverified set",
+        "Procedural Cycles bump omitted from browser export",
+        "No founder approval"
+      ],
+      "webglGeometry": {
+        "primitives": 5,
+        "triangles": 8580,
+        "embeddedImages": 0,
+        "normalMappedMaterials": 0
+      },
+      "files": {
+        "source.json": {
+          "sha256": "83e9910d5722ac4223b3e6d8a2c835afd366bef0671747790162b253ef8932ba",
+          "bytes": 7233
+        },
+        "build.py": {
+          "sha256": "7e49da74bc209e0193054bb65a50ae3cd5057c99f64a2e6a50776d087d443c48",
+          "bytes": 4336
+        },
+        "webgl.glb": {
+          "sha256": "0f68033d1bea52332dcadb235b3056195fc99cbe65a193b15cace0b1ab012c09",
+          "bytes": 547812
+        },
+        "webgl.json": {
+          "sha256": "a5401c3d53c32fdb44ca947f72403fda2c03b23299c98303afbdb23fd2a2cef5",
+          "bytes": 270
+        },
+        "preview.png": {
+          "sha256": "aec24f78abf4401a445d6016102eb8856237e22205b6e1b9c8bd3ab8848a591b",
+          "bytes": 1143128
+        },
+        "webgl-screenshot.png": {
+          "sha256": "f68a44019af3f71eff2e17b9cea4bcfc3186aac28a0d027e71b7f43fb324616d",
+          "bytes": 88976
+        },
+        "webgl-evidence.json": {
+          "sha256": "0be160a3e8d4d0ee99f40767ebc49d55e06395ee2e7fc8a6e781b5923eecd01b",
+          "bytes": 478
+        },
+        "view.html": {
+          "sha256": "fc9178721f4d08d4ffd1a8627e04011870bce68ac2f82e98b617b330bdf57406",
+          "bytes": 987
+        },
+        "view.js": {
+          "sha256": "a4363293ff465717f0f7b3c09d761169f9e0d6a835cccf17130c8d5826e4db21",
+          "bytes": 4065
+        },
+        "capture.py": {
+          "sha256": "9af5e0e791776125bb285c701566bcc7c42405c11ebbe766d08b025f79c7281f",
+          "bytes": 2762
+        },
+        "theatre.blend": {
+          "sha256": "4a0a0be5ec9225be3e4f59b523ae722fca3839be81ed26d83e6553e67cc23697",
+          "bytes": 243357
+        },
+        "export.py": {
+          "sha256": "b84521b1483af7ff6acd01d4e6545b795df5e8c76a7a868c21f629d41635cf1d",
+          "bytes": 971
+        }
+      },
+      "interactionAvailable": true
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "status": "PRIVATE_HELD_COMPOSITIONS",
+  "source": "docs/preproduction/SCREEN_CONTRACTS.json",
+  "limitations": [
+    "UI studies only",
+    "Session-only state",
+    "No live scene requests",
+    "No founder approval"
+  ],
+  "captures": [
+    {
+      "screen": "19",
+      "device": "desktop",
+      "viewport": [
+        1440,
+        900
+      ],
+      "file": "19-desktop.png",
+      "sha256": "bb8113ecda3dc13d2961476fd9b96d044f83e3b7364e6df4a0b54ecbb52a4820"
+    },
+    {
+      "screen": "19",
+      "device": "mobile",
+      "viewport": [
+        390,
+        844
+      ],
+      "file": "19-mobile.png",
+      "sha256": "2a92b42f26871ab216dd8bbd911ad37cc6bd250c51082bcfeff814ae17fd73fb"
+    },
+    {
+      "screen": "20",
+      "device": "desktop",
+      "viewport": [
+        1440,
+        900
+      ],
+      "file": "20-desktop.png",
+      "sha256": "f0b7aaacc0c72035f54970f29cbbf95f8eb6f09f5e48a0f78b663a18e2a7a236"
+    },
+    {
+      "screen": "20",
+      "device": "mobile",
+      "viewport": [
+        390,
+        844
+      ],
+      "file": "20-mobile.png",
+      "sha256": "2a39a2467c05add1e43c83558a77a3a84989d59db153bf159dbda36e9281512b"
+    },
+    {
+      "screen": "21",
+      "device": "desktop",
+      "viewport": [
+        1440,
+        900
+      ],
+      "file": "21-desktop.png",
+      "sha256": "8446cfac2ba16c305c9914d04d4b268da0b152d6781a8b080501afe6b22a0f58"
+    },
+    {
+      "screen": "21",
+      "device": "mobile",
+      "viewport": [
+        390,
+        844
+      ],
+      "file": "21-mobile.png",
+      "sha256": "c268ec4daccea8cea5560e4dfe6345d001d17c4038cef15844cffae02cbe7426"
+    },
+    {
+      "screen": "25",
+      "device": "desktop",
+      "viewport": [
+        1440,
+        900
+      ],
+      "file": "25-desktop.png",
+      "sha256": "33f992b1aa3449bb80a3c69aeb2c921ff5358e2ccacaab58cdd72430a0eaaf2c"
+    },
+    {
+      "screen": "25",
+      "device": "mobile",
+      "viewport": [
+        390,
+        844
+      ],
+      "file": "25-mobile.png",
+      "sha256": "8f5415c6afb14a892c56750b515c81a3778f2e0c0576dc826f962c6bca0f7c8e"
+    },
+    {
+      "screen": "26",
+      "device": "desktop",
+      "viewport": [
+        1440,
+        900
+      ],
+      "file": "26-desktop.png",
+      "sha256": "926a146d91d7afa555cd5666eb416f3a908a7a2c1b428ccd2ad734170d9ac6ef"
+    },
+    {
+      "screen": "26",
+      "device": "mobile",
+      "viewport": [
+        390,
+        844
+      ],
+      "file": "26-mobile.png",
+      "sha256": "1648e3dbcad84ff814cb6105f14cc802c1e64f1cec5bb173e48cc8f82eaca732"
+    },
+    {
+      "screen": "27",
+      "device": "desktop",
+      "viewport": [
+        1440,
+        900
+      ],
+      "file": "27-desktop.png",
+      "sha256": "33f0bc11b629adf94b425f0b75ded3e68574f43c15a2572592aae3fb3c7102b1"
+    },
+    {
+      "screen": "27",
+      "device": "mobile",
+      "viewport": [
+        390,
+        844
+      ],
+      "file": "27-mobile.png",
+      "sha256": "ae7f0e934f2ecf4e0eb078a187017513feabd1934982ba8ae6acf4a2b742ba22"
+    }
+  ],
+  "checks": [
+    "overflow",
+    "sequence",
+    "connections",
+    "observations",
+    "continuity rails",
+    "search categories",
+    "route start"
+  ]
+}

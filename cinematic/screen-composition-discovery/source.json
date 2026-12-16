@@ -1,0 +1,174 @@
+{
+  "19": {
+    "title": "Advance the story",
+    "visual": "A thin bottom sequence rail reveals previous/current/next permitted beats; environment remains visible.",
+    "edge_work_orders": [
+      {
+        "edge_id": "19-01",
+        "label": "Next scene",
+        "target": "15",
+        "status": "TODO",
+        "design_artifact": null,
+        "webgl_evidence": null
+      },
+      {
+        "edge_id": "19-02",
+        "label": "Related story",
+        "target": "20",
+        "status": "TODO",
+        "design_artifact": null,
+        "webgl_evidence": null
+      },
+      {
+        "edge_id": "19-03",
+        "label": "Previous",
+        "target": "33",
+        "status": "TODO",
+        "design_artifact": null,
+        "webgl_evidence": null
+      },
+      {
+        "edge_id": "19-04",
+        "label": "Finish chapter",
+        "target": "29",
+        "status": "TODO",
+        "design_artifact": null,
+        "webgl_evidence": null
+      }
+    ]
+  },
+  "20": {
+    "title": "Follow a relationship",
+    "visual": "Current event in center; explicit labelled connections to other records, locked targets masked.",
+    "edge_work_orders": [
+      {
+        "edge_id": "20-01",
+        "label": "Follow connection",
+        "target": "14",
+        "status": "TODO",
+        "design_artifact": null,
+        "webgl_evidence": null
+      },
+      {
+        "edge_id": "20-02",
+        "label": "Stay",
+        "target": "19",
+        "status": "TODO",
+        "design_artifact": null,
+        "webgl_evidence": null
+      }
+    ]
+  },
+  "21": {
+    "title": "Companion observations",
+    "visual": "Separate gallery/list of supplementary scene observations, not inserted into recap chronology.",
+    "edge_work_orders": [
+      {
+        "edge_id": "21-01",
+        "label": "Open observation",
+        "target": "15",
+        "status": "TODO",
+        "design_artifact": null,
+        "webgl_evidence": null
+      },
+      {
+        "edge_id": "21-02",
+        "label": "Back to story",
+        "target": "13",
+        "status": "TODO",
+        "design_artifact": null,
+        "webgl_evidence": null
+      }
+    ]
+  },
+  "25": {
+    "title": "Parallel histories",
+    "visual": "Two or more clearly labeled independent continuity rails; no unlabeled merged chronology.",
+    "edge_work_orders": [
+      {
+        "edge_id": "25-01",
+        "label": "Enter branch",
+        "target": "14",
+        "status": "TODO",
+        "design_artifact": null,
+        "webgl_evidence": null
+      },
+      {
+        "edge_id": "25-02",
+        "label": "Back",
+        "target": "06",
+        "status": "TODO",
+        "design_artifact": null,
+        "webgl_evidence": null
+      }
+    ]
+  },
+  "26": {
+    "title": "Universal search",
+    "visual": "Full-width search overlay with tabs for stories, places, people and objects; safe labels only.",
+    "edge_work_orders": [
+      {
+        "edge_id": "26-01",
+        "label": "Story result",
+        "target": "13",
+        "status": "TODO",
+        "design_artifact": null,
+        "webgl_evidence": null
+      },
+      {
+        "edge_id": "26-02",
+        "label": "Place result",
+        "target": "09",
+        "status": "TODO",
+        "design_artifact": null,
+        "webgl_evidence": null
+      },
+      {
+        "edge_id": "26-03",
+        "label": "Character result",
+        "target": "23",
+        "status": "TODO",
+        "design_artifact": null,
+        "webgl_evidence": null
+      },
+      {
+        "edge_id": "26-04",
+        "label": "Artifact result",
+        "target": "24",
+        "status": "TODO",
+        "design_artifact": null,
+        "webgl_evidence": null
+      },
+      {
+        "edge_id": "26-05",
+        "label": "Close",
+        "target": "33",
+        "status": "TODO",
+        "design_artifact": null,
+        "webgl_evidence": null
+      }
+    ]
+  },
+  "27": {
+    "title": "Curated routes",
+    "visual": "Editorial journeys grouped by theme, with estimated stop counts and permitted route names.",
+    "edge_work_orders": [
+      {
+        "edge_id": "27-01",
+        "label": "Start route",
+        "target": "13",
+        "status": "TODO",
+        "design_artifact": null,
+        "webgl_evidence": null
+      },
+      {
+        "edge_id": "27-02",
+        "label": "Back",
+        "target": "06",
+        "status": "TODO",
+        "design_artifact": null,
+        "webgl_evidence": null
+      }
+    ]
+  }
+}

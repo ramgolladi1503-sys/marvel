@@ -1,0 +1,201 @@
+{
+  "eventId": "w61-s1",
+  "source": {
+    "source": {
+      "id": "w61-s1",
+      "unit": "w61",
+      "title": "Spider-Man 3",
+      "kind": "observation",
+      "order": null,
+      "observation_index": 1,
+      "source_detail": "MJ receives harsh reviews",
+      "source_cue": "Theatre",
+      "source_page": 146,
+      "plot_source": "https://en.wikipedia.org/wiki/Spider-Man_3#Plot",
+      "location": "Theatre",
+      "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+      "model_status": "BLOCKING_ONLY",
+      "primary_asset": "set_venue",
+      "related_props": [],
+      "other_associated_assets": [],
+      "manifest_asset_associations": [],
+      "preview": "qa/set_venue.png",
+      "visible_set_policy": "Provisional study set_venue; not an exact set. Preview in production mode only.",
+      "opening_frame": "Establish the full context with a readable horizon and one quiet focal zone. Proposed context: Theatre.",
+      "camera_movement": "Arc gently toward the evidence zone; stop before revealing its annotation. R5 blocking direction: Wide setting or neutral production slate; small parallax arc toward cue marker for \u201cMJ receives harsh reviews\u201d; pause for evidence, then allow explicit next.",
+      "hold_frame": "Keep a single visible marker and pause; no inferred character movement. Source focus: MJ receives harsh reviews.",
+      "atmosphere": "Neutral ambience appropriate to a reviewed set; no film score.",
+      "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+      "exit_transition": "Companion observation gallery only; Next \u2192 w61-s2. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination). Never insert into recap chronology without editorial review.",
+      "build_requirements": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+      "source_links": [],
+      "next": "w61-s2",
+      "previous": null,
+      "return": "w61",
+      "camera_blocking": {
+        "style": "Observation / context",
+        "duration_seconds": 4.5,
+        "easing": "smoothstep",
+        "lens_fov_deg": 47,
+        "keyframes": [
+          {
+            "time": 0,
+            "azimuth_rad": 0.65,
+            "elevation_rad": 0.42,
+            "distance_radius": 2.35,
+            "target_normalized": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "time": 2.9250000000000003,
+            "azimuth_rad": 0.25,
+            "elevation_rad": 0.24,
+            "distance_radius": 1.65,
+            "target_normalized": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "time": 4.5,
+            "azimuth_rad": 0.25,
+            "elevation_rad": 0.24,
+            "distance_radius": 1.65,
+            "target_normalized": [
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+        "reduced_motion": "Cut directly to final keyframe."
+      },
+      "shot_beats": [
+        {
+          "phase": "Establish",
+          "start": 0,
+          "end": 1.12
+        },
+        {
+          "phase": "Approach / focus",
+          "start": 1.12,
+          "end": 2.93
+        },
+        {
+          "phase": "Hold for visitor",
+          "start": 2.93,
+          "end": 4.5
+        }
+      ],
+      "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+      "camera_executable_status": "NOT_CERTIFIED_SEMANTIC_LOCATOR_OR_PATH",
+      "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+      "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+      "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+      "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+    },
+    "geography": {
+      "place_id": "event:w61-s1",
+      "location_as_supplied": "Theatre",
+      "model_status": "BLOCKING_ONLY",
+      "primary_asset": "set_venue",
+      "source_unit": "w61"
+    },
+    "state_id": "state:w61-s1",
+    "camera": {
+      "status": "BOUNDS_BLOCKING_DRAFT",
+      "asset": "set_venue",
+      "source": {
+        "style": "Observation / context",
+        "duration_seconds": 4.5,
+        "easing": "smoothstep",
+        "lens_fov_deg": 47,
+        "keyframes": [
+          {
+            "time": 0,
+            "azimuth_rad": 0.65,
+            "elevation_rad": 0.42,
+            "distance_radius": 2.35,
+            "target_normalized": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "time": 2.9250000000000003,
+            "azimuth_rad": 0.25,
+            "elevation_rad": 0.24,
+            "distance_radius": 1.65,
+            "target_normalized": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "time": 4.5,
+            "azimuth_rad": 0.25,
+            "elevation_rad": 0.24,
+            "distance_radius": 1.65,
+            "target_normalized": [
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+        "reduced_motion": "Cut directly to final keyframe."
+      },
+      "collision_certified": false,
+      "semantic_locator": null,
+      "transition": "CUT_AFTER_READY",
+      "reduced_motion": "final keyframe"
+    },
+    "interaction": {
+      "title_gate": "w61",
+      "discover": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+      "next": "w61-s2",
+      "previous": null,
+      "related": [],
+      "object_binding": "REVIEW_REQUIRED",
+      "return_policy": "restore prior event and camera; no implicit next"
+    },
+    "audio": {
+      "direction": "Neutral ambience appropriate to a reviewed set; no film score.",
+      "audio_asset": null,
+      "default": "silent",
+      "rights": "original or cleared only",
+      "mix": "voice optional; no autoplay"
+    },
+    "production_status": "NOT_RELEASE_READY"
+  },
+  "status": "PROVISIONAL_ARCHITECTURE",
+  "limitations": [
+    "No character or review action",
+    "Invented theatre architecture, unverified set",
+    "Procedural Cycles bump omitted from browser export",
+    "No founder approval"
+  ],
+  "camera": {
+    "durationSeconds": 6,
+    "azimuthRadians": [
+      0.65,
+      0.1
+    ],
+    "elevationRadians": [
+      0.52,
+      0.65
+    ],
+    "distanceRadius": [
+      2.35,
+      2.0
+    ]
+  }
+}

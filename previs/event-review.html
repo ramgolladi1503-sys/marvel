@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Loreverse · WebGL event review</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#050811;color:#f2efe7;font:16px/1.5 system-ui,sans-serif}
+main{max-width:1100px;margin:auto;padding:24px}h1{line-height:1.15}button,select,a{font:inherit}
+button,select{background:#142433;color:inherit;border:1px solid #7b929d;border-radius:6px;padding:8px 12px}
+a{color:#83e3ea}button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #ffd086;outline-offset:3px}
+.controls{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:16px 0}
+figure{margin:16px 0;background:#101925;border:1px solid #526372;border-radius:8px;overflow:hidden}
+img{display:block;width:100%;height:auto}figcaption{padding:12px}small,.muted{color:#b2c0c9}
+[hidden]{display:none!important}
+</style>
+</head>
+<body><main>
+<p class="muted">Private pre-production · stored evidence</p>
+<h1>WebGL event review</h1>
+<p id="coverage" role="status">Loading evidence index.</p>
+<p>Captures show proposed geometry. Source fidelity and founder approval remain open.</p>
+<button id="allow">Reveal event index</button>
+<section id="review" hidden>
+<div class="controls"><label for="event">Event ID</label><select id="event"></select></div>
+<p id="source"></p>
+<div class="controls"><button id="previous">Previous frame</button><span id="phase" role="status"></span><button id="next">Next frame</button></div>
+<figure><img id="frame" alt="Stored WebGL capture"><figcaption id="metrics"></figcaption></figure>
+<p><a id="live" target="_blank" rel="noopener">Open live WebGL geometry</a> · <a id="manifest">Read capture manifest</a></p>
+</section>
+<p id="error" role="alert" hidden></p>
+</main><script src="event-review.js"></script></body></html>

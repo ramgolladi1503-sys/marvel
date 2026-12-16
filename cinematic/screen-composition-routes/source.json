@@ -1,0 +1,182 @@
+{
+  "03": {
+    "title": "Where did you leave off?",
+    "visual": "Quiet universe in background; centered question with four entry routes.",
+    "edge_work_orders": [
+      {
+        "edge_id": "03-01",
+        "label": "Start fresh",
+        "target": "06",
+        "status": "TODO",
+        "design_artifact": null,
+        "webgl_evidence": null
+      },
+      {
+        "edge_id": "03-02",
+        "label": "After Endgame",
+        "target": "04",
+        "status": "TODO",
+        "design_artifact": null,
+        "webgl_evidence": null
+      },
+      {
+        "edge_id": "03-03",
+        "label": "Select watched titles",
+        "target": "04",
+        "status": "TODO",
+        "design_artifact": null,
+        "webgl_evidence": null
+      },
+      {
+        "edge_id": "03-04",
+        "label": "Explore safely",
+        "target": "06",
+        "status": "TODO",
+        "design_artifact": null,
+        "webgl_evidence": null
+      }
+    ]
+  },
+  "05": {
+    "title": "Resume your journey",
+    "visual": "A small saved-location card on neutral canvas; title label only if permitted.",
+    "edge_work_orders": [
+      {
+        "edge_id": "05-01",
+        "label": "Resume",
+        "target": "16",
+        "status": "TODO",
+        "design_artifact": null,
+        "webgl_evidence": null
+      },
+      {
+        "edge_id": "05-02",
+        "label": "Start over",
+        "target": "03",
+        "status": "TODO",
+        "design_artifact": null,
+        "webgl_evidence": null
+      },
+      {
+        "edge_id": "05-03",
+        "label": "Clear progress",
+        "target": "36",
+        "status": "TODO",
+        "design_artifact": null,
+        "webgl_evidence": null
+      }
+    ]
+  },
+  "13": {
+    "title": "Story route preview",
+    "visual": "Title card with ordered beats shown as neutral numbered stops; observations separate.",
+    "edge_work_orders": [
+      {
+        "edge_id": "13-01",
+        "label": "Start / resume",
+        "target": "14",
+        "status": "TODO",
+        "design_artifact": null,
+        "webgl_evidence": null
+      },
+      {
+        "edge_id": "13-02",
+        "label": "Companion observations",
+        "target": "21",
+        "status": "TODO",
+        "design_artifact": null,
+        "webgl_evidence": null
+      },
+      {
+        "edge_id": "13-03",
+        "label": "Back",
+        "target": "12",
+        "status": "TODO",
+        "design_artifact": null,
+        "webgl_evidence": null
+      }
+    ]
+  },
+  "14": {
+    "title": "Spoiler gate",
+    "visual": "Neutral confirmation overlay; destination title safe label and clear Continue / Cancel.",
+    "edge_work_orders": [
+      {
+        "edge_id": "14-01",
+        "label": "Allow",
+        "target": "15",
+        "status": "TODO",
+        "design_artifact": null,
+        "webgl_evidence": null
+      },
+      {
+        "edge_id": "14-02",
+        "label": "Cancel / restore",
+        "target": "13",
+        "status": "TODO",
+        "design_artifact": null,
+        "webgl_evidence": null
+      }
+    ]
+  },
+  "34": {
+    "title": "Still / low-motion mode",
+    "visual": "Accessible still study or text-only source view explicitly labeled; no claim of live 3D.",
+    "edge_work_orders": [
+      {
+        "edge_id": "34-01",
+        "label": "Continue",
+        "target": "15",
+        "status": "TODO",
+        "design_artifact": null,
+        "webgl_evidence": null
+      },
+      {
+        "edge_id": "34-02",
+        "label": "Try 3D",
+        "target": "31",
+        "status": "TODO",
+        "design_artifact": null,
+        "webgl_evidence": null
+      },
+      {
+        "edge_id": "34-03",
+        "label": "Settings",
+        "target": "36",
+        "status": "TODO",
+        "design_artifact": null,
+        "webgl_evidence": null
+      }
+    ]
+  },
+  "36": {
+    "title": "Settings and end of visit",
+    "visual": "Neutral settings screen: motion, sound, detail, permissions, local progress and credits.",
+    "edge_work_orders": [
+      {
+        "edge_id": "36-01",
+        "label": "Save / close",
+        "target": "33",
+        "status": "TODO",
+        "design_artifact": null,
+        "webgl_evidence": null
+      },
+      {
+        "edge_id": "36-02",
+        "label": "Return to entry",
+        "target": "03",
+        "status": "TODO",
+        "design_artifact": null,
+        "webgl_evidence": null
+      },
+      {
+        "edge_id": "36-03",
+        "label": "Map",
+        "target": "06",
+        "status": "TODO",
+        "design_artifact": null,
+        "webgl_evidence": null
+      }
+    ]
+  }
+}

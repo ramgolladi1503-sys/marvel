@@ -1,0 +1,98 @@
+{
+  "status": "PRIVATE_HELD_COMPOSITIONS",
+  "source": "docs/preproduction/SCREEN_CONTRACTS.json",
+  "limitations": [
+    "UI studies only",
+    "No live scene requests",
+    "No founder approval"
+  ],
+  "captures": [
+    {
+      "screen": "04",
+      "device": "desktop",
+      "viewport": [
+        1440,
+        900
+      ],
+      "file": "04-desktop.png",
+      "sha256": "008ace30fcf99a63ba2e7e6adc6754727a2f10352c4fb330457b0c2a198bca3b"
+    },
+    {
+      "screen": "04",
+      "device": "mobile",
+      "viewport": [
+        390,
+        844
+      ],
+      "file": "04-mobile.png",
+      "sha256": "9feeb28397ad7edc342646bdbb58863c48383e03a9aabe01f6b8fa51e3b9cfe9"
+    },
+    {
+      "screen": "12",
+      "device": "desktop",
+      "viewport": [
+        1440,
+        900
+      ],
+      "file": "12-desktop.png",
+      "sha256": "94660e7495b378a29c1b399d6703b3ed2cdce5421e6e4f6882bc26c6d29b4387"
+    },
+    {
+      "screen": "12",
+      "device": "mobile",
+      "viewport": [
+        390,
+        844
+      ],
+      "file": "12-mobile.png",
+      "sha256": "b24b5f4e9fcae5d6db299b4c9fed29e0fc96521b0ac49ca98fac19632e1db4ba"
+    },
+    {
+      "screen": "30",
+      "device": "desktop",
+      "viewport": [
+        1440,
+        900
+      ],
+      "file": "30-desktop.png",
+      "sha256": "cf70aa77788db2545249744789096824926065da58aba470d8c55cb43cf92fe3"
+    },
+    {
+      "screen": "30",
+      "device": "mobile",
+      "viewport": [
+        390,
+        844
+      ],
+      "file": "30-mobile.png",
+      "sha256": "8fe3fb21a978da312e53bd837234898eb37875be86477b76c897f4244141f1af"
+    },
+    {
+      "screen": "31",
+      "device": "desktop",
+      "viewport": [
+        1440,
+        900
+      ],
+      "file": "31-desktop.png",
+      "sha256": "093e4752e38905dc7eec8f6e8510970678f2412be78e32f037b6b000dc6ccb50"
+    },
+    {
+      "screen": "31",
+      "device": "mobile",
+      "viewport": [
+        390,
+        844
+      ],
+      "file": "31-mobile.png",
+      "sha256": "670ae6c0fafc12a7f9149a20cf0e5e749933448903e9797e49ef4b725b1dd3ce"
+    }
+  ],
+  "checks": [
+    "overflow",
+    "consent",
+    "filter",
+    "empty journal",
+    "cancel"
+  ]
+}

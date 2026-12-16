@@ -1,0 +1,32 @@
+const port=process.env.CHROME_DEBUG_PORT;
+if(!/^\d+$/.test(port||''))throw Error('Run Python launcher');
+const base=process.env.LOREVERSE_REVIEW_URL||'http://127.0.0.1:8765';
+if(!/^http:\/\/(127\.0\.0\.1|localhost)(:\d+)?$/.test(base))throw Error('Local only');
+const targets=await (await fetch('http://127.0.0.1:'+port+'/json/list')).json();
+const socket=new WebSocket(targets.find(t=>t.type==='page').webSocketDebuggerUrl);
+await new Promise((resolve,reject)=>{socket.onopen=resolve;socket.onerror=reject;});
+let id=0;const pending=new Map();
+socket.onmessage=e=>{const m=JSON.parse(e.data);if(pending.has(m.id)){const [resolve,reject]=pending.get(m.id);pending.delete(m.id);m.error?reject(Error(m.error.message)):resolve(m.result);}};
+const send=(method,params={})=>new Promise((resolve,reject)=>{const key=++id;pending.set(key,[resolve,reject]);socket.send(JSON.stringify({id:key,method,params}));});
+const evaluate=async expression=>{const r=await send('Runtime.evaluate',{expression,returnByValue:true,awaitPromise:true,userGesture:true});if(r.exceptionDetails)throw Error(r.exceptionDetails.text);return r.result.value;};
+const wait=async expression=>{for(let i=0;i<100;i++){try{if(await evaluate(expression))return;}catch{}await new Promise(r=>setTimeout(r,100));}throw Error('Timeout '+expression);};
+try{
+ await send('Page.enable');await send('Page.navigate',{url:base+'/cinematic/sound.html'});
+ await wait("!!document.querySelector('audio[controls][src*=recap-cadence]') && document.querySelectorAll('audio').length > 1");
+ const initial=await evaluate("[...document.querySelectorAll('audio')].every(a=>a.paused && a.preload==='none')");
+ if(!initial)throw Error('Playback not initially off');
+ await evaluate("document.querySelector('audio[controls][src*=recap-cadence]').play().then(()=>true)");
+ await wait("document.querySelector('audio[controls][src*=recap-cadence]').currentTime > 0");
+ await evaluate("document.querySelector('audio[src*=cinematic-audio]').play().then(()=>true)");
+ await wait("document.querySelector('audio[controls][src*=recap-cadence]').paused && !document.querySelector('audio[src*=cinematic-audio]').paused");
+ await evaluate("document.querySelector('audio[src*=cinematic-audio]').pause()");
+ await wait("!![...document.querySelectorAll('button')].find(b=>b.textContent==='Audition source cue')");
+ const mapped=await evaluate("document.body.textContent.includes('w1-11 · Tony goes public')");
+ if(!mapped)throw Error('Source mapping missing');
+ await evaluate("[...document.querySelectorAll('button')].find(b=>b.textContent==='Audition source cue').click()");
+ await wait("[...document.querySelectorAll('audio')].some(a=>a.src.includes('recap-cadence') && a.currentTime > 0 && !a.paused)");
+ await wait("[...document.querySelectorAll('button')].filter(b=>b.textContent==='Audition environment cue').length===12");
+ await evaluate("[...document.querySelectorAll('button')].find(b=>b.textContent==='Audition environment cue').click()");
+ await wait("[...document.querySelectorAll('audio')].some(a=>a.src.includes('cinematic-environment-audio') && a.currentTime > 0 && !a.paused)");
+ console.log(JSON.stringify({initialSilent:initial,cadenceAdvanced:true,exclusivePlayback:true,sourceEvent:'w1-11',consentButtonPlayed:true,environmentCues:12,environmentPlayback:true}));
+}finally{socket.close();}

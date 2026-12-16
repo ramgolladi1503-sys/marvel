@@ -1,0 +1,141 @@
+{
+  "status": "PRIVATE_HELD_COMPOSITIONS",
+  "source": "docs/preproduction/SCREEN_CONTRACTS.json",
+  "limitations": [
+    "UI studies only",
+    "Session-only state",
+    "No live scene requests",
+    "No founder approval"
+  ],
+  "captures": [
+    {
+      "screen": "06",
+      "device": "desktop",
+      "viewport": [
+        1440,
+        900
+      ],
+      "file": "06-desktop.png",
+      "sha256": "7bd7b41b3e636ec4cb23fa7dcc752d4f566d5c4f643deaa32138e050cdafdbcf"
+    },
+    {
+      "screen": "06",
+      "device": "mobile",
+      "viewport": [
+        390,
+        844
+      ],
+      "file": "06-mobile.png",
+      "sha256": "f7db76be3825f6786f2505a976cc47d7f2751a145a5451317f366761331b3e57"
+    },
+    {
+      "screen": "07",
+      "device": "desktop",
+      "viewport": [
+        1440,
+        900
+      ],
+      "file": "07-desktop.png",
+      "sha256": "9cdede5c08bab298e5fff8b68ff53f0311f5bbed9797f7e8db6d3887a5499545"
+    },
+    {
+      "screen": "07",
+      "device": "mobile",
+      "viewport": [
+        390,
+        844
+      ],
+      "file": "07-mobile.png",
+      "sha256": "15e996c1a595a7fd82e2394602a13f771332347dbeca588eb77aadf45c71b4d7"
+    },
+    {
+      "screen": "08",
+      "device": "desktop",
+      "viewport": [
+        1440,
+        900
+      ],
+      "file": "08-desktop.png",
+      "sha256": "697b9b74772ad56218e6bcf79cbd8611978f7b7fae5827f31e37c7d66ea76b9c"
+    },
+    {
+      "screen": "08",
+      "device": "mobile",
+      "viewport": [
+        390,
+        844
+      ],
+      "file": "08-mobile.png",
+      "sha256": "98026bd0535ca05d8ed9960fe9593a1320f955b2ced6f5144ee1577578c5e87c"
+    },
+    {
+      "screen": "09",
+      "device": "desktop",
+      "viewport": [
+        1440,
+        900
+      ],
+      "file": "09-desktop.png",
+      "sha256": "41e5b8f11c3b2e242b599d81d00c6151f7f707c49aed0e2d5238f9b8246a1697"
+    },
+    {
+      "screen": "09",
+      "device": "mobile",
+      "viewport": [
+        390,
+        844
+      ],
+      "file": "09-mobile.png",
+      "sha256": "70bc94a3be937666f0978c6b251e1689499501087e828ed13e8e40790cf5c8a7"
+    },
+    {
+      "screen": "10",
+      "device": "desktop",
+      "viewport": [
+        1440,
+        900
+      ],
+      "file": "10-desktop.png",
+      "sha256": "c2dcf51bfb06cb669ecab8ec0704fa7f3137d77c5a0a8b5e9742dc8a86b67edc"
+    },
+    {
+      "screen": "10",
+      "device": "mobile",
+      "viewport": [
+        390,
+        844
+      ],
+      "file": "10-mobile.png",
+      "sha256": "1dd43dc64800d1f2a33495c4c3261dc004beda65da4341c96dca4e3905e6e0cc"
+    },
+    {
+      "screen": "11",
+      "device": "desktop",
+      "viewport": [
+        1440,
+        900
+      ],
+      "file": "11-desktop.png",
+      "sha256": "c7235bc51791d6521b786a519e15f92ba20f75cfd1a8246c16856725731fd9c1"
+    },
+    {
+      "screen": "11",
+      "device": "mobile",
+      "viewport": [
+        390,
+        844
+      ],
+      "file": "11-mobile.png",
+      "sha256": "b495780f0532403d97889003ef2b765743ec1bc9313aa4da46d33574befb4d4d"
+    }
+  ],
+  "checks": [
+    "overflow",
+    "image load",
+    "atlas",
+    "realm focus",
+    "regions",
+    "approach",
+    "hotspots"
+  ]
+}

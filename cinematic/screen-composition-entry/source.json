@@ -1,0 +1,188 @@
+{
+  "01": {
+    "title": "Out of darkness",
+    "visual": "Black canvas; a distant gold line and small star field emerge. No information wall.",
+    "edge_work_orders": [
+      {
+        "edge_id": "01-01",
+        "label": "Enter",
+        "target": "02",
+        "status": "TODO",
+        "design_artifact": null,
+        "webgl_evidence": null
+      },
+      {
+        "edge_id": "01-02",
+        "label": "Skip intro",
+        "target": "03",
+        "status": "TODO",
+        "design_artifact": null,
+        "webgl_evidence": null
+      }
+    ]
+  },
+  "02": {
+    "title": "The universe takes shape",
+    "visual": "A few distant geometric realms appear on a neutral star stage. Loreverse wordmark briefly appears.",
+    "edge_work_orders": [
+      {
+        "edge_id": "02-01",
+        "label": "Continue",
+        "target": "03",
+        "status": "TODO",
+        "design_artifact": null,
+        "webgl_evidence": null
+      },
+      {
+        "edge_id": "02-02",
+        "label": "Skip",
+        "target": "03",
+        "status": "TODO",
+        "design_artifact": null,
+        "webgl_evidence": null
+      }
+    ]
+  },
+  "22": {
+    "title": "Choose a character",
+    "visual": "Searchable cast/character index; no actor scans or unapproved likenesses; abstract silhouette studies.",
+    "edge_work_orders": [
+      {
+        "edge_id": "22-01",
+        "label": "Choose character",
+        "target": "23",
+        "status": "TODO",
+        "design_artifact": null,
+        "webgl_evidence": null
+      },
+      {
+        "edge_id": "22-02",
+        "label": "Back",
+        "target": "06",
+        "status": "TODO",
+        "design_artifact": null,
+        "webgl_evidence": null
+      }
+    ]
+  },
+  "23": {
+    "title": "Character journey & variants",
+    "visual": "Character node with separate variant and event strands; allowed event nodes only.",
+    "edge_work_orders": [
+      {
+        "edge_id": "23-01",
+        "label": "Visit event",
+        "target": "14",
+        "status": "TODO",
+        "design_artifact": null,
+        "webgl_evidence": null
+      },
+      {
+        "edge_id": "23-02",
+        "label": "Related person",
+        "target": "22",
+        "status": "TODO",
+        "design_artifact": null,
+        "webgl_evidence": null
+      },
+      {
+        "edge_id": "23-03",
+        "label": "Back",
+        "target": "06",
+        "status": "TODO",
+        "design_artifact": null,
+        "webgl_evidence": null
+      }
+    ]
+  },
+  "24": {
+    "title": "The artifact atlas",
+    "visual": "Orbitable artifact (e.g. arc reactor or Tesseract study) and a compact history rail.",
+    "edge_work_orders": [
+      {
+        "edge_id": "24-01",
+        "label": "Follow history",
+        "target": "14",
+        "status": "TODO",
+        "design_artifact": null,
+        "webgl_evidence": null
+      },
+      {
+        "edge_id": "24-02",
+        "label": "Compare timelines",
+        "target": "25",
+        "status": "TODO",
+        "design_artifact": null,
+        "webgl_evidence": null
+      },
+      {
+        "edge_id": "24-03",
+        "label": "Back",
+        "target": "06",
+        "status": "TODO",
+        "design_artifact": null,
+        "webgl_evidence": null
+      }
+    ]
+  },
+  "33": {
+    "title": "Backtrack with continuity",
+    "visual": "Previous location breadcrumb and restored camera framing; no forced reset to home.",
+    "edge_work_orders": [
+      {
+        "edge_id": "33-01",
+        "label": "Restored scene",
+        "target": "16",
+        "status": "TODO",
+        "design_artifact": null,
+        "webgl_evidence": null
+      },
+      {
+        "edge_id": "33-02",
+        "label": "Atlas",
+        "target": "06",
+        "status": "TODO",
+        "design_artifact": null,
+        "webgl_evidence": null
+      },
+      {
+        "edge_id": "33-03",
+        "label": "Journal",
+        "target": "30",
+        "status": "TODO",
+        "design_artifact": null,
+        "webgl_evidence": null
+      }
+    ]
+  },
+  "35": {
+    "title": "Mobile exploration",
+    "visual": "Full-height canvas, thumb-friendly bottom sheet, one focused realm, no desktop panel wall.",
+    "edge_work_orders": [
+      {
+        "edge_id": "35-01",
+        "label": "Inspect",
+        "target": "17",
+        "status": "TODO",
+        "design_artifact": null,
+        "webgl_evidence": null
+      },
+      {
+        "edge_id": "35-02",
+        "label": "Next",
+        "target": "19",
+        "status": "TODO",
+        "design_artifact": null,
+        "webgl_evidence": null
+      },
+      {
+        "edge_id": "35-03",
+        "label": "Map",
+        "target": "06",
+        "status": "TODO",
+        "design_artifact": null,
+        "webgl_evidence": null
+      }
+    ]
+  }
+}

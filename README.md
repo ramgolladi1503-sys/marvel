@@ -16,6 +16,15 @@ The director desk, sound library, panel viewer and screen review are linked
 from the review pages. The app contains spoilers and is intended for local
 review. It is not a public authentication boundary.
 
+The [WebGL event review](previs/event-review.html) links stored browser
+captures to their live geometry studies. The [spatial study index](studies/index.html)
+is an additional provisional spatial model. Neither constitutes visual approval.
+Run `python3 previs/audit_event_frames.py --check` to verify stored hashes and
+recorded draw evidence. Run `python3 previs/check_event_review.py` to replay a
+scoped Chrome/SwiftShader smoke test. Set `CHROME_PATH` if Chrome is installed
+elsewhere. These checks do not validate every scene or grant approval.
+
+
 See [cinematic/README.md](cinematic/README.md) for rebuild and validation
 commands, [current coverage](docs/preproduction/CINEMATIC_COVERAGE.json) and
 [unresolved work](docs/preproduction/CINEMATIC_UNRESOLVED.md). Source handoff

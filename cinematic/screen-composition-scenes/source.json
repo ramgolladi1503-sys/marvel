@@ -1,0 +1,182 @@
+{
+  "16": {
+    "title": "Directed scene movement",
+    "visual": "Camera travels toward a physical focal point; overlay reduced to progress and pause.",
+    "edge_work_orders": [
+      {
+        "edge_id": "16-01",
+        "label": "Discover",
+        "target": "17",
+        "status": "TODO",
+        "design_artifact": null,
+        "webgl_evidence": null
+      },
+      {
+        "edge_id": "16-02",
+        "label": "Next story beat",
+        "target": "19",
+        "status": "TODO",
+        "design_artifact": null,
+        "webgl_evidence": null
+      },
+      {
+        "edge_id": "16-03",
+        "label": "Back",
+        "target": "33",
+        "status": "TODO",
+        "design_artifact": null,
+        "webgl_evidence": null
+      }
+    ]
+  },
+  "17": {
+    "title": "Inspect an object",
+    "visual": "Isolated visual focus on artifact with world still visible; contextual panel on edge.",
+    "edge_work_orders": [
+      {
+        "edge_id": "17-01",
+        "label": "Reveal significance",
+        "target": "18",
+        "status": "TODO",
+        "design_artifact": null,
+        "webgl_evidence": null
+      },
+      {
+        "edge_id": "17-02",
+        "label": "Artifact history",
+        "target": "24",
+        "status": "TODO",
+        "design_artifact": null,
+        "webgl_evidence": null
+      },
+      {
+        "edge_id": "17-03",
+        "label": "Evidence",
+        "target": "28",
+        "status": "TODO",
+        "design_artifact": null,
+        "webgl_evidence": null
+      },
+      {
+        "edge_id": "17-04",
+        "label": "Close",
+        "target": "16",
+        "status": "TODO",
+        "design_artifact": null,
+        "webgl_evidence": null
+      }
+    ]
+  },
+  "18": {
+    "title": "Historical consequence",
+    "visual": "Same landmark framed in before/after views; slider or toggle with distinct state labels.",
+    "edge_work_orders": [
+      {
+        "edge_id": "18-01",
+        "label": "Next",
+        "target": "19",
+        "status": "TODO",
+        "design_artifact": null,
+        "webgl_evidence": null
+      },
+      {
+        "edge_id": "18-02",
+        "label": "Related timeline",
+        "target": "25",
+        "status": "TODO",
+        "design_artifact": null,
+        "webgl_evidence": null
+      },
+      {
+        "edge_id": "18-03",
+        "label": "Back",
+        "target": "17",
+        "status": "TODO",
+        "design_artifact": null,
+        "webgl_evidence": null
+      }
+    ]
+  },
+  "28": {
+    "title": "Source and evidence",
+    "visual": "Compact source sheet layered over scene; event ID, source link, evidence status, model-study disclosure.",
+    "edge_work_orders": [
+      {
+        "edge_id": "28-01",
+        "label": "Close",
+        "target": "17",
+        "status": "TODO",
+        "design_artifact": null,
+        "webgl_evidence": null
+      },
+      {
+        "edge_id": "28-02",
+        "label": "Back to scene",
+        "target": "16",
+        "status": "TODO",
+        "design_artifact": null,
+        "webgl_evidence": null
+      }
+    ]
+  },
+  "29": {
+    "title": "Chapter completion",
+    "visual": "Quiet final frame and progress summary; related journeys are safe labels, not spoilers.",
+    "edge_work_orders": [
+      {
+        "edge_id": "29-01",
+        "label": "Related route",
+        "target": "27",
+        "status": "TODO",
+        "design_artifact": null,
+        "webgl_evidence": null
+      },
+      {
+        "edge_id": "29-02",
+        "label": "Atlas",
+        "target": "06",
+        "status": "TODO",
+        "design_artifact": null,
+        "webgl_evidence": null
+      },
+      {
+        "edge_id": "29-03",
+        "label": "Replay",
+        "target": "13",
+        "status": "TODO",
+        "design_artifact": null,
+        "webgl_evidence": null
+      }
+    ]
+  },
+  "32": {
+    "title": "Unbuilt or unverified scene",
+    "visual": "Neutral slate: scene not produced yet; explicit status; optional permitted source description.",
+    "edge_work_orders": [
+      {
+        "edge_id": "32-01",
+        "label": "Evidence",
+        "target": "28",
+        "status": "TODO",
+        "design_artifact": null,
+        "webgl_evidence": null
+      },
+      {
+        "edge_id": "32-02",
+        "label": "Next",
+        "target": "19",
+        "status": "TODO",
+        "design_artifact": null,
+        "webgl_evidence": null
+      },
+      {
+        "edge_id": "32-03",
+        "label": "Back",
+        "target": "33",
+        "status": "TODO",
+        "design_artifact": null,
+        "webgl_evidence": null
+      }
+    ]
+  }
+}

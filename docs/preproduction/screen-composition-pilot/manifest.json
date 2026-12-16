@@ -1,0 +1,39 @@
+{
+  "screen": "15",
+  "event": "w39.1-1",
+  "imageSha256": "63ac4ea47d46fd7d2fa012f5ab49aa5f57f6182470a2b1228dc6d082e8fa8b8c",
+  "source": "docs/preproduction/SCREEN_STUDIES.json",
+  "status": "PRIVATE_HELD_COMPOSITION",
+  "limitations": [
+    "2D crop only",
+    "No genuine scene geometry",
+    "Founder approval pending"
+  ],
+  "captures": [
+    {
+      "device": "desktop",
+      "viewport": [
+        1440,
+        900
+      ],
+      "file": "desktop.png",
+      "sha256": "e468f229bb1ac254993f1ce1242dbe1c040be1b9e0c0b9b262dedd596c55b930"
+    },
+    {
+      "device": "mobile",
+      "viewport": [
+        390,
+        844
+      ],
+      "file": "mobile.png",
+      "sha256": "2f4ce3f6e75aca6505408f624387061a06afc2526c3aa376fa11c375def942f2"
+    }
+  ],
+  "checks": [
+    "image loaded",
+    "no horizontal overflow",
+    "play",
+    "inspect",
+    "unavailable geometry"
+  ]
+}

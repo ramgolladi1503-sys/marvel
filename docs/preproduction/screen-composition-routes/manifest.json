@@ -1,0 +1,140 @@
+{
+  "status": "PRIVATE_HELD_COMPOSITIONS",
+  "source": "docs/preproduction/SCREEN_CONTRACTS.json",
+  "limitations": [
+    "UI studies only",
+    "Session-only state",
+    "No live scene requests",
+    "No founder approval"
+  ],
+  "captures": [
+    {
+      "screen": "03",
+      "device": "desktop",
+      "viewport": [
+        1440,
+        900
+      ],
+      "file": "03-desktop.png",
+      "sha256": "4861d6349b203006458d292e9fff06d9b8dcd2ff84c58277c22ddd6f826275a8"
+    },
+    {
+      "screen": "03",
+      "device": "mobile",
+      "viewport": [
+        390,
+        844
+      ],
+      "file": "03-mobile.png",
+      "sha256": "b29b36a412980521c266ce7fe5a113a37f4d04789f011ac53f66810fb28ff71e"
+    },
+    {
+      "screen": "05",
+      "device": "desktop",
+      "viewport": [
+        1440,
+        900
+      ],
+      "file": "05-desktop.png",
+      "sha256": "abfe9013e1ea39538252daf8718cba052669b24705b305fec2c4bc3d080e33a2"
+    },
+    {
+      "screen": "05",
+      "device": "mobile",
+      "viewport": [
+        390,
+        844
+      ],
+      "file": "05-mobile.png",
+      "sha256": "892c2f537c1d56037bde9c53ffa2f828efb7f94ed3da32e3d18b819beca54388"
+    },
+    {
+      "screen": "13",
+      "device": "desktop",
+      "viewport": [
+        1440,
+        900
+      ],
+      "file": "13-desktop.png",
+      "sha256": "ea189197f1cbc6b4f4183b57c43e15fe947dd86b6d1abe5538eec17fdb35005c"
+    },
+    {
+      "screen": "13",
+      "device": "mobile",
+      "viewport": [
+        390,
+        844
+      ],
+      "file": "13-mobile.png",
+      "sha256": "232dc57c6aa38a7e6e16db29896ee8a14cc1eca2860e3a305b2076e467c36a76"
+    },
+    {
+      "screen": "14",
+      "device": "desktop",
+      "viewport": [
+        1440,
+        900
+      ],
+      "file": "14-desktop.png",
+      "sha256": "3fbcb79f24055e644c5412a7c938ae39bf1576e569c717315ac26a4a7433b72b"
+    },
+    {
+      "screen": "14",
+      "device": "mobile",
+      "viewport": [
+        390,
+        844
+      ],
+      "file": "14-mobile.png",
+      "sha256": "090efca91a950b03d2d3658c51c88a4e0904c1b9de3b91d52ab8af98be5871b9"
+    },
+    {
+      "screen": "34",
+      "device": "desktop",
+      "viewport": [
+        1440,
+        900
+      ],
+      "file": "34-desktop.png",
+      "sha256": "e8a3f5d40aacb033f8f4d4984d70f1400110e86148686a446ede1e541dd50183"
+    },
+    {
+      "screen": "34",
+      "device": "mobile",
+      "viewport": [
+        390,
+        844
+      ],
+      "file": "34-mobile.png",
+      "sha256": "805a759d2d0a5497b1521788503515caf6653017368bac2a51d8d42d4083225e"
+    },
+    {
+      "screen": "36",
+      "device": "desktop",
+      "viewport": [
+        1440,
+        900
+      ],
+      "file": "36-desktop.png",
+      "sha256": "d9b874a0284a1bdbe73e61fa7b809eac3cfd5c63d3dcf1aa75e73cbe3fc5d10c"
+    },
+    {
+      "screen": "36",
+      "device": "mobile",
+      "viewport": [
+        390,
+        844
+      ],
+      "file": "36-mobile.png",
+      "sha256": "c61ce90f78b3bfddfb2bb2bae34aeddc95e4c634ed99e097a5360a10b9d60409"
+    }
+  ],
+  "checks": [
+    "overflow",
+    "entry options",
+    "resume empty state",
+    "route count",
+    "consent",
+    "reset confirmation"
+  ]
+}

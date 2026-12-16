@@ -1,0 +1,214 @@
+{
+  "06": {
+    "title": "The atlas hub",
+    "visual": "Full-screen 3D editorial multiverse: Earth, Asgard, Titan, TVA and other domains; minimal chrome.",
+    "edge_work_orders": [
+      {
+        "edge_id": "06-01",
+        "label": "Earth",
+        "target": "08",
+        "status": "TODO",
+        "design_artifact": null,
+        "webgl_evidence": null
+      },
+      {
+        "edge_id": "06-02",
+        "label": "Other realms",
+        "target": "07",
+        "status": "TODO",
+        "design_artifact": null,
+        "webgl_evidence": null
+      },
+      {
+        "edge_id": "06-03",
+        "label": "Stories",
+        "target": "12",
+        "status": "TODO",
+        "design_artifact": null,
+        "webgl_evidence": null
+      },
+      {
+        "edge_id": "06-04",
+        "label": "Characters",
+        "target": "22",
+        "status": "TODO",
+        "design_artifact": null,
+        "webgl_evidence": null
+      },
+      {
+        "edge_id": "06-05",
+        "label": "Artifacts",
+        "target": "24",
+        "status": "TODO",
+        "design_artifact": null,
+        "webgl_evidence": null
+      },
+      {
+        "edge_id": "06-06",
+        "label": "Search",
+        "target": "26",
+        "status": "TODO",
+        "design_artifact": null,
+        "webgl_evidence": null
+      },
+      {
+        "edge_id": "06-07",
+        "label": "Resume",
+        "target": "05",
+        "status": "TODO",
+        "design_artifact": null,
+        "webgl_evidence": null
+      }
+    ]
+  },
+  "07": {
+    "title": "Choose a cosmic realm",
+    "visual": "Focus a realm with name and safe route preview; neighbouring realms dim without vanishing.",
+    "edge_work_orders": [
+      {
+        "edge_id": "07-01",
+        "label": "Enter realm",
+        "target": "09",
+        "status": "TODO",
+        "design_artifact": null,
+        "webgl_evidence": null
+      },
+      {
+        "edge_id": "07-02",
+        "label": "TVA / timelines",
+        "target": "25",
+        "status": "TODO",
+        "design_artifact": null,
+        "webgl_evidence": null
+      },
+      {
+        "edge_id": "07-03",
+        "label": "Back to map",
+        "target": "06",
+        "status": "TODO",
+        "design_artifact": null,
+        "webgl_evidence": null
+      }
+    ]
+  },
+  "08": {
+    "title": "Earth and its regions",
+    "visual": "Earth fills the left/centre; selectable location anchors for New York, Malibu, Wakanda, compound.",
+    "edge_work_orders": [
+      {
+        "edge_id": "08-01",
+        "label": "Malibu / New York / Wakanda",
+        "target": "09",
+        "status": "TODO",
+        "design_artifact": null,
+        "webgl_evidence": null
+      },
+      {
+        "edge_id": "08-02",
+        "label": "Back",
+        "target": "06",
+        "status": "TODO",
+        "design_artifact": null,
+        "webgl_evidence": null
+      }
+    ]
+  },
+  "09": {
+    "title": "A world before entering",
+    "visual": "Large orbitable location silhouette; side strip with name, available histories and visit button.",
+    "edge_work_orders": [
+      {
+        "edge_id": "09-01",
+        "label": "Enter",
+        "target": "10",
+        "status": "TODO",
+        "design_artifact": null,
+        "webgl_evidence": null
+      },
+      {
+        "edge_id": "09-02",
+        "label": "Choose history",
+        "target": "12",
+        "status": "TODO",
+        "design_artifact": null,
+        "webgl_evidence": null
+      },
+      {
+        "edge_id": "09-03",
+        "label": "Back",
+        "target": "06",
+        "status": "TODO",
+        "design_artifact": null,
+        "webgl_evidence": null
+      }
+    ]
+  },
+  "10": {
+    "title": "Threshold crossing",
+    "visual": "Full-frame approach along a gateway or safe camera rail; destination fills the frame.",
+    "edge_work_orders": [
+      {
+        "edge_id": "10-01",
+        "label": "Arrive",
+        "target": "11",
+        "status": "TODO",
+        "design_artifact": null,
+        "webgl_evidence": null
+      },
+      {
+        "edge_id": "10-02",
+        "label": "Cancel",
+        "target": "09",
+        "status": "TODO",
+        "design_artifact": null,
+        "webgl_evidence": null
+      },
+      {
+        "edge_id": "10-03",
+        "label": "Loading / error",
+        "target": "31",
+        "status": "TODO",
+        "design_artifact": null,
+        "webgl_evidence": null
+      }
+    ]
+  },
+  "11": {
+    "title": "Arrival: explore the place",
+    "visual": "Eye-level scene; three discreet physical hotspots, small place breadcrumb, bottom controls.",
+    "edge_work_orders": [
+      {
+        "edge_id": "11-01",
+        "label": "Inspect object",
+        "target": "17",
+        "status": "TODO",
+        "design_artifact": null,
+        "webgl_evidence": null
+      },
+      {
+        "edge_id": "11-02",
+        "label": "Start story",
+        "target": "13",
+        "status": "TODO",
+        "design_artifact": null,
+        "webgl_evidence": null
+      },
+      {
+        "edge_id": "11-03",
+        "label": "Interior / room",
+        "target": "15",
+        "status": "TODO",
+        "design_artifact": null,
+        "webgl_evidence": null
+      },
+      {
+        "edge_id": "11-04",
+        "label": "Map",
+        "target": "06",
+        "status": "TODO",
+        "design_artifact": null,
+        "webgl_evidence": null
+      }
+    ]
+  }
+}

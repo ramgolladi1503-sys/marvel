@@ -1,0 +1,940 @@
+{
+  "scope": "Additional held compositions. Captures verify UI studies only.",
+  "requiredScreens": 36,
+  "heldScreens": 36,
+  "approvedScreens": 0,
+  "sourceSha256": "e7ac2a6fb94f7d0e50802cbba588c8b4ebd3c77c1a30294a9805b72573410c38",
+  "modules": {
+    "screen-composition-atlas": {
+      "manifestSha256": "d6d8a491d132c152e8a4ec43af24750023689ba188e6c3658990bd0fcb0a0940",
+      "files": {
+        "app.js": "c87b06c6466e3268148db2def1259f1ef4c97606b5c89f155e20b4abf48dbd89",
+        "index.html": "bd3354a56fe263fe1b748a7aaa61a79dfd5e627d10d40e293e0759c365b0da1a",
+        "source.json": "f62d9d0ed5f3454ad3b2516eb853648c8008379932222b4c69d37f2e2f244cd3",
+        "style.css": "115e3c8424dd394ca5206c0f8f98156b7f40d8a3256fd29a1f591f5ee5257154"
+      }
+    },
+    "screen-composition-discovery": {
+      "manifestSha256": "1e810e3471fc1c376a047c54623a78986f2657a8156023eccf4eeab0420dcd53",
+      "files": {
+        "app.js": "d7afd4ad55410c5a47660b6d0bba4296931fd98296193fe2af9daf4978998196",
+        "index.html": "bd3354a56fe263fe1b748a7aaa61a79dfd5e627d10d40e293e0759c365b0da1a",
+        "routes.json": "92b70a2224a625b078a03fc15a1e4e78efce542af98f809266041cb613ee2229",
+        "source.json": "b580d46ea6467b06d3146196805182c15506f96956d8b89acbee856b510d9692",
+        "style.css": "c62e5219beaebc1111ff4461acab2dee187e0049a13b51ab51550ca5d7b78d63"
+      }
+    },
+    "screen-composition-entry": {
+      "manifestSha256": "a2490ee734677398279b2df588bd068b8418b52d502e6162385c1c493b802668",
+      "files": {
+        "app.js": "a24e0f70b6554fc47720161a0ee08fac34bd28d61c17fd70e6e72bd10d0a04b1",
+        "entities.json": "429f0e67348aa124d1dfb37e6b55bbaf4b880bedbccc0bc8ace3f5de47b8b14b",
+        "index.html": "bd3354a56fe263fe1b748a7aaa61a79dfd5e627d10d40e293e0759c365b0da1a",
+        "source.json": "de2248a6c46b70bce6c5d25084f5c71794090a5730bd2282779ae2099fc1121f",
+        "style.css": "0e202e4a0f6595ab71244a69927ad7675c9fecf6b170d525046271c790ff2f1e"
+      }
+    },
+    "screen-composition-pilot": {
+      "manifestSha256": "09dceec7ba9428f47b4fa9f816283958e55bcdd14312cec152c09b36b50f158c",
+      "files": {
+        "index.html": "042a6a44ea2ff2da41f0634eadf83d2bb7d0a896bf032fbd3a35178e478f3a66",
+        "pilot.js": "2c7d1ad523ad1155a4d120e865455fc2971e1996f24e819821b40586d34369ee",
+        "style.css": "1020c3d2174301ef8d7b1e935c5ce7e31bef4e5dac04ece1e0c3c5ced419e0e7"
+      }
+    },
+    "screen-composition-routes": {
+      "manifestSha256": "5c36187964415d3856ccaf45ba7e528e355dda441fde3c0fa4635ab00fbdaa16",
+      "files": {
+        "app.js": "3a668039f887bfa45ed1f5fbfab917afebabf1e8cbc1a909cfe5371e54b24014",
+        "index.html": "bd3354a56fe263fe1b748a7aaa61a79dfd5e627d10d40e293e0759c365b0da1a",
+        "routes.json": "8c138bcd945639c97e78ddfaac60187958018e6127562f5bed314b05eb182870",
+        "source.json": "34659d661c1049f654d0414ad40ab1799fafc96e1cf2ba8d40809371a0b367b7",
+        "style.css": "2e216b122c71d553daa3115f69b10b2064b77b66e3943ed569b1ea7480e82dfa"
+      }
+    },
+    "screen-composition-scenes": {
+      "manifestSha256": "2783502268102211719356b0681197a9a63d3d70fce6f5e75aeb86d26c2f16ae",
+      "files": {
+        "app.js": "a6d43cbc9bbb458014071d6ec3ce1d30c578d45aba8e542a525b8d07140fb1a4",
+        "index.html": "bd3354a56fe263fe1b748a7aaa61a79dfd5e627d10d40e293e0759c365b0da1a",
+        "source.json": "61820772b4b7aab0ba4d2cca3e2f1b5825a9bed263bf4e3c374605be5962d4a9",
+        "style.css": "d0a6dbccb6eee45a6af79ece7b0819882ad0afc7cc6a6c754a6affebff81665d"
+      }
+    },
+    "screen-composition-types": {
+      "manifestSha256": "f3d8ae25503b65ea5686e03f99508ca85df5b2a9c902ee8dd4e831e1955bc5dc",
+      "files": {
+        "app.js": "c5f5090977f6ed8b1786b674179602650c55874557fb59af58091002105de1fc",
+        "index.html": "bd3354a56fe263fe1b748a7aaa61a79dfd5e627d10d40e293e0759c365b0da1a",
+        "source.json": "4e082e29ca31e4fb316471c677485dbda1be8aa1ee57e0ba417db52889fac5e8",
+        "style.css": "4b3f0f27b7d9c7485da5857ea584cbab376a92abeab11ca6a05a657fbd9d9aa2"
+      }
+    }
+  },
+  "screens": [
+    {
+      "screen": "01",
+      "status": "HELD",
+      "review": "cinematic/screen-composition-entry/index.html?screen=01",
+      "manifest": "docs/preproduction/screen-composition-entry/manifest.json",
+      "captures": {
+        "desktop": {
+          "file": "docs/preproduction/screen-composition-entry/01-desktop.png",
+          "sha256": "7ad4faa3ae740139c95e598e0cac4c778079d16d0bc6d96dbf228316a365aa50",
+          "viewport": [
+            1440,
+            900
+          ]
+        },
+        "mobile": {
+          "file": "docs/preproduction/screen-composition-entry/01-mobile.png",
+          "sha256": "2dba593faf0db02bd393699fe46e9c28ca154ca4c02749eb60addef05ce6476a",
+          "viewport": [
+            390,
+            844
+          ]
+        }
+      }
+    },
+    {
+      "screen": "02",
+      "status": "HELD",
+      "review": "cinematic/screen-composition-entry/index.html?screen=02",
+      "manifest": "docs/preproduction/screen-composition-entry/manifest.json",
+      "captures": {
+        "desktop": {
+          "file": "docs/preproduction/screen-composition-entry/02-desktop.png",
+          "sha256": "f420c062bd39593331881ea50d220b533cf2df617f2ac53d55c360c4d6ab8e22",
+          "viewport": [
+            1440,
+            900
+          ]
+        },
+        "mobile": {
+          "file": "docs/preproduction/screen-composition-entry/02-mobile.png",
+          "sha256": "d25148d0767405867ae262fcdf491004ba317861b9bf89974a62f143010ebc09",
+          "viewport": [
+            390,
+            844
+          ]
+        }
+      }
+    },
+    {
+      "screen": "03",
+      "status": "HELD",
+      "review": "cinematic/screen-composition-routes/index.html?screen=03",
+      "manifest": "docs/preproduction/screen-composition-routes/manifest.json",
+      "captures": {
+        "desktop": {
+          "file": "docs/preproduction/screen-composition-routes/03-desktop.png",
+          "sha256": "4861d6349b203006458d292e9fff06d9b8dcd2ff84c58277c22ddd6f826275a8",
+          "viewport": [
+            1440,
+            900
+          ]
+        },
+        "mobile": {
+          "file": "docs/preproduction/screen-composition-routes/03-mobile.png",
+          "sha256": "b29b36a412980521c266ce7fe5a113a37f4d04789f011ac53f66810fb28ff71e",
+          "viewport": [
+            390,
+            844
+          ]
+        }
+      }
+    },
+    {
+      "screen": "04",
+      "status": "HELD",
+      "review": "cinematic/screen-composition-types/index.html?screen=04",
+      "manifest": "docs/preproduction/screen-composition-types/manifest.json",
+      "captures": {
+        "desktop": {
+          "file": "docs/preproduction/screen-composition-types/04-desktop.png",
+          "sha256": "008ace30fcf99a63ba2e7e6adc6754727a2f10352c4fb330457b0c2a198bca3b",
+          "viewport": [
+            1440,
+            900
+          ]
+        },
+        "mobile": {
+          "file": "docs/preproduction/screen-composition-types/04-mobile.png",
+          "sha256": "9feeb28397ad7edc342646bdbb58863c48383e03a9aabe01f6b8fa51e3b9cfe9",
+          "viewport": [
+            390,
+            844
+          ]
+        }
+      }
+    },
+    {
+      "screen": "05",
+      "status": "HELD",
+      "review": "cinematic/screen-composition-routes/index.html?screen=05",
+      "manifest": "docs/preproduction/screen-composition-routes/manifest.json",
+      "captures": {
+        "desktop": {
+          "file": "docs/preproduction/screen-composition-routes/05-desktop.png",
+          "sha256": "abfe9013e1ea39538252daf8718cba052669b24705b305fec2c4bc3d080e33a2",
+          "viewport": [
+            1440,
+            900
+          ]
+        },
+        "mobile": {
+          "file": "docs/preproduction/screen-composition-routes/05-mobile.png",
+          "sha256": "892c2f537c1d56037bde9c53ffa2f828efb7f94ed3da32e3d18b819beca54388",
+          "viewport": [
+            390,
+            844
+          ]
+        }
+      }
+    },
+    {
+      "screen": "06",
+      "status": "HELD",
+      "review": "cinematic/screen-composition-atlas/index.html?screen=06",
+      "manifest": "docs/preproduction/screen-composition-atlas/manifest.json",
+      "captures": {
+        "desktop": {
+          "file": "docs/preproduction/screen-composition-atlas/06-desktop.png",
+          "sha256": "7bd7b41b3e636ec4cb23fa7dcc752d4f566d5c4f643deaa32138e050cdafdbcf",
+          "viewport": [
+            1440,
+            900
+          ]
+        },
+        "mobile": {
+          "file": "docs/preproduction/screen-composition-atlas/06-mobile.png",
+          "sha256": "f7db76be3825f6786f2505a976cc47d7f2751a145a5451317f366761331b3e57",
+          "viewport": [
+            390,
+            844
+          ]
+        }
+      }
+    },
+    {
+      "screen": "07",
+      "status": "HELD",
+      "review": "cinematic/screen-composition-atlas/index.html?screen=07",
+      "manifest": "docs/preproduction/screen-composition-atlas/manifest.json",
+      "captures": {
+        "desktop": {
+          "file": "docs/preproduction/screen-composition-atlas/07-desktop.png",
+          "sha256": "9cdede5c08bab298e5fff8b68ff53f0311f5bbed9797f7e8db6d3887a5499545",
+          "viewport": [
+            1440,
+            900
+          ]
+        },
+        "mobile": {
+          "file": "docs/preproduction/screen-composition-atlas/07-mobile.png",
+          "sha256": "15e996c1a595a7fd82e2394602a13f771332347dbeca588eb77aadf45c71b4d7",
+          "viewport": [
+            390,
+            844
+          ]
+        }
+      }
+    },
+    {
+      "screen": "08",
+      "status": "HELD",
+      "review": "cinematic/screen-composition-atlas/index.html?screen=08",
+      "manifest": "docs/preproduction/screen-composition-atlas/manifest.json",
+      "captures": {
+        "desktop": {
+          "file": "docs/preproduction/screen-composition-atlas/08-desktop.png",
+          "sha256": "697b9b74772ad56218e6bcf79cbd8611978f7b7fae5827f31e37c7d66ea76b9c",
+          "viewport": [
+            1440,
+            900
+          ]
+        },
+        "mobile": {
+          "file": "docs/preproduction/screen-composition-atlas/08-mobile.png",
+          "sha256": "98026bd0535ca05d8ed9960fe9593a1320f955b2ced6f5144ee1577578c5e87c",
+          "viewport": [
+            390,
+            844
+          ]
+        }
+      }
+    },
+    {
+      "screen": "09",
+      "status": "HELD",
+      "review": "cinematic/screen-composition-atlas/index.html?screen=09",
+      "manifest": "docs/preproduction/screen-composition-atlas/manifest.json",
+      "captures": {
+        "desktop": {
+          "file": "docs/preproduction/screen-composition-atlas/09-desktop.png",
+          "sha256": "41e5b8f11c3b2e242b599d81d00c6151f7f707c49aed0e2d5238f9b8246a1697",
+          "viewport": [
+            1440,
+            900
+          ]
+        },
+        "mobile": {
+          "file": "docs/preproduction/screen-composition-atlas/09-mobile.png",
+          "sha256": "70bc94a3be937666f0978c6b251e1689499501087e828ed13e8e40790cf5c8a7",
+          "viewport": [
+            390,
+            844
+          ]
+        }
+      }
+    },
+    {
+      "screen": "10",
+      "status": "HELD",
+      "review": "cinematic/screen-composition-atlas/index.html?screen=10",
+      "manifest": "docs/preproduction/screen-composition-atlas/manifest.json",
+      "captures": {
+        "desktop": {
+          "file": "docs/preproduction/screen-composition-atlas/10-desktop.png",
+          "sha256": "c2dcf51bfb06cb669ecab8ec0704fa7f3137d77c5a0a8b5e9742dc8a86b67edc",
+          "viewport": [
+            1440,
+            900
+          ]
+        },
+        "mobile": {
+          "file": "docs/preproduction/screen-composition-atlas/10-mobile.png",
+          "sha256": "1dd43dc64800d1f2a33495c4c3261dc004beda65da4341c96dca4e3905e6e0cc",
+          "viewport": [
+            390,
+            844
+          ]
+        }
+      }
+    },
+    {
+      "screen": "11",
+      "status": "HELD",
+      "review": "cinematic/screen-composition-atlas/index.html?screen=11",
+      "manifest": "docs/preproduction/screen-composition-atlas/manifest.json",
+      "captures": {
+        "desktop": {
+          "file": "docs/preproduction/screen-composition-atlas/11-desktop.png",
+          "sha256": "c7235bc51791d6521b786a519e15f92ba20f75cfd1a8246c16856725731fd9c1",
+          "viewport": [
+            1440,
+            900
+          ]
+        },
+        "mobile": {
+          "file": "docs/preproduction/screen-composition-atlas/11-mobile.png",
+          "sha256": "b495780f0532403d97889003ef2b765743ec1bc9313aa4da46d33574befb4d4d",
+          "viewport": [
+            390,
+            844
+          ]
+        }
+      }
+    },
+    {
+      "screen": "12",
+      "status": "HELD",
+      "review": "cinematic/screen-composition-types/index.html?screen=12",
+      "manifest": "docs/preproduction/screen-composition-types/manifest.json",
+      "captures": {
+        "desktop": {
+          "file": "docs/preproduction/screen-composition-types/12-desktop.png",
+          "sha256": "94660e7495b378a29c1b399d6703b3ed2cdce5421e6e4f6882bc26c6d29b4387",
+          "viewport": [
+            1440,
+            900
+          ]
+        },
+        "mobile": {
+          "file": "docs/preproduction/screen-composition-types/12-mobile.png",
+          "sha256": "b24b5f4e9fcae5d6db299b4c9fed29e0fc96521b0ac49ca98fac19632e1db4ba",
+          "viewport": [
+            390,
+            844
+          ]
+        }
+      }
+    },
+    {
+      "screen": "13",
+      "status": "HELD",
+      "review": "cinematic/screen-composition-routes/index.html?screen=13",
+      "manifest": "docs/preproduction/screen-composition-routes/manifest.json",
+      "captures": {
+        "desktop": {
+          "file": "docs/preproduction/screen-composition-routes/13-desktop.png",
+          "sha256": "ea189197f1cbc6b4f4183b57c43e15fe947dd86b6d1abe5538eec17fdb35005c",
+          "viewport": [
+            1440,
+            900
+          ]
+        },
+        "mobile": {
+          "file": "docs/preproduction/screen-composition-routes/13-mobile.png",
+          "sha256": "232dc57c6aa38a7e6e16db29896ee8a14cc1eca2860e3a305b2076e467c36a76",
+          "viewport": [
+            390,
+            844
+          ]
+        }
+      }
+    },
+    {
+      "screen": "14",
+      "status": "HELD",
+      "review": "cinematic/screen-composition-routes/index.html?screen=14",
+      "manifest": "docs/preproduction/screen-composition-routes/manifest.json",
+      "captures": {
+        "desktop": {
+          "file": "docs/preproduction/screen-composition-routes/14-desktop.png",
+          "sha256": "3fbcb79f24055e644c5412a7c938ae39bf1576e569c717315ac26a4a7433b72b",
+          "viewport": [
+            1440,
+            900
+          ]
+        },
+        "mobile": {
+          "file": "docs/preproduction/screen-composition-routes/14-mobile.png",
+          "sha256": "090efca91a950b03d2d3658c51c88a4e0904c1b9de3b91d52ab8af98be5871b9",
+          "viewport": [
+            390,
+            844
+          ]
+        }
+      }
+    },
+    {
+      "screen": "15",
+      "status": "HELD",
+      "review": "cinematic/screen-composition-pilot/index.html?screen=15",
+      "manifest": "docs/preproduction/screen-composition-pilot/manifest.json",
+      "captures": {
+        "desktop": {
+          "file": "docs/preproduction/screen-composition-pilot/desktop.png",
+          "sha256": "e468f229bb1ac254993f1ce1242dbe1c040be1b9e0c0b9b262dedd596c55b930",
+          "viewport": [
+            1440,
+            900
+          ]
+        },
+        "mobile": {
+          "file": "docs/preproduction/screen-composition-pilot/mobile.png",
+          "sha256": "2f4ce3f6e75aca6505408f624387061a06afc2526c3aa376fa11c375def942f2",
+          "viewport": [
+            390,
+            844
+          ]
+        }
+      }
+    },
+    {
+      "screen": "16",
+      "status": "HELD",
+      "review": "cinematic/screen-composition-scenes/index.html?screen=16",
+      "manifest": "docs/preproduction/screen-composition-scenes/manifest.json",
+      "captures": {
+        "desktop": {
+          "file": "docs/preproduction/screen-composition-scenes/16-desktop.png",
+          "sha256": "295f7608a030fd0a300e5259d06764be8ddea9417cc171a20c1f0b8c78018227",
+          "viewport": [
+            1440,
+            900
+          ]
+        },
+        "mobile": {
+          "file": "docs/preproduction/screen-composition-scenes/16-mobile.png",
+          "sha256": "cffe6c4e32069b300da3b3e7f193f478432c50efb0be4bb88dd75bed485b8ee9",
+          "viewport": [
+            390,
+            844
+          ]
+        }
+      }
+    },
+    {
+      "screen": "17",
+      "status": "HELD",
+      "review": "cinematic/screen-composition-scenes/index.html?screen=17",
+      "manifest": "docs/preproduction/screen-composition-scenes/manifest.json",
+      "captures": {
+        "desktop": {
+          "file": "docs/preproduction/screen-composition-scenes/17-desktop.png",
+          "sha256": "c5556c5a651c665d6f8886026d707e4b70755b1dc03aa0e40f9d54eff931a6c9",
+          "viewport": [
+            1440,
+            900
+          ]
+        },
+        "mobile": {
+          "file": "docs/preproduction/screen-composition-scenes/17-mobile.png",
+          "sha256": "49ea84baa1ad131044b1357068af3712df06f2a79b138c5a00829d796033bde4",
+          "viewport": [
+            390,
+            844
+          ]
+        }
+      }
+    },
+    {
+      "screen": "18",
+      "status": "HELD",
+      "review": "cinematic/screen-composition-scenes/index.html?screen=18",
+      "manifest": "docs/preproduction/screen-composition-scenes/manifest.json",
+      "captures": {
+        "desktop": {
+          "file": "docs/preproduction/screen-composition-scenes/18-desktop.png",
+          "sha256": "9dc1507997894ffc6abd0d892869f2b43e943649d1e6b26249c349280045ec54",
+          "viewport": [
+            1440,
+            900
+          ]
+        },
+        "mobile": {
+          "file": "docs/preproduction/screen-composition-scenes/18-mobile.png",
+          "sha256": "1e0d91566e670ba741a31eaeac2cd4ed109b5da78430f5ab2bf61a06534b285e",
+          "viewport": [
+            390,
+            844
+          ]
+        }
+      }
+    },
+    {
+      "screen": "19",
+      "status": "HELD",
+      "review": "cinematic/screen-composition-discovery/index.html?screen=19",
+      "manifest": "docs/preproduction/screen-composition-discovery/manifest.json",
+      "captures": {
+        "desktop": {
+          "file": "docs/preproduction/screen-composition-discovery/19-desktop.png",
+          "sha256": "bb8113ecda3dc13d2961476fd9b96d044f83e3b7364e6df4a0b54ecbb52a4820",
+          "viewport": [
+            1440,
+            900
+          ]
+        },
+        "mobile": {
+          "file": "docs/preproduction/screen-composition-discovery/19-mobile.png",
+          "sha256": "2a92b42f26871ab216dd8bbd911ad37cc6bd250c51082bcfeff814ae17fd73fb",
+          "viewport": [
+            390,
+            844
+          ]
+        }
+      }
+    },
+    {
+      "screen": "20",
+      "status": "HELD",
+      "review": "cinematic/screen-composition-discovery/index.html?screen=20",
+      "manifest": "docs/preproduction/screen-composition-discovery/manifest.json",
+      "captures": {
+        "desktop": {
+          "file": "docs/preproduction/screen-composition-discovery/20-desktop.png",
+          "sha256": "f0b7aaacc0c72035f54970f29cbbf95f8eb6f09f5e48a0f78b663a18e2a7a236",
+          "viewport": [
+            1440,
+            900
+          ]
+        },
+        "mobile": {
+          "file": "docs/preproduction/screen-composition-discovery/20-mobile.png",
+          "sha256": "2a39a2467c05add1e43c83558a77a3a84989d59db153bf159dbda36e9281512b",
+          "viewport": [
+            390,
+            844
+          ]
+        }
+      }
+    },
+    {
+      "screen": "21",
+      "status": "HELD",
+      "review": "cinematic/screen-composition-discovery/index.html?screen=21",
+      "manifest": "docs/preproduction/screen-composition-discovery/manifest.json",
+      "captures": {
+        "desktop": {
+          "file": "docs/preproduction/screen-composition-discovery/21-desktop.png",
+          "sha256": "8446cfac2ba16c305c9914d04d4b268da0b152d6781a8b080501afe6b22a0f58",
+          "viewport": [
+            1440,
+            900
+          ]
+        },
+        "mobile": {
+          "file": "docs/preproduction/screen-composition-discovery/21-mobile.png",
+          "sha256": "c268ec4daccea8cea5560e4dfe6345d001d17c4038cef15844cffae02cbe7426",
+          "viewport": [
+            390,
+            844
+          ]
+        }
+      }
+    },
+    {
+      "screen": "22",
+      "status": "HELD",
+      "review": "cinematic/screen-composition-entry/index.html?screen=22",
+      "manifest": "docs/preproduction/screen-composition-entry/manifest.json",
+      "captures": {
+        "desktop": {
+          "file": "docs/preproduction/screen-composition-entry/22-desktop.png",
+          "sha256": "70cdd1051827d9d3a323ea0b5e29d47c1b24e27ef75d9f0048decd18e09d2c78",
+          "viewport": [
+            1440,
+            900
+          ]
+        },
+        "mobile": {
+          "file": "docs/preproduction/screen-composition-entry/22-mobile.png",
+          "sha256": "6eb29f74106c42125cc7c5266b596e7b0b13f9cf772090bf5c764d9b034c0ce7",
+          "viewport": [
+            390,
+            844
+          ]
+        }
+      }
+    },
+    {
+      "screen": "23",
+      "status": "HELD",
+      "review": "cinematic/screen-composition-entry/index.html?screen=23",
+      "manifest": "docs/preproduction/screen-composition-entry/manifest.json",
+      "captures": {
+        "desktop": {
+          "file": "docs/preproduction/screen-composition-entry/23-desktop.png",
+          "sha256": "8ea384041d627974c0610518ff575c337071627676ef60bba7ce9b649522dd7f",
+          "viewport": [
+            1440,
+            900
+          ]
+        },
+        "mobile": {
+          "file": "docs/preproduction/screen-composition-entry/23-mobile.png",
+          "sha256": "35e3b90c8bc6d22ac57ee994f638df2c3321ebcde9de441f20f43ec3b2908c8e",
+          "viewport": [
+            390,
+            844
+          ]
+        }
+      }
+    },
+    {
+      "screen": "24",
+      "status": "HELD",
+      "review": "cinematic/screen-composition-entry/index.html?screen=24",
+      "manifest": "docs/preproduction/screen-composition-entry/manifest.json",
+      "captures": {
+        "desktop": {
+          "file": "docs/preproduction/screen-composition-entry/24-desktop.png",
+          "sha256": "46749a58026c7b4bb8a4497f58a72e7508e868d2afde305b452d54248faf33b2",
+          "viewport": [
+            1440,
+            900
+          ]
+        },
+        "mobile": {
+          "file": "docs/preproduction/screen-composition-entry/24-mobile.png",
+          "sha256": "028882ab6bd38ba367afdf10101e0d4fedd51189a9cb11e7a7cec83d57f08d20",
+          "viewport": [
+            390,
+            844
+          ]
+        }
+      }
+    },
+    {
+      "screen": "25",
+      "status": "HELD",
+      "review": "cinematic/screen-composition-discovery/index.html?screen=25",
+      "manifest": "docs/preproduction/screen-composition-discovery/manifest.json",
+      "captures": {
+        "desktop": {
+          "file": "docs/preproduction/screen-composition-discovery/25-desktop.png",
+          "sha256": "33f992b1aa3449bb80a3c69aeb2c921ff5358e2ccacaab58cdd72430a0eaaf2c",
+          "viewport": [
+            1440,
+            900
+          ]
+        },
+        "mobile": {
+          "file": "docs/preproduction/screen-composition-discovery/25-mobile.png",
+          "sha256": "8f5415c6afb14a892c56750b515c81a3778f2e0c0576dc826f962c6bca0f7c8e",
+          "viewport": [
+            390,
+            844
+          ]
+        }
+      }
+    },
+    {
+      "screen": "26",
+      "status": "HELD",
+      "review": "cinematic/screen-composition-discovery/index.html?screen=26",
+      "manifest": "docs/preproduction/screen-composition-discovery/manifest.json",
+      "captures": {
+        "desktop": {
+          "file": "docs/preproduction/screen-composition-discovery/26-desktop.png",
+          "sha256": "926a146d91d7afa555cd5666eb416f3a908a7a2c1b428ccd2ad734170d9ac6ef",
+          "viewport": [
+            1440,
+            900
+          ]
+        },
+        "mobile": {
+          "file": "docs/preproduction/screen-composition-discovery/26-mobile.png",
+          "sha256": "1648e3dbcad84ff814cb6105f14cc802c1e64f1cec5bb173e48cc8f82eaca732",
+          "viewport": [
+            390,
+            844
+          ]
+        }
+      }
+    },
+    {
+      "screen": "27",
+      "status": "HELD",
+      "review": "cinematic/screen-composition-discovery/index.html?screen=27",
+      "manifest": "docs/preproduction/screen-composition-discovery/manifest.json",
+      "captures": {
+        "desktop": {
+          "file": "docs/preproduction/screen-composition-discovery/27-desktop.png",
+          "sha256": "33f0bc11b629adf94b425f0b75ded3e68574f43c15a2572592aae3fb3c7102b1",
+          "viewport": [
+            1440,
+            900
+          ]
+        },
+        "mobile": {
+          "file": "docs/preproduction/screen-composition-discovery/27-mobile.png",
+          "sha256": "ae7f0e934f2ecf4e0eb078a187017513feabd1934982ba8ae6acf4a2b742ba22",
+          "viewport": [
+            390,
+            844
+          ]
+        }
+      }
+    },
+    {
+      "screen": "28",
+      "status": "HELD",
+      "review": "cinematic/screen-composition-scenes/index.html?screen=28",
+      "manifest": "docs/preproduction/screen-composition-scenes/manifest.json",
+      "captures": {
+        "desktop": {
+          "file": "docs/preproduction/screen-composition-scenes/28-desktop.png",
+          "sha256": "a447d99efd439c0367fa239b1a9b6cb679784d44b27f24ab1af6abc75ff6e03c",
+          "viewport": [
+            1440,
+            900
+          ]
+        },
+        "mobile": {
+          "file": "docs/preproduction/screen-composition-scenes/28-mobile.png",
+          "sha256": "7fbc3efdad55ada4daab34e5d10d437e50115acb9c2219664e8661caa9781551",
+          "viewport": [
+            390,
+            844
+          ]
+        }
+      }
+    },
+    {
+      "screen": "29",
+      "status": "HELD",
+      "review": "cinematic/screen-composition-scenes/index.html?screen=29",
+      "manifest": "docs/preproduction/screen-composition-scenes/manifest.json",
+      "captures": {
+        "desktop": {
+          "file": "docs/preproduction/screen-composition-scenes/29-desktop.png",
+          "sha256": "df384f19a03caf4f19e089ae09f71b7da55dbe073021b10d9bcf18123ef334f6",
+          "viewport": [
+            1440,
+            900
+          ]
+        },
+        "mobile": {
+          "file": "docs/preproduction/screen-composition-scenes/29-mobile.png",
+          "sha256": "50c2434c29496daa60114c5581b08af40fdc224f4300ccfdc2ffa70a3bc36def",
+          "viewport": [
+            390,
+            844
+          ]
+        }
+      }
+    },
+    {
+      "screen": "30",
+      "status": "HELD",
+      "review": "cinematic/screen-composition-types/index.html?screen=30",
+      "manifest": "docs/preproduction/screen-composition-types/manifest.json",
+      "captures": {
+        "desktop": {
+          "file": "docs/preproduction/screen-composition-types/30-desktop.png",
+          "sha256": "cf70aa77788db2545249744789096824926065da58aba470d8c55cb43cf92fe3",
+          "viewport": [
+            1440,
+            900
+          ]
+        },
+        "mobile": {
+          "file": "docs/preproduction/screen-composition-types/30-mobile.png",
+          "sha256": "8fe3fb21a978da312e53bd837234898eb37875be86477b76c897f4244141f1af",
+          "viewport": [
+            390,
+            844
+          ]
+        }
+      }
+    },
+    {
+      "screen": "31",
+      "status": "HELD",
+      "review": "cinematic/screen-composition-types/index.html?screen=31",
+      "manifest": "docs/preproduction/screen-composition-types/manifest.json",
+      "captures": {
+        "desktop": {
+          "file": "docs/preproduction/screen-composition-types/31-desktop.png",
+          "sha256": "093e4752e38905dc7eec8f6e8510970678f2412be78e32f037b6b000dc6ccb50",
+          "viewport": [
+            1440,
+            900
+          ]
+        },
+        "mobile": {
+          "file": "docs/preproduction/screen-composition-types/31-mobile.png",
+          "sha256": "670ae6c0fafc12a7f9149a20cf0e5e749933448903e9797e49ef4b725b1dd3ce",
+          "viewport": [
+            390,
+            844
+          ]
+        }
+      }
+    },
+    {
+      "screen": "32",
+      "status": "HELD",
+      "review": "cinematic/screen-composition-scenes/index.html?screen=32",
+      "manifest": "docs/preproduction/screen-composition-scenes/manifest.json",
+      "captures": {
+        "desktop": {
+          "file": "docs/preproduction/screen-composition-scenes/32-desktop.png",
+          "sha256": "0a29d5070abe003758cda6e68248ddbd692ed171e414246739e2a8ce6eff1ed3",
+          "viewport": [
+            1440,
+            900
+          ]
+        },
+        "mobile": {
+          "file": "docs/preproduction/screen-composition-scenes/32-mobile.png",
+          "sha256": "a06dacaf12146995ed3259882c020481843cca6166817d27351c6786b1bbbceb",
+          "viewport": [
+            390,
+            844
+          ]
+        }
+      }
+    },
+    {
+      "screen": "33",
+      "status": "HELD",
+      "review": "cinematic/screen-composition-entry/index.html?screen=33",
+      "manifest": "docs/preproduction/screen-composition-entry/manifest.json",
+      "captures": {
+        "desktop": {
+          "file": "docs/preproduction/screen-composition-entry/33-desktop.png",
+          "sha256": "5980861652b5722d3c263a38f4e13f9dd871b146c009a1aea757c89731016779",
+          "viewport": [
+            1440,
+            900
+          ]
+        },
+        "mobile": {
+          "file": "docs/preproduction/screen-composition-entry/33-mobile.png",
+          "sha256": "33fffe8052a53f9cc63f414fb68693336c276edb230030e3d675fc0291484297",
+          "viewport": [
+            390,
+            844
+          ]
+        }
+      }
+    },
+    {
+      "screen": "34",
+      "status": "HELD",
+      "review": "cinematic/screen-composition-routes/index.html?screen=34",
+      "manifest": "docs/preproduction/screen-composition-routes/manifest.json",
+      "captures": {
+        "desktop": {
+          "file": "docs/preproduction/screen-composition-routes/34-desktop.png",
+          "sha256": "e8a3f5d40aacb033f8f4d4984d70f1400110e86148686a446ede1e541dd50183",
+          "viewport": [
+            1440,
+            900
+          ]
+        },
+        "mobile": {
+          "file": "docs/preproduction/screen-composition-routes/34-mobile.png",
+          "sha256": "805a759d2d0a5497b1521788503515caf6653017368bac2a51d8d42d4083225e",
+          "viewport": [
+            390,
+            844
+          ]
+        }
+      }
+    },
+    {
+      "screen": "35",
+      "status": "HELD",
+      "review": "cinematic/screen-composition-entry/index.html?screen=35",
+      "manifest": "docs/preproduction/screen-composition-entry/manifest.json",
+      "captures": {
+        "desktop": {
+          "file": "docs/preproduction/screen-composition-entry/35-desktop.png",
+          "sha256": "563cfab4ef6d6b95db110423263647d8822114c0598fb6860eb1addc404d52d8",
+          "viewport": [
+            1440,
+            900
+          ]
+        },
+        "mobile": {
+          "file": "docs/preproduction/screen-composition-entry/35-mobile.png",
+          "sha256": "581b43687a9a85773e70267f5a75f1b1b18bcef17fc809d56dbf7575b2d2d9ff",
+          "viewport": [
+            390,
+            844
+          ]
+        }
+      }
+    },
+    {
+      "screen": "36",
+      "status": "HELD",
+      "review": "cinematic/screen-composition-routes/index.html?screen=36",
+      "manifest": "docs/preproduction/screen-composition-routes/manifest.json",
+      "captures": {
+        "desktop": {
+          "file": "docs/preproduction/screen-composition-routes/36-desktop.png",
+          "sha256": "d9b874a0284a1bdbe73e61fa7b809eac3cfd5c63d3dcf1aa75e73cbe3fc5d10c",
+          "viewport": [
+            1440,
+            900
+          ]
+        },
+        "mobile": {
+          "file": "docs/preproduction/screen-composition-routes/36-mobile.png",
+          "sha256": "c61ce90f78b3bfddfb2bb2bae34aeddc95e4c634ed99e097a5360a10b9d60409",
+          "viewport": [
+            390,
+            844
+          ]
+        }
+      }
+    }
+  ]
+}

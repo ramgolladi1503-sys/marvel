@@ -1,0 +1,161 @@
+{
+  "status": "PRIVATE_HELD_COMPOSITIONS",
+  "source": "docs/preproduction/SCREEN_CONTRACTS.json",
+  "limitations": [
+    "UI studies only",
+    "Session-only state",
+    "No live scene requests",
+    "No founder approval"
+  ],
+  "captures": [
+    {
+      "screen": "01",
+      "device": "desktop",
+      "viewport": [
+        1440,
+        900
+      ],
+      "file": "01-desktop.png",
+      "sha256": "7ad4faa3ae740139c95e598e0cac4c778079d16d0bc6d96dbf228316a365aa50"
+    },
+    {
+      "screen": "01",
+      "device": "mobile",
+      "viewport": [
+        390,
+        844
+      ],
+      "file": "01-mobile.png",
+      "sha256": "2dba593faf0db02bd393699fe46e9c28ca154ca4c02749eb60addef05ce6476a"
+    },
+    {
+      "screen": "02",
+      "device": "desktop",
+      "viewport": [
+        1440,
+        900
+      ],
+      "file": "02-desktop.png",
+      "sha256": "f420c062bd39593331881ea50d220b533cf2df617f2ac53d55c360c4d6ab8e22"
+    },
+    {
+      "screen": "02",
+      "device": "mobile",
+      "viewport": [
+        390,
+        844
+      ],
+      "file": "02-mobile.png",
+      "sha256": "d25148d0767405867ae262fcdf491004ba317861b9bf89974a62f143010ebc09"
+    },
+    {
+      "screen": "22",
+      "device": "desktop",
+      "viewport": [
+        1440,
+        900
+      ],
+      "file": "22-desktop.png",
+      "sha256": "70cdd1051827d9d3a323ea0b5e29d47c1b24e27ef75d9f0048decd18e09d2c78"
+    },
+    {
+      "screen": "22",
+      "device": "mobile",
+      "viewport": [
+        390,
+        844
+      ],
+      "file": "22-mobile.png",
+      "sha256": "6eb29f74106c42125cc7c5266b596e7b0b13f9cf772090bf5c764d9b034c0ce7"
+    },
+    {
+      "screen": "23",
+      "device": "desktop",
+      "viewport": [
+        1440,
+        900
+      ],
+      "file": "23-desktop.png",
+      "sha256": "8ea384041d627974c0610518ff575c337071627676ef60bba7ce9b649522dd7f"
+    },
+    {
+      "screen": "23",
+      "device": "mobile",
+      "viewport": [
+        390,
+        844
+      ],
+      "file": "23-mobile.png",
+      "sha256": "35e3b90c8bc6d22ac57ee994f638df2c3321ebcde9de441f20f43ec3b2908c8e"
+    },
+    {
+      "screen": "24",
+      "device": "desktop",
+      "viewport": [
+        1440,
+        900
+      ],
+      "file": "24-desktop.png",
+      "sha256": "46749a58026c7b4bb8a4497f58a72e7508e868d2afde305b452d54248faf33b2"
+    },
+    {
+      "screen": "24",
+      "device": "mobile",
+      "viewport": [
+        390,
+        844
+      ],
+      "file": "24-mobile.png",
+      "sha256": "028882ab6bd38ba367afdf10101e0d4fedd51189a9cb11e7a7cec83d57f08d20"
+    },
+    {
+      "screen": "33",
+      "device": "desktop",
+      "viewport": [
+        1440,
+        900
+      ],
+      "file": "33-desktop.png",
+      "sha256": "5980861652b5722d3c263a38f4e13f9dd871b146c009a1aea757c89731016779"
+    },
+    {
+      "screen": "33",
+      "device": "mobile",
+      "viewport": [
+        390,
+        844
+      ],
+      "file": "33-mobile.png",
+      "sha256": "33fffe8052a53f9cc63f414fb68693336c276edb230030e3d675fc0291484297"
+    },
+    {
+      "screen": "35",
+      "device": "desktop",
+      "viewport": [
+        1440,
+        900
+      ],
+      "file": "35-desktop.png",
+      "sha256": "563cfab4ef6d6b95db110423263647d8822114c0598fb6860eb1addc404d52d8"
+    },
+    {
+      "screen": "35",
+      "device": "mobile",
+      "viewport": [
+        390,
+        844
+      ],
+      "file": "35-mobile.png",
+      "sha256": "581b43687a9a85773e70267f5a75f1b1b18bcef17fc809d56dbf7575b2d2d9ff"
+    }
+  ],
+  "checks": [
+    "overflow",
+    "playback controls",
+    "object unavailable",
+    "state toggle",
+    "evidence",
+    "chapter empty state",
+    "unbuilt slate"
+  ]
+}
