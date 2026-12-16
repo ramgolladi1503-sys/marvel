@@ -1,0 +1,104 @@
+{
+  "study": "wakanda-w18-1-r2",
+  "eventId": "w18-1",
+  "status": "CAPTURED_REVIEW_REQUIRED",
+  "approval": "NONE",
+  "browser": "Chrome/159.0.8154.59",
+  "viewport": [
+    1440,
+    900
+  ],
+  "dpr": 1,
+  "motion": "reduced",
+  "backend": "Chrome WebGL2 SwiftShader requested",
+  "sourceSha256": "9f02f6fdd02d935a20f3d32e3917f47c24593bbe40af7e5fe465d95c9737db96",
+  "glbSha256": "40b0ec10bcae6e15e1aa8b08105c65fe7aa8363845d4135a97de88e763cd7c9a",
+  "viewerSha256": "8c1329935758f2f0b569fd769db11f38744e70a1c1225ad30c8c14471ea2be98",
+  "cameraContractSha256": "a0f6d0fb3394cda44576662732996293b409271819fdbd49915729369ce3f859",
+  "frames": [
+    {
+      "slot": 1,
+      "phase": "establish",
+      "time": 0,
+      "pose": {
+        "az": 0.65,
+        "el": 0.55,
+        "dist": 319.93071023273234,
+        "target": [
+          0,
+          -5.640374183654785,
+          12
+        ]
+      },
+      "evidence": {
+        "eye": [
+          165.0638513154707,
+          161.58332219770978,
+          229.130881514993
+        ],
+        "drawCalls": 13,
+        "triangles": 279038,
+        "visiblePixels": 84476,
+        "glError": 0
+      },
+      "file": "01.png",
+      "sha256": "3d7c4f535c7f66bb32bb1d6f03bd00bd1bab294eee1f6c838119f3bbb7836fbb"
+    },
+    {
+      "slot": 2,
+      "phase": "approach",
+      "time": 3,
+      "pose": {
+        "az": 0.2,
+        "el": 0.42,
+        "dist": 255.94456818618585,
+        "target": [
+          0,
+          -5.340374183654785,
+          11
+        ]
+      },
+      "evidence": {
+        "eye": [
+          46.42905330992226,
+          99.0236988980804,
+          240.0417107047268
+        ],
+        "drawCalls": 13,
+        "triangles": 279038,
+        "visiblePixels": 113724,
+        "glError": 0
+      },
+      "file": "02.png",
+      "sha256": "08cd02d26c70d1bf2dd723aad724ab30fcd74101fed529a2b095f87fda800024"
+    },
+    {
+      "slot": 3,
+      "phase": "detail hold",
+      "time": 6,
+      "pose": {
+        "az": -0.12,
+        "el": 0.3,
+        "dist": 191.9584261396394,
+        "target": [
+          0,
+          -4.640374183654785,
+          10
+        ]
+      },
+      "evidence": {
+        "eye": [
+          -21.953409832014593,
+          52.08721957951694,
+          192.06610137144028
+        ],
+        "drawCalls": 13,
+        "triangles": 279038,
+        "visiblePixels": 179485,
+        "glError": 0
+      },
+      "file": "03.png",
+      "sha256": "638d1b00db734e32bd11276e0a561a606707f54abe9e9168a3b501e4ad92e512"
+    }
+  ]
+}

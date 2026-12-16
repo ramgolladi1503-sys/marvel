@@ -94,8 +94,16 @@
   if(!s.assets.length)$('assets').append(element('p','No declared asset association.'));
   $('spatial').replaceChildren();
   for(const st of s.spatial){
-   $('spatial').append(element('p',st.id+' · '+st.role+' · '+st.limitations.join(' ')),
-    link('Open geometric viewer',local(st.viewer)),link('Browser evidence',local(st.evidence)));
+   const row=element('section', '');
+   row.append(element('p',st.id+' · '+st.role+' · '+st.limitations.join(' ')),
+    link('Open geometric viewer',local(st.viewer)), ' · ', link('Browser evidence',local(st.evidence)));
+   if(st.asset)row.append(' · ',link('GLB',local(st.asset)),' · ',link('Camera contract',local(st.camera)));
+   for(const frame of st.frames||[]){
+    const button=element('button','Show WebGL '+frame.phase+' · '+frame.time+' s');
+    button.onclick=()=>{stopCuts();showImage(frame.file,frame.sha256,s.id+' WebGL '+frame.phase)};
+    row.append(' ',button);
+   }
+   $('spatial').append(row);
   }
   if(!s.spatial.length)$('spatial').append(element('p','No linked geometric study or event-specific WebGL evidence.'));
   $('tools').replaceChildren(

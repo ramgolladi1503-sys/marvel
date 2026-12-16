@@ -1,15 +1,426 @@
 {
   "scope": "Additional private studies. Hashes bind local files at indexing time. Stored browser evidence is not rerun by this index.",
-  "studyRevisions": 9,
-  "uniqueEvents": 3,
+  "studyRevisions": 19,
+  "uniqueEvents": 10,
   "approved": 0,
   "sharedFiles": {
     "interaction.js": "7c92c1a5430932c9deba4e6d0ae19d3825dbeeaafdef9fc50363c8607d88f75e",
-    "interaction_contracts.json": "f4e0ed3eefedcbc3bc9f4bf838d48b2bc491652a5efb330ea69350dadb1f9bdf",
+    "interaction_contracts.json": "6ea9604308731492d2bb88a16db74e1ba10c2b6fea05c2e0a8c9e3838aac4d38",
     "camera_contracts.json": "1435de01e7d2d9c03db2975fb6bf66781cfdcfbd805576a3ae49dd152f7bbb1c",
-    "revisions.json": "3f4a773c4841e10116526be3c6a2feeb360a23fcc9e0af83a84436b6a11b5091"
+    "revisions.json": "fe8366bfbacc76a1c8d0b969866c0da00946b76566145a3251c242c5029f7cd8"
   },
   "studies": [
+    {
+      "id": "asgard-w22-s4",
+      "eventId": "w22-s4",
+      "status": "HOLD",
+      "limitations": [
+        "Provisional courtyard interpretation, exact architecture unverified",
+        "Frigga and visitor recognition are not depicted",
+        "Founder approval pending"
+      ],
+      "webglGeometry": {
+        "primitives": 4,
+        "triangles": 110632,
+        "embeddedImages": 8,
+        "normalMappedMaterials": 4
+      },
+      "files": {
+        "source.json": {
+          "sha256": "e3842af65b950693383e64e2440b580379ed16390286c56de9ee4bbb05709ee1",
+          "bytes": 7030
+        },
+        "build.py": {
+          "sha256": "515a92a5d177421dc09ba3175374228b15d8014cfb8739d2cbff8b5b4838354d",
+          "bytes": 6408
+        },
+        "webgl.glb": {
+          "sha256": "58b4634c038a3b555095481059845176f60cccdf25f3786559d385d2d8a43cc8",
+          "bytes": 6886676
+        },
+        "webgl.json": {
+          "sha256": "0dc5cd4aa3a583c84b9996e59a464bdfa852626f1fbb30ebb320687e48e3d562",
+          "bytes": 270
+        },
+        "preview.png": {
+          "sha256": "0e3fc63965ef5e7dfdd2d237c08a7d9944803a90a658efa6070b6b259c34fcae",
+          "bytes": 1437124
+        },
+        "webgl-screenshot.png": {
+          "sha256": "47223f5d7f313db7aa7606d03cbb35db95524b69940a1142ac3a0ff08fb1ac78",
+          "bytes": 378316
+        },
+        "webgl-evidence.json": {
+          "sha256": "a48fd7b6ecb701cd772aa9e6cdcd1e6d70613d0bcf0e1ff26f6f7d6ba5a6bab3",
+          "bytes": 483
+        },
+        "view.html": {
+          "sha256": "6f312321f67f95c8f3186f2fba2c51a865f41009fadd53dd0dee9038954ba913",
+          "bytes": 1014
+        },
+        "view.js": {
+          "sha256": "a7bc4117e3bab5e484637e7793ab04d8c596a9efa1fc6bc5b3c4920d6d1d42d4",
+          "bytes": 3995
+        },
+        "capture.py": {
+          "sha256": "a62599ba39da513bd4f93b20831a85792ff15d73caa0ef4221cca35d2f98f79f",
+          "bytes": 2405
+        },
+        "asgard.blend": {
+          "sha256": "bca8446c11eeec87851c7509158502139f4660c7bdfc71b15265174f51739e8d",
+          "bytes": 451879
+        },
+        "export.py": {
+          "sha256": "35331cd222fb585a460701715ead8d6009ba91aa9ef38c52610bcf798234580c",
+          "bytes": 4164
+        },
+        "camera.json": {
+          "sha256": "a4531d0ddac09f12f1ce630e5b604be04df1de882bced93f261834a5c753c560",
+          "bytes": 478
+        },
+        "captures/asgard-w22-s4/manifest.json": {
+          "sha256": "1baa01c0bcde4a8080715d5c0811dc1bf0c8088a31f9ab222c037c89e538c983",
+          "bytes": 2510
+        },
+        "captures/asgard-w22-s4/01.png": {
+          "sha256": "47223f5d7f313db7aa7606d03cbb35db95524b69940a1142ac3a0ff08fb1ac78",
+          "bytes": 378316
+        },
+        "captures/asgard-w22-s4/02.png": {
+          "sha256": "c73c62a3708bdf6e049920a45108b22eeeec88f0f56c1c7c921c855347574dbb",
+          "bytes": 481158
+        },
+        "captures/asgard-w22-s4/03.png": {
+          "sha256": "ed992aea35b3250e7879dfeb92a41073ee70429b94b4e4008a51d263562048eb",
+          "bytes": 508455
+        },
+        "textures/basalt-color.png": {
+          "sha256": "8d766ab87c22962f005aa1dfa0a5f9377e8732aad3551e58b9cf35849d72bf4a",
+          "bytes": 33983
+        },
+        "textures/basalt-normal.png": {
+          "sha256": "74c380b79874037b17fb6136eab047de7bf709cb2bcacfef8cf1845a8eea82bd",
+          "bytes": 190368
+        },
+        "textures/chased-gold-color.png": {
+          "sha256": "b5696c641f0d818254300785d208bb5c8df8c5b39bc0f55033d9d04a17547837",
+          "bytes": 131771
+        },
+        "textures/chased-gold-normal.png": {
+          "sha256": "74c380b79874037b17fb6136eab047de7bf709cb2bcacfef8cf1845a8eea82bd",
+          "bytes": 190368
+        },
+        "textures/jade-enamel-color.png": {
+          "sha256": "d3d138f0d2154c0c8d1b414aee65b6a2b41cd8d27cabedbec4a6ab868c2646fa",
+          "bytes": 34288
+        },
+        "textures/jade-enamel-normal.png": {
+          "sha256": "74c380b79874037b17fb6136eab047de7bf709cb2bcacfef8cf1845a8eea82bd",
+          "bytes": 190368
+        },
+        "textures/material-color.png": {
+          "sha256": "bc97bc10d81b8568e0516408ab7115f3dfc15430c89afe8fbb956d4a255c3cfc",
+          "bytes": 96983
+        },
+        "textures/material-normal.png": {
+          "sha256": "74c380b79874037b17fb6136eab047de7bf709cb2bcacfef8cf1845a8eea82bd",
+          "bytes": 190368
+        },
+        "textures/warm-sandstone-color.png": {
+          "sha256": "8e7f849fdb803cc4c595949ad1103d28809e815925ccd3a37f72bed63e668eec",
+          "bytes": 115198
+        },
+        "textures/warm-sandstone-normal.png": {
+          "sha256": "74c380b79874037b17fb6136eab047de7bf709cb2bcacfef8cf1845a8eea82bd",
+          "bytes": 190368
+        }
+      },
+      "interactionAvailable": true
+    },
+    {
+      "id": "asgard-w4-9-r2",
+      "eventId": "w4-9",
+      "status": "HOLD",
+      "limitations": [
+        "Interpretive architecture and terrain",
+        "Source event action not animated",
+        "Intact state shown; severed geometry preserved in editable model",
+        "Founder review pending"
+      ],
+      "webglGeometry": {
+        "primitives": 49,
+        "triangles": 272636,
+        "embeddedImages": 8,
+        "normalMappedMaterials": 4
+      },
+      "files": {
+        "source.json": {
+          "sha256": "786c170b98f52b34cd2cf612ef75f5aa05cab9c3d5f29b1db16d8b0d164f1081",
+          "bytes": 7368
+        },
+        "build.py": {
+          "sha256": "f59d0d45f476ece5119cf48705371617d1b51a79a9380c0b76eb4953d4f252ba",
+          "bytes": 3906
+        },
+        "webgl.glb": {
+          "sha256": "bf2f8823b8edcf051f9c72c57d3f9a1e0337ce2d240fd4498752cda865c6ecdf",
+          "bytes": 10432352
+        },
+        "webgl.json": {
+          "sha256": "75c227bbb026e7d0701f735abb66d3a42f5fbf33096185de8fad96f239ced044",
+          "bytes": 261
+        },
+        "preview.png": {
+          "sha256": "0d3ade157f1d3e9005820725a21e18bb9f9f7376c007443b64d65f1fec8685a7",
+          "bytes": 1250593
+        },
+        "webgl-screenshot.png": {
+          "sha256": "6dec582ac7c20991d7dff605e1128b5a6f9f21655d887b29f03829732ef6f8f6",
+          "bytes": 558593
+        },
+        "webgl-evidence.json": {
+          "sha256": "1ba720656987976db402c57c24a2c0a92a9781d13890ffe0b3db0a1dc7aab863",
+          "bytes": 486
+        },
+        "view.html": {
+          "sha256": "c94c67badf4e1ead7fdc20c4ae0ac238c6faee1301af4bd34a23936b80ba38dd",
+          "bytes": 1011
+        },
+        "view.js": {
+          "sha256": "bacc531dddcb4a35f318f01aa723ab109aa01fce08234d1d069e75f2b9cde5ee",
+          "bytes": 3996
+        },
+        "capture.py": {
+          "sha256": "351ba61835234997e74a9a12f022f773e9b77a74042607626fcff194c4ebf07f",
+          "bytes": 2406
+        },
+        "asgard.blend": {
+          "sha256": "bcbecd5dfaad91c7cfb2af57ed63f5a851af8eb5fb8d173cba00e6ec46eac7b6",
+          "bytes": 8110656
+        },
+        "camera.json": {
+          "sha256": "d0603be4ef262dd59756285e79c50d2a25cd92d8b966a46f7742c8a6ecbe4d4e",
+          "bytes": 659
+        },
+        "captures/asgard-w4-9-r2/manifest.json": {
+          "sha256": "5b9c746845afa3b01022deb51fdc82162944212371b6324195ec2d0267f51fb4",
+          "bytes": 2688
+        },
+        "captures/asgard-w4-9-r2/01.png": {
+          "sha256": "6d6a00c68b945340d126ae7040dba54190ec386350a77e69daf9a62d2e18e7bc",
+          "bytes": 682279
+        },
+        "captures/asgard-w4-9-r2/02.png": {
+          "sha256": "a3cfe47c66d9d79f700c85b683652c08a0a481c58e44b25de31f678605c7da06",
+          "bytes": 914821
+        },
+        "captures/asgard-w4-9-r2/03.png": {
+          "sha256": "55410605208884d9795f6f794c6595b7c340edae38be1f70f4a4de980eec6683",
+          "bytes": 960919
+        }
+      },
+      "interactionAvailable": true
+    },
+    {
+      "id": "awards-w1-s1-r2",
+      "eventId": "w1-s1",
+      "status": "HOLD",
+      "limitations": [
+        "Original stylized adult stand-in; no likeness or verified ballroom layout. Static gesture."
+      ],
+      "webglGeometry": {
+        "primitives": 14,
+        "triangles": 83708,
+        "embeddedImages": 8,
+        "normalMappedMaterials": 4
+      },
+      "files": {
+        "source.json": {
+          "sha256": "122fa78076c3d80fab4c6ddc585a5cdd01530329268b396e21a63bcd0aed2434",
+          "bytes": 6468
+        },
+        "build.py": {
+          "sha256": "93821c56d18d15999107f987dc058e0ccad806919978a33ecae8720597d9961f",
+          "bytes": 14109
+        },
+        "webgl.glb": {
+          "sha256": "4a69170ad4fb6c09efda4a015a06f1f046bfde12b3a71ad7f45513b996078ad2",
+          "bytes": 7395420
+        },
+        "webgl.json": {
+          "sha256": "a8a1436183364de416c0c9da03d822c9296ce68a055ac2b125c8e4ad9b9501e4",
+          "bytes": 273
+        },
+        "preview.png": {
+          "sha256": "63aa714f8ef7216bc4cff6afba83058e087f64524b8b5e87db5c4b4d23529620",
+          "bytes": 1062568
+        },
+        "webgl-screenshot.png": {
+          "sha256": "f03c295a6c5ca1d7b183aa14d10ef79ffefc1795900fc8451e0b1b8bb4d9a98b",
+          "bytes": 382533
+        },
+        "webgl-evidence.json": {
+          "sha256": "24f1fc295b2d111549b8669ce395010d4a6110d0d43d0b4dc8c5ced220ceded9",
+          "bytes": 482
+        },
+        "view.html": {
+          "sha256": "307ec83d7d1723f1d671f5a8cd80ada6a3f2c9a4cb7ee42358d2e4c4a13d88b1",
+          "bytes": 989
+        },
+        "view.js": {
+          "sha256": "d36477d3a3b928468c85ee275660648e040d7d5899bc8958c1d5509a76759a50",
+          "bytes": 4016
+        },
+        "capture.py": {
+          "sha256": "d5f3d7e05c12825c3f649ba19294f32128a060687e1b9bda09dc01aed4f59fed",
+          "bytes": 2407
+        },
+        "awards.blend": {
+          "sha256": "82fd8a308f6b10a88fe2afe8a5ba2b5e0bfce5491a518677fff12755c02d8a12",
+          "bytes": 4146425
+        },
+        "camera.json": {
+          "sha256": "08575b76e40853128f57ea14af534a2e708dd4542123fab96ca84e8a322cfe63",
+          "bytes": 682
+        },
+        "captures/awards-w1-s1-r2/manifest.json": {
+          "sha256": "8f8d69add4335c58001377b402c6fd49cb657aa387dec127ab9dcd4e1c8937cb",
+          "bytes": 2524
+        },
+        "captures/awards-w1-s1-r2/01.png": {
+          "sha256": "f03c295a6c5ca1d7b183aa14d10ef79ffefc1795900fc8451e0b1b8bb4d9a98b",
+          "bytes": 382533
+        },
+        "captures/awards-w1-s1-r2/02.png": {
+          "sha256": "b135d0404410612ac1c2efcbf4791467d81dda0de562b28abc8ee2449f7eb8ad",
+          "bytes": 571176
+        },
+        "captures/awards-w1-s1-r2/03.png": {
+          "sha256": "690368d92cce1201fee44b2f5db32db015f6e1a5ee09ae3aa2c407ac80162104",
+          "bytes": 635700
+        },
+        "textures/drape-color.png": {
+          "sha256": "804656818ceb02769184b1ea9078fd321889d36098f919534a097b1993513921",
+          "bytes": 349335
+        },
+        "textures/drape-normal.png": {
+          "sha256": "31d6a8e71f197e0e45813ced0f6555b923117ecc17c5654a9d2f1c43ebac42b1",
+          "bytes": 563100
+        },
+        "textures/ivory-color.png": {
+          "sha256": "9c481be8a250c583bfa308b23802ac48fd115c50eb4306973e63b27a202973fc",
+          "bytes": 131716
+        },
+        "textures/ivory-normal.png": {
+          "sha256": "cc48214214bca919da5792a63b78653ed587fec1bb4b1bec6363e8a9529a78ba",
+          "bytes": 99972
+        },
+        "textures/velvet-color.png": {
+          "sha256": "f46a2f7b0afba0e7c7c1a9273b5fa915bbf81efa11d59a0768ce86bf658992b3",
+          "bytes": 328609
+        },
+        "textures/velvet-normal.png": {
+          "sha256": "31d6a8e71f197e0e45813ced0f6555b923117ecc17c5654a9d2f1c43ebac42b1",
+          "bytes": 563100
+        },
+        "textures/walnut-color.png": {
+          "sha256": "cc3e43af3235e4b9a6f45ce1eb8233d3fb0ee347d353d0b4baafe02e9394043f",
+          "bytes": 154597
+        },
+        "textures/walnut-normal.png": {
+          "sha256": "88124b93a0bd7a223827c7b969937f449bc6242ab720dc54bc008ad2275a9a83",
+          "bytes": 143752
+        }
+      },
+      "interactionAvailable": true
+    },
+    {
+      "id": "court-w14-s2",
+      "eventId": "w14-s2",
+      "status": "HOLD",
+      "limitations": [
+        "Original interpretation of court, exact set unverified",
+        "Stylized figure without actor likeness or animation",
+        "Visual approval pending"
+      ],
+      "webglGeometry": {
+        "primitives": 9,
+        "triangles": 39600,
+        "embeddedImages": 1,
+        "normalMappedMaterials": 0
+      },
+      "files": {
+        "source.json": {
+          "sha256": "724213b9eba908dd3f3ca5ee553b13c9536073018ad25efc5e26229d336044aa",
+          "bytes": 6983
+        },
+        "build.py": {
+          "sha256": "7f2704efd6b8f46fba78137ba6a6f657b45df989fe982e22f4f52b48d754bbd4",
+          "bytes": 4819
+        },
+        "webgl.glb": {
+          "sha256": "d08a5bcd15940865fba19c9f8903646bbe812062318c85680739cd4884750f13",
+          "bytes": 1462912
+        },
+        "webgl.json": {
+          "sha256": "e94249d708da4a266e95688bc9f0eb66a2123fc6d01753230933462654acfd49",
+          "bytes": 222
+        },
+        "preview.png": {
+          "sha256": "f819bb67878f8effb31c9d58eba09bed0544eaf9e4ed2cc2ca99130313eaf785",
+          "bytes": 1152093
+        },
+        "webgl-screenshot.png": {
+          "sha256": "d4814e37ddaae2d103fdd2ec3b6399c97cf68ba174ce4d1acd5350db80196b92",
+          "bytes": 27933
+        },
+        "webgl-evidence.json": {
+          "sha256": "e2f4ce02db5b47442e6fc41d5bb25e9e00878818b3724b9b78975cb8d4dc09e4",
+          "bytes": 477
+        },
+        "view.html": {
+          "sha256": "e02808ce88ebaf5ed51781344b0c87269dd3435a487c62987d64ba1cd803b5e0",
+          "bytes": 981
+        },
+        "view.js": {
+          "sha256": "5813f5fb65a207ffd39e83a05249bc9e68bae70c794cae9cbfe2490f6197dff8",
+          "bytes": 4013
+        },
+        "capture.py": {
+          "sha256": "9988290ba13e2c98919b03966a8901f2dbb5993144befaedccf33993e03d390c",
+          "bytes": 2404
+        },
+        "court.blend": {
+          "sha256": "647f277df9c45e669239b9fe0046b272c8d67dbf684ac0020aab61468c566fc8",
+          "bytes": 335601
+        },
+        "export.py": {
+          "sha256": "2ea3cc7520874996e1fc7fc1634a99d1f46ce30bedbd41a7266f0daa1f9c8d04",
+          "bytes": 1416
+        },
+        "camera.json": {
+          "sha256": "b523c7991bc1b1e0ef883333d101061bf9c5f1df5df588da396affe19a7646b0",
+          "bytes": 482
+        },
+        "captures/court-w14-s2/manifest.json": {
+          "sha256": "0cce4cdc00d433054a698e5103330dff4e29c2eb5e5cdb8f5aef708c26b81f3c",
+          "bytes": 2547
+        },
+        "captures/court-w14-s2/01.png": {
+          "sha256": "d4814e37ddaae2d103fdd2ec3b6399c97cf68ba174ce4d1acd5350db80196b92",
+          "bytes": 27933
+        },
+        "captures/court-w14-s2/02.png": {
+          "sha256": "0b37aa94cb16b950d650b80f21057fed77b8f1c2a8f447cd165d661a1b168659",
+          "bytes": 38442
+        },
+        "captures/court-w14-s2/03.png": {
+          "sha256": "8d451078fb25649f3bb8269217993770194386d9916b61d28ea157719bad1059",
+          "bytes": 72377
+        }
+      },
+      "interactionAvailable": true
+    },
     {
       "id": "greenhouse-w52.8-s1",
       "eventId": "w52.8-s1",
@@ -829,6 +1240,185 @@
       "interactionAvailable": true
     },
     {
+      "id": "newyork-w6-s8",
+      "eventId": "w6-8",
+      "status": "HOLD",
+      "limitations": [
+        "Architecture-only interpretation of original New York branch; event action omitted."
+      ],
+      "webglGeometry": {
+        "primitives": 7,
+        "triangles": 278116,
+        "embeddedImages": 0,
+        "normalMappedMaterials": 0
+      },
+      "files": {
+        "source.json": {
+          "sha256": "acb6133e21bde383fa640bfc4cb48c3e32cccd11bce088167d9764027803d906",
+          "bytes": 8213
+        },
+        "build.py": {
+          "sha256": "04bc9b48988370fe1e6e752b8d1aade8395e33c186e5d169102ed50f5e652803",
+          "bytes": 6601
+        },
+        "webgl.glb": {
+          "sha256": "371df2bb00c08dacce7b78fbbab5b89a286dfe1a8a34fd62c9f1758233a05058",
+          "bytes": 11531240
+        },
+        "webgl.json": {
+          "sha256": "66dffb033bba75ca4f6aa6f2514a31a36896b9841e3081f1e105fdbff0d448af",
+          "bytes": 259
+        },
+        "preview.png": {
+          "sha256": "485ecae334ef2500c705539cc6cbdb85ec0ae3c6f25545b423b302375e9d7353",
+          "bytes": 1324311
+        },
+        "webgl-screenshot.png": {
+          "sha256": "87045506157414a314d4335a3c2baaac1f34f80e1a35280bb2b2758619e53962",
+          "bytes": 170639
+        },
+        "webgl-evidence.json": {
+          "sha256": "2e978045034564eba7c6cffd182bf9e46bf358c5b48fafe6114022c5250ec62c",
+          "bytes": 485
+        },
+        "view.html": {
+          "sha256": "2a04c98dc1a4842c8c9dbc3ce9c4c38ad8e1f6b12acf88b8f4a9b00143800f2d",
+          "bytes": 988
+        },
+        "view.js": {
+          "sha256": "f0ef3a541bf6dcfc84e56d08166e1ee9061dbf850ce61112ae06a3a564938512",
+          "bytes": 4014
+        },
+        "capture.py": {
+          "sha256": "b8f22c6ecd82b21d917b746030a14cf1811d918d8b4c4e8d8c4143cfe9a99c96",
+          "bytes": 2405
+        },
+        "newyork.blend": {
+          "sha256": "6af947cfc48d8eba1212de5c2e389f2ca16def36ec8ed1d79c216fbbdfa69e0b",
+          "bytes": 462888
+        },
+        "export.py": {
+          "sha256": "f98a87d0cab5bc7caf04cebbb24073d9a5ceb3bc02f3fa65362ccac94d8e80b9",
+          "bytes": 958
+        },
+        "camera.json": {
+          "sha256": "25cf5de619b8953ab4914b348775f8d371540bedbcdca8d3bee2e17ca5e79b85",
+          "bytes": 668
+        },
+        "captures/newyork-w6-s8/manifest.json": {
+          "sha256": "68006b144091f82cdeb3ed94ef6e305a85f8e7327ef4817b5e57f2e39bf06567",
+          "bytes": 2509
+        },
+        "captures/newyork-w6-s8/01.png": {
+          "sha256": "87045506157414a314d4335a3c2baaac1f34f80e1a35280bb2b2758619e53962",
+          "bytes": 170639
+        },
+        "captures/newyork-w6-s8/02.png": {
+          "sha256": "67c748bdacfe47cde51c9973ee030fef0951d6c5009fd6638c4afa111cddc4b2",
+          "bytes": 191225
+        },
+        "captures/newyork-w6-s8/03.png": {
+          "sha256": "283e09542dbe8e38f8a4fde6f41ff8e7b319458c5ef606612e60abb00aba516c",
+          "bytes": 181554
+        }
+      },
+      "supersededBy": "newyork-w6-s8-r2",
+      "interactionAvailable": true
+    },
+    {
+      "id": "newyork-w6-s8-r2",
+      "eventId": "w6-8",
+      "status": "HOLD",
+      "limitations": [
+        "Architecture-only interpretation of original New York branch; event action omitted."
+      ],
+      "webglGeometry": {
+        "primitives": 9,
+        "triangles": 269282,
+        "embeddedImages": 3,
+        "normalMappedMaterials": 0
+      },
+      "files": {
+        "source.json": {
+          "sha256": "acb6133e21bde383fa640bfc4cb48c3e32cccd11bce088167d9764027803d906",
+          "bytes": 8213
+        },
+        "build.py": {
+          "sha256": "a0cdb9a8494e8698e70ae2f8d9cf668b5b3681b524ddb53f4073d0903f999246",
+          "bytes": 12985
+        },
+        "webgl.glb": {
+          "sha256": "126b343098ac89881eb38a3b03a84bdb9879c5160a27745f07e95759d3abbf21",
+          "bytes": 20761120
+        },
+        "webgl.json": {
+          "sha256": "d9a9cde71c610c1b3e4c29e2d812cde1df331b0fbc136f21a9936a0fd2878607",
+          "bytes": 277
+        },
+        "preview.png": {
+          "sha256": "d2530a038efd7e9a1c8d9b299f8724034b6254ed30462feffb0cbe136fc48a92",
+          "bytes": 2292232
+        },
+        "webgl-screenshot.png": {
+          "sha256": "6d0c69d1de0a22dad3c4d18488166cc50f14941e1e276aae3bcd907b538789d5",
+          "bytes": 448795
+        },
+        "webgl-evidence.json": {
+          "sha256": "298b986b56717ed9ae9f430762859d35359bdd65bef53957823efe0614661ba9",
+          "bytes": 588
+        },
+        "view.html": {
+          "sha256": "2a04c98dc1a4842c8c9dbc3ce9c4c38ad8e1f6b12acf88b8f4a9b00143800f2d",
+          "bytes": 988
+        },
+        "view.js": {
+          "sha256": "7b280c4e4b7543e151119a708a9ecd8ac039281964d058f3c5732f74df0118af",
+          "bytes": 4017
+        },
+        "capture.py": {
+          "sha256": "dc18c1ebcbc1609fb1c4296d19fae980cd792ea5c9ef367205413df00768c79c",
+          "bytes": 2408
+        },
+        "newyork.blend": {
+          "sha256": "afa6d49acc1f3bffc972dc6ab39fb4f974e14798e6b9d0586522a74311a57b6a",
+          "bytes": 5906875
+        },
+        "camera.json": {
+          "sha256": "f28d1d0c1d6721507c862ebdf0fa43526f196bd3e3442743fa38911de95b9235",
+          "bytes": 683
+        },
+        "captures/newyork-w6-s8-r2/manifest.json": {
+          "sha256": "7b6499b196d496db10bd377e20c409723c1ea0579d87d05ea79ef9b4081e1a25",
+          "bytes": 2518
+        },
+        "captures/newyork-w6-s8-r2/01.png": {
+          "sha256": "6d0c69d1de0a22dad3c4d18488166cc50f14941e1e276aae3bcd907b538789d5",
+          "bytes": 448795
+        },
+        "captures/newyork-w6-s8-r2/02.png": {
+          "sha256": "8c0712e52a6d9e151aa1bbda89c17775ecfb8180861f5b95cf283e92ad977e73",
+          "bytes": 576347
+        },
+        "captures/newyork-w6-s8-r2/03.png": {
+          "sha256": "c015401a6b3701f9c6882f262437db678427d5f4ff962c567bfd950b81cd7c40",
+          "bytes": 593974
+        },
+        "textures/asphalt.png": {
+          "sha256": "463d4586952f0a1495a996337203b3d6d7609c21a455d518df3a8bd7165541e2",
+          "bytes": 149004
+        },
+        "textures/brick.png": {
+          "sha256": "b64ffbb99efeb89d4688e0ac60e31665075c140bb1d2c03d303ad8bb3e01c522",
+          "bytes": 173098
+        },
+        "textures/limestone.png": {
+          "sha256": "2de6c60683bc196ba0cdf0b4c37052efcf8e5bb8b4226ea6e15c1f1226f4bbca",
+          "bytes": 195948
+        }
+      },
+      "interactionAvailable": true
+    },
+    {
       "id": "theatre-w61-s1",
       "eventId": "w61-s1",
       "status": "HOLD",
@@ -892,6 +1482,502 @@
         "export.py": {
           "sha256": "b84521b1483af7ff6acd01d4e6545b795df5e8c76a7a868c21f629d41635cf1d",
           "bytes": 971
+        }
+      },
+      "supersededBy": "theatre-w61-s1-r2",
+      "interactionAvailable": true
+    },
+    {
+      "id": "theatre-w61-s1-r2",
+      "eventId": "w61-s1",
+      "status": "HOLD",
+      "limitations": [
+        "Interpretive theatre interior, exact venue unverified",
+        "No performer or audience reaction staged",
+        "Visual and founder review pending"
+      ],
+      "webglGeometry": {
+        "primitives": 8,
+        "triangles": 86800,
+        "embeddedImages": 16,
+        "normalMappedMaterials": 8
+      },
+      "files": {
+        "source.json": {
+          "sha256": "67dcf0b997f8acaa55150ffc58d39293ad456efa04b01fcfbf27dd5c3b2c45de",
+          "bytes": 7209
+        },
+        "build.py": {
+          "sha256": "a6aab6f8754ff4f1dfa0b27bc26750828b65560b5ed91115f335b942c2428f32",
+          "bytes": 9924
+        },
+        "webgl.glb": {
+          "sha256": "b456df53cc689f6bdadb2e002f59ad5ad6452d4083a46619eb371db5283c9a38",
+          "bytes": 5676468
+        },
+        "webgl.json": {
+          "sha256": "3cf3d98d2043d1236bf23ff2cbeb4852a34d95f468b4f55521b063c973e47dc2",
+          "bytes": 269
+        },
+        "preview.png": {
+          "sha256": "f51e8dcc040672622dcdd0dfcb67c05c6791f10eaf4b41e8b8b764c07ae9d702",
+          "bytes": 1314280
+        },
+        "webgl-screenshot.png": {
+          "sha256": "7983a7244f730cda49ae43ddf2c3a7abfe463681af226fb07991a7ed5ab47ac0",
+          "bytes": 187218
+        },
+        "webgl-evidence.json": {
+          "sha256": "8c743f020b490caebe38780c554c89c76108ebc03a19a92f19ec1a197e05d236",
+          "bytes": 480
+        },
+        "view.html": {
+          "sha256": "fc9178721f4d08d4ffd1a8627e04011870bce68ac2f82e98b617b330bdf57406",
+          "bytes": 987
+        },
+        "view.js": {
+          "sha256": "98639a5dab9664c70772353d4f34efbb118a9562beb406d52ffa6bcd42fb22c8",
+          "bytes": 3999
+        },
+        "capture.py": {
+          "sha256": "c5b5277c27f69f0b2a277f27c34d5fe51f7762eff22ebaf43fb71829ada3c4a4",
+          "bytes": 2409
+        },
+        "theatre.blend": {
+          "sha256": "4b3ef75b5b0e98cccafebeada9eb918f348d620e906f8033e10bdb432b3f497b",
+          "bytes": 526440
+        },
+        "export.py": {
+          "sha256": "e8101b4056f045667c88d0d123ee5cb6a4f6a57ff36b563c021e4feb173a5830",
+          "bytes": 4176
+        },
+        "camera.json": {
+          "sha256": "23c4d6acee48de9141120e58232a2138e9737c5f7cb15f8e852d723020f9f9b8",
+          "bytes": 748
+        },
+        "captures/theatre-w61-s1-r2/manifest.json": {
+          "sha256": "b238298bc007d9068e7649b283f820ac46b9eddd888e27534e2b6c77c4cdc737",
+          "bytes": 2535
+        },
+        "captures/theatre-w61-s1-r2/01.png": {
+          "sha256": "7983a7244f730cda49ae43ddf2c3a7abfe463681af226fb07991a7ed5ab47ac0",
+          "bytes": 187218
+        },
+        "captures/theatre-w61-s1-r2/02.png": {
+          "sha256": "e6919767ec6d43c7e57d072ee5fd55a5f5b158cba6f152029de5b08199fee827",
+          "bytes": 233383
+        },
+        "captures/theatre-w61-s1-r2/03.png": {
+          "sha256": "e3f706f3adda2932f294e27568a5e26225b32d8e0eb7fd01babce19759140b79",
+          "bytes": 323305
+        },
+        "textures/antique-brass-color.png": {
+          "sha256": "fa0d8231df7816b3b0c9e6ba426b28e217869e92158add7e77ab72b5671a2bd4",
+          "bytes": 123285
+        },
+        "textures/antique-brass-normal.png": {
+          "sha256": "74c380b79874037b17fb6136eab047de7bf709cb2bcacfef8cf1845a8eea82bd",
+          "bytes": 190368
+        },
+        "textures/carved-plaster-color.png": {
+          "sha256": "b2c433d0d2cf7991467facd4406f5ad6190be62c1465775d8c00766dd95fdc83",
+          "bytes": 115093
+        },
+        "textures/carved-plaster-normal.png": {
+          "sha256": "74c380b79874037b17fb6136eab047de7bf709cb2bcacfef8cf1845a8eea82bd",
+          "bytes": 190368
+        },
+        "textures/dark-enamel-color.png": {
+          "sha256": "1e6d040aa2fb55fc65399cb6d4af56c5132e06fdf8e8174c7d8ad5e8c8fe3c98",
+          "bytes": 24451
+        },
+        "textures/dark-enamel-normal.png": {
+          "sha256": "74c380b79874037b17fb6136eab047de7bf709cb2bcacfef8cf1845a8eea82bd",
+          "bytes": 190368
+        },
+        "textures/material-color.png": {
+          "sha256": "bc97bc10d81b8568e0516408ab7115f3dfc15430c89afe8fbb956d4a255c3cfc",
+          "bytes": 96983
+        },
+        "textures/material-normal.png": {
+          "sha256": "74c380b79874037b17fb6136eab047de7bf709cb2bcacfef8cf1845a8eea82bd",
+          "bytes": 190368
+        },
+        "textures/oxblood-velvet-color.png": {
+          "sha256": "b955d6892957ef1aaf9bb76644658389cb49662904cdf92faa35cd9d2aacf60f",
+          "bytes": 49400
+        },
+        "textures/oxblood-velvet-normal.png": {
+          "sha256": "74c380b79874037b17fb6136eab047de7bf709cb2bcacfef8cf1845a8eea82bd",
+          "bytes": 190368
+        },
+        "textures/patinated-bronze-color.png": {
+          "sha256": "7de558ec04f19449c22032c0bacafcd4d10269f33bea465ee65b89b92cd70799",
+          "bytes": 56827
+        },
+        "textures/patinated-bronze-normal.png": {
+          "sha256": "74c380b79874037b17fb6136eab047de7bf709cb2bcacfef8cf1845a8eea82bd",
+          "bytes": 190368
+        },
+        "textures/walnut-color.png": {
+          "sha256": "52db9be2eada52cae206efda14df5fb56b5c7e9b1d4d84090925db5c1deab5bd",
+          "bytes": 188908
+        },
+        "textures/walnut-normal.png": {
+          "sha256": "b80d5605aa78008c98fe9d3aa1a6e39ee00ed08215f04fe6bfd2fc5c9fbe7229",
+          "bytes": 529012
+        },
+        "textures/warm-limestone-color.png": {
+          "sha256": "bc5be3f2f45f01acb2cd9cec51bfee84256a190bc6b39bdd7eaf99f307c7be9a",
+          "bytes": 92408
+        },
+        "textures/warm-limestone-normal.png": {
+          "sha256": "74c380b79874037b17fb6136eab047de7bf709cb2bcacfef8cf1845a8eea82bd",
+          "bytes": 190368
+        },
+        "textures/wine-velvet-color.png": {
+          "sha256": "25144b0a2e9fd9e95169204ca037dd6a9c995baf2cafae77beac73502a0f2619",
+          "bytes": 59733
+        },
+        "textures/wine-velvet-normal.png": {
+          "sha256": "74c380b79874037b17fb6136eab047de7bf709cb2bcacfef8cf1845a8eea82bd",
+          "bytes": 190368
+        }
+      },
+      "interactionAvailable": true
+    },
+    {
+      "id": "wakanda-w18-1",
+      "eventId": "w18-1",
+      "status": "HOLD",
+      "limitations": [
+        "Invented throne platform without verified location details",
+        "No valley, characters or ritual action",
+        "No baked PBR textures",
+        "No founder approval"
+      ],
+      "webglGeometry": {
+        "primitives": 3,
+        "triangles": 32724,
+        "embeddedImages": 0,
+        "normalMappedMaterials": 0
+      },
+      "files": {
+        "source.json": {
+          "sha256": "6692b0d0c06338cd15f4f8d5ada0a48dfa5b77f979578392365e6308687fcd62",
+          "bytes": 9993
+        },
+        "build.py": {
+          "sha256": "8520951cc395a7e38ea45568242625ee3c996a47d1d0759e41cb018399fb77e0",
+          "bytes": 2732
+        },
+        "webgl.glb": {
+          "sha256": "679783c0063689bfeefa87147ec6a72038d2990390305c0294c3b2a9c604dc9e",
+          "bytes": 1900244
+        },
+        "webgl.json": {
+          "sha256": "bb79a0cd325b4b7e85c1c659b61cfa1fb9d203b88631e19d7aea1000d5eaffd8",
+          "bytes": 272
+        },
+        "preview.png": {
+          "sha256": "1950ef2b9a96f66b8a0e4a00c2243da67eec2c5691e16203487dc424e8225275",
+          "bytes": 1431202
+        },
+        "webgl-screenshot.png": {
+          "sha256": "48932ad2fe6716d6811db2e32910332c39f627de2810cf437b3e3fbeabfed567",
+          "bytes": 101449
+        },
+        "webgl-evidence.json": {
+          "sha256": "93fe1f962782818ffe023d5146937abca36d6fae1d64a04b2cfdb046abd0fd70",
+          "bytes": 482
+        },
+        "view.html": {
+          "sha256": "e21ed647cd10996d6aaaa7ae76fee028535d9200b8991c3fd8222580c967f1d9",
+          "bytes": 986
+        },
+        "view.js": {
+          "sha256": "63f463613395729e0dff5fe3005571892aa6cbbb4a4f66b58e4a9e073d64ed76",
+          "bytes": 4014
+        },
+        "capture.py": {
+          "sha256": "50d2e7319abb76dacd20f5c95a39855653ccb47e108aaf97d9e43c32fa6ac7c6",
+          "bytes": 2405
+        },
+        "wakanda.blend": {
+          "sha256": "d71a7516e28fd950b7936cd12f1aeec4f96c12f5905216ce1fcf03f7eec7354f",
+          "bytes": 175586
+        },
+        "export.py": {
+          "sha256": "0eaf1d5f20ec4db10cadbfec105473ac4f52cd53eddbdf910eafbf22cb51870d",
+          "bytes": 1067
+        },
+        "camera.json": {
+          "sha256": "a0f6d0fb3394cda44576662732996293b409271819fdbd49915729369ce3f859",
+          "bytes": 479
+        },
+        "captures/wakanda-w18-1/manifest.json": {
+          "sha256": "1ad507b10c483e329942d543597013b2ec41117072de3e6a64a8f828e7cdfc00",
+          "bytes": 2508
+        },
+        "captures/wakanda-w18-1/01.png": {
+          "sha256": "48932ad2fe6716d6811db2e32910332c39f627de2810cf437b3e3fbeabfed567",
+          "bytes": 101449
+        },
+        "captures/wakanda-w18-1/02.png": {
+          "sha256": "9ab1180f95bdc3d1b2fba4ac428ff60d220e9add0f2790f078b7f5f416a85756",
+          "bytes": 107255
+        },
+        "captures/wakanda-w18-1/03.png": {
+          "sha256": "e42c5551729efa8bcd58aefba5dd46020dc3dff4efe6809fb995d10bbcda3ad8",
+          "bytes": 133492
+        }
+      },
+      "supersededBy": "wakanda-w18-1-r2",
+      "interactionAvailable": true
+    },
+    {
+      "id": "wakanda-w18-1-r2",
+      "eventId": "w18-1",
+      "status": "HOLD",
+      "limitations": [
+        "Valley and architecture are authored interpretations of inherited terrain",
+        "Sculpture is a simplified landmark and may be occluded",
+        "No coronation actors or ritual action",
+        "Trees and terrain remain visibly stylized; visual approval pending"
+      ],
+      "webglGeometry": {
+        "primitives": 13,
+        "triangles": 279038,
+        "embeddedImages": 10,
+        "normalMappedMaterials": 5
+      },
+      "files": {
+        "source.json": {
+          "sha256": "9f02f6fdd02d935a20f3d32e3917f47c24593bbe40af7e5fe465d95c9737db96",
+          "bytes": 10087
+        },
+        "build.py": {
+          "sha256": "67e75411254fbebf5a8d36f6395724d42efbdadb22927b9086c202f69bb7321b",
+          "bytes": 1959
+        },
+        "webgl.glb": {
+          "sha256": "40b0ec10bcae6e15e1aa8b08105c65fe7aa8363845d4135a97de88e763cd7c9a",
+          "bytes": 21327572
+        },
+        "webgl.json": {
+          "sha256": "70a2da2c4d500dfc4b4a771f8a00dd57c2f5c7b1d112839059199cc1dcf7201f",
+          "bytes": 258
+        },
+        "preview.png": {
+          "sha256": "b6ce1682b5cbcc733b835477ec59f7c16809d378456b88b2aa37602812e5f41e",
+          "bytes": 1512392
+        },
+        "webgl-screenshot.png": {
+          "sha256": "3d7c4f535c7f66bb32bb1d6f03bd00bd1bab294eee1f6c838119f3bbb7836fbb",
+          "bytes": 167361
+        },
+        "webgl-evidence.json": {
+          "sha256": "7faaeeed40b15311f3b112e4eb321fbf887be2f57ce3d5ef77f826c7c664639a",
+          "bytes": 480
+        },
+        "view.html": {
+          "sha256": "e21ed647cd10996d6aaaa7ae76fee028535d9200b8991c3fd8222580c967f1d9",
+          "bytes": 986
+        },
+        "view.js": {
+          "sha256": "8c1329935758f2f0b569fd769db11f38744e70a1c1225ad30c8c14471ea2be98",
+          "bytes": 4017
+        },
+        "capture.py": {
+          "sha256": "816a0edcb067f7af5604cff43d42dbae6706397f7935a442ea3600cafd1554b1",
+          "bytes": 2408
+        },
+        "wakanda.blend": {
+          "sha256": "07abb5731bb26313cd0cd702098c99aea95258ff514f5f04241a0eecbdae1fd9",
+          "bytes": 13209595
+        },
+        "export.py": {
+          "sha256": "026fd8eb0e1a2f4b2ec45625c834796771304c5fa6bc4715aae9d00a859b612b",
+          "bytes": 1417
+        },
+        "camera.json": {
+          "sha256": "a0f6d0fb3394cda44576662732996293b409271819fdbd49915729369ce3f859",
+          "bytes": 479
+        },
+        "captures/wakanda-w18-1-r2/manifest.json": {
+          "sha256": "5cc42223f8bde2168aee8c27c1cc1fc5be63942d796a12208dfe0f11360dc931",
+          "bytes": 2508
+        },
+        "captures/wakanda-w18-1-r2/01.png": {
+          "sha256": "3d7c4f535c7f66bb32bb1d6f03bd00bd1bab294eee1f6c838119f3bbb7836fbb",
+          "bytes": 167361
+        },
+        "captures/wakanda-w18-1-r2/02.png": {
+          "sha256": "08cd02d26c70d1bf2dd723aad724ab30fcd74101fed529a2b095f87fda800024",
+          "bytes": 197784
+        },
+        "captures/wakanda-w18-1-r2/03.png": {
+          "sha256": "638d1b00db734e32bd11276e0a561a606707f54abe9e9168a3b501e4ad92e512",
+          "bytes": 257325
+        }
+      },
+      "interactionAvailable": true
+    },
+    {
+      "id": "westview-calendar-w39.1-1",
+      "eventId": "w39.1-1",
+      "status": "HOLD",
+      "limitations": [
+        "Period interior interpretation; exact set unverified",
+        "Calendar date and room layout are provisional",
+        "Founder review pending"
+      ],
+      "webglGeometry": {
+        "primitives": 8,
+        "triangles": 34856,
+        "embeddedImages": 16,
+        "normalMappedMaterials": 8
+      },
+      "files": {
+        "source.json": {
+          "sha256": "db4d03954cf930828d8e689d7603b5bdfecb07018221a01e2d9f615c41d19d36",
+          "bytes": 7819
+        },
+        "build.py": {
+          "sha256": "830ec7907e641edc4f9e244e9d39eea80d637560fd521ca0edfbc892881726a2",
+          "bytes": 7342
+        },
+        "webgl.glb": {
+          "sha256": "bc28940e450c32035eaf6f00bd2c95e15c0c2a79937766bdb70a146ae364c099",
+          "bytes": 4648252
+        },
+        "webgl.json": {
+          "sha256": "c49691746c541d0fcc03438a6dcc726a8ed9802c5cee746a45fa1ef45caa2d03",
+          "bytes": 271
+        },
+        "preview.png": {
+          "sha256": "ce668d1c5823978ec39f21af5355e212f5b91f2ec68d8ed0ce2db88d7ff37a68",
+          "bytes": 1343518
+        },
+        "webgl-screenshot.png": {
+          "sha256": "7bda0e1bf701042a7bdf5a1d86eba7ff427dec76b55f87fb6e5fda881ec75944",
+          "bytes": 449055
+        },
+        "webgl-evidence.json": {
+          "sha256": "5a8fa331f913d1f5f006acd33a625205c4249452088080160fa326e0fcec892c",
+          "bytes": 480
+        },
+        "view.html": {
+          "sha256": "42a3094e933ecf7e3754190c724702f904642dd902606d2bd757790b68933faf",
+          "bytes": 1018
+        },
+        "view.js": {
+          "sha256": "feb78f92e111f08c691eed99b0dc6394c1122240f1aea1ea5fb3f7b80243bfed",
+          "bytes": 4007
+        },
+        "capture.py": {
+          "sha256": "f9aa4178959bc327278fd5bffd638043f4328a5742dbdbf90973e7a96d3b5bee",
+          "bytes": 2417
+        },
+        "westview.blend": {
+          "sha256": "a21298ea74c3070807648c275ae08ff7c96eef0ffbc37dca83cac65aa99ccb27",
+          "bytes": 237848
+        },
+        "export.py": {
+          "sha256": "b2f6af9abf46653aa327b9f18429bbd3c060d39f02dbff5fcf9ab991c8700546",
+          "bytes": 4177
+        },
+        "camera.json": {
+          "sha256": "2b34b72040ab76c26a8f0be2573364905c17b83390012341c196a7855b253908",
+          "bytes": 529
+        },
+        "captures/westview-calendar-w39.1-1/manifest.json": {
+          "sha256": "8d75d4611ea79d6e8873e6dbba8912afd0053a57cf7bec253ce1ec08e16ee0a0",
+          "bytes": 2514
+        },
+        "captures/westview-calendar-w39.1-1/01.png": {
+          "sha256": "7bda0e1bf701042a7bdf5a1d86eba7ff427dec76b55f87fb6e5fda881ec75944",
+          "bytes": 449055
+        },
+        "captures/westview-calendar-w39.1-1/02.png": {
+          "sha256": "c94e53db063a86acb8a23e129a8bfa6143bfc51020812fc60479dd028202c6fc",
+          "bytes": 445609
+        },
+        "captures/westview-calendar-w39.1-1/03.png": {
+          "sha256": "22589ca6638dd2d972f77e6db8c19b7c880585ee75af1c81d07576f41e76ebe3",
+          "bytes": 237201
+        },
+        "textures/brass-fittings-color.png": {
+          "sha256": "21742ad45d5f85df0006c334babeadd91df5d3bc432e4dc6ce71f47aaf8daa25",
+          "bytes": 125290
+        },
+        "textures/brass-fittings-normal.png": {
+          "sha256": "74c380b79874037b17fb6136eab047de7bf709cb2bcacfef8cf1845a8eea82bd",
+          "bytes": 190368
+        },
+        "textures/ink-charcoal-color.png": {
+          "sha256": "f134384c2ca0a79e2771e9d1b0518a3289b3dcabb6486c6927bf3b66822ed80e",
+          "bytes": 30502
+        },
+        "textures/ink-charcoal-normal.png": {
+          "sha256": "74c380b79874037b17fb6136eab047de7bf709cb2bcacfef8cf1845a8eea82bd",
+          "bytes": 190368
+        },
+        "textures/ivory-paper-color.png": {
+          "sha256": "b336b58beb64d73fd6316165aacc7092ad003ba2f411be66209fd416341387ad",
+          "bytes": 173570
+        },
+        "textures/ivory-paper-normal.png": {
+          "sha256": "74c380b79874037b17fb6136eab047de7bf709cb2bcacfef8cf1845a8eea82bd",
+          "bytes": 190368
+        },
+        "textures/ivory-plaster-color.png": {
+          "sha256": "6a5271b3506f3ee87a0c203cb2f7bdd95a3e9783e80b702aee28047ce4c5b317",
+          "bytes": 156316
+        },
+        "textures/ivory-plaster-normal.png": {
+          "sha256": "74c380b79874037b17fb6136eab047de7bf709cb2bcacfef8cf1845a8eea82bd",
+          "bytes": 190368
+        },
+        "textures/material-color.png": {
+          "sha256": "bc97bc10d81b8568e0516408ab7115f3dfc15430c89afe8fbb956d4a255c3cfc",
+          "bytes": 96983
+        },
+        "textures/material-normal.png": {
+          "sha256": "74c380b79874037b17fb6136eab047de7bf709cb2bcacfef8cf1845a8eea82bd",
+          "bytes": 190368
+        },
+        "textures/sea-glass-upholstery-color.png": {
+          "sha256": "672bcd59e40b86b846b25766698f34d42cd88cfcd35344f1b4441fb9bd7e69a0",
+          "bytes": 102799
+        },
+        "textures/sea-glass-upholstery-normal.png": {
+          "sha256": "74c380b79874037b17fb6136eab047de7bf709cb2bcacfef8cf1845a8eea82bd",
+          "bytes": 190368
+        },
+        "textures/vermilion-ink-color.png": {
+          "sha256": "6b55619b0a5cf4f6b4eced3225a553dd9825f28604743e0f512ef25386f7f03e",
+          "bytes": 92230
+        },
+        "textures/vermilion-ink-normal.png": {
+          "sha256": "74c380b79874037b17fb6136eab047de7bf709cb2bcacfef8cf1845a8eea82bd",
+          "bytes": 190368
+        },
+        "textures/walnut-veneer-color.png": {
+          "sha256": "0aa2dec8e265604c15dc31586e4f7754e32a93969fa4806017294f2117f7f1b2",
+          "bytes": 202144
+        },
+        "textures/walnut-veneer-normal.png": {
+          "sha256": "b80d5605aa78008c98fe9d3aa1a6e39ee00ed08215f04fe6bfd2fc5c9fbe7229",
+          "bytes": 529012
+        },
+        "textures/wool-rug-color.png": {
+          "sha256": "e472211ef808f19e49448bae8aa6bd1127cea98e2864d003b7444830ebf00f77",
+          "bytes": 74513
+        },
+        "textures/wool-rug-normal.png": {
+          "sha256": "74c380b79874037b17fb6136eab047de7bf709cb2bcacfef8cf1845a8eea82bd",
+          "bytes": 190368
         }
       },
       "interactionAvailable": true

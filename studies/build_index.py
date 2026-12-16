@@ -63,7 +63,25 @@ def build():
             raise ValueError('Missing editable model or GLB: ' + folder.name)
         required = ['source.json', 'build.py', 'webgl.glb', 'webgl.json', 'preview.png',
                     'webgl-screenshot.png', 'webgl-evidence.json', 'view.html', 'view.js', 'capture.py']
-        optional = ['export.py'] if (folder / 'export.py').is_file() else []
+        optional = [name for name in ('export.py', 'camera.json') if (folder / name).is_file()]
+        capture = folder / 'captures' / folder.name / 'manifest.json'
+        if capture.is_file():
+            record = read(capture)
+            if record['eventId'] != eid or record['study'] != folder.name:
+                raise ValueError('Capture identity mismatch: ' + folder.name)
+            for name, field in [('source.json','sourceSha256'), ('webgl.glb','glbSha256'),
+                                ('view.js','viewerSha256'), ('camera.json','cameraContractSha256')]:
+                if digest(folder / name) != record[field]:
+                    raise ValueError('Stale capture: ' + str(folder / name))
+            optional.append(str(capture.relative_to(folder)))
+            for frame in record['frames']:
+                file = capture.parent / frame['file']
+                if not file.resolve().is_relative_to(capture.parent.resolve()) or digest(file) != frame['sha256']:
+                    raise ValueError('Invalid capture frame: ' + str(file))
+                evidence = frame['evidence']
+                if evidence['glError'] or min(evidence['drawCalls'], evidence['triangles'], evidence['visiblePixels']) <= 0:
+                    raise ValueError('Invalid capture evidence: ' + str(file))
+                optional.append(str(file.relative_to(folder)))
         textures = [str(p.relative_to(folder)) for p in sorted((folder / 'textures').glob('*.png'))]
         for name in required + editable + exports + optional + textures:
             path = folder / name

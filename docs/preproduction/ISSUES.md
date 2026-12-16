@@ -23,3 +23,7 @@
 11. **Generation limitation.** The attempted `w6-s6` image was blocked by the image service. The attempt is recorded in the wave 13a review. Do not retry the blocked generation. Review the source and select a different eligible scene for continued work.
 
 12. **Scene playback restrictions.** The checkpoint viewer excludes records whose R15 visible set policy does not permit a provisional scene study. Neutral slates and isolated asset studies remain in the archive with exclusion reasons in `CHECKPOINT_REVIEW_INDEX.json`. Review their intended presentation separately before any use.
+
+## Current checkpoint corrections
+
+The archive access issue above was resolved on this machine. All five archives verified and preparation completed. See [source lock](HANDOFF_SOURCE_LOCK.json). Current coverage is recorded in [live coverage](LIVE_COVERAGE.json). The renewed handoff requires genuine spatial evidence. Prior image-led counts describe historical candidates only. Visual fidelity, rights, full coverage and founder sign-off remain open.

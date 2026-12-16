@@ -1,0 +1,120 @@
+{
+  "status": "HOLD",
+  "scope": "Private overview using provisional spatial studies",
+  "worlds": [
+    {
+      "id": "asgard",
+      "title": "Asgard",
+      "sourceEvent": "w4-9",
+      "file": "studies/asgard-w4-9-r2/webgl.glb",
+      "sha256": "bf2f8823b8edcf051f9c72c57d3f9a1e0337ce2d240fd4498752cda865c6ecdf",
+      "entry": "previs/opening-overview/arrival.html",
+      "study": "asgard-w4-9-r2",
+      "permissionTitle": "Thor (film)",
+      "ambience": {
+        "file": "audio/field_air.wav",
+        "sha256": "00e3d8277292f11856d27fc942797f5a6d0a79850f111ff9a7bcf7f962b5d0ea"
+      },
+      "center": [
+        -0.05913257598876953,
+        3.341139078140259,
+        -0.07348489761352539
+      ],
+      "bounds": [
+        [
+          -9.517352104187012,
+          -3.6877217292785645,
+          -12.581435203552246
+        ],
+        [
+          9.399086952209473,
+          10.369999885559082,
+          12.434465408325195
+        ]
+      ],
+      "radius": 17.18463330273566,
+      "anchor": [
+        0.25,
+        0.62
+      ],
+      "size": 0.5,
+      "status": "HOLD"
+    },
+    {
+      "id": "wakanda",
+      "title": "Wakanda",
+      "sourceEvent": "w18-1",
+      "file": "studies/wakanda-w18-1-r2/webgl.glb",
+      "sha256": "40b0ec10bcae6e15e1aa8b08105c65fe7aa8363845d4135a97de88e763cd7c9a",
+      "entry": "previs/opening-overview/arrival.html",
+      "study": "wakanda-w18-1-r2",
+      "permissionTitle": "Black Panther (film)",
+      "ambience": {
+        "file": "audio/lake_air.wav",
+        "sha256": "98013db82ae04d34d3ae3a6d1e1ddb3cb1f0fe167f280e009b3f8bd6d54945bd"
+      },
+      "center": [
+        0.0,
+        6.640374183654785,
+        -12.0
+      ],
+      "bounds": [
+        [
+          -65.19499969482422,
+          -15.349250793457031,
+          -72.18000030517578
+        ],
+        [
+          65.19499969482422,
+          28.6299991607666,
+          48.18000030517578
+        ]
+      ],
+      "radius": 91.40877435220924,
+      "anchor": [
+        0.78,
+        0.45
+      ],
+      "size": 0.39,
+      "status": "HOLD"
+    },
+    {
+      "id": "new-york",
+      "title": "New York 2012",
+      "sourceEvent": "w6-8",
+      "file": "studies/newyork-w6-s8-r2/webgl.glb",
+      "sha256": "126b343098ac89881eb38a3b03a84bdb9879c5160a27745f07e95759d3abbf21",
+      "entry": "previs/opening-overview/arrival.html",
+      "study": "newyork-w6-s8-r2",
+      "permissionTitle": "The Avengers (2012 film)",
+      "ambience": {
+        "file": "audio/city_air.wav",
+        "sha256": "8c3252b0c5bb8c0c26dfbb9ad69cc2fa0df31cb5dbd2893a107585b48cebd7ed"
+      },
+      "center": [
+        0.0,
+        3.262499690055847,
+        0.0
+      ],
+      "bounds": [
+        [
+          -10.045000076293945,
+          -1.9900000095367432,
+          -12.045000076293945
+        ],
+        [
+          10.045000076293945,
+          8.514999389648438,
+          12.045000076293945
+        ]
+      ],
+      "radius": 16.54003647108696,
+      "anchor": [
+        0.54,
+        0.19
+      ],
+      "size": 0.23,
+      "status": "HOLD"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "status": "HOLD",
+  "founderApproval": "PENDING",
+  "scope": "Stored evidence and review links only. No visual approval or complete event staging is implied.",
+  "screens": {
+    "required": 36,
+    "heldDesktop": 36,
+    "heldMobile": 36,
+    "approved": 0
+  },
+  "navigation": {
+    "declared": 107,
+    "uiRoutingTest": "docs/preproduction/qa/NAVIGATION_REVIEW_TEST.json",
+    "cinematicTransitionsApproved": 0
+  },
+  "stories": {
+    "paths": 205,
+    "events": 2139,
+    "recap": 1588,
+    "observations": 551
+  },
+  "panels": {
+    "required": 6417,
+    "legacyStoredSlots": 63,
+    "eventsWithStoredWebGLEvidence": 29,
+    "eventsWithoutStoredWebGLEvidence": 2110,
+    "newSpatialStudySlots": 30,
+    "approved": 0
+  },
+  "eventLedger": "docs/preproduction/LIVE_EVENT_COVERAGE.json",
+  "limitations": [
+    "Stored WebGL evidence may show only provisional geometry.",
+    "No source-specific visual approval or complete transition coverage.",
+    "Reference archive, scene fidelity, rights and founder gates remain open."
+  ]
+}

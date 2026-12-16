@@ -1,46 +1,22 @@
-# Current direction · cinematic 2D review
-
-**HOLD — incomplete.** The owner requested a 2D image-led experience.
-The source-linked atlas, [panel desk](../../cinematic/panels.html) and
-[director desk](../../cinematic/director.html) are private proposals.
-[Coverage](CINEMATIC_COVERAGE.json) and
-[unresolved work](CINEMATIC_UNRESOLVED.md) separate rendered crops from
-independent approved shots. The [spatial review hub](../../spatial/index.html) links separate geometric pilots with scoped WebGL evidence. See [spatial coverage](SPATIAL_COVERAGE.md).
-
 # Loreverse pre-production status
 
-**HOLD — In progress. Founder approval pending.**
+**HOLD. Founder approval pending.** The complete storyboard is not ready for production.
 
-The [review book](index.html) and [navigation review](../../previs/navigation-review.html)
-are local production review tools. [Coverage](COVERAGE.json) records actual counts.
-[Cycles studies](DIORAMA_INDEX.json) link editable Blender scenes, genuine GLBs,
-rendered views and browser evidence. All remain proposed.
+The [private production review](../../cinematic/production-review.html) links source records, held artwork, spatial evidence and camera contracts. The [opening overview](../../previs/opening-overview/index.html) combines three genuine spatial studies. The [live coverage report](LIVE_COVERAGE.json) and [event ledger](LIVE_EVENT_COVERAGE.json) distinguish stored evidence from approval.
 
 ## Gates
 
-| Gate | Status | Outstanding |
+| Gate | Status | Remaining work |
 |---|---|---|
-| S0.1 | PARTIAL | Source fidelity, continuity, rights and asset review remain open. |
-| S0.2 | PARTIAL | 36 desktop/mobile boards are proposals. The 107 edges passed reduced-motion review-shell navigation, with cinematic transitions still unverified. |
-| S0.3 | HOLD | Most of 6,417 storyboard slots remain unbuilt. Existing frames await artistic approval. |
-| S0.4 | HOLD | 86 inherited GLB headers and hashes checked. Visual and semantic review and upgrades remain incomplete. |
-| S0.5 | PARTIAL | Source-linked camera studies exist for a subset. Full scene-specific rails, clearance and interaction verification remain open. |
-| S0.6 | PARTIAL | Review book and source index available. Full event-level evidence remains incomplete. |
-| S0.7 | HOLD | Independent visual QA, full motion transitions, accessibility and device performance remain open. |
-| S0.8 | HOLD | Founder approval requires a complete reviewed package. |
+| S0.1 | PARTIAL | Five archives, three source files and 86 inherited GLBs match the source lock. Source fidelity, rights and visual review remain open. |
+| S0.2 | PARTIAL | 36 held desktop and mobile compositions and 107 tested review-shell routes. Cinematic transitions and screen approval remain open. |
+| S0.3 | HOLD | 2,139 events and 6,417 panel slots indexed. 29 events have stored WebGL evidence. None approved. |
+| S0.4 | HOLD | The 86 inherited models have structural identity checks. Source-specific visual improvement and full model review remain open. New editable studies are provisional. |
+| S0.5 | PARTIAL | Opening overview and scoped scene cameras support interaction. Complete scene-specific choreography and transitions remain open. |
+| S0.6 | PARTIAL | Private review tools and linked event records exist. Full approved visual and sound programme remains open. |
+| S0.7 | HOLD | Scoped Chrome/WebGL, routing, hash and interaction checks passed. Independent visual review, rights and device performance remain open. |
+| S0.8 | HOLD | Founder approval pending after the other gates pass. |
 
-## Rendering and limitations
+## Evidence limits
 
-Cycles studies use real geometry on circular platforms with cyan and gold lights.
-Preview renders are approximately 1228×691. Only files listed with a full-size
-render in the index have an 8K render. No Octane render has been produced.
-The current cutaway revision removes foreground walls and ceilings more
-selectively. Earlier render revisions require replacement and review.
-
-WebGL evidence records actual draw calls and visible framebuffer pixels.
-The overview cameras constrain source directions to keep the platform in frame.
-The immersive source-camera studies remain separately linked. Neither establishes
-film-accurate locations or approved performances.
-
-No public deployment, external sharing or purchase occurred. Source and
-franchise rights remain unresolved. See [ISSUES](ISSUES.md) and [NEXT](NEXT.md).
+The current spatial studies do not meet the supplied reference quality. Geometry and browser captures demonstrate rendering and interaction only. Legacy 2D artwork and framing remain separately labeled. No captured frame establishes canonical location fidelity or permission to publish. No final website production or deployment is authorized.

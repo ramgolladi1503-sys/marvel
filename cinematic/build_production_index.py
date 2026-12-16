@@ -16,6 +16,8 @@ CAPTURES='docs/preproduction/screen-studies-qa/manifest.json'
 ADDENDA='cinematic/review_direction_addenda.json'
 SCORE_MANIFEST='docs/preproduction/cinematic-editorial-audio/manifest.json'
 REEL_MANIFEST='docs/preproduction/cinematic-reels/manifest.json'
+STUDY_INDEX='studies/index.json'
+SEQUENCE_INDEX='docs/preproduction/spatial-sequence-captures/index.json'
 def read(p):return json.loads((ROOT/p).read_text())
 @lru_cache(maxsize=None)
 def digest(p):
@@ -37,6 +39,49 @@ def build():
     for name,pin in nav['sources'].items():
         if digest(local_file(name))!=pin:raise ValueError('Stale navigation evidence: '+name)
     by_study={s['id']:s for s in spatial['studies']}
+    additional={}
+    for capture in read(SEQUENCE_INDEX)['studies']:
+        manifest_path=local_file(capture['manifest'])
+        if digest(manifest_path)!=capture['sha256']:
+            raise ValueError('Stale spatial capture manifest: '+manifest_path)
+        manifest=read(manifest_path)
+        sid=manifest['study']
+        study=next((s for s in read(STUDY_INDEX)['studies'] if s['id']==sid),None)
+        if study and study.get('supersededBy'):continue
+        if not study or study['eventId']!=manifest['eventId'] or capture['eventId']!=manifest['eventId']:
+            raise ValueError('Spatial capture identity mismatch: '+sid)
+        folder='studies/'+sid+'/'
+        for name,field in [('source.json','sourceSha256'),('webgl.glb','glbSha256'),('view.js','viewerSha256')]:
+            if digest(folder+name)!=manifest[field]:raise ValueError('Stale spatial study: '+sid)
+        if digest('studies/camera_contracts.json')!=manifest['cameraContractSha256']:
+            raise ValueError('Stale camera contract: '+sid)
+        frames=[]
+        for frame in manifest['frames']:
+            file=local_file(str(Path(manifest_path).parent/frame['file']))
+            if digest(file)!=frame['sha256']:raise ValueError('Stale spatial frame: '+file)
+            frames.append({'file':file,'sha256':frame['sha256'],'phase':frame['phase'],
+                           'time':frame['time'],'evidence':frame['evidence']})
+        additional.setdefault(manifest['eventId'],[]).append({
+            'id':sid,'role':'Provisional event-specific spatial study',
+            'viewer':local_file(folder+'view.html'),'evidence':manifest_path,
+            'limitations':study['limitations'],'frames':frames,
+            'asset':local_file(folder+'webgl.glb'),'camera':'studies/camera_contracts.json'})
+
+    for study in read(STUDY_INDEX)['studies']:
+        sid=study['id']
+        if study.get('supersededBy') or 'camera.json' not in study['files']:continue
+        folder='studies/'+sid+'/'
+        manifest_path=folder+'captures/'+sid+'/manifest.json'
+        if manifest_path.removeprefix(folder) not in study['files']:continue
+        manifest=read(manifest_path)
+        if digest(manifest_path)!=study['files'][manifest_path.removeprefix(folder)]['sha256']:
+            raise ValueError('Stale indexed capture: '+sid)
+        frames=[{'file':str(Path(manifest_path).parent/f['file']),'sha256':f['sha256'],
+                 'phase':f['phase'],'time':f['time'],'evidence':f['evidence']} for f in manifest['frames']]
+        additional.setdefault(study['eventId'],[]).append({
+            'id':sid,'role':'Provisional event-specific spatial study',
+            'viewer':folder+'view.html','evidence':manifest_path,'limitations':study['limitations'],
+            'frames':frames,'asset':folder+'webgl.glb','camera':folder+'camera.json'})
     screen_studies={s['screen']:s for s in studies['screens']}
     path_titles={p['id']:p['title'] for p in director['paths']}
     captures={}
@@ -108,6 +153,8 @@ def build():
                     'viewer':local_file(st['viewer']['path']),
                     'evidence':local_file(st['evidence']['report']['path']),
                     'limitations':st['limitations']})
+            if not is_blocked:
+                links.extend(additional.get(eid,[]))
             sound={**scene['sound'],'sha256':digest('docs/preproduction/'+scene['sound']['file'])}
             if eid in scores:
                 score=scores[eid]
@@ -164,7 +211,7 @@ def build():
         'spatialStudies':len(spatial['studies']),
         'approvedEvents':coverage['counts']['approvedEvents']}
     catalog={'version':1,'coverage':coverage_summary,'scope':'Private review. All imagery and timing remain proposed unless separately approved.',
-        'sources':{p:digest(p) for p in SOURCES+[CAPTURES,ADDENDA,SCORE_MANIFEST,REEL_MANIFEST]},
+        'sources':{p:digest(p) for p in SOURCES+[CAPTURES,ADDENDA,SCORE_MANIFEST,REEL_MANIFEST,STUDY_INDEX,SEQUENCE_INDEX]},
         'paths':[{'id':p['id'],'title':p['title'],'events':len(p['events']),
                   'sha256':hashlib.sha256(encode(p).encode()).hexdigest(),
                   'reelEditorialEvents':p['reelEditorialEvents']} for p in paths.values()],

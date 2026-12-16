@@ -1,0 +1,125 @@
+{
+  "status": "PASS",
+  "scope": "Private overview drawing and navigation only. Visual approval pending.",
+  "browser": "159.0.8154.59",
+  "backend": "Chrome SwiftShader requested",
+  "motion": "reduced",
+  "results": [
+    {
+      "device": "desktop",
+      "viewport": [
+        1440,
+        900
+      ],
+      "initial": {
+        "instances": 3,
+        "drawCalls": 71,
+        "triangles": 820956,
+        "visiblePixels": 121241,
+        "glError": 0,
+        "pose": {
+          "eye": [
+            0,
+            16,
+            32
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        },
+        "selected": null
+      },
+      "selected": {
+        "instances": 3,
+        "drawCalls": 71,
+        "triangles": 820956,
+        "visiblePixels": 141446,
+        "glError": 0,
+        "pose": {
+          "target": [
+            3.081737421026884,
+            7.010126563263951,
+            -9.344456820377665
+          ],
+          "eye": [
+            6.2237399503547515,
+            22.720139209903287,
+            22.07556847290101
+          ]
+        },
+        "selected": "new-york"
+      },
+      "entryAndBack": true,
+      "consentBeforeScene": true,
+      "manualAudio": true,
+      "errors": []
+    },
+    {
+      "device": "mobile",
+      "viewport": [
+        390,
+        844
+      ],
+      "initial": {
+        "instances": 1,
+        "drawCalls": 49,
+        "triangles": 272636,
+        "visiblePixels": 15120,
+        "glError": 0,
+        "pose": {
+          "target": [
+            0,
+            1.6343295833735336,
+            0.05164560206691604
+          ],
+          "eye": [
+            4.429431281912951,
+            25.996201633894763,
+            44.34595842119643
+          ]
+        },
+        "selected": null
+      },
+      "selected": {
+        "instances": 1,
+        "drawCalls": 9,
+        "triangles": 269282,
+        "visiblePixels": 18254,
+        "glError": 0,
+        "pose": {
+          "target": [
+            0,
+            -0.8283567737624331,
+            -5.425215151864471
+          ],
+          "eye": [
+            4.937470001736975,
+            26.327728235790932,
+            43.949484865505276
+          ]
+        },
+        "selected": "new-york"
+      },
+      "entryAndBack": true,
+      "consentBeforeScene": true,
+      "manualAudio": true,
+      "errors": []
+    }
+  ],
+  "sha256": {
+    "previs/opening-overview/worlds.json": "1206c6dd0ef36bc9b4f46d76bf3fb2ac64e9f5da8375773dec8d78f13a6cd05c",
+    "previs/opening-overview/viewer.js": "df2ba06a409118e5e6c089e0e5785b8d8824bc830f94b8491221abeab6a74523",
+    "previs/opening-overview/index.html": "5b9abb1c8e2177c793a4eea415428ed90d83b9a1faaf980b914a6b5037eea4eb",
+    "previs/opening-overview/style.css": "8dc76288cd21e12d730002d042093b445a751dc61862ae0a6f37042bc4032441",
+    "previs/opening-overview/arrival.html": "a2c3751c59a6933786446f0dada6c4401b9d3b00501e2f084cee3f0794ebdcc6",
+    "previs/opening-overview/arrival.js": "b333e074fd669da689b4d17d3953403e678ec4564c79271891087e09c3f08ec7",
+    "docs/preproduction/opening-overview-qa/desktop-arrival.png": "7e874a95ecdf032050b1fd880ab17a4cbd60f978a764ca7d70464f4f351c4bb5",
+    "docs/preproduction/opening-overview-qa/desktop-focus.png": "b00dc0cead5c336b076e1cf927029c98b4d47a91e89dc68f191aa2355d9dbdfa",
+    "docs/preproduction/opening-overview-qa/desktop-overview.png": "b3bf07f7aa9d4cc0af9d500d341be51c108274b760ac7dd94296c9763733fcb8",
+    "docs/preproduction/opening-overview-qa/mobile-arrival.png": "f9ab0fa32a410cff2e0afa3f72ad57b7b9a55aeda1c007e44f08fd1e31021409",
+    "docs/preproduction/opening-overview-qa/mobile-focus.png": "5efc0400dbd6924df491b9f07380bfc68e7891dec955781de1edc5f91787b35c",
+    "docs/preproduction/opening-overview-qa/mobile-overview.png": "82f7dddf24c4a5724ffd3a93b9f8edea9c9247acd8b0c730b5dca06e89c6ef8b"
+  }
+}

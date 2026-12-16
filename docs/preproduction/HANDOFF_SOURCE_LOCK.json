@@ -1,0 +1,495 @@
+{
+  "status": "SOURCE_ARCHIVES_VERIFIED",
+  "archives": [
+    {
+      "id": "repo",
+      "file": "inputs/loreverse-r3-glb-3308fd4.zip",
+      "sha256": "1e79f5317dafa3eb6be256f315e3bbc0e89a3cabd3e63827c080c23347e37e1e"
+    },
+    {
+      "id": "r5",
+      "file": "inputs/R5_reference_documents.zip",
+      "sha256": "15018434b335b3157f12065b01522cf6ea3856c3d17ee9cc2ddb13313b892989"
+    },
+    {
+      "id": "r6",
+      "file": "inputs/Loreverse_R6_Shooting_Bible.zip",
+      "sha256": "de6148c835c97275d14398b5d129ff3394fdd622130d107e5bf83501a1d3dccf"
+    },
+    {
+      "id": "r7_r16",
+      "file": "inputs/Loreverse_R7_R16_Production_Package.zip",
+      "sha256": "28eba3be4cb635ac02b636f0a60a5488027f67d3c11e7fc960ff70d10f48a3a6"
+    },
+    {
+      "id": "s0",
+      "file": "inputs/Loreverse_Website_Storyboard_Package.zip",
+      "sha256": "bc445d63bb7dfb346a66c4bd673dfb332295553fac9d7898b8d43e134bb7d83c"
+    }
+  ],
+  "sources": [
+    {
+      "working": "data/R15_scene_contracts.json",
+      "reference": "Loreverse_R7_R16/data/R15_scene_contracts.json",
+      "sha256": "fc720a899f5af9b02560a5c980d8ee314e7e271931b19e1f16c804b65aae6ed0"
+    },
+    {
+      "working": "data/source_atlas.json",
+      "reference": "Loreverse_R7_R16/data/source_atlas.json",
+      "sha256": "0fd87e363cf4fa979a91b217783dd84f76c14e4e3deab9a96b0dddecbc072f45"
+    },
+    {
+      "working": "data/r6_shooting_registry.json",
+      "reference": "Loreverse_R6_Shooting/shooting_registry.json",
+      "sha256": "ebdffae1d55ddb08d574bfb5fb4973a38152f855afb6747e07c757f99b5d29f0"
+    }
+  ],
+  "creativeReferences": [
+    {
+      "file": "loreverse/concept/floating-worlds.png",
+      "sha256": "9619dbda6abcc50e40b3c4595276a960f176bc630467926456aaef03c071092e"
+    },
+    {
+      "file": "loreverse/concept/gateways.png",
+      "sha256": "0fbaa1ed12d6049e0b1bc230cc11543b0fffcc317352fad3b0e9153a8f8828d3"
+    },
+    {
+      "file": "loreverse/concept/asgard.png",
+      "sha256": "4410cbc907c5c771e4369ac74291c4516d886684dd34f8d3910493e93b6260e1"
+    }
+  ],
+  "inheritedModels": [
+    {
+      "file": "models/afghanistan_cave.glb",
+      "sourceSha256": "5bf8644051abf39729de733b9400db6a9849401f2a734c7b6e662c84afe39eef",
+      "workingMatch": true
+    },
+    {
+      "file": "models/arc_reactor.glb",
+      "sourceSha256": "4900146a74aaf875ce4256f1d67cd816e8284d704fa65a5824170a02a6bc8f78",
+      "workingMatch": true
+    },
+    {
+      "file": "models/asgard.glb",
+      "sourceSha256": "3129f4153bd9c99c199ac487a7bf98fd8ca81f5d3e965c349ddcffdfd0a481b9",
+      "workingMatch": true
+    },
+    {
+      "file": "models/avengers_compound.glb",
+      "sourceSha256": "0ea739f15edf575ce47351ef59de51ec4340077d5454d0fc9224677b9277f07a",
+      "workingMatch": true
+    },
+    {
+      "file": "models/avengers_compound_ruined.glb",
+      "sourceSha256": "f8f85486781b03cb983462549f963a014b38bba8b13ef9fb0d9115a6865518b3",
+      "workingMatch": true
+    },
+    {
+      "file": "models/benatar.glb",
+      "sourceSha256": "8d84aad8d4b6bb670c8dc7399012872afe92b3b25791652d971cec93097bd75b",
+      "workingMatch": true
+    },
+    {
+      "file": "models/bifrost_observatory.glb",
+      "sourceSha256": "34be05a8e19ca7320f1c3dc6f3573e034b7cc1048b80435c4c8a1e569f11987d",
+      "workingMatch": true
+    },
+    {
+      "file": "models/captain_shield.glb",
+      "sourceSha256": "7e5bcb100d58fa81b7ef969b15d46e8bd60fc148588391f6d716968c2eb57fee",
+      "workingMatch": true
+    },
+    {
+      "file": "models/collector_chamber.glb",
+      "sourceSha256": "c5d0e96d960db605dcfa778991c2637c0fdadea745edd25991fb264fa7217f7f",
+      "workingMatch": true
+    },
+    {
+      "file": "models/dark_dimension.glb",
+      "sourceSha256": "34d9368e0510b68b752bba1acd08b2d917fe189f59a9902174b98578a06373cc",
+      "workingMatch": true
+    },
+    {
+      "file": "models/early_armour_study.glb",
+      "sourceSha256": "697a7634dd1b30d9c5d433a2ebec812b8eb7f6059afe390324e000473eb484a9",
+      "workingMatch": true
+    },
+    {
+      "file": "models/early_electromagnet.glb",
+      "sourceSha256": "acae16facb4eb0ec9c1ebbf4055ef35294a15a08c6ea8de56586870e11cc71d9",
+      "workingMatch": true
+    },
+    {
+      "file": "models/earth_828.glb",
+      "sourceSha256": "1768f53b9de314be074d9c3e6d8378c2dcf5f66cd610689915bc6c330d9c64cf",
+      "workingMatch": true
+    },
+    {
+      "file": "models/ego_planet.glb",
+      "sourceSha256": "436582eff687c80e4644a5e7e3ed2cf59ecdd9f39cd19513f08f130e2419e1eb",
+      "workingMatch": true
+    },
+    {
+      "file": "models/element_apparatus_study.glb",
+      "sourceSha256": "9403ff635c180ec2d0964867f39852dca0f291e744a044d75c24336dde4e49a3",
+      "workingMatch": true
+    },
+    {
+      "file": "models/eye_of_agamotto.glb",
+      "sourceSha256": "97da11b94dc696d178efc8d85d39944f713a5e653379e48f577abbf57d1f34ef",
+      "workingMatch": true
+    },
+    {
+      "file": "models/framed_reactor_study.glb",
+      "sourceSha256": "688fbee7fd478a61ed2dd620967653db65d336814450916accd6af7a66acf64b",
+      "workingMatch": true
+    },
+    {
+      "file": "models/infinity_gauntlet.glb",
+      "sourceSha256": "02bb830d0addd5e099dbfb77b086f5450a17cf9a7be5eb1328f78ddac25be3e9",
+      "workingMatch": true
+    },
+    {
+      "file": "models/iron_armor_display.glb",
+      "sourceSha256": "b3d76e696bfc60827b03692f1de1f13009e9cadb77e6cb04098f0550a2d852e4",
+      "workingMatch": true
+    },
+    {
+      "file": "models/jarvis_interface.glb",
+      "sourceSha256": "2efdbba26b01929128029b63710508e292f0a9570af5a99482eb5096a6026a8b",
+      "workingMatch": true
+    },
+    {
+      "file": "models/jotunheim.glb",
+      "sourceSha256": "21b2d3ecfcece90cf02fadfb3d02f70143234a12c7ebb810137a953a88181784",
+      "workingMatch": true
+    },
+    {
+      "file": "models/kamar_taj.glb",
+      "sourceSha256": "cd362472e6ad4fa32c21b5df18ec7fbc014d17a41230ab7c02a194f93829bfbe",
+      "workingMatch": true
+    },
+    {
+      "file": "models/knowhere.glb",
+      "sourceSha256": "a19cb0f4f4614170a1b14b9ee202e9c1bbea4bf43bf7c12b1ebf4d85ab69cd5d",
+      "workingMatch": true
+    },
+    {
+      "file": "models/latveria.glb",
+      "sourceSha256": "5e2c662d1980d9c76bd6e140859bd7c233cf04269a9d7b87b839ac702f0bdc55",
+      "workingMatch": true
+    },
+    {
+      "file": "models/leipzig_airport.glb",
+      "sourceSha256": "ecabb09b40b969642f302af8614d97c01acd589851d9b24045b3ea791a00789b",
+      "workingMatch": true
+    },
+    {
+      "file": "models/malibu_house.glb",
+      "sourceSha256": "92ee8bf103c9a792f49c44dbcba32919a111ae3f7d39604ebb9ebc65bd27464c",
+      "workingMatch": true
+    },
+    {
+      "file": "models/memorial_reactor_study.glb",
+      "sourceSha256": "b78e6b6f0e52a3d32fc0334cadc2ea74691698c0521645807911b76c309c8f19",
+      "workingMatch": true
+    },
+    {
+      "file": "models/mjolnir.glb",
+      "sourceSha256": "e5e94d0e3b4012c8811959d4b9da0e4e0f1322a3b92f559b7bdf750596f25503",
+      "workingMatch": true
+    },
+    {
+      "file": "models/morag.glb",
+      "sourceSha256": "c5e2fa7bbc71c6dd894df2ba92d69237bc28ce1d75894f9e23b9c65214b9419b",
+      "workingMatch": true
+    },
+    {
+      "file": "models/new_asgard.glb",
+      "sourceSha256": "170243a0d110f0bfb866dd9e58c840fd9dc192695dd1e77e288cc859bd762fa3",
+      "workingMatch": true
+    },
+    {
+      "file": "models/new_york_2012.glb",
+      "sourceSha256": "121e16981917558827897aed663e02ef0439b42e384a9cc83ab93fdced07c6c4",
+      "workingMatch": true
+    },
+    {
+      "file": "models/new_york_portal_off.glb",
+      "sourceSha256": "d4faa7db2bdb6f45ccc5c91da7534f41c1fcd28c5d3d5ac504b30b8532e832bb",
+      "workingMatch": true
+    },
+    {
+      "file": "models/portal_ring.glb",
+      "sourceSha256": "852195eff34e5f9df36f4f5f79f302e9f1d1af3b5c36748802dac6c2f48ff583",
+      "workingMatch": true
+    },
+    {
+      "file": "models/pym_lab.glb",
+      "sourceSha256": "4f5f15d6f63db273184fea50ea2b18dcc29fe6188f8af1582227cd2f35f47fc6",
+      "workingMatch": true
+    },
+    {
+      "file": "models/quantum_platform.glb",
+      "sourceSha256": "26d0ec8bdca8499feb7e54df8de45fd13e7a562839cc371c5ec492267ddf7bc3",
+      "workingMatch": true
+    },
+    {
+      "file": "models/quantum_realm.glb",
+      "sourceSha256": "fffbee952a7ed2abe79ee088757b0bbfc32237174c7ab7916a9966c6cfbb5aad",
+      "workingMatch": true
+    },
+    {
+      "file": "models/queens.glb",
+      "sourceSha256": "f52aab49bb28b9412c641f134a09dce9c316608f2123b07583dd56e43e2dd79d",
+      "workingMatch": true
+    },
+    {
+      "file": "models/sakaar.glb",
+      "sourceSha256": "77ecb53aa03aeac75b6bea861591170ebb3ecc5c84497711f6048c70e649296e",
+      "workingMatch": true
+    },
+    {
+      "file": "models/sanctuary_ii.glb",
+      "sourceSha256": "671b5dd2d35b94023925b699e2cd4e0708ea5153b839a75d48a09035bff57dc4",
+      "workingMatch": true
+    },
+    {
+      "file": "models/sanctum.glb",
+      "sourceSha256": "afd4c929c65e24e42ff5e20fbf3691fcacdc69dc3594f4dbfe0b4fa46cfbf1e9",
+      "workingMatch": true
+    },
+    {
+      "file": "models/set_airport.glb",
+      "sourceSha256": "8e353aadf9d8c61301e53b1ac91c2dfc3a0ccbd2082f5ca7a061fe2feed9b9ef",
+      "workingMatch": true
+    },
+    {
+      "file": "models/set_apartment.glb",
+      "sourceSha256": "04d9328bcdb63eb13966470c78e588342a8cc36c20167858d9acbfea83e26371",
+      "workingMatch": true
+    },
+    {
+      "file": "models/set_arena.glb",
+      "sourceSha256": "4b851f573583bbcc25d1e3ae9a57404691cb0e32e93c9fd08d927644eef27c80",
+      "workingMatch": true
+    },
+    {
+      "file": "models/set_cavern.glb",
+      "sourceSha256": "96d39304b3c3d7fb33dfcf9748f4dff40dffcf79cc2fa2a06a1cf98bbf7d7d60",
+      "workingMatch": true
+    },
+    {
+      "file": "models/set_cell.glb",
+      "sourceSha256": "b2787d3dad20531112bcd7259d8e8240d1aa7cfc82f54fe7f70fafa49d788a7e",
+      "workingMatch": true
+    },
+    {
+      "file": "models/set_cemetery.glb",
+      "sourceSha256": "ed22b2a0c43407e5b6eb67e0715638504efe761da8bff66047f56c7907cfee51",
+      "workingMatch": true
+    },
+    {
+      "file": "models/set_coast.glb",
+      "sourceSha256": "244c9c61a1d8707fd92ac4a40fbae831e8f87ae3bc517998bf539e010b711dcd",
+      "workingMatch": true
+    },
+    {
+      "file": "models/set_court.glb",
+      "sourceSha256": "944ca5a27f8c0122b8ddb7315a0fc94ebae910b8e8598e3c4075a29027c8ea6b",
+      "workingMatch": true
+    },
+    {
+      "file": "models/set_diner.glb",
+      "sourceSha256": "64b136c32a460df963a2c240d851affeea99890d67c2436648fe6c2008b1229f",
+      "workingMatch": true
+    },
+    {
+      "file": "models/set_factory.glb",
+      "sourceSha256": "dc613e4fff6dd3bcbfb0b76c0bb6363cb599ab84982733cedc9f43c0d95dfcd1",
+      "workingMatch": true
+    },
+    {
+      "file": "models/set_farm.glb",
+      "sourceSha256": "54c474fa96994147aae43578547bb9ff3ddf74d3f9518dec3047380509d70f18",
+      "workingMatch": true
+    },
+    {
+      "file": "models/set_forest.glb",
+      "sourceSha256": "260827969ac4ef28f6efce6bf7afaf2ee8d65d8f75767c5954799d7fe0f73481",
+      "workingMatch": true
+    },
+    {
+      "file": "models/set_gallery.glb",
+      "sourceSha256": "b350c99932fdd7aec6784c214b1d551cb53f1abe2abd36014ea8d2adfe71c1a9",
+      "workingMatch": true
+    },
+    {
+      "file": "models/set_hospital.glb",
+      "sourceSha256": "0be544722642f2ec61b2a596f2d610b63ba5337923e5688fdbc8e295ca2f57e8",
+      "workingMatch": true
+    },
+    {
+      "file": "models/set_lab.glb",
+      "sourceSha256": "175636738556dd7d6dba341556fdb0c4265b30f5024fd34bde785d13891c8d9f",
+      "workingMatch": true
+    },
+    {
+      "file": "models/set_office.glb",
+      "sourceSha256": "734f674dce22f2cb8dce92b1c4c6b5eb6fcd17313860a3165052154ea3c895d0",
+      "workingMatch": true
+    },
+    {
+      "file": "models/set_ruins.glb",
+      "sourceSha256": "054cfc0709dd0df7d8e04fb00c39c1b929a531fd2eb0379e137fcd4daa8af33c",
+      "workingMatch": true
+    },
+    {
+      "file": "models/set_school.glb",
+      "sourceSha256": "4a978cfb68adb010d006aa26024434cf9ba1ce7e053de5a4fb2667b432714635",
+      "workingMatch": true
+    },
+    {
+      "file": "models/set_spacecraft.glb",
+      "sourceSha256": "6b3ba774f867cdb52a95292bd8f0e85b8c41890f2bd7f2e49dc26c31fdedc9f7",
+      "workingMatch": true
+    },
+    {
+      "file": "models/set_street.glb",
+      "sourceSha256": "b5d03d86838b738154736994db495b28649d9777f20115be5ed032894715d066",
+      "workingMatch": true
+    },
+    {
+      "file": "models/set_temple.glb",
+      "sourceSha256": "38d29bd32f8fa34fd7dd18f8464b6209182cdcad247de4e67ea99e563df968ab",
+      "workingMatch": true
+    },
+    {
+      "file": "models/set_train.glb",
+      "sourceSha256": "8c9e38df45b6bce26edcd984618dcc237010a3df0414a7cd31b6d6522ce06d21",
+      "workingMatch": true
+    },
+    {
+      "file": "models/set_venue.glb",
+      "sourceSha256": "7ede1158d72d238ad4a35b2ed5a31c721dbf269828db0cce31cb9f3ba43ea749",
+      "workingMatch": true
+    },
+    {
+      "file": "models/shield_helicarrier.glb",
+      "sourceSha256": "c707681a8b6b566113811590b8cf86587fb0361b79c85234ee729c62bb69304b",
+      "workingMatch": true
+    },
+    {
+      "file": "models/sokovia.glb",
+      "sourceSha256": "a05d8cd4080f7195b19caf160e03c47abcc5fb0454eb1b882b5071d56ae5cec4",
+      "workingMatch": true
+    },
+    {
+      "file": "models/stark_expo.glb",
+      "sourceSha256": "3ed3e007d19a641315e6b655a5150f166ebcecac6891f7c06183acc83096957e",
+      "workingMatch": true
+    },
+    {
+      "file": "models/stark_lakeside_cabin.glb",
+      "sourceSha256": "0fa8e36a5ac6238c6372308439f5ab143958e05455aa323781ff76abc464b28a",
+      "workingMatch": true
+    },
+    {
+      "file": "models/stark_workshop.glb",
+      "sourceSha256": "7ced51b793ab70d931b00dc4c11149eaba59089687a5d92a661bc20b88643e55",
+      "workingMatch": true
+    },
+    {
+      "file": "models/statesman.glb",
+      "sourceSha256": "8d46e8268b271ac7be2ce825453d76878f52dc26e4edfc4336671d7e367ad2ff",
+      "workingMatch": true
+    },
+    {
+      "file": "models/stormbreaker.glb",
+      "sourceSha256": "a0c45c5913eb27994c3c9a001753ee6c204fe68c0b5e048a7a2671997d04255e",
+      "workingMatch": true
+    },
+    {
+      "file": "models/talokan.glb",
+      "sourceSha256": "a74780c521f7de65185b9a3f647824a17730aceaf152c469e01f254d0ca2251d",
+      "workingMatch": true
+    },
+    {
+      "file": "models/temporal_loom.glb",
+      "sourceSha256": "f38a5eef5e9dfc8a98cef587a98a30bf563a36ac29a3632096e3a425c3f0c446",
+      "workingMatch": true
+    },
+    {
+      "file": "models/tesseract.glb",
+      "sourceSha256": "e15637413b00129b7273d111b9d144112df188a39334da514afa5cece995e6a9",
+      "workingMatch": true
+    },
+    {
+      "file": "models/thanos_garden.glb",
+      "sourceSha256": "7c4b763fe8c9ac4acc9fc610aa8a5e1d60e95c5e5f4d4a7df80ff7b6fdd91e17",
+      "workingMatch": true
+    },
+    {
+      "file": "models/timeline_tree.glb",
+      "sourceSha256": "42400188d115b454062254d7c867cc7c59a764e346166c2d92e292a2a419da16",
+      "workingMatch": true
+    },
+    {
+      "file": "models/titan.glb",
+      "sourceSha256": "538edcef1755c47c71f97795c6031cc8b374b17e669aaa0f9b9ff61572c05a04",
+      "workingMatch": true
+    },
+    {
+      "file": "models/tva.glb",
+      "sourceSha256": "58f68d639336bb93a56c978e7d45dddded992f51c936bbc0d9ecd830cdfc8efe",
+      "workingMatch": true
+    },
+    {
+      "file": "models/universe_stage.glb",
+      "sourceSha256": "86e4c9a12d1d227f84faecb02ee4bd9b71b7e42aaa776bb02364cac1a8376663",
+      "workingMatch": true
+    },
+    {
+      "file": "models/vormir.glb",
+      "sourceSha256": "dcec3567aa28e2a2da5e1329e57143c913c915b1dd38c8057d77fe0ac99d0e5f",
+      "workingMatch": true
+    },
+    {
+      "file": "models/wakanda.glb",
+      "sourceSha256": "629e6381c44c1fb273b4346416b05b98974b6cb47aaee21416953876681dff4a",
+      "workingMatch": true
+    },
+    {
+      "file": "models/wakanda_battlefield.glb",
+      "sourceSha256": "3bdd2f837f04d335412f7ec32b7eb3af102fb102b765ec8d80adfb6ba3919877",
+      "workingMatch": true
+    },
+    {
+      "file": "models/wakanda_coast.glb",
+      "sourceSha256": "6dc056724a8d3b4cc05fcc2f14a30f5ef2720b7e4591052917324ab209be9cdf",
+      "workingMatch": true
+    },
+    {
+      "file": "models/westview.glb",
+      "sourceSha256": "02ece2b30661ee4e31d6c94d500fd43f4486e5902a2528baa059549c79bad058",
+      "workingMatch": true
+    },
+    {
+      "file": "models/wundagore.glb",
+      "sourceSha256": "80ab0c634ee43a67b90b7e3edeb6e284f409904c121bc94be789a325148d630e",
+      "workingMatch": true
+    },
+    {
+      "file": "models/xandar.glb",
+      "sourceSha256": "acaeffa81180d4cb4fc92afb0f6b324004003adcec84c5dd2936f891d8c78220",
+      "workingMatch": true
+    },
+    {
+      "file": "models/xavier_school.glb",
+      "sourceSha256": "b4747927d9ce7761dd6e431206e57eb032917f21edc74a6a1cfcab300e4998e8",
+      "workingMatch": true
+    }
+  ],
+  "visualApproval": "NONE",
+  "scope": "Archive integrity and byte comparison only. Model fidelity remains unverified."
+}

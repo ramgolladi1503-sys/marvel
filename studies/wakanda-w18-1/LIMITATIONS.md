@@ -1,0 +1,1 @@
+Provisional architectural interpretation of w18-1. The source names the valley and throne context. This model only stages an invented throne platform. It lacks verified location details, valley terrain, characters, ritual action, PBR textures and visual approval. Camera movement is interactive.
