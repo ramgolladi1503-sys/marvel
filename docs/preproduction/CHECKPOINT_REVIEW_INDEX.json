@@ -144,148 +144,6 @@
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
     {
-      "id": "w9-s4",
-      "title": "Natasha uses a kiss as cover",
-      "unit": "w9",
-      "pathId": "w9",
-      "pathTitle": "Captain America: The Winter Soldier",
-      "kind": "observation",
-      "location": "Mall",
-      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-14a/w9-s4.png",
-      "sha256": "227b0b49f430f530ce1810197f14d84a96931d3be8376117194b6b2996c84c5d",
-      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-14a/manifest.json",
-      "opening": {
-        "time": [
-          0,
-          2.0
-        ],
-        "direction": "Establish the source setting. Frame Natasha and Steve when supported by the image.",
-        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
-        "setting": "Mall"
-      },
-      "progression": {
-        "time": [
-          2.0,
-          5.0
-        ],
-        "direction": "Hold a wide view of Natasha and Steve.",
-        "reveal": "Natasha uses a kiss as cover",
-        "attentionAnchor": null,
-        "visitorAction": "Select the scene to reveal the beat."
-      },
-      "ending": {
-        "time": [
-          5.0,
-          7.0
-        ],
-        "direction": "Hold the consequence, then wait for the visitor.",
-        "transition": "Fade score; return to the story index."
-      },
-      "sound": {
-        "track": "transition",
-        "file": "cinematic-audio/transition.wav",
-        "entrySeconds": 0,
-        "fadeInSeconds": 0.6,
-        "fadeOutSeconds": 0.8,
-        "stems": {
-          "pad": "transition-pad.wav",
-          "keys": "transition-keys.wav",
-          "pulse": "transition-pulse.wav"
-        },
-        "default": "OFF"
-      },
-      "cameraProposal": {
-        "focus": "Natasha and Steve",
-        "direction": "Hold a wide view of Natasha and Steve.",
-        "mode": "IMAGE_CROP_PROPOSAL",
-        "normalizedTiming": [
-          0,
-          0.6,
-          1
-        ],
-        "scale": [
-          1,
-          1.06,
-          1.06
-        ],
-        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
-      },
-      "durationSeconds": 7.0,
-      "sourceUrl": "https://en.wikipedia.org/wiki/Captain_America:_The_Winter_Soldier#Plot",
-      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
-    },
-    {
-      "id": "w10-1",
-      "title": "Quill steals the Orb",
-      "unit": "w10",
-      "pathId": "w10",
-      "pathTitle": "Guardians of the Galaxy (film)",
-      "kind": "recap",
-      "location": "Morag · Orb temple ruins",
-      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-09c/w10-1.png",
-      "sha256": "2cf8e9cc3f805b33949b44c224f65ced1266a1e9554a41909e0be908b51d6d51",
-      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-09c/manifest.json",
-      "opening": {
-        "time": [
-          0,
-          2.0
-        ],
-        "direction": "Establish the source setting. Frame Quill ruins when supported by the image.",
-        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
-        "setting": "Morag · Orb temple ruins"
-      },
-      "progression": {
-        "time": [
-          2.0,
-          5.0
-        ],
-        "direction": "Hold a wide view of Quill ruins.",
-        "reveal": "Quill steals the Orb",
-        "attentionAnchor": null,
-        "visitorAction": "Select the scene to reveal the beat."
-      },
-      "ending": {
-        "time": [
-          5.0,
-          7.0
-        ],
-        "direction": "Hold the consequence, then wait for the visitor.",
-        "transition": "Dissolve after the next image is ready."
-      },
-      "sound": {
-        "track": "discovery",
-        "file": "cinematic-audio/discovery.wav",
-        "entrySeconds": 0,
-        "fadeInSeconds": 0.6,
-        "fadeOutSeconds": 0.8,
-        "stems": {
-          "pad": "discovery-pad.wav",
-          "keys": "discovery-keys.wav",
-          "pulse": "discovery-pulse.wav"
-        },
-        "default": "OFF"
-      },
-      "cameraProposal": {
-        "focus": "Quill ruins",
-        "direction": "Hold a wide view of Quill ruins.",
-        "mode": "IMAGE_CROP_PROPOSAL",
-        "normalizedTiming": [
-          0,
-          0.6,
-          1
-        ],
-        "scale": [
-          1,
-          1.06,
-          1.06
-        ],
-        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
-      },
-      "durationSeconds": 7.0,
-      "sourceUrl": "https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_(film)#Plot",
-      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
-    },
-    {
       "id": "w10-s4",
       "title": "Gamora confronts Nebula",
       "unit": "w10",
@@ -496,77 +354,6 @@
       },
       "durationSeconds": 8.5,
       "sourceUrl": "https://en.wikipedia.org/wiki/Spider-Man:_Homecoming#Plot",
-      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
-    },
-    {
-      "id": "w17-4",
-      "title": "Hela breaks Mjolnir",
-      "unit": "w17",
-      "pathId": "w17",
-      "pathTitle": "Thor: Ragnarok",
-      "kind": "recap",
-      "location": "Setting unresolved; isolated artifact insert only",
-      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-10a/w17-4.png",
-      "sha256": "531aef8822fea94dd67dec6411e9347b4cd8965a68f58c4eed7c29df19b6713c",
-      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-10a/manifest.json",
-      "opening": {
-        "time": [
-          0,
-          2.0
-        ],
-        "direction": "Establish the source setting. Frame isolated aftermath when supported by the image.",
-        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
-        "setting": "Setting unresolved; isolated artifact insert only"
-      },
-      "progression": {
-        "time": [
-          2.0,
-          5.0
-        ],
-        "direction": "Hold an abstract contextual insert; omit object mechanics",
-        "reveal": "Hela breaks Mjolnir",
-        "attentionAnchor": null,
-        "visitorAction": "Select the scene to reveal the beat."
-      },
-      "ending": {
-        "time": [
-          5.0,
-          8.5
-        ],
-        "direction": "Hold the consequence, then wait for the visitor.",
-        "transition": "Dissolve after the next image is ready."
-      },
-      "sound": {
-        "track": "reflection",
-        "file": "cinematic-audio/reflection.wav",
-        "entrySeconds": 0,
-        "fadeInSeconds": 0.6,
-        "fadeOutSeconds": 0.8,
-        "stems": {
-          "pad": "reflection-pad.wav",
-          "keys": "reflection-keys.wav",
-          "pulse": "reflection-pulse.wav"
-        },
-        "default": "OFF"
-      },
-      "cameraProposal": {
-        "focus": "isolated aftermath",
-        "direction": "Hold an abstract contextual insert; omit object mechanics",
-        "mode": "IMAGE_CROP_PROPOSAL",
-        "normalizedTiming": [
-          0,
-          0.6,
-          1
-        ],
-        "scale": [
-          1,
-          1.06,
-          1.06
-        ],
-        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
-      },
-      "durationSeconds": 8.5,
-      "sourceUrl": "https://en.wikipedia.org/wiki/Thor:_Ragnarok#Plot",
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
     {
@@ -1209,77 +996,6 @@
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
     {
-      "id": "w22-14",
-      "title": "Steve gives Sam the shield",
-      "unit": "w22",
-      "pathId": "w22",
-      "pathTitle": "Avengers: Endgame",
-      "kind": "recap",
-      "location": "Setting unresolved; isolated artifact insert only",
-      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-10a/w22-14.png",
-      "sha256": "2ae24db0e4b2b83e7cbda49020b3b67c25d392a1b8df018eab93e7cd517d9c8c",
-      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-10a/manifest.json",
-      "opening": {
-        "time": [
-          0,
-          2.0
-        ],
-        "direction": "Establish the source setting. Frame Steve and Sam when supported by the image.",
-        "sourceStoryboardStatus": "INDIVIDUALLY_AUTHORED_PROPOSAL",
-        "setting": "Setting unresolved; isolated artifact insert only"
-      },
-      "progression": {
-        "time": [
-          2.0,
-          5.0
-        ],
-        "direction": "Hold the two figures in context, favor Sam’s response",
-        "reveal": "Steve gives Sam the shield",
-        "attentionAnchor": null,
-        "visitorAction": "Select the scene to reveal the beat."
-      },
-      "ending": {
-        "time": [
-          5.0,
-          7.0
-        ],
-        "direction": "Hold the consequence, then wait for the visitor.",
-        "transition": "Fade score; return to the story index."
-      },
-      "sound": {
-        "track": "public-reveal",
-        "file": "cinematic-audio/public-reveal.wav",
-        "entrySeconds": 0,
-        "fadeInSeconds": 0.6,
-        "fadeOutSeconds": 0.8,
-        "stems": {
-          "pad": "public-reveal-pad.wav",
-          "keys": "public-reveal-keys.wav",
-          "pulse": "public-reveal-pulse.wav"
-        },
-        "default": "OFF"
-      },
-      "cameraProposal": {
-        "focus": "Steve and Sam",
-        "direction": "Hold the two figures in context, favor Sam’s response",
-        "mode": "IMAGE_CROP_PROPOSAL",
-        "normalizedTiming": [
-          0,
-          0.6,
-          1
-        ],
-        "scale": [
-          1,
-          1.06,
-          1.06
-        ],
-        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
-      },
-      "durationSeconds": 7.0,
-      "sourceUrl": "https://en.wikipedia.org/wiki/Avengers:_Endgame#Plot",
-      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
-    },
-    {
       "id": "w22-s1",
       "title": "Clint loses his family",
       "unit": "w22",
@@ -1348,77 +1064,6 @@
       },
       "durationSeconds": 8.5,
       "sourceUrl": "https://en.wikipedia.org/wiki/Avengers:_Endgame#Plot",
-      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
-    },
-    {
-      "id": "w23-s5",
-      "title": "Illusions conceal an approaching train",
-      "unit": "w23",
-      "pathId": "w23",
-      "pathTitle": "Spider-Man: Far From Home",
-      "kind": "observation",
-      "location": "Berlin",
-      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-10b-b/w23-s5.png",
-      "sha256": "56519c9096a2897c41805784ed339909e921cd1a4d2c8c7c9725d2ecf248b302",
-      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-10b-b/manifest.json",
-      "opening": {
-        "time": [
-          0,
-          2.0
-        ],
-        "direction": "Establish the source setting. Frame Peter’s response when supported by the image.",
-        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
-        "setting": "Berlin"
-      },
-      "progression": {
-        "time": [
-          2.0,
-          5.0
-        ],
-        "direction": "Hold the Berlin context, favor Peter’s face over action",
-        "reveal": "Illusions conceal an approaching train",
-        "attentionAnchor": null,
-        "visitorAction": "Select the scene to reveal the beat."
-      },
-      "ending": {
-        "time": [
-          5.0,
-          7.0
-        ],
-        "direction": "Hold the consequence, then wait for the visitor.",
-        "transition": "Fade score; return to the story index."
-      },
-      "sound": {
-        "track": "tension",
-        "file": "cinematic-audio/tension.wav",
-        "entrySeconds": 0,
-        "fadeInSeconds": 0.6,
-        "fadeOutSeconds": 0.8,
-        "stems": {
-          "pad": "tension-pad.wav",
-          "keys": "tension-keys.wav",
-          "pulse": "tension-pulse.wav"
-        },
-        "default": "OFF"
-      },
-      "cameraProposal": {
-        "focus": "Peter’s response",
-        "direction": "Hold the Berlin context, favor Peter’s face over action",
-        "mode": "IMAGE_CROP_PROPOSAL",
-        "normalizedTiming": [
-          0,
-          0.6,
-          1
-        ],
-        "scale": [
-          1,
-          1.06,
-          1.06
-        ],
-        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
-      },
-      "durationSeconds": 7.0,
-      "sourceUrl": "https://en.wikipedia.org/wiki/Spider-Man:_Far_From_Home#Plot",
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
     {
@@ -2487,148 +2132,6 @@
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
     {
-      "id": "w49.6-6",
-      "title": "Loki destroys the Loom",
-      "unit": "w49.6",
-      "pathId": "w49.6",
-      "pathTitle": "Loki • S2 E06 / Glorious Purpose",
-      "kind": "recap",
-      "location": "TVA / Loom later chapter",
-      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-11c/w49.6-6.png",
-      "sha256": "ecdd5ffa531fb66243d4ecc7a6214ae3ec8043dbcb4ec0e491a127a0721271ac",
-      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-11c/manifest.json",
-      "opening": {
-        "time": [
-          0,
-          2.0
-        ],
-        "direction": "Establish the source setting. Frame Loki consequence when supported by the image.",
-        "sourceStoryboardStatus": "INDIVIDUALLY_AUTHORED_PROPOSAL",
-        "setting": "TVA / Loom later chapter"
-      },
-      "progression": {
-        "time": [
-          2.0,
-          5.0
-        ],
-        "direction": "Hold a wide view of Loki consequence.",
-        "reveal": "Loki destroys the Loom",
-        "attentionAnchor": null,
-        "visitorAction": "Select the scene to reveal the beat."
-      },
-      "ending": {
-        "time": [
-          5.0,
-          7.0
-        ],
-        "direction": "Hold the consequence, then wait for the visitor.",
-        "transition": "Dissolve after the next image is ready."
-      },
-      "sound": {
-        "track": "wonder",
-        "file": "cinematic-audio/wonder.wav",
-        "entrySeconds": 0,
-        "fadeInSeconds": 0.6,
-        "fadeOutSeconds": 0.8,
-        "stems": {
-          "pad": "wonder-pad.wav",
-          "keys": "wonder-keys.wav",
-          "pulse": "wonder-pulse.wav"
-        },
-        "default": "OFF"
-      },
-      "cameraProposal": {
-        "focus": "Loki consequence",
-        "direction": "Hold a wide view of Loki consequence.",
-        "mode": "IMAGE_CROP_PROPOSAL",
-        "normalizedTiming": [
-          0,
-          0.6,
-          1
-        ],
-        "scale": [
-          1,
-          1.06,
-          1.06
-        ],
-        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
-      },
-      "durationSeconds": 7.0,
-      "sourceUrl": "https://en.wikipedia.org/wiki/Loki_season_2#Episodes",
-      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
-    },
-    {
-      "id": "w49.6-7",
-      "title": "Loki sustains the branches",
-      "unit": "w49.6",
-      "pathId": "w49.6",
-      "pathTitle": "Loki • S2 E06 / Glorious Purpose",
-      "kind": "recap",
-      "location": "TVA / branching tree later chapter",
-      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-11c/w49.6-7.png",
-      "sha256": "53bafb05eed6a869446cd0484679c365ef4c42f3ceec723934140f2eb573f969",
-      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-11c/manifest.json",
-      "opening": {
-        "time": [
-          0,
-          2.0
-        ],
-        "direction": "Establish the source setting. Frame branches / Loki when supported by the image.",
-        "sourceStoryboardStatus": "INDIVIDUALLY_AUTHORED_PROPOSAL",
-        "setting": "TVA / branching tree later chapter"
-      },
-      "progression": {
-        "time": [
-          2.0,
-          5.0
-        ],
-        "direction": "Hold a wide view of branches, then ease toward Loki.",
-        "reveal": "Loki sustains the branches",
-        "attentionAnchor": null,
-        "visitorAction": "Select the scene to reveal the beat."
-      },
-      "ending": {
-        "time": [
-          5.0,
-          7.0
-        ],
-        "direction": "Hold the consequence, then wait for the visitor.",
-        "transition": "Fade score; return to the story index."
-      },
-      "sound": {
-        "track": "wonder",
-        "file": "cinematic-audio/wonder.wav",
-        "entrySeconds": 0,
-        "fadeInSeconds": 0.6,
-        "fadeOutSeconds": 0.8,
-        "stems": {
-          "pad": "wonder-pad.wav",
-          "keys": "wonder-keys.wav",
-          "pulse": "wonder-pulse.wav"
-        },
-        "default": "OFF"
-      },
-      "cameraProposal": {
-        "focus": "branches / Loki",
-        "direction": "Hold a wide view of branches, then ease toward Loki.",
-        "mode": "IMAGE_CROP_PROPOSAL",
-        "normalizedTiming": [
-          0,
-          0.6,
-          1
-        ],
-        "scale": [
-          1,
-          1.06,
-          1.06
-        ],
-        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
-      },
-      "durationSeconds": 7.0,
-      "sourceUrl": "https://en.wikipedia.org/wiki/Loki_season_2#Episodes",
-      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
-    },
-    {
       "id": "w53.9-s1",
       "title": "Matt gathers allies",
       "unit": "w53.9",
@@ -3126,77 +2629,6 @@
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
     {
-      "id": "w65-s4",
-      "title": "Peter gives a child his mask",
-      "unit": "w65",
-      "pathId": "w65",
-      "pathTitle": "The Amazing Spider-Man (film)",
-      "kind": "observation",
-      "location": "Bridge",
-      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-07a/w65-s4.png",
-      "sha256": "95aba7a00ea0b263cc4eee228470059caf53a706e23ef9a399399070933642a6",
-      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-07a/manifest.json",
-      "opening": {
-        "time": [
-          0,
-          2.0
-        ],
-        "direction": "Establish the source setting. Frame Peter and the child with the mask when supported by the image.",
-        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
-        "setting": "Bridge"
-      },
-      "progression": {
-        "time": [
-          2.0,
-          5.0
-        ],
-        "direction": "Establish the full composition, ease toward peter and the child with the mask, then hold for the visitor. Crop only if the focal subject is visible.",
-        "reveal": "Peter gives a child his mask",
-        "attentionAnchor": null,
-        "visitorAction": "Select the scene to reveal the beat."
-      },
-      "ending": {
-        "time": [
-          5.0,
-          8.5
-        ],
-        "direction": "Hold the consequence, then wait for the visitor.",
-        "transition": "Fade score; return to the story index."
-      },
-      "sound": {
-        "track": "arrival",
-        "file": "cinematic-audio/arrival.wav",
-        "entrySeconds": 0,
-        "fadeInSeconds": 0.6,
-        "fadeOutSeconds": 0.8,
-        "stems": {
-          "pad": "arrival-pad.wav",
-          "keys": "arrival-keys.wav",
-          "pulse": "arrival-pulse.wav"
-        },
-        "default": "OFF"
-      },
-      "cameraProposal": {
-        "focus": "Peter and the child with the mask",
-        "direction": "Establish the full composition, ease toward peter and the child with the mask, then hold for the visitor. Crop only if the focal subject is visible.",
-        "mode": "IMAGE_CROP_PROPOSAL",
-        "normalizedTiming": [
-          0,
-          0.6,
-          1
-        ],
-        "scale": [
-          1,
-          1.06,
-          1.06
-        ],
-        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
-      },
-      "durationSeconds": 8.5,
-      "sourceUrl": "https://en.wikipedia.org/wiki/The_Amazing_Spider-Man_(film)#Plot",
-      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
-    },
-    {
       "id": "w70-s1",
       "title": "Wade meets Vanessa",
       "unit": "w70",
@@ -3550,6 +2982,48 @@
       "durationSeconds": 8.5,
       "sourceUrl": "https://en.wikipedia.org/wiki/Spider-Man:_Across_the_Spider-Verse#Plot",
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    }
+  ],
+  "excluded": [
+    {
+      "id": "w65-s4",
+      "reason": "Neutral production slate only; no location geometry or camera path asserted.",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-07a/manifest.json"
+    },
+    {
+      "id": "w10-1",
+      "reason": "Existing environment/asset study morag; event-specific staging, continuity and locator require review.",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-09c/manifest.json"
+    },
+    {
+      "id": "w17-4",
+      "reason": "Isolated artifact study mjolnir; do not claim scene setting.",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-10a/manifest.json"
+    },
+    {
+      "id": "w22-14",
+      "reason": "Isolated artifact study captain_shield; do not claim scene setting.",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-10a/manifest.json"
+    },
+    {
+      "id": "w23-s5",
+      "reason": "Neutral production slate only; no location geometry or camera path asserted.",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-10b-b/manifest.json"
+    },
+    {
+      "id": "w49.6-6",
+      "reason": "Existing environment/asset study temporal_loom; event-specific staging, continuity and locator require review.",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-11c/manifest.json"
+    },
+    {
+      "id": "w49.6-7",
+      "reason": "Existing environment/asset study temporal_loom; event-specific staging, continuity and locator require review.",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-11c/manifest.json"
+    },
+    {
+      "id": "w9-s4",
+      "reason": "Neutral production slate only; no location geometry or camera path asserted.",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-14a/manifest.json"
     }
   ]
 }

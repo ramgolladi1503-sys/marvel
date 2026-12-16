@@ -25,7 +25,7 @@ def build():
                 order[scene['id']] = (len(order), path['id'], path['title'])
     blocked = read(ROOT / 'cinematic/blocked-scenes.json')
     policy = read(ROOT / 'cinematic/art_policy.json')
-    rows, seen = [], set()
+    rows, excluded, seen = [], [], set()
     for manifest in sorted(CHECKPOINTS.glob('next-art-wave-20261217-*/manifest.json')):
         data = read(manifest)
         records = data.get('records') or data.get('images')
@@ -47,6 +47,13 @@ def build():
             if hashlib.sha256(image.read_bytes()).hexdigest() != digest:
                 raise ValueError('Image hash mismatch: ' + eid)
             seen.add(eid)
+            policy_text = contracts[eid]['source'].get('visible_set_policy', '')
+            # Scene playback requires a provisional set study. Other policies
+            # restrict the study to a slate, asset or artifact.
+            if not policy_text.startswith('Provisional study'):
+                excluded.append({'id': eid, 'reason': policy_text or 'Missing set policy',
+                                 'manifest': str(manifest.relative_to(ROOT))})
+                continue
             scene = scenes[eid]
             rows.append({
                 'id': eid, 'title': scene['sourceBeat'], 'unit': scene['unit'],
@@ -61,7 +68,7 @@ def build():
                 'status': 'HOLD_SOURCE_FIDELITY_REVIEW',
             })
     rows.sort(key=lambda row: order[row['id']][0])
-    return {'status': 'PRIVATE_UNAPPROVED_2D_STUDIES', 'records': rows}
+    return {'status': 'PRIVATE_UNAPPROVED_2D_STUDIES', 'records': rows, 'excluded': excluded}
 
 
 def main():

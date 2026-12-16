@@ -29,6 +29,9 @@ The viewer reads the original checkpoint images in place, verifies their hashes,
 and links each study to the source beat, proposed framing, reveal and optional
 score. Framing is a 2D crop and its focus needs review for each image. The
 viewer grants no production or founder approval.
+The index withholds scene playback for records limited to a neutral slate or
+an isolated asset or artifact. Their original files remain in the checkpoint
+archive, with the exclusion reason recorded in the index.
 
 After adding a completed checkpoint, run `python3 cinematic/build_checkpoint_review.py`.
 Use `--check` to verify the generated index. With the server running, run

@@ -21,3 +21,5 @@
 10. **Checkpoint studies.** At wave 13, the private checkpoint viewer contains 41 unique held studies. Of those, 38 have no art in the cinematic index and 3 have existing indexed candidates. These counts describe review files, not approved coverage. The source-fidelity and background checks remain open. Run `python3 cinematic/build_checkpoint_review.py --check` to verify the checkpoint index against the current files.
 
 11. **Generation limitation.** The attempted `w6-s6` image was blocked by the image service. The attempt is recorded in the wave 13a review. Do not retry the blocked generation. Review the source and select a different eligible scene for continued work.
+
+12. **Scene playback restrictions.** The checkpoint viewer excludes records whose R15 visible set policy does not permit a provisional scene study. Neutral slates and isolated asset studies remain in the archive with exclusion reasons in `CHECKPOINT_REVIEW_INDEX.json`. Review their intended presentation separately before any use.
