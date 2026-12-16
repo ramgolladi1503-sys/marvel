@@ -1,0 +1,204 @@
+{
+  "wave": "10c-b",
+  "created_local_date": "2026-12-17",
+  "checkpoint": "/Users/madhuram/Projects/Loreverse-working/docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-10c-b",
+  "source_checkout": "/Users/madhuram/Projects/Loreverse-working/",
+  "source_branch": "preprod/visual-wave-09-20261217",
+  "candidate_ids": [
+    "w22-s1",
+    "w24-s3"
+  ],
+  "source_hashes": {
+    "docs/preproduction/CINEMATIC_INDEX.json": "701f99a546e4acb6a8d85829d039477632daeab15f40753d7221e70f03593462",
+    "data/R15_scene_contracts.json": "fc720a899f5af9b02560a5c980d8ee314e7e271931b19e1f16c804b65aae6ed0",
+    "docs/preproduction/CINEMATIC_ART_MAP.json": "2148feff575d6801b9db5756c64f8296ecb1841d0ed906f695bbc1cbd814bfd8",
+    "cinematic/blocked-scenes.json": "f2569bed55fed9e031e0b7a8456aa82e731946ea60497f00c30d3ef5a072a28b"
+  },
+  "exclusion_audit": {
+    "CINEMATIC_ART_MAP_event_ids_checked": 833,
+    "blocked_scene_ids_checked": 35,
+    "prior_checkpoint_manifests_checked": 12,
+    "assigned_or_blocked_hits": [],
+    "manifest_hashes": {
+      "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-07a/manifest.json": "be73aa91a4835e88e6d7c19a18a2cc21542aea27ec1ce1a0ea1c14ba65711ca1",
+      "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-07b/manifest.json": "5ae3439b33b86f54b0c153bde46ae654239a0698c42f23559bcca9233f08bf15",
+      "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-08a/manifest.json": "75f8186afcee383a7be8ce3bfca7696a6f8dfa9fa558ea9846ceeb970b2ed293",
+      "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-08b/manifest.json": "7854e3099e7d3226cdd2f9b421f731feec96013913dd5096fc9f1a3c57513f6e",
+      "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-09a/manifest.json": "1d0537c73ad88eb10077e993ca206ba27fe9233a512a8dd4cadd59e84db1c6dc",
+      "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-09b-v2/manifest.json": "f71edb8a9fa5b2c3fe4000e327c8cec489be134a063cb3502832331d2d72e88d",
+      "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-09b/manifest.json": "d69a270a0423414768ebde3c4ca26071ed34a8b3f708052585b8450906f27380",
+      "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-09c/manifest.json": "78270e8633f305faa72d4a1f5361546e95f9381c65692552910d302c34495318",
+      "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-10a/manifest.json": "eff852c7dea23c93b5cd37b3a71cb37c5ea906a7926d6687db88d5e45324f6e1",
+      "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-10b-a/manifest.json": "603e2c463a6d698cf5e82e95d6b1f981f86ea67181aae9c43979e3ad27c0bb21",
+      "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-10b-b/manifest.json": "a8083da1951e20f650f3709a6dc9277f65b8dec786319f9806159e1a935664f7",
+      "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-10b-c/manifest.json": "3515664bd3723ef4e1bc5a47134f515466c2396508ea2bbdc99a4e4e3cd3ba95"
+    }
+  },
+  "images": [
+    {
+      "event_id": "w22-s1",
+      "image": "w22-s1.png",
+      "dimensions_px": [
+        1774,
+        887
+      ],
+      "bytes": 2523248,
+      "sha256": "4a72f170a0ddfe879418f60d8c8cfdf83658c7006b13ffa5b1cffe78b4f3ba4b",
+      "prompt": "w22-s1.prompt.txt",
+      "prompt_sha256": "9c69e19ddbb5d29c1529362a2bfb6f5617c013696c88f3d8d76104e8e688f071",
+      "generation": "built-in image_gen",
+      "generation_id": "exec-8122383e-58f0-41e3-8955-c41edcaa79b4",
+      "background_target": "#050811",
+      "background_sample_positions": [
+        [
+          0,
+          0
+        ],
+        [
+          1773,
+          0
+        ],
+        [
+          0,
+          886
+        ],
+        [
+          1773,
+          886
+        ],
+        [
+          887,
+          0
+        ],
+        [
+          887,
+          20
+        ]
+      ],
+      "background_sample_rgb": [
+        [
+          4,
+          7,
+          14
+        ],
+        [
+          4,
+          7,
+          14
+        ],
+        [
+          3,
+          8,
+          14
+        ],
+        [
+          4,
+          9,
+          15
+        ],
+        [
+          3,
+          7,
+          13
+        ],
+        [
+          4,
+          7,
+          14
+        ]
+      ],
+      "background_exact_match": false,
+      "status": "HOLD",
+      "founder_approval": "NONE"
+    },
+    {
+      "event_id": "w24-s3",
+      "image": "w24-s3.png",
+      "dimensions_px": [
+        1672,
+        941
+      ],
+      "bytes": 2383743,
+      "sha256": "3fd135b47a6ec8ce91138095705a6c0c1e969225c58aac2cdef3b22e6701ac94",
+      "prompt": "w24-s3.prompt.txt",
+      "prompt_sha256": "f8e7c051ce7b5433db1b6460fb6dbc07ec9ee386dcd74faadbf851a186e2e4c3",
+      "generation": "built-in image_gen",
+      "generation_id": "exec-4f24a945-7462-4d52-95f2-b4027dbb7c5d",
+      "background_target": "#050811",
+      "background_sample_positions": [
+        [
+          0,
+          0
+        ],
+        [
+          1671,
+          0
+        ],
+        [
+          0,
+          940
+        ],
+        [
+          1671,
+          940
+        ],
+        [
+          836,
+          0
+        ],
+        [
+          836,
+          20
+        ]
+      ],
+      "background_sample_rgb": [
+        [
+          3,
+          9,
+          15
+        ],
+        [
+          4,
+          9,
+          17
+        ],
+        [
+          3,
+          9,
+          15
+        ],
+        [
+          3,
+          10,
+          17
+        ],
+        [
+          2,
+          8,
+          14
+        ],
+        [
+          3,
+          8,
+          15
+        ]
+      ],
+      "background_exact_match": false,
+      "status": "HOLD",
+      "founder_approval": "NONE"
+    }
+  ],
+  "limitations": [
+    "Background corners are dark but not exact uniform #050811; background gate FAIL. No post-processing applied.",
+    "The Farm cue is from R15; exact farm geography and set are unverified, so w22-s1 depicts only a generic rural yard.",
+    "w24-s3 is anchored to the official Budapest-apartment production note but is an illustrative set, not a verified exact replica.",
+    "Facial likeness and franchise costume/prop accuracy are not verified.",
+    "Images are generated 2D artwork; no geometry, playable WebGL, camera motion, interaction, or browser evidence is supplied.",
+    "Visual review found no flags, national/religious symbols, logos or readable text; independent review remains required."
+  ],
+  "production_index_modified": false,
+  "code_modified": false,
+  "git_add_commit_performed": false,
+  "release_state": "HOLD",
+  "founder_approval": "NONE"
+}

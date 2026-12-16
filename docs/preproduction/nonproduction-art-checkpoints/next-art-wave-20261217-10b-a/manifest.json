@@ -1,0 +1,571 @@
+{
+  "batch": "next-art-wave-20261217-10b-a",
+  "created": "2026-12-17",
+  "source_repository_commit": "5c681be24c9895a341129a157c013f327eca3bb2",
+  "scope": "Two no-art, unblocked proposals from units w1-w20; private nonproduction checkpoint only. No cinematic index, art map, code, or production asset changed; checkpoint files are not staged or committed.",
+  "selection_audit": {
+    "CINEMATIC_ART_MAP_event_ids_scanned": 833,
+    "checkpoint_manifest_count_scanned": 11,
+    "checkpoint_manifest_ids_scanned": 28,
+    "blocked_scene_ids_scanned": 35,
+    "selected_ids": [
+      "w10-s4",
+      "w18-s1"
+    ],
+    "selected_absent_from_art_map": true,
+    "selected_absent_from_manifests": true,
+    "selected_absent_from_blocked_scenes": true,
+    "selected_have_no_cinematic_index_art": true
+  },
+  "source_file_sha256": {
+    "docs/preproduction/CINEMATIC_INDEX.json": "701f99a546e4acb6a8d85829d039477632daeab15f40753d7221e70f03593462",
+    "docs/preproduction/CINEMATIC_ART_MAP.json": "2148feff575d6801b9db5756c64f8296ecb1841d0ed906f695bbc1cbd814bfd8",
+    "cinematic/blocked-scenes.json": "f2569bed55fed9e031e0b7a8456aa82e731946ea60497f00c30d3ef5a072a28b",
+    "data/R15_scene_contracts.json": "fc720a899f5af9b02560a5c980d8ee314e7e271931b19e1f16c804b65aae6ed0",
+    "data/R7_event_bill_of_materials.csv": "5f76e961a1d5eeb9616cdeca57a00696c98d6fad5b5767f5a8d8db6fc50693a6",
+    "data/R7_geography.json": "b99b0435c3a2a268df190089869910671137add67dabf0d62986651699ddb1d0",
+    "data/r6_shooting_registry.json": "ebdffae1d55ddb08d574bfb5fb4973a38152f855afb6747e07c757f99b5d29f0",
+    "docs/PRODUCTION_BIBLE.md": "00804ac4ad46e3f11e098fde5078a79a616fa89607d08c9fcf6a3d2de806af58"
+  },
+  "style": "Broad horizontal, open-top floating circular cutaway platform at 3/4 elevated view; thick rocky sidewall; crisp cyan-left/gold-right rim; flat #050811 background target; no flags, national or religious symbols, readable text, logos, or watermark.",
+  "records": [
+    {
+      "id": "w10-s4",
+      "unit": "w10",
+      "path_number": 10,
+      "title": "Guardians of the Galaxy (film)",
+      "kind": "observation",
+      "source_beat": "Gamora confronts Nebula",
+      "location_cue": "Knowhere",
+      "filename": "w10-s4.png",
+      "sha256": "43f2fd580e521109bbdb4b240e935579fd2b06dde06e7e21d5dfdb070362c275",
+      "size_bytes": 2248813,
+      "dimensions_px": [
+        1672,
+        941
+      ],
+      "format": "PNG",
+      "mode": "RGB",
+      "prompt": "Create a polished cinematic stylized digital diorama-node illustration, wide 16:9, for a source event that states only: “Gamora confronts Nebula.” Depict exactly two anonymous adult human women in a quiet confrontation, standing opposite one another with a clear gap. Left figure faces RIGHT in side profile; right figure faces LEFT in side profile; their shoulders, feet and eye-lines are directed toward each other. They are not looking away or toward the horizon. Keep both full figures inside the disk. Faces should be simplified and unreadable, ordinary human skin tones, generic short or tied-back hair, and plain charcoal / muted olive everyday clothes. No colorful or metallic skin, distinctive hair, actor likeness, recognizable costume, uniforms, insignia, armor, weapon, or specific choreography. Body posture alone conveys a tense face-off without contact. Knowhere is only a location cue; its exact geometry is unverified. Use no architecture, spacecraft, skull, city, landmark, sign, or specific world details, just a restrained rock-textured surface on the disk. Compose the scene on a broad, low, open-top floating circular cutaway platform from a three-quarter elevated angle. Clearly show the thick rocky sidewall, with crisp cyan rim light on the left and warm gold on the right; the platform is the dominant shape. Cinematic studio rim lighting, sculpted detail, controlled shadows, sharp focus. The whole scene is centered and isolated on a flat solid #050811 background with generous margin; no gradient or vignette. No upright ring, arch, dome, tunnel, cloche, flags, national or religious symbols, readable text, logos, watermark, extra people, or props. Source-guided visual proposal only; not a verified film frame or exact set.",
+      "generation_method": "Built-in image_gen tool; generated raster image; no source image used as input.",
+      "source_mapping": {
+        "cinematic_index": {
+          "file": "docs/preproduction/CINEMATIC_INDEX.json",
+          "pointer": "/events/w10-s4",
+          "source_page": 20,
+          "source_url": "https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_(film)#Plot",
+          "art_at_HEAD": []
+        },
+        "R7_event_bill_of_materials": {
+          "event_id": "w10-s4",
+          "title": "Guardians of the Galaxy (film)",
+          "source_unit": "w10",
+          "source_page": "20",
+          "event": "Gamora confronts Nebula",
+          "location": "Knowhere",
+          "primary_asset": "knowhere",
+          "existing_assets": "knowhere",
+          "model_status": "CUE_MATCH_CANDIDATE",
+          "geometry_requirement": "Review anchor, verify scale and sightlines; add event-specific acting, props, animation and before/after geometry as applicable.",
+          "character_rig_status": "REVIEW_REQUIRED",
+          "animation_status": "UNBUILT",
+          "state_status": "REVIEW_REQUIRED",
+          "art_status": "NOT_APPROVED",
+          "priority": "P2"
+        },
+        "R15_scene_contract": {
+          "source_detail": "Gamora confronts Nebula",
+          "source_cue": "Knowhere",
+          "location": "Knowhere",
+          "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+          "model_status": "CUE_MATCH_CANDIDATE",
+          "visible_set_policy": "Provisional study knowhere; not an exact set. Preview in production mode only.",
+          "opening_frame": "Establish the full context with a readable horizon and one quiet focal zone. Proposed context: Knowhere.",
+          "camera_movement": "Arc gently toward the evidence zone; stop before revealing its annotation. R5 blocking direction: Wide setting or neutral production slate; small parallax arc toward cue marker for “Gamora confronts Nebula”; pause for evidence, then allow explicit next.",
+          "hold_frame": "Keep a single visible marker and pause; no inferred character movement. Source focus: Gamora confronts Nebula.",
+          "atmosphere": "Neutral ambience appropriate to a reviewed set; no film score.",
+          "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+          "exit_transition": "Companion observation gallery only; Next → w10-s5. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination). Never insert into recap chronology without editorial review.",
+          "build_requirements": "Review anchor, verify scale and sightlines; add event-specific acting, props, animation and before/after geometry as applicable.",
+          "next": "w10-s5",
+          "previous": "w10-s3",
+          "return": "w10",
+          "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+          "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed."
+        },
+        "R6_scene_record": {
+          "source_detail": "Gamora confronts Nebula",
+          "source_cue": "Knowhere",
+          "location": "Knowhere",
+          "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+          "model_status": "CUE_MATCH_CANDIDATE",
+          "visible_set_policy": "Provisional study knowhere; not an exact set. Preview in production mode only.",
+          "camera_blocking": {
+            "style": "Observation / context",
+            "duration_seconds": 4.5,
+            "easing": "smoothstep",
+            "lens_fov_deg": 47,
+            "keyframes": [
+              {
+                "time": 0,
+                "azimuth_rad": 0.65,
+                "elevation_rad": 0.42,
+                "distance_radius": 2.35,
+                "target_normalized": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "time": 2.9250000000000003,
+                "azimuth_rad": 0.25,
+                "elevation_rad": 0.24,
+                "distance_radius": 1.65,
+                "target_normalized": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "time": 4.5,
+                "azimuth_rad": 0.25,
+                "elevation_rad": 0.24,
+                "distance_radius": 1.65,
+                "target_normalized": [
+                  0,
+                  0,
+                  0
+                ]
+              }
+            ],
+            "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+            "reduced_motion": "Cut directly to final keyframe."
+          },
+          "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+          "atmosphere": "Neutral ambience appropriate to a reviewed set; no film score.",
+          "next": "w10-s5",
+          "previous": "w10-s3",
+          "return": "w10"
+        }
+      },
+      "source_citations": [
+        {
+          "file": "docs/preproduction/CINEMATIC_INDEX.json",
+          "pointer": "/events/w10-s4",
+          "claim": "Title, event ID/detail, location cue, source page and current art field."
+        },
+        {
+          "file": "data/R7_event_bill_of_materials.csv",
+          "line": 171,
+          "claim": "R7 event status, location cue, associated study, missing geometry/acting requirements and approval status."
+        },
+        {
+          "file": "data/R15_scene_contracts.json",
+          "line": 31856,
+          "claim": "R15 camera, set-identity limits, interaction, audio and transition contract."
+        },
+        {
+          "file": "data/r6_shooting_registry.json",
+          "line": 22900,
+          "claim": "R6 shot direction and visitor-action continuity."
+        },
+        {
+          "file": "docs/PRODUCTION_BIBLE.md",
+          "lines": "4, 7-12, 36-43",
+          "claim": "Narrative integrity, no canon inference from generic geometry, visual/likeness review and approval gates."
+        }
+      ],
+      "available_reference_previews": [
+        {
+          "file": "qa/r5/knowhere.png",
+          "use": "Existing R5 model-study preview; not used as image generation input and not treated as an exact film set."
+        }
+      ],
+      "camera_sequence": {
+        "status": "SOURCE_DRAFT_NOT_EXECUTED",
+        "r15_camera_status": "BOUNDS_BLOCKING_DRAFT",
+        "blocking": {
+          "style": "Observation / context",
+          "duration_seconds": 4.5,
+          "easing": "smoothstep",
+          "lens_fov_deg": 47,
+          "keyframes": [
+            {
+              "time": 0,
+              "azimuth_rad": 0.65,
+              "elevation_rad": 0.42,
+              "distance_radius": 2.35,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 2.9250000000000003,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 4.5,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+          "reduced_motion": "Cut directly to final keyframe."
+        },
+        "transition": "CUT_AFTER_READY",
+        "collision_certified": false,
+        "note": "Camera framing/timing are source-linked drafts. No actual camera motion or collision test was produced in this image-only checkpoint."
+      },
+      "visitor_interaction": {
+        "source_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+        "next": "w10-s5",
+        "previous": "w10-s3",
+        "transition": "Companion observation gallery only; Next → w10-s5. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination). Never insert into recap chronology without editorial review.",
+        "status": "SPECIFICATION_REFERENCE_ONLY; no site or interaction code changed."
+      },
+      "audio_direction": {
+        "source": "Neutral ambience appropriate to a reviewed set; no film score.",
+        "audio_asset_created": false
+      },
+      "exact_background_sample_rgb": {
+        "top_left": [
+          3,
+          6,
+          15
+        ],
+        "top_right": [
+          3,
+          6,
+          15
+        ],
+        "bottom_left": [
+          3,
+          8,
+          14
+        ],
+        "bottom_right": [
+          3,
+          8,
+          15
+        ]
+      },
+      "exact_corners_match_050811": false,
+      "visual_inspection": {
+        "full_size_manual_review": true,
+        "flags_national_or_religious_symbols": "NONE_OBSERVED",
+        "text_logos_watermarks": "NONE_OBSERVED",
+        "extra_people": "NONE_OBSERVED",
+        "horizontal_open_top_platform": "PASS",
+        "thick_rocky_sidewall": "PASS",
+        "cyan_left_gold_right_rim": "PASS",
+        "upright_enclosure": "NONE_OBSERVED",
+        "subject_within_disk": "PASS",
+        "background": "Near-black and visually flat; corners differ from exact #050811 RGB; values above."
+      },
+      "limitations": [
+        "Provisional study knowhere; not an exact set. Preview in production mode only.",
+        "The image is an interpretive source-guided still, not a verified film frame, approved event state, or exact film-set reconstruction.",
+        "The character silhouettes/clothing may still suggest likeness or costume; no actor likeness, costume accuracy, franchise-rights clearance, or founder visual approval is established.",
+        "For w18-s1, the exact stolen object is unspecified; the small unmarked metal form is an illustrative placeholder, not a canonically identified artifact.",
+        "Camera movement, sound and interactions are only source-linked specifications; no actual WebGL scene, draw calls, framebuffer, playable interaction, or audio asset was produced."
+      ],
+      "disposition": "PROPOSED_DIRECTION_HOLD",
+      "approval": "NONE",
+      "production_imported": false
+    },
+    {
+      "id": "w18-s1",
+      "unit": "w18",
+      "path_number": 18,
+      "title": "Black Panther (film)",
+      "kind": "observation",
+      "source_beat": "Erik identifies a stolen object",
+      "location_cue": "Museum",
+      "filename": "w18-s1.png",
+      "sha256": "f1dc907485cdb346faea982205582add72f393fd6b2a3253bd270b3a37ab1776",
+      "size_bytes": 2220207,
+      "dimensions_px": [
+        1672,
+        941
+      ],
+      "format": "PNG",
+      "mode": "RGB",
+      "prompt": "A wide 16:9 cinematic stylized digital diorama-node for the source beat “Erik identifies a stolen object.” Composition priority: the broad open-top circular platform fills most of the frame; a small plain object on a low plinth sits near the center; one small anonymous adult figure stands behind it at a distance, looking toward the object. This is a miniature, not a close portrait. The person must be fully visible from head to both shoes, with both feet clearly standing on the platform's top surface and a large visible gap between the person and the front rim. Make the person's height only about 12% of the platform diameter. Do not let the person overlap, extend past, or get hidden by the sidewall. Use a 3/4 elevated camera angle looking down enough to see the full circular top, the complete person, full plinth and object, and thick rocky sidewall. The source location cue is Museum, but exact gallery and object are not established: no walls, glass cases, labels, signs, artworks, maps, flags, or specific architecture. Keep the object small and unmarked, a neutral smooth metal form with no symbol, cultural or religious motif, or distinctive identity. The person wears plain charcoal everyday clothes, no face detail, insignia, or recognizable likeness. Use only this person, the plinth and object on a restrained stone platform. Broad horizontal floating disk, open top, thick cutaway rocky edge, cyan rim light on the left and warm gold on the right, cinematic studio lighting and careful shadows. Center the complete platform with generous dark margin on a flat solid #050811 background, sharp focus. No gradient, vignette, upright ring, arch, dome, tunnel, cloche, extra people, weapons, logos, text, watermarks, national or religious symbols. Source-guided proposal, not a film frame or exact set.",
+      "generation_method": "Built-in image_gen tool; generated raster image; no source image used as input.",
+      "source_mapping": {
+        "cinematic_index": {
+          "file": "docs/preproduction/CINEMATIC_INDEX.json",
+          "pointer": "/events/w18-s1",
+          "source_page": 28,
+          "source_url": "https://en.wikipedia.org/wiki/Black_Panther_(film)#Plot",
+          "art_at_HEAD": []
+        },
+        "R7_event_bill_of_materials": {
+          "event_id": "w18-s1",
+          "title": "Black Panther (film)",
+          "source_unit": "w18",
+          "source_page": "28",
+          "event": "Erik identifies a stolen object",
+          "location": "Museum",
+          "primary_asset": "set_gallery",
+          "existing_assets": "set_gallery",
+          "model_status": "BLOCKING_ONLY",
+          "geometry_requirement": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+          "character_rig_status": "REVIEW_REQUIRED",
+          "animation_status": "UNBUILT",
+          "state_status": "REVIEW_REQUIRED",
+          "art_status": "NOT_APPROVED",
+          "priority": "P2"
+        },
+        "R15_scene_contract": {
+          "source_detail": "Erik identifies a stolen object",
+          "source_cue": "Museum",
+          "location": "Museum",
+          "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+          "model_status": "BLOCKING_ONLY",
+          "visible_set_policy": "Provisional study set_gallery; not an exact set. Preview in production mode only.",
+          "opening_frame": "Begin with context visible and discovery marker concealed. Proposed context: Museum.",
+          "camera_movement": "Dolly to the candidate evidence zone; switch from obscured to visible only after consent. R5 blocking direction: Oblique wide, then controlled dolly; isolate the discovered object or evidence marker for “Erik identifies a stolen object”; hold the revealed state; expose source and related decisions.",
+          "hold_frame": "Hold on the evidence; distinguish observed fact from interpretation. Source focus: Erik identifies a stolen object.",
+          "atmosphere": "Small light shift on reveal; never use color alone.",
+          "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+          "exit_transition": "Companion observation gallery only; Next → w18-s2. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination). Never insert into recap chronology without editorial review.",
+          "build_requirements": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+          "next": "w18-s2",
+          "previous": null,
+          "return": "w18",
+          "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+          "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed."
+        },
+        "R6_scene_record": {
+          "source_detail": "Erik identifies a stolen object",
+          "source_cue": "Museum",
+          "location": "Museum",
+          "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+          "model_status": "BLOCKING_ONLY",
+          "visible_set_policy": "Provisional study set_gallery; not an exact set. Preview in production mode only.",
+          "camera_blocking": {
+            "style": "Reveal / discovery",
+            "duration_seconds": 5.0,
+            "easing": "smoothstep",
+            "lens_fov_deg": 47,
+            "keyframes": [
+              {
+                "time": 0,
+                "azimuth_rad": 0.6,
+                "elevation_rad": 0.35,
+                "distance_radius": 2.3,
+                "target_normalized": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "time": 3.25,
+                "azimuth_rad": 0.82,
+                "elevation_rad": 0.18,
+                "distance_radius": 1.0,
+                "target_normalized": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "time": 5.0,
+                "azimuth_rad": 0.82,
+                "elevation_rad": 0.18,
+                "distance_radius": 1.0,
+                "target_normalized": [
+                  0,
+                  0,
+                  0
+                ]
+              }
+            ],
+            "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+            "reduced_motion": "Cut directly to final keyframe."
+          },
+          "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+          "atmosphere": "Small light shift on reveal; never use color alone.",
+          "next": "w18-s2",
+          "previous": null,
+          "return": "w18"
+        }
+      },
+      "source_citations": [
+        {
+          "file": "docs/preproduction/CINEMATIC_INDEX.json",
+          "pointer": "/events/w18-s1",
+          "claim": "Title, event ID/detail, location cue, source page and current art field."
+        },
+        {
+          "file": "data/R7_event_bill_of_materials.csv",
+          "line": 312,
+          "claim": "R7 event status, location cue, associated study, missing geometry/acting requirements and approval status."
+        },
+        {
+          "file": "data/R15_scene_contracts.json",
+          "line": 58472,
+          "claim": "R15 camera, set-identity limits, interaction, audio and transition contract."
+        },
+        {
+          "file": "data/r6_shooting_registry.json",
+          "line": 37654,
+          "claim": "R6 shot direction and visitor-action continuity."
+        },
+        {
+          "file": "docs/PRODUCTION_BIBLE.md",
+          "lines": "4, 7-12, 36-43",
+          "claim": "Narrative integrity, no canon inference from generic geometry, visual/likeness review and approval gates."
+        }
+      ],
+      "available_reference_previews": [
+        {
+          "file": "qa/r5/set_gallery.png",
+          "use": "Existing R5 model-study preview; not used as image generation input and not treated as an exact film set."
+        }
+      ],
+      "camera_sequence": {
+        "status": "SOURCE_DRAFT_NOT_EXECUTED",
+        "r15_camera_status": "BOUNDS_BLOCKING_DRAFT",
+        "blocking": {
+          "style": "Reveal / discovery",
+          "duration_seconds": 5.0,
+          "easing": "smoothstep",
+          "lens_fov_deg": 47,
+          "keyframes": [
+            {
+              "time": 0,
+              "azimuth_rad": 0.6,
+              "elevation_rad": 0.35,
+              "distance_radius": 2.3,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 3.25,
+              "azimuth_rad": 0.82,
+              "elevation_rad": 0.18,
+              "distance_radius": 1.0,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 5.0,
+              "azimuth_rad": 0.82,
+              "elevation_rad": 0.18,
+              "distance_radius": 1.0,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+          "reduced_motion": "Cut directly to final keyframe."
+        },
+        "transition": "CUT_AFTER_READY",
+        "collision_certified": false,
+        "note": "Camera framing/timing are source-linked drafts. No actual camera motion or collision test was produced in this image-only checkpoint."
+      },
+      "visitor_interaction": {
+        "source_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+        "next": "w18-s2",
+        "previous": null,
+        "transition": "Companion observation gallery only; Next → w18-s2. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination). Never insert into recap chronology without editorial review.",
+        "status": "SPECIFICATION_REFERENCE_ONLY; no site or interaction code changed."
+      },
+      "audio_direction": {
+        "source": "Small light shift on reveal; never use color alone.",
+        "audio_asset_created": false
+      },
+      "exact_background_sample_rgb": {
+        "top_left": [
+          3,
+          6,
+          16
+        ],
+        "top_right": [
+          2,
+          5,
+          14
+        ],
+        "bottom_left": [
+          2,
+          6,
+          13
+        ],
+        "bottom_right": [
+          2,
+          6,
+          14
+        ]
+      },
+      "exact_corners_match_050811": false,
+      "visual_inspection": {
+        "full_size_manual_review": true,
+        "flags_national_or_religious_symbols": "NONE_OBSERVED",
+        "text_logos_watermarks": "NONE_OBSERVED",
+        "extra_people": "NONE_OBSERVED",
+        "horizontal_open_top_platform": "PASS",
+        "thick_rocky_sidewall": "PASS",
+        "cyan_left_gold_right_rim": "PASS",
+        "upright_enclosure": "NONE_OBSERVED",
+        "subject_within_disk": "PASS",
+        "background": "Near-black and visually flat; four sampled corners are recorded and are not exact RGB #050811."
+      },
+      "limitations": [
+        "Provisional study set_gallery; not an exact set. Preview in production mode only.",
+        "The image is an interpretive source-guided still, not a verified film frame, approved event state, or exact film-set reconstruction.",
+        "The character silhouettes/clothing may still suggest likeness or costume; no actor likeness, costume accuracy, franchise-rights clearance, or founder visual approval is established.",
+        "For w18-s1, the exact stolen object is unspecified; the small unmarked metal form is an illustrative placeholder, not a canonically identified artifact.",
+        "Camera movement, sound and interactions are only source-linked specifications; no actual WebGL scene, draw calls, framebuffer, playable interaction, or audio asset was produced."
+      ],
+      "disposition": "PROPOSED_DIRECTION_HOLD",
+      "approval": "NONE",
+      "production_imported": false
+    }
+  ],
+  "excluded_trials": [
+    {
+      "eventId": "w10-s4",
+      "count": 3,
+      "reason": "Earlier drafts had distinctively colored alien skin/head shapes or both figures facing away; excluded from final package."
+    },
+    {
+      "eventId": "w18-s1",
+      "count": 2,
+      "reason": "Earlier drafts cropped/oversized the figure relative to the platform; excluded from final package."
+    }
+  ],
+  "batchStatus": "HELD_FOR_INDEPENDENT_REVIEW",
+  "productionModified": false,
+  "productionApprovalGranted": false,
+  "webgl_evidence": "NOT_GENERATED; this checkpoint holds 2D raster images only."
+}

@@ -1,0 +1,327 @@
+{
+  "batch": "next-art-wave-20261217-10c-c",
+  "scope": "Two held source-grounded raster scene proposals from units w44–w84; no production index edits.",
+  "style": "Broad horizontal open-top floating circular cutaway, elevated three-quarter angle, thick rocky sidewall, cyan-left/gold-right rim, requested flat #050811 background; no flags, national or religious symbols, logos, readable text or unsupported location identity.",
+  "assignment_checks": {
+    "checkpoint_manifests": "Every manifest under docs/preproduction/nonproduction-art-checkpoints was scanned; neither selected ID was present before this checkpoint.",
+    "cinematic_art_map": "Both IDs absent from the event map and image rows.",
+    "blocked_scenes": "Neither ID appears in blocked-scenes.json.",
+    "art_queue": "Both jobs are DIRECTION_REQUIRED with no blockReason.",
+    "current_agents": "Selected IDs do not overlap reserved IDs reported by the current 10b-a and 10c-b agents."
+  },
+  "records": [
+    {
+      "eventId": "w57-s2",
+      "file": "w57-s2.png",
+      "promptFile": "w57-s2.prompt.txt",
+      "prompt": "Use case: stylized-concept\nAsset type: held storyboard proposal for Loreverse event w57-s2\nPrimary request: Illustrate only the source beat “Colossus shields students.” Show one anonymous, faceless, reflective silver humanoid figure standing in a protective position in front of two fully clothed, non-identifiable students. The figure's form is generic and unbranded, with no actor likeness, signature costume, insignia or emblem. Show no attacker, weapons, injury, impact, or additional choreography.\nScene/backdrop: A minimal provisional school courtyard cue: plain paved ground and a low neutral wall segment only, open to the sky. No exact school architecture, windows, signs, flags, crests, banners, writing or location-specific details.\nStyle/medium: Premium cinematic 2D stylized digital diorama with believable sculptural 3D volume and tactile materials; floating circular cutaway platform, broad horizontal open top, elevated three-quarter view, thick rocky sidewall, crisp cyan glowing rim on the left and warm gold rim on the right.\nComposition/framing: Wide 16:9, centered full disk with generous margin. Protective figure and two students form one readable group on the broad platform. No upright ring, arch, dome, tunnel, glass cloche, or enclosing walls.\nLighting/mood: Dramatic cyan/gold studio rim lighting, clear silhouettes, restrained shadows, sharp focus.\nColor palette: Cool silver, slate, muted earth and subdued clothing with cyan/gold accents.\nMaterials/textures: Smooth metallic reflective surface on the anonymous protector; matte fabric and subtle stone paving.\nConstraints: Background must be a flat solid #050811, without gradient, vignette, haze or texture. No flags (especially Pakistani flag), national or religious symbols, logos, readable text, watermark, recognizable character/actor likeness, or costume replication. R15 status is BLOCKING_ONLY with provisional generic school set; this is a direction proposal, not a verified frame or approved state.\nAvoid: Attacker, weapons, violence, injury, uniforms with badges, flags, text, distinctive campus architecture, extra people, enclosed structures.",
+      "revision_prompt": null,
+      "sha256": "f0df7a0456cdadcd11d9453508de5228f1e0715f0cd136ac896bfa5ee492c021",
+      "size_bytes": 2036090,
+      "dimensions_px": [
+        1672,
+        941
+      ],
+      "format": "PNG",
+      "sampled_background_rgb": {
+        "coordinates": [
+          [
+            0,
+            0
+          ],
+          [
+            1671,
+            0
+          ],
+          [
+            0,
+            940
+          ],
+          [
+            1671,
+            940
+          ],
+          [
+            836,
+            0
+          ],
+          [
+            0,
+            470
+          ],
+          [
+            1671,
+            470
+          ],
+          [
+            836,
+            940
+          ]
+        ],
+        "rgb": [
+          [
+            1,
+            5,
+            13
+          ],
+          [
+            2,
+            4,
+            13
+          ],
+          [
+            1,
+            5,
+            11
+          ],
+          [
+            1,
+            6,
+            14
+          ],
+          [
+            1,
+            4,
+            11
+          ],
+          [
+            1,
+            3,
+            11
+          ],
+          [
+            1,
+            4,
+            12
+          ],
+          [
+            1,
+            3,
+            10
+          ]
+        ]
+      },
+      "visual_review": {
+        "flags_national_or_religious_symbols": "NONE_OBSERVED",
+        "logos_or_readable_text": "NONE_OBSERVED",
+        "watermarks": "NONE_OBSERVED",
+        "open_horizontal_cutaway_platform": "OBSERVED",
+        "thick_rocky_sidewall": "OBSERVED",
+        "upright_arch_dome_tunnel_cloche_or_enclosure": "NONE_OBSERVED"
+      },
+      "source_refs": [
+        {
+          "file": "data/R15_scene_contracts.json",
+          "pointer": "/w57-s2/source",
+          "claim": "Observation: “Colossus shields students”; School cue; BLOCKING_ONLY; primary study set_school."
+        },
+        {
+          "file": "data/R15_scene_contracts.json",
+          "pointer": "/w57-s2/source/visible_set_policy",
+          "claim": "Provisional study set_school, not an exact set."
+        },
+        {
+          "file": "data/R15_scene_contracts.json",
+          "pointer": "/w57-s2/source/camera_movement",
+          "claim": "Wide context or neutral slate, then evidence-marker reveal; no character motion inferred."
+        },
+        {
+          "file": "data/source_atlas.json",
+          "pointer": "/events/w57-s2",
+          "claim": "Atlas event beat and cue."
+        },
+        {
+          "file": "data/r6_shooting_registry.json",
+          "pointer": "/scenes/w57-s2",
+          "claim": "R6 event identity and visitor/camera policy."
+        },
+        {
+          "file": "data/R7_asset_manifest.json",
+          "pointer": "/assets[id=set_school]",
+          "claim": "Generic school/classroom blocking kit, not canon-specific."
+        },
+        {
+          "file": "docs/preproduction/CINEMATIC_ART_MAP.json",
+          "pointer": "/events/w57-s2 and /images",
+          "claim": "No image candidate."
+        },
+        {
+          "file": "docs/preproduction/CINEMATIC_ART_QUEUE.json",
+          "pointer": "/jobs[eventId=w57-s2]",
+          "claim": "DIRECTION_REQUIRED, no block reason."
+        },
+        {
+          "file": "cinematic/blocked-scenes.json",
+          "pointer": "/w57-s2",
+          "claim": "No blocked-scene record."
+        }
+      ],
+      "limitations": [
+        "Anonymous reflective protector and students are interpretive; the reflective body may still evoke the named source character, but no likeness or exact costume is claimed.",
+        "School courtyard, wall segment and participant positions are provisional; the exact school layout and action choreography are not established.",
+        "Generated raster proposal only; not a verified film frame, approved artwork, actual 3D model or WebGL render.",
+        "Prompt requested exact #050811; the precise sampled border RGB is recorded, and generated pixels may not equal the target."
+      ],
+      "disposition": "PROPOSED_DIRECTION_HOLD",
+      "approval": "NONE"
+    },
+    {
+      "eventId": "w65-s2",
+      "file": "w65-s2.png",
+      "promptFile": "w65-s2.prompt.txt",
+      "prompt": "Use case: stylized-concept\nAsset type: held storyboard proposal for Loreverse event w65-s2\nPrimary request: Illustrate only the aftermath of the source beat “Peter breaks a backboard.” Show one anonymous young adult student in plain unbranded athletic clothing standing near a basketball hoop whose clear backboard has a visible clean fracture; the action is already over. No face detail, actor likeness, costume replica, airborne ball, jump, impact, falling glass, other players or implied choreography.\nScene/backdrop: A minimal provisional school basketball-court slice with neutral pavement and one simple, unmarked hoop/backboard. No exact campus architecture, signage, scoreboard, school crest, banners or flags; no location claim beyond a generic school cue.\nStyle/medium: Premium cinematic 2D stylized digital diorama with sculptural 3D volume and refined materials; floating circular cutaway platform, broad horizontal open top, elevated three-quarter view, thick rocky sidewall, crisp cyan glowing rim on the left and warm gold rim on the right.\nComposition/framing: Wide 16:9, full platform centered with generous margin. Keep the anonymous figure and the fractured backboard fully readable on the broad disk. No upright ring, arch, dome, tunnel, glass cloche or enclosing walls.\nLighting/mood: Dramatic cyan/gold studio rim lighting, restrained neutral court light, sharp focus and controlled shadows.\nColor palette: Slate gray, neutral court tones, muted athletic clothing and cyan/gold accents.\nMaterials/textures: Smooth transparent backboard with a controlled fracture pattern and no detached shards, matte pavement, simple unbranded metal hoop.\nConstraints: Background must be a flat solid #050811, with no gradient, vignette, haze or texture. No flags (especially Pakistani flag), national or religious symbols, logos, readable text, watermark, actor likeness, costume replication or exact school/set claim. R15 status is BLOCKING_ONLY and the set is provisional. This is a proposed aftermath image, not a verified frame or approved state.\nAvoid: Action pose, impact, flying ball, unsafe debris, injuries, extra people, school branding, flags, text, exact campus details, enclosed structures.",
+      "revision_prompt": "Edit only the fracture appearance on the transparent backboard. Preserve the exact composition, lighting, anonymous figure, hoop, platform, rocky sidewall, cyan-left/gold-right rim and dark background. Replace the current radial/spiderweb-like crack with a simple short, irregular diagonal fracture line near the upper corner; no radiating spokes or web pattern. Keep all other content unchanged. This remains a proposed generic school-court aftermath image with no logos, text, flags or location-specific details.",
+      "sha256": "f72a6b430d17ca896df1b5892e720f5abac381468708f2c78139bd2ccaf8b7e9",
+      "size_bytes": 1799526,
+      "dimensions_px": [
+        1672,
+        941
+      ],
+      "format": "PNG",
+      "sampled_background_rgb": {
+        "coordinates": [
+          [
+            0,
+            0
+          ],
+          [
+            1671,
+            0
+          ],
+          [
+            0,
+            940
+          ],
+          [
+            1671,
+            940
+          ],
+          [
+            836,
+            0
+          ],
+          [
+            0,
+            470
+          ],
+          [
+            1671,
+            470
+          ],
+          [
+            836,
+            940
+          ]
+        ],
+        "rgb": [
+          [
+            1,
+            5,
+            14
+          ],
+          [
+            2,
+            4,
+            14
+          ],
+          [
+            1,
+            6,
+            12
+          ],
+          [
+            1,
+            6,
+            14
+          ],
+          [
+            0,
+            4,
+            11
+          ],
+          [
+            1,
+            5,
+            13
+          ],
+          [
+            1,
+            4,
+            11
+          ],
+          [
+            1,
+            3,
+            10
+          ]
+        ]
+      },
+      "visual_review": {
+        "flags_national_or_religious_symbols": "NONE_OBSERVED",
+        "logos_or_readable_text": "NONE_OBSERVED",
+        "watermarks": "NONE_OBSERVED",
+        "open_horizontal_cutaway_platform": "OBSERVED",
+        "thick_rocky_sidewall": "OBSERVED",
+        "upright_arch_dome_tunnel_cloche_or_enclosure": "NONE_OBSERVED"
+      },
+      "source_refs": [
+        {
+          "file": "data/R15_scene_contracts.json",
+          "pointer": "/w65-s2/source",
+          "claim": "Observation: “Peter breaks a backboard”; School cue; BLOCKING_ONLY; event is a post-event result hold, not invented choreography."
+        },
+        {
+          "file": "data/R15_scene_contracts.json",
+          "pointer": "/w65-s2/source/visible_set_policy",
+          "claim": "Provisional study set_school, not an exact set."
+        },
+        {
+          "file": "data/R15_scene_contracts.json",
+          "pointer": "/w65-s2/source/camera_movement",
+          "claim": "No invented choreography; reveal before/after only when both states exist."
+        },
+        {
+          "file": "data/source_atlas.json",
+          "pointer": "/events/w65-s2",
+          "claim": "Atlas event beat and cue."
+        },
+        {
+          "file": "data/r6_shooting_registry.json",
+          "pointer": "/scenes/w65-s2",
+          "claim": "R6 event identity and visitor/camera policy."
+        },
+        {
+          "file": "data/R7_asset_manifest.json",
+          "pointer": "/assets[id=set_school]",
+          "claim": "Generic school/classroom blocking kit, not canon-specific."
+        },
+        {
+          "file": "docs/preproduction/CINEMATIC_ART_MAP.json",
+          "pointer": "/events/w65-s2 and /images",
+          "claim": "No image candidate."
+        },
+        {
+          "file": "docs/preproduction/CINEMATIC_ART_QUEUE.json",
+          "pointer": "/jobs[eventId=w65-s2]",
+          "claim": "DIRECTION_REQUIRED, no block reason."
+        },
+        {
+          "file": "cinematic/blocked-scenes.json",
+          "pointer": "/w65-s2",
+          "claim": "No blocked-scene record."
+        }
+      ],
+      "limitations": [
+        "Image depicts an anonymous student and a generic damaged backboard; it does not establish Peter likeness, exact costume, or the precise cause of the damage.",
+        "Backboard fracture pattern and court layout are interpretive; no exact school location is claimed. The first generated radial crack was replaced with a simple diagonal fracture to avoid spiderweb-like styling.",
+        "Generated raster proposal only; not a verified film frame, approved artwork, actual 3D model or WebGL render.",
+        "Prompt requested exact #050811; the precise sampled border RGB is recorded, and generated pixels may not equal the target."
+      ],
+      "disposition": "PROPOSED_DIRECTION_HOLD",
+      "approval": "NONE"
+    }
+  ],
+  "review_status": "HOLD_SOURCE_FIDELITY_REVIEW",
+  "approval": "NONE",
+  "created_date": "2026-12-17"
+}

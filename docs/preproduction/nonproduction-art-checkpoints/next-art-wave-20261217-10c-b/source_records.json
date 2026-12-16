@@ -1,0 +1,570 @@
+{
+  "source_checkout": "/Users/madhuram/Projects/Loreverse-working/",
+  "source_branch": "preprod/visual-wave-09-20261217",
+  "source_hashes": {
+    "docs/preproduction/CINEMATIC_INDEX.json": "701f99a546e4acb6a8d85829d039477632daeab15f40753d7221e70f03593462",
+    "data/R15_scene_contracts.json": "fc720a899f5af9b02560a5c980d8ee314e7e271931b19e1f16c804b65aae6ed0",
+    "docs/preproduction/CINEMATIC_ART_MAP.json": "2148feff575d6801b9db5756c64f8296ecb1841d0ed906f695bbc1cbd814bfd8",
+    "cinematic/blocked-scenes.json": "f2569bed55fed9e031e0b7a8456aa82e731946ea60497f00c30d3ef5a072a28b"
+  },
+  "preflight_exclusion_audit": {
+    "CINEMATIC_ART_MAP_event_ids_checked": 833,
+    "blocked_scene_ids_checked": 35,
+    "prior_checkpoint_manifests_checked": 12,
+    "assigned_or_blocked_hits": [],
+    "manifest_hashes": {
+      "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-07a/manifest.json": "be73aa91a4835e88e6d7c19a18a2cc21542aea27ec1ce1a0ea1c14ba65711ca1",
+      "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-07b/manifest.json": "5ae3439b33b86f54b0c153bde46ae654239a0698c42f23559bcca9233f08bf15",
+      "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-08a/manifest.json": "75f8186afcee383a7be8ce3bfca7696a6f8dfa9fa558ea9846ceeb970b2ed293",
+      "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-08b/manifest.json": "7854e3099e7d3226cdd2f9b421f731feec96013913dd5096fc9f1a3c57513f6e",
+      "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-09a/manifest.json": "1d0537c73ad88eb10077e993ca206ba27fe9233a512a8dd4cadd59e84db1c6dc",
+      "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-09b-v2/manifest.json": "f71edb8a9fa5b2c3fe4000e327c8cec489be134a063cb3502832331d2d72e88d",
+      "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-09b/manifest.json": "d69a270a0423414768ebde3c4ca26071ed34a8b3f708052585b8450906f27380",
+      "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-09c/manifest.json": "78270e8633f305faa72d4a1f5361546e95f9381c65692552910d302c34495318",
+      "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-10a/manifest.json": "eff852c7dea23c93b5cd37b3a71cb37c5ea906a7926d6687db88d5e45324f6e1",
+      "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-10b-a/manifest.json": "603e2c463a6d698cf5e82e95d6b1f981f86ea67181aae9c43979e3ad27c0bb21",
+      "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-10b-b/manifest.json": "a8083da1951e20f650f3709a6dc9277f65b8dec786319f9806159e1a935664f7",
+      "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-10b-c/manifest.json": "3515664bd3723ef4e1bc5a47134f515466c2396508ea2bbdc99a4e4e3cd3ba95"
+    }
+  },
+  "scenes": [
+    {
+      "event_id": "w22-s1",
+      "CINEMATIC_INDEX_record": {
+        "id": "w22-s1",
+        "unit": "w22",
+        "title": "Avengers: Endgame",
+        "kind": "observation",
+        "detail": "Clint loses his family",
+        "location": "Farm",
+        "sourcePage": 32,
+        "sourceUrl": "https://en.wikipedia.org/wiki/Avengers:_Endgame#Plot",
+        "sourceCamera": {
+          "status": "BOUNDS_BLOCKING_DRAFT",
+          "asset": "set_farm",
+          "source": {
+            "style": "Loss / consequence",
+            "duration_seconds": 6.0,
+            "easing": "smoothstep",
+            "lens_fov_deg": 47,
+            "keyframes": [
+              {
+                "time": 0,
+                "azimuth_rad": 0.35,
+                "elevation_rad": 0.18,
+                "distance_radius": 2.2,
+                "target_normalized": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "time": 3.9000000000000004,
+                "azimuth_rad": 0.22,
+                "elevation_rad": 0.12,
+                "distance_radius": 1.42,
+                "target_normalized": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "time": 6.0,
+                "azimuth_rad": 0.22,
+                "elevation_rad": 0.12,
+                "distance_radius": 1.42,
+                "target_normalized": [
+                  0,
+                  0,
+                  0
+                ]
+              }
+            ],
+            "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+            "reduced_motion": "Cut directly to final keyframe."
+          },
+          "collision_certified": false,
+          "semantic_locator": null,
+          "transition": "CUT_AFTER_READY",
+          "reduced_motion": "final keyframe"
+        },
+        "sourceAudio": {
+          "direction": "Reduce motion and ambient sound; no gore or strobing.",
+          "audio_asset": null,
+          "default": "silent",
+          "rights": "original or cleared only",
+          "mix": "voice optional; no autoplay"
+        },
+        "geography": {
+          "place_id": "event:w22-s1",
+          "location_as_supplied": "Farm",
+          "model_status": "BLOCKING_ONLY",
+          "primary_asset": "set_farm",
+          "source_unit": "w22"
+        },
+        "interaction": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+        "next": "w22-s2",
+        "previous": null,
+        "related": [],
+        "art": [],
+        "status": "ART_UNBUILT",
+        "blockReason": null
+      },
+      "R15_scene_contract": {
+        "source": {
+          "id": "w22-s1",
+          "unit": "w22",
+          "title": "Avengers: Endgame",
+          "kind": "observation",
+          "order": null,
+          "observation_index": 1,
+          "source_detail": "Clint loses his family",
+          "source_cue": "Farm",
+          "source_page": 32,
+          "plot_source": "https://en.wikipedia.org/wiki/Avengers:_Endgame#Plot",
+          "location": "Farm",
+          "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+          "model_status": "BLOCKING_ONLY",
+          "primary_asset": "set_farm",
+          "related_props": [],
+          "other_associated_assets": [],
+          "manifest_asset_associations": [],
+          "preview": "qa/set_farm.png",
+          "visible_set_policy": "Provisional study set_farm; not an exact set. Preview in production mode only.",
+          "opening_frame": "Establish an uncluttered, respectful wide frame. Proposed context: Farm.",
+          "camera_movement": "Slow down and settle; avoid spectacle and unsupported reenactment. R5 blocking direction: Stable wide with environmental context; slow push or fixed eye-level hold for “Clint loses his family”; hold silence; separate later consequence from source event.",
+          "hold_frame": "Use a static consequence annotation after reveal, then leave room for a quiet pause. Source focus: Clint loses his family.",
+          "atmosphere": "Reduce motion and ambient sound; no gore or strobing.",
+          "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+          "exit_transition": "Companion observation gallery only; Next → w22-s2. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination). Never insert into recap chronology without editorial review.",
+          "build_requirements": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+          "source_links": [],
+          "next": "w22-s2",
+          "previous": null,
+          "return": "w22",
+          "camera_blocking": {
+            "style": "Loss / consequence",
+            "duration_seconds": 6.0,
+            "easing": "smoothstep",
+            "lens_fov_deg": 47,
+            "keyframes": [
+              {
+                "time": 0,
+                "azimuth_rad": 0.35,
+                "elevation_rad": 0.18,
+                "distance_radius": 2.2,
+                "target_normalized": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "time": 3.9000000000000004,
+                "azimuth_rad": 0.22,
+                "elevation_rad": 0.12,
+                "distance_radius": 1.42,
+                "target_normalized": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "time": 6.0,
+                "azimuth_rad": 0.22,
+                "elevation_rad": 0.12,
+                "distance_radius": 1.42,
+                "target_normalized": [
+                  0,
+                  0,
+                  0
+                ]
+              }
+            ],
+            "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+            "reduced_motion": "Cut directly to final keyframe."
+          },
+          "shot_beats": [
+            {
+              "phase": "Establish",
+              "start": 0,
+              "end": 1.5
+            },
+            {
+              "phase": "Approach / focus",
+              "start": 1.5,
+              "end": 3.9
+            },
+            {
+              "phase": "Hold for visitor",
+              "start": 3.9,
+              "end": 6.0
+            }
+          ],
+          "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+          "camera_executable_status": "NOT_CERTIFIED_SEMANTIC_LOCATOR_OR_PATH",
+          "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+          "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+          "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+          "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+        },
+        "geography": {
+          "place_id": "event:w22-s1",
+          "location_as_supplied": "Farm",
+          "model_status": "BLOCKING_ONLY",
+          "primary_asset": "set_farm",
+          "source_unit": "w22"
+        },
+        "state_id": "state:w22-s1",
+        "camera": {
+          "status": "BOUNDS_BLOCKING_DRAFT",
+          "asset": "set_farm",
+          "source": {
+            "style": "Loss / consequence",
+            "duration_seconds": 6.0,
+            "easing": "smoothstep",
+            "lens_fov_deg": 47,
+            "keyframes": [
+              {
+                "time": 0,
+                "azimuth_rad": 0.35,
+                "elevation_rad": 0.18,
+                "distance_radius": 2.2,
+                "target_normalized": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "time": 3.9000000000000004,
+                "azimuth_rad": 0.22,
+                "elevation_rad": 0.12,
+                "distance_radius": 1.42,
+                "target_normalized": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "time": 6.0,
+                "azimuth_rad": 0.22,
+                "elevation_rad": 0.12,
+                "distance_radius": 1.42,
+                "target_normalized": [
+                  0,
+                  0,
+                  0
+                ]
+              }
+            ],
+            "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+            "reduced_motion": "Cut directly to final keyframe."
+          },
+          "collision_certified": false,
+          "semantic_locator": null,
+          "transition": "CUT_AFTER_READY",
+          "reduced_motion": "final keyframe"
+        },
+        "interaction": {
+          "title_gate": "w22",
+          "discover": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+          "next": "w22-s2",
+          "previous": null,
+          "related": [],
+          "object_binding": "REVIEW_REQUIRED",
+          "return_policy": "restore prior event and camera; no implicit next"
+        },
+        "audio": {
+          "direction": "Reduce motion and ambient sound; no gore or strobing.",
+          "audio_asset": null,
+          "default": "silent",
+          "rights": "original or cleared only",
+          "mix": "voice optional; no autoplay"
+        },
+        "production_status": "NOT_RELEASE_READY"
+      },
+      "external_source_evidence": {
+        "url": "https://en.wikipedia.org/wiki/Avengers:_Endgame#Plot",
+        "page_section": "Plot",
+        "line_reference": "291",
+        "evidence": "The source summary describes the film cold open as the disintegration of Clint Barton’s family.",
+        "R15_location_cue": "Farm",
+        "scope_limit": "The consulted synopsis does not identify an exact farm or film set; the artwork uses an anonymous generic farmyard."
+      }
+    },
+    {
+      "event_id": "w24-s3",
+      "CINEMATIC_INDEX_record": {
+        "id": "w24-s3",
+        "unit": "w24",
+        "title": "Black Widow (2021 film)",
+        "kind": "observation",
+        "detail": "The sisters fight before talking",
+        "location": "Apartment",
+        "sourcePage": 34,
+        "sourceUrl": "https://en.wikipedia.org/wiki/Black_Widow_(2021_film)#Plot",
+        "sourceCamera": {
+          "status": "BOUNDS_BLOCKING_DRAFT",
+          "asset": "set_apartment",
+          "source": {
+            "style": "Observation / context",
+            "duration_seconds": 4.5,
+            "easing": "smoothstep",
+            "lens_fov_deg": 47,
+            "keyframes": [
+              {
+                "time": 0,
+                "azimuth_rad": 0.65,
+                "elevation_rad": 0.42,
+                "distance_radius": 2.35,
+                "target_normalized": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "time": 2.9250000000000003,
+                "azimuth_rad": 0.25,
+                "elevation_rad": 0.24,
+                "distance_radius": 1.65,
+                "target_normalized": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "time": 4.5,
+                "azimuth_rad": 0.25,
+                "elevation_rad": 0.24,
+                "distance_radius": 1.65,
+                "target_normalized": [
+                  0,
+                  0,
+                  0
+                ]
+              }
+            ],
+            "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+            "reduced_motion": "Cut directly to final keyframe."
+          },
+          "collision_certified": false,
+          "semantic_locator": null,
+          "transition": "CUT_AFTER_READY",
+          "reduced_motion": "final keyframe"
+        },
+        "sourceAudio": {
+          "direction": "Neutral ambience appropriate to a reviewed set; no film score.",
+          "audio_asset": null,
+          "default": "silent",
+          "rights": "original or cleared only",
+          "mix": "voice optional; no autoplay"
+        },
+        "geography": {
+          "place_id": "event:w24-s3",
+          "location_as_supplied": "Apartment",
+          "model_status": "BLOCKING_ONLY",
+          "primary_asset": "set_apartment",
+          "source_unit": "w24"
+        },
+        "interaction": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+        "next": "w24-s4",
+        "previous": "w24-s2",
+        "related": [],
+        "art": [],
+        "status": "ART_UNBUILT",
+        "blockReason": null
+      },
+      "R15_scene_contract": {
+        "source": {
+          "id": "w24-s3",
+          "unit": "w24",
+          "title": "Black Widow (2021 film)",
+          "kind": "observation",
+          "order": null,
+          "observation_index": 3,
+          "source_detail": "The sisters fight before talking",
+          "source_cue": "Apartment",
+          "source_page": 34,
+          "plot_source": "https://en.wikipedia.org/wiki/Black_Widow_(2021_film)#Plot",
+          "location": "Apartment",
+          "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+          "model_status": "BLOCKING_ONLY",
+          "primary_asset": "set_apartment",
+          "related_props": [],
+          "other_associated_assets": [],
+          "manifest_asset_associations": [],
+          "preview": "qa/set_apartment.png",
+          "visible_set_policy": "Provisional study set_apartment; not an exact set. Preview in production mode only.",
+          "opening_frame": "Establish the full context with a readable horizon and one quiet focal zone. Proposed context: Apartment.",
+          "camera_movement": "Arc gently toward the evidence zone; stop before revealing its annotation. R5 blocking direction: Wide setting or neutral production slate; small parallax arc toward cue marker for “The sisters fight before talking”; pause for evidence, then allow explicit next.",
+          "hold_frame": "Keep a single visible marker and pause; no inferred character movement. Source focus: The sisters fight before talking.",
+          "atmosphere": "Neutral ambience appropriate to a reviewed set; no film score.",
+          "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+          "exit_transition": "Companion observation gallery only; Next → w24-s4. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination). Never insert into recap chronology without editorial review.",
+          "build_requirements": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+          "source_links": [],
+          "next": "w24-s4",
+          "previous": "w24-s2",
+          "return": "w24",
+          "camera_blocking": {
+            "style": "Observation / context",
+            "duration_seconds": 4.5,
+            "easing": "smoothstep",
+            "lens_fov_deg": 47,
+            "keyframes": [
+              {
+                "time": 0,
+                "azimuth_rad": 0.65,
+                "elevation_rad": 0.42,
+                "distance_radius": 2.35,
+                "target_normalized": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "time": 2.9250000000000003,
+                "azimuth_rad": 0.25,
+                "elevation_rad": 0.24,
+                "distance_radius": 1.65,
+                "target_normalized": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "time": 4.5,
+                "azimuth_rad": 0.25,
+                "elevation_rad": 0.24,
+                "distance_radius": 1.65,
+                "target_normalized": [
+                  0,
+                  0,
+                  0
+                ]
+              }
+            ],
+            "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+            "reduced_motion": "Cut directly to final keyframe."
+          },
+          "shot_beats": [
+            {
+              "phase": "Establish",
+              "start": 0,
+              "end": 1.12
+            },
+            {
+              "phase": "Approach / focus",
+              "start": 1.12,
+              "end": 2.93
+            },
+            {
+              "phase": "Hold for visitor",
+              "start": 2.93,
+              "end": 4.5
+            }
+          ],
+          "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+          "camera_executable_status": "NOT_CERTIFIED_SEMANTIC_LOCATOR_OR_PATH",
+          "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+          "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+          "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+          "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+        },
+        "geography": {
+          "place_id": "event:w24-s3",
+          "location_as_supplied": "Apartment",
+          "model_status": "BLOCKING_ONLY",
+          "primary_asset": "set_apartment",
+          "source_unit": "w24"
+        },
+        "state_id": "state:w24-s3",
+        "camera": {
+          "status": "BOUNDS_BLOCKING_DRAFT",
+          "asset": "set_apartment",
+          "source": {
+            "style": "Observation / context",
+            "duration_seconds": 4.5,
+            "easing": "smoothstep",
+            "lens_fov_deg": 47,
+            "keyframes": [
+              {
+                "time": 0,
+                "azimuth_rad": 0.65,
+                "elevation_rad": 0.42,
+                "distance_radius": 2.35,
+                "target_normalized": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "time": 2.9250000000000003,
+                "azimuth_rad": 0.25,
+                "elevation_rad": 0.24,
+                "distance_radius": 1.65,
+                "target_normalized": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "time": 4.5,
+                "azimuth_rad": 0.25,
+                "elevation_rad": 0.24,
+                "distance_radius": 1.65,
+                "target_normalized": [
+                  0,
+                  0,
+                  0
+                ]
+              }
+            ],
+            "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+            "reduced_motion": "Cut directly to final keyframe."
+          },
+          "collision_certified": false,
+          "semantic_locator": null,
+          "transition": "CUT_AFTER_READY",
+          "reduced_motion": "final keyframe"
+        },
+        "interaction": {
+          "title_gate": "w24",
+          "discover": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+          "next": "w24-s4",
+          "previous": "w24-s2",
+          "related": [],
+          "object_binding": "REVIEW_REQUIRED",
+          "return_policy": "restore prior event and camera; no implicit next"
+        },
+        "audio": {
+          "direction": "Neutral ambience appropriate to a reviewed set; no film score.",
+          "audio_asset": null,
+          "default": "silent",
+          "rights": "original or cleared only",
+          "mix": "voice optional; no autoplay"
+        },
+        "production_status": "NOT_RELEASE_READY"
+      },
+      "external_source_evidence": {
+        "url": "https://lumiere-a.akamaihd.net/v1/documents/black_widow_production_notes_final_06-18-21_bf74ed57.pdf#page=14",
+        "page_section": "Yelena’s Budapest Apartment",
+        "line_reference": "183-185",
+        "evidence": "Official production notes identify the Budapest apartment set and say Natasha’s arrival leads into the sisters’ fight.",
+        "R15_location_cue": "Apartment",
+        "scope_limit": "The artwork uses provisional open-top diorama set dressing and does not claim an exact replica of the production set."
+      }
+    }
+  ]
+}
