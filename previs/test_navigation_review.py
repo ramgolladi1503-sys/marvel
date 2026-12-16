@@ -1,39 +1,130 @@
-"""Exercise every declared edge through the review shell on loopback."""
+"""Exercise the private study-board router and permission gates in Chrome."""
+from functools import partial
+from http.server import ThreadingHTTPServer, SimpleHTTPRequestHandler
 from pathlib import Path
-from playwright.sync_api import sync_playwright
+from threading import Thread
+import hashlib
 import json
-R=Path(__file__).resolve().parents[1]
-edges=json.loads((R/'docs/preproduction/TRANSITIONS.json').read_text())
-rows=[]
-with sync_playwright() as pw:
- b=pw.chromium.launch(executable_path='/Applications/Google Chrome.app/Contents/MacOS/Google Chrome',headless=True)
- page=b.new_page(viewport={'width':1440,'height':900},reduced_motion='reduce')
- page.goto('http://127.0.0.1:8767/previs/navigation-review.html')
- page.wait_for_function('window.navReview')
- page.check('#reduced')
- # Exercise actual controls in the rendered screen iframe.
- page.frame_locator('#stage iframe').locator('[data-edge="01-01"]').click()
- page.wait_for_function("navReview.state()==='02'")
- page.frame_locator('#stage iframe').locator('[data-edge="02-01"]').click()
- page.wait_for_function("navReview.state()==='03'")
- # Explicitly confirm cancellation leaves permissions unchanged.
- assert page.evaluate("navReview.jump('14')")
- assert not page.evaluate("navReview.navigate('14-01')")
- assert page.evaluate("navReview.jump('04')")
- page.locator('#permissions input').first.check()
- assert page.evaluate("navReview.navigate('04-02')")
- page.select_option('#title','w1')
- assert page.evaluate("navReview.jump('14')")
- assert not page.evaluate("navReview.navigate('14-01')")
- assert page.evaluate("navReview.jump('04')")
- page.locator('#permissions input').first.check()
- assert page.evaluate("navReview.navigate('04-01')")
- for edge in edges:
-  assert page.evaluate('(id)=>navReview.jump(id)',edge['source'])
-  result=page.evaluate('(id)=>navReview.navigate(id)',edge['id'])
-  assert result,edge
-  assert page.evaluate('navReview.state()')==edge['destination'],edge
-  rows.append({'edge':edge['id'],'source':edge['source'],'destination':edge['destination'],'status':'REDUCED_MOTION_REVIEW_PASS'})
- b.close()
-(R/'docs/preproduction/qa/NAVIGATION_REVIEW_TEST.json').write_text(json.dumps({'edges':rows,'permissionCancelTest':'PASS','renderedControlClicks':'PASS','scope':'Review shell board navigation, reduced motion. Cinematic rail fidelity remains unverified.'},indent=2))
-print('Verified',len(rows),'review navigation edges')
+from playwright.sync_api import sync_playwright
+
+ROOT = Path(__file__).resolve().parents[1]
+BASE = ROOT / 'docs/preproduction'
+CHROME = '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'
+
+
+class Quiet(SimpleHTTPRequestHandler):
+    def log_message(self, *_):
+        pass
+
+
+def sha(path):
+    with path.open('rb') as stream:
+        return hashlib.file_digest(stream, 'sha256').hexdigest()
+
+
+def main():
+    edges = json.loads((BASE / 'TRANSITIONS.json').read_text())
+    rows, checks = [], {}
+    with ThreadingHTTPServer(('127.0.0.1', 0), partial(Quiet, directory=str(ROOT))) as server:
+        thread = Thread(target=server.serve_forever, daemon=True)
+        thread.start()
+        try:
+            with sync_playwright() as pw:
+                browser = pw.chromium.launch(executable_path=CHROME, headless=True)
+                try:
+                    page = browser.new_page(viewport={'width': 1440, 'height': 900}, reduced_motion='reduce')
+                    errors = []
+                    page.on('pageerror', lambda error: errors.append(str(error)))
+                    page.goto(f'http://127.0.0.1:{server.server_port}/previs/navigation-review.html')
+                    page.wait_for_function("window.navReview && navReview.state()==='01' && !navReview.isBusy() && document.querySelector('#stage iframe:not(.next)')?.src.includes('/screens/01/study.html')")
+                    assert '/screens/01/study.html' in page.locator('#stage iframe').get_attribute('src')
+                    checks['revisedBoard'] = True
+                    page.frame_locator('#stage iframe').locator('[data-edge="01-01"]').click()
+                    page.wait_for_function("navReview.state()==='02' && !navReview.isBusy()")
+                    page.frame_locator('#stage iframe').locator('[data-edge="02-01"]').click()
+                    page.wait_for_function("navReview.state()==='03' && !navReview.isBusy()")
+                    checks['renderedControls'] = True
+                    assert not page.evaluate("navReview.jump('15')")
+                    page.select_option('#title', 'w39.1')
+                    assert not page.evaluate("navReview.jump('15')")
+                    page.locator('#permissions').wait_for()
+                    page.get_by_role('button', name='Cancel', exact=True).click()
+                    assert page.evaluate("navReview.state()") == '03'
+                    assert not page.evaluate("navReview.hasGrant('w39.1')")
+                    checks['cancelPreservesStateAndPermissions'] = True
+
+                    def permit():
+                        box = page.locator('#permissions')
+                        if box.is_visible():
+                            for checkbox in box.locator('input[type=checkbox]').all():
+                                checkbox.check()
+                            box.get_by_role('button', name='Allow checked titles').click()
+                            page.wait_for_function('!navReview.isBusy()')
+
+                    def jump(target):
+                        ok = page.evaluate('(id)=>navReview.jump(id)', target)
+                        if not ok:
+                            permit()
+                        page.wait_for_function('(id)=>navReview.state()===id && !navReview.isBusy()', arg=target)
+
+                    jump('15')
+                    assert page.evaluate("navReview.hasGrant('w39.1')")
+                    checks['sourcePermissionBeforeHeldBoard'] = True
+                    for edge in edges:
+                        jump(edge['source'])
+                        ok = page.evaluate('(id)=>navReview.navigate(id)', edge['id'])
+                        if not ok:
+                            permit()
+                        page.wait_for_function('(id)=>navReview.state()===id && !navReview.isBusy()', arg=edge['destination'])
+                        rows.append({'edge': edge['id'], 'source': edge['source'],
+                                     'destination': edge['destination'], 'mode': edge['mode'],
+                                     'status': 'REDUCED_MOTION_ROUTING_PASS'})
+                    checks['allDeclaredRoutes'] = True
+                    # Exercise non-reduced UI previews and return restoration.
+                    page.uncheck('#reduced')
+                    page.emulate_media(reduced_motion='no-preference')
+                    jump('01')
+                    assert page.evaluate("navReview.navigate('01-01')")
+                    assert page.evaluate("navReview.navigate('02-01')")
+                    jump('14')
+                    page.select_option('#title', 'w2')
+                    assert not page.evaluate("navReview.navigate('14-01')")
+                    page.locator('#permissions').wait_for()
+                    page.get_by_role('button', name='Cancel', exact=True).click()
+                    assert page.evaluate("navReview.state()") == '14'
+                    checks['animatedPreviewAndConsentCancel'] = True
+                    jump('06')
+                    page.frame_locator('#stage iframe').locator('[data-edge="06-02"]').focus()
+                    assert page.evaluate("navReview.navigate('06-02')")
+                    assert page.evaluate("navReview.navigate('07-03')")
+                    assert page.locator('#stage iframe').evaluate(
+                        "(f) => f.contentDocument.activeElement?.dataset.edge") == '06-02'
+                    checks['restoredBoardFocus'] = True
+                    page.select_option('#title', 'w1')
+                    page.locator('#grant').click()
+                    page.locator('#spatial').click()
+                    assert page.get_by_role('link', name='Open general spatial review hub').is_visible()
+                    page.locator('#spatial-links a').nth(1).wait_for()
+                    links = page.locator('#spatial-links a').all()
+                    assert len(links) >= 2
+                    assert all('w1-' in link.inner_text() for link in links[1:])
+                    checks['spatialLinksExplicit'] = True
+                    assert not errors, errors
+                    checks['noPageErrors'] = True
+                    result = {'status': 'PASS', 'browser': browser.version, 'checks': checks,
+                              'scope': 'Private study-board UI routing. No cinematic camera or production approval.',
+                              'sources': {str(p.relative_to(ROOT)): sha(p) for p in [
+                                  ROOT / 'previs/navigation-review.js', ROOT / 'previs/navigation-review.html',
+                                  BASE / 'SCREEN_STUDIES.json', BASE / 'TRANSITIONS.json']},
+                              'edges': rows}
+                    (BASE / 'qa/NAVIGATION_REVIEW_TEST.json').write_text(json.dumps(result, indent=2) + '\n')
+                    print('PASS', len(rows), 'routes', checks)
+                finally:
+                    browser.close()
+        finally:
+            server.shutdown()
+            thread.join(timeout=5)
+
+
+if __name__ == '__main__':
+    main()

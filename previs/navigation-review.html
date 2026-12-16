@@ -1,14 +1,20 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Loreverse navigation review</title>
 <style>
-*{box-sizing:border-box}body{margin:0;background:#050811;color:#f3ecdb;font:15px system-ui}header,aside,footer{padding:12px 18px;border-bottom:1px solid #695732}h1{font:22px Georgia;margin:0;color:#e2b867}main{display:grid;grid-template-columns:minmax(230px,26%) 1fr;min-height:80vh}aside{border-right:1px solid #695732}button,select{font:inherit;color:inherit;background:#132033;border:1px solid #657385;border-radius:4px;padding:8px;max-width:100%}button{cursor:pointer}button:focus-visible,select:focus-visible{outline:2px solid #77dcf4}#choices{display:grid;gap:5px;margin:12px 0}#stage{position:relative;min-height:480px;overflow:hidden}iframe{border:0;width:100%;height:75vh;display:block}.next{position:absolute;inset:0;opacity:0;pointer-events:none}.next.ready{opacity:1}.transition{transition:opacity var(--duration,180ms) ease-in-out}.muted{color:#afbdc9;font-size:12px}label{display:block;margin:8px 0}#permissions{max-height:240px;overflow:auto}#status{color:#8ce2e5}#stage.spatial iframe{height:75vh}@media(max-width:720px){main{grid-template-columns:1fr}aside{border-right:0}iframe{height:65vh}}
-</style>
-<header><h1>LOREVERSE · Navigation review</h1><span class="muted">Private pre-production · proposed interactions</span></header>
-<main><aside><label>Review screen <select id="screen"></select></label><label>Source title <select id="title"><option value="">Choose a title</option></select></label>
-<label>Realm study <select id="realm"><option value="asgard">Asgard</option><option value="wakanda">Wakanda</option><option value="manhattan">New York · 2012</option></select></label>
+*{box-sizing:border-box}body{margin:0;background:#050811;color:#f3ecdb;font:15px system-ui}header,aside,footer{padding:12px 18px;border-bottom:1px solid #695732}h1{font:22px Georgia;margin:0;color:#e2b867}main{display:grid;grid-template-columns:minmax(240px,26%) minmax(0,1fr);min-height:80vh}aside{border-right:1px solid #695732}button,select{font:inherit;color:inherit;background:#132033;border:1px solid #657385;border-radius:4px;padding:8px;max-width:100%}button{cursor:pointer}button:focus-visible,select:focus-visible{outline:2px solid #77dcf4}#choices{display:grid;gap:5px;margin:12px 0}#stage{position:relative;min-height:480px;overflow:hidden}iframe{border:0;width:100%;height:75vh;display:block;background:#050811}.next{position:absolute;inset:0;opacity:0;pointer-events:none}.next.ready{opacity:1}.next.panel{transform:translateX(8%)}.next.panel.ready{transform:translateX(0)}.next.rail{transform:scale(1.025);transform-origin:center}.next.rail.ready{transform:scale(1)}.next.animate{transition:opacity var(--duration,180ms) ease-in-out,transform var(--duration,180ms) ease-in-out}.muted{color:#afbdc9;font-size:12px}label{display:block;margin:8px 0}#permissions{max-height:240px;overflow:auto;border:1px solid #695732;padding:10px}#status{color:#8ce2e5}#spatial-links{display:grid;gap:6px}a{color:#8ce2e5}[hidden]{display:none!important}@media(prefers-reduced-motion:reduce){.next.animate{transition:none}}@media(max-width:720px){main{grid-template-columns:1fr}aside{border-right:0}iframe{height:65vh}}
+</style></head><body>
+<header><h1>LOREVERSE · Navigation review</h1><span class="muted">Private study boards · proposed UI behavior</span></header>
+<main><aside>
+<label>Review screen <select id="screen"></select></label>
+<label>Source title <select id="title"><option value="">Choose a title</option></select></label>
+<button id="grant">Grant selected title</button>
 <div id="permissions" hidden></div><div id="choices"></div>
 <label><input type="checkbox" id="reduced"> Reduce motion</label>
-<button id="spatial">Open linked spatial study</button> <button id="board">Screen board</button>
-<p id="status" role="status">Loading contracts</p><p class="muted">Screen selector is for production review. Story reveal requires title permission.</p>
-</aside><section id="stage" aria-label="Current proposed screen"><iframe id="current" title="Current screen"></iframe></section></main>
-<footer class="muted">Review prototype · source IDs and proposed timing retained</footer><script src="navigation-review.js"></script></html>
+<button id="spatial">Browse spatial review hub</button> <button id="board">Reload study board</button>
+<div id="spatial-links"></div>
+<p id="status" role="status">Loading contracts</p>
+<p class="muted">Held images require permission for their own source title. Screen selection is for review. Transitions demonstrate UI motion and routing only.</p>
+</aside><section id="stage" aria-label="Current proposed screen"><iframe id="current" title="Current study screen"></iframe></section></main>
+<footer class="muted">Review prototype · source IDs and proposed timing retained</footer>
+<script src="navigation-review.js"></script></body></html>

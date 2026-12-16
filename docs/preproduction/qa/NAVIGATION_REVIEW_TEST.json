@@ -1,649 +1,773 @@
 {
+  "status": "PASS",
+  "browser": "159.0.8154.59",
+  "checks": {
+    "revisedBoard": true,
+    "renderedControls": true,
+    "cancelPreservesStateAndPermissions": true,
+    "sourcePermissionBeforeHeldBoard": true,
+    "allDeclaredRoutes": true,
+    "animatedPreviewAndConsentCancel": true,
+    "restoredBoardFocus": true,
+    "spatialLinksExplicit": true,
+    "noPageErrors": true
+  },
+  "scope": "Private study-board UI routing. No cinematic camera or production approval.",
+  "sources": {
+    "previs/navigation-review.js": "0478adfdeb61136b1d3779546a092ee4d017db7e8b2a278943e489e5a5949c82",
+    "previs/navigation-review.html": "e404129b972b903866f1fad19f3fba717045076753f501880053fc9b261278ae",
+    "docs/preproduction/SCREEN_STUDIES.json": "bf90e2c72d77806bacec9c09ec93b0487f7eba149083251d5724f2496f4e6d75",
+    "docs/preproduction/TRANSITIONS.json": "98313afe2c5f5f6d68ee11f9da519464df147716ecbc89f4d9ea7d93c033f0d4"
+  },
   "edges": [
     {
       "edge": "01-01",
       "source": "01",
       "destination": "02",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "rail",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "01-02",
       "source": "01",
       "destination": "03",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "cut",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "02-01",
       "source": "02",
       "destination": "03",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "consent",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "02-02",
       "source": "02",
       "destination": "03",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "cut",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "03-01",
       "source": "03",
       "destination": "06",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "cut",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "03-02",
       "source": "03",
       "destination": "04",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "cut",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "03-03",
       "source": "03",
       "destination": "04",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "consent",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "03-04",
       "source": "03",
       "destination": "06",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "cut",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "04-01",
       "source": "04",
       "destination": "06",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "consent",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "04-02",
       "source": "04",
       "destination": "03",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "restore",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "05-01",
       "source": "05",
       "destination": "16",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "cut",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "05-02",
       "source": "05",
       "destination": "03",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "cut",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "05-03",
       "source": "05",
       "destination": "36",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "cut",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "06-01",
       "source": "06",
       "destination": "08",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "cut",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "06-02",
       "source": "06",
       "destination": "07",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "cut",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "06-03",
       "source": "06",
       "destination": "12",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "panel",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "06-04",
       "source": "06",
       "destination": "22",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "panel",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "06-05",
       "source": "06",
       "destination": "24",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "panel",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "06-06",
       "source": "06",
       "destination": "26",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "panel",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "06-07",
       "source": "06",
       "destination": "05",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "cut",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "07-01",
       "source": "07",
       "destination": "09",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "rail",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "07-02",
       "source": "07",
       "destination": "25",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "cut",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "07-03",
       "source": "07",
       "destination": "06",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "restore",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "08-01",
       "source": "08",
       "destination": "09",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "cut",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "08-02",
       "source": "08",
       "destination": "06",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "restore",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "09-01",
       "source": "09",
       "destination": "10",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "rail",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "09-02",
       "source": "09",
       "destination": "12",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "cut",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "09-03",
       "source": "09",
       "destination": "06",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "restore",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "10-01",
       "source": "10",
       "destination": "11",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "rail",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "10-02",
       "source": "10",
       "destination": "09",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "restore",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "10-03",
       "source": "10",
       "destination": "31",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "recovery",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "11-01",
       "source": "11",
       "destination": "17",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "panel",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "11-02",
       "source": "11",
       "destination": "13",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "cut",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "11-03",
       "source": "11",
       "destination": "15",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "cut",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "11-04",
       "source": "11",
       "destination": "06",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "panel",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "12-01",
       "source": "12",
       "destination": "13",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "cut",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "12-02",
       "source": "12",
       "destination": "26",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "panel",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "12-03",
       "source": "12",
       "destination": "06",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "restore",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "13-01",
       "source": "13",
       "destination": "14",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "cut",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "13-02",
       "source": "13",
       "destination": "21",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "cut",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "13-03",
       "source": "13",
       "destination": "12",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "restore",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "14-01",
       "source": "14",
       "destination": "15",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "consent",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "14-02",
       "source": "14",
       "destination": "13",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "restore",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "15-01",
       "source": "15",
       "destination": "16",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "rail",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "15-02",
       "source": "15",
       "destination": "17",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "panel",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "15-03",
       "source": "15",
       "destination": "32",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "recovery",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "16-01",
       "source": "16",
       "destination": "17",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "cut",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "16-02",
       "source": "16",
       "destination": "19",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "rail",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "16-03",
       "source": "16",
       "destination": "33",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "restore",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "17-01",
       "source": "17",
       "destination": "18",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "consent",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "17-02",
       "source": "17",
       "destination": "24",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "cut",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "17-03",
       "source": "17",
       "destination": "28",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "panel",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "17-04",
       "source": "17",
       "destination": "16",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "restore",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "18-01",
       "source": "18",
       "destination": "19",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "rail",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "18-02",
       "source": "18",
       "destination": "25",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "cut",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "18-03",
       "source": "18",
       "destination": "17",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "restore",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "19-01",
       "source": "19",
       "destination": "15",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "rail",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "19-02",
       "source": "19",
       "destination": "20",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "cut",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "19-03",
       "source": "19",
       "destination": "33",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "restore",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "19-04",
       "source": "19",
       "destination": "29",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "cut",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "20-01",
       "source": "20",
       "destination": "14",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "cut",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "20-02",
       "source": "20",
       "destination": "19",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "restore",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "21-01",
       "source": "21",
       "destination": "15",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "cut",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "21-02",
       "source": "21",
       "destination": "13",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "restore",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "22-01",
       "source": "22",
       "destination": "23",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "cut",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "22-02",
       "source": "22",
       "destination": "06",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "restore",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "23-01",
       "source": "23",
       "destination": "14",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "cut",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "23-02",
       "source": "23",
       "destination": "22",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "cut",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "23-03",
       "source": "23",
       "destination": "06",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "restore",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "24-01",
       "source": "24",
       "destination": "14",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "cut",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "24-02",
       "source": "24",
       "destination": "25",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "cut",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "24-03",
       "source": "24",
       "destination": "06",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "restore",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "25-01",
       "source": "25",
       "destination": "14",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "rail",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "25-02",
       "source": "25",
       "destination": "06",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "restore",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "26-01",
       "source": "26",
       "destination": "13",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "cut",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "26-02",
       "source": "26",
       "destination": "09",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "cut",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "26-03",
       "source": "26",
       "destination": "23",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "cut",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "26-04",
       "source": "26",
       "destination": "24",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "cut",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "26-05",
       "source": "26",
       "destination": "33",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "restore",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "27-01",
       "source": "27",
       "destination": "13",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "cut",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "27-02",
       "source": "27",
       "destination": "06",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "restore",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "28-01",
       "source": "28",
       "destination": "17",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "restore",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "28-02",
       "source": "28",
       "destination": "16",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "restore",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "29-01",
       "source": "29",
       "destination": "27",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "cut",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "29-02",
       "source": "29",
       "destination": "06",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "panel",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "29-03",
       "source": "29",
       "destination": "13",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "rail",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "30-01",
       "source": "30",
       "destination": "05",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "cut",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "30-02",
       "source": "30",
       "destination": "06",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "panel",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "30-03",
       "source": "30",
       "destination": "36",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "panel",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "31-01",
       "source": "31",
       "destination": "10",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "recovery",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "31-02",
       "source": "31",
       "destination": "33",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "restore",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "31-03",
       "source": "31",
       "destination": "34",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "restore",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "32-01",
       "source": "32",
       "destination": "28",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "panel",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "32-02",
       "source": "32",
       "destination": "19",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "rail",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "32-03",
       "source": "32",
       "destination": "33",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "restore",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "33-01",
       "source": "33",
       "destination": "16",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "restore",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "33-02",
       "source": "33",
       "destination": "06",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "panel",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "33-03",
       "source": "33",
       "destination": "30",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "panel",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "34-01",
       "source": "34",
       "destination": "15",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "consent",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "34-02",
       "source": "34",
       "destination": "31",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "recovery",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "34-03",
       "source": "34",
       "destination": "36",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "panel",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "35-01",
       "source": "35",
       "destination": "17",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "panel",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "35-02",
       "source": "35",
       "destination": "19",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "rail",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "35-03",
       "source": "35",
       "destination": "06",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "panel",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "36-01",
       "source": "36",
       "destination": "33",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "restore",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "36-02",
       "source": "36",
       "destination": "03",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "restore",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     },
     {
       "edge": "36-03",
       "source": "36",
       "destination": "06",
-      "status": "REDUCED_MOTION_REVIEW_PASS"
+      "mode": "panel",
+      "status": "REDUCED_MOTION_ROUTING_PASS"
     }
-  ],
-  "permissionCancelTest": "PASS",
-  "renderedControlClicks": "PASS",
-  "scope": "Review shell board navigation, reduced motion. Cinematic rail fidelity remains unverified."
+  ]
 }
