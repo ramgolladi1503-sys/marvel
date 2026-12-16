@@ -44,8 +44,10 @@ def main():
             page.locator('#stop-cuts').click()
             assert 'limited to cuts' in page.locator('#cut-status').inner_text()
             result['checks']['timedCutsPauseAndStop']=True
-            page.locator('#sound').click()
-            page.locator('#audio').wait_for(state='visible')
+            with page.expect_response(lambda r: 'cinematic-audio/' in r.url) as legacy_score:
+                page.locator('#sound').click()
+            assert legacy_score.value.ok
+            page.wait_for_function("document.querySelector('#audio').src.startsWith('blob:')")
             previous_audio=page.locator('#audio').get_attribute('src')
             with page.expect_response(lambda r: 'cinematic-reels/w1.m4a' in r.url) as reel:
                 page.locator('#reel').click()

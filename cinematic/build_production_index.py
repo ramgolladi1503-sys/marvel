@@ -166,7 +166,8 @@ def build():
     catalog={'version':1,'coverage':coverage_summary,'scope':'Private review. All imagery and timing remain proposed unless separately approved.',
         'sources':{p:digest(p) for p in SOURCES+[CAPTURES,ADDENDA,SCORE_MANIFEST,REEL_MANIFEST]},
         'paths':[{'id':p['id'],'title':p['title'],'events':len(p['events']),
-                  'sha256':hashlib.sha256(encode(p).encode()).hexdigest()} for p in paths.values()],
+                  'sha256':hashlib.sha256(encode(p).encode()).hexdigest(),
+                  'reelEditorialEvents':p['reelEditorialEvents']} for p in paths.values()],
         'screens':screens,'transitions':transitions,
         'counts':{'paths':len(paths),'events':len(events_seen),'panels':sum(len(e['panels']) for p in paths.values() for e in p['events']),
                   'screens':len(screens),'transitions':len(transitions)}}

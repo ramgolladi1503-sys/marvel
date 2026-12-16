@@ -37,6 +37,7 @@ def main():
         findings={r['eventId']:r for r in audit['reviewRecords']}
         package=load(file(audit['packageManifest']))
         candidates={r['eventId']:r for r in package['records']}
+        if set(findings)!=set(candidates):raise ValueError('Review IDs differ from package')
         for row in audit['records']:
             eid=row['eventId'];finding=findings[eid]
             if (finding['decision']!='ELIGIBLE_HOLD' or finding['flagReview']!='PASS'
@@ -51,6 +52,14 @@ def main():
         data=load(p)
         if data['id']!=path['id'] or len(data['events'])!=path['events']:raise ValueError('Path mismatch')
         reel=file(data['reel'])
+        if data.get('reelEditorialEvents') != path.get('reelEditorialEvents'):
+            raise ValueError('Reel score list mismatch: '+path['id'])
+        reel_manifest=load(ROOT/'docs/preproduction/cinematic-reels/manifest.json')
+        reel_row=next((r for r in reel_manifest['paths'] if r['pathId']==path['id']),None)
+        if reel_row is None or reel_row.get('editorialEvents',[])!=path['reelEditorialEvents']:
+            raise ValueError('Reel manifest mismatch: '+path['id'])
+        if path['reelEditorialEvents'] and reel_row.get('sha256')!=data['reelSha256']:
+            raise ValueError('Reel manifest hash mismatch: '+path['id'])
         if args.verify_media and sha(reel)!=data['reelSha256']:raise ValueError('Reel hash: '+path['id'])
         for event in data['events']:
             eid=event['id']
