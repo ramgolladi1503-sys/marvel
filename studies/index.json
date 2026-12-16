@@ -1,13 +1,13 @@
 {
   "scope": "Additional private studies. Hashes bind local files at indexing time. Stored browser evidence is not rerun by this index.",
-  "studyRevisions": 19,
+  "studyRevisions": 21,
   "uniqueEvents": 10,
   "approved": 0,
   "sharedFiles": {
     "interaction.js": "7c92c1a5430932c9deba4e6d0ae19d3825dbeeaafdef9fc50363c8607d88f75e",
-    "interaction_contracts.json": "6ea9604308731492d2bb88a16db74e1ba10c2b6fea05c2e0a8c9e3838aac4d38",
+    "interaction_contracts.json": "aa7ea45189fe5fe439dd567f27ac06bb70b23553ef6e9df24d6fe22d594c2a4e",
     "camera_contracts.json": "1435de01e7d2d9c03db2975fb6bf66781cfdcfbd805576a3ae49dd152f7bbb1c",
-    "revisions.json": "fe8366bfbacc76a1c8d0b969866c0da00946b76566145a3251c242c5029f7cd8"
+    "revisions.json": "b668e82b11867d0317d12efc13969ad387993939578d27681414ebeb57b03c9e"
   },
   "studies": [
     {
@@ -217,6 +217,99 @@
         "captures/asgard-w4-9-r2/03.png": {
           "sha256": "55410605208884d9795f6f794c6595b7c340edae38be1f70f4a4de980eec6683",
           "bytes": 960919
+        }
+      },
+      "supersededBy": "asgard-w4-9-r3",
+      "interactionAvailable": true
+    },
+    {
+      "id": "asgard-w4-9-r3",
+      "eventId": "w4-9",
+      "status": "HOLD",
+      "limitations": [
+        "Architecture and bridge states are interpretive studies",
+        "State comparison requires an explicit visitor action",
+        "No animated event or character performance",
+        "Visual approval pending"
+      ],
+      "webglGeometry": {
+        "primitives": 49,
+        "triangles": 272636,
+        "embeddedImages": 8,
+        "normalMappedMaterials": 4
+      },
+      "files": {
+        "source.json": {
+          "sha256": "c41b3ed9eba41946328b9e8cd8a2223950d3e85ebc549c169faeed159b399d0b",
+          "bytes": 7382
+        },
+        "build.py": {
+          "sha256": "eb1bf67bfbbe1cc22df817a7ec29bb4e9f8a729cb8f83055a2579774423101c5",
+          "bytes": 923
+        },
+        "webgl.glb": {
+          "sha256": "bf2f8823b8edcf051f9c72c57d3f9a1e0337ce2d240fd4498752cda865c6ecdf",
+          "bytes": 10432352
+        },
+        "webgl.json": {
+          "sha256": "75c227bbb026e7d0701f735abb66d3a42f5fbf33096185de8fad96f239ced044",
+          "bytes": 261
+        },
+        "preview.png": {
+          "sha256": "0d3ade157f1d3e9005820725a21e18bb9f9f7376c007443b64d65f1fec8685a7",
+          "bytes": 1250593
+        },
+        "webgl-screenshot.png": {
+          "sha256": "19c501dae47564f43935317d66fef10ede59d606513d009322452298419dfd52",
+          "bytes": 685374
+        },
+        "webgl-evidence.json": {
+          "sha256": "8725779c480f35a7a535281ddfca4c87721bc1a0996bc3ac6f22aa21b2ca9053",
+          "bytes": 486
+        },
+        "view.html": {
+          "sha256": "7de26e62feda6436c703332e999474da0abef9ffc5161543f474d82338cc596b",
+          "bytes": 1110
+        },
+        "view.js": {
+          "sha256": "646d41d817e478d85ce864ea8a5f186b3c6a87ea4b0a34ed2bd0e661cc89f17b",
+          "bytes": 5339
+        },
+        "capture.py": {
+          "sha256": "50e616379d399388efcf1da92839f4521273e4460353b4d8f19ff5963c52dd2c",
+          "bytes": 2406
+        },
+        "asgard.blend": {
+          "sha256": "298781956aece754ec0a8802d682220a86b6c12af11f9718257b6acaccd13f13",
+          "bytes": 8110789
+        },
+        "asgard-severed.glb": {
+          "sha256": "3d7c97e201e1552be72d028f58ceba00ed95eec10e4817353fb74e430e88f463",
+          "bytes": 10413108
+        },
+        "camera.json": {
+          "sha256": "d0603be4ef262dd59756285e79c50d2a25cd92d8b966a46f7742c8a6ecbe4d4e",
+          "bytes": 659
+        },
+        "captures/asgard-w4-9-r3/manifest.json": {
+          "sha256": "a517180243a8a1123d76a641c89c2d68d6044c83e953876f50003e628de5488d",
+          "bytes": 2688
+        },
+        "captures/asgard-w4-9-r3/01.png": {
+          "sha256": "19c501dae47564f43935317d66fef10ede59d606513d009322452298419dfd52",
+          "bytes": 685374
+        },
+        "captures/asgard-w4-9-r3/02.png": {
+          "sha256": "9248c7a436cdaa3d87eccfbbae3f017ce17e086934f99e68638eae25dd18b1db",
+          "bytes": 918025
+        },
+        "captures/asgard-w4-9-r3/03.png": {
+          "sha256": "a65df11992dd2b2e494998c5661275482806dedab23219951e5f8de25e137097",
+          "bytes": 964808
+        },
+        "states.json": {
+          "sha256": "f1322940f9680f2d3db5b56d65a0e395985e4f536845abefa52aa53b668ddace",
+          "bytes": 362
         }
       },
       "interactionAvailable": true
@@ -1819,6 +1912,95 @@
         "captures/wakanda-w18-1-r2/03.png": {
           "sha256": "638d1b00db734e32bd11276e0a561a606707f54abe9e9168a3b501e4ad92e512",
           "bytes": 257325
+        }
+      },
+      "supersededBy": "wakanda-w18-1-r3",
+      "interactionAvailable": true
+    },
+    {
+      "id": "wakanda-w18-1-r3",
+      "eventId": "w18-1",
+      "status": "HOLD",
+      "limitations": [
+        "Valley and architecture are authored interpretations of inherited terrain",
+        "Grove and terrain are stylized; platform framing and landscape revised",
+        "No coronation actors or ritual action",
+        "Visual approval pending"
+      ],
+      "webglGeometry": {
+        "primitives": 16,
+        "triangles": 247878,
+        "embeddedImages": 8,
+        "normalMappedMaterials": 4
+      },
+      "files": {
+        "source.json": {
+          "sha256": "4b7b3f57e4b92c6eeebd02bb4aaa5d8f2b664fdce633dd0151421fe97845970b",
+          "bytes": 10060
+        },
+        "build.py": {
+          "sha256": "f0a213dfec5adb4e09d55853b00727d8fcdea55e11fdc56c63a5cf48c054e543",
+          "bytes": 6321
+        },
+        "webgl.glb": {
+          "sha256": "cd5efd77787023d130a85ffeb2012836456b80f49769c80dc1ff3aa7d5dad218",
+          "bytes": 12849436
+        },
+        "webgl.json": {
+          "sha256": "70a2da2c4d500dfc4b4a771f8a00dd57c2f5c7b1d112839059199cc1dcf7201f",
+          "bytes": 258
+        },
+        "preview.png": {
+          "sha256": "c88f6e36e54d65c07da88f75d264bb066f7ab4b9e44ce13eee6528fa766ee1d6",
+          "bytes": 1559705
+        },
+        "webgl-screenshot.png": {
+          "sha256": "90ade5381924fe37d1de22e0a4fda16762064a0b5ff3ebc2b774e07877ecfcfb",
+          "bytes": 408034
+        },
+        "webgl-evidence.json": {
+          "sha256": "2db9c2e28c7fb78a7ae78aea5341ad1d069f474ccbadf8b0beace7005b260c74",
+          "bytes": 482
+        },
+        "view.html": {
+          "sha256": "e21ed647cd10996d6aaaa7ae76fee028535d9200b8991c3fd8222580c967f1d9",
+          "bytes": 986
+        },
+        "view.js": {
+          "sha256": "0903838d55503ed0a1a58600969cb2c65a48e0066728cafc7636fdafca8633aa",
+          "bytes": 4017
+        },
+        "capture.py": {
+          "sha256": "db5042c6afe3768cad96c04c8597ad30ea65a5ea3db29c841ff5938575a2cacc",
+          "bytes": 2408
+        },
+        "wakanda.blend": {
+          "sha256": "e7887b57b38fcd642c50fe81c6307c8848b5cdc529acf9a99cda8ff95ad5a2b6",
+          "bytes": 9876546
+        },
+        "export.py": {
+          "sha256": "026fd8eb0e1a2f4b2ec45625c834796771304c5fa6bc4715aae9d00a859b612b",
+          "bytes": 1417
+        },
+        "camera.json": {
+          "sha256": "fe1a024603fd45f9ffe516d0e445dff4f03cb41426dbd312baca200a22a548a6",
+          "bytes": 482
+        },
+        "captures/wakanda-w18-1-r3/manifest.json": {
+          "sha256": "6a1c2031477483830a0a9974d3198c798af6e1570a9101bf74bae8e683202e7e",
+          "bytes": 2512
+        },
+        "captures/wakanda-w18-1-r3/01.png": {
+          "sha256": "90ade5381924fe37d1de22e0a4fda16762064a0b5ff3ebc2b774e07877ecfcfb",
+          "bytes": 408034
+        },
+        "captures/wakanda-w18-1-r3/02.png": {
+          "sha256": "f5be4f3a86832c04955c849dfc099af3c1c342a00415be172ba559c8e8dd2e6b",
+          "bytes": 414819
+        },
+        "captures/wakanda-w18-1-r3/03.png": {
+          "sha256": "306116e4e55a4da2d08db2eb92a834378fe61f8d1c6152adc2543fcae2cc10df",
+          "bytes": 429856
         }
       },
       "interactionAvailable": true

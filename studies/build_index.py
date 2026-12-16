@@ -82,6 +82,18 @@ def build():
                 if evidence['glError'] or min(evidence['drawCalls'], evidence['triangles'], evidence['visiblePixels']) <= 0:
                     raise ValueError('Invalid capture evidence: ' + str(file))
                 optional.append(str(file.relative_to(folder)))
+        state_file = folder / 'states.json'
+        if state_file.is_file():
+            states = read(state_file)
+            if states['eventId'] != eid:
+                raise ValueError('State source mismatch: ' + folder.name)
+            optional.append('states.json')
+            for state in states['states']:
+                file = folder / state['file']
+                if not file.resolve().is_relative_to(folder.resolve()) or digest(file) != state['sha256']:
+                    raise ValueError('Invalid state asset: ' + str(file))
+                if file.name not in optional:
+                    optional.append(file.name)
         textures = [str(p.relative_to(folder)) for p in sorted((folder / 'textures').glob('*.png'))]
         for name in required + editable + exports + optional + textures:
             path = folder / name

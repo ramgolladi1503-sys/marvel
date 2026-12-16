@@ -8,7 +8,7 @@ ROOT = Path(__file__).resolve().parents[2]
 OUT = Path(__file__).with_name('worlds.json')
 WORLDS = [
     ('asgard', 'Asgard', 'w4-9', 'asgard-w4-9-r2', [0.25, 0.62], 0.50),
-    ('wakanda', 'Wakanda', 'w18-1', 'wakanda-w18-1-r2', [0.78, 0.45], 0.39),
+    ('wakanda', 'Wakanda', 'w18-1', 'wakanda-w18-1-r3', [0.78, 0.45], 0.39),
     ('new-york', 'New York 2012', 'w6-8', 'newyork-w6-s8-r2', [0.54, 0.19], 0.23),
 ]
 

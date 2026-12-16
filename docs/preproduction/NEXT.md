@@ -1,6 +1,6 @@
 # Next executable work
 
-1. Improve the opening Asgard, Wakanda and New York studies against the supplied floating-world references. Prioritize coherent silhouettes, layered terrain, detailed architecture, material variation and clean platform framing. Keep all outputs on HOLD until independent visual review.
+1. Continue improving the opening Asgard, Wakanda and New York studies against the supplied floating-world references. Prioritize coherent silhouettes, layered terrain, detailed architecture, material variation and clean platform framing. Keep all outputs on HOLD until independent visual review.
 2. Review the Stark award study for source-specific composition and cast/action fidelity. Record deficiencies before advancing other scenes.
 3. Extend source-permitted scenes in the event ledger in bounded batches. Capture actual browser frames, test interactions and update the ledger after each batch. Preserve blocked records and distinct timeline permissions.
 4. Complete the remaining screen transitions and scene-specific sound review. Run independent QA before requesting founder approval.
@@ -32,3 +32,5 @@ python3 previs/check_navigation_compositions.py
 ```
 
 Browser checks additionally require Python Playwright and local Chrome. Set `CHROME_PATH` if Chrome is installed elsewhere. Run `cinematic/test_spatial_book.py`, `previs/check_event_review.py --studies` and `previs/opening-overview/test_browser.py` with that Python environment. Reports are written under `docs/preproduction/`.
+
+The Asgard state comparison can be reproduced with `studies/test_state_comparison.py` using the Playwright environment.

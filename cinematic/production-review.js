@@ -98,6 +98,7 @@
    row.append(element('p',st.id+' · '+st.role+' · '+st.limitations.join(' ')),
     link('Open geometric viewer',local(st.viewer)), ' · ', link('Browser evidence',local(st.evidence)));
    if(st.asset)row.append(' · ',link('GLB',local(st.asset)),' · ',link('Camera contract',local(st.camera)));
+   if(st.states)row.append(' · ',link('State asset contract',local(st.states)));
    for(const frame of st.frames||[]){
     const button=element('button','Show WebGL '+frame.phase+' · '+frame.time+' s');
     button.onclick=()=>{stopCuts();showImage(frame.file,frame.sha256,s.id+' WebGL '+frame.phase)};

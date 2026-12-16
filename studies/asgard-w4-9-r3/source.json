@@ -1,0 +1,210 @@
+{
+  "eventId": "w4-9",
+  "source": {
+    "source": {
+      "id": "w4-9",
+      "unit": "w4",
+      "title": "Thor (film)",
+      "kind": "recap",
+      "order": 9,
+      "observation_index": null,
+      "source_detail": "Thor destroys the bridge",
+      "source_cue": null,
+      "source_page": 14,
+      "plot_source": "https://en.wikipedia.org/wiki/Thor_(film)#Plot",
+      "location": "Bifrost crossing, intact vs severed",
+      "direction_status": "INDIVIDUALLY_AUTHORED_PROPOSAL",
+      "model_status": "AUTHORED_STUDY",
+      "primary_asset": "asgard",
+      "related_props": [],
+      "other_associated_assets": [
+        "bifrost_observatory"
+      ],
+      "manifest_asset_associations": [
+        "asgard",
+        "bifrost_observatory"
+      ],
+      "preview": "qa/asgard.png",
+      "visible_set_policy": "Existing environment/asset study asgard; event-specific staging, continuity and locator require review.",
+      "opening_frame": "Open over Asgard's causeway, with the palace fixed as the rear landmark.",
+      "camera_movement": "Follow the bridge axis from above to a mid-height viewpoint; on reveal crossfade intact and severed geometry from the same camera pose. Do not use a light overlay as the broken model.",
+      "hold_frame": "Hold on the stated discovery or consequence, then wait for an explicit visitor action.",
+      "atmosphere": "Reduce motion and ambient sound; no gore or strobing.",
+      "visitor_action": "Click bridge to reveal the destruction; toggle before/after only within allowed history.",
+      "exit_transition": "Next → w4-10. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination).",
+      "build_requirements": "Author separate severed bridge mesh, edge debris and stable camera locator; no continuous route across the gap.",
+      "source_links": [
+        {
+          "target": "w4-10",
+          "relationship": "contributes_to",
+          "reason": null,
+          "target_unit": "w4",
+          "target_title": "Thor (film)",
+          "gate": "current_title_permission",
+          "transition": "explicit labeled connection; no auto-travel"
+        }
+      ],
+      "next": "w4-10",
+      "previous": "w4-8",
+      "return": "w4",
+      "camera_blocking": {
+        "style": "Loss / consequence",
+        "duration_seconds": 6.0,
+        "easing": "smoothstep",
+        "lens_fov_deg": 47,
+        "keyframes": [
+          {
+            "time": 0,
+            "azimuth_rad": 0.35,
+            "elevation_rad": 0.18,
+            "distance_radius": 2.2,
+            "target_normalized": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "time": 3.9000000000000004,
+            "azimuth_rad": 0.22,
+            "elevation_rad": 0.12,
+            "distance_radius": 1.42,
+            "target_normalized": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "time": 6.0,
+            "azimuth_rad": 0.22,
+            "elevation_rad": 0.12,
+            "distance_radius": 1.42,
+            "target_normalized": [
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+        "reduced_motion": "Cut directly to final keyframe."
+      },
+      "shot_beats": [
+        {
+          "phase": "Establish",
+          "start": 0,
+          "end": 1.5
+        },
+        {
+          "phase": "Approach / focus",
+          "start": 1.5,
+          "end": 3.9
+        },
+        {
+          "phase": "Hold for visitor",
+          "start": 3.9,
+          "end": 6.0
+        }
+      ],
+      "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+      "camera_executable_status": "NOT_CERTIFIED_SEMANTIC_LOCATOR_OR_PATH",
+      "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+      "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+      "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+      "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+    },
+    "geography": {
+      "place_id": "study:asgard",
+      "location_as_supplied": "Bifrost crossing, intact vs severed",
+      "model_status": "AUTHORED_STUDY",
+      "primary_asset": "asgard",
+      "source_unit": "w4"
+    },
+    "state_id": "state:w4-9",
+    "camera": {
+      "status": "BOUNDS_BLOCKING_DRAFT",
+      "asset": "asgard",
+      "source": {
+        "style": "Loss / consequence",
+        "duration_seconds": 6.0,
+        "easing": "smoothstep",
+        "lens_fov_deg": 47,
+        "keyframes": [
+          {
+            "time": 0,
+            "azimuth_rad": 0.35,
+            "elevation_rad": 0.18,
+            "distance_radius": 2.2,
+            "target_normalized": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "time": 3.9000000000000004,
+            "azimuth_rad": 0.22,
+            "elevation_rad": 0.12,
+            "distance_radius": 1.42,
+            "target_normalized": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "time": 6.0,
+            "azimuth_rad": 0.22,
+            "elevation_rad": 0.12,
+            "distance_radius": 1.42,
+            "target_normalized": [
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+        "reduced_motion": "Cut directly to final keyframe."
+      },
+      "collision_certified": false,
+      "semantic_locator": null,
+      "transition": "CUT_AFTER_READY",
+      "reduced_motion": "final keyframe"
+    },
+    "interaction": {
+      "title_gate": "w4",
+      "discover": "Click bridge to reveal the destruction; toggle before/after only within allowed history.",
+      "next": "w4-10",
+      "previous": "w4-8",
+      "related": [
+        {
+          "target": "w4-10",
+          "relationship": "contributes_to",
+          "reason": null,
+          "target_unit": "w4",
+          "target_title": "Thor (film)",
+          "gate": "current_title_permission",
+          "transition": "explicit labeled connection; no auto-travel"
+        }
+      ],
+      "object_binding": "REVIEW_REQUIRED",
+      "return_policy": "restore prior event and camera; no implicit next"
+    },
+    "audio": {
+      "direction": "Reduce motion and ambient sound; no gore or strobing.",
+      "audio_asset": null,
+      "default": "silent",
+      "rights": "original or cleared only",
+      "mix": "voice optional; no autoplay"
+    },
+    "production_status": "NOT_RELEASE_READY"
+  },
+  "limitations": [
+    "Architecture and bridge states are interpretive studies",
+    "State comparison requires an explicit visitor action",
+    "No animated event or character performance",
+    "Visual approval pending"
+  ]
+}

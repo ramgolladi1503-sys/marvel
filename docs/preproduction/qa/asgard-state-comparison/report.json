@@ -1,0 +1,46 @@
+{
+  "status": "PASS",
+  "scope": "Manual architectural state comparison only",
+  "browser": "159.0.8154.59",
+  "restored": true,
+  "frames": [
+    {
+      "state": "intact",
+      "file": "intact.png",
+      "sha256": "cc7bb84dafae833c4d7ffa64d968683526a9ea4ce40160fe9301ada51d6871b8",
+      "evidence": {
+        "eye": [
+          12.059132575988768,
+          11.658860921859741,
+          20.073484897613525
+        ],
+        "drawCalls": 49,
+        "triangles": 272636,
+        "visiblePixels": 460838,
+        "glError": 0
+      }
+    },
+    {
+      "state": "severed",
+      "file": "severed.png",
+      "sha256": "c1b7372d1b073fd4e004ad2b96d8610cbc214d193a8e1f59d671ddcaa9bc5ba1",
+      "evidence": {
+        "eye": [
+          12.059132575988768,
+          11.658860921859741,
+          20.073484897613525
+        ],
+        "drawCalls": 49,
+        "triangles": 272212,
+        "visiblePixels": 460838,
+        "glError": 0
+      }
+    }
+  ],
+  "sources": {
+    "states.json": "f1322940f9680f2d3db5b56d65a0e395985e4f536845abefa52aa53b668ddace",
+    "view.js": "646d41d817e478d85ce864ea8a5f186b3c6a87ea4b0a34ed2bd0e661cc89f17b",
+    "webgl.glb": "bf2f8823b8edcf051f9c72c57d3f9a1e0337ce2d240fd4498752cda865c6ecdf",
+    "asgard-severed.glb": "3d7c97e201e1552be72d028f58ceba00ed95eec10e4817353fb74e430e88f463"
+  }
+}

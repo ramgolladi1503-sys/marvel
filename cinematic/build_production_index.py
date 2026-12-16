@@ -81,7 +81,8 @@ def build():
         additional.setdefault(study['eventId'],[]).append({
             'id':sid,'role':'Provisional event-specific spatial study',
             'viewer':folder+'view.html','evidence':manifest_path,'limitations':study['limitations'],
-            'frames':frames,'asset':folder+'webgl.glb','camera':folder+'camera.json'})
+            'frames':frames,'asset':folder+'webgl.glb','camera':folder+'camera.json',
+            **({'states':folder+'states.json'} if 'states.json' in study['files'] else {})})
     screen_studies={s['screen']:s for s in studies['screens']}
     path_titles={p['id']:p['title'] for p in director['paths']}
     captures={}
