@@ -7701,7 +7701,16 @@
     "requiredSlots": 3,
     "approvedSlots": 0,
     "storedLegacyEvidence": null,
-    "spatialStudies": [],
+    "spatialStudies": [
+      {
+        "study": "office-w39.1-s1",
+        "viewer": "studies/office-w39.1-s1/view.html",
+        "captureManifest": "studies/office-w39.1-s1/captures/office-w39.1-s1/manifest.json",
+        "model": "studies/office-w39.1-s1/webgl.glb",
+        "camera": "studies/office-w39.1-s1/camera.json",
+        "status": "HOLD"
+      }
+    ],
     "review": "cinematic/production-review.html?event=w39.1-s1",
     "status": "HOLD"
   },

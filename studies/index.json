@@ -1,11 +1,11 @@
 {
   "scope": "Additional private studies. Hashes bind local files at indexing time. Stored browser evidence is not rerun by this index.",
-  "studyRevisions": 21,
-  "uniqueEvents": 10,
+  "studyRevisions": 22,
+  "uniqueEvents": 11,
   "approved": 0,
   "sharedFiles": {
     "interaction.js": "7c92c1a5430932c9deba4e6d0ae19d3825dbeeaafdef9fc50363c8607d88f75e",
-    "interaction_contracts.json": "aa7ea45189fe5fe439dd567f27ac06bb70b23553ef6e9df24d6fe22d594c2a4e",
+    "interaction_contracts.json": "865970f9f4ff2fb8d4d772f7681ce4a0aacc856824f82cfbbb7840862156c1fa",
     "camera_contracts.json": "1435de01e7d2d9c03db2975fb6bf66781cfdcfbd805576a3ae49dd152f7bbb1c",
     "revisions.json": "b668e82b11867d0317d12efc13969ad387993939578d27681414ebeb57b03c9e"
   },
@@ -1507,6 +1507,110 @@
         "textures/limestone.png": {
           "sha256": "2de6c60683bc196ba0cdf0b4c37052efcf8e5bb8b4226ea6e15c1f1226f4bbca",
           "bytes": 195948
+        }
+      },
+      "interactionAvailable": true
+    },
+    {
+      "id": "office-w39.1-s1",
+      "eventId": "w39.1-s1",
+      "status": "HOLD",
+      "limitations": [
+        "Office layout and cast are interpretive",
+        "No verified set replica or animated performance",
+        "Paper progress is an illustrative visual cue",
+        "Visual approval pending"
+      ],
+      "webglGeometry": {
+        "primitives": 20,
+        "triangles": 74280,
+        "embeddedImages": 4,
+        "normalMappedMaterials": 0
+      },
+      "files": {
+        "source.json": {
+          "sha256": "ff4613b17b1d79b91014a9c501d82ebd3c2b82adf4e67c5c5464c5971fdd25bb",
+          "bytes": 7041
+        },
+        "build.py": {
+          "sha256": "d7020dd25182fb81f1e053469f1dde67cdbb94407589d24eb650d053dbeaf9e4",
+          "bytes": 10430
+        },
+        "webgl.glb": {
+          "sha256": "ecb1220fb4470422bbf7ee0860b30e20d64cbaca3a7d530413d55b150d9130c3",
+          "bytes": 3784784
+        },
+        "webgl.json": {
+          "sha256": "7fcf2f956845427ed8068f8154ee0b73bdbe829fa4afb309bb34fc616dcf18f4",
+          "bytes": 251
+        },
+        "preview.png": {
+          "sha256": "ca96e2c2d1cf116c640f509e212591d28de6d08e57fd81ddd7b0684bb404417a",
+          "bytes": 1512408
+        },
+        "webgl-screenshot.png": {
+          "sha256": "eba8d8331bc96867c718d2b5448c72b5c4bed8183b9eb90420815eebc67d8cf1",
+          "bytes": 765393
+        },
+        "webgl-evidence.json": {
+          "sha256": "b8405301bfc992fbf6f1153cb2af8e224b5e0428f3a7431e67e8471f81a23be3",
+          "bytes": 479
+        },
+        "view.html": {
+          "sha256": "4dd4f12394f7cf6961ee23ae9454db858b121bbe3bb8518191cff64d0b1e8239",
+          "bytes": 986
+        },
+        "view.js": {
+          "sha256": "f53170c3f40813eac6fccca884c9e542dc382801dff567cc292806bd77e9ee04",
+          "bytes": 3997
+        },
+        "capture.py": {
+          "sha256": "2fcb2e97f334334c5417307afe2f211e4b1db438a358b8d46a1a3c8a6f9f839e",
+          "bytes": 2407
+        },
+        "office.blend": {
+          "sha256": "d9fd389441d4a21781083906fc58db53aac296fe52f0f7f7aef316f74d285433",
+          "bytes": 1937721
+        },
+        "export.py": {
+          "sha256": "1739824be991fd465546678f26f8a6090afa7ce3d85a7c882e670175300d8700",
+          "bytes": 874
+        },
+        "camera.json": {
+          "sha256": "03d3075189138f4334e92d0ce608eb728e47d7230ee3580a67ea957f49595ca5",
+          "bytes": 484
+        },
+        "captures/office-w39.1-s1/manifest.json": {
+          "sha256": "dacf5f355d1e8c0d677a795d02ca2d24b21774dee1f3855095e3b7a10cca156a",
+          "bytes": 2513
+        },
+        "captures/office-w39.1-s1/01.png": {
+          "sha256": "eba8d8331bc96867c718d2b5448c72b5c4bed8183b9eb90420815eebc67d8cf1",
+          "bytes": 765393
+        },
+        "captures/office-w39.1-s1/02.png": {
+          "sha256": "07e338289cbc1485b44fb28f28c77274bb0a48e92172952880287954fb05a714",
+          "bytes": 971367
+        },
+        "captures/office-w39.1-s1/03.png": {
+          "sha256": "322c2affa0fe886301b4e54e853a31d20242e5c7fa426cd746fe91b2c3838086",
+          "bytes": 815471
+        },
+        "textures/Jacket blue.png": {
+          "sha256": "911aeff264014a25d6b601659a0cb8bc4f9060f528688ab6da4578e470a1a442",
+          "bytes": 276912
+        },
+        "textures/Jacket teal.png": {
+          "sha256": "35683b4a6afcd0aea750bf41e1f366a9c726ab738c8780c8b20d85b11f8ee81e",
+          "bytes": 263361
+        },
+        "textures/Linoleum.png": {
+          "sha256": "fba92e23427644f3b7904a6e62718044701cfb33d65eb2d99863d2cd74150d7e",
+          "bytes": 295816
+        },
+        "textures/Walnut.png": {
+          "sha256": "46358a15028c4e84e6a22d685315273dc160fe3a445becfbcd9ad07ff7856746",
+          "bytes": 265796
         }
       },
       "interactionAvailable": true
