@@ -1,0 +1,337 @@
+{
+  "batch": "next-art-wave-20261217-15a",
+  "status": "HOLD",
+  "selection_audit": {
+    "eligible_unique_ids": [
+      "w18-s4"
+    ],
+    "excluded_ids": [
+      "w17-s6",
+      "w20-s6",
+      "w9-s4",
+      "w18-s6"
+    ]
+  },
+  "source_file_sha256": {
+    "docs/preproduction/CINEMATIC_INDEX.json": "701f99a546e4acb6a8d85829d039477632daeab15f40753d7221e70f03593462",
+    "docs/preproduction/CINEMATIC_ART_MAP.json": "2148feff575d6801b9db5756c64f8296ecb1841d0ed906f695bbc1cbd814bfd8",
+    "cinematic/blocked-scenes.json": "f2569bed55fed9e031e0b7a8456aa82e731946ea60497f00c30d3ef5a072a28b",
+    "data/R15_scene_contracts.json": "fc720a899f5af9b02560a5c980d8ee314e7e271931b19e1f16c804b65aae6ed0",
+    "data/R7_event_bill_of_materials.csv": "5f76e961a1d5eeb9616cdeca57a00696c98d6fad5b5767f5a8d8db6fc50693a6"
+  },
+  "records": [
+    {
+      "id": "w18-s4",
+      "filename": "w18-s4.png",
+      "sha256": "18b96b4aa432e2abe611f615b9631f4b22126b3fce83c75944c2532533183639",
+      "size_bytes": 2399446,
+      "dimensions_px": [
+        1672,
+        941
+      ],
+      "format": "PNG",
+      "background_corner_rgb": [
+        [
+          2,
+          5,
+          14
+        ],
+        [
+          2,
+          5,
+          14
+        ],
+        [
+          2,
+          6,
+          12
+        ],
+        [
+          2,
+          7,
+          15
+        ]
+      ],
+      "title": "Black Panther (film)",
+      "unit": "w18",
+      "source_beat": "Okoye stops a vehicle",
+      "location_cue": "Street",
+      "kind": "observation",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW",
+      "source_mapping": {
+        "R7": {
+          "event_id": "w18-s4",
+          "title": "Black Panther (film)",
+          "source_unit": "w18",
+          "source_page": "28",
+          "event": "Okoye stops a vehicle",
+          "location": "Street",
+          "primary_asset": "set_street",
+          "existing_assets": "set_street",
+          "model_status": "BLOCKING_ONLY",
+          "geometry_requirement": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+          "character_rig_status": "REVIEW_REQUIRED",
+          "animation_status": "UNBUILT",
+          "state_status": "REVIEW_REQUIRED",
+          "art_status": "NOT_APPROVED",
+          "priority": "P2"
+        },
+        "R15": {
+          "id": "w18-s4",
+          "unit": "w18",
+          "title": "Black Panther (film)",
+          "kind": "observation",
+          "order": null,
+          "observation_index": 4,
+          "source_detail": "Okoye stops a vehicle",
+          "source_cue": "Street",
+          "source_page": 28,
+          "plot_source": "https://en.wikipedia.org/wiki/Black_Panther_(film)#Plot",
+          "location": "Street",
+          "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+          "model_status": "BLOCKING_ONLY",
+          "primary_asset": "set_street",
+          "related_props": [],
+          "other_associated_assets": [],
+          "manifest_asset_associations": [],
+          "preview": "qa/set_street.png",
+          "visible_set_policy": "Provisional study set_street; not an exact set. Preview in production mode only.",
+          "opening_frame": "Start at neutral eye height, leaving room for a decision marker. Proposed context: Street.",
+          "camera_movement": "Slide laterally toward the marker; avoid lip-sync or unverified character placement. R5 blocking direction: Eye-level establishing frame; slow lateral slide toward decision marker for \u201cOkoye stops a vehicle\u201d; hold on consequence card; no new fact without permission.",
+          "hold_frame": "Reveal the recorded decision and its source-linked consequences. Source focus: Okoye stops a vehicle.",
+          "atmosphere": "Low ambience; no invented dialogue.",
+          "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+          "exit_transition": "Companion observation gallery only; Next \u2192 w18-s5. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination). Never insert into recap chronology without editorial review.",
+          "build_requirements": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+          "source_links": [],
+          "next": "w18-s5",
+          "previous": "w18-s3",
+          "return": "w18",
+          "camera_blocking": {
+            "style": "Decision / conversation",
+            "duration_seconds": 5.5,
+            "easing": "smoothstep",
+            "lens_fov_deg": 47,
+            "keyframes": [
+              {
+                "time": 0,
+                "azimuth_rad": 0.48,
+                "elevation_rad": 0.22,
+                "distance_radius": 2.1,
+                "target_normalized": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "time": 3.575,
+                "azimuth_rad": 0.1,
+                "elevation_rad": 0.12,
+                "distance_radius": 1.32,
+                "target_normalized": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "time": 5.5,
+                "azimuth_rad": 0.1,
+                "elevation_rad": 0.12,
+                "distance_radius": 1.32,
+                "target_normalized": [
+                  0,
+                  0,
+                  0
+                ]
+              }
+            ],
+            "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+            "reduced_motion": "Cut directly to final keyframe."
+          },
+          "shot_beats": [
+            {
+              "phase": "Establish",
+              "start": 0,
+              "end": 1.38
+            },
+            {
+              "phase": "Approach / focus",
+              "start": 1.38,
+              "end": 3.58
+            },
+            {
+              "phase": "Hold for visitor",
+              "start": 3.58,
+              "end": 5.5
+            }
+          ],
+          "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+          "camera_executable_status": "NOT_CERTIFIED_SEMANTIC_LOCATOR_OR_PATH",
+          "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+          "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+          "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+          "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+        },
+        "index_pointer": "/events/w18-s4",
+        "source_url": "https://en.wikipedia.org/wiki/Black_Panther_(film)#Plot"
+      },
+      "prompt_record": {
+        "status": "SUMMARY_ONLY_EXACT_PROMPT_UNAVAILABLE",
+        "description": "Horizontal open-top floating circular cutaway platform, elevated three-quarter view, rocky sidewall and cyan-left/gold-right rim on dark background. Illustrative street study of an adult stopping a vehicle. No flags, symbols, logos or text requested."
+      },
+      "limitations": [
+        "Street, vehicle and likeness are unverified illustrative placeholders.",
+        "Background corner samples may differ from target #050811.",
+        "Independent visual and rights review required."
+      ]
+    }
+  ],
+  "excluded_records": [
+    {
+      "id": "w17-s6",
+      "filename": "w17-s6.png",
+      "sha256": "53e4e5a498ebd7b4ac4f6259b4b4e0aafada9f7abc5ffb6be32ae7f0089516f7",
+      "size_bytes": 2030753,
+      "dimensions_px": [
+        1672,
+        941
+      ],
+      "format": "PNG",
+      "background_corner_rgb": [
+        [
+          3,
+          6,
+          17
+        ],
+        [
+          3,
+          6,
+          16
+        ],
+        [
+          2,
+          7,
+          14
+        ],
+        [
+          3,
+          8,
+          16
+        ]
+      ],
+      "reason": "DUPLICATE_14A",
+      "R15_visible_set_policy": "Provisional study set_cavern; not an exact set. Preview in production mode only.",
+      "source_beat": "Hela dismisses a replica"
+    },
+    {
+      "id": "w20-s6",
+      "filename": "w20-s6.png",
+      "sha256": "8b423b296e138581327164fd72ce6b62cb3b5a648e95a192cde8033f1a2137fe",
+      "size_bytes": 2328594,
+      "dimensions_px": [
+        1672,
+        941
+      ],
+      "format": "PNG",
+      "background_corner_rgb": [
+        [
+          3,
+          7,
+          15
+        ],
+        [
+          3,
+          6,
+          15
+        ],
+        [
+          2,
+          7,
+          13
+        ],
+        [
+          2,
+          8,
+          15
+        ]
+      ],
+      "reason": "DUPLICATE_14A",
+      "R15_visible_set_policy": "Provisional study set_coast; not an exact set. Preview in production mode only.",
+      "source_beat": "An exhausted Scott struggles in water"
+    },
+    {
+      "id": "w9-s4",
+      "filename": "excluded/w9-s4.png",
+      "sha256": "227b0b49f430f530ce1810197f14d84a96931d3be8376117194b6b2996c84c5d",
+      "size_bytes": 1927756,
+      "dimensions_px": [
+        1672,
+        941
+      ],
+      "format": "PNG",
+      "background_corner_rgb": [
+        [
+          2,
+          5,
+          15
+        ],
+        [
+          3,
+          5,
+          15
+        ],
+        [
+          2,
+          6,
+          13
+        ],
+        [
+          2,
+          7,
+          16
+        ]
+      ],
+      "reason": "DUPLICATE_14A_AND_NEUTRAL_SLATE_ONLY",
+      "R15_visible_set_policy": "Neutral production slate only; no location geometry or camera path asserted.",
+      "source_beat": "Natasha uses a kiss as cover"
+    },
+    {
+      "id": "w18-s6",
+      "filename": "excluded/w18-s6.png",
+      "sha256": "04fa3a00ac5fce828960ba9e0f81dcdb57660bccb913b5e868b0908f407fb583",
+      "size_bytes": 2011420,
+      "dimensions_px": [
+        1672,
+        941
+      ],
+      "format": "PNG",
+      "background_corner_rgb": [
+        [
+          2,
+          5,
+          14
+        ],
+        [
+          3,
+          5,
+          13
+        ],
+        [
+          2,
+          7,
+          13
+        ],
+        [
+          2,
+          7,
+          14
+        ]
+      ],
+      "reason": "NEUTRAL_SLATE_ONLY",
+      "R15_visible_set_policy": "Neutral production slate only; no location geometry or camera path asserted.",
+      "source_beat": "T\u2019Challa challenges his father"
+    }
+  ]
+}

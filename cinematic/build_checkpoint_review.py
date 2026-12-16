@@ -1,5 +1,6 @@
 """Build a lightweight private review index from held wave manifests."""
 import argparse
+from collections import Counter
 import hashlib
 import json
 from pathlib import Path
@@ -68,7 +69,33 @@ def build():
                 'status': 'HOLD_SOURCE_FIDELITY_REVIEW',
             })
     rows.sort(key=lambda row: order[row['id']][0])
-    return {'status': 'PRIVATE_UNAPPROVED_2D_STUDIES', 'records': rows, 'excluded': excluded}
+    def policy_kind(contract):
+        value = contract['source'].get('visible_set_policy', '')
+        for prefix, kind in [('Provisional study', 'provisional'),
+                             ('Neutral production slate', 'neutralSlate'),
+                             ('Isolated artifact study', 'isolatedArtifact'),
+                             ('Existing environment/asset study', 'existingAsset')]:
+            if value.startswith(prefix):
+                return kind
+        return 'other'
+    counts = Counter(policy_kind(c) for c in contracts.values())
+    slates = []
+    for eid in sorted(contracts, key=lambda key: order[key][0]):
+        source = contracts[eid]['source']
+        if policy_kind(contracts[eid]) != 'neutralSlate' or eid in blocked:
+            continue
+        scene = scenes[eid]
+        slates.append({'id': eid, 'title': scene['sourceBeat'], 'pathId': order[eid][1],
+                       'pathTitle': order[eid][2], 'kind': scene['kind'], 'slate': True,
+                       'durationSeconds': scene['durationSeconds'], 'sound': scene['sound'],
+                       'revealAt': scene['progression']['time'][0], 'interaction': source['visitor_action'],
+                       'transition': source['exit_transition'], 'sourceUrl': scene['sourceUrl']})
+    coverage = {'sourceEvents': len(contracts), 'sourcePolicyCounts': dict(sorted(counts.items())),
+                'playableHeldStudies': len(rows), 'excludedCheckpointStudies': len(excluded),
+                'provisionalEventsWithoutCheckpointStudy': counts['provisional'] - len(rows),
+                'approvedPanels': read(BASE / 'CINEMATIC_COVERAGE.json')['approvedPanels']}
+    return {'status': 'PRIVATE_UNAPPROVED_2D_STUDIES', 'coverage': coverage,
+            'records': rows, 'excluded': excluded, 'neutralSlates': slates}
 
 
 def main():

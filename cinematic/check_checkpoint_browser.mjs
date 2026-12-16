@@ -36,7 +36,10 @@ try {
   let next=false;
   for(let i=0;i<100&&!next;i++){next=await evaluate("!document.querySelector('#play').disabled && document.querySelector('#status').textContent !== "+JSON.stringify(first));if(!next)await delay(100);}
   if(!reveal||!motion||!next)throw Error('Interaction check failed');
-  console.log(JSON.stringify({first,reveal,motionAnimations:motion,nextSceneLoaded:next}));
+  const slate=await evaluate("document.querySelector('#mode').value='slates'; document.querySelector('#mode').dispatchEvent(new Event('change')); !document.querySelector('#slate').hidden && document.querySelector('#still').hidden");
+  const slateReveal=await evaluate("document.querySelector('#reveal').click(); !document.querySelector('#beat').hidden");
+  if(!slate||!slateReveal)throw Error('Neutral slate check failed');
+  console.log(JSON.stringify({first,reveal,motionAnimations:motion,nextSceneLoaded:next,slate,slateReveal}));
 } finally {
   socket?.close();
 }

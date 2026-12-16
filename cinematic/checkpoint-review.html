@@ -11,9 +11,12 @@
 <body><header><a class="brand" href="review.html">LOREVERSE</a><nav><a href="director.html">Director’s desk</a></nav></header>
 <main><p class="eyebrow">Private review · held 2D studies</p><h1>Scene checkpoints</h1>
 <p class="hold">Interpretive proposals awaiting source review and founder approval.</p>
+<p id="coverage" class="muted"></p>
+<label for="mode">Review mode </label><select id="mode"><option value="studies">Held scene studies</option><option value="slates">Source neutral slates</option></select>
+<p></p>
 <label for="scene">Scene </label><select id="scene" disabled></select>
 <p id="status" role="status">Loading checkpoint index.</p>
-<div class="stage"><img id="still" alt="" hidden></div>
+<div class="stage"><img id="still" alt="" hidden><div id="slate" hidden style="min-height:270px;display:grid;align-content:center;text-align:center;border:1px solid #344357;padding:24px"><p class="eyebrow">Loreverse · Production slate</p><h2 id="slate-id"></h2><p class="muted">Source policy permits a neutral slate only.</p></div></div>
 <div class="controls"><button id="previous" disabled>Previous</button><button id="next" disabled>Next</button>
 <button id="play" disabled>Play framing</button><button id="stop" disabled>Stop</button><button id="reveal" disabled aria-expanded="false">Reveal beat</button></div>
 <h2 id="beat" hidden></h2><div class="details" id="details"></div>

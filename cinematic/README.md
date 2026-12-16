@@ -32,6 +32,10 @@ viewer grants no production or founder approval.
 The index withholds scene playback for records limited to a neutral slate or
 an isolated asset or artifact. Their original files remain in the checkpoint
 archive, with the exclusion reason recorded in the index.
+The viewer also offers neutral slates for source records that require them.
+These show the recorded beat on request and provide the source interaction and
+transition without asserting a location or camera path. Blocked records are
+excluded from slate playback.
 
 After adding a completed checkpoint, run `python3 cinematic/build_checkpoint_review.py`.
 Use `--check` to verify the generated index. With the server running, run
