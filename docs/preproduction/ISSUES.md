@@ -1,11 +1,19 @@
 # Open issues
 
-1. The active visual direction uses 2D circular dioramas. Artwork remains on source-fidelity hold. Review identity, location, continuity and depicted action. Check exact image bytes for flags, national symbols, logos, readable text, weapons and injury before intake.
-2. The consolidated index records 792 events with held artwork and 1,347 without indexed artwork. The 2,376 proposed framing slots reuse stills. The remaining 4,041 slots are unbuilt. Independent shots and artistic approval remain outstanding.
-3. Screen boards and navigation transitions remain proposals. Accessibility, complete live transition verification and physical-device performance remain open.
-4. Historical 3D work has structural and limited browser evidence. Its location fidelity, artistic upgrades, animation, collision and picking remain incomplete. Preserve the historical evidence with its original scope.
-5. Rights review, independent visual approval and founder sign-off remain open. Generated artwork is below native 8K. No Octane render is recorded.
+1. **Artwork fidelity and style.** All indexed event art remains on source-fidelity hold. Review scene, cast, continuity, depicted action, and exact image bytes for flags, national symbols, logos, readable text, weapons, and injury. Recent candidates follow the horizontal diorama direction, but their sampled backgrounds do not meet exact uniform `#050811`.
 
-## Policy reconciliation
+2. **Event artwork and panels.** The verified coverage audit records 2,139 source events, 832 events with image candidates, 1,307 without indexed artwork, and 2,496 proposed framing associations of 6,417 required panel slots. The 2,496 associations reuse stills; 3,921 slots remain unbuilt. No panels are approved.
 
-The blocked-scenes list contains 35 IDs. Four also have indexed held art, namely `w11-s3`, `w39.4-1`, `w42.5-3` and `w47-1`. Keep these excluded from promotion. Thirty-one policy IDs have no indexed art. Recent blocked requests include `w80.8-s1`, `w82.5-s1` and `w82.8-5` and `w6-s8`. Do not retry them.
+3. **Screens and navigation.** The package maps 36 screen states and 107 navigation edges. Desktop/mobile boards and transition directions remain proposals. Full cinematic transition, accessibility, and physical-device review remain open.
+
+4. **Sound.** Source-linked score cues cover all 2,139 events, and the cue consistency check passes. The mixes and stems remain private studies; listening, mix, and creative approval are still open. Playback remains opt-in.
+
+5. **Source package.** `handoff/prepare_inputs.py` was run but could not verify or extract the archive because `handoff/inputs/loreverse-r3-glb-3308fd4.zip` is absent. The checked-out R15 contracts and source atlas remain available; the missing handoff archives and original Bible materials remain unresolved.
+
+6. **3D/WebGL history.** The owner’s current direction is image-led 2D. Existing GLBs and scoped WebGL evidence are preserved as historical work; the original full 3D/WebGL acceptance requirements remain incomplete and are not claimed as satisfied.
+
+7. **Rights and approval.** Rights review, independent visual approval, and founder sign-off remain open. Generated image candidates are not film frames or proof of exact production sets. No public release is authorized.
+
+8. **Blocked records.** Keep all IDs in `cinematic/blocked-scenes.json` excluded. Do not retry previously blocked scene generations without a changed source or tool condition.
+
+9. **External working tree.** The prior TradeBot-volume working tree remains inaccessible. Its unpushed changes have not been recovered or synchronized.
