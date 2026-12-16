@@ -17,3 +17,7 @@
 8. **Blocked records.** Keep all IDs in `cinematic/blocked-scenes.json` excluded. Do not retry previously blocked scene generations without a changed source or tool condition.
 
 9. **External working tree.** The prior TradeBot-volume working tree remains inaccessible. Its unpushed changes have not been recovered or synchronized.
+
+10. **Checkpoint studies.** At wave 13, the private checkpoint viewer contains 41 unique held studies. Of those, 38 have no art in the cinematic index and 3 have existing indexed candidates. These counts describe review files, not approved coverage. The source-fidelity and background checks remain open. Run `python3 cinematic/build_checkpoint_review.py --check` to verify the checkpoint index against the current files.
+
+11. **Generation limitation.** The attempted `w6-s6` image was blocked by the image service. The attempt is recorded in the wave 13a review. Do not retry the blocked generation. Review the source and select a different eligible scene for continued work.
