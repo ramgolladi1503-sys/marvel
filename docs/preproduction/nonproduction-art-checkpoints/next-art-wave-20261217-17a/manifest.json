@@ -1,0 +1,168 @@
+{
+  "batch": "next-art-wave-20261217-17a",
+  "status": "HOLD",
+  "records": [
+    {
+      "id": "w5-s3",
+      "filename": "w5-s3.png",
+      "sha256": "c8cb5a1f7d5e73a00d2187a5112d7e56bf2a52fd06e16889a63aa44c33b4fd86",
+      "size_bytes": 2886204,
+      "dimensions_px": [
+        1672,
+        941
+      ],
+      "background_corner_rgb": [
+        [
+          3,
+          6,
+          14
+        ],
+        [
+          3,
+          6,
+          14
+        ],
+        [
+          2,
+          7,
+          13
+        ],
+        [
+          3,
+          8,
+          15
+        ]
+      ],
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW",
+      "prompt": "Cinematic stylized digital diorama node, wide 16:9. Source beat w5-s3: Steve lowers the flagpole. Depict one adult in plain unmarked work clothes gently lowering a bare slender wooden pole at a quiet canvas camp, held diagonally near the ground. Absolutely no flag, fabric on pole, national or religious symbols, insignia, logos, readable text, watermarks, weapons or military equipment. Provisional illustrative staging, no actor likeness or exact location claims. Broad horizontal open-top floating circular cutaway platform from elevated three-quarter view, thick rocky sidewall, crisp cyan-left and gold-right glowing rim. Finely sculpted materials, dramatic studio rim lighting, sharp cinematic focus. Centered complete disk with generous margin on flat solid #050811 background. No upright ring, arch, dome, tunnel, cloche or enclosing wall.",
+      "source_mapping": {
+        "R7": {
+          "event_id": "w5-s3",
+          "title": "Captain America: The First Avenger",
+          "source_unit": "w5",
+          "source_page": "15",
+          "event": "Steve lowers the flagpole",
+          "location": "Camp",
+          "primary_asset": "set_farm",
+          "existing_assets": "set_farm",
+          "model_status": "BLOCKING_ONLY",
+          "geometry_requirement": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+          "character_rig_status": "REVIEW_REQUIRED",
+          "animation_status": "UNBUILT",
+          "state_status": "REVIEW_REQUIRED",
+          "art_status": "NOT_APPROVED",
+          "priority": "P2"
+        },
+        "R15": {
+          "id": "w5-s3",
+          "unit": "w5",
+          "title": "Captain America: The First Avenger",
+          "kind": "observation",
+          "order": null,
+          "observation_index": 3,
+          "source_detail": "Steve lowers the flagpole",
+          "source_cue": "Camp",
+          "source_page": 15,
+          "plot_source": "https://en.wikipedia.org/wiki/Captain_America:_The_First_Avenger#Plot",
+          "location": "Camp",
+          "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+          "model_status": "BLOCKING_ONLY",
+          "primary_asset": "set_farm",
+          "related_props": [],
+          "other_associated_assets": [],
+          "manifest_asset_associations": [],
+          "preview": "qa/set_farm.png",
+          "visible_set_policy": "Provisional study set_farm; not an exact set. Preview in production mode only.",
+          "opening_frame": "Establish the full context with a readable horizon and one quiet focal zone. Proposed context: Camp.",
+          "camera_movement": "Arc gently toward the evidence zone; stop before revealing its annotation. R5 blocking direction: Wide setting or neutral production slate; small parallax arc toward cue marker for \u201cSteve lowers the flagpole\u201d; pause for evidence, then allow explicit next.",
+          "hold_frame": "Keep a single visible marker and pause; no inferred character movement. Source focus: Steve lowers the flagpole.",
+          "atmosphere": "Neutral ambience appropriate to a reviewed set; no film score.",
+          "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+          "exit_transition": "Companion observation gallery only; Next \u2192 w5-s4. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination). Never insert into recap chronology without editorial review.",
+          "build_requirements": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+          "source_links": [],
+          "next": "w5-s4",
+          "previous": "w5-s2",
+          "return": "w5",
+          "camera_blocking": {
+            "style": "Observation / context",
+            "duration_seconds": 4.5,
+            "easing": "smoothstep",
+            "lens_fov_deg": 47,
+            "keyframes": [
+              {
+                "time": 0,
+                "azimuth_rad": 0.65,
+                "elevation_rad": 0.42,
+                "distance_radius": 2.35,
+                "target_normalized": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "time": 2.9250000000000003,
+                "azimuth_rad": 0.25,
+                "elevation_rad": 0.24,
+                "distance_radius": 1.65,
+                "target_normalized": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "time": 4.5,
+                "azimuth_rad": 0.25,
+                "elevation_rad": 0.24,
+                "distance_radius": 1.65,
+                "target_normalized": [
+                  0,
+                  0,
+                  0
+                ]
+              }
+            ],
+            "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+            "reduced_motion": "Cut directly to final keyframe."
+          },
+          "shot_beats": [
+            {
+              "phase": "Establish",
+              "start": 0,
+              "end": 1.12
+            },
+            {
+              "phase": "Approach / focus",
+              "start": 1.12,
+              "end": 2.93
+            },
+            {
+              "phase": "Hold for visitor",
+              "start": 2.93,
+              "end": 4.5
+            }
+          ],
+          "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+          "camera_executable_status": "NOT_CERTIFIED_SEMANTIC_LOCATOR_OR_PATH",
+          "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+          "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+          "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+          "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+        },
+        "index_pointer": "/events/w5-s3"
+      }
+    }
+  ],
+  "excluded_records": [],
+  "selection_audit": "Checked review index records and excluded, all manifest id/eventId fields, art map and blocked scenes. Other remaining provisional beats involve violence or weapon imagery and were not generated.",
+  "source_file_sha256": {
+    "docs/preproduction/CHECKPOINT_REVIEW_INDEX.json": "d1e8fd22712f5098771d10fcef7531779685128c8d73de91d85dbf8959d65f96",
+    "docs/preproduction/CINEMATIC_INDEX.json": "701f99a546e4acb6a8d85829d039477632daeab15f40753d7221e70f03593462",
+    "docs/preproduction/CINEMATIC_ART_MAP.json": "2148feff575d6801b9db5756c64f8296ecb1841d0ed906f695bbc1cbd814bfd8",
+    "cinematic/blocked-scenes.json": "f2569bed55fed9e031e0b7a8456aa82e731946ea60497f00c30d3ef5a072a28b",
+    "data/R15_scene_contracts.json": "fc720a899f5af9b02560a5c980d8ee314e7e271931b19e1f16c804b65aae6ed0",
+    "data/R7_event_bill_of_materials.csv": "5f76e961a1d5eeb9616cdeca57a00696c98d6fad5b5767f5a8d8db6fc50693a6"
+  }
+}

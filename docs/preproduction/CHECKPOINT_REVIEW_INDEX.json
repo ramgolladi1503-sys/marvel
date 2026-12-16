@@ -8,12 +8,83 @@
       "neutralSlate": 1590,
       "provisional": 425
     },
-    "playableHeldStudies": 56,
+    "playableHeldStudies": 63,
     "excludedCheckpointStudies": 8,
-    "provisionalEventsWithoutCheckpointStudy": 369,
+    "provisionalEventsWithoutCheckpointStudy": 362,
     "approvedPanels": 0
   },
   "records": [
+    {
+      "id": "w5-s3",
+      "title": "Steve lowers the flagpole",
+      "unit": "w5",
+      "pathId": "w5",
+      "pathTitle": "Captain America: The First Avenger",
+      "kind": "observation",
+      "location": "Camp",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-17a/w5-s3.png",
+      "sha256": "c8cb5a1f7d5e73a00d2187a5112d7e56bf2a52fd06e16889a63aa44c33b4fd86",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-17a/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Steve and recruits when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Camp"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Hold a wide view of Steve and recruits.",
+        "reveal": "Steve lowers the flagpole",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          8.5
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "reflection",
+        "file": "cinematic-audio/reflection.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "reflection-pad.wav",
+          "keys": "reflection-keys.wav",
+          "pulse": "reflection-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "focus": "Steve and recruits",
+        "direction": "Hold a wide view of Steve and recruits.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "durationSeconds": 8.5,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Captain_America:_The_First_Avenger#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
     {
       "id": "w6-s2",
       "title": "Natasha reverses an interrogation",
@@ -1506,6 +1577,77 @@
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
     {
+      "id": "w29-s6",
+      "title": "Children receive temporary power",
+      "unit": "w29",
+      "pathId": "w29",
+      "pathTitle": "Thor: Love and Thunder",
+      "kind": "observation",
+      "location": "Temple",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-17b/w29-s6.png",
+      "sha256": "8f9a7a219409e8a232b2ac411bb1e77e307a69651c8716beae0b605f11489733",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-17b/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame the children’s response when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Temple"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Hold the temple group, favor their expressions",
+        "reveal": "Children receive temporary power",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          8.5
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "resolve",
+        "file": "cinematic-audio/resolve.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "resolve-pad.wav",
+          "keys": "resolve-keys.wav",
+          "pulse": "resolve-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "focus": "the children’s response",
+        "direction": "Hold the temple group, favor their expressions",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "durationSeconds": 8.5,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Thor:_Love_and_Thunder#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
       "id": "w30-s1",
       "title": "Shuri races a deadline",
       "unit": "w30",
@@ -1787,6 +1929,77 @@
       },
       "durationSeconds": 7.0,
       "sourceUrl": "https://en.wikipedia.org/wiki/The_Marvels#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "id": "w34-s1",
+      "title": "Wade checks Logan’s remains",
+      "unit": "w34",
+      "pathId": "w34",
+      "pathTitle": "Deadpool & Wolverine",
+      "kind": "observation",
+      "location": "Grave",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-17b/w34-s1.png",
+      "sha256": "75572c393d3e1feff2ffb95cdb522606ffb2150734ff2e18f03aeb26c6475b5d",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-17b/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish Wade considering Logan’s remains.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Grave"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Move toward Wade’s reaction without graphic detail.",
+        "reveal": "Wade checks Logan’s remains",
+        "attentionAnchor": null,
+        "visitorAction": "Select Wade to reveal the observation."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          8.5
+        ],
+        "direction": "Hold the quiet response.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "reflection",
+        "file": "cinematic-audio/reflection.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "reflection-pad.wav",
+          "keys": "reflection-keys.wav",
+          "pulse": "reflection-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "focus": "Wade at the grave",
+        "direction": "Hold the grave setting, ease toward Wade’s response",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "durationSeconds": 8.5,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Deadpool_&_Wolverine#Plot",
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
     {
@@ -2358,6 +2571,77 @@
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
     {
+      "id": "w37-s7",
+      "title": "A metallic mask appears beside Franklin",
+      "unit": "w37",
+      "pathId": "w37",
+      "pathTitle": "The Fantastic Four: First Steps",
+      "kind": "observation",
+      "location": "Home",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-17b/w37-s7.png",
+      "sha256": "afd4eb73307d45fdb4aad7d51eccb0ede18d5eeb78954906d9b5a754ac4a1d44",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-17b/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish A metallic mask beside Franklin.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Home"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Ease toward the mask while keeping Franklin's context.",
+        "reveal": "A metallic mask appears beside Franklin",
+        "attentionAnchor": null,
+        "visitorAction": "Select the mask to reveal the observation."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          7.0
+        ],
+        "direction": "Hold the object and the nearby figure.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "mystery",
+        "file": "cinematic-audio/mystery.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "mystery-pad.wav",
+          "keys": "mystery-keys.wav",
+          "pulse": "mystery-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "focus": "beside Franklin",
+        "direction": "Frame A metallic mask in context, then favor beside Franklin if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "durationSeconds": 7.0,
+      "sourceUrl": "https://en.wikipedia.org/wiki/The_Fantastic_Four:_First_Steps#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
       "id": "w38-s4",
       "title": "Jean notices a familiar label",
       "unit": "w38",
@@ -2568,6 +2852,77 @@
       },
       "durationSeconds": 7.0,
       "sourceUrl": "https://en.wikipedia.org/wiki/She-Hulk:_Attorney_at_Law#Episodes",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "id": "w46-s3",
+      "title": "Elsa searches a tomb",
+      "unit": "w46",
+      "pathId": "w46",
+      "pathTitle": "Werewolf by Night (TV special)",
+      "kind": "observation",
+      "location": "Crypt",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-17c/w46-s3.png",
+      "sha256": "d4b5e11bf2571d3fbe4868edd6c0297d9dd6b1f906e449baa8c5be2f42d119fe",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-17c/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame tomb / Elsa when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Crypt"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Hold a wide view of tomb, then ease toward Elsa.",
+        "reveal": "Elsa searches a tomb",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          7.0
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "mystery",
+        "file": "cinematic-audio/mystery.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "mystery-pad.wav",
+          "keys": "mystery-keys.wav",
+          "pulse": "mystery-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "focus": "tomb / Elsa",
+        "direction": "Hold a wide view of tomb, then ease toward Elsa.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "durationSeconds": 7.0,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Werewolf_by_Night_(TV_special)#Plot",
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
     {
@@ -2852,6 +3207,77 @@
       },
       "durationSeconds": 7.0,
       "sourceUrl": "https://en.wikipedia.org/wiki/X-Men_(film)#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "id": "w56-s2",
+      "title": "The promoter underpays Peter",
+      "unit": "w56",
+      "pathId": "w56",
+      "pathTitle": "Spider-Man (2002 film)",
+      "kind": "observation",
+      "location": "Arena",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-17c/w56-s2.png",
+      "sha256": "464a61256a0ee3b9cdca7a3b2e17ff90cfed4e23bccba322a988ff0a853b53bc",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-17c/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Peter at the promoter’s desk when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Arena"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Establish the full composition, ease toward peter at the promoter’s desk, then hold for the visitor. Crop only if the focal subject is visible.",
+        "reveal": "The promoter underpays Peter",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          8.5
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "reflection",
+        "file": "cinematic-audio/reflection.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "reflection-pad.wav",
+          "keys": "reflection-keys.wav",
+          "pulse": "reflection-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "focus": "Peter at the promoter’s desk",
+        "direction": "Establish the full composition, ease toward peter at the promoter’s desk, then hold for the visitor. Crop only if the focal subject is visible.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "durationSeconds": 8.5,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Spider-Man_(2002_film)#Plot",
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
     {
@@ -3633,6 +4059,77 @@
       },
       "durationSeconds": 8.5,
       "sourceUrl": "https://en.wikipedia.org/wiki/Logan_(film)#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "id": "w77-s1",
+      "title": "Eddie interviews Cletus",
+      "unit": "w77",
+      "pathId": "w77",
+      "pathTitle": "Venom: Let There Be Carnage",
+      "kind": "observation",
+      "location": "Prison",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-17c/w77-s1.png",
+      "sha256": "7f579481c484ec971239ca38582c2a61b6650859cf4b11cd5de5ff2a89c74fe5",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-17c/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Eddie when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Prison"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Establish Eddie in context; ease toward their visible response",
+        "reveal": "Eddie interviews Cletus",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          7.0
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "discovery",
+        "file": "cinematic-audio/discovery.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "discovery-pad.wav",
+          "keys": "discovery-keys.wav",
+          "pulse": "discovery-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "focus": "Eddie",
+        "direction": "Establish Eddie in context; ease toward their visible response",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "durationSeconds": 7.0,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Venom:_Let_There_Be_Carnage#Plot",
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
     {

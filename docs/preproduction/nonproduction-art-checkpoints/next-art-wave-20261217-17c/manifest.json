@@ -1,0 +1,646 @@
+{
+  "batch": "next-art-wave-20261217-17c",
+  "status": "HOLD_SOURCE_FIDELITY_REVIEW",
+  "assignment_review": "Provisional study policies; exact IDs absent from review index including excluded and neutral slates, art map, blocked scenes and all checkpoint JSON. Queue DIRECTION_REQUIRED without block reason.",
+  "records": [
+    {
+      "eventId": "w46-s3",
+      "file": "w46-s3.png",
+      "promptFile": "w46-s3.prompt.txt",
+      "sha256": "d4b5e11bf2571d3fbe4868edd6c0297d9dd6b1f906e449baa8c5be2f42d119fe",
+      "size_bytes": 2946036,
+      "dimensions_px": [
+        1672,
+        941
+      ],
+      "source": {
+        "id": "w46-s3",
+        "unit": "w46",
+        "title": "Werewolf by Night (TV special)",
+        "kind": "observation",
+        "order": null,
+        "observation_index": 3,
+        "source_detail": "Elsa searches a tomb",
+        "source_cue": "Crypt",
+        "source_page": 97,
+        "plot_source": "https://en.wikipedia.org/wiki/Werewolf_by_Night_(TV_special)#Plot",
+        "location": "Crypt",
+        "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+        "model_status": "BLOCKING_ONLY",
+        "primary_asset": "set_cavern",
+        "related_props": [],
+        "other_associated_assets": [],
+        "manifest_asset_associations": [],
+        "preview": "qa/set_cavern.png",
+        "visible_set_policy": "Provisional study set_cavern; not an exact set. Preview in production mode only.",
+        "opening_frame": "Establish the full context with a readable horizon and one quiet focal zone. Proposed context: Crypt.",
+        "camera_movement": "Arc gently toward the evidence zone; stop before revealing its annotation. R5 blocking direction: Wide setting or neutral production slate; small parallax arc toward cue marker for “Elsa searches a tomb”; pause for evidence, then allow explicit next.",
+        "hold_frame": "Keep a single visible marker and pause; no inferred character movement. Source focus: Elsa searches a tomb.",
+        "atmosphere": "Neutral ambience appropriate to a reviewed set; no film score.",
+        "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+        "exit_transition": "Companion observation gallery only; Next → w46-s4. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination). Never insert into recap chronology without editorial review.",
+        "build_requirements": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+        "source_links": [],
+        "next": "w46-s4",
+        "previous": "w46-s2",
+        "return": "w46",
+        "camera_blocking": {
+          "style": "Observation / context",
+          "duration_seconds": 4.5,
+          "easing": "smoothstep",
+          "lens_fov_deg": 47,
+          "keyframes": [
+            {
+              "time": 0,
+              "azimuth_rad": 0.65,
+              "elevation_rad": 0.42,
+              "distance_radius": 2.35,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 2.9250000000000003,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 4.5,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+          "reduced_motion": "Cut directly to final keyframe."
+        },
+        "shot_beats": [
+          {
+            "phase": "Establish",
+            "start": 0,
+            "end": 1.12
+          },
+          {
+            "phase": "Approach / focus",
+            "start": 1.12,
+            "end": 2.93
+          },
+          {
+            "phase": "Hold for visitor",
+            "start": 2.93,
+            "end": 4.5
+          }
+        ],
+        "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+        "camera_executable_status": "NOT_CERTIFIED_SEMANTIC_LOCATOR_OR_PATH",
+        "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+        "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+        "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+        "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+      },
+      "source_refs": {
+        "contract": "data/R15_scene_contracts.json#/w46-s3/source",
+        "atlas": "data/source_atlas.json#/events/w46-s3",
+        "shooting": "data/r6_shooting_registry.json#/scenes/w46-s3"
+      },
+      "background_target": "#050811",
+      "background_samples": [
+        {
+          "xy": [
+            0,
+            0
+          ],
+          "rgb": [
+            5,
+            8,
+            16
+          ]
+        },
+        {
+          "xy": [
+            836,
+            0
+          ],
+          "rgb": [
+            3,
+            7,
+            14
+          ]
+        },
+        {
+          "xy": [
+            1671,
+            0
+          ],
+          "rgb": [
+            4,
+            8,
+            16
+          ]
+        },
+        {
+          "xy": [
+            0,
+            470
+          ],
+          "rgb": [
+            2,
+            10,
+            18
+          ]
+        },
+        {
+          "xy": [
+            1671,
+            470
+          ],
+          "rgb": [
+            11,
+            8,
+            8
+          ]
+        },
+        {
+          "xy": [
+            0,
+            940
+          ],
+          "rgb": [
+            3,
+            8,
+            14
+          ]
+        },
+        {
+          "xy": [
+            836,
+            940
+          ],
+          "rgb": [
+            3,
+            7,
+            14
+          ]
+        },
+        {
+          "xy": [
+            1671,
+            940
+          ],
+          "rgb": [
+            4,
+            9,
+            16
+          ]
+        }
+      ],
+      "visual_review": "An adult woman searches a stone recess. The tomb layout, clothing, and props are invented staging. The character is not a verified likeness.",
+      "limitations": [
+        "Raster concept only. No exact set, likeness, or continuity verification.",
+        "Border samples vary from target; no solid-background certification.",
+        "No visible flags, national symbols, logos, readable text or watermarks in visual inspection."
+      ],
+      "disposition": "PROPOSED_DIRECTION_HOLD",
+      "approval": "NONE"
+    },
+    {
+      "eventId": "w56-s2",
+      "file": "w56-s2.png",
+      "promptFile": "w56-s2.prompt.txt",
+      "sha256": "464a61256a0ee3b9cdca7a3b2e17ff90cfed4e23bccba322a988ff0a853b53bc",
+      "size_bytes": 2370713,
+      "dimensions_px": [
+        1672,
+        941
+      ],
+      "source": {
+        "id": "w56-s2",
+        "unit": "w56",
+        "title": "Spider-Man (2002 film)",
+        "kind": "observation",
+        "order": null,
+        "observation_index": 2,
+        "source_detail": "The promoter underpays Peter",
+        "source_cue": "Arena",
+        "source_page": 141,
+        "plot_source": "https://en.wikipedia.org/wiki/Spider-Man_(2002_film)#Plot",
+        "location": "Arena",
+        "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+        "model_status": "BLOCKING_ONLY",
+        "primary_asset": "set_arena",
+        "related_props": [],
+        "other_associated_assets": [],
+        "manifest_asset_associations": [],
+        "preview": "qa/set_arena.png",
+        "visible_set_policy": "Provisional study set_arena; not an exact set. Preview in production mode only.",
+        "opening_frame": "Establish the full context with a readable horizon and one quiet focal zone. Proposed context: Arena.",
+        "camera_movement": "Arc gently toward the evidence zone; stop before revealing its annotation. R5 blocking direction: Wide setting or neutral production slate; small parallax arc toward cue marker for “The promoter underpays Peter”; pause for evidence, then allow explicit next.",
+        "hold_frame": "Keep a single visible marker and pause; no inferred character movement. Source focus: The promoter underpays Peter.",
+        "atmosphere": "Neutral ambience appropriate to a reviewed set; no film score.",
+        "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+        "exit_transition": "Companion observation gallery only; Next → w56-s3. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination). Never insert into recap chronology without editorial review.",
+        "build_requirements": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+        "source_links": [],
+        "next": "w56-s3",
+        "previous": "w56-s1",
+        "return": "w56",
+        "camera_blocking": {
+          "style": "Observation / context",
+          "duration_seconds": 4.5,
+          "easing": "smoothstep",
+          "lens_fov_deg": 47,
+          "keyframes": [
+            {
+              "time": 0,
+              "azimuth_rad": 0.65,
+              "elevation_rad": 0.42,
+              "distance_radius": 2.35,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 2.9250000000000003,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 4.5,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+          "reduced_motion": "Cut directly to final keyframe."
+        },
+        "shot_beats": [
+          {
+            "phase": "Establish",
+            "start": 0,
+            "end": 1.12
+          },
+          {
+            "phase": "Approach / focus",
+            "start": 1.12,
+            "end": 2.93
+          },
+          {
+            "phase": "Hold for visitor",
+            "start": 2.93,
+            "end": 4.5
+          }
+        ],
+        "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+        "camera_executable_status": "NOT_CERTIFIED_SEMANTIC_LOCATOR_OR_PATH",
+        "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+        "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+        "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+        "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+      },
+      "source_refs": {
+        "contract": "data/R15_scene_contracts.json#/w56-s2/source",
+        "atlas": "data/source_atlas.json#/events/w56-s2",
+        "shooting": "data/r6_shooting_registry.json#/scenes/w56-s2"
+      },
+      "background_target": "#050811",
+      "background_samples": [
+        {
+          "xy": [
+            0,
+            0
+          ],
+          "rgb": [
+            3,
+            8,
+            15
+          ]
+        },
+        {
+          "xy": [
+            836,
+            0
+          ],
+          "rgb": [
+            2,
+            6,
+            13
+          ]
+        },
+        {
+          "xy": [
+            1671,
+            0
+          ],
+          "rgb": [
+            3,
+            6,
+            15
+          ]
+        },
+        {
+          "xy": [
+            0,
+            470
+          ],
+          "rgb": [
+            3,
+            5,
+            11
+          ]
+        },
+        {
+          "xy": [
+            1671,
+            470
+          ],
+          "rgb": [
+            3,
+            4,
+            11
+          ]
+        },
+        {
+          "xy": [
+            0,
+            940
+          ],
+          "rgb": [
+            3,
+            7,
+            13
+          ]
+        },
+        {
+          "xy": [
+            836,
+            940
+          ],
+          "rgb": [
+            2,
+            6,
+            12
+          ]
+        },
+        {
+          "xy": [
+            1671,
+            940
+          ],
+          "rgb": [
+            3,
+            8,
+            15
+          ]
+        }
+      ],
+      "visual_review": "A small handful of coins is offered to a disappointed young adult man. Arena form and clothing are invented. The actors are not verified likenesses.",
+      "limitations": [
+        "Raster concept only. No exact set, likeness, or continuity verification.",
+        "Border samples vary from target; no solid-background certification.",
+        "No visible flags, national symbols, logos, readable text or watermarks in visual inspection."
+      ],
+      "disposition": "PROPOSED_DIRECTION_HOLD",
+      "approval": "NONE"
+    },
+    {
+      "eventId": "w77-s1",
+      "file": "w77-s1.png",
+      "promptFile": "w77-s1.prompt.txt",
+      "sha256": "7f579481c484ec971239ca38582c2a61b6650859cf4b11cd5de5ff2a89c74fe5",
+      "size_bytes": 2102858,
+      "dimensions_px": [
+        1672,
+        941
+      ],
+      "source": {
+        "id": "w77-s1",
+        "unit": "w77",
+        "title": "Venom: Let There Be Carnage",
+        "kind": "observation",
+        "order": null,
+        "observation_index": 1,
+        "source_detail": "Eddie interviews Cletus",
+        "source_cue": "Prison",
+        "source_page": 162,
+        "plot_source": "https://en.wikipedia.org/wiki/Venom:_Let_There_Be_Carnage#Plot",
+        "location": "Prison",
+        "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+        "model_status": "BLOCKING_ONLY",
+        "primary_asset": "set_cell",
+        "related_props": [],
+        "other_associated_assets": [],
+        "manifest_asset_associations": [],
+        "preview": "qa/set_cell.png",
+        "visible_set_policy": "Provisional study set_cell; not an exact set. Preview in production mode only.",
+        "opening_frame": "Establish the full context with a readable horizon and one quiet focal zone. Proposed context: Prison.",
+        "camera_movement": "Arc gently toward the evidence zone; stop before revealing its annotation. R5 blocking direction: Wide setting or neutral production slate; small parallax arc toward cue marker for “Eddie interviews Cletus”; pause for evidence, then allow explicit next.",
+        "hold_frame": "Keep a single visible marker and pause; no inferred character movement. Source focus: Eddie interviews Cletus.",
+        "atmosphere": "Neutral ambience appropriate to a reviewed set; no film score.",
+        "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+        "exit_transition": "Companion observation gallery only; Next → w77-s2. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination). Never insert into recap chronology without editorial review.",
+        "build_requirements": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+        "source_links": [],
+        "next": "w77-s2",
+        "previous": null,
+        "return": "w77",
+        "camera_blocking": {
+          "style": "Observation / context",
+          "duration_seconds": 4.5,
+          "easing": "smoothstep",
+          "lens_fov_deg": 47,
+          "keyframes": [
+            {
+              "time": 0,
+              "azimuth_rad": 0.65,
+              "elevation_rad": 0.42,
+              "distance_radius": 2.35,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 2.9250000000000003,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 4.5,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+          "reduced_motion": "Cut directly to final keyframe."
+        },
+        "shot_beats": [
+          {
+            "phase": "Establish",
+            "start": 0,
+            "end": 1.12
+          },
+          {
+            "phase": "Approach / focus",
+            "start": 1.12,
+            "end": 2.93
+          },
+          {
+            "phase": "Hold for visitor",
+            "start": 2.93,
+            "end": 4.5
+          }
+        ],
+        "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+        "camera_executable_status": "NOT_CERTIFIED_SEMANTIC_LOCATOR_OR_PATH",
+        "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+        "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+        "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+        "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+      },
+      "source_refs": {
+        "contract": "data/R15_scene_contracts.json#/w77-s1/source",
+        "atlas": "data/source_atlas.json#/events/w77-s1",
+        "shooting": "data/r6_shooting_registry.json#/scenes/w77-s1"
+      },
+      "background_target": "#050811",
+      "background_samples": [
+        {
+          "xy": [
+            0,
+            0
+          ],
+          "rgb": [
+            3,
+            6,
+            14
+          ]
+        },
+        {
+          "xy": [
+            836,
+            0
+          ],
+          "rgb": [
+            2,
+            6,
+            12
+          ]
+        },
+        {
+          "xy": [
+            1671,
+            0
+          ],
+          "rgb": [
+            4,
+            7,
+            15
+          ]
+        },
+        {
+          "xy": [
+            0,
+            470
+          ],
+          "rgb": [
+            2,
+            5,
+            12
+          ]
+        },
+        {
+          "xy": [
+            1671,
+            470
+          ],
+          "rgb": [
+            3,
+            6,
+            13
+          ]
+        },
+        {
+          "xy": [
+            0,
+            940
+          ],
+          "rgb": [
+            3,
+            7,
+            13
+          ]
+        },
+        {
+          "xy": [
+            836,
+            940
+          ],
+          "rgb": [
+            2,
+            6,
+            12
+          ]
+        },
+        {
+          "xy": [
+            1671,
+            940
+          ],
+          "rgb": [
+            3,
+            8,
+            15
+          ]
+        }
+      ],
+      "visual_review": "Two men interview across a table in a generic institutional setting. The window, partition, clothing and room layout are invented. The actors are not verified likenesses.",
+      "limitations": [
+        "Raster concept only. No exact set, likeness, or continuity verification.",
+        "Border samples vary from target; no solid-background certification.",
+        "No visible flags, national symbols, logos, readable text or watermarks in visual inspection."
+      ],
+      "disposition": "PROPOSED_DIRECTION_HOLD",
+      "approval": "NONE"
+    }
+  ]
+}
