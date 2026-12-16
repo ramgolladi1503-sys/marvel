@@ -30,6 +30,37 @@ class ArtQueueTest(unittest.TestCase):
             with self.assertRaises(ValueError):
                 build(root, root)
 
+    def test_authored_candidate_remains_in_queue_without_approval(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / 'cinematic').mkdir()
+            (root / 'cinematic/blocked-scenes.json').write_text(json.dumps({'c': 'held'}))
+            events = {x: {'id': x, 'unit': 'w', 'title': 'title', 'sourcePage': 1,
+                          'sourceUrl': 'source', 'detail': 'detail', 'location': 'place'}
+                      for x in 'abcd'}
+            (root / 'CINEMATIC_INDEX.json').write_text(json.dumps({'events': events}))
+            (root / 'CINEMATIC_ART_MAP.json').write_text(json.dumps(
+                {'events': {x: ['image'] for x in 'abc'}}))
+            (root / 'cinematic/next_visual_briefs.json').write_text(json.dumps(
+                {'events': [{'eventId': x} for x in 'bc']}))
+            jobs = build(root, root)['jobs']
+            self.assertEqual([j['eventId'] for j in jobs], ['b', 'c', 'd'])
+            self.assertEqual([j['status'] for j in jobs],
+                             ['CANDIDATE_HELD', 'MANUAL_REVIEW', 'DIRECTION_REQUIRED'])
+            self.assertEqual(jobs[1]['blockReason'], 'held')
+
+    def test_duplicate_authored_ids_fail_closed(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / 'cinematic').mkdir()
+            (root / 'cinematic/blocked-scenes.json').write_text('{}')
+            (root / 'CINEMATIC_INDEX.json').write_text('{"events":{}}')
+            (root / 'CINEMATIC_ART_MAP.json').write_text('{"events":{}}')
+            (root / 'cinematic/next_visual_briefs.json').write_text(
+                '{"events":[{"eventId":"a"},{"eventId":"a"}]}')
+            with self.assertRaisesRegex(ValueError, 'duplicate brief ID'):
+                build(root, root)
+
 
 if __name__ == '__main__':
     unittest.main()

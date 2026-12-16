@@ -75,9 +75,15 @@ missing_holds = set(audited_holds) - seen_holds
 if missing_holds:
     raise ValueError('Audited image missing or changed: ' + str(sorted(missing_holds)))
 
+preferred_paths = set(policy.get('preferredPaths', []))
+available_paths = {row['image'] for group in (records, worlds) for rows in group.values() for row in rows}
+if not preferred_paths <= available_paths:
+    raise ValueError('Preferred artwork missing from indexed records')
+
 for group in (records, worlds):
     for rows in group.values():
-        rows.sort(key=lambda row: (row['status'] == 'HOLD_SOURCE_FIDELITY_REVIEW', Path(row['image']).name not in policy.get('preferredFiles', []),
+        rows.sort(key=lambda row: (row['status'] == 'HOLD_SOURCE_FIDELITY_REVIEW',
+                                   row['image'] not in preferred_paths, Path(row['image']).name not in policy.get('preferredFiles', []),
                                    'horizontal' not in Path(row['image']).stem))
 
 events = {}

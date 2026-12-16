@@ -4,6 +4,43 @@ const btn=(t,fn)=>{const b=el('button',t);b.onclick=fn;return b;};
 let showHeld=false;
 let plan, map, chosen, scene, player, reelPlayer, runToken=0, frameMove, fadeTimer, revealTimer;
 let visualBriefs={}, motionStudies={}, motionVideo=null, motionUrl=null, motionStill=null;
+let playbackConfig=null, dissolve=null, dissolveLayer=null, playing=false;
+function stopDissolve(){
+ if(dissolve){dissolve.cancel();dissolve=null;}
+ if(dissolveLayer){dissolveLayer.remove();dissolveLayer=null;}
+}
+function preloadNext(shot,token){
+ if(!playbackConfig?.dissolveEnabled||matchMedia('(prefers-reduced-motion: reduce)').matches||
+    !showHeld||!shot.art||!map.images.some(a=>a.eventId===shot.id&&a.file===shot.art&&
+      a.status==='HOLD_SOURCE_FIDELITY_REVIEW'))return Promise.resolve(null);
+ return new Promise(resolve=>{
+  const image=new Image();let done=false;
+  const finish=value=>{if(done)return;done=true;clearTimeout(timer);image.onload=null;image.onerror=null;resolve(value);};
+  const timer=setTimeout(()=>finish(null),playbackConfig.loadTimeoutMs);
+  image.onload=()=>finish(token===runToken&&image.naturalWidth?image:null);
+  image.onerror=()=>finish(null);
+  image.src='../'+shot.art;
+  if(image.complete&&image.naturalWidth)finish(image);
+ });
+}
+function dissolveFrom(prior,incoming,shot,token){
+ const stage=document.querySelector('.director-stage'), next=stage?.querySelector('img.preview');
+ if(!prior||!incoming||!stage||!next||token!==runToken||scene!==shot||prior.src===incoming.src)return;
+ incoming.className='preview';incoming.alt=next.alt;next.replaceWith(incoming);
+ stopDissolve();prior.className='director-dissolve';prior.alt='';prior.setAttribute('aria-hidden','true');
+ stage.append(prior);dissolveLayer=prior;
+ dissolve=prior.animate([{opacity:1},{opacity:0}],{duration:playbackConfig.dissolveMs,easing:'ease-in-out',fill:'forwards'});
+ dissolve.finished.then(()=>{if(dissolveLayer===prior)stopDissolve();}).catch(()=>{});
+}
+async function startScore(a,shot,token,status){
+ let timer;
+ const timeout=new Promise(resolve=>{timer=setTimeout(()=>resolve(false),playbackConfig?.audioTimeoutMs||2500);});
+ const started=await Promise.race([a.play().then(()=>true).catch(()=>false),timeout]);
+ clearTimeout(timer);
+ if(token!==runToken||scene!==shot||player!==a){a.pause();return false;}
+ if(!started){a.pause();if(status)status.textContent='Score unavailable · Silent preview';return false;}
+ rampVolume(a,.16,600);return true;
+}
 let sfxMap=null, sfxEnabled=false, sfxPlayer=null, sfxTimer;
 const sfxNames=new Set(['transition-soft','ambience-room','ambience-city','ambience-open','detail-paper','detail-mechanism']);
 function stopSfx(){
@@ -45,10 +82,10 @@ async function playHeldMotion(shot,token){
   if(frameMove){frameMove.cancel();frameMove=null;}
   motionStill=img;img.replaceWith(motionVideo);
   await motionVideo.play();
- }catch(_){if(token===runToken&&scene===shot)stopMotion();const status=$('preview-status');if(status&&token===runToken)
+ }catch(_){if(token===runToken&&scene===shot)stopMotion();const status=$('preview-status');if(status&&token===runToken&&scene===shot)
    status.textContent='Motion unavailable · Showing the still.';}
 }
-function stop(){stopMotion();stopSfx();clearTimeout(revealTimer);if(reelPlayer){reelPlayer.pause();reelPlayer.removeAttribute('src');reelPlayer.load();reelPlayer=null;}clearInterval(fadeTimer);if(frameMove){frameMove.cancel();frameMove=null;}if(player){player.pause();player.removeAttribute('src');player.load();player=null;}}
+function stop(){stopDissolve();stopMotion();stopSfx();clearTimeout(revealTimer);if(reelPlayer){reelPlayer.pause();reelPlayer.removeAttribute('src');reelPlayer.load();reelPlayer=null;}clearInterval(fadeTimer);if(frameMove){frameMove.cancel();frameMove=null;}if(player){player.pause();player.removeAttribute('src');player.load();player=null;}}
 function links(){
  const list=$('paths');list.replaceChildren();
  plan.paths.filter(p=>p.title.toLowerCase().includes($('search').value.toLowerCase())).forEach(p=>list.append(btn(p.title,()=>{chosen=p;scene=p.recap[0]||p.observations[0];render();})));
@@ -59,7 +96,7 @@ function rail(title,scenes){
  scenes.forEach(s=>{const b=btn(s.id,()=>{scene=s;render();});b.setAttribute('aria-current',String(s===scene));r.append(b);});c.append(r);
 }
 function render(keepRun=false){
- if(!keepRun)runToken++;stop();const c=$('detail');c.replaceChildren();if(!chosen||!scene)return;
+ if(!keepRun){runToken++;playing=false;}stop();const c=$('detail');c.replaceChildren();if(!chosen||!scene)return;
  c.append(el('div','Proposed direction · '+chosen.id,'eyebrow'),el('h1',chosen.title),
   el('p','Opening '+(chosen.opening||'—')+' · Final recap beat '+(chosen.ending||'—')+' · '+chosen.durationSeconds+' s proposed'));
  c.append(section('Story progression',chosen.progression.map(x=>x.id+' · '+x.beat).join(' → ')));
@@ -85,7 +122,7 @@ function render(keepRun=false){
  const controls=el('div',null,'actions');
  controls.append(btn('Preview shot + score',()=>playRail(false)),
   btn('Preview recap + score',()=>playRail(true)),
-  btn('Stop preview',()=>{runToken++;stop();const status=$('preview-status');if(status)status.textContent='Stopped';}));
+  btn('Stop preview',()=>{runToken++;playing=false;stop();const status=$('preview-status');if(status)status.textContent='Stopped';}));
  const status=el('small','Preview is silent until selected.');status.id='preview-status';controls.append(status);c.append(controls);
  const reveal=btn('Reveal story beat',()=>{beat.hidden=false;reveal.hidden=true;playSfx(s.id);});
  if(sfxEnabled){const sound=btn('Play scene sound',()=>playSfx(s.id));c.append(sound);}
@@ -96,7 +133,10 @@ function render(keepRun=false){
   (x.status==='INDEXED'||showHeld&&x.status==='HOLD_SOURCE_FIDELITY_REVIEW'));
  if(image && (showHeld || s.artStatus!=='HOLD_SOURCE_FIDELITY_REVIEW')){
   if(s.artStatus==='HOLD_SOURCE_FIDELITY_REVIEW')c.append(el('p','SOURCE HOLD · Private candidate review only','eyebrow'));
-  const img=el('img',null,'preview');img.src='../'+image.file;img.alt='Reviewed interpretive artwork for '+s.id;c.append(img);
+  const img=el('img',null,'preview');img.src='../'+image.file;img.alt='Reviewed interpretive artwork for '+s.id;
+  const stage=el('div',null,'director-stage');
+  img.addEventListener('error',()=>{if(stage.isConnected)stage.replaceChildren(el('p','Artwork unavailable for this study.'));},{once:true});
+  stage.append(img);c.append(stage);
   const frames=el('div',null,'sequence framing');c.append(el('p','Framing proposal · same artwork','eyebrow'),frames);
   ['Establish','Approach','Hold'].forEach((phase,i)=>{
    const fig=el('figure'),still=el('img');still.src='../'+image.file;still.alt='';
@@ -124,15 +164,22 @@ function rampVolume(a,target,ms){
  },40);
 }
 async function playRail(full){
+ playing=true;
  const token=++runToken,rail=full&&chosen.recap.includes(scene)?chosen.recap.slice(chosen.recap.indexOf(scene)):[scene];
+ let previousShot=null;
  for(const shot of rail){
   if(token!==runToken)return;
+  const previousImage=motionStill||document.querySelector('img.preview');
+  const prior=previousShot&&previousImage?.complete&&previousImage.naturalWidth?previousImage:null;
+  const incoming=prior?await preloadNext(shot,token):null;
+  if(token!==runToken)return;
   scene=shot;render(true);
+  dissolveFrom(prior,incoming,shot,token);
   const status=$('preview-status');if(status)status.textContent='Playing '+shot.id;
-  playHeldMotion(shot,token);
   const a=player;a.volume=0;
-  a.play().then(()=>{if(token===runToken)rampVolume(a,.16,600);})
-   .catch(()=>{if(status)status.textContent='Score playback unavailable';});
+  const scoreReady=await startScore(a,shot,token,status);
+  if(token!==runToken||scene!==shot||player!==a)return;
+  playHeldMotion(shot,token);
   revealTimer=setTimeout(()=>{const b=document.getElementById('revealed-beat');
    if(b){b.hidden=false;const trigger=document.querySelector('[aria-controls="revealed-beat"]');if(trigger)trigger.hidden=true;playSfx(shot.id);}
   },shot.progression.time[0]*1000);
@@ -141,19 +188,28 @@ async function playRail(full){
    // Preserve the full still when an object-level focus has not been verified.
    frameMove=img.animate([{transform:'scale(.96)'},{transform:'scale(1)',offset:.7},{transform:'scale(1)'}],
     {duration:shot.durationSeconds*1000,easing:'ease-in-out',fill:'forwards'});
-   if(status)status.textContent='Playing '+shot.id+' · Full-frame 2D framing proposal';
+   if(status&&scoreReady)status.textContent='Playing '+shot.id+' · Full-frame 2D framing proposal';
   }
   await new Promise(r=>setTimeout(r,(shot.durationSeconds-shot.sound.fadeOutSeconds)*1000));
   if(token!==runToken)return;
-  rampVolume(a,0,shot.sound.fadeOutSeconds*1000);
+  if(scoreReady)rampVolume(a,0,shot.sound.fadeOutSeconds*1000);
   await new Promise(r=>setTimeout(r,shot.sound.fadeOutSeconds*1000));
+  previousShot=shot;
  }
- if(token===runToken){stop();const status=$('preview-status');if(status)status.textContent='Preview complete';}
+ if(token===runToken){playing=false;stop();const status=$('preview-status');if(status)status.textContent='Preview complete';}
 }
 $('review-held').onclick=()=>{showHeld=!showHeld;
  $('review-held').textContent=showHeld?'Held studies on':'Held studies off';
  $('review-held').setAttribute('aria-pressed',String(showHeld));if(scene)render();};
 $('search').oninput=links;
+fetch('director_playback.json',{signal:AbortSignal.timeout(10000)})
+ .then(r=>{if(!r.ok)throw Error('Unavailable');return r.json();})
+ .then(c=>{
+  if(c.version!==1||typeof c.dissolveEnabled!=='boolean'||!Number.isInteger(c.dissolveMs)||
+     c.dissolveMs<100||c.dissolveMs>1500||!Number.isInteger(c.loadTimeoutMs)||
+     c.loadTimeoutMs<100||c.loadTimeoutMs>5000||!Number.isInteger(c.audioTimeoutMs)||c.audioTimeoutMs<100||c.audioTimeoutMs>5000)throw Error('Invalid playback configuration');
+  playbackConfig=c;
+ }).catch(()=>{/* Missing or invalid configuration disables dissolves. */});
 fetch('../docs/preproduction/cinematic-motion/manifest.json',{signal:AbortSignal.timeout(20000)})
  .then(r=>{if(!r.ok)throw Error(r.status);return r.json();})
  .then(m=>{if(m.version!==1||m.mode!=='PRIVATE_2D_MOTION_STUDY'||!Array.isArray(m.rows))throw Error('Invalid motion manifest');
@@ -162,7 +218,7 @@ fetch('../docs/preproduction/cinematic-motion/manifest.json',{signal:AbortSignal
 fetch('../docs/preproduction/CINEMATIC_VISUAL_BRIEFS.json',{signal:AbortSignal.timeout(20000)})
  .then(r=>{if(!r.ok)throw Error(r.status);return r.json();})
  .then(m=>{if(m.version!==1||m.approval!=='PRIVATE_PROPOSALS_ONLY'||!m.events)throw Error('Invalid briefs');
-  visualBriefs=m.events;if(scene)render();})
+  visualBriefs=m.events;if(scene&&!playing)render();})
  .catch(()=>{/* Optional private proposals are unavailable. */});
 fetch('../docs/preproduction/cinematic-sfx/scene-cues.json',{signal:AbortSignal.timeout(20000)})
  .then(r=>{if(!r.ok)throw Error(r.status);return r.json();})

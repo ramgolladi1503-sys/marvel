@@ -1,55 +1,54 @@
 # Current cinematic continuation
 
-The owner requested the 2D circular-diorama direction. The original 3D work
-below remains preserved as historical, incomplete evidence.
+The active direction is the user's 2D circular-diorama treatment. Existing 3D
+files remain preserved as historical work. No new 3D production is underway.
 
-1. Review the latest source-audit holds in the panel desk and the audit files
-   listed by `cinematic/source_audit_policy.json`. Resolve each with an
-   evidence-backed replacement or review. Do not promote held images.
-2. The image agents reported a generation usage limit, with reset near
-   2026-12-15 22:04 UTC. Check availability before resuming. The next unbuilt
-   scene is w39.4-6, “Agents identify residents”. Generate a source-specific
-   circular cutaway without flags or national symbols. Inspect the exact bytes
-   and record provenance before sealing. Respect prior moderation blocks.
-3. Rebuild in order with the project virtual environment.
-   `cinematic/seal_reviews.py`, `cinematic/build_index.py`,
-   `cinematic/build_panels.py`, `cinematic/build_storyboard.py`,
-   `cinematic/build_director.py`, and `cinematic/export_shooting_script.py`.
-   Then run the source-hold, panel-integrity and browser tests.
-4. For authored cue changes, regenerate affected score reels with
-   `cinematic/audio/render_reels.py --path-id <id>` and run
-   `cinematic/audio/validate_reels.py`.
-5. Continue scene-specific direction and distinct reviewed shot artwork.
-   Founder approval and rights review remain open.
+## Verified status
 
-## Historical 3D continuation
+The latest coverage build contains 2,139 source events, 205 story paths, 36
+screen states, and 107 mapped navigation edges. Artwork is indexed for 617
+events through 656 image files, all held for source review. Another 1,522
+events have no indexed art, including 11 blocked events. There are 1,851
+framing crops against 6,417 panel slots, 4,566 unbuilt slots, zero independent
+shots approved, and zero approved panels. The provenance intake contains 170
+image studies.
 
-# Next executable work
+The source-ID audit and blocked-art reference scan passed. Browser tests passed
+for the 36 screen studies, 107 edges, 205 paths, mobile layout, held-media
+reveals, reduced motion, timed dissolve, and silent audio fallback. These
+checks establish data integrity and preview behavior. They do not establish
+source fidelity, rights clearance, founder approval, or production readiness.
 
-1. Finish the revised room cutaways using `diorama/render.py`, export their
-   GLBs, and recapture their browser evidence. Compare each against its source.
-2. Render the remaining 8K views and camera frames with
-   `diorama/batch.py --full` and `diorama/shots.py --full`. Check disk space and
-   render integrity after each batch.
-3. Review inherited assets against the shooting Bible. Replace generic blocking
-   with scene-specific architecture, characters, objects and historical states.
-4. Author and capture the remaining source-event panels, preserving title
-   permissions and separate continuities. Review source-linked camera clearance,
-   object interactions and transitions individually.
-5. Run independent visual and accessibility review, close issues and present the
-   complete package for founder approval. Final website production remains held.
+The four-hour submission target was missed. Image generation was unavailable
+until 2026-12-16 05:10 UTC, then resumed. No purchase or public release was
+made. Scenes rejected by the safety system were not retried. Generated images
+are below native 8K resolution and remain private review art.
 
-Run commands and limitations are in [the diorama guide](../../diorama/README.md).
+## Next executable work
 
-### Current executable step
+1. Preserve the current private branch and push a tested checkpoint to the
+   private repository. Keep unrelated dirty 3D files and existing QA captures
+   untouched.
+2. Continue source-specific stills only where the source and visual treatment
+   can be represented faithfully. Preserve event IDs, source page, prompt,
+   hash, flag review, and limitations. Keep all candidates held.
+3. Rebuild and verify after each batch with `cinematic/seal_reviews.py`,
+   `cinematic/build_index.py`, `cinematic/build_live_map.py`,
+   `cinematic/build_art_queue.py`, `cinematic/build_panels.py`,
+   `cinematic/build_director.py`, and `cinematic/build_storyboard.py`.
+4. Present the complete private storyboard for founder and rights review. Do
+   not begin final website production until the founder approves it.
 
-When image capacity returns, inspect the source contract and private visual
-brief for `w39.4-6`. Generate one horizontal circular cutaway with neutral
-civilian observation staging, no flags or national symbols. Inspect the
-actual output for source fidelity and flags before recording its hash and
-provenance. Keep the image held for founder review. Do not generate from
-manual-review rows until their staging has been resolved.
+## Local review
 
-Run `../.venv/bin/python cinematic/build_visual_brief_index.py --check` and
-`../.venv/bin/python cinematic/coverage_audit.py --verify-hash` from the
-production directory after any index change.
+From the production directory, run `python3 -m http.server 8767 --bind
+127.0.0.1`. Review `cinematic/director.html`, `cinematic/story-cut.html`, and
+`cinematic/sound.html`. Held images require the explicit review control. Audio
+is opt-in. The 2D scale and dissolve previews do not claim spatial exploration.
+
+## Historical 3D work
+
+The former 3D/WebGL requirements remain incomplete and are out of the active
+visual direction after the user's 2D pivot. Their files and limitations remain
+in the production folder for reference. They are not grounds to claim WebGL
+coverage or production readiness.

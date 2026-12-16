@@ -18,11 +18,13 @@ See `cinematic/blocked-scenes.json` for the current restricted or tool-blocked s
 
 - The panel compositor produces real WebP crops and links them to the source
   still and storyboard slots. See `cinematic-panels/manifest.json` and
-  `cinematic-qa/panel-integrity.json`. The crops do not provide independent
-  camera viewpoints. No independent shots are approved.
+  `cinematic-qa/panel-integrity.json`. The latest validated coverage rebuild
+  records 617 illustrated events, 656 held image files, 1,522 events without
+  indexed art, 1,851 framing crops, and zero approved panels. The crops do not
+  provide independent camera viewpoints. No independent shots are approved.
 - Source-fidelity audits cover the registered series and world studies plus
-  the remaining active Stark and local event/image pairs. All 453 illustrated
-  events currently remain on source-fidelity hold. Some reviews used thumbnails.
+  the remaining active Stark and local event/image pairs. All 605 illustrated
+  events remain on source-fidelity hold. Some prior reviews used thumbnails.
   None establishes founder approval.
   The atlas excludes held images and the private panel desk retains them.
 - Individual camera and sound proposals are stored in the
@@ -32,8 +34,10 @@ See `cinematic/blocked-scenes.json` for the current restricted or tool-blocked s
 - The first four Westview episodes retain their individually authored
   direction and explicit visual gaps. Other scenes use proposals where
   available and a generated fallback elsewhere.
-- Image generation reached a reported usage limit. The next executable
-  generation task is w39.4-6 once capacity returns. See NEXT.md.
+- The four-hour submission target was missed. Image generation reached a usage
+  limit until 2026-12-16 05:10 UTC and is now available again. Several tool
+  safety rejections remain unbuilt and were not retried. See `NEXT.md` for the
+  next bounded batch and current coverage.
 - The original genuine-3D/WebGL requirements remain incomplete. The owner
   changed the active creative direction to 2D imagery. Existing 3D studies
   are retained with their original limitations and evidence.
@@ -49,7 +53,8 @@ exclude held images.
 
 ### Direction queue and review
 
-The private visual brief index covers the 1,686 events without indexed artwork.
+The private visual brief index covers the 1,522 events without indexed artwork
+in the latest rebuild.
 Its direction proposals are drafts and need source, composition, flag and
 rights review before any image generation or release. Manual-review entries
 have no proposed staging. Counts are in
@@ -78,7 +83,7 @@ The private story review view preserves all 205 paths and 2,139 source
 records, with observations separated from ordered recaps. It provides
 source-beat reveals, opt-in hash-verified held media, proposed score auditions
 and 2D framing previews. Fifteen scenes have rendered motion clips.
-The other indexed images remain held and 1,686 events have no indexed art.
+The other indexed images remain held and 1,522 events have no indexed art.
 The view does not fill those visual gaps or establish founder approval.
 Desktop and mobile browser evidence is in `cinematic-qa/story-cut-evidence.json`.
 

@@ -4,6 +4,9 @@
 .desk{width:min(1380px,94%);margin:auto;padding:22px 0;display:grid;grid-template-columns:minmax(220px,28%) 1fr;gap:24px}
 .rail{display:grid;align-content:start;gap:8px;max-height:72vh;overflow:auto}.rail button{text-align:left}
 .sheet{border:1px solid var(--line);background:var(--panel);padding:18px;margin:12px 0}
+.director-stage{position:relative;overflow:hidden;background:#050811}
+.director-stage .preview{display:block}
+.director-dissolve{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#050811;pointer-events:none;z-index:1}
 .preview{width:100%;max-height:420px;object-fit:contain;background:var(--bg)}
 audio{width:min(100%,520px)}
 video.preview{display:block;max-height:420px;aspect-ratio:16/9}

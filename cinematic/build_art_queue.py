@@ -15,21 +15,47 @@ STYLE = ('Horizontal circular floating cutaway diorama, realistic cinematic mini
          'No weapons or violent action. Require human source and flag review.')
 
 
+def authored_ids(root):
+    """Keep source-bound briefs addressable when their art enters the map."""
+    directory = root / 'cinematic'
+    paths = [directory / 'next_visual_briefs.json']
+    paths.extend(sorted(directory.glob('visual_briefs_batch_*.json')))
+    ids = set()
+    for path in paths:
+        if not path.exists():
+            continue
+        document = json.loads(path.read_text())
+        if not isinstance(document, dict) or not isinstance(document.get('events'), list):
+            raise ValueError(f'Invalid brief document: {path.name}')
+        for row in document['events']:
+            eid = row.get('eventId') if isinstance(row, dict) else None
+            if not isinstance(eid, str) or not eid or eid in ids:
+                raise ValueError(f'Invalid or duplicate brief ID: {path.name}')
+            ids.add(eid)
+    return ids
+
+
 def build(base=BASE, root=ROOT):
     raw = (base / 'CINEMATIC_INDEX.json').read_bytes()
     events = json.loads(raw)['events']
     art = json.loads((base / 'CINEMATIC_ART_MAP.json').read_text())['events']
     blocked = json.loads((root / 'cinematic/blocked-scenes.json').read_text())
+    authored = authored_ids(root)
+    if authored - events.keys():
+        raise ValueError('Brief ID absent from source index')
     jobs = []
     for eid, event in events.items():
         if event['id'] != eid:
             raise ValueError('Source ID mismatch')
-        if art.get(eid):
+        has_candidate = bool(art.get(eid))
+        if has_candidate and eid not in authored:
             continue
+        status = ('MANUAL_REVIEW' if eid in blocked else
+                  'CANDIDATE_HELD' if has_candidate else 'DIRECTION_REQUIRED')
         jobs.append({'eventId': eid, 'unit': event['unit'], 'title': event['title'],
                      'sourcePage': event['sourcePage'], 'sourceUrl': event['sourceUrl'],
                      'detail': event['detail'], 'location': event['location'],
-                     'status': 'MANUAL_REVIEW' if eid in blocked else 'DIRECTION_REQUIRED',
+                     'status': status,
                      'blockReason': blocked.get(eid)})
     priority = {eid: index for index, eid in enumerate(PRIORITY)}
     jobs.sort(key=lambda job: priority.get(job['eventId'], len(priority)))
@@ -52,7 +78,9 @@ def main():
             raise SystemExit('Art queue missing or stale')
     else:
         OUTPUT.write_text(rendered)
-    print(f"{len(data['jobs'])} unillustrated events")
+    held = sum(job['status'] == 'CANDIDATE_HELD' for job in data['jobs'])
+    print(f"{len(data['jobs']) - held} events without indexed art or awaiting manual review; "
+          f"{held} authored candidates held")
     if args.next:
         print(json.dumps(data['jobs'][:args.next], ensure_ascii=False, indent=2))
 
