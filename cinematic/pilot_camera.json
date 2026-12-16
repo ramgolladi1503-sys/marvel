@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "status": "PROPOSED",
+  "method": "2D_STILL_CROP",
+  "note": "These keyframes crop one held still. They do not simulate depth, object tracking, or spatial exploration. Full-frame display remains the fallback.",
+  "limits": {
+    "maxScale": 1.08,
+    "maxOffsetPercent": 5
+  },
+  "scenes": {
+    "w1-1": {
+      "focus": "Distant vehicle on the road bend",
+      "fallback": "Show the complete diorama with no crop when motion is reduced. Source hold is a review status. Held studies remain private and visibly labeled.",
+      "frames": [
+        {"at": 0, "scale": 1, "xPercent": 0, "yPercent": 0},
+        {"at": 0.2857, "scale": 1, "xPercent": 0, "yPercent": 0},
+        {"at": 0.7143, "scale": 1.06, "xPercent": 3, "yPercent": 0},
+        {"at": 1, "scale": 1.06, "xPercent": 3, "yPercent": 0}
+      ]
+    },
+    "w1-2": {
+      "focus": "Yinsen and Tony together across the cave table",
+      "fallback": "Keep both figures and the cave opening in the full frame when motion is reduced. Source hold is a review status. Held studies remain private and visibly labeled.",
+      "frames": [
+        {"at": 0, "scale": 1, "xPercent": 0, "yPercent": 0},
+        {"at": 0.2857, "scale": 1, "xPercent": 0, "yPercent": 0},
+        {"at": 0.7143, "scale": 1.05, "xPercent": -2, "yPercent": 0},
+        {"at": 1, "scale": 1.05, "xPercent": -2, "yPercent": 0}
+      ]
+    },
+    "w1-3": {
+      "focus": "Tony's reaction within the two-person cave composition",
+      "fallback": "Keep both figures and the cave context in the full frame when motion is reduced. Source hold is a review status. Held studies remain private and visibly labeled.",
+      "frames": [
+        {"at": 0, "scale": 1, "xPercent": 0, "yPercent": 0},
+        {"at": 0.2857, "scale": 1, "xPercent": 0, "yPercent": 0},
+        {"at": 0.7143, "scale": 1.07, "xPercent": -4, "yPercent": 0},
+        {"at": 1, "scale": 1.07, "xPercent": -4, "yPercent": 0}
+      ]
+    }
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "status": "PRIVATE_REVIEW_PACKAGE_NOT_RELEASE_CLEARED",
+  "source": "Original procedural score studies already present in production; copies and lossless montage only.",
+  "story_path_count": 205,
+  "matched_director_path_count": 205,
+  "cue_count": 1379,
+  "all_reel_files_present": true,
+  "all_205_reels_ffprobe_readable": true,
+  "director_reel_cues_match": true,
+  "issues": [],
+  "montage_probe": {
+    "streams": [
+      {
+        "codec_name": "pcm_s16le",
+        "sample_rate": "44100",
+        "channels": 2
+      }
+    ],
+    "format": {
+      "duration": "151.328095"
+    }
+  },
+  "package_files": [
+    {
+      "file": "README.md",
+      "bytes": 998,
+      "sha256": "b2fb9e305bf24fe05f4b3ba3e996e727f790f7112e1ec86cbdcd169f68d4439d"
+    },
+    {
+      "file": "arrival.wav",
+      "bytes": 1924404,
+      "sha256": "755aae883c8b01b678ff853af9618c81b31fb0622a43d8f736161e4b31b29a3c"
+    },
+    {
+      "file": "cave-resolve.wav",
+      "bytes": 2352044,
+      "sha256": "c9e26565dbbd01c8c452955bacea85f96253ccf4d801c8aa0be9fea63d3cbf62"
+    },
+    {
+      "file": "director-cues.json",
+      "bytes": 7061052,
+      "sha256": "8d1cc5f02206d82384945305a00cc783be802752d0a12833ce311f3a46e30464"
+    },
+    {
+      "file": "discovery.wav",
+      "bytes": 1840736,
+      "sha256": "f75e721cff5bad8fa2c84315526cac3c92174c3c9f5ea8b60a8f94af1ebd6227"
+    },
+    {
+      "file": "karachi-arrival.wav",
+      "bytes": 2116844,
+      "sha256": "c6bb2a254d6acf64d331d20ace7579e0661f64aa0c17430597c56894cfcc2a0c"
+    },
+    {
+      "file": "mystery.wav",
+      "bytes": 2228252,
+      "sha256": "65b277a3c9629626a551f65a850acc10ec227d1ad934b263130d679bb1731d57"
+    },
+    {
+      "file": "public-reveal.wav",
+      "bytes": 2016044,
+      "sha256": "efbb1b9e4ee32e7b33534e8ad58f29ca3c800d0ef7b093d7504a8aaf84501da5"
+    },
+    {
+      "file": "reflection.wav",
+      "bytes": 2490396,
+      "sha256": "7a5e975dcaa00b57fe24d3b79d0b5d94b8881fb6cb49cd42facf096b70812448"
+    },
+    {
+      "file": "resolve.wav",
+      "bytes": 2352044,
+      "sha256": "a12400623e0eeeb0d4ad229c67605b290857709e96d9bc54abc6cdebaa0c4bce"
+    },
+    {
+      "file": "score-audition-montage.wav",
+      "bytes": 26694320,
+      "sha256": "dae80e207d0930145c834c3a140ad58142ed4e0c397d131345c4f7bf38a378a6"
+    },
+    {
+      "file": "score-manifest.json",
+      "bytes": 3589,
+      "sha256": "ae65b0ff0f1a94b9756f512b4121d4cdab311980a82247640aa61dc347f124f9"
+    },
+    {
+      "file": "stark-awakening.wav",
+      "bytes": 1924404,
+      "sha256": "f91818f7d05bc38d1b3d11ecbe38c510f95d5283e56a304b412367972425e07d"
+    },
+    {
+      "file": "tension.wav",
+      "bytes": 1628348,
+      "sha256": "df755b7115f400c0898b6b4e9d79f4b301119bae7544c3b5b3ca148e3ca74d18"
+    },
+    {
+      "file": "timed-reel-manifest.json",
+      "bytes": 177052,
+      "sha256": "7baedd67b423afbc6e8f135931cdab197f3f25297dff887eee9cb4f119933055"
+    },
+    {
+      "file": "transition.wav",
+      "bytes": 1764044,
+      "sha256": "f2677da51e8ff53dd99d70594b476837e16c5185d314f8ff66f6fa66888beb25"
+    },
+    {
+      "file": "wonder.wav",
+      "bytes": 2116844,
+      "sha256": "d134768fa22f4bb4518b7eb8e96692ee6050045bd295acbe96736473040d9dc8"
+    }
+  ],
+  "limitations": [
+    "No listening approval was performed.",
+    "Procedural source is marked generated study / review before release.",
+    "No third-party licence or rights clearance is asserted.",
+    "All 205 items are separate indexed story-path reels, not a single continuous feature-film score.",
+    "Browser autoplay is opt-in per existing sound policy."
+  ]
+}

@@ -1,50 +1,31 @@
 # Director playback recheck
 
-Static review of the current working copy of `cinematic/director.js`, including
-its uncommitted dissolve changes. Findings below are code-path findings.
-Browser timing and audio-device behavior have not been independently reproduced.
+## Current evidence
 
-## Findings
+The browser suite was run in Chrome with the project Playwright environment on
+2026-12-16. `test_story_cut_browser.py` passed across 205 paths, source order,
+held reveals and mobile width. `test_screen_studies_browser.py` passed for 36
+screen states and 107 navigation edges. The director motion test passed for
+held muted motion, stop restoring the still, reduced motion, and the bounded
+Stark opening crop proposal. The dissolve test passed timed transitions, stop
+cleanup and reduced-motion cuts. Failure-path checks passed silent fallback
+and late optional data behavior. Audio controls passed default-off, reveal,
+effect request and failure recovery checks.
 
-1. **Stale audio completion can affect a later shot.** In `playRail` lines
-   160–163 the play-promise handlers check the run token, which stays constant
-   across shots. If a completion arrives after a shot advances, its callback
-   can ramp the old element and clear the shared fade interval for the current
-   element. The rejection handler can also update an obsolete status node.
-   Check both the run token and the active scene and audio element before
-   changing playback state. Browser media normally rejects a pending play
-   when paused, so test delayed fulfillment and rejection explicitly.
+The Stark camera proposal is limited to w1-1 through w1-3. It animates a
+small crop of the existing still. Reduced-motion preference skips that
+animation. It does not imply parallax, depth or spatial navigation. All three
+images remain held for source-fidelity review.
 
-2. **The shot clock starts before audio is ready.** Lines 161–176 schedule
-   reveal, movement and fade immediately after requesting playback. Slow or
-   rejected audio can leave the visual sequence ahead of the score or silent.
-   Choose an explicit timeout and a visible silent fallback or wait for
-   playback readiness before starting the shot clock. Test delayed media and
-   rejected play promises.
+## Remaining limits
 
-3. **Dissolve timeout does not cancel every completion path.** Lines 18–29
-   clear the prior image handlers on timeout but leave the next image's load
-   listener and no expired flag. A later load can still call `start` and
-   launch a dissolve after the configured timeout. The same callback can run
-   after the next still has been replaced by a motion video. Check an expired
-   flag, remove both listeners on timeout or cancellation, and confirm the
-   next element still belongs to the stage before starting.
+- Browser automation does not establish behavior on physical devices or every
+  audio output device.
+- The 205 score reels pass file-level checks, but listening and founder
+  creative approval are still outstanding.
+- The 2D crop proposal only covers the first three Stark recap images. Other
+  scenes use the generic full-frame framing treatment or written proposals.
+- Every artwork candidate remains held. Rights clearance and founder approval
+  are separate gates.
 
-4. **The incoming image can appear before the dissolve is ready.** Rendering
-   replaces the stage before `dissolveFrom` has loaded both images. A slow
-   image can cause a blank or an abrupt change before the overlay appears.
-   Preload both frames with a bounded timeout and use an explicit cut fallback.
-   Test cold-cache and failed-image loads with reduced motion enabled and off.
-
-5. **Optional brief loading interrupts a running preview.** The asynchronous
-   visual-brief fetch calls `render()` when it finishes. That increments the
-   run token and stops the current preview without setting a stopped status
-   on the new controls. Defer the refresh during playback or update only the
-   brief section. Test a delayed brief response while a recap is playing.
-
-## Existing checks and limits
-
-The current browser smoke tests cover opt-in effects, basic start and stop,
-and reduced-motion behavior. They do not establish delayed promise handling,
-strict dissolve timeout or mid-preview optional-fetch behavior. No audio
-listening or production approval is claimed.
+No music or artwork approval is claimed by this recheck.

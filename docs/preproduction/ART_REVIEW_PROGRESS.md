@@ -1,17 +1,17 @@
 # Held-art review progress
 
-The latest index links 656 private art files to 617 events. All 617 events
-remain on source-fidelity hold. The review-note validator reports 285
+The latest index links 679 held image files to 640 events. All 640 events
+remain on source-fidelity hold. The review-note validator reports 308
 event-image pairs without a corresponding note. It found no basis for
 production approval. Some older notes used contact-sheet images, and generated
 image flag checks do not verify identity, story accuracy, rights, or founder
 approval.
 
-The generated-study provenance intake contains 170 images with exact source
+The generated-study provenance intake contains 193 images with exact source
 IDs, prompts, hashes, and inspection limitations. They remain unapproved.
-Coverage records 1,522 events without indexed art, 1,851 linked framing crops
-out of 6,417 storyboard slots, and zero approved panels. The crops reuse source
-stills and are not independent shots.
+Coverage records 1,499 events without indexed art and 1,920 linked framing crops
+out of 6,417 storyboard slots, leaving 4,497 unbuilt slots. Zero panels are
+approved. The crops reuse source stills and are not independent shots.
 
 Run `../.venv/bin/python cinematic/validate_art_reviews.py` from the production
 directory to recheck review notes. Add `--list-unreviewed` to list event and

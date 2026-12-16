@@ -5,6 +5,22 @@ let showHeld=false;
 let plan, map, chosen, scene, player, reelPlayer, runToken=0, frameMove, fadeTimer, revealTimer;
 let visualBriefs={}, motionStudies={}, motionVideo=null, motionUrl=null, motionStill=null;
 let playbackConfig=null, dissolve=null, dissolveLayer=null, playing=false;
+function cameraKeyframes(proposal){
+ if(!proposal||proposal.method!=='2D_STILL_CROP'||proposal.status!=='PROPOSED'||
+    !Array.isArray(proposal.frames)||proposal.frames.length<2||!proposal.limits)return null;
+ let prior=-1;
+ const frames=[];
+ for(const f of proposal.frames){
+  if(![f.at,f.scale,f.xPercent,f.yPercent].every(Number.isFinite)||
+     f.at<0||f.at>1||f.at<=prior||f.scale<1||f.scale>proposal.limits.maxScale||
+     Math.abs(f.xPercent)>proposal.limits.maxOffsetPercent||
+     Math.abs(f.yPercent)>proposal.limits.maxOffsetPercent)return null;
+  prior=f.at;
+  frames.push({offset:f.at,transform:`translate(${f.xPercent}%,${f.yPercent}%) scale(${f.scale})`});
+ }
+ if(frames[0].offset!==0||frames[frames.length-1].offset!==1)return null;
+ return frames;
+}
 function stopDissolve(){
  if(dissolve){dissolve.cancel();dissolve=null;}
  if(dissolveLayer){dissolveLayer.remove();dissolveLayer=null;}
@@ -146,7 +162,7 @@ function render(keepRun=false){
  c.append(section('Start · 0–'+s.opening.time[1]+' s',s.opening.direction+' '+(s.location||'Location unspecified.')));
  c.append(section('Progression · '+s.progression.time.join('–')+' s',s.progression.direction+' Select Reveal story beat to see the recorded event.'+'.'));
  c.append(section('End · '+s.ending.time.join('–')+' s',s.ending.direction+' '+s.ending.transition));
- if(s.cameraProposal)c.append(section('Camera proposal',s.cameraProposal.focus+' · '+s.cameraProposal.fallback));
+ if(s.cameraProposal)c.append(section('Camera proposal · 2D still crop',s.cameraProposal.focus+' · '+s.cameraProposal.fallback));
  if(s.soundProposal)c.append(section('Sound proposal',s.soundProposal.direction+' · Existing cue remains '+s.sound.track+'.'));
  if(s.visualGap)c.append(section('Visual gap',s.visualGap));
  c.append(section('Camera reference · '+approach.reference,approach.principle));
@@ -185,10 +201,11 @@ async function playRail(full){
   },shot.progression.time[0]*1000);
   const img=document.querySelector('img.preview');
   if(img&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
-   // Preserve the full still when an object-level focus has not been verified.
-   frameMove=img.animate([{transform:'scale(.96)'},{transform:'scale(1)',offset:.7},{transform:'scale(1)'}],
+   // Keep this a labeled 2D crop. It does not claim spatial exploration.
+   const camera=cameraKeyframes(shot.cameraProposal);
+   frameMove=img.animate(camera||[{transform:'scale(.96)'},{transform:'scale(1)',offset:.7},{transform:'scale(1)'}],
     {duration:shot.durationSeconds*1000,easing:'ease-in-out',fill:'forwards'});
-   if(status&&scoreReady)status.textContent='Playing '+shot.id+' · Full-frame 2D framing proposal';
+   if(status&&scoreReady)status.textContent='Playing '+shot.id+' · '+(camera?'2D still-crop proposal':'Full-frame 2D framing proposal');
   }
   await new Promise(r=>setTimeout(r,(shot.durationSeconds-shot.sound.fadeOutSeconds)*1000));
   if(token!==runToken)return;

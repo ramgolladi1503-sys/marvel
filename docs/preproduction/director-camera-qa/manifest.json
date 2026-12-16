@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "browser": "Chrome via Playwright",
+  "method": "Local browser screenshot of live director page during authored 2D still-crop animation",
+  "createdUtc": "2026-12-16",
+  "evidenceOnly": true,
+  "rows": [
+    {
+      "file": "stark-w1-1-approach-desktop.png",
+      "sha256": "f56c6368c0e40a6be6746c41838abb0518ef86d1bf2a08f32fd8d588d3d56a1e",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "eventId": "w1-1",
+      "imageSha256": "345399b97f0e53873b6e78cf5154de663ef944c74e31bd1567549056c0b96356",
+      "cameraState": {
+        "width": 1672,
+        "height": 941,
+        "transform": "matrix(1.06, 0, 0, 1.06, 28.5178, 0)",
+        "animationTime": 5216.477000007009
+      },
+      "approval": "NONE",
+      "status": "PRIVATE_BROWSER_CAPTURE_SOURCE_ART_HELD"
+    },
+    {
+      "file": "stark-w1-1-approach-mobile.png",
+      "sha256": "841accdaf354b7fbd1099ea4031b913ff62b7e5ba600adeb6e66d97e813fef00",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "eventId": "w1-1",
+      "imageSha256": "345399b97f0e53873b6e78cf5154de663ef944c74e31bd1567549056c0b96356",
+      "cameraState": {
+        "width": 1672,
+        "height": 941,
+        "transform": "matrix(1.06, 0, 0, 1.06, 10.9978, 0)",
+        "animationTime": 5216.471000001999
+      },
+      "approval": "NONE",
+      "status": "PRIVATE_BROWSER_CAPTURE_SOURCE_ART_HELD"
+    }
+  ]
+}

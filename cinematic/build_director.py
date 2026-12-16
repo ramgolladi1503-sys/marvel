@@ -14,6 +14,31 @@ index = read(OUT / 'CINEMATIC_INDEX.json')
 score = read(OUT / 'cinematic-audio/manifest.json')
 tracks = {t['id']: t for t in score['tracks']}
 pilot = read(ROOT / 'cinematic/pilot_direction.json')
+pilot_camera = read(ROOT / 'cinematic/pilot_camera.json')
+if pilot_camera.get('version') != 1 or pilot_camera.get('method') != '2D_STILL_CROP':
+    raise ValueError('Unsupported pilot camera proposal')
+if not isinstance(pilot_camera.get('limits'), dict) or not isinstance(pilot_camera.get('scenes'), dict):
+    raise ValueError('Invalid pilot camera proposal structure')
+for eid, proposal in pilot_camera['scenes'].items():
+    if eid not in pilot or eid not in contracts or not proposal.get('focus') or not proposal.get('fallback'):
+        raise ValueError('Camera proposal must link to a pilot source event: ' + eid)
+    frames = proposal.get('frames')
+    limits = pilot_camera['limits']
+    if not isinstance(frames, list) or len(frames) < 2:
+        raise ValueError('Camera proposal requires at least two frames: ' + eid)
+    if not isinstance(limits.get('maxScale'), (int, float)) or not isinstance(limits.get('maxOffsetPercent'), (int, float)):
+        raise ValueError('Camera proposal limits must be numeric')
+    previous = -1
+    for frame in frames:
+        if (not all(isinstance(frame.get(k), (int, float)) for k in ('at', 'scale', 'xPercent', 'yPercent'))
+                or frame['at'] <= previous or not 0 <= frame['at'] <= 1
+                or not 1 <= frame['scale'] <= limits['maxScale']
+                or abs(frame['xPercent']) > limits['maxOffsetPercent']
+                or abs(frame['yPercent']) > limits['maxOffsetPercent']):
+            raise ValueError('Unsafe or unordered camera keyframe: ' + eid)
+        previous = frame['at']
+    if frames[0]['at'] != 0 or frames[-1]['at'] != 1:
+        raise ValueError('Camera proposal must start at 0 and finish at 1: ' + eid)
 direction_files = sorted(OUT.glob('STARK_SCENE_DIRECTION_*.json')) + sorted(OUT.glob('WORLD_SCENE_DIRECTION_*.json')) + sorted(OUT.glob('WHAT_SCENE_DIRECTION_*.json'))
 individual = {}
 for file in direction_files:
@@ -112,6 +137,14 @@ def direct(eid, prev, nxt, offset):
         scene['cameraProposal'] = proposal['camera']
         scene['soundProposal'] = proposal['sound']
         scene['directionBasis'] = 'INDIVIDUAL_PROPOSAL_REVIEW_REQUIRED'
+    if eid in pilot_camera['scenes']:
+        scene['cameraProposal'] = {
+            **pilot_camera['scenes'][eid],
+            'method': pilot_camera['method'],
+            'limits': pilot_camera['limits'],
+            'status': pilot_camera['status']
+        }
+        scene['directionBasis'] = 'PILOT_2D_CROP_PROPOSAL_REVIEW_REQUIRED'
     if override:
         scene['opening']['direction'] = override['opening']
         scene['progression']['direction'] = override['movement']
