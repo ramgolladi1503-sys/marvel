@@ -17,7 +17,12 @@ def read(path):
 def build():
     contracts = read(ROOT / 'data/R15_scene_contracts.json')
     director = read(BASE / 'CINEMATIC_DIRECTOR.json')
-    scenes = {s['id']: s for p in director['paths'] for key in ('recap', 'observations') for s in p[key]}
+    scenes, order = {}, {}
+    for path in director['paths']:
+        for key in ('recap', 'observations'):
+            for scene in path[key]:
+                scenes[scene['id']] = scene
+                order[scene['id']] = (len(order), path['id'], path['title'])
     blocked = read(ROOT / 'cinematic/blocked-scenes.json')
     policy = read(ROOT / 'cinematic/art_policy.json')
     rows, seen = [], set()
@@ -45,6 +50,7 @@ def build():
             scene = scenes[eid]
             rows.append({
                 'id': eid, 'title': scene['sourceBeat'], 'unit': scene['unit'],
+                'pathId': order[eid][1], 'pathTitle': order[eid][2],
                 'kind': scene['kind'], 'location': scene['location'],
                 'image': str(image.relative_to(ROOT)), 'sha256': digest,
                 'manifest': str(manifest.relative_to(ROOT)),
@@ -54,6 +60,7 @@ def build():
                 'durationSeconds': scene['durationSeconds'], 'sourceUrl': scene['sourceUrl'],
                 'status': 'HOLD_SOURCE_FIDELITY_REVIEW',
             })
+    rows.sort(key=lambda row: order[row['id']][0])
     return {'status': 'PRIVATE_UNAPPROVED_2D_STUDIES', 'records': rows}
 
 

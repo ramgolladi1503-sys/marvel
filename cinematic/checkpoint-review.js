@@ -36,6 +36,7 @@ async function select(index) {
     $('still').src = imageUrl; $('still').alt = 'Held scene study ' + row.id; $('still').hidden = false;
     current = row; $('play').disabled = $('reveal').disabled = false;
     $('status').textContent = row.id + ' · ' + row.kind + ' · Image verified · Source fidelity pending';
+    section('Story path', row.pathTitle);
     section('Establish', row.opening.direction);
     section('Progression', row.progression.direction + ' ' + row.progression.visitorAction);
     section('End', row.ending.direction + ' ' + row.ending.transition);
@@ -86,7 +87,12 @@ fetch('../docs/preproduction/CHECKPOINT_REVIEW_INDEX.json').then(r => {
   if (!r.ok) throw Error('Index unavailable'); return r.json();
 }).then(data => {
   rows = data.records;
-  rows.forEach((r,i) => { const o = document.createElement('option'); o.value = i; o.textContent = r.id + ' · ' + r.title; $('scene').append(o); });
+  let group = null, path = null;
+  rows.forEach((r,i) => {
+    if (path !== r.pathId) { path = r.pathId; group = document.createElement('optgroup');
+      group.label = r.pathTitle; $('scene').append(group); }
+    const o = document.createElement('option'); o.value = i; o.textContent = r.id + ' · ' + r.title; group.append(o);
+  });
   if (!rows.length) { $('status').textContent = 'No checkpoint scenes available.'; return; }
   const requested = new URLSearchParams(location.search).get('scene');
   const index = requested ? rows.findIndex(r => r.id === requested) : 0;
