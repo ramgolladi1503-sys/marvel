@@ -144,6 +144,77 @@
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
     {
+      "id": "w9-s4",
+      "title": "Natasha uses a kiss as cover",
+      "unit": "w9",
+      "pathId": "w9",
+      "pathTitle": "Captain America: The Winter Soldier",
+      "kind": "observation",
+      "location": "Mall",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-14a/w9-s4.png",
+      "sha256": "227b0b49f430f530ce1810197f14d84a96931d3be8376117194b6b2996c84c5d",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-14a/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Natasha and Steve when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Mall"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Hold a wide view of Natasha and Steve.",
+        "reveal": "Natasha uses a kiss as cover",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          7.0
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "transition",
+        "file": "cinematic-audio/transition.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "transition-pad.wav",
+          "keys": "transition-keys.wav",
+          "pulse": "transition-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "focus": "Natasha and Steve",
+        "direction": "Hold a wide view of Natasha and Steve.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "durationSeconds": 7.0,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Captain_America:_The_Winter_Soldier#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
       "id": "w10-1",
       "title": "Quill steals the Orb",
       "unit": "w10",
@@ -641,6 +712,77 @@
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
     {
+      "id": "w17-s6",
+      "title": "Hela dismisses a replica",
+      "unit": "w17",
+      "pathId": "w17",
+      "pathTitle": "Thor: Ragnarok",
+      "kind": "observation",
+      "location": "Vault",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-14a/w17-s6.png",
+      "sha256": "53e4e5a498ebd7b4ac4f6259b4b4e0aafada9f7abc5ffb6be32ae7f0089516f7",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-14a/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Hela’s dismissive reaction when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Vault"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Hold Hela’s expression, keep surrounding context subdued",
+        "reveal": "Hela dismisses a replica",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          7.0
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "mystery",
+        "file": "cinematic-audio/mystery.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "mystery-pad.wav",
+          "keys": "mystery-keys.wav",
+          "pulse": "mystery-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "focus": "Hela’s dismissive reaction",
+        "direction": "Hold Hela’s expression, keep surrounding context subdued",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "durationSeconds": 7.0,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Thor:_Ragnarok#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
       "id": "w18-s1",
       "title": "Erik identifies a stolen object",
       "unit": "w18",
@@ -921,6 +1063,77 @@
         "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
       },
       "durationSeconds": 7.0,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ant-Man_and_the_Wasp#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "id": "w20-s6",
+      "title": "An exhausted Scott struggles in water",
+      "unit": "w20",
+      "pathId": "w20",
+      "pathTitle": "Ant-Man and the Wasp",
+      "kind": "observation",
+      "location": "Ferry",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-14a/w20-s6.png",
+      "sha256": "8b423b296e138581327164fd72ce6b62cb3b5a648e95a192cde8033f1a2137fe",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-14a/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Scott’s fatigue when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Ferry"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Keep the broad water context stable, hold on Scott’s response",
+        "reveal": "An exhausted Scott struggles in water",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          8.5
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "reflection",
+        "file": "cinematic-audio/reflection.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "reflection-pad.wav",
+          "keys": "reflection-keys.wav",
+          "pulse": "reflection-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "focus": "Scott’s fatigue",
+        "direction": "Keep the broad water context stable, hold on Scott’s response",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "durationSeconds": 8.5,
       "sourceUrl": "https://en.wikipedia.org/wiki/Ant-Man_and_the_Wasp#Plot",
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
@@ -1280,6 +1493,77 @@
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
     {
+      "id": "w25-s1",
+      "title": "Katy and Shaun take a car out",
+      "unit": "w25",
+      "pathId": "w25",
+      "pathTitle": "Shang-Chi and the Legend of the Ten Rings",
+      "kind": "observation",
+      "location": "Hotel",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-14b/w25-s1.png",
+      "sha256": "071480da454668696c131156cf6e8917695f917540687ce662a43cef89baa338",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-14b/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Katy and Shaun when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Hotel"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Hold the hotel context, ease toward their shared reaction",
+        "reveal": "Katy and Shaun take a car out",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          7.0
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "transition",
+        "file": "cinematic-audio/transition.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "transition-pad.wav",
+          "keys": "transition-keys.wav",
+          "pulse": "transition-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "focus": "Katy and Shaun",
+        "direction": "Hold the hotel context, ease toward their shared reaction",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "durationSeconds": 7.0,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Shang-Chi_and_the_Legend_of_the_Ten_Rings#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
       "id": "w25-s2",
       "title": "A passenger records the fight",
       "unit": "w25",
@@ -1419,6 +1703,77 @@
       },
       "durationSeconds": 8.5,
       "sourceUrl": "https://en.wikipedia.org/wiki/Spider-Man:_No_Way_Home#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "id": "w30-s1",
+      "title": "Shuri races a deadline",
+      "unit": "w30",
+      "pathId": "w30",
+      "pathTitle": "Black Panther: Wakanda Forever",
+      "kind": "observation",
+      "location": "Laboratory",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-14b/w30-s1.png",
+      "sha256": "5624a724ba67f7aae597b91923165adc30f8e6a7f2b9c8e97b6eb21493ae68fb",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-14b/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish Shuri facing a deadline.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Laboratory"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Ease toward her focused expression and work.",
+        "reveal": "Shuri races a deadline",
+        "attentionAnchor": null,
+        "visitorAction": "Select Shuri to reveal the observation."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          7.0
+        ],
+        "direction": "Hold the unfinished task.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "tension",
+        "file": "cinematic-audio/tension.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "tension-pad.wav",
+          "keys": "tension-keys.wav",
+          "pulse": "tension-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "focus": "Shuri’s concentration",
+        "direction": "Hold the laboratory, settle on Shuri’s expression",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "durationSeconds": 7.0,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Black_Panther:_Wakanda_Forever#Plot",
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
     {
@@ -1688,6 +2043,77 @@
       "cameraProposal": {
         "focus": "Peter and Wade",
         "direction": "Hold both figures in the dealership, favor Wade’s face",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "durationSeconds": 8.5,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Deadpool_&_Wolverine#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "id": "w34-s7",
+      "title": "Logan joins Wade’s friends",
+      "unit": "w34",
+      "pathId": "w34",
+      "pathTitle": "Deadpool & Wolverine",
+      "kind": "observation",
+      "location": "Apartment",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-14b/w34-s7.png",
+      "sha256": "eeeb2f4a60c21328000426db99eabf26932643f62fc2649712f3baa6e659e526",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-14b/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish Logan joining Wade’s friends.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Apartment"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Move toward the group together.",
+        "reveal": "Logan joins Wade’s friends",
+        "attentionAnchor": null,
+        "visitorAction": "Select the group to reveal the observation."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          8.5
+        ],
+        "direction": "Hold the welcome.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "arrival",
+        "file": "cinematic-audio/arrival.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "arrival-pad.wav",
+          "keys": "arrival-keys.wav",
+          "pulse": "arrival-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "focus": "the apartment gathering",
+        "direction": "Hold the group, ease toward Logan’s expression",
         "mode": "IMAGE_CROP_PROPOSAL",
         "normalizedTiming": [
           0,
@@ -2203,6 +2629,77 @@
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
     {
+      "id": "w53.9-s1",
+      "title": "Matt gathers allies",
+      "unit": "w53.9",
+      "pathId": "w53.9",
+      "pathTitle": "Daredevil: Born Again • S1 E09 / Straight to Hell",
+      "kind": "observation",
+      "location": "Hideout",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-14c/w53.9-s1.png",
+      "sha256": "7e41b4a4152efbdebf8cc8e18c2d7de549093ae7535f21932d038ba9a0a41515",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-14c/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Matt allies when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Hideout"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Hold a wide view of Matt allies.",
+        "reveal": "Matt gathers allies",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          8.5
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "resolve",
+        "file": "cinematic-audio/resolve.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "resolve-pad.wav",
+          "keys": "resolve-keys.wav",
+          "pulse": "resolve-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "focus": "Matt allies",
+        "direction": "Hold a wide view of Matt allies.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "durationSeconds": 8.5,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Daredevil:_Born_Again_season_1#Episodes",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
       "id": "w56-s3",
       "title": "Spider-Man catches MJ",
       "unit": "w56",
@@ -2345,6 +2842,77 @@
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
     {
+      "id": "w56-s5",
+      "title": "Peter hides Norman’s secret",
+      "unit": "w56",
+      "pathId": "w56",
+      "pathTitle": "Spider-Man (2002 film)",
+      "kind": "observation",
+      "location": "Cemetery",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-14c/w56-s5.png",
+      "sha256": "9321a8ef20217c85a66c33c50a22cf1c57099c6ca05954c5f56927e8f9caf5f5",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-14c/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Peter’s private reaction when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Cemetery"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Establish the full composition, ease toward peter’s private reaction, then hold for the visitor. Crop only if the focal subject is visible.",
+        "reveal": "Peter hides Norman’s secret",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          7.0
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "mystery",
+        "file": "cinematic-audio/mystery.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "mystery-pad.wav",
+          "keys": "mystery-keys.wav",
+          "pulse": "mystery-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "focus": "Peter’s private reaction",
+        "direction": "Establish the full composition, ease toward peter’s private reaction, then hold for the visitor. Crop only if the focal subject is visible.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "durationSeconds": 7.0,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Spider-Man_(2002_film)#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
       "id": "w57-s2",
       "title": "Colossus shields students",
       "unit": "w57",
@@ -2413,6 +2981,77 @@
       },
       "durationSeconds": 8.5,
       "sourceUrl": "https://en.wikipedia.org/wiki/X2_(film)#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "id": "w59-s3",
+      "title": "Johnny tests his temperature",
+      "unit": "w59",
+      "pathId": "w59",
+      "pathTitle": "Fantastic Four (2005 film)",
+      "kind": "observation",
+      "location": "Hospital",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-14c/w59-s3.png",
+      "sha256": "b66a1eefdc7297e62e0ddbb0db19d05fa2f8a7b55eef565e7c5bf25b5c1c859c",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-14c/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Johnny checking his temperature when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Hospital"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Establish the full composition, ease toward johnny checking his temperature, then hold for the visitor. Crop only if the focal subject is visible.",
+        "reveal": "Johnny tests his temperature",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          7.0
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "discovery",
+        "file": "cinematic-audio/discovery.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "discovery-pad.wav",
+          "keys": "discovery-keys.wav",
+          "pulse": "discovery-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "focus": "Johnny checking his temperature",
+        "direction": "Establish the full composition, ease toward johnny checking his temperature, then hold for the visitor. Crop only if the focal subject is visible.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "durationSeconds": 7.0,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Fantastic_Four_(2005_film)#Plot",
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
     {

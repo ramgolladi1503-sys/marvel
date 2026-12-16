@@ -91,7 +91,7 @@ fetch('../docs/preproduction/CHECKPOINT_REVIEW_INDEX.json').then(r => {
   rows.forEach((r,i) => {
     if (path !== r.pathId) { path = r.pathId; group = document.createElement('optgroup');
       group.label = r.pathTitle; $('scene').append(group); }
-    const o = document.createElement('option'); o.value = i; o.textContent = r.id + ' · ' + r.title; group.append(o);
+    const o = document.createElement('option'); o.value = i; o.textContent = r.id; group.append(o);
   });
   if (!rows.length) { $('status').textContent = 'No checkpoint scenes available.'; return; }
   const requested = new URLSearchParams(location.search).get('scene');

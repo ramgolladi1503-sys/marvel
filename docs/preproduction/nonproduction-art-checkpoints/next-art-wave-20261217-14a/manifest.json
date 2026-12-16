@@ -1,0 +1,883 @@
+{
+  "batch": "next-art-wave-20261217-14a",
+  "source_commit": "611a412a8212ac28d41272e9bdc9c9c50ca1750b",
+  "selection_audit": {
+    "selected_ids": [
+      "w17-s6",
+      "w9-s4",
+      "w20-s6"
+    ],
+    "other_manifests_scanned": 25,
+    "selected_absent_from_map_manifests_blocklist": true,
+    "selected_have_no_index_art": true
+  },
+  "source_file_sha256": {
+    "docs/preproduction/CINEMATIC_INDEX.json": "701f99a546e4acb6a8d85829d039477632daeab15f40753d7221e70f03593462",
+    "docs/preproduction/CINEMATIC_ART_MAP.json": "2148feff575d6801b9db5756c64f8296ecb1841d0ed906f695bbc1cbd814bfd8",
+    "cinematic/blocked-scenes.json": "f2569bed55fed9e031e0b7a8456aa82e731946ea60497f00c30d3ef5a072a28b",
+    "data/R15_scene_contracts.json": "fc720a899f5af9b02560a5c980d8ee314e7e271931b19e1f16c804b65aae6ed0",
+    "data/R7_event_bill_of_materials.csv": "5f76e961a1d5eeb9616cdeca57a00696c98d6fad5b5767f5a8d8db6fc50693a6",
+    "data/r6_shooting_registry.json": "ebdffae1d55ddb08d574bfb5fb4973a38152f855afb6747e07c757f99b5d29f0",
+    "docs/PRODUCTION_BIBLE.md": "00804ac4ad46e3f11e098fde5078a79a616fa89607d08c9fcf6a3d2de806af58"
+  },
+  "records": [
+    {
+      "id": "w17-s6",
+      "title": "Thor: Ragnarok",
+      "unit": "w17",
+      "source_beat": "Hela dismisses a replica",
+      "location_cue": "Vault",
+      "kind": "observation",
+      "filename": "w17-s6.png",
+      "sha256": "53e4e5a498ebd7b4ac4f6259b4b4e0aafada9f7abc5ffb6be32ae7f0089516f7",
+      "size_bytes": 2030753,
+      "dimensions_px": [
+        1672,
+        941
+      ],
+      "format": "PNG",
+      "prompt": "Cinematic stylized digital diorama-node illustration, wide 16:9. Source beat: Hela dismisses a replica. One anonymous adult woman in plain dark unbranded clothing makes a small dismissive open-hand gesture toward a plain abstract unmarked replica object on a low plinth. Object is a neutral smooth nonfigurative form, no recognizable weapon or insignia. The Vault cue is provisional: no walls or specific architecture. Broad horizontal open-top floating circular cutaway platform seen from three-quarter elevated view, thick rocky sidewall, crisp cyan-left and gold-right rim, dramatic studio rim lighting, finely sculpted materials and controlled shadows. Entire scene within disk with generous margin on flat solid #050811 background. No flags, national or religious symbols, logos, readable text, watermarks, weapons, upright rings, arches, domes, tunnels or extra people. Source-guided illustrative proposal only.",
+      "source_mapping": {
+        "index_pointer": "/events/w17-s6",
+        "source_page": 27,
+        "source_url": "https://en.wikipedia.org/wiki/Thor:_Ragnarok#Plot",
+        "R7": {
+          "event_id": "w17-s6",
+          "title": "Thor: Ragnarok",
+          "source_unit": "w17",
+          "source_page": "27",
+          "event": "Hela dismisses a replica",
+          "location": "Vault",
+          "primary_asset": "set_cavern",
+          "existing_assets": "set_cavern",
+          "model_status": "BLOCKING_ONLY",
+          "geometry_requirement": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+          "character_rig_status": "REVIEW_REQUIRED",
+          "animation_status": "UNBUILT",
+          "state_status": "REVIEW_REQUIRED",
+          "art_status": "NOT_APPROVED",
+          "priority": "P2"
+        },
+        "R15": {
+          "id": "w17-s6",
+          "unit": "w17",
+          "title": "Thor: Ragnarok",
+          "kind": "observation",
+          "order": null,
+          "observation_index": 6,
+          "source_detail": "Hela dismisses a replica",
+          "source_cue": "Vault",
+          "source_page": 27,
+          "plot_source": "https://en.wikipedia.org/wiki/Thor:_Ragnarok#Plot",
+          "location": "Vault",
+          "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+          "model_status": "BLOCKING_ONLY",
+          "primary_asset": "set_cavern",
+          "related_props": [],
+          "other_associated_assets": [],
+          "manifest_asset_associations": [],
+          "preview": "qa/set_cavern.png",
+          "visible_set_policy": "Provisional study set_cavern; not an exact set. Preview in production mode only.",
+          "opening_frame": "Establish the full context with a readable horizon and one quiet focal zone. Proposed context: Vault.",
+          "camera_movement": "Arc gently toward the evidence zone; stop before revealing its annotation. R5 blocking direction: Wide setting or neutral production slate; small parallax arc toward cue marker for “Hela dismisses a replica”; pause for evidence, then allow explicit next.",
+          "hold_frame": "Keep a single visible marker and pause; no inferred character movement. Source focus: Hela dismisses a replica.",
+          "atmosphere": "Neutral ambience appropriate to a reviewed set; no film score.",
+          "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+          "exit_transition": "Companion observation gallery only; Next → w17-s7. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination). Never insert into recap chronology without editorial review.",
+          "build_requirements": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+          "source_links": [],
+          "next": "w17-s7",
+          "previous": "w17-s5",
+          "return": "w17",
+          "camera_blocking": {
+            "style": "Observation / context",
+            "duration_seconds": 4.5,
+            "easing": "smoothstep",
+            "lens_fov_deg": 47,
+            "keyframes": [
+              {
+                "time": 0,
+                "azimuth_rad": 0.65,
+                "elevation_rad": 0.42,
+                "distance_radius": 2.35,
+                "target_normalized": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "time": 2.9250000000000003,
+                "azimuth_rad": 0.25,
+                "elevation_rad": 0.24,
+                "distance_radius": 1.65,
+                "target_normalized": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "time": 4.5,
+                "azimuth_rad": 0.25,
+                "elevation_rad": 0.24,
+                "distance_radius": 1.65,
+                "target_normalized": [
+                  0,
+                  0,
+                  0
+                ]
+              }
+            ],
+            "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+            "reduced_motion": "Cut directly to final keyframe."
+          },
+          "shot_beats": [
+            {
+              "phase": "Establish",
+              "start": 0,
+              "end": 1.12
+            },
+            {
+              "phase": "Approach / focus",
+              "start": 1.12,
+              "end": 2.93
+            },
+            {
+              "phase": "Hold for visitor",
+              "start": 2.93,
+              "end": 4.5
+            }
+          ],
+          "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+          "camera_executable_status": "NOT_CERTIFIED_SEMANTIC_LOCATOR_OR_PATH",
+          "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+          "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+          "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+          "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+        },
+        "R6": {
+          "id": "w17-s6",
+          "unit": "w17",
+          "title": "Thor: Ragnarok",
+          "kind": "observation",
+          "order": null,
+          "observation_index": 6,
+          "source_detail": "Hela dismisses a replica",
+          "source_cue": "Vault",
+          "source_page": 27,
+          "plot_source": "https://en.wikipedia.org/wiki/Thor:_Ragnarok#Plot",
+          "location": "Vault",
+          "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+          "model_status": "BLOCKING_ONLY",
+          "primary_asset": "set_cavern",
+          "related_props": [],
+          "other_associated_assets": [],
+          "manifest_asset_associations": [],
+          "preview": "qa/set_cavern.png",
+          "visible_set_policy": "Provisional study set_cavern; not an exact set. Preview in production mode only.",
+          "opening_frame": "Establish the full context with a readable horizon and one quiet focal zone. Proposed context: Vault.",
+          "camera_movement": "Arc gently toward the evidence zone; stop before revealing its annotation. R5 blocking direction: Wide setting or neutral production slate; small parallax arc toward cue marker for “Hela dismisses a replica”; pause for evidence, then allow explicit next.",
+          "hold_frame": "Keep a single visible marker and pause; no inferred character movement. Source focus: Hela dismisses a replica.",
+          "atmosphere": "Neutral ambience appropriate to a reviewed set; no film score.",
+          "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+          "exit_transition": "Companion observation gallery only; Next → w17-s7. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination). Never insert into recap chronology without editorial review.",
+          "build_requirements": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+          "source_links": [],
+          "next": "w17-s7",
+          "previous": "w17-s5",
+          "return": "w17",
+          "camera_blocking": {
+            "style": "Observation / context",
+            "duration_seconds": 4.5,
+            "easing": "smoothstep",
+            "lens_fov_deg": 47,
+            "keyframes": [
+              {
+                "time": 0,
+                "azimuth_rad": 0.65,
+                "elevation_rad": 0.42,
+                "distance_radius": 2.35,
+                "target_normalized": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "time": 2.9250000000000003,
+                "azimuth_rad": 0.25,
+                "elevation_rad": 0.24,
+                "distance_radius": 1.65,
+                "target_normalized": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "time": 4.5,
+                "azimuth_rad": 0.25,
+                "elevation_rad": 0.24,
+                "distance_radius": 1.65,
+                "target_normalized": [
+                  0,
+                  0,
+                  0
+                ]
+              }
+            ],
+            "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+            "reduced_motion": "Cut directly to final keyframe."
+          },
+          "shot_beats": [
+            {
+              "phase": "Establish",
+              "start": 0,
+              "end": 1.12
+            },
+            {
+              "phase": "Approach / focus",
+              "start": 1.12,
+              "end": 2.93
+            },
+            {
+              "phase": "Hold for visitor",
+              "start": 2.93,
+              "end": 4.5
+            }
+          ],
+          "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+          "camera_executable_status": "NOT_CERTIFIED_SEMANTIC_LOCATOR_OR_PATH",
+          "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+          "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+          "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+          "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+        }
+      },
+      "citations": [
+        {
+          "file": "docs/preproduction/CINEMATIC_INDEX.json",
+          "pointer": "/events/w17-s6"
+        },
+        {
+          "file": "data/R7_event_bill_of_materials.csv",
+          "key": "w17-s6"
+        },
+        {
+          "file": "data/R15_scene_contracts.json",
+          "key": "w17-s6"
+        },
+        {
+          "file": "data/r6_shooting_registry.json",
+          "key": "w17-s6"
+        }
+      ],
+      "background_samples": {
+        "top_left": [
+          3,
+          6,
+          17
+        ],
+        "top_right": [
+          3,
+          6,
+          16
+        ],
+        "bottom_left": [
+          2,
+          7,
+          14
+        ],
+        "bottom_right": [
+          3,
+          8,
+          16
+        ]
+      },
+      "exact_corners_match_050811": false,
+      "manual_review": "Horizontal open disk with rocky edge and cyan/gold lighting. No flags, national or religious symbols, logos, readable text or watermarks observed.",
+      "limitations": [
+        "Set, appearance, props and staging are interpretive, with no verified actor likeness.",
+        "The replica shape, cover staging and water scene are illustrative where source details are unresolved.",
+        "Background corners differ from #050811.",
+        "Camera, interaction and audio remain draft specifications. Independent source, rights and founder review remain open."
+      ],
+      "disposition": "PROPOSED_DIRECTION_HOLD",
+      "approval": "NONE"
+    },
+    {
+      "id": "w9-s4",
+      "title": "Captain America: The Winter Soldier",
+      "unit": "w9",
+      "source_beat": "Natasha uses a kiss as cover",
+      "location_cue": "Mall",
+      "kind": "observation",
+      "filename": "w9-s4.png",
+      "sha256": "227b0b49f430f530ce1810197f14d84a96931d3be8376117194b6b2996c84c5d",
+      "size_bytes": 1927756,
+      "dimensions_px": [
+        1672,
+        941
+      ],
+      "format": "PNG",
+      "prompt": "Cinematic stylized digital diorama-node illustration, wide 16:9. Source beat: Natasha uses a kiss as cover. Show exactly two anonymous adult people sharing a brief, restrained kiss while standing close, ordinary fully clothed in unbranded everyday clothes. Their discreet posture suggests a moment of cover; no sexualized framing, no other people. Source cue Mall is provisional: only a short neutral polished indoor floor tile section, no architecture or signage. Broad horizontal open-top floating circular cutaway platform, three-quarter elevated view, thick rocky sidewall, crisp cyan-left gold-right rim, dramatic studio rim lighting, finely sculpted materials and controlled shadows. Full figures within disk, centered with generous margin on flat solid #050811 background. No flags, national or religious symbols, logos, readable text, watermarks, weapons, upright rings, arches, domes or tunnels. Source-guided illustration only.",
+      "source_mapping": {
+        "index_pointer": "/events/w9-s4",
+        "source_page": 19,
+        "source_url": "https://en.wikipedia.org/wiki/Captain_America:_The_Winter_Soldier#Plot",
+        "R7": {
+          "event_id": "w9-s4",
+          "title": "Captain America: The Winter Soldier",
+          "source_unit": "w9",
+          "source_page": "19",
+          "event": "Natasha uses a kiss as cover",
+          "location": "Mall",
+          "primary_asset": "",
+          "existing_assets": "",
+          "model_status": "MISSING_NAMED_OR_SPECIAL_SET",
+          "geometry_requirement": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+          "character_rig_status": "REVIEW_REQUIRED",
+          "animation_status": "UNBUILT",
+          "state_status": "REVIEW_REQUIRED",
+          "art_status": "NOT_APPROVED",
+          "priority": "P2"
+        },
+        "R15": {
+          "id": "w9-s4",
+          "unit": "w9",
+          "title": "Captain America: The Winter Soldier",
+          "kind": "observation",
+          "order": null,
+          "observation_index": 4,
+          "source_detail": "Natasha uses a kiss as cover",
+          "source_cue": "Mall",
+          "source_page": 19,
+          "plot_source": "https://en.wikipedia.org/wiki/Captain_America:_The_Winter_Soldier#Plot",
+          "location": "Mall",
+          "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+          "model_status": "MISSING_NAMED_OR_SPECIAL_SET",
+          "primary_asset": null,
+          "related_props": [],
+          "other_associated_assets": [],
+          "manifest_asset_associations": [],
+          "preview": null,
+          "visible_set_policy": "Neutral production slate only; no location geometry or camera path asserted.",
+          "opening_frame": "Establish the full context with a readable horizon and one quiet focal zone. Proposed context: Mall.",
+          "camera_movement": "Arc gently toward the evidence zone; stop before revealing its annotation. R5 blocking direction: Wide setting or neutral production slate; small parallax arc toward cue marker for “Natasha uses a kiss as cover”; pause for evidence, then allow explicit next.",
+          "hold_frame": "Keep a single visible marker and pause; no inferred character movement. Source focus: Natasha uses a kiss as cover.",
+          "atmosphere": "Neutral ambience appropriate to a reviewed set; no film score.",
+          "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+          "exit_transition": "Companion observation gallery only; Next → w9-s5. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination). Never insert into recap chronology without editorial review.",
+          "build_requirements": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+          "source_links": [],
+          "next": "w9-s5",
+          "previous": "w9-s3",
+          "return": "w9",
+          "camera_blocking": {
+            "style": "Observation / context",
+            "duration_seconds": 4.5,
+            "easing": "smoothstep",
+            "lens_fov_deg": 47,
+            "keyframes": [
+              {
+                "time": 0,
+                "azimuth_rad": 0.65,
+                "elevation_rad": 0.42,
+                "distance_radius": 2.35,
+                "target_normalized": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "time": 2.9250000000000003,
+                "azimuth_rad": 0.25,
+                "elevation_rad": 0.24,
+                "distance_radius": 1.65,
+                "target_normalized": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "time": 4.5,
+                "azimuth_rad": 0.25,
+                "elevation_rad": 0.24,
+                "distance_radius": 1.65,
+                "target_normalized": [
+                  0,
+                  0,
+                  0
+                ]
+              }
+            ],
+            "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+            "reduced_motion": "Cut directly to final keyframe."
+          },
+          "shot_beats": [
+            {
+              "phase": "Establish",
+              "start": 0,
+              "end": 1.12
+            },
+            {
+              "phase": "Approach / focus",
+              "start": 1.12,
+              "end": 2.93
+            },
+            {
+              "phase": "Hold for visitor",
+              "start": 2.93,
+              "end": 4.5
+            }
+          ],
+          "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+          "camera_executable_status": "NO_MODEL_NO_CAMERA_EXECUTION",
+          "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+          "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+          "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+          "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+        },
+        "R6": {
+          "id": "w9-s4",
+          "unit": "w9",
+          "title": "Captain America: The Winter Soldier",
+          "kind": "observation",
+          "order": null,
+          "observation_index": 4,
+          "source_detail": "Natasha uses a kiss as cover",
+          "source_cue": "Mall",
+          "source_page": 19,
+          "plot_source": "https://en.wikipedia.org/wiki/Captain_America:_The_Winter_Soldier#Plot",
+          "location": "Mall",
+          "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+          "model_status": "MISSING_NAMED_OR_SPECIAL_SET",
+          "primary_asset": null,
+          "related_props": [],
+          "other_associated_assets": [],
+          "manifest_asset_associations": [],
+          "preview": null,
+          "visible_set_policy": "Neutral production slate only; no location geometry or camera path asserted.",
+          "opening_frame": "Establish the full context with a readable horizon and one quiet focal zone. Proposed context: Mall.",
+          "camera_movement": "Arc gently toward the evidence zone; stop before revealing its annotation. R5 blocking direction: Wide setting or neutral production slate; small parallax arc toward cue marker for “Natasha uses a kiss as cover”; pause for evidence, then allow explicit next.",
+          "hold_frame": "Keep a single visible marker and pause; no inferred character movement. Source focus: Natasha uses a kiss as cover.",
+          "atmosphere": "Neutral ambience appropriate to a reviewed set; no film score.",
+          "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+          "exit_transition": "Companion observation gallery only; Next → w9-s5. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination). Never insert into recap chronology without editorial review.",
+          "build_requirements": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+          "source_links": [],
+          "next": "w9-s5",
+          "previous": "w9-s3",
+          "return": "w9",
+          "camera_blocking": {
+            "style": "Observation / context",
+            "duration_seconds": 4.5,
+            "easing": "smoothstep",
+            "lens_fov_deg": 47,
+            "keyframes": [
+              {
+                "time": 0,
+                "azimuth_rad": 0.65,
+                "elevation_rad": 0.42,
+                "distance_radius": 2.35,
+                "target_normalized": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "time": 2.9250000000000003,
+                "azimuth_rad": 0.25,
+                "elevation_rad": 0.24,
+                "distance_radius": 1.65,
+                "target_normalized": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "time": 4.5,
+                "azimuth_rad": 0.25,
+                "elevation_rad": 0.24,
+                "distance_radius": 1.65,
+                "target_normalized": [
+                  0,
+                  0,
+                  0
+                ]
+              }
+            ],
+            "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+            "reduced_motion": "Cut directly to final keyframe."
+          },
+          "shot_beats": [
+            {
+              "phase": "Establish",
+              "start": 0,
+              "end": 1.12
+            },
+            {
+              "phase": "Approach / focus",
+              "start": 1.12,
+              "end": 2.93
+            },
+            {
+              "phase": "Hold for visitor",
+              "start": 2.93,
+              "end": 4.5
+            }
+          ],
+          "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+          "camera_executable_status": "NO_MODEL_NO_CAMERA_EXECUTION",
+          "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+          "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+          "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+          "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+        }
+      },
+      "citations": [
+        {
+          "file": "docs/preproduction/CINEMATIC_INDEX.json",
+          "pointer": "/events/w9-s4"
+        },
+        {
+          "file": "data/R7_event_bill_of_materials.csv",
+          "key": "w9-s4"
+        },
+        {
+          "file": "data/R15_scene_contracts.json",
+          "key": "w9-s4"
+        },
+        {
+          "file": "data/r6_shooting_registry.json",
+          "key": "w9-s4"
+        }
+      ],
+      "background_samples": {
+        "top_left": [
+          2,
+          5,
+          15
+        ],
+        "top_right": [
+          3,
+          5,
+          15
+        ],
+        "bottom_left": [
+          2,
+          6,
+          13
+        ],
+        "bottom_right": [
+          2,
+          7,
+          16
+        ]
+      },
+      "exact_corners_match_050811": false,
+      "manual_review": "Horizontal open disk with rocky edge and cyan/gold lighting. No flags, national or religious symbols, logos, readable text or watermarks observed.",
+      "limitations": [
+        "Set, appearance, props and staging are interpretive, with no verified actor likeness.",
+        "The replica shape, cover staging and water scene are illustrative where source details are unresolved.",
+        "Background corners differ from #050811.",
+        "Camera, interaction and audio remain draft specifications. Independent source, rights and founder review remain open."
+      ],
+      "disposition": "PROPOSED_DIRECTION_HOLD",
+      "approval": "NONE"
+    },
+    {
+      "id": "w20-s6",
+      "title": "Ant-Man and the Wasp",
+      "unit": "w20",
+      "source_beat": "An exhausted Scott struggles in water",
+      "location_cue": "Ferry",
+      "kind": "observation",
+      "filename": "w20-s6.png",
+      "sha256": "8b423b296e138581327164fd72ce6b62cb3b5a648e95a192cde8033f1a2137fe",
+      "size_bytes": 2328594,
+      "dimensions_px": [
+        1672,
+        941
+      ],
+      "format": "PNG",
+      "prompt": "Cinematic stylized digital diorama-node illustration, wide 16:9. Source beat: An exhausted Scott struggles in water. One anonymous adult man in plain unbranded dark clothing, chest-deep in a small pool of water on the platform, tired expression and hands moving to steady himself. Non-graphic, no injuries, no other people. Source cue Ferry is provisional: no identifiable ferry design or landmarks, just a restrained neutral water surface as an illustrative study. Broad horizontal open-top floating circular cutaway platform, three-quarter elevated view, thick rocky sidewall, crisp cyan-left gold-right rim, dramatic studio rim lighting, finely sculpted water and materials, controlled shadows. Entire scene within disk, centered with generous margin on flat solid #050811 background. No flags, national or religious symbols, logos, readable text, watermarks, weapons, upright rings, arches, domes or tunnels. Source-guided illustration only.",
+      "source_mapping": {
+        "index_pointer": "/events/w20-s6",
+        "source_page": 30,
+        "source_url": "https://en.wikipedia.org/wiki/Ant-Man_and_the_Wasp#Plot",
+        "R7": {
+          "event_id": "w20-s6",
+          "title": "Ant-Man and the Wasp",
+          "source_unit": "w20",
+          "source_page": "30",
+          "event": "An exhausted Scott struggles in water",
+          "location": "Ferry",
+          "primary_asset": "set_coast",
+          "existing_assets": "set_coast",
+          "model_status": "BLOCKING_ONLY",
+          "geometry_requirement": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+          "character_rig_status": "REVIEW_REQUIRED",
+          "animation_status": "UNBUILT",
+          "state_status": "REVIEW_REQUIRED",
+          "art_status": "NOT_APPROVED",
+          "priority": "P2"
+        },
+        "R15": {
+          "id": "w20-s6",
+          "unit": "w20",
+          "title": "Ant-Man and the Wasp",
+          "kind": "observation",
+          "order": null,
+          "observation_index": 6,
+          "source_detail": "An exhausted Scott struggles in water",
+          "source_cue": "Ferry",
+          "source_page": 30,
+          "plot_source": "https://en.wikipedia.org/wiki/Ant-Man_and_the_Wasp#Plot",
+          "location": "Ferry",
+          "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+          "model_status": "BLOCKING_ONLY",
+          "primary_asset": "set_coast",
+          "related_props": [],
+          "other_associated_assets": [],
+          "manifest_asset_associations": [],
+          "preview": "qa/set_coast.png",
+          "visible_set_policy": "Provisional study set_coast; not an exact set. Preview in production mode only.",
+          "opening_frame": "Establish the full context with a readable horizon and one quiet focal zone. Proposed context: Ferry.",
+          "camera_movement": "Arc gently toward the evidence zone; stop before revealing its annotation. R5 blocking direction: Wide setting or neutral production slate; small parallax arc toward cue marker for “An exhausted Scott struggles in water”; pause for evidence, then allow explicit next.",
+          "hold_frame": "Keep a single visible marker and pause; no inferred character movement. Source focus: An exhausted Scott struggles in water.",
+          "atmosphere": "Neutral ambience appropriate to a reviewed set; no film score.",
+          "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+          "exit_transition": "Companion observation gallery only; Next → w20-s7. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination). Never insert into recap chronology without editorial review.",
+          "build_requirements": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+          "source_links": [],
+          "next": "w20-s7",
+          "previous": "w20-s5",
+          "return": "w20",
+          "camera_blocking": {
+            "style": "Observation / context",
+            "duration_seconds": 4.5,
+            "easing": "smoothstep",
+            "lens_fov_deg": 47,
+            "keyframes": [
+              {
+                "time": 0,
+                "azimuth_rad": 0.65,
+                "elevation_rad": 0.42,
+                "distance_radius": 2.35,
+                "target_normalized": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "time": 2.9250000000000003,
+                "azimuth_rad": 0.25,
+                "elevation_rad": 0.24,
+                "distance_radius": 1.65,
+                "target_normalized": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "time": 4.5,
+                "azimuth_rad": 0.25,
+                "elevation_rad": 0.24,
+                "distance_radius": 1.65,
+                "target_normalized": [
+                  0,
+                  0,
+                  0
+                ]
+              }
+            ],
+            "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+            "reduced_motion": "Cut directly to final keyframe."
+          },
+          "shot_beats": [
+            {
+              "phase": "Establish",
+              "start": 0,
+              "end": 1.12
+            },
+            {
+              "phase": "Approach / focus",
+              "start": 1.12,
+              "end": 2.93
+            },
+            {
+              "phase": "Hold for visitor",
+              "start": 2.93,
+              "end": 4.5
+            }
+          ],
+          "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+          "camera_executable_status": "NOT_CERTIFIED_SEMANTIC_LOCATOR_OR_PATH",
+          "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+          "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+          "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+          "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+        },
+        "R6": {
+          "id": "w20-s6",
+          "unit": "w20",
+          "title": "Ant-Man and the Wasp",
+          "kind": "observation",
+          "order": null,
+          "observation_index": 6,
+          "source_detail": "An exhausted Scott struggles in water",
+          "source_cue": "Ferry",
+          "source_page": 30,
+          "plot_source": "https://en.wikipedia.org/wiki/Ant-Man_and_the_Wasp#Plot",
+          "location": "Ferry",
+          "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+          "model_status": "BLOCKING_ONLY",
+          "primary_asset": "set_coast",
+          "related_props": [],
+          "other_associated_assets": [],
+          "manifest_asset_associations": [],
+          "preview": "qa/set_coast.png",
+          "visible_set_policy": "Provisional study set_coast; not an exact set. Preview in production mode only.",
+          "opening_frame": "Establish the full context with a readable horizon and one quiet focal zone. Proposed context: Ferry.",
+          "camera_movement": "Arc gently toward the evidence zone; stop before revealing its annotation. R5 blocking direction: Wide setting or neutral production slate; small parallax arc toward cue marker for “An exhausted Scott struggles in water”; pause for evidence, then allow explicit next.",
+          "hold_frame": "Keep a single visible marker and pause; no inferred character movement. Source focus: An exhausted Scott struggles in water.",
+          "atmosphere": "Neutral ambience appropriate to a reviewed set; no film score.",
+          "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+          "exit_transition": "Companion observation gallery only; Next → w20-s7. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination). Never insert into recap chronology without editorial review.",
+          "build_requirements": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+          "source_links": [],
+          "next": "w20-s7",
+          "previous": "w20-s5",
+          "return": "w20",
+          "camera_blocking": {
+            "style": "Observation / context",
+            "duration_seconds": 4.5,
+            "easing": "smoothstep",
+            "lens_fov_deg": 47,
+            "keyframes": [
+              {
+                "time": 0,
+                "azimuth_rad": 0.65,
+                "elevation_rad": 0.42,
+                "distance_radius": 2.35,
+                "target_normalized": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "time": 2.9250000000000003,
+                "azimuth_rad": 0.25,
+                "elevation_rad": 0.24,
+                "distance_radius": 1.65,
+                "target_normalized": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "time": 4.5,
+                "azimuth_rad": 0.25,
+                "elevation_rad": 0.24,
+                "distance_radius": 1.65,
+                "target_normalized": [
+                  0,
+                  0,
+                  0
+                ]
+              }
+            ],
+            "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+            "reduced_motion": "Cut directly to final keyframe."
+          },
+          "shot_beats": [
+            {
+              "phase": "Establish",
+              "start": 0,
+              "end": 1.12
+            },
+            {
+              "phase": "Approach / focus",
+              "start": 1.12,
+              "end": 2.93
+            },
+            {
+              "phase": "Hold for visitor",
+              "start": 2.93,
+              "end": 4.5
+            }
+          ],
+          "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+          "camera_executable_status": "NOT_CERTIFIED_SEMANTIC_LOCATOR_OR_PATH",
+          "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+          "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+          "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+          "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+        }
+      },
+      "citations": [
+        {
+          "file": "docs/preproduction/CINEMATIC_INDEX.json",
+          "pointer": "/events/w20-s6"
+        },
+        {
+          "file": "data/R7_event_bill_of_materials.csv",
+          "key": "w20-s6"
+        },
+        {
+          "file": "data/R15_scene_contracts.json",
+          "key": "w20-s6"
+        },
+        {
+          "file": "data/r6_shooting_registry.json",
+          "key": "w20-s6"
+        }
+      ],
+      "background_samples": {
+        "top_left": [
+          3,
+          7,
+          15
+        ],
+        "top_right": [
+          3,
+          6,
+          15
+        ],
+        "bottom_left": [
+          2,
+          7,
+          13
+        ],
+        "bottom_right": [
+          2,
+          8,
+          15
+        ]
+      },
+      "exact_corners_match_050811": false,
+      "manual_review": "Horizontal open disk with rocky edge and cyan/gold lighting. No flags, national or religious symbols, logos, readable text or watermarks observed.",
+      "limitations": [
+        "Set, appearance, props and staging are interpretive, with no verified actor likeness.",
+        "The replica shape, cover staging and water scene are illustrative where source details are unresolved.",
+        "Background corners differ from #050811.",
+        "Camera, interaction and audio remain draft specifications. Independent source, rights and founder review remain open."
+      ],
+      "disposition": "PROPOSED_DIRECTION_HOLD",
+      "approval": "NONE"
+    }
+  ],
+  "batchStatus": "HELD_FOR_INDEPENDENT_REVIEW",
+  "productionModified": false,
+  "productionApprovalGranted": false
+}
