@@ -5,7 +5,7 @@
     {
       "id": "source-integrity",
       "status": "PASS",
-      "scope": "Consolidated hash audit verified source and file linkage for 810 held files and 3 indexed world studies. Visual fidelity remains unverified.",
+      "scope": "Consolidated hash audit verified source and file linkage for 818 held files and 3 indexed world studies. Visual fidelity remains unverified.",
       "evidence": "CINEMATIC_COVERAGE.json"
     },
     {
@@ -35,7 +35,7 @@
     {
       "id": "event-visuals",
       "status": "PARTIAL",
-      "scope": "2,313 proposed 2D framing slots of 6,417 required. No independent shots or panels approved.",
+      "scope": "2,337 proposed 2D framing slots of 6,417 required. No independent shots or panels approved.",
       "evidence": "CINEMATIC_COVERAGE.json"
     },
     {
@@ -53,8 +53,14 @@
     {
       "id": "panel-linkage",
       "status": "PASS",
-      "scope": "2,313 decoded, hash-verified 2D crops linked to 771 events and 6,417 slots. Independent shots and founder approval remain pending.",
+      "scope": "2,337 decoded, hash-verified 2D crops linked to 779 events and 6,417 slots. Independent shots and founder approval remain pending.",
       "evidence": "cinematic-qa/panel-integrity.json"
+    },
+    {
+      "id": "spatial-studies",
+      "status": "PARTIAL",
+      "scope": "Separate geometric studies have scoped local WebGL evidence. They do not certify complete event staging or founder approval.",
+      "evidence": "../../spatial/index.html"
     }
   ],
   "historicalEvidence": [

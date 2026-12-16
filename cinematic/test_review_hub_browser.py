@@ -29,7 +29,10 @@ def run(capture=False):
                         page.get_by_text('Counts from the current local coverage report.', exact=False).wait_for()
                         assert page.locator('.metric').count() == 4
                         assert f"{coverage['eventsWithDiorama']} / {coverage['events']}" in page.locator('#metrics').inner_text()
-                        assert page.locator('.card').count() == 8
+                        assert page.locator('.card').count() == 9
+                        spatial = page.locator('.card[href="../spatial/index.html"]')
+                        assert spatial.count() == 1
+                        assert 'scoped WebGL evidence' in spatial.inner_text()
                         for link in page.locator('.card').all():
                             response = page.request.get(f"http://127.0.0.1:{server.server_port}/cinematic/{link.get_attribute('href')}")
                             assert response.ok, link.get_attribute('href')

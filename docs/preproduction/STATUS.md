@@ -5,7 +5,7 @@ The source-linked atlas, [panel desk](../../cinematic/panels.html) and
 [director desk](../../cinematic/director.html) are private proposals.
 [Coverage](CINEMATIC_COVERAGE.json) and
 [unresolved work](CINEMATIC_UNRESOLVED.md) separate rendered crops from
-independent approved shots. Historical 3D evidence follows.
+independent approved shots. The [spatial review hub](../../spatial/index.html) links separate geometric pilots with scoped WebGL evidence. See [spatial coverage](SPATIAL_COVERAGE.md).
 
 # Loreverse pre-production status
 
