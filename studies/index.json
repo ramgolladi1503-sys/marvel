@@ -1,11 +1,11 @@
 {
   "scope": "Additional private studies. Hashes bind local files at indexing time. Stored browser evidence is not rerun by this index.",
-  "studyRevisions": 22,
-  "uniqueEvents": 11,
+  "studyRevisions": 23,
+  "uniqueEvents": 12,
   "approved": 0,
   "sharedFiles": {
     "interaction.js": "7c92c1a5430932c9deba4e6d0ae19d3825dbeeaafdef9fc50363c8607d88f75e",
-    "interaction_contracts.json": "865970f9f4ff2fb8d4d772f7681ce4a0aacc856824f82cfbbb7840862156c1fa",
+    "interaction_contracts.json": "5df052dcf3f730cbe17ad6b6e316cff4d0be405a85ac914fc4fc40c36b4ca85c",
     "camera_contracts.json": "1435de01e7d2d9c03db2975fb6bf66781cfdcfbd805576a3ae49dd152f7bbb1c",
     "revisions.json": "b668e82b11867d0317d12efc13969ad387993939578d27681414ebeb57b03c9e"
   },
@@ -510,6 +510,117 @@
         "captures/court-w14-s2/03.png": {
           "sha256": "8d451078fb25649f3bb8269217993770194386d9916b61d28ea157719bad1059",
           "bytes": 72377
+        }
+      },
+      "interactionAvailable": true
+    },
+    {
+      "id": "courtyard-w14-3",
+      "eventId": "w14-3",
+      "status": "HOLD",
+      "limitations": [
+        "Courtyard architecture is an interpretive study",
+        "Visitor is an original stylized figure",
+        "Exact location details and continuity require review"
+      ],
+      "webglGeometry": {
+        "primitives": 12,
+        "triangles": 99596,
+        "embeddedImages": 6,
+        "normalMappedMaterials": 0
+      },
+      "files": {
+        "source.json": {
+          "sha256": "1df5f454e35441078f8cb73e725c7e8995933a19e6ac2d99de68e00c53e4feb5",
+          "bytes": 7708
+        },
+        "build.py": {
+          "sha256": "e89651b79ccfa859d9fd44dcd6f147b48fdc681a6d0c3ee65a464e8bb7e71c47",
+          "bytes": 9771
+        },
+        "webgl.glb": {
+          "sha256": "c8d8e07112124d6f24fdf3aef8ef02148675fb3110b4ba3f6ddc454939d3ab25",
+          "bytes": 6133940
+        },
+        "webgl.json": {
+          "sha256": "16d21e75af8ac87ab6290bf667b1618a9d4e0a1251bc235aff65487b27ba9c9f",
+          "bytes": 221
+        },
+        "preview.png": {
+          "sha256": "732cf8e93f67a31313f74f39121a3b46680b15015ee5807fd1e63c086038f782",
+          "bytes": 1473814
+        },
+        "webgl-screenshot.png": {
+          "sha256": "6ddd667cbddbc28d7cb6bb13b14e828f9892227e2eddd5c3e29886d5f6763ca3",
+          "bytes": 806104
+        },
+        "webgl-evidence.json": {
+          "sha256": "a1e245823dbc3a72c3f0fc96f47a303432ddef133fb8fa830d66f94c29208f8a",
+          "bytes": 482
+        },
+        "view.html": {
+          "sha256": "714405b0d542b8768c10beb377afdf3d8ed4f51dbadbda8540fa379cdca0e4e9",
+          "bytes": 992
+        },
+        "view.js": {
+          "sha256": "5ea5cee6d2d86cda9340cea34b2eb5b2ae20f2705637e4436389d2b818df2ab2",
+          "bytes": 3997
+        },
+        "capture.py": {
+          "sha256": "7f60a17721dc28ddea69a0da42205e0375a48a806b324bd3ad8a014b7687b35a",
+          "bytes": 2407
+        },
+        "courtyard.blend": {
+          "sha256": "2840d4cafc5432311ed4a6e38a496f37e43f8b8531214a744b3a3013be5957ce",
+          "bytes": 2513926
+        },
+        "export.py": {
+          "sha256": "ba92b4d5ee8503179beb8757dd49bb69be868860873fc614aa3a93c42c8e2691",
+          "bytes": 874
+        },
+        "camera.json": {
+          "sha256": "6de3cbbf037ece325af4751c0f0d24882d7e9f9ff1347da7252ae25fe9474b6a",
+          "bytes": 493
+        },
+        "captures/courtyard-w14-3/manifest.json": {
+          "sha256": "c4e1980f0e2f2043efece1a51b4587be470920a482f835c089406784a827d4f6",
+          "bytes": 2534
+        },
+        "captures/courtyard-w14-3/01.png": {
+          "sha256": "6ddd667cbddbc28d7cb6bb13b14e828f9892227e2eddd5c3e29886d5f6763ca3",
+          "bytes": 806104
+        },
+        "captures/courtyard-w14-3/02.png": {
+          "sha256": "e95ff56d64ba9982abd6a0bd275435285b6b27e977b59025cd3acb11597969ce",
+          "bytes": 1214973
+        },
+        "captures/courtyard-w14-3/03.png": {
+          "sha256": "ca12e96255ca55febdf0c27958c08526993dbd9784141421e7298a1b2219d296",
+          "bytes": 1109319
+        },
+        "textures/Carved timber.png": {
+          "sha256": "746589b2482f5236ff92f8d142eb74cb0bc87c0a6f98299cb9179a99bac19596",
+          "bytes": 266663
+        },
+        "textures/Courtyard sandstone.png": {
+          "sha256": "1422e35010d1f3dd910f5672d845afe72cde3e888e3882defa877400a76f5604",
+          "bytes": 318008
+        },
+        "textures/Oxidized roof tile.png": {
+          "sha256": "79e66f5aa9a247ad75aaa73a519e25d8f2afe6a5a37f9146b9fdfe3c93b7ba66",
+          "bytes": 276328
+        },
+        "textures/Pale paving.png": {
+          "sha256": "948e7885f2a01ab667031adc67d42a470cc500edd286315f7290ce170a7489b8",
+          "bytes": 339974
+        },
+        "textures/Red plaster.png": {
+          "sha256": "80610794b720f5ef5b0977356b1d38c11dac167d93527d076bbf758424099a28",
+          "bytes": 294446
+        },
+        "textures/Travel coat.png": {
+          "sha256": "bb4b15843b61dec71da49e55cbc29d975a38143448c6c89d4773e8218622d63c",
+          "bytes": 265807
         }
       },
       "interactionAvailable": true
