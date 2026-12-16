@@ -51,6 +51,13 @@ for eid, row in individual.items():
     assert row['permission'] == contracts[eid]['source']['unit']
     assert row['sound']['track'] in tracks
 overrides = read(ROOT / 'cinematic/westview_direction.json')['scenes']
+for file in sorted((ROOT / 'cinematic').glob('scene_direction_*.json')):
+    additions = read(file)['scenes']
+    for eid, proposal in additions.items():
+        if (eid in overrides or eid not in contracts or proposal.get('track') not in tracks
+                or not all(proposal.get(key) for key in ('opening', 'movement', 'action', 'hold', 'gap'))):
+            raise ValueError('Invalid or duplicate scene direction: ' + eid)
+        overrides[eid] = proposal
 boards = {x['event_id']: x for x in read(ROOT / 'data/R8_storyboards.json')}
 assert set(grammar['soundRules']) <= set(tracks)
 

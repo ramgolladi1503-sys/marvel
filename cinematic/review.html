@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Loreverse private storyboard review</title>
+  <style>
+    :root{color-scheme:dark;font:16px/1.5 system-ui,sans-serif;background:#050811;color:#e8edf5}
+    *{box-sizing:border-box}body{margin:0}main{max-width:1100px;margin:auto;padding:clamp(20px,5vw,60px)}
+    h1,h2,p{margin:0 0 14px}h1{font-size:clamp(2rem,5vw,3.5rem);line-height:1.1}h2{font-size:1.3rem}
+    .eyebrow,.hold{color:#e7ba72}.eyebrow{letter-spacing:.13em;text-transform:uppercase;font-size:.8rem}
+    .muted{color:#aebacc}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:20px 0 34px}
+    .card,.metric{border:1px solid #344357;border-radius:12px;background:#101827;padding:16px}
+    .card{display:block;text-decoration:none;color:inherit}.card strong{display:block;color:#69dce5;font-size:1.1rem}
+    .card:hover,.card:focus-visible{border-color:#69dce5}.card:focus-visible{outline:2px solid #e7ba72;outline-offset:3px}
+    .metric b{display:block;font-size:1.6rem}.metric span{color:#aebacc}.metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px;margin:16px 0 32px}
+    footer{border-top:1px solid #344357;padding-top:16px;color:#aebacc}footer a{color:#69dce5}
+  </style>
+</head>
+<body><main>
+  <p class="eyebrow">Loreverse · private review</p>
+  <h1>Visual storyboard</h1>
+  <p class="hold">Review in progress. Founder approval and source review remain open.</p>
+  <p class="muted">Explore the proposed journey, scene direction and sound. Held artwork is interpretive. The scene moves use 2D framing.</p>
+  <section aria-labelledby="coverage-heading">
+    <h2 id="coverage-heading">Current coverage</h2>
+    <p id="coverage-status" role="status" class="muted">Loading the coverage report.</p>
+    <div id="metrics" class="metrics"></div>
+  </section>
+  <section aria-labelledby="views-heading">
+    <h2 id="views-heading">Review the package</h2>
+    <div class="grid">
+      <a class="card" href="index.html"><strong>Atlas</strong><span>Explore worlds and titles with explicit story permission.</span></a>
+      <a class="card" href="screen-studies.html"><strong>Screen studies</strong><span>Inspect desktop and mobile compositions and navigation.</span></a>
+      <a class="card" href="story-cut.html"><strong>Story review</strong><span>Follow recaps and separate observations in source order.</span></a>
+      <a class="card" href="panels.html"><strong>Panel review</strong><span>Inspect proposed establish, approach and hold frames.</span></a>
+      <a class="card" href="director.html"><strong>Director’s desk</strong><span>Review camera movement, reveals and optional sound.</span></a>
+      <a class="card" href="sound.html"><strong>Sound library</strong><span>Audition proposed scores and stems.</span></a>
+      <a class="card" href="art-map.html"><strong>Art map</strong><span>Trace image candidates to source events and review status.</span></a>
+      <a class="card" href="motion.html"><strong>Motion studies</strong><span>Play the available private framing studies.</span></a>
+    </div>
+  </section>
+  <footer>Local review only. See the <a href="../docs/preproduction/CINEMATIC_COVERAGE.json">coverage report</a>, <a href="../docs/preproduction/CINEMATIC_UNRESOLVED.md">unresolved work</a> and <a href="../previs/journey.html">historical WebGL study</a>.</footer>
+</main>
+<script type="module">
+  const status = document.querySelector('#coverage-status');
+  try {
+    const response = await fetch('../docs/preproduction/CINEMATIC_COVERAGE.json', {cache:'no-store'});
+    if (!response.ok) throw new Error('Coverage report unavailable');
+    const c = await response.json();
+    const counts = [
+      ['Held artwork events', `${c.eventsWithDiorama} / ${c.events}`],
+      ['Proposed framing slots', `${c.proposedFramingSlots} / ${c.requiredPanelSlots}`],
+      ['Events without artwork', c.eventsWithoutDiorama],
+      ['Approved panels', c.approvedPanels]
+    ];
+    if (![c.eventsWithDiorama,c.events,c.proposedFramingSlots,c.requiredPanelSlots,c.eventsWithoutDiorama,c.approvedPanels].every(Number.isFinite)) throw new Error('Invalid coverage report');
+    for (const [label,value] of counts) {
+      const item = document.createElement('div'); item.className = 'metric';
+      const number = document.createElement('b'); number.textContent = value;
+      const caption = document.createElement('span'); caption.textContent = label;
+      item.append(number,caption); document.querySelector('#metrics').append(item);
+    }
+    status.textContent = 'Counts from the current local coverage report. Framing slots reuse source stills.';
+  } catch (error) {
+    status.textContent = 'Coverage could not be loaded. Start the local review server and reload.';
+  }
+</script>
+</body>
+</html>

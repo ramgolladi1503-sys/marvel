@@ -20,14 +20,16 @@
     "events": 2139,
     "recap": 1588,
     "observations": 551,
-    "events_with_proposed_frames": 21,
+    "events_with_proposed_frames": 771,
     "individually_reviewed": 0
   },
   "panels": {
     "required": 6417,
-    "captured_proposals": 63,
+    "captured_proposals": 2313,
     "approved_actual": 0,
-    "unbuilt": 6354
+    "unbuilt": 4104,
+    "independent_shots_approved": 0,
+    "basis": "2,313 decoded and hash-verified 2D crops linked to 771 events. Crops reuse one still per event and require creative approval."
   },
   "assets": {
     "inherited_inventoried": 86,
@@ -36,25 +38,28 @@
     "cinematic_approved": 0
   },
   "event_webgl_evidence": {
-    "proposed": 21,
+    "proposed_current": 0,
     "certified": 0,
-    "reason": "Captured geometry remains subject to source, artistic and technical review."
+    "historical_pilot_shots": 14,
+    "reason": "Current visual direction uses 2D artwork. Historical WebGL pilot evidence does not certify current event coverage."
   },
   "tests": [
-    "qa/REVIEW_TESTS.json",
-    "qa/PILOT_LOCAL_TESTS.json",
-    "qa/GEOMETRY_BROWSER.json",
-    "qa/STUDY_GLBS.json",
-    "qa/JOURNEY_V2_TESTS.json",
-    "qa/BOARD_CAPTURES.json",
-    "qa/EVIDENCE_REVEAL_TEST.json",
-    "qa/BREATHING_MORPH_TEST.json",
-    "qa/STORM_MOTION_TEST.json"
+    "docs/preproduction/cinematic-qa/validation.json",
+    "docs/preproduction/cinematic-qa/panel-integrity.json",
+    "docs/preproduction/cinematic-qa/board-integrity.json",
+    "docs/preproduction/cinematic-qa/results.json",
+    "docs/preproduction/cinematic-qa/director-tests.json",
+    "docs/preproduction/cinematic-qa/story-cut-evidence.json",
+    "qa/r5/browser_draw_results.json",
+    "qa/r5/director_browser_results.json",
+    "qa/pilot_browser_results.json"
   ],
   "limitations": [
-    "No independent visual sign-off",
-    "Incomplete event-level visual coverage",
-    "No physical-device performance certification"
+    "Held framing crops reuse one still per event.",
+    "Independent visual sign-off and founder approval remain pending.",
+    "Event artwork coverage remains incomplete.",
+    "Historical WebGL evidence is limited to its recorded scope.",
+    "Physical-device performance and rights clearance remain unverified."
   ],
   "dioramas": {
     "cyclesStudies": 16,
@@ -63,6 +68,20 @@
     "webglStudies": 16,
     "webglFrames": 48,
     "octaneRenders": 0,
-    "artisticApproval": 0
+    "artisticApproval": 0,
+    "scope": "Historical 3D studies, retained for reference."
+  },
+  "visual_mode": "2D_CINEMATIC_STUDY",
+  "cinematic_art": {
+    "events_with_held_art": 771,
+    "held_image_files": 810,
+    "events_without_indexed_art": 1368,
+    "blocked_or_excluded": 30,
+    "approved": 0,
+    "indexed_blocked_or_excluded": 30,
+    "policy_listed_events": 34,
+    "policy_events_with_held_art": 4,
+    "policy_events_without_art": 30,
+    "policyNote": "The blocked-scenes list contains 34 IDs. Four have indexed held art and remain excluded from promotion. Thirty lack indexed art."
   }
 }

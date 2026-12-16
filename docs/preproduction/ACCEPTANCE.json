@@ -5,62 +5,62 @@
     {
       "id": "source-integrity",
       "status": "PASS",
-      "scope": "Indexed IDs, source links and recap separation",
-      "evidence": "qa/REVIEW_TESTS.json"
+      "scope": "Consolidated hash audit verified source and file linkage for 810 held files and 3 indexed world studies. Visual fidelity remains unverified.",
+      "evidence": "CINEMATIC_COVERAGE.json"
     },
     {
       "id": "geometry-render",
-      "status": "PASS",
-      "scope": "Inherited browser views and structural validation of 21 original studies",
-      "evidence": "qa/STUDY_GLBS.json"
+      "status": "HISTORICAL",
+      "scope": "Historical WebGL2 browser draw checks on SwiftShader. Current 2D artwork has no event level WebGL certification.",
+      "evidence": "../../qa/r5/browser_draw_results.json"
     },
     {
       "id": "journey",
-      "status": "PASS",
-      "scope": "Limited captured studies, permission cancel, camera motion and pose restoration",
-      "evidence": "qa/JOURNEY_V2_TESTS.json"
+      "status": "PARTIAL",
+      "scope": "Specific 2D review interactions and screen capture links.",
+      "evidence": "cinematic-qa/results.json"
     },
     {
       "id": "pilot-gating",
-      "status": "PASS",
-      "scope": "Inherited local pilot only",
-      "evidence": "qa/PILOT_LOCAL_TESTS.json"
+      "status": "HISTORICAL",
+      "scope": "Local pilot permission and navigation checks with a browser response bridge.",
+      "evidence": "../../qa/pilot_browser_results.json"
     },
     {
       "id": "cinematic-visual",
       "status": "FAIL",
-      "scope": "Studies remain simplified and lack complete location fidelity",
+      "scope": "Source fidelity, continuity, rights and artistic approval remain open.",
       "evidence": "ISSUES.md"
     },
     {
       "id": "event-visuals",
       "status": "PARTIAL",
-      "scope": "48 proposed frames of 6417 required; none approved",
-      "evidence": "COVERAGE.json"
+      "scope": "2,313 proposed 2D framing slots of 6,417 required. No independent shots or panels approved.",
+      "evidence": "CINEMATIC_COVERAGE.json"
     },
     {
       "id": "independent-visual-review",
       "status": "NOT RUN",
-      "scope": "Independent creative review and founder approval",
+      "scope": "Complete independent creative review and founder approval.",
       "evidence": "FINAL_REVIEW.md"
     },
     {
       "id": "device-performance",
       "status": "NOT RUN",
-      "scope": "Physical-device performance and recovery",
+      "scope": "Physical-device performance and recovery.",
       "evidence": "ISSUES.md"
     },
     {
-      "id": "breathing-morph",
+      "id": "panel-linkage",
       "status": "PASS",
-      "scope": "Apartment morph framebuffer change, playback and reset only",
-      "evidence": "qa/BREATHING_MORPH_TEST.json"
-    },
+      "scope": "2,313 decoded, hash-verified 2D crops linked to 771 events and 6,417 slots. Independent shots and founder approval remain pending.",
+      "evidence": "cinematic-qa/panel-integrity.json"
+    }
+  ],
+  "historicalEvidence": [
     {
-      "id": "storm-motion",
-      "status": "PASS",
-      "scope": "Rain framebuffer, playback, reveal and reset only",
-      "evidence": "qa/STORM_MOTION_TEST.json"
+      "scope": "Original 3D pilot and motion experiments retain their recorded results.",
+      "evidence": "../../qa/pilot_browser_results.json"
     }
   ]
 }

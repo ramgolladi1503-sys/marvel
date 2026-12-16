@@ -27,7 +27,9 @@ From the production directory, start a local server.
 python3 -m http.server 8767 --bind 127.0.0.1
 ```
 
-Open http://127.0.0.1:8767/cinematic/index.html . Use Stories to find a title or open `?event=w1-2` for the pilot. Permission is requested before the scene is shown. Sound starts only after an explicit click. Motion can be disabled.
+Open http://127.0.0.1:8767/cinematic/review.html for the review hub. The atlas is at `cinematic/index.html`. Use Stories to find a title or open `?event=w1-2` for the pilot. Permission is requested before the scene is shown. Sound starts only after an explicit click. Motion can be disabled.
+
+The artwork metadata cache is stored in the ignored `.cache/` directory. It uses file size, modification and change times, inode and device to reuse hashes and image dimensions. Set `LOREVERSE_ART_CACHE=0` to bypass it. Run `python3 -m unittest discover -s cinematic -p test_art_metadata_cache.py` to check the cache. Run `python3 cinematic/coverage_audit.py --verify-hash` for an independent byte check before a checkpoint. The cache grants no approval. Existing artwork needs no migration.
 
 ## Rebuild and validate
 

@@ -1,25 +1,17 @@
 """Map local image candidates to source events without promoting unreviewed art."""
 from pathlib import Path
 import argparse
-import hashlib
 import json
 import re
 import time
+from art_metadata_cache import ArtMetadataCache
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / 'docs/preproduction'
 ART = OUT / 'cinematic-art'
 read = lambda p: json.loads(p.read_text())
-cache = {}
-
-def digest(path):
-    stat = path.stat()
-    key = (str(path), stat.st_size, stat.st_mtime_ns)
-    if key not in cache:
-        cache[key] = hashlib.sha256(path.read_bytes()).hexdigest()
-    return cache[key]
-
 def build():
+    cache = ArtMetadataCache()
     contracts = read(ROOT / 'data/R15_scene_contracts.json')
     index = read(OUT / 'CINEMATIC_INDEX.json')
     seals = read(ROOT / 'cinematic/reviewed-art.json')
@@ -36,7 +28,7 @@ def build():
             return
         rel = str(path.relative_to(ROOT))
         known.add(rel)
-        sha = digest(path)
+        sha = cache.digest(path)
         if rel in policy['blockedPaths'] or sha in policy['blockedSha256']:
             state = 'BLOCKED'
         elif association == 'HISTORICAL_PROVENANCE' and historical.get(rel, {}).get('sha256') == sha:
@@ -81,7 +73,7 @@ def build():
             if path.name.startswith('._') or str(path.relative_to(ROOT)) in known:
                 continue
             old = historical.get(str(path.relative_to(ROOT)))
-            if old and old['sha256'] == digest(path):
+            if old and old['sha256'] == cache.digest(path):
                 add(path, old.get('eventId'), old.get('world'), association='HISTORICAL_PROVENANCE')
                 continue
             match = re.match(r'^(w\d+(?:\.\d+)?-s?\d+)(?:-|\.|$)', path.name)
@@ -98,6 +90,7 @@ def build():
               'note': 'Filename candidates are unconfirmed. Only indexed reviewed artwork opens in the atlas.'}
     target = OUT / 'CINEMATIC_ART_MAP.json'
     temp = target.with_suffix('.json.tmp')
+    cache.save()
     temp.write_text(json.dumps(result, separators=(',', ':')))
     temp.replace(target)
     print(json.dumps(counts), flush=True)

@@ -10,7 +10,8 @@ From the repository root, run
 python3 -m http.server 8767 --bind 127.0.0.1
 ```
 
-Open http://127.0.0.1:8767/cinematic/index.html for the private atlas.
+Open http://127.0.0.1:8767/cinematic/review.html for the private storyboard review hub.
+It links the atlas, screen studies, story cuts, panels, direction and sound.
 The director desk, sound library, panel viewer and screen review are linked
 from the review pages. The app contains spoilers and is intended for local
 review. It is not a public authentication boundary.

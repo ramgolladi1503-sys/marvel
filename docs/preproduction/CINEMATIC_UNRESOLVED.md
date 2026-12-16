@@ -10,25 +10,25 @@ The active review uses 2D diorama artwork. See `CINEMATIC_COVERAGE.json` for the
 - Flag review checks the exact reviewed image bytes. It does not establish story accuracy, visual approval or rights clearance.
 - The Vision scene w11-s7 remains unbuilt after an inaccurate output was rejected and a regeneration was blocked by the image tool. Do not use the rejected output.
 - Founder approval remains pending. No final website release is authorized by this package.
-- Generated source images are below 8K. `cinematic-qa/art-audit.json` records their native dimensions. The available image generator did not produce native 8K files. Upscaling would change dimensions without adding verified detail. The workspace volume reported 37 GiB free at the last check, so bulk 8K derivatives also need a storage plan.
+- Generated source images are below 8K. `cinematic-qa/art-audit.json` records dimensions for its historical audit subset. The available image generator did not produce native 8K files. Upscaling would change dimensions without adding verified detail. Bulk 8K derivatives would need a storage plan.
 
-See `cinematic/blocked-scenes.json` for the current restricted or tool-blocked scene list. Existing independently reviewed artwork remains eligible when available.
+See `cinematic/blocked-scenes.json` for the current restricted or tool-blocked scene list. Any later candidate requires source and visual review.
 
 ## Current evidence and blockers
 
 - The panel compositor produces real WebP crops and links them to the source
   still and storyboard slots. See `cinematic-panels/manifest.json` and
-  `cinematic-qa/panel-integrity.json`. The latest validated coverage rebuild
-  records 640 illustrated events, 679 held image files, 1,499 events without
-  indexed art, 1,920 framing crops, and zero approved panels. The crops do not
+  `cinematic-qa/panel-integrity.json`. The latest coverage rebuild
+  records 771 illustrated events, 810 held image files, 1,368 events without
+  indexed art, 2,313 framing crops, and zero approved panels. The crops do not
   provide independent camera viewpoints. No independent shots are approved.
   The Stark opening trio has bounded 2D crop proposals in
   `cinematic/pilot_camera.json`; they animate one still and do not represent
   spatial exploration. Those images remain on source-fidelity hold.
-- Source-fidelity audits cover the registered series and world studies plus
-  the remaining active Stark and local event/image pairs. All 640 illustrated
+- Review notes cover a subset of eligible event-image pairs. All 771 illustrated
   events remain on source-fidelity hold. Some prior reviews used thumbnails.
-  None establishes founder approval.
+  See `ART_REVIEW_PROGRESS.md` for the current note counts. None establishes
+  founder approval.
   The atlas excludes held images and the private panel desk retains them.
 - Individual camera and sound proposals are stored in the
   STARK, WORLD and WHAT scene-direction files. They remain review-required.
@@ -37,8 +37,8 @@ See `cinematic/blocked-scenes.json` for the current restricted or tool-blocked s
 - The first four Westview episodes retain their individually authored
   direction and explicit visual gaps. Other scenes use proposals where
   available and a generated fallback elsewhere.
-- The four-hour submission target was missed. Image generation reached a usage
-  limit until 2026-12-16 05:10 UTC and is now available again. Several tool
+- The four-hour submission target was missed. Image generation previously reached a usage
+  limit until 2026-12-16 05:10 UTC. Several tool
   safety rejections remain unbuilt and were not retried. See `NEXT.md` for the
   next bounded batch and current coverage.
 - The original genuine-3D/WebGL requirements remain incomplete. The owner
@@ -56,8 +56,9 @@ exclude held images.
 
 ### Direction queue and review
 
-The private visual brief index covers the 1,499 events without indexed artwork
-in the latest rebuild.
+The private visual brief index includes 1,368 events without indexed artwork and
+318 events with authored candidates on hold in the current queue. A held
+candidate remains in the queue to preserve its authored direction.
 Its direction proposals are drafts and need source, composition, flag and
 rights review before any image generation or release. Manual-review entries
 have no proposed staging. Counts are in
@@ -86,7 +87,7 @@ The private story review view preserves all 205 paths and 2,139 source
 records, with observations separated from ordered recaps. It provides
 source-beat reveals, opt-in hash-verified held media, proposed score auditions
 and 2D framing previews. Fifteen scenes have rendered motion clips.
-The other indexed images remain held and 1,499 events have no indexed art.
+The other indexed images remain held and 1,368 events have no indexed art.
 The view does not fill those visual gaps or establish founder approval.
 Desktop and mobile browser evidence is in `cinematic-qa/story-cut-evidence.json`.
 
@@ -112,3 +113,13 @@ virtual environment to verify their hashes and dimensions.
 Additional contact-sheet reviews are recorded in `NEXT_ART_REVIEW.md` and
 `ART_REVIEW_BATCH_*.md`. Some review batches overlap. These observations
 require full-resolution confirmation and do not change release status.
+
+## Policy reconciliation
+
+The current `cinematic/blocked-scenes.json` lists 34 IDs, including four with indexed held art (`w11-s3`, `w39.4-1`, `w42.5-3`, `w47-1`). Keep these excluded from promotion. Thirty policy IDs have no indexed art. Recent blocked requests `w80.8-s1`, `w82.5-s1` and `w82.8-5` must not be retried.
+
+## Recent visual findings
+
+Keep `w49.5-s1` held for a logo review. The foreground car has an oval hood badge and background vehicles have small badges. `w49.3-1` leaves the handbook action implicit and `w49.5-6` shows a corridor without a clear jump. These observations do not grant approval.
+
+Additional checkpoint-only studies remain excluded or ambiguous, including w70-s2, w71-s1, w72-s2 and w83-s4. They add no indexed coverage or approval. The consolidated hash audit passed. Full crop integrity and linkage validation passed for 2,313 frames. Independent shot approval remains pending.

@@ -1,64 +1,36 @@
 # Current cinematic continuation
 
-The active direction is the user's 2D circular-diorama treatment. Existing 3D
-files remain preserved as historical work. No new 3D production is underway.
+The active direction uses 2D circular diorama artwork. Historical 3D files remain preserved with their original limitations.
 
-## Verified status
+## Current status
 
-The latest coverage build contains 2,139 source events, 205 story paths, 36
-screen states, and 107 mapped navigation edges. Artwork is indexed for 640
-events through 679 held image files. All 640 illustrated events remain on
-source-fidelity hold. Another 1,499 events have no indexed art, including 11
-blocked or excluded events. There are 1,920 framing crops against 6,417 panel
-slots, leaving 4,497 unbuilt slots. Zero independent shots and zero panels are
-approved. The provenance intake contains 193 image studies.
+The cinematic index covers 2,139 source events, 205 paths, 36 screens and 107 mapped navigation edges. Artwork is indexed for 771 events through 810 held files. Another 1,368 events lack indexed artwork. The 2,313 proposed framing crops reuse stills. Of 6,417 slots, 4,104 remain unbuilt. No independent shots or panels are approved.
 
-The latest source-ID and blocked-art reference checks pass. Browser tests passed
-for the 36 screen studies, 107 edges, 205 paths, mobile layout, held-media
-reveals, reduced motion, timed dissolve, audio fallback and the Stark opening
-2D crop proposal. That crop applies only to w1-1 through w1-3 and remains a
-single-still framing treatment. These checks do not establish source fidelity,
-rights clearance, founder approval, or production readiness.
+The consolidated hash audit passed source and file checks with no missing files or hash mismatches. Its output is in the persistent checkpoint `qa-root-batch/rebuild-consolidated-final.log`. Full crop integrity and linkage validation passed for 2,313 frames across 771 events. This does not approve independent shots. Browser review evidence covers specific 2D interactions and screen captures in `cinematic-qa/`. Historical WebGL evidence in `../../qa/r5/` and `../../qa/pilot_browser_results.json` does not certify current event coverage.
 
-The four-hour submission target was missed. Image generation was unavailable
-until 2026-12-16 05:10 UTC, then resumed. No purchase or public release was
-made. Scenes rejected by the safety system were not retried. Generated images
-are below native 8K resolution and remain private review art.
+Generated images remain below native 8K. Additional checkpoint-only studies remain excluded or ambiguous and do not add coverage. Examples include w70-s2, w71-s1, w72-s2 and w83-s4. Tool-blocked outputs remain excluded. Source fidelity, rights and founder approval remain open.
 
 ## Next executable work
 
-1. The current 640-event checkpoint is committed as `a47e1de` and verified on
-   the private branch `feat/preproduction-visual-lock`. No pull request, merge,
-   or public release has been created. Unrelated dirty 3D files and existing QA
-   captures remain untouched.
-2. Continue source-specific stills only where the source and visual treatment
-   can be represented faithfully. Preserve event IDs, source page, prompt,
-   hash, flag review, and limitations. Keep all candidates held.
-3. Rebuild and verify after each batch with `cinematic/seal_reviews.py`,
-   `cinematic/build_index.py`, `cinematic/build_live_map.py`,
-   `cinematic/build_art_queue.py`, `cinematic/build_visual_brief_index.py`,
-   `cinematic/build_panels.py`, `cinematic/build_director.py`, and
-   `cinematic/build_storyboard.py`.
-4. Present the complete private storyboard for founder and rights review. Do
-   not begin final website production until the founder approves it.
+1. Use `CINEMATIC_ART_QUEUE.json` and `CINEMATIC_VISUAL_BRIEFS.json` to select an eligible unillustrated event. The queue retains 318 authored candidates on hold alongside 1,368 events without indexed artwork. Review the source and location before generation. Preserve IDs, source pages, prompts, hashes and visual limitations.
+2. Inspect each generated image at full size for source fidelity and prohibited visual elements. Record the result and uncertainty. Keep blocked scenes excluded.
+3. Rebuild the source-linked index, live map, queue, brief index, panels, director and storyboard with the existing scripts in `cinematic/`. Run source and review-note validators. Run the full panel validator after changes and reconcile the reports.
+4. Continue independent visual review and soundtrack listening. Present the complete private package for founder and rights review after the remaining gates are satisfied.
 
-The soundtrack readiness review, package hashes and 2:31.328 audition montage
-are in `audio/`. The existing score remains a generated study. Listening,
-founder approval and release-rights clearance are outstanding.
+The soundtrack readiness review, package hashes and audition montage are in `audio/`. The generated score remains a study and requires listening and rights review.
 
 ## Local review
 
-From the production directory, run `python3 -m http.server 8767 --bind
-127.0.0.1`. Review `cinematic/director.html`, `cinematic/story-cut.html`, and
-`cinematic/sound.html`. Held images require the explicit review control. Audio
-is opt-in. The 2D scale and dissolve previews do not claim spatial exploration.
+From the production directory, run `python3 -m http.server 8767 --bind 127.0.0.1`. Open `cinematic/review.html` for the private review hub. Review `cinematic/director.html`, `cinematic/story-cut.html` and `cinematic/sound.html`. Held images and audio require explicit opt-in. Previews use 2D framing and dissolve.
 
-The two-hour submission aim is active. Coverage and founder/rights approval
-remain open, so this package is not complete or production-ready.
+## Policy reconciliation
 
-## Historical 3D work
+The blocked-scenes list contains 34 IDs. Four also have indexed held art, namely `w11-s3`, `w39.4-1`, `w42.5-3` and `w47-1`. Keep those excluded from promotion. Thirty policy IDs have no indexed art. Recent blocked requests include `w80.8-s1`, `w82.5-s1` and `w82.8-5`. Do not retry them.
 
-The former 3D/WebGL requirements remain incomplete and are out of the active
-visual direction after the user's 2D pivot. Their files and limitations remain
-in the production folder for reference. They are not grounds to claim WebGL
-coverage or production readiness.
+## Cache and direction reviews
+
+The local metadata cache is stored under `.cache/` and ignored by Git. Set `LOREVERSE_ART_CACHE=0` to bypass it. Run `python3 -m unittest discover -s cinematic -p test_art_metadata_cache.py` from the production directory to check cache behavior. Three cache tests passed in the project environment. Run `../.venv/bin/python cinematic/coverage_audit.py --verify-hash` for a full byte check.
+
+Camera and sound proposals for w30–w38 are in `cinematic/scene_direction_w30_w34.json` and `cinematic/scene_direction_w35_w38.json`. Their timing and image focus need source and visual review.
+
+Pre-production remains on hold. Founder approval is pending and final website production has not been cleared.

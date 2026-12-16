@@ -1,27 +1,11 @@
 # Held-art review progress
 
-The latest index links 679 held image files to 640 events. All 640 events
-remain on source-fidelity hold. The review-note validator reports 308
-event-image pairs without a corresponding note. It found no basis for
-production approval. Some older notes used contact-sheet images, and generated
-image flag checks do not verify identity, story accuracy, rights, or founder
-approval.
+The current cinematic coverage index records 771 events with held artwork, 810 held image files and 1,368 events without indexed artwork. The art map also lists 3 indexed world studies and 22 archived superseded files. Archived files do not add event coverage.
 
-The generated-study provenance intake contains 193 images with exact source
-IDs, prompts, hashes, and inspection limitations. They remain unapproved.
-Coverage records 1,499 events without indexed art and 1,920 linked framing crops
-out of 6,417 storyboard slots, leaving 4,497 unbuilt slots. Zero panels are
-approved. The crops reuse source stills and are not independent shots.
+The 2,313 proposed framing slots reuse source stills. Of 6,417 required slots, 4,104 remain unbuilt and zero are approved. Review notes and flag checks do not establish identity, story accuracy, rights or founder approval. Some earlier reviews used contact sheets. The private review notes retain their individual limitations.
 
-Run `../.venv/bin/python cinematic/validate_art_reviews.py` from the production
-directory to recheck review notes. Add `--list-unreviewed` to list event and
-image pairs without notes. Run `../.venv/bin/python
-cinematic/coverage_audit.py --verify-hash` to verify current source and image
-links. A successful integrity check does not establish artistic or source
-approval.
+From the production directory, run `../.venv/bin/python cinematic/validate_art_reviews.py` to check review-note linkage and count eligible pairs without notes. Add `--list-unreviewed` for the list. Run `../.venv/bin/python cinematic/coverage_audit.py --verify-hash` for source and image integrity. Review the actual images before any release decision.
 
-The four-hour submission target was missed. Image generation was unavailable
-until 2026-12-16 05:10 UTC and is now available again. No paid capacity was
-added. Safety-rejected scenes were not retried. No final website production,
-public release, founder approval, or rights clearance is authorized by this
-review.
+The review-note validator checked 383 rows and found 371 unique event-image pairs, 810 eligible held pairs, 439 pairs without notes and 12 duplicate rows. These counts describe note linkage only.
+
+The generated-study intake retains prompts, source IDs, hashes and inspection limitations. Tool-blocked scenes remain excluded. No final website production, public release, founder approval or rights clearance has been recorded.

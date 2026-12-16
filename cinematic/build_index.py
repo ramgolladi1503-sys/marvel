@@ -1,13 +1,12 @@
 """Build the private 2D review index. Only visually reviewed local dioramas enter it."""
 from pathlib import Path
-import hashlib
 import json
-from PIL import Image
+from art_metadata_cache import ArtMetadataCache
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / 'docs/preproduction'
 read = lambda p: json.loads(p.read_text())
-digest = lambda p: hashlib.sha256(p.read_bytes()).hexdigest()
+cache = ArtMetadataCache()
 policy = read(ROOT / 'cinematic/art_policy.json')
 blocked_hashes = set(policy['blockedSha256'])
 blocked_paths = set(policy['blockedPaths'])
@@ -34,7 +33,7 @@ for manifest in sorted((OUT / 'cinematic-art').rglob('provenance.json')):
         if not path.is_relative_to(ROOT):
             raise ValueError('Artwork path escapes project')
         relative = str(path.relative_to(ROOT))
-        actual = digest(path) if path.is_file() and relative not in blocked_paths else None
+        actual = cache.digest(path) if path.is_file() and relative not in blocked_paths else None
         reason = None
         if relative in blocked_paths:
             reason = 'BLOCKED_PATH'
@@ -49,10 +48,9 @@ for manifest in sorted((OUT / 'cinematic-art').rglob('provenance.json')):
         if reason:
             issues.append({'file': relative, 'issue': reason})
             continue
-        with Image.open(path) as im:
-            im.verify()
-        with Image.open(path) as im:
-            size = list(im.size)
+        image_digest, size = cache.image(path)
+        if image_digest != actual:
+            raise OSError('Artwork changed during indexing: ' + relative)
         row = {'style': 'CIRCULAR_DIORAMA', 'image': relative, 'sha256': actual,
                'size': size, 'sourceNote': entry.get('sourceNote', ''),
                'prompt': entry.get('prompt', ''), 'origin': 'AI-generated',
@@ -109,6 +107,7 @@ for world, terms in {'asgard': ['asgard'], 'wakanda': ['wakanda'],
 data = {'version': 2, 'chapters': [{'id': t['id'], 'title': t['title'], 'story': t['story'], 'observations': t['observations']} for t in chapters],
         'worldLinks': world_links, 'mode': '2D_CINEMATIC_STUDY',
         'worlds': worlds, 'events': events, 'issues': issues}
+cache.save()
 (OUT / 'CINEMATIC_INDEX.json').write_text(json.dumps(data, separators=(',', ':')))
 summary = {'mode': data['mode'], 'titles': len(titles), 'events': len(events),
            'requiredPanelSlots': len(events) * 3, 'eventsWithDiorama': len(records),

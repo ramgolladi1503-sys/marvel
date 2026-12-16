@@ -2,6 +2,7 @@
 import argparse
 import hashlib
 import html
+from html.parser import HTMLParser
 import json
 from pathlib import Path
 import re
@@ -10,14 +11,10 @@ ROOT = Path(__file__).resolve().parents[1]
 BASE = ROOT / 'docs/preproduction'
 # These are interpretive examples for the screen's function, never approved art.
 SELECTION = {
-    '12': ['w39.1-1', 'w44.3-s1'], '13': ['w39.1-1'],
     '15': ['w39.1-1'], '16': ['w39.1-4'], '17': ['w42.4-s1'],
-    '18': ['w39.1-1', 'w39.3-2'], '19': ['w39.1-4'],
-    '21': ['w44.3-s1'], '22': ['w39.1-1'],
-    '23': ['w39.1-1', 'w39.3-2'], '24': ['w42.4-s1'],
-    '25': ['w39.1-1', 'w39.3-2'], '27': ['w15-s5'],
-    '28': ['w39.1-1'], '29': ['w44.3-s1'], '33': ['w39.1-1'],
-    '34': ['w39.1-1'],
+    '19': ['w39.1-4'], '21': ['w44.3-s1'], '24': ['w42.4-s1'],
+    '28': ['w1-2'], '29': ['w1-11'], '33': ['w39.1-1', 'w39.1-4'],
+    '34': ['w39.1-4'],
 }
 STYLE = """<style id="private-study-style">
 .private-study{margin:0;min-width:0;background:#050811;border:1px solid #586174;
@@ -40,21 +37,41 @@ def read(path):
     return json.loads(path.read_text())
 
 
+class ImageSources(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.sources = []
+
+    def handle_starttag(self, tag, attrs):
+        if tag == 'img':
+            self.sources.append(dict(attrs).get('src'))
+
+
 def build():
     index = read(BASE / 'CINEMATIC_INDEX.json')
     policy = read(ROOT / 'cinematic/art_policy.json')
     spots = {r['eventId']: r for r in read(BASE / 'cinematic-qa/visual-spot-review.json')['rows']}
     contracts = read(BASE / 'SCREEN_CONTRACTS.json')
+    art_map = {r['file']: r for r in read(BASE / 'CINEMATIC_ART_MAP.json')['images']}
+    verified = {}
     result, manifest = {}, []
     for screen in contracts:
         sid = screen['id']
         chosen = []
         for eid in SELECTION.get(sid, []):
-            spot = spots[eid]
-            name, sha = spot['image'], spot['sha256']
             candidates = index['events'][eid]['art']
+            spot = spots.get(eid)
+            if spot and spot['assessment'] == 'PROMISING':
+                matches = [a for a in candidates if a['image'] == spot['image'] and a['sha256'] == spot['sha256']]
+            elif len(candidates) == 1:
+                matches = candidates
+            else:
+                raise ValueError('No unambiguous reviewed study: ' + eid)
+            if len(matches) != 1:
+                raise ValueError('Study does not match index: ' + eid)
+            name, sha = matches[0]['image'], matches[0]['sha256']
             path = (ROOT / name).resolve()
-            if (spot['assessment'] != 'PROMISING' or not path.is_relative_to(ROOT)
+            if (not path.is_relative_to(ROOT)
                     or name in policy['blockedPaths'] or sha in policy['blockedSha256']
                     or not any(a['image'] == name and a['sha256'] == sha and a['flagReview'] == 'PASS'
                                for a in candidates)
@@ -111,8 +128,32 @@ def build():
             })();
             </script></body>""", 1)
         board = board.replace('PRIVATE DESIGN BOARD', 'PRIVATE HELD STUDY BOARD')
+        # Include original world illustrations as well as event studies in the
+        # manifest. A world illustration has no event association.
+        images = ImageSources()
+        images.feed(board)
+        displayed = []
+        for src in images.sources:
+            if not src:
+                raise ValueError('Missing image source: ' + sid)
+            path = (BASE / 'screens' / sid / src).resolve()
+            if not path.is_relative_to(ROOT):
+                raise ValueError('Image outside project: ' + sid)
+            name = path.relative_to(ROOT).as_posix()
+            row = art_map.get(name)
+            if not row or name in policy['blockedPaths'] or row['sha256'] in policy['blockedSha256']:
+                raise ValueError('Unmapped or blocked image: ' + name)
+            if row['status'] != 'INDEXED' and row.get('eventId') not in {r['eventId'] for r in chosen}:
+                raise ValueError('Unselected held image: ' + name)
+            if name not in verified:
+                verified[name] = hashlib.sha256(path.read_bytes()).hexdigest()
+            if verified[name] != row['sha256']:
+                raise ValueError('Image hash mismatch: ' + name)
+            if not any(r['image'] == name for r in displayed):
+                displayed.append({'image': name, 'sha256': row['sha256'], 'eventId': row.get('eventId'),
+                                  'world': row.get('world'), 'status': row['status']})
         result[sid] = board
-        manifest.append({'screen': sid, 'studies': chosen, 'status': 'PRIVATE_REVIEW_ONLY',
+        manifest.append({'screen': sid, 'studies': chosen, 'displayedArt': displayed, 'status': 'PRIVATE_REVIEW_ONLY',
                          'edges': [{'id': e['edge_id'], 'target': e['target']} for e in screen['edge_work_orders']]})
     return result, {'version': 1, 'mode': 'PRIVATE_SCREEN_STUDIES', 'screens': manifest}
 

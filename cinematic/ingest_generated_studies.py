@@ -1,20 +1,20 @@
 """Import explicitly reviewed private stills. Never approve source fidelity."""
 import argparse
-import hashlib
 import json
 from pathlib import Path
 import re
 import shutil
 from PIL import Image
+from art_metadata_cache import ArtMetadataCache
 
 ROOT = Path(__file__).resolve().parents[1]
 INTAKE = ROOT / 'cinematic/generated_study_intake.json'
 DEST = ROOT / 'docs/preproduction/cinematic-art/generated-20261215/diorama'
+cache = ArtMetadataCache()
 
 
 def sha(path):
-    with path.open('rb') as stream:
-        return hashlib.file_digest(stream, 'sha256').hexdigest()
+    return cache.digest(path)
 
 
 def read(path):
@@ -63,12 +63,14 @@ def run(stage=None, write=False):
                 name = images[0].name
             original = (folder / name).resolve()
             if (not original.is_relative_to(folder) or metadata.get('eventId') != eid
-                    or metadata.get('sha256') != digest or sha(original) != digest):
+                    or metadata.get('sha256') != digest):
                 raise ValueError('Staged image mismatch: ' + eid)
             with Image.open(original) as image:
                 if image.format != 'PNG':
                     raise ValueError('Expected PNG: ' + eid)
-                image.verify()
+            actual_digest, _ = cache.image(original)
+            if actual_digest != digest:
+                raise ValueError('Staged image mismatch: ' + eid)
             if target.exists() and sha(target) != digest:
                 raise ValueError('Refusing to replace existing image: ' + eid)
         else:
@@ -95,6 +97,7 @@ def run(stage=None, write=False):
         actual = read(DEST / 'provenance.json')
         if actual != manifest:
             raise ValueError('Provenance differs from reviewed intake')
+    cache.save()
     print(('Imported' if write else 'Verified'), len(manifest), 'held private studies')
 
 
