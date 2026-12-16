@@ -4,20 +4,20 @@
   "sources": {
     "data/R15_scene_contracts.json": "fc720a899f5af9b02560a5c980d8ee314e7e271931b19e1f16c804b65aae6ed0",
     "spatial/ASSET_AUDIT.json": "29356a3a92fc29e02c77a1f3affe6f09682105476a87ff8206dfe93b347d9a79",
-    "spatial/manifest.json": "8147e1425a9b154abb774f295cd82231a6bae8a8222da2691c507692b352aff1",
+    "spatial/manifest.json": "609868ec4429d6532e01346c9a5353b745925121492a80af7e312cc817c78c18",
     "docs/preproduction/CINEMATIC_ART_MAP.json": "74ee950ad8612ffe94af054897a234bc98382b8f370eda2ad51e653a54abb33d"
   },
   "counts": {
     "events": 2139,
     "legacyPrimaryLinked": 549,
     "primaryWithDeclaredEventLink": 121,
-    "partialSceneStudyEvents": 5,
-    "eventsWithSpatialStudyLink": 6,
+    "partialSceneStudyEvents": 6,
+    "eventsWithSpatialStudyLink": 7,
     "eventsWithHeldArtwork": 779,
     "approvedEvents": 0,
     "legacyStructuralPass": 86,
     "legacyAssetCount": 86,
-    "spatialStudies": 5
+    "spatialStudies": 6
   },
   "events": {
     "w1-1": {
@@ -542,8 +542,15 @@
       "proposedPrimaryLegacyAsset": "models/set_apartment.glb",
       "primaryHasDeclaredEventLink": false,
       "declaredAssetIds": [],
-      "spatialStudyIds": [],
-      "spatialStudyLinks": [],
+      "spatialStudyIds": [
+        "apartment-breathing"
+      ],
+      "spatialStudyLinks": [
+        {
+          "id": "apartment-breathing",
+          "role": "partial-scene-study"
+        }
+      ],
       "heldArtwork": [
         "docs/preproduction/cinematic-art/generated-20261215/diorama/w2-s2.png",
         "docs/preproduction/cinematic-art/series/diorama/w2-s2.png",

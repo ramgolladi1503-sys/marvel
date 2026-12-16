@@ -21,3 +21,11 @@ verified. Ordinary resume requires matching tile receipts. Run the synthetic
 receipt and grid checks with
 
     ../.venv/bin/python spatial/asgard-crossing/test_assemble_8k.py
+
+## Render review
+
+The assembled 7680 by 4800 Cycles image passed dimension, tile receipt and
+output hash checks. A downsampled visual inspection found no obvious tile
+seams. The architecture remains stylized and simplified. The color-managed
+world produces a near-black background with dithering, so the exact solid
+`#050811` background requirement remains open. Artistic approval is pending.

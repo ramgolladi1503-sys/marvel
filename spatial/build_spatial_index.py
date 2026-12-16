@@ -160,6 +160,21 @@ def main():
             validation="spatial/wakanda-exterior/validation.json",
             renders=[f"spatial/wakanda-exterior/cycles-{n:02d}.png" for n in (1, 36, 72)])
 
+    apartment_report = ROOT / "previs/apartment-breathing-pilot/evidence/browser-results.json"
+    if apartment_report.exists():
+        apartment = read("previs/apartment-breathing-pilot/study.json")
+        add("apartment-breathing", ["w2-s2"], "previs/apartment-breathing-pilot",
+            "previs/apartment-breathing-pilot/study.json",
+            [{"path": apartment["file"], "sha256": apartment["sha256"]}],
+            {"type": "Blender Z-up rail converted to glTF Y-up", "path": file_record(
+                "spatial/apartment-breathing/camera-rail.json"),
+             "note": "Interior only. The floor locator is an interpretive cue."},
+            ["spatial/apartment-breathing/apartment-breathing.blend"],
+            ["Interpretive apartment. Exact layout and furnishings remain unverified. The character and breathing action are unmodeled.",
+             "The next event has an unavailable slate. Visual fidelity and rights remain under review."],
+            validation="spatial/apartment-breathing/validation.json",
+            renders=[f"spatial/apartment-breathing/cycles-{n:03d}.png" for n in (1, 71, 108)])
+
     # Additional studies are admitted only when explicitly integrated with a validated report.
     result = {"schemaVersion": 1, "source": pinned(SOURCE, source_hash),
               "scope": "Private spatial pilots only; no production or founder approval implied.",

@@ -567,6 +567,119 @@
         "Interpretive exterior context only. Ceremony and actors remain unmodeled.",
         "The next event has an explicit unavailable slate. Visual fidelity and rights remain under review."
       ]
+    },
+    {
+      "id": "apartment-breathing",
+      "eventIds": [
+        "w2-s2"
+      ],
+      "sourceLocators": [
+        {
+          "id": "w2-s2",
+          "unit": "w2",
+          "title": "The Incredible Hulk (film)",
+          "kind": "observation",
+          "source_page": 12,
+          "plot_source": "https://en.wikipedia.org/wiki/The_Incredible_Hulk_(film)#Plot"
+        }
+      ],
+      "status": "PRIVATE_STUDY_REVIEW_REQUIRED",
+      "founderApproval": "NONE",
+      "viewer": {
+        "path": "previs/apartment-breathing-pilot/index.html",
+        "sha256": "b75d5bfa597b9605773b0ec4c32dbbb9979a313dccb6863803c6840fcde6a83a",
+        "bytes": 1657
+      },
+      "contract": {
+        "path": "previs/apartment-breathing-pilot/study.json",
+        "sha256": "8cd54a71ca6aab839fd1861eae988d8c66ed200b7d66b617a3e0201781330179",
+        "bytes": 4692
+      },
+      "assets": [
+        {
+          "path": "spatial/apartment-breathing/apartment-breathing.glb",
+          "sha256": "14a84a4b2104ed44823349908f0e4d60e954d4b1d6d45243d6c1d62172021f1d",
+          "bytes": 2972888
+        }
+      ],
+      "editable": [
+        {
+          "path": "spatial/apartment-breathing/apartment-breathing.blend",
+          "sha256": "cdabf0df52607e1c827a7baa13fec29fd77b86a21ad5204cf486362b7311fba5",
+          "bytes": 1741928
+        }
+      ],
+      "camera": {
+        "type": "Blender Z-up rail converted to glTF Y-up",
+        "path": {
+          "path": "spatial/apartment-breathing/camera-rail.json",
+          "sha256": "ba5ce9f62981aae152e9603f7b448a7e567818d87750685f20d4d198b7996a00",
+          "bytes": 487
+        },
+        "note": "Interior only. The floor locator is an interpretive cue."
+      },
+      "evidence": {
+        "report": {
+          "path": "previs/apartment-breathing-pilot/evidence/browser-results.json",
+          "sha256": "4e85d173d578ab5ffe33648edbf08194f9590f84596929ea648f57993afeb6a1",
+          "bytes": 1118
+        },
+        "status": "PASS",
+        "browser": "159.0.8154.59",
+        "checks": {
+          "consentBeforeGeometry": true,
+          "drawAndFramebuffer": true,
+          "cameraPlayback": true,
+          "markerAndInspectionGate": true,
+          "explicitSlateAndReturn": true,
+          "keyboardOrbit": true,
+          "reducedMotion": true,
+          "mobileFit": true
+        },
+        "captures": [
+          {
+            "path": "previs/apartment-breathing-pilot/evidence/01-establish.png",
+            "sha256": "cdaa0948769b343eaa3fc9e2d8eb0a667f2640f202cfff5b06214e50005c85d9",
+            "bytes": 536687
+          },
+          {
+            "path": "previs/apartment-breathing-pilot/evidence/02-camera-end.png",
+            "sha256": "b26a56653bccdb56bfb7a1331f4b3179856fb4eff9f21d8b0b9745db935418b5",
+            "bytes": 556802
+          },
+          {
+            "path": "previs/apartment-breathing-pilot/evidence/03-mobile.png",
+            "sha256": "c64d55fac805af6ae519b5c5e345bda3846754acfa871a07bd5470adc003ead8",
+            "bytes": 213643
+          }
+        ]
+      },
+      "validation": {
+        "path": "spatial/apartment-breathing/validation.json",
+        "sha256": "e6b76287f9b31bce869dbb09d6ffc6624e6e65b75e31aa8b02015151f6457f32",
+        "bytes": 1164
+      },
+      "renders": [
+        {
+          "path": "spatial/apartment-breathing/cycles-001.png",
+          "sha256": "e6f2101a6ee210c37d1ce41f6a3843dc7a047ce69857e246f18ddcad276cb5f2",
+          "bytes": 1089833
+        },
+        {
+          "path": "spatial/apartment-breathing/cycles-071.png",
+          "sha256": "74308f1b5767679fa93e7edc4feb4e6e23088afdf9663a7c51abbd9df9851e18",
+          "bytes": 1038527
+        },
+        {
+          "path": "spatial/apartment-breathing/cycles-108.png",
+          "sha256": "bbe2cd14d2ba7fca7bbe47ec47fefa7f829782f6667b85b9d8829039e81b33c3",
+          "bytes": 1011979
+        }
+      ],
+      "limitations": [
+        "Interpretive apartment. Exact layout and furnishings remain unverified. The character and breathing action are unmodeled.",
+        "The next event has an unavailable slate. Visual fidelity and rights remain under review."
+      ]
     }
   ]
 }

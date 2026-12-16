@@ -34,3 +34,36 @@ The local metadata cache is stored under `.cache/` and ignored by Git. Set `LORE
 Camera and sound proposals for w30–w38 are in `cinematic/scene_direction_w30_w34.json` and `cinematic/scene_direction_w35_w38.json`. Their timing and image focus need source and visual review.
 
 Pre-production remains on hold. Founder approval is pending and final website production has not been cleared.
+
+## Staged continuation on the persistent volume
+
+A further source-linked batch is held outside production in
+`../checkpoints/cinematic-20261215-203218/generated-staging-art-w10-w17-20261216/`.
+The six eligible IDs are w10-5, w10-s5, w16-1, w16-s5, w16-s7 and w17-s3.
+Four IDs remain excluded for identity ambiguity or mismatch. This batch is not
+included in the current 779-event coverage. No founder approval is recorded.
+
+From the production root, the next executable task is
+
+    ../.venv/bin/python ../checkpoints/cinematic-20261215-203218/qa-root-batch/stage_w10_w17.py --write
+    ../.venv/bin/python cinematic/ingest_generated_studies.py --stage ../checkpoints/cinematic-20261215-203218/generated-staging-w10-w17 --write
+
+Then rebuild from the production root
+
+    set -e
+    ../.venv/bin/python cinematic/seal_reviews.py
+    for step in build_index build_live_map build_director build_panels build_art_queue build_visual_brief_index build_storyboard build_screen_studies; do
+      ../.venv/bin/python "cinematic/$step.py"
+    done
+    ../.venv/bin/python cinematic/coverage_audit.py --verify-hash
+    ../.venv/bin/python cinematic/art_release_gate.py
+
+Stop on any failure. Run full panel validation and recapture or validate affected
+screen evidence before changing coverage claims. Refresh
+`spatial/build_coverage.py` after the art map changes.
+
+The separate spatial hub has scoped browser evidence for six partial studies.
+Their geometry and staging still require artistic and rights review. See
+`SPATIAL_COVERAGE.md` and `../../spatial/index.html`. The navigation preview
+covers revised study boards and permission gates. Cinematic camera transitions
+and production recovery remain unverified.
