@@ -27,11 +27,10 @@ are below native 8K resolution and remain private review art.
 
 ## Next executable work
 
-1. The earlier tested checkpoint is on private branch
-   `feat/preproduction-visual-lock`. The current 640-event rebuild and camera
-   proposal changes are local and still need a separate verified commit and
-   push. No pull request, merge or public release has been created. Unrelated
-   dirty 3D files and existing QA captures remain untouched.
+1. The current 640-event checkpoint is committed as `a47e1de` and verified on
+   the private branch `feat/preproduction-visual-lock`. No pull request, merge,
+   or public release has been created. Unrelated dirty 3D files and existing QA
+   captures remain untouched.
 2. Continue source-specific stills only where the source and visual treatment
    can be represented faithfully. Preserve event IDs, source page, prompt,
    hash, flag review, and limitations. Keep all candidates held.
