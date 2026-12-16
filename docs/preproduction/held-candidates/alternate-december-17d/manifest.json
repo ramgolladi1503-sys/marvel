@@ -1,0 +1,360 @@
+{
+  "scope": "Private candidates only. No source, rights or founder approval.",
+  "records": [
+    {
+      "eventId": "w70-s2",
+      "file": "w70-s2.png",
+      "sha256": "e6a29df441c1c58f4f102e4985138138b1aa9a1cb5c961e7e959d0358a2bd84f",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "source": {
+        "id": "w70-s2",
+        "unit": "w70",
+        "title": "Deadpool (film)",
+        "kind": "observation",
+        "order": null,
+        "observation_index": 2,
+        "source_detail": "Wade learns the business model",
+        "source_cue": "Workshop",
+        "source_page": 155,
+        "plot_source": "https://en.wikipedia.org/wiki/Deadpool_(film)#Plot",
+        "location": "Workshop",
+        "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+        "model_status": "BLOCKING_ONLY",
+        "primary_asset": "set_lab",
+        "related_props": [],
+        "other_associated_assets": [],
+        "manifest_asset_associations": [],
+        "preview": "qa/set_lab.png",
+        "visible_set_policy": "Provisional study set_lab; not an exact set. Preview in production mode only.",
+        "opening_frame": "Begin with context visible and discovery marker concealed. Proposed context: Workshop.",
+        "camera_movement": "Dolly to the candidate evidence zone; switch from obscured to visible only after consent. R5 blocking direction: Oblique wide, then controlled dolly; isolate the discovered object or evidence marker for “Wade learns the business model”; hold the revealed state; expose source and related decisions.",
+        "hold_frame": "Hold on the evidence; distinguish observed fact from interpretation. Source focus: Wade learns the business model.",
+        "atmosphere": "Small light shift on reveal; never use color alone.",
+        "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+        "exit_transition": "Companion observation gallery only; Next → w70-s3. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination). Never insert into recap chronology without editorial review.",
+        "build_requirements": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+        "source_links": [],
+        "next": "w70-s3",
+        "previous": "w70-s1",
+        "return": "w70",
+        "camera_blocking": {
+          "style": "Reveal / discovery",
+          "duration_seconds": 5.0,
+          "easing": "smoothstep",
+          "lens_fov_deg": 47,
+          "keyframes": [
+            {
+              "time": 0,
+              "azimuth_rad": 0.6,
+              "elevation_rad": 0.35,
+              "distance_radius": 2.3,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 3.25,
+              "azimuth_rad": 0.82,
+              "elevation_rad": 0.18,
+              "distance_radius": 1.0,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 5.0,
+              "azimuth_rad": 0.82,
+              "elevation_rad": 0.18,
+              "distance_radius": 1.0,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+          "reduced_motion": "Cut directly to final keyframe."
+        },
+        "shot_beats": [
+          {
+            "phase": "Establish",
+            "start": 0,
+            "end": 1.25
+          },
+          {
+            "phase": "Approach / focus",
+            "start": 1.25,
+            "end": 3.25
+          },
+          {
+            "phase": "Hold for visitor",
+            "start": 3.25,
+            "end": 5.0
+          }
+        ],
+        "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+        "camera_executable_status": "NOT_CERTIFIED_SEMANTIC_LOCATOR_OR_PATH",
+        "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+        "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+        "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+        "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+      },
+      "existingArtworkSha256": [],
+      "replacementReviewRequired": false,
+      "prompt": "Wide cinematic photorealistic stylized 3D digital diorama. Inside a small cluttered but tidy working workshop, two adult men sit and stand across a workbench in quiet conversation. One man studies a plain blank sheet and listens as the other explains a business arrangement. Practical tools hang on the wall, warm work lights, thoughtful expressions, grounded realistic setting. Entire scene on a centered floating circular cutaway platform fully visible, richly detailed stone edge, crisp glowing cyan and gold rims, dramatic cyan and gold studio rim lighting, realistic materials, smooth sculpting, sharp focus, pure solid #050811 background. No flags, national symbols, banners, logos, readable text, lettering, weapons, violence or watermark.",
+      "visualReview": "Two adults discuss a blank paper in a workshop, fitting the source beat in broad terms. The business model and character identities are not visually established. Cyan/gold diorama rim visible; no obvious flags or readable marks observed.",
+      "limitations": "Interpretive generated still; exact identity, continuity, staging and source fidelity remain unverified. No rights or founder approval.",
+      "checkpoint": "next-wave-c-20261217",
+      "status": "CANDIDATE_REVIEW_REQUIRED",
+      "approval": "NONE"
+    },
+    {
+      "eventId": "w18-5",
+      "file": "w18-5.png",
+      "sha256": "ed0d670f673719bb4542baafd20609b7a3f73517a4776900d95a23e3bb8f846d",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "source": {
+        "id": "w18-5",
+        "unit": "w18",
+        "title": "Black Panther (film)",
+        "kind": "recap",
+        "order": 5,
+        "observation_index": null,
+        "source_detail": "Killmonger reveals royal descent",
+        "source_cue": null,
+        "source_page": 28,
+        "plot_source": "https://en.wikipedia.org/wiki/Black_Panther_(film)#Plot",
+        "location": "Location not supplied in source beat",
+        "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+        "model_status": "UNRESOLVED_LOCATION",
+        "primary_asset": null,
+        "related_props": [],
+        "other_associated_assets": [],
+        "manifest_asset_associations": [],
+        "preview": null,
+        "visible_set_policy": "Neutral production slate only; no location geometry or camera path asserted.",
+        "opening_frame": "Begin with context visible and discovery marker concealed. Proposed context: Location not supplied in source beat.",
+        "camera_movement": "Dolly to the candidate evidence zone; switch from obscured to visible only after consent. R5 blocking direction: Oblique wide, then controlled dolly; isolate the discovered object or evidence marker for “Killmonger reveals royal descent”; hold the revealed state; expose source and related decisions.",
+        "hold_frame": "Hold on the evidence; distinguish observed fact from interpretation. Source focus: Killmonger reveals royal descent.",
+        "atmosphere": "Small light shift on reveal; never use color alone.",
+        "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+        "exit_transition": "Next → w18-6. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination).",
+        "build_requirements": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+        "source_links": [
+          {
+            "target": "w18-6",
+            "relationship": "contributes_to",
+            "reason": null,
+            "target_unit": "w18",
+            "target_title": "Black Panther (film)",
+            "gate": "current_title_permission",
+            "transition": "explicit labeled connection; no auto-travel"
+          }
+        ],
+        "next": "w18-6",
+        "previous": "w18-4",
+        "return": "w18",
+        "camera_blocking": {
+          "style": "Reveal / discovery",
+          "duration_seconds": 5.0,
+          "easing": "smoothstep",
+          "lens_fov_deg": 47,
+          "keyframes": [
+            {
+              "time": 0,
+              "azimuth_rad": 0.6,
+              "elevation_rad": 0.35,
+              "distance_radius": 2.3,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 3.25,
+              "azimuth_rad": 0.82,
+              "elevation_rad": 0.18,
+              "distance_radius": 1.0,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 5.0,
+              "azimuth_rad": 0.82,
+              "elevation_rad": 0.18,
+              "distance_radius": 1.0,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+          "reduced_motion": "Cut directly to final keyframe."
+        },
+        "shot_beats": [
+          {
+            "phase": "Establish",
+            "start": 0,
+            "end": 1.25
+          },
+          {
+            "phase": "Approach / focus",
+            "start": 1.25,
+            "end": 3.25
+          },
+          {
+            "phase": "Hold for visitor",
+            "start": 3.25,
+            "end": 5.0
+          }
+        ],
+        "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+        "camera_executable_status": "NO_MODEL_NO_CAMERA_EXECUTION",
+        "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+        "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+        "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+        "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+      },
+      "existingArtworkSha256": [],
+      "replacementReviewRequired": false,
+      "prompt": "Wide horizontal cinematic photorealistic stylized 3D digital diorama. In a quiet modern architectural hall, two adult Black men dressed in elegant understated formal clothes share a serious private conversation. One man listens with a newly understanding expression as the other calmly reveals a family truth. Contemporary stone and dark wood interior, warm indirect light, dignified stillness. Entire scene on a centered floating circular cutaway platform fully visible, richly detailed stone edge, crisp glowing cyan and gold rims, dramatic cyan and gold studio rim lighting, realistic materials, smooth sculpting, sharp focus, pure solid #050811 background. No flags, national symbols, royal insignia, banners, logos, readable text, lettering, weapons, violence or watermark.",
+      "visualReview": "Two men converse in a formal contemporary interior, a plausible abstract rendering of a family revelation. Their identities, royal descent detail and exact source location are unverified. Cyan/gold cutaway present; no obvious flags, logos or readable lettering.",
+      "limitations": "Interpretive generated still; exact identity, continuity, staging and source fidelity remain unverified. No rights or founder approval.",
+      "checkpoint": "next-wave-c-20261217",
+      "status": "CANDIDATE_REVIEW_REQUIRED",
+      "approval": "NONE"
+    },
+    {
+      "eventId": "w39.9-s1",
+      "file": "w39.9-s1.png",
+      "sha256": "31190fa684f10bf38025d54c7b583a3e9f46c89f84b3a486e1aea078a9b4f938",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "source": {
+        "id": "w39.9-s1",
+        "unit": "w39.9",
+        "title": "WandaVision • S1 E09 / The Series Finale",
+        "kind": "observation",
+        "order": null,
+        "observation_index": 1,
+        "source_detail": "Wanda reveals runes on the boundary",
+        "source_cue": "Square",
+        "source_page": 57,
+        "plot_source": "https://en.wikipedia.org/wiki/WandaVision#Episodes",
+        "location": "Square",
+        "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+        "model_status": "BLOCKING_ONLY",
+        "primary_asset": "set_street",
+        "related_props": [],
+        "other_associated_assets": [],
+        "manifest_asset_associations": [],
+        "preview": "qa/set_street.png",
+        "visible_set_policy": "Provisional study set_street; not an exact set. Preview in production mode only.",
+        "opening_frame": "Begin with context visible and discovery marker concealed. Proposed context: Square.",
+        "camera_movement": "Dolly to the candidate evidence zone; switch from obscured to visible only after consent. R5 blocking direction: Oblique wide, then controlled dolly; isolate the discovered object or evidence marker for “Wanda reveals runes on the boundary”; hold the revealed state; expose source and related decisions.",
+        "hold_frame": "Hold on the evidence; distinguish observed fact from interpretation. Source focus: Wanda reveals runes on the boundary.",
+        "atmosphere": "Small light shift on reveal; never use color alone.",
+        "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+        "exit_transition": "Companion observation gallery only; End of this sequence. Offer return to chapter, companion gallery or independently allowed cross-story connection. Never insert into recap chronology without editorial review.",
+        "build_requirements": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+        "source_links": [],
+        "next": null,
+        "previous": null,
+        "return": "w39.9",
+        "camera_blocking": {
+          "style": "Reveal / discovery",
+          "duration_seconds": 5.0,
+          "easing": "smoothstep",
+          "lens_fov_deg": 47,
+          "keyframes": [
+            {
+              "time": 0,
+              "azimuth_rad": 0.6,
+              "elevation_rad": 0.35,
+              "distance_radius": 2.3,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 3.25,
+              "azimuth_rad": 0.82,
+              "elevation_rad": 0.18,
+              "distance_radius": 1.0,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 5.0,
+              "azimuth_rad": 0.82,
+              "elevation_rad": 0.18,
+              "distance_radius": 1.0,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+          "reduced_motion": "Cut directly to final keyframe."
+        },
+        "shot_beats": [
+          {
+            "phase": "Establish",
+            "start": 0,
+            "end": 1.25
+          },
+          {
+            "phase": "Approach / focus",
+            "start": 1.25,
+            "end": 3.25
+          },
+          {
+            "phase": "Hold for visitor",
+            "start": 3.25,
+            "end": 5.0
+          }
+        ],
+        "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+        "camera_executable_status": "NOT_CERTIFIED_SEMANTIC_LOCATOR_OR_PATH",
+        "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+        "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+        "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+        "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+      },
+      "existingArtworkSha256": [],
+      "replacementReviewRequired": false,
+      "prompt": "Wide cinematic photorealistic stylized 3D digital diorama. In a quiet suburban town square at dusk, an adult woman in understated everyday clothes gestures toward a faint glowing geometric boundary around the square, revealing its presence to a companion. The boundary is made of abstract nonverbal luminous lines with no characters or readable symbols. Empty calm street, a few storefronts with blank windows, gentle evening light. Entire scene on a centered floating circular cutaway platform fully visible, richly detailed stone edge, crisp glowing cyan and gold rims, dramatic cyan and gold studio rim lighting, realistic materials, smooth sculpting, sharp focus, pure solid #050811 background. No flags, national symbols, banners, logos, readable text, lettering, weapons, violence or watermark.",
+      "visualReview": "A woman gestures toward a luminous abstract boundary in a town square, matching the reveal beat. Wanda identity and exact boundary appearance are unverified. The geometry is nonverbal without apparent readable writing; cyan/gold cutaway present and no obvious flags or logos.",
+      "limitations": "Interpretive generated still; exact identity, continuity, staging and source fidelity remain unverified. No rights or founder approval.",
+      "checkpoint": "next-wave-c-20261217",
+      "status": "CANDIDATE_REVIEW_REQUIRED",
+      "approval": "NONE"
+    }
+  ]
+}

@@ -10,9 +10,10 @@ all associated source titles.
 ## Frozen checkpoint, 17 December 2026
 
 The index covers 36 screens, 107 navigation transitions, 205 paths and 2,139
-source events. It contains 812 events with held artwork and 851 held image
-files. Another 1,327 events lack indexed artwork, including 31 policy-blocked
-or excluded events. There are 2,436 proposed framing slots out of 6,417.
+source events. It contains 832 events with held artwork and 871 held image
+files. Another 1,307 events lack indexed artwork, including 31 policy-blocked
+or excluded events. There are 2,496 proposed framing slots out of 6,417, leaving
+3,921 slots unbuilt.
 Framing crops reuse stills and do not establish independent shots. Zero panels
 and zero events have approval.
 
@@ -22,6 +23,20 @@ listening and rights review. Direction proposals and 2D camera moves remain
 provisional. Spatial browser evidence applies only to the named studies and
 their stated limitations. Screen captures and navigation choreography are
 review material. See `HELD_CANDIDATES.md` for candidate history and exclusions.
+Twenty additional stills passed separate visual screening and were indexed
+with source-fidelity hold status. Conflicting or weak scene matches remain excluded.
+Wave G's `w40.2-1` proposal was excluded: its landing pad and aircraft were not
+supported by the source beat, and the figures were not clearly identifiable.
+The candidate and independent review remain outside the production index.
+
+The newly imported holds reuse one still across establish, approach and hold
+panels; they are not independent shots. Camera sequences are draft-only, without
+semantic locators or collision certification. Their event-level audio fields
+have no audio assets. `w4-9` has no certified before/after state IDs, and
+`w6-12` offers a city-map action with no declared destination/control. The
+`w8-s6` location must not be represented as verified Greenwich geometry.
+See `cinematic-qa/scene-direction-audit-20261217.md` for the hash-bound
+12-event direction review and the complete unresolved findings.
 
 ## Run locally
 

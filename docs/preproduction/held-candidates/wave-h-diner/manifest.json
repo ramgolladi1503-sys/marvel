@@ -1,0 +1,120 @@
+{
+  "scope": "Private candidates only. No source, rights or founder approval.",
+  "records": [
+    {
+      "eventId": "w4-s3",
+      "file": "w4-s3.png",
+      "sha256": "b2bdeaac8cd505467766d675b8dcdf6f4f1dd2326452d38916c0a99b004860a2",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "source": {
+        "id": "w4-s3",
+        "unit": "w4",
+        "title": "Thor (film)",
+        "kind": "observation",
+        "order": null,
+        "observation_index": 3,
+        "source_detail": "Thor smashes a cup",
+        "source_cue": "Diner",
+        "source_page": 14,
+        "plot_source": "https://en.wikipedia.org/wiki/Thor_(film)#Plot",
+        "location": "Diner",
+        "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+        "model_status": "BLOCKING_ONLY",
+        "primary_asset": "set_diner",
+        "related_props": [],
+        "other_associated_assets": [],
+        "manifest_asset_associations": [],
+        "preview": "qa/set_diner.png",
+        "visible_set_policy": "Provisional study set_diner; not an exact set. Preview in production mode only.",
+        "opening_frame": "Establish the full context with a readable horizon and one quiet focal zone. Proposed context: Diner.",
+        "camera_movement": "Arc gently toward the evidence zone; stop before revealing its annotation. R5 blocking direction: Wide setting or neutral production slate; small parallax arc toward cue marker for “Thor smashes a cup”; pause for evidence, then allow explicit next.",
+        "hold_frame": "Keep a single visible marker and pause; no inferred character movement. Source focus: Thor smashes a cup.",
+        "atmosphere": "Neutral ambience appropriate to a reviewed set; no film score.",
+        "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+        "exit_transition": "Companion observation gallery only; Next → w4-s4. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination). Never insert into recap chronology without editorial review.",
+        "build_requirements": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+        "source_links": [],
+        "next": "w4-s4",
+        "previous": "w4-s2",
+        "return": "w4",
+        "camera_blocking": {
+          "style": "Observation / context",
+          "duration_seconds": 4.5,
+          "easing": "smoothstep",
+          "lens_fov_deg": 47,
+          "keyframes": [
+            {
+              "time": 0,
+              "azimuth_rad": 0.65,
+              "elevation_rad": 0.42,
+              "distance_radius": 2.35,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 2.9250000000000003,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 4.5,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+          "reduced_motion": "Cut directly to final keyframe."
+        },
+        "shot_beats": [
+          {
+            "phase": "Establish",
+            "start": 0,
+            "end": 1.12
+          },
+          {
+            "phase": "Approach / focus",
+            "start": 1.12,
+            "end": 2.93
+          },
+          {
+            "phase": "Hold for visitor",
+            "start": 2.93,
+            "end": 4.5
+          }
+        ],
+        "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+        "camera_executable_status": "NOT_CERTIFIED_SEMANTIC_LOCATOR_OR_PATH",
+        "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+        "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+        "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+        "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+      },
+      "existingArtworkSha256": [],
+      "replacementReviewRequired": false,
+      "prompt": "Cinematic polished stylized-realistic 3D digital diorama, floating circular cutaway platform, crisp cyan and gold glowing rim, dark solid #050811 backdrop. A modest generic roadside diner interior at night. Thor, in muted earth-tone clothing and a burgundy cloak, sits at a table where a ceramic cup has just been smashed into a few visible fragments; a startled server stands in the background. Preserve only the source beat “Thor smashes a cup” in a diner. No further action or identifiable location. No flags, national symbols, emblems, logos, text, signs, badges or watermark.",
+      "visualReview": "One clear cup-smashing beat in a generic diner diorama; circular floating cutaway, cyan/gold rim and dark background are present. Image contains no obvious national flags, symbols, logos or readable lettering.",
+      "limitations": "Generated likeness, wardrobe, diner design, lighting and staging are not source-verified. This is a single visual proposal held for independent source-fidelity and rights review; it is not approved for production.",
+      "checkpoint": "next-wave-h-canonical-20261217",
+      "status": "CANDIDATE_REVIEW_REQUIRED",
+      "approval": "NONE"
+    }
+  ]
+}

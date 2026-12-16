@@ -13,7 +13,7 @@ from held artwork counts.
 | Proposed primary assets with a declared event link | 121 |
 | Events with a partial scene study | 10 |
 | Events linked to a spatial study | 11 |
-| Events with held artwork | 812 |
+| Events with held artwork | 832 |
 | Spatial studies | 10 |
 | Legacy GLBs passing structural audit | 86 / 86 |
 | Approved events | 0 |

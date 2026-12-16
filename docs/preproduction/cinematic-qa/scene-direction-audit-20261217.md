@@ -1,0 +1,36 @@
+# Scene Direction Linkage Audit — 2026-12-17
+
+## Scope and method
+
+Audited the 12 newly held events `w4-s3`, `w5-s6`, `w4-s5`, `w4-8`, `w6-3`, `w6-12`, `w4-9`, `w9-s5`, `w10-s3`, `w6-1`, `w6-5`, and `w8-s6`. Compared the rebuilt cinematic index, director and storyboard with R15 scene contracts, R10 interactions/state pairs, source-atlas entries, and candidate visual reviews. This verifies internal record linkage and proposal consistency only. It does not establish film-frame fidelity, rights clearance, founder approval, or implemented behavior.
+
+## Shared findings
+
+- All 12 IDs resolve to their source event and have one linked artwork candidate, still held as `HOLD_SOURCE_FIDELITY_REVIEW`.
+- Each has three storyboard slots (`establish`, `approach`, `hold`), but all slots repeat the same image hash and `independentShot=false`. These are not three distinct shots or a temporal action sequence.
+- Eleven camera records are `BOUNDS_BLOCKING_DRAFT`; `w8-s6` is `NO_MODEL`. Semantic locators are null and collision certification is false. The proposed framing is image-crop based, not tested spatial camera motion.
+- All 12 interaction records have `object_binding=REVIEW_REQUIRED`. Intended click copy is linked, but tested hotspots are not established.
+- All event `sourceAudio` entries are silent and have no event audio asset. The director links optional score cues with playback default `OFF`; approved or actively playing sound is not established.
+
+## Per-event audit
+
+| ID | Source / visual linkage | Camera, interaction and reveal | Sound / mismatch |
+|---|---|---|---|
+| `w4-s3` | “Thor smashes a cup,” diner; the candidate shows the smashed-cup consequence, not an action sequence. | Generated Thor/Jane reaction framing; marker reveal and Next `w4-s4`. Same still across all phases. | `transition` cue linked, OFF; source silent. Camera is a proposal. |
+| `w5-s6` | “Peggy tests the shield,” workshop; concept is aligned to the event. | Generated Peggy/Steve framing; marker reveal and Next `w5-s7`. Same still across phases. | `discovery` cue linked, OFF; source silent. Camera/hotspot unverified. |
+| `w4-s5` | “Thor fails to lift the hammer,” crater; candidate is a failed-lift state. | Generated Thor-expression framing; marker reveal and Next `w4-s6`. Same still across phases. | `reflection` cue linked, OFF; source silent. Crop proposal only. |
+| `w4-8` | “Mjolnir returns”; location unresolved, artifact-only contract. | Recap direction asks for Thor’s expression, unsupported by the isolated hammer scene. Hammer provenance/advance points to `w4-9`, but object binding is review-required. | `wonder` cue linked, OFF; source silent. Unsupported character framing. |
+| `w6-3` | “Loki submits to capture,” Helicarrier; source beat linked to held candidate. | Recap frames Loki’s response; custody marker and Next `w6-4` linked, hotspot unverified. | `mystery` cue linked, OFF; source silent. Proposal only. |
+| `w6-12` | “Natasha closes the portal”; visual review confirms only a mid-closure frame. A separate closed-state image is still needed. | City-map/companion/chapter choices are proposed with `next=null` and `related=[]`, so no destination is linked. Portal hotspot unverified. | `resolve` cue linked, OFF; source silent. Closure and route gaps. |
+| `w4-9` | “Thor destroys the bridge”; candidate depicts a severed Bifrost crossing. | Toggle is offered, but R10 state pair is `before=asgard`, `after=null`, status `SEVERED_BRIDGE_ASSET_REQUIRED`. Next `w4-10` exists; valid state pair does not. | `tension` cue linked, OFF; source silent. Before/after interaction unsupported. |
+| `w9-s5` | “Steve catches the returning shield”; linked to held candidate. | Generated Steve-response framing; marker and Next `w9-s6`. Same still across phases. | `resolve` cue linked, OFF; source silent. Camera/hotspot proposals. |
+| `w10-s3` | “Groot pulls a component early”; linked to held candidate. | Generated Groot-response framing; marker and Next `w10-s4`. Same still across phases. | `tension` cue linked, OFF; source silent. Camera/hotspot proposals. |
+| `w6-1` | “Loki steals the cube”; setting unresolved, artifact-only contract. | Recap asks for Loki’s departure, unsupported by the isolated cube scene. Cube reveal and Next `w6-2` referenced; binding unverified. | `mystery` cue linked, OFF; source silent. Unsupported character/action framing. |
+| `w6-5` | “Banner transforms”; abstract comparison, not a sequence of transformation states. | Banner-response framing and annotation/cut to `w6-6`; all phases reuse one still, so no transformation progression is shown. | `wonder` cue linked, OFF; source silent. Transformation and camera movement incomplete. |
+| `w8-s6` | “Mjolnir changes direction between realms,” Greenwich; candidate intentionally depicts only a neutral hammer/trajectory slate, no Greenwich or Thor. | Direction asks to frame Thor, but the image has no Thor and camera status is `NO_MODEL`. Marker and Next `w8-s7` are linked. | `wonder` cue linked, OFF; source silent. Thor/Greenwich camera claims cannot be delivered by this slate. |
+
+## Build evidence and disposition
+
+At audit time, the rebuilt index check reported 205 paths, 2,139 events, 6,417 slots, 36 screens and 107 transitions; navigation review passed for 107 routes. Crop validation reported 2,496 frames, 832 events, 6,417 slots and zero independent shots approved. The production release gate reported 871 held candidates, zero ready for founder review and zero approved events. Full media-hash validation was still running when this note was drafted; its completion is not claimed here.
+
+No event in this audit is production-approved. Distinct shots, executable/certified camera movement, tested object interactions, and approved sound remain incomplete. Resolve the bridge state pair, portal closed state and destination, and artifact/character or hammer/Thor framing mismatches before treating these beats as shoot-ready.

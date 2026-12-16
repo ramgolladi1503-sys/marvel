@@ -1,0 +1,122 @@
+{
+  "scope": "Private candidates only. No source, rights or founder approval.",
+  "records": [
+    {
+      "eventId": "w6-12",
+      "file": "w6-12.png",
+      "sha256": "aba2af6afe4233dcba69de68a139cb8b9801ffb7cbacb7eef361fa09525f45f7",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "source": {
+        "id": "w6-12",
+        "unit": "w6",
+        "title": "The Avengers (2012 film)",
+        "kind": "recap",
+        "order": 12,
+        "observation_index": null,
+        "source_detail": "Natasha closes the portal",
+        "source_cue": null,
+        "source_page": 16,
+        "plot_source": "https://en.wikipedia.org/wiki/The_Avengers_(2012_film)#Plot",
+        "location": "Original New York 2012 branch",
+        "direction_status": "INDIVIDUALLY_AUTHORED_PROPOSAL",
+        "model_status": "AUTHORED_STUDY",
+        "primary_asset": "new_york_2012",
+        "related_props": [],
+        "other_associated_assets": [],
+        "manifest_asset_associations": [
+          "new_york_2012"
+        ],
+        "preview": "qa/new_york_2012.png",
+        "visible_set_policy": "Existing environment/asset study new_york_2012; event-specific staging, continuity and locator require review.",
+        "opening_frame": "Return to the original skyline anchor and match the earlier portal angle.",
+        "camera_movement": "Crossfade portal-open to portal-closed state using the same camera pose; hold to read the recorded result.",
+        "hold_frame": "Hold on the stated discovery or consequence, then wait for an explicit visitor action.",
+        "atmosphere": "State change rather than continuous spectacle; no invented action audio.",
+        "visitor_action": "Click portal closure; offer city map, companion observations or chapter finish.",
+        "exit_transition": "End of this sequence. Offer return to chapter, companion gallery or independently allowed cross-story connection.",
+        "build_requirements": "Reviewed closing state, rooftop staging and Natasha rig.",
+        "source_links": [],
+        "next": null,
+        "previous": "w6-11",
+        "return": "w6",
+        "camera_blocking": {
+          "style": "Action / change",
+          "duration_seconds": 5.0,
+          "easing": "smoothstep",
+          "lens_fov_deg": 47,
+          "keyframes": [
+            {
+              "time": 0,
+              "azimuth_rad": 0.8,
+              "elevation_rad": 0.4,
+              "distance_radius": 2.3,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 3.25,
+              "azimuth_rad": -0.45,
+              "elevation_rad": 0.23,
+              "distance_radius": 1.45,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 5.0,
+              "azimuth_rad": -0.45,
+              "elevation_rad": 0.23,
+              "distance_radius": 1.45,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+          "reduced_motion": "Cut directly to final keyframe."
+        },
+        "shot_beats": [
+          {
+            "phase": "Establish",
+            "start": 0,
+            "end": 1.25
+          },
+          {
+            "phase": "Approach / focus",
+            "start": 1.25,
+            "end": 3.25
+          },
+          {
+            "phase": "Hold for visitor",
+            "start": 3.25,
+            "end": 5.0
+          }
+        ],
+        "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+        "camera_executable_status": "NOT_CERTIFIED_SEMANTIC_LOCATOR_OR_PATH",
+        "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+        "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+        "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+        "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+      },
+      "existingArtworkSha256": [],
+      "replacementReviewRequired": false,
+      "prompt": "Create one polished cinematic stylized-realistic 3D digital diorama storyboard image for Loreverse source beat w6-12, “Natasha closes the portal.” Follow this exact visual treatment: richly detailed miniature world on a floating circular cutaway rooftop platform, sculpted geometry, crisp thin glowing cyan rim on the left and warm gold rim on the right, dramatic cyan-and-gold studio rim lighting, centered composition, sharp focus, pure solid #050811 dark background. Show an elevated generic New York 2012 city skyline silhouette in the distance, no recognizable landmark and no specific building claim. At the center, an adult red-haired woman in plain matte-black tactical clothing with no insignia stands at the rooftop edge and deliberately reaches toward a huge blue-white circular portal as it collapses shut: show its ring contracting to a narrow luminous seam and fading, with the city visible through the last opening. Communicate closure and a quiet aftermath, no explosion, combat, debris, or invented action. Match the earlier skyline-angle feeling with a wide view and clear horizon, but do not imitate a specific film frame. No flags of any country, no stars or stripes, no logos, no badges, no readable text, no watermark, no weapons. The circular platform must be fully visible and clearly grounded as a 3D diorama, not a flat scene. The woman’s exact identity, actor likeness, wardrobe and event staging are unverified; treat this as an unapproved concept proposal, not a source-frame reconstruction.",
+      "visualReview": "Initial self-check: portal closure and generic New York skyline are visible on a circular cutaway platform with cyan/gold rim lighting. No obvious flags, logos, readable text or recognizable landmark observed. Independent visual and source-fidelity review pending.",
+      "limitations": "Generated figure likeness, exact costume, rooftop staging, skyline, portal geometry and match to the earlier source frame are unverified. This is not a source-frame reconstruction or production approval.",
+      "checkpoint": "next-wave-n-20261217",
+      "status": "CANDIDATE_REVIEW_REQUIRED",
+      "approval": "NONE"
+    }
+  ]
+}

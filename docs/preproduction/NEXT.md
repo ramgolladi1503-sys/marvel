@@ -6,10 +6,10 @@ scoped spatial studies remain preserved with their original limitations.
 ## Frozen status
 
 The cinematic index covers 2,139 source events, 205 paths, 36 screens and
-107 mapped navigation edges. Artwork is indexed for 812 events through 851
-held files. Another 1,327 events lack indexed artwork, including 31 blocked
-or excluded IDs. The 2,436 proposed framing slots reuse stills. Of 6,417 slots,
-3,981 remain unbuilt. No panels or events are approved.
+107 mapped navigation edges. Artwork is indexed for 832 events through 871
+held files. Another 1,307 events lack indexed artwork, including 31 blocked
+or excluded IDs. The 2,496 proposed framing slots reuse stills. Of 6,417 slots,
+3,921 remain unbuilt. No panels or events are approved.
 
 There are 29 original editorial score mixes and 87 stems in
 `docs/preproduction/cinematic-editorial-audio/`, 38 editorial direction
@@ -75,20 +75,21 @@ The workspace scan found no project AGENTS.md or Agent OS configuration and
 no Aixion bridge was available. No Agent OS transitions or evaluations were
 run. Keep all results on hold pending independent review.
 
-The next-wave A and B checkpoints are outside the indexed production set.
-Review their individual decisions before any intake. The source, rights and
-founder gates remain open even for visually eligible candidates.
-
-The five eligible wave A and B stills are packaged in
-`navigation-december-17d` and `alternate-december-17c`. One wave B still
-is excluded. Follow the package verification and importer dry runs in
-`HELD_CANDIDATES.md` before any write. These candidates are outside the frozen
-812-event count.
+Twenty A/B/C/E/H/I/J/K/M/N/P/Q/S/T/U/V stills were imported into the rebuilt
+index after separate visual screening. They retain source-fidelity holds.
+Weak or conflicting variants remain
+excluded or pending a fresh review. Source, rights and founder gates remain open.
+The independent scene-direction audit is in
+`cinematic-qa/scene-direction-audit-20261217.md`; it records repeated stills,
+uncertified camera drafts, absent event audio and source-to-interaction gaps.
+Wave G's `w40.2-1` image was excluded after independent review because its
+landing pad and aircraft were unsupported by the source beat and the generated
+figures were not clearly identifiable. It remains in the sibling checkpoint,
+outside the index.
 
 ## Submission deadline
 
 The original four-hour submission target has elapsed. The package remains
-incomplete. The next executable task is the reviewed five-candidate intake
-above, followed by index and browser revalidation. Continue source-specific
+incomplete. Continue source-specific
 artwork and independent shot creation across the remaining events. Founder
 approval remains required before final website production.

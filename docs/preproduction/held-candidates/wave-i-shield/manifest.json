@@ -1,0 +1,120 @@
+{
+  "scope": "Private candidates only. No source, rights or founder approval.",
+  "records": [
+    {
+      "eventId": "w5-s6",
+      "file": "w5-s6.png",
+      "sha256": "aee40daed63efaca9e92fc3cb308fea772ca9c2f6e5b15464e5a3b792361cc45",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "source": {
+        "id": "w5-s6",
+        "unit": "w5",
+        "title": "Captain America: The First Avenger",
+        "kind": "observation",
+        "order": null,
+        "observation_index": 6,
+        "source_detail": "Peggy tests the shield",
+        "source_cue": "Workshop",
+        "source_page": 15,
+        "plot_source": "https://en.wikipedia.org/wiki/Captain_America:_The_First_Avenger#Plot",
+        "location": "Workshop",
+        "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+        "model_status": "BLOCKING_ONLY",
+        "primary_asset": "set_lab",
+        "related_props": [],
+        "other_associated_assets": [],
+        "manifest_asset_associations": [],
+        "preview": "qa/set_lab.png",
+        "visible_set_policy": "Provisional study set_lab; not an exact set. Preview in production mode only.",
+        "opening_frame": "Begin wide or with a separate neutral artifact display. Proposed context: Workshop.",
+        "camera_movement": "Approach the artifact proxy; retain clear silhouette and avoid implying physical placement. R5 blocking direction: Wide context or isolated prop; push toward object; maintain clear silhouette for “Peggy tests the shield”; open artifact details and source link.",
+        "hold_frame": "Hold for inspection, source and state comparison if verified. Source focus: Peggy tests the shield.",
+        "atmosphere": "Restrained material illumination; no copied audio.",
+        "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+        "exit_transition": "Companion observation gallery only; Next → w5-s7. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination). Never insert into recap chronology without editorial review.",
+        "build_requirements": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+        "source_links": [],
+        "next": "w5-s7",
+        "previous": "w5-s5",
+        "return": "w5",
+        "camera_blocking": {
+          "style": "Artifact / mechanism",
+          "duration_seconds": 4.0,
+          "easing": "smoothstep",
+          "lens_fov_deg": 47,
+          "keyframes": [
+            {
+              "time": 0,
+              "azimuth_rad": 0.65,
+              "elevation_rad": 0.38,
+              "distance_radius": 2.4,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 2.6,
+              "azimuth_rad": 0.22,
+              "elevation_rad": 0.22,
+              "distance_radius": 1.18,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 4.0,
+              "azimuth_rad": 0.22,
+              "elevation_rad": 0.22,
+              "distance_radius": 1.18,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+          "reduced_motion": "Cut directly to final keyframe."
+        },
+        "shot_beats": [
+          {
+            "phase": "Establish",
+            "start": 0,
+            "end": 1.0
+          },
+          {
+            "phase": "Approach / focus",
+            "start": 1.0,
+            "end": 2.6
+          },
+          {
+            "phase": "Hold for visitor",
+            "start": 2.6,
+            "end": 4.0
+          }
+        ],
+        "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+        "camera_executable_status": "NOT_CERTIFIED_SEMANTIC_LOCATOR_OR_PATH",
+        "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+        "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+        "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+        "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+      },
+      "existingArtworkSha256": [],
+      "replacementReviewRequired": false,
+      "prompt": "Use case: Loreverse storyboard candidate image. Treat the attached image strictly as a style/composition reference: circular floating cutaway diorama, richly detailed cinematic miniature world, luminous cyan-to-gold rim, deep solid #050811 surrounding background, polished high-end 3D render. Create a new scene for exact source beat w5-s6, “Peggy tests the shield,” set in a modest 1940s-era workshop. Show a composed British woman in a restrained 1940s field-jacket silhouette carefully handling and testing a plain circular metal shield on a workbench; show an adult man nearby only as a soft, non-dominant observer. The shield has no star, stripes, flag, insignia, logo, writing or badges. Period workshop tools and warm practical lamps, detailed but secondary. Cinematic 16:9 centered composition, clear readable silhouettes, natural materials and subtle atmospheric light. Keep all figures fictional and not resembling real actors. No violence, weapons, national symbols, readable text, watermark, additional plot elements, or invented geographic landmark. Image is an unapproved concept proposal, not verified source-frame reconstruction.",
+      "visualReview": "Candidate depicts a woman examining a plain, concentric metal shield at a workshop bench with an adult male figure in the background. No flag, national emblem, logo, badge, or readable text is visible at review size.",
+      "limitations": "Identity, wardrobe, exact workshop staging and shield details are unverified. The image is an authored scene proposal, not a source-frame match. Requires independent source-fidelity, rights, and founder review; not approved for production.",
+      "checkpoint": "next-wave-i-canonical-20261217",
+      "status": "CANDIDATE_REVIEW_REQUIRED",
+      "approval": "NONE"
+    }
+  ]
+}

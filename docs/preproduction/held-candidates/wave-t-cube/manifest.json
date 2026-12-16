@@ -1,0 +1,134 @@
+{
+  "scope": "Private candidates only. No source, rights or founder approval.",
+  "records": [
+    {
+      "eventId": "w6-1",
+      "file": "w6-1.png",
+      "sha256": "95224a3c5749e08ec29c100176e8765279c244fe1c252d19c0e8a15116deb08d",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "source": {
+        "id": "w6-1",
+        "unit": "w6",
+        "title": "The Avengers (2012 film)",
+        "kind": "recap",
+        "order": 1,
+        "observation_index": null,
+        "source_detail": "Loki steals the cube",
+        "source_cue": null,
+        "source_page": 16,
+        "plot_source": "https://en.wikipedia.org/wiki/The_Avengers_(2012_film)#Plot",
+        "location": "Setting unresolved; isolated artifact insert only",
+        "direction_status": "INDIVIDUALLY_AUTHORED_PROPOSAL",
+        "model_status": "PROP_ONLY",
+        "primary_asset": "tesseract",
+        "related_props": [
+          "tesseract"
+        ],
+        "other_associated_assets": [],
+        "manifest_asset_associations": [
+          "tesseract"
+        ],
+        "preview": "qa/tesseract.png",
+        "visible_set_policy": "Isolated artifact study tesseract; do not claim scene setting.",
+        "opening_frame": "Isolate the cube on a dark display plinth; no room is asserted.",
+        "camera_movement": "Orbit toward the illuminated cube and dim the background as the theft annotation becomes available.",
+        "hold_frame": "Hold on the stated discovery or consequence, then wait for an explicit visitor action.",
+        "atmosphere": "Restrained material illumination; no copied audio.",
+        "visitor_action": "Click cube to reveal the theft; Next goes to team assembly.",
+        "exit_transition": "Next → w6-2. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination).",
+        "build_requirements": "Tesseract state and actual setting need review.",
+        "source_links": [
+          {
+            "target": "w6-2",
+            "relationship": "contributes_to",
+            "reason": null,
+            "target_unit": "w6",
+            "target_title": "The Avengers (2012 film)",
+            "gate": "current_title_permission",
+            "transition": "explicit labeled connection; no auto-travel"
+          }
+        ],
+        "next": "w6-2",
+        "previous": null,
+        "return": "w6",
+        "camera_blocking": {
+          "style": "Artifact / mechanism",
+          "duration_seconds": 4.0,
+          "easing": "smoothstep",
+          "lens_fov_deg": 47,
+          "keyframes": [
+            {
+              "time": 0,
+              "azimuth_rad": 0.65,
+              "elevation_rad": 0.38,
+              "distance_radius": 2.4,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 2.6,
+              "azimuth_rad": 0.22,
+              "elevation_rad": 0.22,
+              "distance_radius": 1.18,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 4.0,
+              "azimuth_rad": 0.22,
+              "elevation_rad": 0.22,
+              "distance_radius": 1.18,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+          "reduced_motion": "Cut directly to final keyframe."
+        },
+        "shot_beats": [
+          {
+            "phase": "Establish",
+            "start": 0,
+            "end": 1.0
+          },
+          {
+            "phase": "Approach / focus",
+            "start": 1.0,
+            "end": 2.6
+          },
+          {
+            "phase": "Hold for visitor",
+            "start": 2.6,
+            "end": 4.0
+          }
+        ],
+        "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+        "camera_executable_status": "NOT_CERTIFIED_SEMANTIC_LOCATOR_OR_PATH",
+        "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+        "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+        "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+        "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+      },
+      "existingArtworkSha256": [],
+      "replacementReviewRequired": false,
+      "prompt": "Loreverse visual storyboard proposal for source event w6-1, “Loki steals the cube.” A single luminous translucent blue glass cube floats just above a small circular dark stone cutaway display plinth with a crisp cyan rim at left and warm gold rim at right. One generic black-gloved hand enters from the edge and gently takes the cube; crop out the arm and all other figures. Keep the visual strictly as an isolated artifact insert with no room, landscape, architecture, camera path, character identity, face, costume, extra objects, symbols, writing, runes, logos, flags, badges or watermark. Rich polished cinematic stylized-realistic 3D digital diorama artwork, sculpted miniature materials, subtle subsurface glow through the cube, dramatic cyan and gold studio rim lighting, sharp focus, centered composition, pure solid #050811 dark background, widescreen 16:9. The plinth is a display base only and must not imply a story location. Unapproved concept art, not a source-frame reconstruction.",
+      "visualReview": "Initial inspection: one translucent blue cube and one gloved hand over an isolated circular display plinth; no environment or identifiable character.",
+      "limitations": "The hand and cube design are interpretive. This is an isolated artifact proposal, not a verified source frame. Requires independent review; no production approval.",
+      "checkpoint": "next-wave-t-20261217",
+      "status": "CANDIDATE_REVIEW_REQUIRED",
+      "approval": "NONE"
+    }
+  ]
+}

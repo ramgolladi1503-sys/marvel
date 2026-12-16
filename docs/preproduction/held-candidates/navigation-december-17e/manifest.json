@@ -1,0 +1,350 @@
+{
+  "scope": "Private candidates only. No source, rights or founder approval.",
+  "records": [
+    {
+      "eventId": "w70-s2",
+      "file": "w70-s2.png",
+      "sha256": "4bb07252d139973e6cdfa2781935d6a6847a7a3bf1a302721ff87ceb9f2e3068",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "source": {
+        "id": "w70-s2",
+        "unit": "w70",
+        "title": "Deadpool (film)",
+        "kind": "observation",
+        "order": null,
+        "observation_index": 2,
+        "source_detail": "Wade learns the business model",
+        "source_cue": "Workshop",
+        "source_page": 155,
+        "plot_source": "https://en.wikipedia.org/wiki/Deadpool_(film)#Plot",
+        "location": "Workshop",
+        "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+        "model_status": "BLOCKING_ONLY",
+        "primary_asset": "set_lab",
+        "related_props": [],
+        "other_associated_assets": [],
+        "manifest_asset_associations": [],
+        "preview": "qa/set_lab.png",
+        "visible_set_policy": "Provisional study set_lab; not an exact set. Preview in production mode only.",
+        "opening_frame": "Begin with context visible and discovery marker concealed. Proposed context: Workshop.",
+        "camera_movement": "Dolly to the candidate evidence zone; switch from obscured to visible only after consent. R5 blocking direction: Oblique wide, then controlled dolly; isolate the discovered object or evidence marker for “Wade learns the business model”; hold the revealed state; expose source and related decisions.",
+        "hold_frame": "Hold on the evidence; distinguish observed fact from interpretation. Source focus: Wade learns the business model.",
+        "atmosphere": "Small light shift on reveal; never use color alone.",
+        "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+        "exit_transition": "Companion observation gallery only; Next → w70-s3. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination). Never insert into recap chronology without editorial review.",
+        "build_requirements": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+        "source_links": [],
+        "next": "w70-s3",
+        "previous": "w70-s1",
+        "return": "w70",
+        "camera_blocking": {
+          "style": "Reveal / discovery",
+          "duration_seconds": 5.0,
+          "easing": "smoothstep",
+          "lens_fov_deg": 47,
+          "keyframes": [
+            {
+              "time": 0,
+              "azimuth_rad": 0.6,
+              "elevation_rad": 0.35,
+              "distance_radius": 2.3,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 3.25,
+              "azimuth_rad": 0.82,
+              "elevation_rad": 0.18,
+              "distance_radius": 1.0,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 5.0,
+              "azimuth_rad": 0.82,
+              "elevation_rad": 0.18,
+              "distance_radius": 1.0,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+          "reduced_motion": "Cut directly to final keyframe."
+        },
+        "shot_beats": [
+          {
+            "phase": "Establish",
+            "start": 0,
+            "end": 1.25
+          },
+          {
+            "phase": "Approach / focus",
+            "start": 1.25,
+            "end": 3.25
+          },
+          {
+            "phase": "Hold for visitor",
+            "start": 3.25,
+            "end": 5.0
+          }
+        ],
+        "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+        "camera_executable_status": "NOT_CERTIFIED_SEMANTIC_LOCATOR_OR_PATH",
+        "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+        "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+        "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+        "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+      },
+      "existingArtworkSha256": [],
+      "replacementReviewRequired": false,
+      "prompt": "Create one cinematic realistic digital diorama still for a private storyboard. Source beat w70-s2. A curious adult man in a casual jacket talks with a thoughtful older business owner across a workbench in a small independent workshop. Friendly explanatory conversation about how the business operates, shelves and tools softly out of focus, no visible brands, signs or readable text. Center the entire floating circular cutaway platform with generous dark margins on all sides. Highly detailed sculpted environment, layered cutaway sides, crisp glowing cyan left and gold right rim edges, dramatic cyan and gold studio rim lighting, refined realistic materials, natural subsurface skin, sharp focus, high-end 3D rendered diorama aesthetic. Surrounding background pure solid #050811. Wide horizontal composition. No flags, national symbols, logos, lettering, text, weapons, violence or watermark.",
+      "visualReview": "Two adults discuss documents at a worktable in an independent workshop, visually suggesting an explanation. No obvious flags or readable logos.",
+      "limitations": "The source beat identity and exact business details remain unverified. Small papers are indistinct.",
+      "checkpoint": "next-wave-e-20261217",
+      "status": "CANDIDATE_REVIEW_REQUIRED",
+      "approval": "NONE"
+    },
+    {
+      "eventId": "what1.2-s1",
+      "file": "what1.2-s1.png",
+      "sha256": "12acf723edfc179618b3460530ca21eef4bc8db0296cd36ffcaadd5a3fb7d5e7",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "source": {
+        "id": "what1.2-s1",
+        "unit": "what1.2",
+        "title": "What If...? • S1 E02 / What If… T'Challa Became a Star-Lord?",
+        "kind": "observation",
+        "order": null,
+        "observation_index": 1,
+        "source_detail": "T’Challa finds a ship",
+        "source_cue": "Collection",
+        "source_page": 191,
+        "plot_source": "https://en.wikipedia.org/wiki/What_If...%3F_season_1#Episodes",
+        "location": "Collection",
+        "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+        "model_status": "BLOCKING_ONLY",
+        "primary_asset": "set_gallery",
+        "related_props": [],
+        "other_associated_assets": [],
+        "manifest_asset_associations": [],
+        "preview": "qa/set_gallery.png",
+        "visible_set_policy": "Provisional study set_gallery; not an exact set. Preview in production mode only.",
+        "opening_frame": "Begin with context visible and discovery marker concealed. Proposed context: Collection.",
+        "camera_movement": "Dolly to the candidate evidence zone; switch from obscured to visible only after consent. R5 blocking direction: Oblique wide, then controlled dolly; isolate the discovered object or evidence marker for “T’Challa finds a ship”; hold the revealed state; expose source and related decisions.",
+        "hold_frame": "Hold on the evidence; distinguish observed fact from interpretation. Source focus: T’Challa finds a ship.",
+        "atmosphere": "Small light shift on reveal; never use color alone.",
+        "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+        "exit_transition": "Companion observation gallery only; End of this sequence. Offer return to chapter, companion gallery or independently allowed cross-story connection. Never insert into recap chronology without editorial review.",
+        "build_requirements": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+        "source_links": [],
+        "next": null,
+        "previous": null,
+        "return": "what1.2",
+        "camera_blocking": {
+          "style": "Reveal / discovery",
+          "duration_seconds": 5.0,
+          "easing": "smoothstep",
+          "lens_fov_deg": 47,
+          "keyframes": [
+            {
+              "time": 0,
+              "azimuth_rad": 0.6,
+              "elevation_rad": 0.35,
+              "distance_radius": 2.3,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 3.25,
+              "azimuth_rad": 0.82,
+              "elevation_rad": 0.18,
+              "distance_radius": 1.0,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 5.0,
+              "azimuth_rad": 0.82,
+              "elevation_rad": 0.18,
+              "distance_radius": 1.0,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+          "reduced_motion": "Cut directly to final keyframe."
+        },
+        "shot_beats": [
+          {
+            "phase": "Establish",
+            "start": 0,
+            "end": 1.25
+          },
+          {
+            "phase": "Approach / focus",
+            "start": 1.25,
+            "end": 3.25
+          },
+          {
+            "phase": "Hold for visitor",
+            "start": 3.25,
+            "end": 5.0
+          }
+        ],
+        "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+        "camera_executable_status": "NOT_CERTIFIED_SEMANTIC_LOCATOR_OR_PATH",
+        "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+        "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+        "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+        "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+      },
+      "existingArtworkSha256": [],
+      "replacementReviewRequired": false,
+      "prompt": "Create one cinematic realistic digital diorama still for a private storyboard. Source beat what1.2-s1. A thoughtful young adult prince in elegant but plain dark clothing discovers a sleek unmarked spacecraft in a refined private collection hall. He stands at respectful distance, studying its graceful silhouette with quiet wonder. No weapons or national symbols. Center the entire floating circular cutaway platform with generous dark margins on all sides. Highly detailed sculpted environment, layered cutaway sides, crisp glowing cyan left and gold right rim edges, dramatic cyan and gold studio rim lighting, refined realistic materials, natural subsurface skin, sharp focus, high-end 3D rendered diorama aesthetic. Surrounding background pure solid #050811. Wide horizontal composition. No flags, national symbols, logos, lettering, text, weapons, violence or watermark.",
+      "visualReview": "A lone visitor studies a sleek spacecraft in a collection gallery, clearly reading as discovery. No obvious flags or readable logos.",
+      "limitations": "Character, ship, and precise collection are interpretive and unverified.",
+      "checkpoint": "next-wave-e-20261217",
+      "status": "CANDIDATE_REVIEW_REQUIRED",
+      "approval": "NONE"
+    },
+    {
+      "eventId": "w57-s5",
+      "file": "w57-s5.png",
+      "sha256": "8003c6322a0632b5336b0885ffc8d95fcb3326282f8adf926dd712c2aaf7ba8e",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "source": {
+        "id": "w57-s5",
+        "unit": "w57",
+        "title": "X2 (film)",
+        "kind": "observation",
+        "order": null,
+        "observation_index": 5,
+        "source_detail": "Charles confronts the president",
+        "source_cue": "Office",
+        "source_page": 142,
+        "plot_source": "https://en.wikipedia.org/wiki/X2_(film)#Plot",
+        "location": "Office",
+        "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+        "model_status": "BLOCKING_ONLY",
+        "primary_asset": "set_office",
+        "related_props": [],
+        "other_associated_assets": [],
+        "manifest_asset_associations": [],
+        "preview": "qa/set_office.png",
+        "visible_set_policy": "Provisional study set_office; not an exact set. Preview in production mode only.",
+        "opening_frame": "Establish the full context with a readable horizon and one quiet focal zone. Proposed context: Office.",
+        "camera_movement": "Arc gently toward the evidence zone; stop before revealing its annotation. R5 blocking direction: Wide setting or neutral production slate; small parallax arc toward cue marker for “Charles confronts the president”; pause for evidence, then allow explicit next.",
+        "hold_frame": "Keep a single visible marker and pause; no inferred character movement. Source focus: Charles confronts the president.",
+        "atmosphere": "Neutral ambience appropriate to a reviewed set; no film score.",
+        "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+        "exit_transition": "Companion observation gallery only; End of this sequence. Offer return to chapter, companion gallery or independently allowed cross-story connection. Never insert into recap chronology without editorial review.",
+        "build_requirements": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+        "source_links": [],
+        "next": null,
+        "previous": "w57-s4",
+        "return": "w57",
+        "camera_blocking": {
+          "style": "Observation / context",
+          "duration_seconds": 4.5,
+          "easing": "smoothstep",
+          "lens_fov_deg": 47,
+          "keyframes": [
+            {
+              "time": 0,
+              "azimuth_rad": 0.65,
+              "elevation_rad": 0.42,
+              "distance_radius": 2.35,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 2.9250000000000003,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 4.5,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+          "reduced_motion": "Cut directly to final keyframe."
+        },
+        "shot_beats": [
+          {
+            "phase": "Establish",
+            "start": 0,
+            "end": 1.12
+          },
+          {
+            "phase": "Approach / focus",
+            "start": 1.12,
+            "end": 2.93
+          },
+          {
+            "phase": "Hold for visitor",
+            "start": 2.93,
+            "end": 4.5
+          }
+        ],
+        "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+        "camera_executable_status": "NOT_CERTIFIED_SEMANTIC_LOCATOR_OR_PATH",
+        "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+        "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+        "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+        "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+      },
+      "existingArtworkSha256": [],
+      "replacementReviewRequired": false,
+      "prompt": "Create one cinematic realistic digital diorama still for a private storyboard. Source beat w57-s5. An older professor in a simple dark suit speaks earnestly with a seated government official in a quiet formal office. Two adults listen across a desk, composed expressions, warm window light, no flags, seals, emblems, signs or readable text. Center the entire floating circular cutaway platform with generous dark margins on all sides. Highly detailed sculpted environment, layered cutaway sides, crisp glowing cyan left and gold right rim edges, dramatic cyan and gold studio rim lighting, refined realistic materials, natural subsurface skin, sharp focus, high-end 3D rendered diorama aesthetic. Surrounding background pure solid #050811. Wide horizontal composition. No flags, national symbols, logos, lettering, text, weapons, violence or watermark.",
+      "visualReview": "Two adults converse across an office desk, with one making an earnest point. No flags or obvious emblems visible. Book spines and papers are indistinct.",
+      "limitations": "The president and Charles identities and exact office are interpretive; the scene is not source-verified.",
+      "checkpoint": "next-wave-e-20261217",
+      "status": "CANDIDATE_REVIEW_REQUIRED",
+      "approval": "NONE"
+    }
+  ]
+}
