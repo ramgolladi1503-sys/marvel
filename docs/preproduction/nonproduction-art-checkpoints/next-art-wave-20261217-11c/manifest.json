@@ -1,0 +1,359 @@
+{
+  "batch": "next-art-wave-20261217-11c",
+  "scope": "Two held source-grounded raster proposals for distinct recap events in unit w49.6, within requested w44–w84 range.",
+  "style": "Open horizontal floating circular cutaway, elevated three-quarter view, thick rocky sidewall, cyan-left/gold-right rim, requested flat #050811; no flags, national/religious symbols, logos or text; no upright enclosures.",
+  "exclusion_review": {
+    "checkpoint_manifests": "All existing manifests under docs/preproduction/nonproduction-art-checkpoints scanned before generation; selected IDs absent.",
+    "prior_w44_w84_checkpoint_ids": [
+      "w70-s1",
+      "w83-s2",
+      "w56-s4",
+      "w83-s5",
+      "w48.2-s1",
+      "w52.1-s1",
+      "w48.5-s1",
+      "w56-s3",
+      "w57-s2",
+      "w65-s2"
+    ],
+    "art_map": "Selected IDs absent from event map and image rows.",
+    "blocked_scenes": "Selected IDs absent from blocked-scenes.json.",
+    "current_agent_reservations": {
+      "11a": [
+        "w17-s1",
+        "w17-s4"
+      ],
+      "11b": [
+        "w21-s7",
+        "w27-s5"
+      ],
+      "overlap": "none"
+    },
+    "queue": "Both selected jobs DIRECTION_REQUIRED with no block reason."
+  },
+  "records": [
+    {
+      "eventId": "w49.6-6",
+      "file": "w49.6-6.png",
+      "promptFile": "w49.6-6.prompt.txt",
+      "prompt": "Use case: stylized-concept\nAsset type: held storyboard proposal for Loreverse recap event w49.6-6\nPrimary request: Depict only the aftermath of the source beat “Loki destroys the Loom”: a complex temporal machine in a collapsed, deactivated state. Build a low, intricate circular mechanism with broken concentric parts lying flat around a central hub; show scattered small fragments and darkened energy channels, with no sparks, beams, explosions, or active destruction. No person or breaking action is shown.\nScene/backdrop: A provisional TVA temporal-machine study represented by a minimal metal floor slice and the machine only. R15 uses the cue “TVA / Loom later chapter”; exact architecture and event-specific staging are unverified.\nStyle/medium: Premium cinematic 2D stylized digital diorama with richly modeled sculptural 3D volume and refined material detail; broad horizontal floating circular cutaway platform with open top, thick rocky sidewall, crisp cyan glowing rim on the left and warm gold rim on the right.\nComposition/framing: Wide 16:9, elevated three-quarter camera, full disk centered with generous dark margin. Keep the damaged mechanism low on the platform. No upright ring, arch, dome, tunnel, glass cloche, or enclosing walls.\nLighting/mood: Dramatic cyan-and-gold studio rim lighting, subdued interior metal reflections, quiet aftermath, sharp focus.\nColor palette: Dark gunmetal, charcoal, muted amber, cyan and gold accents.\nMaterials/textures: Intricate but unbranded machined metal, cracked stone-metal floor insert, small inert fragments.\nConstraints: Flat solid #050811 background with no gradient, vignette, haze or texture. No flags (especially Pakistani flag), national or religious symbols, logos, text, watermark, actor likeness, exact film architecture or unsupported choreography. This is an illustrative proposal of the stated destroyed-machine result, not a verified film frame or approved state.\nAvoid: People, energy beams, glowing branches, a tall ring-shaped machine, upright structures, control-panel text, emblems, recognizable costume designs.",
+      "sha256": "ecdd5ffa531fb66243d4ecc7a6214ae3ec8043dbcb4ec0e491a127a0721271ac",
+      "size_bytes": 2219451,
+      "dimensions_px": [
+        1672,
+        941
+      ],
+      "format": "PNG",
+      "sampled_background_rgb": {
+        "coordinates": [
+          [
+            0,
+            0
+          ],
+          [
+            1671,
+            0
+          ],
+          [
+            0,
+            940
+          ],
+          [
+            1671,
+            940
+          ],
+          [
+            836,
+            0
+          ],
+          [
+            0,
+            470
+          ],
+          [
+            1671,
+            470
+          ],
+          [
+            836,
+            940
+          ]
+        ],
+        "rgb": [
+          [
+            1,
+            3,
+            10
+          ],
+          [
+            1,
+            3,
+            10
+          ],
+          [
+            1,
+            4,
+            9
+          ],
+          [
+            1,
+            4,
+            10
+          ],
+          [
+            1,
+            3,
+            9
+          ],
+          [
+            1,
+            2,
+            8
+          ],
+          [
+            1,
+            2,
+            8
+          ],
+          [
+            1,
+            3,
+            9
+          ]
+        ]
+      },
+      "visual_review": {
+        "flags_national_or_religious_symbols": "NONE_OBSERVED",
+        "logos_or_readable_text": "NONE_OBSERVED",
+        "watermarks": "NONE_OBSERVED",
+        "open_horizontal_cutaway_platform": "OBSERVED",
+        "thick_rocky_sidewall": "OBSERVED",
+        "upright_arch_dome_tunnel_cloche_or_enclosure": "NONE_OBSERVED"
+      },
+      "source_refs": [
+        {
+          "file": "data/R15_scene_contracts.json",
+          "pointer": "/w49.6-6/source",
+          "claim": "Recap source detail “Loki destroys the Loom”; location cue TVA / Loom later chapter; AUTHORED_STUDY."
+        },
+        {
+          "file": "data/R15_scene_contracts.json",
+          "pointer": "/w49.6-6/source/visible_set_policy",
+          "claim": "Temporal Loom study exists; event-specific staging, continuity and locator need review."
+        },
+        {
+          "file": "data/R15_scene_contracts.json",
+          "pointer": "/w49.6-6/source/camera_movement",
+          "claim": "Compare intact and destroyed machine states only at matched pose; explicit cut if geometry is missing."
+        },
+        {
+          "file": "data/R15_scene_contracts.json",
+          "pointer": "/w49.6-6/source/state_policy",
+          "claim": "No event-specific visual state is certified; this remains an illustration proposal."
+        },
+        {
+          "file": "data/source_atlas.json",
+          "pointer": "/events/w49.6-6",
+          "claim": "Atlas source detail and unit identity."
+        },
+        {
+          "file": "data/r6_shooting_registry.json",
+          "pointer": "/scenes/w49.6-6",
+          "claim": "R6 source identity, sequence and visitor policy."
+        },
+        {
+          "file": "data/R7_asset_manifest.json",
+          "pointer": "/assets[id=temporal_loom]",
+          "claim": "Existing interpretive temporal-machine study; exact film architecture is not verified."
+        },
+        {
+          "file": "docs/preproduction/CINEMATIC_ART_MAP.json",
+          "pointer": "/events/w49.6-6 and /images",
+          "claim": "No image candidate."
+        },
+        {
+          "file": "docs/preproduction/CINEMATIC_ART_QUEUE.json",
+          "pointer": "/jobs[eventId=w49.6-6]",
+          "claim": "DIRECTION_REQUIRED; no block reason."
+        },
+        {
+          "file": "cinematic/blocked-scenes.json",
+          "pointer": "/w49.6-6",
+          "claim": "No blocked-scene record."
+        }
+      ],
+      "limitations": [
+        "Depicts a proposed destroyed-machine result only; it does not show Loki or assert exact action choreography.",
+        "Machine form, fragmentation, floor details and precise state are interpretive; the R15 event state is not certified and the R7 model is a study.",
+        "No exact film architecture, timecode, or match to the intact Loom is claimed.",
+        "Generated raster proposal only; not an approved image, verified film frame, actual 3D model or WebGL render.",
+        "Prompt requests exact #050811; sampled border values are recorded and may differ slightly from that target."
+      ],
+      "disposition": "PROPOSED_DIRECTION_HOLD",
+      "approval": "NONE"
+    },
+    {
+      "eventId": "w49.6-7",
+      "file": "w49.6-7.png",
+      "promptFile": "w49.6-7.prompt.txt",
+      "prompt": "Use case: stylized-concept\nAsset type: held storyboard proposal for Loreverse recap event w49.6-7\nPrimary request: Depict the source beat “Loki sustains the branches” as a quiet, expansive branching-tree study. Show a single anonymous cloaked silhouette seen from behind, calmly holding a network of luminous branching tendrils apart so they continue outward. The figure has no visible face, horns, distinctive costume, emblem or actor likeness. Keep the branch structure as organic fine strands, not a literal branded prop or exact film set.\nScene/backdrop: An independent abstract branching-tree study on a minimal dark ground. The source cue is “TVA / branching tree later chapter”; the association with the Loom is contextual, and no exact architecture is asserted.\nStyle/medium: Premium cinematic 2D stylized digital diorama with richly modeled sculptural 3D volume; broad horizontal floating circular cutaway platform, open top, thick rocky sidewall, crisp cyan glowing rim on the left and warm gold rim on the right.\nComposition/framing: Wide 16:9, elevated three-quarter camera, full disk centered with generous dark margin. One central silhouette and branching tendrils remain fully contained on the broad platform. No upright ring, arch, dome, tunnel, glass cloche or enclosing walls.\nLighting/mood: Dramatic cyan/gold studio rim lighting, restrained soft light tracing the branches, contemplative and steady, sharp focus.\nColor palette: Charcoal, muted bronze, cyan and warm gold with subtle neutral branch highlights.\nMaterials/textures: Sculpted rocky base, delicate luminous fiber-like branches, matte unbranded cloak.\nConstraints: Flat solid #050811 background with no gradient, vignette, haze or texture. No flags (especially Pakistani flag), national or religious symbols, logos, readable text, watermark, actor likeness, exact film architecture, or claims about additional continuities. This is a proposed visual interpretation, not a verified film frame or approved state.\nAvoid: Literal tree iconography resembling a logo, runes, stars, text, signature Loki costume, horns, enclosing architecture, intact Loom machinery, extra characters.",
+      "sha256": "53bafb05eed6a869446cd0484679c365ef4c42f3ceec723934140f2eb573f969",
+      "size_bytes": 2440678,
+      "dimensions_px": [
+        1672,
+        941
+      ],
+      "format": "PNG",
+      "sampled_background_rgb": {
+        "coordinates": [
+          [
+            0,
+            0
+          ],
+          [
+            1671,
+            0
+          ],
+          [
+            0,
+            940
+          ],
+          [
+            1671,
+            940
+          ],
+          [
+            836,
+            0
+          ],
+          [
+            0,
+            470
+          ],
+          [
+            1671,
+            470
+          ],
+          [
+            836,
+            940
+          ]
+        ],
+        "rgb": [
+          [
+            2,
+            4,
+            11
+          ],
+          [
+            2,
+            4,
+            11
+          ],
+          [
+            2,
+            6,
+            11
+          ],
+          [
+            2,
+            6,
+            12
+          ],
+          [
+            1,
+            4,
+            10
+          ],
+          [
+            1,
+            3,
+            9
+          ],
+          [
+            1,
+            3,
+            9
+          ],
+          [
+            1,
+            4,
+            10
+          ]
+        ]
+      },
+      "visual_review": {
+        "flags_national_or_religious_symbols": "NONE_OBSERVED",
+        "logos_or_readable_text": "NONE_OBSERVED",
+        "watermarks": "NONE_OBSERVED",
+        "open_horizontal_cutaway_platform": "OBSERVED",
+        "thick_rocky_sidewall": "OBSERVED",
+        "upright_arch_dome_tunnel_cloche_or_enclosure": "NONE_OBSERVED"
+      },
+      "source_refs": [
+        {
+          "file": "data/R15_scene_contracts.json",
+          "pointer": "/w49.6-7/source",
+          "claim": "Recap source detail “Loki sustains the branches”; TVA / branching tree later chapter; AUTHORED_STUDY."
+        },
+        {
+          "file": "data/R15_scene_contracts.json",
+          "pointer": "/w49.6-7/source/visible_set_policy",
+          "claim": "Existing temporal_loom study; event-specific staging, continuity and locator need review."
+        },
+        {
+          "file": "data/R15_scene_contracts.json",
+          "pointer": "/w49.6-7/source/opening_frame",
+          "claim": "Start with an independent branch/tree study, not the intact Loom presented as final geometry."
+        },
+        {
+          "file": "data/R15_scene_contracts.json",
+          "pointer": "/w49.6-7/source/build_requirements",
+          "claim": "Timeline-tree state and character rig require review; association with Loom is contextual."
+        },
+        {
+          "file": "data/source_atlas.json",
+          "pointer": "/events/w49.6-7",
+          "claim": "Atlas source detail and unit identity."
+        },
+        {
+          "file": "data/r6_shooting_registry.json",
+          "pointer": "/scenes/w49.6-7",
+          "claim": "R6 source identity, sequence and visitor policy."
+        },
+        {
+          "file": "data/R7_asset_manifest.json",
+          "pointer": "/assets[id=timeline_tree]",
+          "claim": "Procedural branch study; edges are not canon causal assertions and architecture is interpretive."
+        },
+        {
+          "file": "docs/preproduction/CINEMATIC_ART_MAP.json",
+          "pointer": "/events/w49.6-7 and /images",
+          "claim": "No image candidate."
+        },
+        {
+          "file": "docs/preproduction/CINEMATIC_ART_QUEUE.json",
+          "pointer": "/jobs[eventId=w49.6-7]",
+          "claim": "DIRECTION_REQUIRED; no block reason."
+        },
+        {
+          "file": "cinematic/blocked-scenes.json",
+          "pointer": "/w49.6-7",
+          "claim": "No blocked-scene record."
+        }
+      ],
+      "limitations": [
+        "The figure is an anonymous silhouette; it may still suggest Loki because the source beat names him, but no actor likeness, costume or horns are claimed.",
+        "Branch arrangement, light, pose and causal visualization are interpretive; R7 says branch edges are not canon causal assertions.",
+        "The Loom connection is contextual; no exact architecture or continuity detail is asserted.",
+        "Generated raster proposal only; not an approved image, verified film frame, actual 3D model or WebGL render.",
+        "Prompt requests exact #050811; sampled border values are recorded and may differ slightly from that target."
+      ],
+      "disposition": "PROPOSED_DIRECTION_HOLD",
+      "approval": "NONE"
+    }
+  ],
+  "review_status": "HOLD_SOURCE_FIDELITY_REVIEW",
+  "approval": "NONE",
+  "created_date": "2026-12-17"
+}

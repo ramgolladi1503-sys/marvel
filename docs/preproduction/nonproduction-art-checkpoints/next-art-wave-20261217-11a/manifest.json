@@ -1,0 +1,561 @@
+{
+  "batch": "next-art-wave-20261217-11a",
+  "created": "2026-12-17",
+  "source_repository_commit": "65d77e7facad735794d1ca4e6b35aa4602c17bfb",
+  "scope": "Two no-art, unblocked proposals from units w1-w20; private nonproduction checkpoint only. No cinematic index, art map, code or production asset changed; checkpoint files are not staged or committed.",
+  "selection_audit": {
+    "CINEMATIC_ART_MAP_event_ids_scanned": 833,
+    "checkpoint_manifest_count_scanned": 16,
+    "checkpoint_manifest_ids_scanned": 34,
+    "blocked_scene_ids_scanned": 35,
+    "selected_ids": [
+      "w17-s1",
+      "w17-s4"
+    ],
+    "selected_absent_from_art_map": true,
+    "selected_absent_from_manifests": true,
+    "selected_absent_from_blocked_scenes": true,
+    "selected_have_no_cinematic_index_art": true
+  },
+  "source_file_sha256": {
+    "docs/preproduction/CINEMATIC_INDEX.json": "701f99a546e4acb6a8d85829d039477632daeab15f40753d7221e70f03593462",
+    "docs/preproduction/CINEMATIC_ART_MAP.json": "2148feff575d6801b9db5756c64f8296ecb1841d0ed906f695bbc1cbd814bfd8",
+    "cinematic/blocked-scenes.json": "f2569bed55fed9e031e0b7a8456aa82e731946ea60497f00c30d3ef5a072a28b",
+    "data/R15_scene_contracts.json": "fc720a899f5af9b02560a5c980d8ee314e7e271931b19e1f16c804b65aae6ed0",
+    "data/R7_event_bill_of_materials.csv": "5f76e961a1d5eeb9616cdeca57a00696c98d6fad5b5767f5a8d8db6fc50693a6",
+    "data/R7_geography.json": "b99b0435c3a2a268df190089869910671137add67dabf0d62986651699ddb1d0",
+    "data/r6_shooting_registry.json": "ebdffae1d55ddb08d574bfb5fb4973a38152f855afb6747e07c757f99b5d29f0",
+    "docs/PRODUCTION_BIBLE.md": "00804ac4ad46e3f11e098fde5078a79a616fa89607d08c9fcf6a3d2de806af58"
+  },
+  "style": "Wide horizontal open-top floating circular cutaway platform from a three-quarter elevated angle, thick rocky sidewall, cyan-left/gold-right rim, flat #050811 background target; no flags, national/religious symbols, logos, text or watermark.",
+  "records": [
+    {
+      "id": "w17-s1",
+      "unit": "w17",
+      "path_number": 17,
+      "title": "Thor: Ragnarok",
+      "kind": "observation",
+      "source_beat": "Thor takes Surtur’s crown",
+      "location_cue": "Cavern",
+      "filename": "w17-s1.png",
+      "sha256": "7324b087300a8fa6d4ca527bdfa8b04513472557d898c12709ec8bb96ddd9455",
+      "size_bytes": 2350647,
+      "dimensions_px": [
+        1672,
+        941
+      ],
+      "format": "PNG",
+      "mode": "RGB",
+      "prompt": "Create a polished cinematic stylized digital diorama-node image, wide 16:9, for the source beat “Thor takes Surtur’s crown.” Show one anonymous adult figure fully inside a broad circular platform, carefully lifting a plain metal circlet from the ground with one hand. The circlet is a simple unadorned band: no horns, spikes, jewels, sigils, engraving, religious or national motif, or recognizable design. The person has no readable face and wears ordinary unbranded dark clothing, not armor or a named character costume; no actor likeness, hammer, weapon, cape, or other character-specific prop. This is only an interpretive pose for the stated action; exact blocking is not confirmed. The location cue is Cavern, but the source set is provisional: show no cave walls, tunnels, columns, architecture, landmarks, or invented location features. Use only the open rocky surface of the diorama platform. Compose from a three-quarter elevated view with the wide horizontal open-top floating circular cutaway as the dominant shape. Keep the full figure and circlet well inside the top surface and away from the rim. Show a thick rocky sidewall, crisp cyan glow on the left rim and warm gold on the right. Fine sculpted terrain, dramatic cyan/gold studio rim lighting, controlled shadows, premium cinematic miniature art direction. Center the complete disk on a perfectly flat solid #050811 background with generous dark margin and sharp focus. No gradient, vignette, upright ring, arch, dome, tunnel, cloche, flags, national or religious symbols, logos, readable text, watermark, extra people, or weapons. Source-guided still proposal, not a verified film frame, exact set, crown design, or approved event state.",
+      "generation_method": "Built-in image_gen tool; raster concept illustration; no source image used as a generation input.",
+      "source_mapping": {
+        "cinematic_index": {
+          "file": "docs/preproduction/CINEMATIC_INDEX.json",
+          "pointer": "/events/w17-s1",
+          "source_page": 27,
+          "source_url": "https://en.wikipedia.org/wiki/Thor:_Ragnarok#Plot",
+          "art_at_source_commit": []
+        },
+        "R7_event_bill_of_materials": {
+          "event_id": "w17-s1",
+          "title": "Thor: Ragnarok",
+          "source_unit": "w17",
+          "source_page": "27",
+          "event": "Thor takes Surtur’s crown",
+          "location": "Cavern",
+          "primary_asset": "set_cavern",
+          "existing_assets": "set_cavern",
+          "model_status": "BLOCKING_ONLY",
+          "geometry_requirement": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+          "character_rig_status": "REVIEW_REQUIRED",
+          "animation_status": "UNBUILT",
+          "state_status": "REVIEW_REQUIRED",
+          "art_status": "NOT_APPROVED",
+          "priority": "P2"
+        },
+        "R15_scene_contract": {
+          "source_detail": "Thor takes Surtur’s crown",
+          "source_cue": "Cavern",
+          "location": "Cavern",
+          "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+          "model_status": "BLOCKING_ONLY",
+          "visible_set_policy": "Provisional study set_cavern; not an exact set. Preview in production mode only.",
+          "opening_frame": "Establish the full context with a readable horizon and one quiet focal zone. Proposed context: Cavern.",
+          "camera_movement": "Arc gently toward the evidence zone; stop before revealing its annotation. R5 blocking direction: Wide setting or neutral production slate; small parallax arc toward cue marker for “Thor takes Surtur’s crown”; pause for evidence, then allow explicit next.",
+          "hold_frame": "Keep a single visible marker and pause; no inferred character movement. Source focus: Thor takes Surtur’s crown.",
+          "atmosphere": "Neutral ambience appropriate to a reviewed set; no film score.",
+          "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+          "exit_transition": "Companion observation gallery only; Next → w17-s2. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination). Never insert into recap chronology without editorial review.",
+          "build_requirements": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+          "next": "w17-s2",
+          "previous": null,
+          "return": "w17",
+          "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+          "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed."
+        },
+        "R6_scene_record": {
+          "source_detail": "Thor takes Surtur’s crown",
+          "source_cue": "Cavern",
+          "location": "Cavern",
+          "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+          "model_status": "BLOCKING_ONLY",
+          "visible_set_policy": "Provisional study set_cavern; not an exact set. Preview in production mode only.",
+          "camera_blocking": {
+            "style": "Observation / context",
+            "duration_seconds": 4.5,
+            "easing": "smoothstep",
+            "lens_fov_deg": 47,
+            "keyframes": [
+              {
+                "time": 0,
+                "azimuth_rad": 0.65,
+                "elevation_rad": 0.42,
+                "distance_radius": 2.35,
+                "target_normalized": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "time": 2.9250000000000003,
+                "azimuth_rad": 0.25,
+                "elevation_rad": 0.24,
+                "distance_radius": 1.65,
+                "target_normalized": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "time": 4.5,
+                "azimuth_rad": 0.25,
+                "elevation_rad": 0.24,
+                "distance_radius": 1.65,
+                "target_normalized": [
+                  0,
+                  0,
+                  0
+                ]
+              }
+            ],
+            "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+            "reduced_motion": "Cut directly to final keyframe."
+          },
+          "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+          "atmosphere": "Neutral ambience appropriate to a reviewed set; no film score.",
+          "next": "w17-s2",
+          "previous": null,
+          "return": "w17"
+        }
+      },
+      "source_citations": [
+        {
+          "file": "docs/preproduction/CINEMATIC_INDEX.json",
+          "pointer": "/events/w17-s1",
+          "claim": "Source title, event ID/detail, location cue, page and art assignment."
+        },
+        {
+          "file": "data/R7_event_bill_of_materials.csv",
+          "line": 294,
+          "claim": "R7 source beat, location cue, model status, required scene work and art approval status."
+        },
+        {
+          "file": "data/R15_scene_contracts.json",
+          "line": 55098,
+          "claim": "R15 set-identity policy, blocking, visitor action, camera, transition and audio direction."
+        },
+        {
+          "file": "data/r6_shooting_registry.json",
+          "line": 35784,
+          "claim": "R6 source shooting direction and camera/interaction draft."
+        },
+        {
+          "file": "docs/PRODUCTION_BIBLE.md",
+          "lines": "4, 7-12, 36-43",
+          "claim": "Source fidelity, no generic-set identity claims, visual QA and approval gates."
+        }
+      ],
+      "available_reference_previews": [
+        {
+          "file": "qa/r5/set_cavern.png",
+          "use": "R5 model-study preview for reviewer context only; not used as generation input or treated as verified scene geometry."
+        }
+      ],
+      "camera_sequence": {
+        "status": "SOURCE_DRAFT_NOT_EXECUTED",
+        "r15_camera_status": "BOUNDS_BLOCKING_DRAFT",
+        "blocking": {
+          "style": "Observation / context",
+          "duration_seconds": 4.5,
+          "easing": "smoothstep",
+          "lens_fov_deg": 47,
+          "keyframes": [
+            {
+              "time": 0,
+              "azimuth_rad": 0.65,
+              "elevation_rad": 0.42,
+              "distance_radius": 2.35,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 2.9250000000000003,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 4.5,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+          "reduced_motion": "Cut directly to final keyframe."
+        },
+        "transition": "CUT_AFTER_READY",
+        "collision_certified": false,
+        "note": "Camera keyframes are sourced draft blocking only; not executed or collision tested in this image-only wave."
+      },
+      "visitor_interaction": {
+        "source_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+        "next": "w17-s2",
+        "previous": null,
+        "transition": "Companion observation gallery only; Next → w17-s2. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination). Never insert into recap chronology without editorial review.",
+        "implementation_status": "SPECIFICATION_REFERENCE_ONLY; no code or interaction changed."
+      },
+      "audio_direction": {
+        "source": "Neutral ambience appropriate to a reviewed set; no film score.",
+        "audio_asset_created": false
+      },
+      "exact_background_sample_rgb": {
+        "top_left": [
+          3,
+          8,
+          14
+        ],
+        "top_right": [
+          4,
+          7,
+          16
+        ],
+        "bottom_left": [
+          3,
+          8,
+          14
+        ],
+        "bottom_right": [
+          3,
+          8,
+          15
+        ]
+      },
+      "exact_corners_match_050811": false,
+      "visual_inspection": {
+        "full_size_manual_review": true,
+        "flags_national_or_religious_symbols": "NONE_OBSERVED",
+        "logos_readable_text_watermarks": "NONE_OBSERVED",
+        "extra_people": "NONE_OBSERVED",
+        "horizontal_open_top_platform": "PASS",
+        "thick_rocky_sidewall": "PASS",
+        "cyan_left_gold_right_rim": "PASS",
+        "upright_enclosure": "NONE_OBSERVED",
+        "all_subjects_within_disk": "PASS",
+        "background": "Near-black and visually flat; sampled values are recorded above and do not exactly match #050811 RGB."
+      },
+      "limitations": [
+        "Provisional study set_cavern; not an exact set. Preview in production mode only.",
+        "Source beat is preserved at a high level; pose, prop form, and detailed appearance are interpretive and not confirmed by a source frame.",
+        "Generated silhouettes/clothing may still imply character likeness or costume; exact likeness, costume fidelity, rights, and founder approval are not established.",
+        "The w17-s1 circlet is a plain visual placeholder; exact Surtur crown design is not established and the generated shape may read more like a circlet than a crown.",
+        "The w17-s4 recognition moment is represented by two anonymous figures facing each other; exact choreography and staging are not established.",
+        "Camera, sound and interaction details remain draft specifications; no WebGL, executed camera movement, playable interaction, framebuffer evidence, or audio asset is included."
+      ],
+      "disposition": "PROPOSED_DIRECTION_HOLD",
+      "approval": "NONE",
+      "production_imported": false
+    },
+    {
+      "id": "w17-s4",
+      "unit": "w17",
+      "path_number": 17,
+      "title": "Thor: Ragnarok",
+      "kind": "observation",
+      "source_beat": "Thor recognizes his opponent",
+      "location_cue": "Arena",
+      "filename": "w17-s4.png",
+      "sha256": "b71226a2bba51aa04529f38b700d2f7157afecc0526449e06d007cef10f182b4",
+      "size_bytes": 2318294,
+      "dimensions_px": [
+        1672,
+        941
+      ],
+      "format": "PNG",
+      "mode": "RGB",
+      "prompt": "Create a polished cinematic stylized digital diorama-node illustration, wide 16:9, for the source beat “Thor recognizes his opponent.” Show exactly two anonymous adult figures on a broad open floating circular platform. Both are fully visible and fully inside the disk. They face one another at a measured distance. One figure has just paused and turned their head toward the other, suggesting recognition; the other stands still. Keep faces unreadable, proportions generic, and clothing plain unbranded charcoal and muted earth tones. No actor likeness, blonde hero styling, long hair signature, armor, weapons, hammer, shield, emblems, or costume-specific design. Do not imply combat or add choreography beyond the recognition beat. The source location cue is Arena, but the set study is provisional and not an exact arena: no architecture, walls, audience, stands, banners, signs, or landmarks. Use only a restrained neutral stone surface on the platform. Compose from a three-quarter elevated angle with a broad, horizontal, open-top floating circular cutaway as the main shape; thick rocky sidewall clearly visible. Crisp cyan illumination on the left rim and warm gold illumination on the right. Fine sculpted surface, premium cinematic miniature art direction, dramatic studio rim lighting, controlled shadows, sharp focus. Center the entire platform against a perfectly flat solid #050811 background with generous dark margin. No gradient, vignette, upright ring, arch, dome, tunnel, cloche, flags, national or religious symbols, logos, readable text, watermark, or extra figures. Source-guided visual proposal only, not a verified film frame or exact set.",
+      "generation_method": "Built-in image_gen tool; raster concept illustration; no source image used as a generation input.",
+      "source_mapping": {
+        "cinematic_index": {
+          "file": "docs/preproduction/CINEMATIC_INDEX.json",
+          "pointer": "/events/w17-s4",
+          "source_page": 27,
+          "source_url": "https://en.wikipedia.org/wiki/Thor:_Ragnarok#Plot",
+          "art_at_source_commit": []
+        },
+        "R7_event_bill_of_materials": {
+          "event_id": "w17-s4",
+          "title": "Thor: Ragnarok",
+          "source_unit": "w17",
+          "source_page": "27",
+          "event": "Thor recognizes his opponent",
+          "location": "Arena",
+          "primary_asset": "set_arena",
+          "existing_assets": "set_arena",
+          "model_status": "BLOCKING_ONLY",
+          "geometry_requirement": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+          "character_rig_status": "REVIEW_REQUIRED",
+          "animation_status": "UNBUILT",
+          "state_status": "REVIEW_REQUIRED",
+          "art_status": "NOT_APPROVED",
+          "priority": "P2"
+        },
+        "R15_scene_contract": {
+          "source_detail": "Thor recognizes his opponent",
+          "source_cue": "Arena",
+          "location": "Arena",
+          "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+          "model_status": "BLOCKING_ONLY",
+          "visible_set_policy": "Provisional study set_arena; not an exact set. Preview in production mode only.",
+          "opening_frame": "Begin with context visible and discovery marker concealed. Proposed context: Arena.",
+          "camera_movement": "Dolly to the candidate evidence zone; switch from obscured to visible only after consent. R5 blocking direction: Oblique wide, then controlled dolly; isolate the discovered object or evidence marker for “Thor recognizes his opponent”; hold the revealed state; expose source and related decisions.",
+          "hold_frame": "Hold on the evidence; distinguish observed fact from interpretation. Source focus: Thor recognizes his opponent.",
+          "atmosphere": "Small light shift on reveal; never use color alone.",
+          "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+          "exit_transition": "Companion observation gallery only; Next → w17-s5. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination). Never insert into recap chronology without editorial review.",
+          "build_requirements": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+          "next": "w17-s5",
+          "previous": "w17-s3",
+          "return": "w17",
+          "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+          "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed."
+        },
+        "R6_scene_record": {
+          "source_detail": "Thor recognizes his opponent",
+          "source_cue": "Arena",
+          "location": "Arena",
+          "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+          "model_status": "BLOCKING_ONLY",
+          "visible_set_policy": "Provisional study set_arena; not an exact set. Preview in production mode only.",
+          "camera_blocking": {
+            "style": "Reveal / discovery",
+            "duration_seconds": 5.0,
+            "easing": "smoothstep",
+            "lens_fov_deg": 47,
+            "keyframes": [
+              {
+                "time": 0,
+                "azimuth_rad": 0.6,
+                "elevation_rad": 0.35,
+                "distance_radius": 2.3,
+                "target_normalized": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "time": 3.25,
+                "azimuth_rad": 0.82,
+                "elevation_rad": 0.18,
+                "distance_radius": 1.0,
+                "target_normalized": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "time": 5.0,
+                "azimuth_rad": 0.82,
+                "elevation_rad": 0.18,
+                "distance_radius": 1.0,
+                "target_normalized": [
+                  0,
+                  0,
+                  0
+                ]
+              }
+            ],
+            "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+            "reduced_motion": "Cut directly to final keyframe."
+          },
+          "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+          "atmosphere": "Small light shift on reveal; never use color alone.",
+          "next": "w17-s5",
+          "previous": "w17-s3",
+          "return": "w17"
+        }
+      },
+      "source_citations": [
+        {
+          "file": "docs/preproduction/CINEMATIC_INDEX.json",
+          "pointer": "/events/w17-s4",
+          "claim": "Source title, event ID/detail, location cue, page and art assignment."
+        },
+        {
+          "file": "data/R7_event_bill_of_materials.csv",
+          "line": 297,
+          "claim": "R7 source beat, location cue, model status, required scene work and art approval status."
+        },
+        {
+          "file": "data/R15_scene_contracts.json",
+          "line": 55626,
+          "claim": "R15 set-identity policy, blocking, visitor action, camera, transition and audio direction."
+        },
+        {
+          "file": "data/r6_shooting_registry.json",
+          "line": 36078,
+          "claim": "R6 source shooting direction and camera/interaction draft."
+        },
+        {
+          "file": "docs/PRODUCTION_BIBLE.md",
+          "lines": "4, 7-12, 36-43",
+          "claim": "Source fidelity, no generic-set identity claims, visual QA and approval gates."
+        }
+      ],
+      "available_reference_previews": [
+        {
+          "file": "qa/r5/set_arena.png",
+          "use": "R5 model-study preview for reviewer context only; not used as generation input or treated as verified scene geometry."
+        }
+      ],
+      "camera_sequence": {
+        "status": "SOURCE_DRAFT_NOT_EXECUTED",
+        "r15_camera_status": "BOUNDS_BLOCKING_DRAFT",
+        "blocking": {
+          "style": "Reveal / discovery",
+          "duration_seconds": 5.0,
+          "easing": "smoothstep",
+          "lens_fov_deg": 47,
+          "keyframes": [
+            {
+              "time": 0,
+              "azimuth_rad": 0.6,
+              "elevation_rad": 0.35,
+              "distance_radius": 2.3,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 3.25,
+              "azimuth_rad": 0.82,
+              "elevation_rad": 0.18,
+              "distance_radius": 1.0,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 5.0,
+              "azimuth_rad": 0.82,
+              "elevation_rad": 0.18,
+              "distance_radius": 1.0,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+          "reduced_motion": "Cut directly to final keyframe."
+        },
+        "transition": "CUT_AFTER_READY",
+        "collision_certified": false,
+        "note": "Camera keyframes are sourced draft blocking only; not executed or collision tested in this image-only wave."
+      },
+      "visitor_interaction": {
+        "source_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+        "next": "w17-s5",
+        "previous": "w17-s3",
+        "transition": "Companion observation gallery only; Next → w17-s5. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination). Never insert into recap chronology without editorial review.",
+        "implementation_status": "SPECIFICATION_REFERENCE_ONLY; no code or interaction changed."
+      },
+      "audio_direction": {
+        "source": "Small light shift on reveal; never use color alone.",
+        "audio_asset_created": false
+      },
+      "exact_background_sample_rgb": {
+        "top_left": [
+          1,
+          4,
+          11
+        ],
+        "top_right": [
+          2,
+          4,
+          12
+        ],
+        "bottom_left": [
+          1,
+          5,
+          9
+        ],
+        "bottom_right": [
+          1,
+          6,
+          12
+        ]
+      },
+      "exact_corners_match_050811": false,
+      "visual_inspection": {
+        "full_size_manual_review": true,
+        "flags_national_or_religious_symbols": "NONE_OBSERVED",
+        "logos_readable_text_watermarks": "NONE_OBSERVED",
+        "extra_people": "NONE_OBSERVED",
+        "horizontal_open_top_platform": "PASS",
+        "thick_rocky_sidewall": "PASS",
+        "cyan_left_gold_right_rim": "PASS",
+        "upright_enclosure": "NONE_OBSERVED",
+        "all_subjects_within_disk": "PASS",
+        "background": "Near-black and visually flat; sampled values are recorded above and do not exactly match #050811 RGB."
+      },
+      "limitations": [
+        "Provisional study set_arena; not an exact set. Preview in production mode only.",
+        "Source beat is preserved at a high level; pose, prop form, and detailed appearance are interpretive and not confirmed by a source frame.",
+        "Generated silhouettes/clothing may still imply character likeness or costume; exact likeness, costume fidelity, rights, and founder approval are not established.",
+        "The w17-s1 circlet is a plain visual placeholder; exact Surtur crown design is not established and the generated shape may read more like a circlet than a crown.",
+        "The w17-s4 recognition moment is represented by two anonymous figures facing each other; exact choreography and staging are not established.",
+        "Camera, sound and interaction details remain draft specifications; no WebGL, executed camera movement, playable interaction, framebuffer evidence, or audio asset is included."
+      ],
+      "disposition": "PROPOSED_DIRECTION_HOLD",
+      "approval": "NONE",
+      "production_imported": false
+    }
+  ],
+  "batchStatus": "HELD_FOR_INDEPENDENT_REVIEW",
+  "productionModified": false,
+  "productionApprovalGranted": false,
+  "webgl_evidence": "NOT_GENERATED; this checkpoint contains raster proposals only."
+}
