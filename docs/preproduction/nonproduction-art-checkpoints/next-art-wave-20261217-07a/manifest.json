@@ -1,0 +1,139 @@
+{
+  "batch": "next-art-wave-20261217-07a",
+  "created": "2026-12-17",
+  "scope": "Checkpoint-only source-guided proposals; no production import.",
+  "style": "Cinematic circular diorama; cyan and gold rim; pure #050811 target background; no flags, national/religious symbols, logos or text.",
+  "records": [
+    {
+      "id": "w65-s4",
+      "filename": "w65-s4.png",
+      "prompt": "Create a cinematic stylized 3D digital diorama image, widescreen 16:9. A single carefully composed, close, anonymous gesture: an adult masked vigilante in a plain dark red-and-blue fabric suit gently offers a simple unmarked red fabric face mask to a small child, shown only as unidentifiable silhouettes and hands; center the offered mask and the two hands so the story action is immediately readable. No facial likeness, no web pattern, no emblems, no logos, no text, no weapons, no damage, no bystanders. Use an abstract featureless neutral studio ground, explicitly no bridge, no road, no city, no environmental geometry, because location is not verified. Stage this as a small sculpted relief on a floating circular cutaway platform with a thin crisp cyan rim on one side and warm gold rim on the other, detailed but restrained surface sculpting, soft subsurface scattering on hands, dramatic cyan and gold studio rim lighting, rich cinematic shadows. Isolated centered composition on a pure solid #050811 background with generous clean margin, sharp focus, premium 3D UI asset aesthetic. Make the gesture warm and humane, not action-heroic. This is a provisional source-guided proposal image, not a verified film frame.",
+      "rationale": "R15 identifies the exact beat as “Peter gives a child his mask” and names Bridge but explicitly requires a neutral slate and forbids asserting bridge geometry. R5 names the same beat and asks for eye-level framing and a lateral move toward a decision marker; this still proposes only the handoff gesture, with no bridge or invented action. R6 carries the same neutral-slate/no-location-geometry policy. Anonymous cropped figures and a plain mask avoid unsupported likeness, costume emblem, and bridge details.",
+      "sources": [
+        {
+          "file": "production/data/R15_scene_contracts.json",
+          "lines": "293720-293745",
+          "claim": "Source detail and location; visible_set_policy neutral slate only, no location geometry."
+        },
+        {
+          "file": "reference/R5_reference/DIRECTORS_BIBLE.md",
+          "lines": "17518-17524",
+          "claim": "Named beat and proposed camera direction; no new fact without permission."
+        },
+        {
+          "file": "reference/Loreverse_R6_Shooting/shooting_registry.json",
+          "lines": "167772-167825",
+          "claim": "R6 source scene, neutral-set policy, and proposed camera framing."
+        }
+      ],
+      "limitations": [
+        "R15 marks this event RULE_GENERATED_BLOCKING_DRAFT with MISSING_NAMED_OR_SPECIAL_SET; no bridge geometry is shown.",
+        "Generated adult is a generic silhouette and does not establish Peter likeness or screen costume.",
+        "The mask is an unmarked red fabric form; exact mask design is unverified.",
+        "This is an illustrative source-guided proposal, not a film frame, approved event state, or approved artwork.",
+        "Still requires independent source-fidelity, rights, and founder review."
+      ],
+      "dimensions_px": [
+        1672,
+        941
+      ],
+      "format": "PNG",
+      "corner_pixels_rgb": {
+        "(0, 0)": [
+          1,
+          2,
+          10
+        ],
+        "(1671, 0)": [
+          1,
+          2,
+          10
+        ],
+        "(0, 940)": [
+          1,
+          4,
+          10
+        ],
+        "(1671, 940)": [
+          1,
+          3,
+          11
+        ]
+      },
+      "sha256": "95aba7a00ea0b263cc4eee228470059caf53a706e23ef9a399399070933642a6",
+      "size_bytes": 1978202,
+      "disposition": "PROPOSED_DIRECTION_HOLD",
+      "approval": "NONE"
+    },
+    {
+      "id": "w40.3-s1",
+      "filename": "w40.3-s1.png",
+      "prompt": "Cinematic stylized 3D digital diorama, widescreen 16:9. Depict the source-grounded moment “A phone call breaks Sam’s cover” as a restrained close composition: an anonymous adult Black man in a dark, unbranded outfit pauses as a generic smartphone rings in his hand; phone screen is completely dark and blank, no readable text or icons. Let the phone and his still hand dominate, with only a partial, non-identifiable jaw/shoulder in shallow focus to imply his controlled reaction. Place the gesture on a minimal neutral circular platform, no bar interior, no furnishings, no bottles, no urban details; the exact set geometry is not verified. No costume insignia, no recognizable likeness, no flags, no logos, no text, no weapons. Floating circular cutaway platform with fine sculpted material and crisp luminous cyan-and-gold rim, dramatic studio rim lights, soft subsurface scattering on hands, cinematic shadow and warm/cool contrast. Pure solid #050811 background, centered composition with spacious margin, sharp focus, premium 3D UI asset aesthetic. The image is a source-guided proposal, not a verified television frame or exact blocking.",
+      "rationale": "R15/R6 identify the beat as “A phone call breaks Sam’s cover”, place the cue at a bar, and require a provisional, non-exact study set with no invented choreography. R5 asks for wide spatial orientation around an action marker and forbids invented choreography. This close phone-and-hand study preserves the interruption cue without screen text, furnishing, bar geometry, or recognizable likeness.",
+      "sources": [
+        {
+          "file": "production/data/R15_scene_contracts.json",
+          "lines": "147068-147095",
+          "claim": "Source beat, bar cue, provisional set and no invented action/audio."
+        },
+        {
+          "file": "reference/R5_reference/DIRECTORS_BIBLE.md",
+          "lines": "8836-8842",
+          "claim": "Named beat; no invented choreography; source reveal."
+        },
+        {
+          "file": "reference/Loreverse_R6_Shooting/shooting_registry.json",
+          "lines": "86723-86749",
+          "claim": "R6 source scene, provisional-set policy, and no invented choreography."
+        }
+      ],
+      "limitations": [
+        "R15 marks the blocking BLOCKING_ONLY, and the `set_diner` study is explicitly not an exact set. The image therefore omits bar geometry.",
+        "Sam is represented only by a generic cropped figure; no likeness or costume is asserted.",
+        "Phone-call event is suggested by an unbranded blank-screen handset; no screen content, caller, or specific choreography is shown.",
+        "This is not a verified television frame, approved event state, or approved artwork.",
+        "Still requires independent source-fidelity, rights, and founder review."
+      ],
+      "dimensions_px": [
+        1672,
+        941
+      ],
+      "format": "PNG",
+      "corner_pixels_rgb": {
+        "(0, 0)": [
+          3,
+          3,
+          3
+        ],
+        "(1671, 0)": [
+          2,
+          4,
+          11
+        ],
+        "(0, 940)": [
+          1,
+          6,
+          11
+        ],
+        "(1671, 940)": [
+          1,
+          6,
+          12
+        ]
+      },
+      "sha256": "5c010c966084347dda3b456d0fb49199349160aadad29ebe05cd2fa8217c85ba",
+      "size_bytes": 1595085,
+      "disposition": "PROPOSED_DIRECTION_HOLD",
+      "approval": "NONE"
+    }
+  ],
+  "excluded_event_ids": [
+    "w22-13",
+    "w35-s8",
+    "w51.2-s1",
+    "w44.5-s1",
+    "w17-8",
+    "w39.9-4",
+    "w39.4-4"
+  ]
+}

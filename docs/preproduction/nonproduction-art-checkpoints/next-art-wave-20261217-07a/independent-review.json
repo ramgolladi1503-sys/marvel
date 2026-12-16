@@ -1,0 +1,59 @@
+{
+  "wave": "07a",
+  "reviewerRole": "Independent parent-agent full-size source-fidelity review",
+  "reviewDate": "2026-12-17",
+  "productionModified": false,
+  "productionApprovalGranted": false,
+  "scope": ["Verify candidate SHA-256 and dimensions", "Compare imagery with exact R15/R5/R6 beat and location constraints", "Inspect visible flags, symbols, logos, text and sampled border pixels"],
+  "evidence": {
+    "manifest": "/Users/madhuram/Projects/Loreverse-checkpoints/next-art-wave-20261217-07a/manifest.json",
+    "canonicalSources": [
+      "/Volumes/TradeBot/marvel universe/work/Loreverse_Codex_Handoff/production/data/R15_scene_contracts.json",
+      "/Volumes/TradeBot/marvel universe/work/Loreverse_Codex_Handoff/production/docs/preproduction/CINEMATIC_VISUAL_BRIEFS.json",
+      "/Volumes/TradeBot/marvel universe/work/Loreverse_Codex_Handoff/production/docs/preproduction/CINEMATIC_ART_QUEUE.json",
+      "/Volumes/TradeBot/marvel universe/work/Loreverse_Codex_Handoff/reference/R5_reference/DIRECTORS_BIBLE.md",
+      "/Volumes/TradeBot/marvel universe/work/Loreverse_Codex_Handoff/reference/Loreverse_R6_Shooting/shooting_registry.json"
+    ],
+    "methods": ["full-size visual inspection", "SHA-256", "sips dimensions", "Tesseract OCR", "PIL border-pixel sampling"]
+  },
+  "candidates": [
+    {
+      "eventId": "w65-s4",
+      "file": "w65-s4.png",
+      "sha256": "95aba7a00ea0b263cc4eee228470059caf53a706e23ef9a399399070933642a6",
+      "dimensions": [1672, 941],
+      "integrity": "PASS",
+      "sourceFit": "R15 beat is Peter gives a child his mask and requires neutral slate with no location geometry; R5/R6 permit the decision-marker handoff framing. The image shows anonymous cropped hands passing a plain mask, with no bridge geometry.",
+      "limitations": ["The red-and-blue garment implies a costume palette not established by this event-specific contract; exact garment/mask design is unverified.", "The child is represented only by hands and sleeves; source identity/staging is not visible enough to verify.", "This is a static proposal, not verified film blocking or an approved scene state."],
+      "visualPolicy": {
+        "flagsNationalOrReligiousSymbols": "NONE_OBSERVED",
+        "logosOrReadableText": "NONE_OBSERVED; OCR returned no text",
+        "watermarks": "NONE_OBSERVED",
+        "exactBackgroundHex050811": false,
+        "cornerRGB": [[1,2,10],[1,2,10],[1,4,10],[1,3,11]]
+      },
+      "decision": "HOLD_NOT_APPROVED",
+      "reason": "The core handoff reads and respects the no-location-geometry rule, but costume color is unsupported and the outer background does not equal #050811."
+    },
+    {
+      "eventId": "w40.3-s1",
+      "file": "w40.3-s1.png",
+      "sha256": "5c010c966084347dda3b456d0fb49199349160aadad29ebe05cd2fa8217c85ba",
+      "dimensions": [1672, 941],
+      "integrity": "PASS",
+      "sourceFit": "R15/R5/R6 identify a phone call that breaks Sam's cover at a bar, forbid invented choreography and require only a provisional non-exact study set. The image uses a generic cropped figure and unbranded blank-screen phone; it asserts no bar geometry or caller/action detail.",
+      "limitations": ["The crop does not itself establish that the event occurs at a bar; context is conveyed only by title/source metadata.", "The visible jaw/hand could still be interpreted as a likeness and needs human review.", "The image is not a verified television frame or approved event state."],
+      "visualPolicy": {
+        "flagsNationalOrReligiousSymbols": "NONE_OBSERVED",
+        "logosOrReadableText": "NONE_OBSERVED; OCR returned no text",
+        "watermarks": "NONE_OBSERVED",
+        "exactBackgroundHex050811": false,
+        "cornerRGB": [[3,3,3],[2,4,11],[1,6,11],[1,6,12]]
+      },
+      "decision": "HOLD_NOT_APPROVED",
+      "reason": "Source beat is conveyed conservatively, but it omits environmental context, has a potentially recognizable partial face, and misses exact #050811."
+    }
+  ],
+  "batchDecision": "HOLD_BOTH; DO_NOT_IMPORT",
+  "limitations": ["This review is not rights clearance, founder approval, or production-release authorization.", "OCR and visual inspection may miss very small marks."]
+}

@@ -1,0 +1,47 @@
+{
+  "wave": "07b",
+  "scope": "paths 69–137",
+  "style": "cinematic circular diorama with cyan/gold rim on pure #050811",
+  "records": [
+    {
+      "eventId": "w70-s1",
+      "file": "w70-s1.png",
+      "sha256": "017665f19b72dee1b9e2641ff3aef6320a8ec9e8add5b303184d6ba64965a9c9",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "sourceBeat": "Wade meets Vanessa",
+      "sourceCue": "Bar",
+      "sourceFiles": [
+        "data/R15_scene_contracts.json",
+        "docs/preproduction/CINEMATIC_VISUAL_BRIEFS.json",
+        "docs/preproduction/CINEMATIC_ART_QUEUE.json"
+      ],
+      "prompt": "Create a cinematic stylized 3D digital diorama image, not a flat background. Event w70-s1, source beat 'Wade meets Vanessa', source cue and location only 'Bar'; exact period/set staging is unverified. Depict a compact floating circular cutaway platform with a warm, modest bar interior: a few small tables, bar counter, soft amber practical light, two adult figures in a quiet first meeting across a small gap. Keep figures generalized and non-identifiable, avoid costume replicas, exact actor likeness, brand labels, bottles with text, signs or logos. No violence or weapons. Smooth sculpted geometry, rich tactile materials and subtle subsurface scattering, cinematic depth and crisp cyan/gold glowing rim around the circular platform. Isolated centered composition on a pure solid #050811 background, sharp focus, no text, no flags or national symbols, 16:9, high resolution. The image is a proposal and must not imply verified exact bar architecture.",
+      "decision": "HOLD_SOURCE_FIDELITY_REVIEW",
+      "approval": "NONE",
+      "limitations": "HOLD: generated facial features may read as recognizable actors despite generalized prompt; bar layout and exact period are unverified; no verified exact set. Full-size inspection found no visible flags, legible text, or logos. Separate independent review required."
+    },
+    {
+      "eventId": "w83-s2",
+      "file": "w83-s2.png",
+      "sha256": "0bf3d664ae937278516b1b6b04f33cc8abd2888549808f9b268f1f60eaec0290",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "sourceBeat": "Miles’s parents attend a meeting",
+      "sourceCue": "School",
+      "sourceFiles": [
+        "data/R15_scene_contracts.json",
+        "docs/preproduction/CINEMATIC_VISUAL_BRIEFS.json",
+        "docs/preproduction/CINEMATIC_ART_QUEUE.json"
+      ],
+      "prompt": "Create a cinematic stylized 3D digital diorama image, not a flat background. Event w83-s2, source beat 'Miles's parents attend a meeting', source cue/location only 'School'; room and participants are unverified. Show a restrained school meeting scene on a floating circular cutaway platform: generic quiet classroom/community room, table and chairs, two adult parent figures seated together listening to a small group represented only by a couple of indistinct silhouettes. Keep all people generalized, no exact actor likeness or costume replication. Avoid signage, writing, maps, emblems, flags, national symbols, or logos. Smooth sculpted geometry and materials, cinematic cyan/gold rim lighting with crisp luminous circular platform edge. Centered on pure solid #050811 background, sharp focus, no text, 16:9, high resolution. Keep school architecture generic and clearly concept art, not a verified location.",
+      "decision": "HOLD_SOURCE_FIDELITY_REVIEW",
+      "approval": "NONE",
+      "limitations": "HOLD: room architecture and other attendees are interpretive; no exact school/meeting layout is confirmed. Figures are generic. Full-size inspection found no visible flags, legible text, or logos. Separate independent review required."
+    }
+  ]
+}

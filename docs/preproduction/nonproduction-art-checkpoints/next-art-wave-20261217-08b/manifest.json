@@ -1,0 +1,62 @@
+{
+  "wave": "08b",
+  "scope": "Paths 69-137; one source-guided proposal; checkpoint only",
+  "created": "2026-12-17",
+  "style": "Cinematic circular cutaway diorama with cyan/gold rim on #050811",
+  "records": [
+    {
+      "eventId": "w83-s5",
+      "file": "w83-s5.png",
+      "promptFile": "w83-s5.prompt.txt",
+      "sha256": "66f05c7ad586b7731026f70255589894d580075d65a154b16744263bf74ee566",
+      "dimensions": [1672, 941],
+      "sourceBeat": "Gwen reconciles with her father",
+      "sourceLocation": "Apartment",
+      "sourceStatus": "DIRECTION_PROPOSAL; R15 source policy says provisional study set, not exact apartment set",
+      "prompt": "Two anonymous figures speak across an open space in a modest generic apartment living room; no exact layout, likeness, costume, furniture placement or staging is asserted. Circular cutaway with cyan and gold rim on #050811; no flags/symbols/logos/text.",
+      "evidence": [
+        {
+          "file": "production/data/R15_scene_contracts.json",
+          "eventId": "w83-s5",
+          "claim": "Source beat is Gwen reconciles with her father; location is Apartment; visible set is provisional and not exact."
+        },
+        {
+          "file": "production/docs/preproduction/CINEMATIC_VISUAL_BRIEFS.json",
+          "eventId": "w83-s5",
+          "claim": "Brief proposes Gwen and her father speaking with space between them; exact positions require confirmation."
+        },
+        {
+          "file": "reference/R5_reference/DIRECTORS_BIBLE.md",
+          "line": 21634,
+          "claim": "R5 suggests wide setting or neutral slate and small approach to the evidence marker; no exact staging provided."
+        },
+        {
+          "file": "reference/Loreverse_R6_Shooting/shooting_registry.json",
+          "eventId": "w83-s5",
+          "claim": "Retains R5 camera constraints and source-linked interaction; no exact set established."
+        }
+      ],
+      "visualInspection": {
+        "fullSize": true,
+        "flagsNationalOrReligiousSymbols": "NONE_OBSERVED",
+        "logosOrReadableText": "NONE_OBSERVED; OCR returned no text",
+        "watermarks": "NONE_OBSERVED",
+        "dimensionsVerified": true,
+        "hashVerified": true,
+        "sampledCornerRGB": [[2,5,14],[2,5,15],[2,7,13],[1,6,13]],
+        "exactBackgroundHex050811": false
+      },
+      "limitations": [
+        "Facial details and clothing may imply character likeness or specific characterization; not reviewed or approved.",
+        "Room architecture, furnishings, participant positions, and exact blocking are interpretive.",
+        "Generated output is a still proposal, not a verified source frame, 3D editable model, or approved event state.",
+        "Rights, source fidelity, and founder review remain required."
+      ],
+      "decision": "PROPOSED_DIRECTION_HOLD",
+      "approval": "NONE"
+    }
+  ],
+  "productionModified": false,
+  "productionApprovalGranted": false,
+  "batchStatus": "HELD_FOR_INDEPENDENT_REVIEW"
+}

@@ -1,0 +1,140 @@
+{
+  "batch": "next-art-wave-20261217-08a",
+  "scope": "Source-guided proposal images; checkpoint only, not imported.",
+  "style": "Circular 3D diorama, cyan/gold rim, near-black #050811 target; no flags, national/religious symbols, logos, readable text.",
+  "records": [
+    {
+      "eventId": "w33-s6",
+      "filename": "w33-s6.png",
+      "prompt": "Premium stylized 3D digital diorama, widescreen 16:9. A calm conversation between two adult fictional characters in a modest, generic hospital room: a broad-shouldered man with soft blue fur and dark civilian clothes speaks gently with an adult woman in a simple dark teal jacket. Both are fully clothed, relaxed, and at eye level; no procedure, tools, injury, signage, or text. The set is only a provisional generic room slice with a plain wall and soft neutral window light, no distinctive architecture, no exact movie layout, no logos, no flags, no symbols, no readable writing, no actor likeness. Composition centers the two figures and their attentive expressions on a floating circular cutaway diorama platform, fully visible, cyan glowing edge on one side and warm gold edge on the other. Smooth sculpted geometry, fine material texture, subtle subsurface scattering, dramatic but gentle cyan/gold studio rim lighting, cinematic shadows. Pure solid #050811 background, generous dark margin, sharp focus, premium 3D asset aesthetic. This is a proposed illustration of a conversation, not a verified film frame.",
+      "rationale": "The source event names Beast examining Monica and supplies Hospital as its cue/location. R5/R6 constrain the moment to a conversation, permit a wide scene or neutral slate, and say the hospital set is provisional rather than exact. The prompt therefore uses only a generic hospital room and an adult-to-adult conversation; it adds no procedure, diagnosis, or distinct room details.",
+      "sources": [
+        {
+          "file": "production/data/R15_scene_contracts.json",
+          "lines": "111258-111284",
+          "claim": "Event ID, cast/action, hospital cue/location, provisional set, and no inferred motion."
+        },
+        {
+          "file": "reference/R5_reference/DIRECTORS_BIBLE.md",
+          "lines": "6712-6718",
+          "claim": "Conversation-focused staging; generic wide setting or neutral slate; proposed marker reveal."
+        },
+        {
+          "file": "reference/Loreverse_R6_Shooting/shooting_registry.json",
+          "lines": "66921-66949",
+          "claim": "R6 source beat, provisional hospital set, visitor reveal, and build gates."
+        }
+      ],
+      "limitations": [
+        "R15/R6 mark this BLOCKING_ONLY and the hospital as a provisional set, not an exact film location.",
+        "Generated faces and clothes are not verified actor likeness or exact costumes.",
+        "The image depicts a conversation, not a medical procedure or diagnosis.",
+        "It is a proposed source-guided illustration, not a verified film frame or approved event state.",
+        "Requires separate source-fidelity, rights, and founder review."
+      ],
+      "dimensions_px": [
+        1672,
+        941
+      ],
+      "format": "PNG",
+      "corner_pixels_rgb": {
+        "(0, 0)": [
+          2,
+          7,
+          15
+        ],
+        "(1671, 0)": [
+          3,
+          6,
+          16
+        ],
+        "(0, 940)": [
+          1,
+          6,
+          12
+        ],
+        "(1671, 940)": [
+          2,
+          7,
+          15
+        ]
+      },
+      "sha256": "5837f96c6a0eeb4451bb330cb77ae91c3e320a01535a8e7176741e0ce9ddea3b",
+      "size_bytes": 2048871,
+      "disposition": "PROPOSED_DIRECTION_HOLD",
+      "approval": "NONE"
+    },
+    {
+      "eventId": "w56-s4",
+      "filename": "w56-s4.png",
+      "prompt": "Premium cinematic stylized 3D digital diorama, widescreen 16:9. Show two clearly adult fictional figures in a quiet romantic moment in a generic rain-dark alley: an adult woman gently kisses an adult masked man while she steadies him; they are fully clothed, no sexualized pose. The man’s face is covered by a plain red fabric mask with simple blank eye shapes, no web pattern, no emblem, no logo; clothing is understated dark red and deep blue panels with no symbols, no flag-like pattern. The woman wears a muted charcoal coat. Use only provisional generic alley cues: a short neutral brick wall segment and wet paving, softly abstract, no landmarks, signs, vehicles, or exact movie set details. The alley label is source-provided; exact geometry is not verified. Compose as a small floating circular cutaway platform with crisp cyan rim on one edge and warm gold on the other, smooth geometric sculpting, believable materials, subtle subsurface scattering, dramatic cyan/gold studio rim light, cinematic rain sheen and controlled shadows. Pure solid #050811 background, centered with generous margin and full platform visible, sharp focus, premium 3D UI asset aesthetic. No readable text, flags, national/religious symbols, logos, weapons, or watermark. This is a proposed source-guided illustration, not an approved or verified film frame.",
+      "rationale": "The source record explicitly names “MJ kisses a masked Peter” and the Alley cue/location. R5/R6 specify a BLOCKING_ONLY scene with a provisional `set_street`, not an exact set. The image therefore depicts the stated adult pair and action on a generic alley slice without landmarks, signage, or asserted film-specific geometry.",
+      "sources": [
+        {
+          "file": "production/data/R15_scene_contracts.json",
+          "lines": "271084-271110",
+          "claim": "Event ID, named adult pair/action, alley cue/location, provisional set."
+        },
+        {
+          "file": "reference/R5_reference/DIRECTORS_BIBLE.md",
+          "lines": "16160-16166",
+          "claim": "Source beat, wide scene or neutral slate, proposed slow arc."
+        },
+        {
+          "file": "reference/Loreverse_R6_Shooting/shooting_registry.json",
+          "lines": "155244-155273",
+          "claim": "R6 source beat, set policy, and no exact location assertion."
+        }
+      ],
+      "limitations": [
+        "R15/R6 mark this BLOCKING_ONLY and the alley geometry provisional, not a verified film set.",
+        "Generated faces, clothing, and mask construction are not verified likeness or exact screen costume.",
+        "Image shows a gentle adult kiss; no other action is implied.",
+        "It is a proposed source-guided illustration, not a verified film frame or approved event state.",
+        "Requires separate source-fidelity, rights, and founder review."
+      ],
+      "dimensions_px": [
+        1672,
+        941
+      ],
+      "format": "PNG",
+      "corner_pixels_rgb": {
+        "(0, 0)": [
+          3,
+          6,
+          16
+        ],
+        "(1671, 0)": [
+          3,
+          6,
+          15
+        ],
+        "(0, 940)": [
+          2,
+          7,
+          14
+        ],
+        "(1671, 940)": [
+          2,
+          8,
+          16
+        ]
+      },
+      "sha256": "075610b473b54a415edabf71ffd781ee8ea86f8e6a630575b809722c442338d5",
+      "size_bytes": 1861232,
+      "disposition": "PROPOSED_DIRECTION_HOLD",
+      "approval": "NONE"
+    }
+  ],
+  "excluded_ids": [
+    "w22-13",
+    "w35-s8",
+    "w51.2-s1",
+    "w44.5-s1",
+    "w17-8",
+    "w39.9-4",
+    "w39.4-4",
+    "w65-s4",
+    "w40.3-s1"
+  ]
+}

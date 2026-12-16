@@ -1,0 +1,75 @@
+{
+  "wave": "07b",
+  "reviewerRole": "Independent parent-agent full-size source-fidelity review",
+  "reviewDate": "2026-12-17",
+  "productionModified": false,
+  "productionApprovalGranted": false,
+  "scope": [
+    "Verify manifest paths, SHA-256 hashes, pixel dimensions, and full-size visual content",
+    "Compare each candidate to the R15 contract, visual brief, and art-queue source fields",
+    "Inspect flags, national/religious symbols, logos, readable text, and border pixels"
+  ],
+  "evidence": {
+    "sourceFiles": [
+      "/Volumes/TradeBot/marvel universe/work/Loreverse_Codex_Handoff/production/data/R15_scene_contracts.json",
+      "/Volumes/TradeBot/marvel universe/work/Loreverse_Codex_Handoff/production/docs/preproduction/CINEMATIC_VISUAL_BRIEFS.json",
+      "/Volumes/TradeBot/marvel universe/work/Loreverse_Codex_Handoff/production/docs/preproduction/CINEMATIC_ART_QUEUE.json"
+    ],
+    "inspectionTools": ["full-size visual inspection", "SHA-256", "sips dimensions", "Tesseract OCR", "PIL pixel samples"]
+  },
+  "images": [
+    {
+      "eventId": "w70-s1",
+      "file": "w70-s1.png",
+      "sha256": "017665f19b72dee1b9e2641ff3aef6320a8ec9e8add5b303184d6ba64965a9c9",
+      "dimensions": [1672, 941],
+      "hashAndDimensions": "PASS",
+      "sourceCue": "Bar; Wade meets Vanessa",
+      "sourceFit": "The image clearly depicts two adults meeting across a table in a bar, consistent with the high-level beat and supplied location cue. R15 explicitly marks the set as provisional/not exact, calls for confirming location/era/continuity, and says no event-specific state is certified.",
+      "limitations": [
+        "Detailed bar design, bottle/glass shelving, furniture, plants, windows, and period styling are unsupported by the contract and brief.",
+        "The two highly detailed faces/hair/wardrobe could read as recognizable film actors despite a generic prompt; this needs likeness review.",
+        "No source reference establishes this exact room or physical blocking."
+      ],
+      "visualPolicy": {
+        "flagsOrNationalSymbols": "NONE_OBSERVED",
+        "religiousSymbols": "NONE_OBSERVED",
+        "logosOrReadableText": "NONE_OBSERVED; OCR returned no text",
+        "watermarks": "NONE_OBSERVED",
+        "exactBackgroundHex050811": false,
+        "sampledBorderPixelsRGB": [[2,6,14],[2,6,13],[1,7,12],[1,8,14],[0,5,10],[1,5,11]]
+      },
+      "decision": "HOLD_NOT_APPROVED",
+      "reason": "Plausible broad beat but significant unverified set detail and possible actor likeness; non-exact background also misses the stated style target."
+    },
+    {
+      "eventId": "w83-s2",
+      "file": "w83-s2.png",
+      "sha256": "0bf3d664ae937278516b1b6b04f33cc8abd2888549808f9b268f1f60eaec0290",
+      "dimensions": [1672, 941],
+      "hashAndDimensions": "PASS",
+      "sourceCue": "School; Miles’s parents attend a meeting",
+      "sourceFit": "The image shows two adults seated together at a table facing two indistinct silhouettes, consistent with the event’s broad meeting beat. R15 and the brief explicitly leave exact room and participants to be confirmed; R15 location is only School and the asset is blocking-only.",
+      "limitations": [
+        "Room architecture, meeting layout, windows, board, bookshelf and participant count are interpretive and not verified by the source contract.",
+        "The parents are rendered with detailed faces and hair; likeness remains unreviewed.",
+        "No source evidence confirms the adult identities, exact meeting participants, or this room."
+      ],
+      "visualPolicy": {
+        "flagsOrNationalSymbols": "NONE_OBSERVED",
+        "religiousSymbols": "NONE_OBSERVED",
+        "logosOrReadableText": "NONE_OBSERVED; OCR returned no text",
+        "watermarks": "NONE_OBSERVED",
+        "exactBackgroundHex050811": false,
+        "sampledBorderPixelsRGB": [[3,7,15],[3,6,16],[3,7,14],[3,8,15],[1,4,11],[2,6,14]]
+      },
+      "decision": "HOLD_NOT_APPROVED",
+      "reason": "Broad meeting beat matches, but scene details and likeness are unverified and the background does not match exact #050811."
+    }
+  ],
+  "batchDecision": "HOLD_BOTH; DO_NOT_IMPORT",
+  "reviewLimitations": [
+    "This review establishes only candidate-level source and visual-policy observations, not rights clearance or production approval.",
+    "OCR and visual inspection can miss tiny marks; no symbol was apparent at full resolution."
+  ]
+}

@@ -1,0 +1,346 @@
+{
+  "batch": "next-art-wave-20261217-10a",
+  "scope": "Two unassigned isolated-artifact image proposals; persistent checkpoint only; no repository or production-index edits.",
+  "style": "Premium cinematic 2D stylized diorama node; broad horizontal open circular cutaway platform, thick rocky sidewall, cyan-left/gold-right rim; flat #050811 target; no symbols/logos/text/flags; no unsupported location.",
+  "source_checkout": "/Users/madhuram/Projects/Loreverse-working",
+  "checkpoint_manifests_scanned": "All manifests under /Users/madhuram/Projects/Loreverse-checkpoints, including 09a/b/c and 09b-v2.",
+  "art_map_checked": "docs/preproduction/CINEMATIC_ART_MAP.json; both event IDs have no image candidates.",
+  "blocked_scene_map_checked": "cinematic/blocked-scenes.json; neither event ID is blocked.",
+  "queue_checked": "docs/preproduction/CINEMATIC_ART_QUEUE.json; both jobs DIRECTION_REQUIRED, no block reason.",
+  "records": [
+    {
+      "eventId": "w17-4",
+      "filename": "w17-4.png",
+      "promptFile": "w17-4.prompt.txt",
+      "prompt": "Use case: stylized-concept\nAsset type: held storyboard proposal for Loreverse event w17-4\nPrimary request: An isolated artifact insert for the source beat “Hela breaks Mjolnir”: a plain, unmarked hammer shown in two cleanly separated broken sections, with the break clearly visible. Show only the resulting artifact state; no person, hands, impact, or breaking choreography. Keep the head and handle generic and unadorned, with no runes, emblem, star, lettering, logo, or recognizable franchise-specific details.\nScene/backdrop: No scene setting or environment. Artifact only, centered on a neutral dark platform surface; the location is explicitly unresolved.\nStyle/medium: Cinematic 2D stylized digital diorama with sculptural 3D volume, refined metal and wood/stone materials; floating circular cutaway platform, broad horizontal open top, crisp cyan rim on the left, warm gold rim on the right, visibly thick rocky sidewall.\nComposition/framing: Wide 16:9, elevated three-quarter view, full disk centered with generous margin. Keep the artifact low and clear on the broad platform. No upright ring, arch, dome, tunnel, cloche, or enclosing walls.\nLighting/mood: Dramatic cyan/gold studio rim light, sharp focus, controlled shadows.\nColor palette: Charcoal, muted steel and subdued warm material tones, cyan/gold accents.\nMaterials/textures: Fine brushed metal on a simple unmarked hammer, subtle material separation at the broken joint, sculpted rocky disk edge.\nConstraints: Background is a flat solid #050811 with no gradient, vignette, haze or texture. No flags (especially Pakistani flag), national or religious symbols, logos, readable text, watermarks, people, likeness, or setting claims. Source status is PROP_ONLY; this is a proposed artifact-state illustration, not a verified film frame or approved state. Do not show unsupported break choreography.\nAvoid: Runes, markings, stars, costume details, hands, sparks, energy beams, extra props, recognizable Mjolnir replica.",
+      "sha256": "531aef8822fea94dd67dec6411e9347b4cd8965a68f58c4eed7c29df19b6713c",
+      "size_bytes": 2053605,
+      "dimensions_px": [
+        1672,
+        941
+      ],
+      "format": "PNG",
+      "sampled_background_rgb": {
+        "coordinates": [
+          [
+            0,
+            0
+          ],
+          [
+            1671,
+            0
+          ],
+          [
+            0,
+            940
+          ],
+          [
+            1671,
+            940
+          ],
+          [
+            836,
+            0
+          ],
+          [
+            0,
+            470
+          ],
+          [
+            1671,
+            470
+          ],
+          [
+            836,
+            940
+          ]
+        ],
+        "rgb": [
+          [
+            3,
+            6,
+            12
+          ],
+          [
+            3,
+            5,
+            12
+          ],
+          [
+            2,
+            7,
+            12
+          ],
+          [
+            2,
+            7,
+            14
+          ],
+          [
+            2,
+            5,
+            12
+          ],
+          [
+            2,
+            4,
+            11
+          ],
+          [
+            2,
+            5,
+            12
+          ],
+          [
+            2,
+            6,
+            12
+          ]
+        ]
+      },
+      "visual_review": {
+        "flags_national_or_religious_symbols": "NONE_OBSERVED",
+        "logos_or_readable_text": "NONE_OBSERVED",
+        "watermarks": "NONE_OBSERVED",
+        "horizontal_open_cutaway_platform": "OBSERVED",
+        "thick_rocky_sidewall": "OBSERVED",
+        "upright_arch_dome_tunnel_cloche_or_enclosure": "NONE_OBSERVED"
+      },
+      "source_refs": [
+        {
+          "file": "data/R15_scene_contracts.json",
+          "pointer": "/w17-4/source",
+          "claim": "Recap source beat “Hela breaks Mjolnir”; setting unresolved; model status PROP_ONLY; the scene must be an isolated artifact insert."
+        },
+        {
+          "file": "data/R15_scene_contracts.json",
+          "pointer": "/w17-4/source/visible_set_policy",
+          "claim": "Do not claim a scene setting."
+        },
+        {
+          "file": "data/R15_scene_contracts.json",
+          "pointer": "/w17-4/source/camera_movement",
+          "claim": "No invented break choreography; reveal before/after state only when both assets exist."
+        },
+        {
+          "file": "data/source_atlas.json",
+          "pointer": "/events/w17-4",
+          "claim": "Atlas source detail for the event."
+        },
+        {
+          "file": "data/r6_shooting_registry.json",
+          "pointer": "/scenes/w17-4",
+          "claim": "R6 source identity and event-order context."
+        },
+        {
+          "file": "data/R7_asset_manifest.json",
+          "pointer": "/assets[id=mjolnir]",
+          "claim": "Existing prop study is interpretive; this proposal deliberately uses an unmarked generic hammer."
+        },
+        {
+          "file": "docs/preproduction/CINEMATIC_ART_MAP.json",
+          "pointer": "/events/w17-4",
+          "claim": "No image candidate assigned."
+        },
+        {
+          "file": "docs/preproduction/CINEMATIC_ART_QUEUE.json",
+          "pointer": "/jobs[eventId=w17-4]",
+          "claim": "DIRECTION_REQUIRED; no block reason."
+        },
+        {
+          "file": "cinematic/blocked-scenes.json",
+          "pointer": "/w17-4",
+          "claim": "No blocked-scene record."
+        }
+      ],
+      "limitations": [
+        "Only the broken artifact result is depicted; exact hammer shape/material and before/after state are interpretive and not approved.",
+        "The source does not establish a location, so none is depicted or claimed.",
+        "This is a generated raster proposal, not a film frame, approved artwork, actual 3D model or WebGL render.",
+        "Background prompt requested exact #050811; sampled border RGB values are recorded and differ slightly from that target."
+      ],
+      "disposition": "PROPOSED_DIRECTION_HOLD",
+      "approval": "NONE"
+    },
+    {
+      "eventId": "w22-14",
+      "filename": "w22-14.png",
+      "promptFile": "w22-14.prompt.txt",
+      "prompt": "Use case: stylized-concept\nAsset type: held storyboard proposal for Loreverse event w22-14\nPrimary request: An isolated artifact insert for “Steve gives Sam the shield.” Show EXACTLY TWO HANDS TOTAL: one anonymous adult hand entering from the left, and one anonymous adult hand entering from the right, jointly holding the two opposite edges of a single plain circular metal shield at the moment of transfer. No other hands, arms, people, faces or bodies. The shield front is completely blank, with no star, rings, stripes, emblem, lettering, logo or recognizable franchise-specific design.\nScene/backdrop: No location, architecture, landscape or time-of-day claim. Artifact transfer on a neutral dark platform surface only.\nStyle/medium: Premium cinematic 2D stylized digital diorama with sculptural 3D material depth; open horizontal floating circular cutaway disk, thick visible rocky sidewall, crisp cyan rim on the left and warm gold rim on the right.\nComposition/framing: Wide 16:9, elevated three-quarter view, full circular disk centered with generous margin. Shield centered, one hand at its left edge, one hand at its right edge, exactly two hands visible. Keep all content on the broad disk. No upright ring, arch, dome, tunnel, cloche or enclosing walls.\nLighting/mood: Dramatic but restrained cyan/gold studio rim lighting, sharp focus.\nColor palette: Deep charcoal, neutral brushed steel, muted sleeve fabric, cyan/gold accents.\nMaterials/textures: Smooth blank shield face, brushed metal edge, simple unbranded fabric sleeves, sculpted rocky disk edge.\nConstraints: Flat solid #050811 background, no gradient, vignette, haze or texture. No flags (especially Pakistani flag), national or religious symbols, logos, text, watermark, faces, identifiable costumes or location claims. Source status PROP_ONLY; proposed illustration only, not a verified frame or approved state.\nAvoid: Any duplicate or extra hands/fingers/arms; no four-handed arrangement; no shield symbols or patterned face; no scenery.",
+      "sha256": "2ae24db0e4b2b83e7cbda49020b3b67c25d392a1b8df018eab93e7cd517d9c8c",
+      "size_bytes": 2440502,
+      "dimensions_px": [
+        1672,
+        941
+      ],
+      "format": "PNG",
+      "sampled_background_rgb": {
+        "coordinates": [
+          [
+            0,
+            0
+          ],
+          [
+            1671,
+            0
+          ],
+          [
+            0,
+            940
+          ],
+          [
+            1671,
+            940
+          ],
+          [
+            836,
+            0
+          ],
+          [
+            0,
+            470
+          ],
+          [
+            1671,
+            470
+          ],
+          [
+            836,
+            940
+          ]
+        ],
+        "rgb": [
+          [
+            1,
+            2,
+            8
+          ],
+          [
+            1,
+            2,
+            7
+          ],
+          [
+            0,
+            3,
+            6
+          ],
+          [
+            0,
+            3,
+            7
+          ],
+          [
+            0,
+            2,
+            7
+          ],
+          [
+            0,
+            1,
+            6
+          ],
+          [
+            0,
+            2,
+            6
+          ],
+          [
+            1,
+            1,
+            5
+          ]
+        ]
+      },
+      "visual_review": {
+        "flags_national_or_religious_symbols": "NONE_OBSERVED",
+        "logos_or_readable_text": "NONE_OBSERVED",
+        "watermarks": "NONE_OBSERVED",
+        "horizontal_open_cutaway_platform": "OBSERVED",
+        "thick_rocky_sidewall": "OBSERVED",
+        "upright_arch_dome_tunnel_cloche_or_enclosure": "NONE_OBSERVED"
+      },
+      "source_refs": [
+        {
+          "file": "data/R15_scene_contracts.json",
+          "pointer": "/w22-14/source",
+          "claim": "Recap source beat “Steve gives Sam the shield”; setting unresolved; model status PROP_ONLY."
+        },
+        {
+          "file": "data/R15_scene_contracts.json",
+          "pointer": "/w22-14/source/visible_set_policy",
+          "claim": "Use isolated artifact study and do not claim handoff location."
+        },
+        {
+          "file": "data/R15_scene_contracts.json",
+          "pointer": "/w22-14/source/opening_frame",
+          "claim": "Open on shield alone; no handoff location from current prop study."
+        },
+        {
+          "file": "data/R15_scene_contracts.json",
+          "pointer": "/w22-14/source/camera_movement",
+          "claim": "Reveal two-person mantle relationship without invented dialogue."
+        },
+        {
+          "file": "data/source_atlas.json",
+          "pointer": "/events/w22-14",
+          "claim": "Atlas source detail for the event."
+        },
+        {
+          "file": "data/r6_shooting_registry.json",
+          "pointer": "/scenes/w22-14",
+          "claim": "R6 source identity and event-order context."
+        },
+        {
+          "file": "data/R7_asset_manifest.json",
+          "pointer": "/assets[id=captain_shield]",
+          "claim": "Existing source prop has a star; this proposal intentionally uses a blank unmarked shield to meet the no-symbol direction."
+        },
+        {
+          "file": "docs/preproduction/CINEMATIC_ART_MAP.json",
+          "pointer": "/events/w22-14",
+          "claim": "No image candidate assigned."
+        },
+        {
+          "file": "docs/preproduction/CINEMATIC_ART_QUEUE.json",
+          "pointer": "/jobs[eventId=w22-14]",
+          "claim": "DIRECTION_REQUIRED; no block reason."
+        },
+        {
+          "file": "cinematic/blocked-scenes.json",
+          "pointer": "/w22-14",
+          "claim": "No blocked-scene record."
+        }
+      ],
+      "limitations": [
+        "Faces, body identities, costumes, exact shield design, handoff location, pose and props remain unverified and are intentionally generalized.",
+        "The source prop study has a star; this no-symbol proposal uses a blank circular shield and is not an exact prop recreation.",
+        "This is a generated raster proposal, not a film frame, approved artwork, actual 3D model or WebGL render.",
+        "One earlier generated variant showed four hands and was visually rejected; it is not included in this checkpoint. The selected revision shows two hands total.",
+        "Background prompt requested exact #050811; sampled border RGB values are recorded and differ slightly from that target."
+      ],
+      "disposition": "PROPOSED_DIRECTION_HOLD",
+      "approval": "NONE"
+    }
+  ],
+  "excluded_ids": [
+    "w40.3-s1",
+    "w65-s4",
+    "w70-s1",
+    "w83-s2",
+    "w33-s6",
+    "w56-s4",
+    "w83-s5",
+    "w10-s6",
+    "w16-s4",
+    "w20-s3",
+    "w48.2-s1",
+    "w52.1-s1",
+    "w10-1",
+    "w9-s2",
+    "w11-s7"
+  ],
+  "review_status": "HOLD_SOURCE_FIDELITY_REVIEW",
+  "approval": "NONE",
+  "created_date": "2026-12-17"
+}

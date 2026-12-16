@@ -1,0 +1,576 @@
+{
+  "batch": "next-art-wave-20261217-09a",
+  "created": "2026-12-17",
+  "source_repository_commit": "a83d4aa8fea3c751af1a96468c9cd85a6374c9ba",
+  "scope": "Checkpoint-only source-guided image proposals for paths 1–68; no production import or repository edits.",
+  "style": "Cinematic stylized digital diorama node; broad horizontal open-top floating circular cutaway; thick rocky sidewall; cyan-left/gold-right rim; near-black #050811 target; no flags, national/religious symbols, logos, text, or watermark.",
+  "used_ids_scanned": [
+    "w10-1",
+    "w10-s2",
+    "w11-s7",
+    "w17-8",
+    "w22-13",
+    "w33-s6",
+    "w35-s8",
+    "w39.4-4",
+    "w39.9-4",
+    "w40.3-s1",
+    "w44.5-s1",
+    "w51.2-s1",
+    "w56-s4",
+    "w65-s4",
+    "w70-s1",
+    "w83-s2",
+    "w83-s5",
+    "w9-s2",
+    "w9-s5"
+  ],
+  "selected_ids": [
+    "w10-s6",
+    "w16-s4"
+  ],
+  "source_file_sha256": {
+    "docs/preproduction/CINEMATIC_INDEX.json": "701f99a546e4acb6a8d85829d039477632daeab15f40753d7221e70f03593462",
+    "data/R15_scene_contracts.json": "fc720a899f5af9b02560a5c980d8ee314e7e271931b19e1f16c804b65aae6ed0",
+    "data/R7_event_bill_of_materials.csv": "5f76e961a1d5eeb9616cdeca57a00696c98d6fad5b5767f5a8d8db6fc50693a6",
+    "data/R7_geography.json": "b99b0435c3a2a268df190089869910671137add67dabf0d62986651699ddb1d0",
+    "data/r6_shooting_registry.json": "ebdffae1d55ddb08d574bfb5fb4973a38152f855afb6747e07c757f99b5d29f0",
+    "docs/PRODUCTION_BIBLE.md": "00804ac4ad46e3f11e098fde5078a79a616fa89607d08c9fcf6a3d2de806af58"
+  },
+  "records": [
+    {
+      "id": "w10-s6",
+      "path_unit": 10,
+      "filename": "w10-s6.png",
+      "sha256": "ca0a75a74757991eb389de4f8bb5a328227c8183f520c37767bcc0ca1f7cfe00",
+      "size_bytes": 1511574,
+      "dimensions_px": [
+        1672,
+        941
+      ],
+      "format": "PNG",
+      "color_mode": "RGB",
+      "corner_pixels_rgb": [
+        [
+          1,
+          2,
+          9
+        ],
+        [
+          1,
+          1,
+          9
+        ],
+        [
+          1,
+          3,
+          7
+        ],
+        [
+          0,
+          2,
+          8
+        ]
+      ],
+      "exact_background_050811_at_corners": false,
+      "prompt": "Create one polished cinematic stylized 2D digital diorama-node illustration for a story website, wide 16:9 composition. Scene: a quiet, surreal face-off represented by two anonymous adult fictional figures on a small floating circular cutaway platform. One adult figure offers a playful open-handed dance challenge; the other stands still, facing them. This depicts only the source beat “Quill challenges Ronan to dance.” Keep the action readable through posture alone. Use simplified sculpted figures without identifiable faces, franchise likeness, recognizable costumes, armor, insignia, weapons, music devices, or exact choreography. The setting cue is Xandar, but its exact architecture is unverified: show no city skyline, landmarks, buildings, signage, or invented location details; use only a restrained abstract stage surface on the platform. Compose the figures with clear breathing room and make the invitation gesture the focal point. Premium cinematic miniature diorama aesthetic with smooth geometric sculpting, layered cutaway terrain edge, crisp thin luminous cyan rim transitioning to warm gold, dramatic cyan and gold studio rim lighting, rich but controlled shadows, refined surface materials, subtle depth and tasteful detail. Isolated centered composition on a pure solid #050811 background with generous dark margin, sharp focus. No readable text, logos, flags, national or religious symbols, watermark, or extra characters. This is a source-guided illustrative proposal, not a verified film frame.",
+      "generation_method": "Built-in image_gen tool; source-guided 2D raster illustration",
+      "source_mapping": {
+        "chapter_id": "w10",
+        "title": "Guardians of the Galaxy (film)",
+        "kind": "observation",
+        "source_event_detail": "Quill challenges Ronan to dance",
+        "source_location_cue": "Xandar",
+        "source_page": 20,
+        "source_url": "https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_(film)#Plot",
+        "R7_event_bill_of_materials": {
+          "event_id": "w10-s6",
+          "title": "Guardians of the Galaxy (film)",
+          "source_unit": "w10",
+          "source_page": "20",
+          "event": "Quill challenges Ronan to dance",
+          "location": "Xandar",
+          "primary_asset": "xandar",
+          "existing_assets": "xandar",
+          "model_status": "CUE_MATCH_CANDIDATE",
+          "geometry_requirement": "Review anchor, verify scale and sightlines; add event-specific acting, props, animation and before/after geometry as applicable.",
+          "art_status": "NOT_APPROVED",
+          "priority": "P2"
+        },
+        "R15_scene_contract": {
+          "source_detail": "Quill challenges Ronan to dance",
+          "source_cue": "Xandar",
+          "location": "Xandar",
+          "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+          "model_status": "CUE_MATCH_CANDIDATE",
+          "visible_set_policy": "Provisional study xandar; not an exact set. Preview in production mode only.",
+          "opening_frame": "Establish the full context with a readable horizon and one quiet focal zone. Proposed context: Xandar.",
+          "camera_movement": "Arc gently toward the evidence zone; stop before revealing its annotation. R5 blocking direction: Wide setting or neutral production slate; small parallax arc toward cue marker for “Quill challenges Ronan to dance”; pause for evidence, then allow explicit next.",
+          "hold_frame": "Keep a single visible marker and pause; no inferred character movement. Source focus: Quill challenges Ronan to dance.",
+          "atmosphere": "Neutral ambience appropriate to a reviewed set; no film score.",
+          "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+          "exit_transition": "Companion observation gallery only; Next → w10-s7. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination). Never insert into recap chronology without editorial review.",
+          "build_requirements": "Review anchor, verify scale and sightlines; add event-specific acting, props, animation and before/after geometry as applicable.",
+          "next": "w10-s7",
+          "previous": "w10-s5",
+          "return": "w10",
+          "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+          "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed."
+        },
+        "R6_scene_record": {
+          "source_detail": "Quill challenges Ronan to dance",
+          "source_cue": "Xandar",
+          "location": "Xandar",
+          "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+          "model_status": "CUE_MATCH_CANDIDATE",
+          "visible_set_policy": "Provisional study xandar; not an exact set. Preview in production mode only.",
+          "camera_blocking": {
+            "style": "Observation / context",
+            "duration_seconds": 4.5,
+            "easing": "smoothstep",
+            "lens_fov_deg": 47,
+            "keyframes": [
+              {
+                "time": 0,
+                "azimuth_rad": 0.65,
+                "elevation_rad": 0.42,
+                "distance_radius": 2.35,
+                "target_normalized": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "time": 2.9250000000000003,
+                "azimuth_rad": 0.25,
+                "elevation_rad": 0.24,
+                "distance_radius": 1.65,
+                "target_normalized": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "time": 4.5,
+                "azimuth_rad": 0.25,
+                "elevation_rad": 0.24,
+                "distance_radius": 1.65,
+                "target_normalized": [
+                  0,
+                  0,
+                  0
+                ]
+              }
+            ],
+            "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+            "reduced_motion": "Cut directly to final keyframe."
+          },
+          "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+          "exit_transition": "Companion observation gallery only; Next → w10-s7. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination). Never insert into recap chronology without editorial review.",
+          "atmosphere": "Neutral ambience appropriate to a reviewed set; no film score.",
+          "next": "w10-s7",
+          "previous": "w10-s5",
+          "return": "w10"
+        },
+        "CINEMATIC_INDEX_art_at_source_HEAD": []
+      },
+      "source_evidence": [
+        {
+          "file": "docs/preproduction/CINEMATIC_INDEX.json",
+          "pointer": "/events/w10-s6",
+          "claim": "Source title, event ID/detail, path membership, location cue, and current art assignment."
+        },
+        {
+          "file": "data/R7_event_bill_of_materials.csv",
+          "line": 173,
+          "claim": "R7 source-event status, location cue, model anchor and missing geometry requirements."
+        },
+        {
+          "file": "data/R15_scene_contracts.json",
+          "line": 32208,
+          "claim": "R15 scene policy, camera blocking, visitor action, transition and exact-set limitations."
+        },
+        {
+          "file": "data/r6_shooting_registry.json",
+          "line": 23096,
+          "claim": "R6 shooting direction and source-preserving camera/interaction contracts."
+        },
+        {
+          "file": "docs/PRODUCTION_BIBLE.md",
+          "lines": "4, 11-12, 36-43",
+          "claim": "Governing narrative and visual-approval requirements; draft proposal is not production completion or approval."
+        }
+      ],
+      "available_review_reference_images": [
+        {
+          "file": "qa/r5/xandar.png",
+          "use": "Existing R5 model-study preview only; not used as generation input and not a verified film frame."
+        }
+      ],
+      "camera_sequence": {
+        "status": "SOURCE_DRAFT_NOT_EXECUTED",
+        "source": {
+          "style": "Observation / context",
+          "duration_seconds": 4.5,
+          "easing": "smoothstep",
+          "lens_fov_deg": 47,
+          "keyframes": [
+            {
+              "time": 0,
+              "azimuth_rad": 0.65,
+              "elevation_rad": 0.42,
+              "distance_radius": 2.35,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 2.9250000000000003,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 4.5,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+          "reduced_motion": "Cut directly to final keyframe."
+        },
+        "transition": "CUT_AFTER_READY",
+        "collision_certified": false,
+        "note": "This is the source-registered blocking proposal; this image-only checkpoint does not execute camera motion or establish a collision-safe path."
+      },
+      "visitor_interaction": {
+        "reveal": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+        "next": "w10-s7",
+        "previous": "w10-s5",
+        "transition_policy": "Companion observation gallery only; Next → w10-s7. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination). Never insert into recap chronology without editorial review.",
+        "implementation_status": "SPECIFICATION_LINKED_ONLY; no website or WebGL changes in this checkpoint."
+      },
+      "audio_direction": {
+        "source": "Neutral ambience appropriate to a reviewed set; no film score.",
+        "implementation_status": "NO_AUDIO_ASSET_GENERATED"
+      },
+      "visual_inspection": {
+        "manual_full_image_review": true,
+        "flags_national_or_religious_symbols": "NONE_OBSERVED",
+        "logos_or_readable_text": "NONE_OBSERVED",
+        "watermarks": "NONE_OBSERVED",
+        "extra_unsourced_people": "NONE_OBSERVED",
+        "horizontal_open_top_platform": "PASS",
+        "thick_cutaway_sidewall": "PASS",
+        "cyan_left_gold_right_rim": "PASS",
+        "upright_ring_arch_dome_tunnel": "NONE_OBSERVED",
+        "background": "Visually near-black and flat; sampled corners are not exact RGB #050811.",
+        "dimensions_verified": true,
+        "hash_verified": true
+      },
+      "limitations": [
+        "Illustrative source-guided proposal; not a verified film frame, approved event state, or approved artwork.",
+        "Provisional study xandar; not an exact set. Preview in production mode only.",
+        "Generated clothing, silhouette, and proportions may suggest character likeness or costume palette; exact likeness/costume fidelity and rights have not been reviewed.",
+        "The source camera choreography is a draft and was not executed or tested against geometry.",
+        "No actual WebGL scene, draw-call, framebuffer, scene-transition, or interaction evidence is generated by this image-only checkpoint.",
+        "Founder and independent source-fidelity review remain required."
+      ],
+      "disposition": "PROPOSED_DIRECTION_HOLD",
+      "approval": "NONE",
+      "production_imported": false
+    },
+    {
+      "id": "w16-s4",
+      "path_unit": 16,
+      "filename": "w16-s4.png",
+      "sha256": "eeeaf8d2bdcc68afe6adf9b20a7a9a7e2bd01c33128d6bd841483b766b38af5b",
+      "size_bytes": 1843653,
+      "dimensions_px": [
+        1672,
+        941
+      ],
+      "format": "PNG",
+      "color_mode": "RGB",
+      "corner_pixels_rgb": [
+        [
+          2,
+          5,
+          13
+        ],
+        [
+          2,
+          4,
+          13
+        ],
+        [
+          1,
+          6,
+          12
+        ],
+        [
+          1,
+          6,
+          13
+        ]
+      ],
+      "exact_background_050811_at_corners": false,
+      "prompt": "Create one polished cinematic stylized digital diorama-node illustration, wide 16:9. Source beat: “Peter catches the elevator.” Show a small anonymous adult figure fully inside a broad, low, floating circular cutaway platform, seen from a 3/4 elevated angle. The figure braces the plain open side of a compact elevator car module, clearly holding it in place. Use a simple low open-front car: floor, two short side panels, and a back panel only. No tall door frame, lintel, overhead panel, doorway arch, full room, or enclosing wall. Keep every element inside the platform’s circular footprint; the human figure should be small enough that the platform reads as the main shape. The moment is stable, with no fall, injury, debris or peril. Clothing is generic deep red and muted blue without patterns, emblems, logos, mask, or recognizable face. Do not show Monument architecture, landmarks, signage, readable controls, or floor numbers; exact set and blocking are unverified. Premium cinematic miniature diorama, smooth geometric sculpting, restrained stone-and-metal materials, thick visible rocky cutaway sidewall, crisp cyan light on the left rim and warm gold on the right. Dramatic studio rim lighting and controlled shadows. Isolate the entire scene against a perfectly flat solid #050811 background, centered and sharp. No gradient, vignette, upright ring, arch, dome, tunnel, cloche, flags, national or religious symbols, readable text, logo, watermark, extra people, or weapons. Source-guided proposal, not a verified film frame.",
+      "generation_method": "Built-in image_gen tool; source-guided 2D raster illustration",
+      "source_mapping": {
+        "chapter_id": "w16",
+        "title": "Spider-Man: Homecoming",
+        "kind": "observation",
+        "source_event_detail": "Peter catches the elevator",
+        "source_location_cue": "Monument",
+        "source_page": 26,
+        "source_url": "https://en.wikipedia.org/wiki/Spider-Man:_Homecoming#Plot",
+        "R7_event_bill_of_materials": {
+          "event_id": "w16-s4",
+          "title": "Spider-Man: Homecoming",
+          "source_unit": "w16",
+          "source_page": "26",
+          "event": "Peter catches the elevator",
+          "location": "Monument",
+          "primary_asset": "set_temple",
+          "existing_assets": "set_temple",
+          "model_status": "BLOCKING_ONLY",
+          "geometry_requirement": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+          "art_status": "NOT_APPROVED",
+          "priority": "P2"
+        },
+        "R15_scene_contract": {
+          "source_detail": "Peter catches the elevator",
+          "source_cue": "Monument",
+          "location": "Monument",
+          "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+          "model_status": "BLOCKING_ONLY",
+          "visible_set_policy": "Provisional study set_temple; not an exact set. Preview in production mode only.",
+          "opening_frame": "Establish the full context with a readable horizon and one quiet focal zone. Proposed context: Monument.",
+          "camera_movement": "Arc gently toward the evidence zone; stop before revealing its annotation. R5 blocking direction: Wide setting or neutral production slate; small parallax arc toward cue marker for “Peter catches the elevator”; pause for evidence, then allow explicit next.",
+          "hold_frame": "Keep a single visible marker and pause; no inferred character movement. Source focus: Peter catches the elevator.",
+          "atmosphere": "Neutral ambience appropriate to a reviewed set; no film score.",
+          "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+          "exit_transition": "Companion observation gallery only; Next → w16-s5. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination). Never insert into recap chronology without editorial review.",
+          "build_requirements": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+          "next": "w16-s5",
+          "previous": "w16-s3",
+          "return": "w16",
+          "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+          "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed."
+        },
+        "R6_scene_record": {
+          "source_detail": "Peter catches the elevator",
+          "source_cue": "Monument",
+          "location": "Monument",
+          "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+          "model_status": "BLOCKING_ONLY",
+          "visible_set_policy": "Provisional study set_temple; not an exact set. Preview in production mode only.",
+          "camera_blocking": {
+            "style": "Observation / context",
+            "duration_seconds": 4.5,
+            "easing": "smoothstep",
+            "lens_fov_deg": 47,
+            "keyframes": [
+              {
+                "time": 0,
+                "azimuth_rad": 0.65,
+                "elevation_rad": 0.42,
+                "distance_radius": 2.35,
+                "target_normalized": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "time": 2.9250000000000003,
+                "azimuth_rad": 0.25,
+                "elevation_rad": 0.24,
+                "distance_radius": 1.65,
+                "target_normalized": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "time": 4.5,
+                "azimuth_rad": 0.25,
+                "elevation_rad": 0.24,
+                "distance_radius": 1.65,
+                "target_normalized": [
+                  0,
+                  0,
+                  0
+                ]
+              }
+            ],
+            "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+            "reduced_motion": "Cut directly to final keyframe."
+          },
+          "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+          "exit_transition": "Companion observation gallery only; Next → w16-s5. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination). Never insert into recap chronology without editorial review.",
+          "atmosphere": "Neutral ambience appropriate to a reviewed set; no film score.",
+          "next": "w16-s5",
+          "previous": "w16-s3",
+          "return": "w16"
+        },
+        "CINEMATIC_INDEX_art_at_source_HEAD": []
+      },
+      "source_evidence": [
+        {
+          "file": "docs/preproduction/CINEMATIC_INDEX.json",
+          "pointer": "/events/w16-s4",
+          "claim": "Source title, event ID/detail, path membership, location cue, and current art assignment."
+        },
+        {
+          "file": "data/R7_event_bill_of_materials.csv",
+          "line": 279,
+          "claim": "R7 source-event status, location cue, model anchor and missing geometry requirements."
+        },
+        {
+          "file": "data/R15_scene_contracts.json",
+          "line": 52217,
+          "claim": "R15 scene policy, camera blocking, visitor action, transition and exact-set limitations."
+        },
+        {
+          "file": "data/r6_shooting_registry.json",
+          "line": 34183,
+          "claim": "R6 shooting direction and source-preserving camera/interaction contracts."
+        },
+        {
+          "file": "docs/PRODUCTION_BIBLE.md",
+          "lines": "4, 11-12, 36-43",
+          "claim": "Governing narrative and visual-approval requirements; draft proposal is not production completion or approval."
+        }
+      ],
+      "available_review_reference_images": [
+        {
+          "file": "qa/r5/set_temple.png",
+          "use": "Existing R5 model-study preview only; not used as generation input and not a verified film frame."
+        }
+      ],
+      "camera_sequence": {
+        "status": "SOURCE_DRAFT_NOT_EXECUTED",
+        "source": {
+          "style": "Observation / context",
+          "duration_seconds": 4.5,
+          "easing": "smoothstep",
+          "lens_fov_deg": 47,
+          "keyframes": [
+            {
+              "time": 0,
+              "azimuth_rad": 0.65,
+              "elevation_rad": 0.42,
+              "distance_radius": 2.35,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 2.9250000000000003,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 4.5,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+          "reduced_motion": "Cut directly to final keyframe."
+        },
+        "transition": "CUT_AFTER_READY",
+        "collision_certified": false,
+        "note": "This is the source-registered blocking proposal; this image-only checkpoint does not execute camera motion or establish a collision-safe path."
+      },
+      "visitor_interaction": {
+        "reveal": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+        "next": "w16-s5",
+        "previous": "w16-s3",
+        "transition_policy": "Companion observation gallery only; Next → w16-s5. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination). Never insert into recap chronology without editorial review.",
+        "implementation_status": "SPECIFICATION_LINKED_ONLY; no website or WebGL changes in this checkpoint."
+      },
+      "audio_direction": {
+        "source": "Neutral ambience appropriate to a reviewed set; no film score.",
+        "implementation_status": "NO_AUDIO_ASSET_GENERATED"
+      },
+      "visual_inspection": {
+        "manual_full_image_review": true,
+        "flags_national_or_religious_symbols": "NONE_OBSERVED",
+        "logos_or_readable_text": "NONE_OBSERVED",
+        "watermarks": "NONE_OBSERVED",
+        "extra_unsourced_people": "NONE_OBSERVED",
+        "horizontal_open_top_platform": "PASS",
+        "thick_cutaway_sidewall": "PASS",
+        "cyan_left_gold_right_rim": "PASS",
+        "upright_ring_arch_dome_tunnel": "NONE_OBSERVED",
+        "background": "Visually near-black and flat; sampled corners are not exact RGB #050811.",
+        "dimensions_verified": true,
+        "hash_verified": true
+      },
+      "limitations": [
+        "Illustrative source-guided proposal; not a verified film frame, approved event state, or approved artwork.",
+        "Provisional study set_temple; not an exact set. Preview in production mode only.",
+        "Generated clothing, silhouette, and proportions may suggest character likeness or costume palette; exact likeness/costume fidelity and rights have not been reviewed.",
+        "The source camera choreography is a draft and was not executed or tested against geometry.",
+        "No actual WebGL scene, draw-call, framebuffer, scene-transition, or interaction evidence is generated by this image-only checkpoint.",
+        "Founder and independent source-fidelity review remain required."
+      ],
+      "disposition": "PROPOSED_DIRECTION_HOLD",
+      "approval": "NONE",
+      "production_imported": false
+    }
+  ],
+  "excluded_generation_trials": [
+    {
+      "eventId": "w20-s3",
+      "reason": "Excluded before checkpoint: the generated draft introduced an additional participant not supported by the source beat; this event already has existing held art in CINEMATIC_INDEX. The generated file remains in the local Codex image cache and is not part of this wave."
+    }
+  ],
+  "batchStatus": "HELD_FOR_INDEPENDENT_REVIEW",
+  "productionModified": false,
+  "productionApprovalGranted": false,
+  "webgl_evidence": "NOT_GENERATED; this checkpoint contains raster image candidates only.",
+  "governing_contract": {
+    "file": "docs/PRODUCTION_BIBLE.md",
+    "source_commit": "a83d4aa8fea3c751af1a96468c9cd85a6374c9ba",
+    "evidence": [
+      {
+        "lines": "4, 11-12, 36-43",
+        "claim": "Source/title integrity, art-direction/likeness cautions, event-level acceptance, and independent creative approval/release gates."
+      }
+    ]
+  }
+}

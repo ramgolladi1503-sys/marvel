@@ -1,0 +1,353 @@
+{
+  "wave": "09b-style-refinement-v2",
+  "created_local_date": "2026-12-17",
+  "checkpoint": "/Users/madhuram/Projects/Loreverse-checkpoints/next-art-wave-20261217-09b-v2",
+  "source_checkout": "/Users/madhuram/Projects/Loreverse-working/",
+  "source_branch": "preprod-upload-chunked-20261216",
+  "source_sha256": {
+    "docs/preproduction/CINEMATIC_INDEX.json": "701f99a546e4acb6a8d85829d039477632daeab15f40753d7221e70f03593462",
+    "data/R15_scene_contracts.json": "fc720a899f5af9b02560a5c980d8ee314e7e271931b19e1f16c804b65aae6ed0",
+    "data/r5_manifest.json": "58f665b2afcfaed15728c68ce8823de4440d1f875b6bea233122f9dc6f3ea6e4",
+    "data/r6_shooting_registry.json": "ebdffae1d55ddb08d574bfb5fb4973a38152f855afb6747e07c757f99b5d29f0",
+    "docs/PRODUCTION_BIBLE.md": "00804ac4ad46e3f11e098fde5078a79a616fa89607d08c9fcf6a3d2de806af58"
+  },
+  "v1_checkpoint_preserved": true,
+  "v1_checkpoint": "/Users/madhuram/Projects/Loreverse-checkpoints/next-art-wave-20261217-09b",
+  "style_contract": "Broad horizontal open-top floating circular cutaway; 3/4 elevated view; thick rocky sidewall; cyan-left/gold-right luminous rim; scene fully inside disk; no arch/dome/tunnel/cloche/enclosing shell; pure solid #050811 background.",
+  "scene_count": 2,
+  "scenes": [
+    {
+      "event_id": "w48.2-s1",
+      "chapter_id": "w48.2",
+      "chapter_title": "Secret Invasion • S1 E02 / Promises",
+      "source_detail": "Talos challenges Fury’s assumptions",
+      "source_location_cue": "Train",
+      "R15_source": {
+        "id": "w48.2-s1",
+        "unit": "w48.2",
+        "title": "Secret Invasion • S1 E02 / Promises",
+        "kind": "observation",
+        "order": null,
+        "observation_index": 1,
+        "source_detail": "Talos challenges Fury’s assumptions",
+        "source_cue": "Train",
+        "source_page": 100,
+        "plot_source": "https://en.wikipedia.org/wiki/Secret_Invasion_(miniseries)#Episodes",
+        "location": "Train",
+        "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+        "model_status": "BLOCKING_ONLY",
+        "primary_asset": "set_train",
+        "related_props": [],
+        "other_associated_assets": [],
+        "manifest_asset_associations": [],
+        "preview": "qa/set_train.png",
+        "visible_set_policy": "Provisional study set_train; not an exact set. Preview in production mode only.",
+        "opening_frame": "Establish the full context with a readable horizon and one quiet focal zone. Proposed context: Train.",
+        "camera_movement": "Arc gently toward the evidence zone; stop before revealing its annotation. R5 blocking direction: Wide setting or neutral production slate; small parallax arc toward cue marker for “Talos challenges Fury’s assumptions”; pause for evidence, then allow explicit next.",
+        "hold_frame": "Keep a single visible marker and pause; no inferred character movement. Source focus: Talos challenges Fury’s assumptions.",
+        "atmosphere": "Neutral ambience appropriate to a reviewed set; no film score.",
+        "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+        "exit_transition": "Companion observation gallery only; End of this sequence. Offer return to chapter, companion gallery or independently allowed cross-story connection. Never insert into recap chronology without editorial review.",
+        "build_requirements": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+        "source_links": [],
+        "next": null,
+        "previous": null,
+        "return": "w48.2",
+        "camera_blocking": {
+          "style": "Observation / context",
+          "duration_seconds": 4.5,
+          "easing": "smoothstep",
+          "lens_fov_deg": 47,
+          "keyframes": [
+            {
+              "time": 0,
+              "azimuth_rad": 0.65,
+              "elevation_rad": 0.42,
+              "distance_radius": 2.35,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 2.9250000000000003,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 4.5,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+          "reduced_motion": "Cut directly to final keyframe."
+        },
+        "shot_beats": [
+          {
+            "phase": "Establish",
+            "start": 0,
+            "end": 1.12
+          },
+          {
+            "phase": "Approach / focus",
+            "start": 1.12,
+            "end": 2.93
+          },
+          {
+            "phase": "Hold for visitor",
+            "start": 2.93,
+            "end": 4.5
+          }
+        ],
+        "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+        "camera_executable_status": "NOT_CERTIFIED_SEMANTIC_LOCATOR_OR_PATH",
+        "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+        "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+        "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+        "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+      },
+      "R15_camera_movement": null,
+      "R15_visitor_action": null,
+      "image": "w48.2-s1-v2.png",
+      "dimensions_px": [
+        1754,
+        896
+      ],
+      "bytes": 1994049,
+      "sha256": "adf28302fe1252475ac89f31a5a301f696ab0e5513a82b5d4a09baced689f518",
+      "prompt_file": "w48.2-s1-v2.prompt.txt",
+      "prompt_sha256": "69eaaea74dc12a82e7dee11acebf1741f759c2d9e546165c8bb21abaab580a14",
+      "edit_prompt_file": "w48.2-s1-v2.edit-prompt.txt",
+      "edit_prompt_sha256": "a452e6d715e7e715592475ccc999e9801506a50df1a2c2e6ae537d693ab6d311",
+      "generation_id": "exec-74ec9154-789f-4061-aa73-bc74a6e92e88",
+      "edit_id": "exec-7fee17ae-9ce2-4792-96fd-938b3ab8db86",
+      "generation_input": "/Users/madhuram/.codex/generated_images/01a280a0-cea9-7a53-b310-158f6131c0a9/exec-74ec9154-789f-4061-aa73-bc74a6e92e88.png",
+      "edit_output": "/Users/madhuram/.codex/generated_images/01a280a0-cea9-7a53-b310-158f6131c0a9/exec-7fee17ae-9ce2-4792-96fd-938b3ab8db86.png",
+      "background_target": "#050811",
+      "background_sample_rgb": [
+        [
+          5,
+          9,
+          17
+        ],
+        [
+          4,
+          9,
+          18
+        ],
+        [
+          3,
+          8,
+          15
+        ],
+        [
+          4,
+          10,
+          18
+        ],
+        [
+          2,
+          6,
+          14
+        ],
+        [
+          2,
+          6,
+          14
+        ]
+      ],
+      "background_exact_flat_verified": false,
+      "v1_image_sha256_preserved": "3b2f3f21130e45c4e2b0b1f22c0c70a6b19170a4acf3e6c78b260c95726e5dd6",
+      "v1_unchanged": true,
+      "status": "HOLD",
+      "founder_approval": "NONE",
+      "review": "Style now follows the broad horizontal open-top platform with thick rocky sidewall and cyan-left/gold-right rim. Two clearly male adults are shown; figures remain fictionalized and require likeness review. Isolated window-frame props are present, but there is no scene shell or enclosing room. Background fails exact RGB uniformity."
+    },
+    {
+      "event_id": "w52.1-s1",
+      "chapter_id": "w52.1",
+      "chapter_title": "Agatha All Along • S1 E01 / Seekest Thou the Road",
+      "source_detail": "Agatha studies a body tag",
+      "source_location_cue": "Morgue",
+      "R15_source": {
+        "id": "w52.1-s1",
+        "unit": "w52.1",
+        "title": "Agatha All Along • S1 E01 / Seekest Thou the Road",
+        "kind": "observation",
+        "order": null,
+        "observation_index": 1,
+        "source_detail": "Agatha studies a body tag",
+        "source_cue": "Morgue",
+        "source_page": 116,
+        "plot_source": "https://en.wikipedia.org/wiki/Agatha_All_Along_(miniseries)#Episodes",
+        "location": "Morgue",
+        "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+        "model_status": "BLOCKING_ONLY",
+        "primary_asset": "set_hospital",
+        "related_props": [],
+        "other_associated_assets": [],
+        "manifest_asset_associations": [],
+        "preview": "qa/set_hospital.png",
+        "visible_set_policy": "Provisional study set_hospital; not an exact set. Preview in production mode only.",
+        "opening_frame": "Establish the full context with a readable horizon and one quiet focal zone. Proposed context: Morgue.",
+        "camera_movement": "Arc gently toward the evidence zone; stop before revealing its annotation. R5 blocking direction: Wide setting or neutral production slate; small parallax arc toward cue marker for “Agatha studies a body tag”; pause for evidence, then allow explicit next.",
+        "hold_frame": "Keep a single visible marker and pause; no inferred character movement. Source focus: Agatha studies a body tag.",
+        "atmosphere": "Neutral ambience appropriate to a reviewed set; no film score.",
+        "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+        "exit_transition": "Companion observation gallery only; End of this sequence. Offer return to chapter, companion gallery or independently allowed cross-story connection. Never insert into recap chronology without editorial review.",
+        "build_requirements": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+        "source_links": [],
+        "next": null,
+        "previous": null,
+        "return": "w52.1",
+        "camera_blocking": {
+          "style": "Observation / context",
+          "duration_seconds": 4.5,
+          "easing": "smoothstep",
+          "lens_fov_deg": 47,
+          "keyframes": [
+            {
+              "time": 0,
+              "azimuth_rad": 0.65,
+              "elevation_rad": 0.42,
+              "distance_radius": 2.35,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 2.9250000000000003,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 4.5,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+          "reduced_motion": "Cut directly to final keyframe."
+        },
+        "shot_beats": [
+          {
+            "phase": "Establish",
+            "start": 0,
+            "end": 1.12
+          },
+          {
+            "phase": "Approach / focus",
+            "start": 1.12,
+            "end": 2.93
+          },
+          {
+            "phase": "Hold for visitor",
+            "start": 2.93,
+            "end": 4.5
+          }
+        ],
+        "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+        "camera_executable_status": "NOT_CERTIFIED_SEMANTIC_LOCATOR_OR_PATH",
+        "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+        "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+        "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+        "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+      },
+      "R15_camera_movement": null,
+      "R15_visitor_action": null,
+      "image": "w52.1-s1-v2.png",
+      "dimensions_px": [
+        1774,
+        887
+      ],
+      "bytes": 2101332,
+      "sha256": "fce1d8c22c9c50fc08e78408d5f3e67843018530fb4fd5adcc9283b894a86000",
+      "prompt_file": "w52.1-s1-v2.prompt.txt",
+      "prompt_sha256": "1b992037414e6065d96421760cfc3dd754a989e0e68f093a375be585bc365e7a",
+      "edit_prompt_file": "w52.1-s1-v2.edit-prompt.txt",
+      "edit_prompt_sha256": "b602df6803c03d7fa23993e7df344706c2132d5127f535b0cdf11437fef24c20",
+      "generation_id": "exec-a7b6291f-5e22-4a52-bc74-9433d4aaae75",
+      "edit_id": "exec-bbb499d2-2d34-468f-8ede-88c61aaade0c",
+      "generation_input": "/Users/madhuram/.codex/generated_images/01a280a0-cea9-7a53-b310-158f6131c0a9/exec-a7b6291f-5e22-4a52-bc74-9433d4aaae75.png",
+      "edit_output": "/Users/madhuram/.codex/generated_images/01a280a0-cea9-7a53-b310-158f6131c0a9/exec-bbb499d2-2d34-468f-8ede-88c61aaade0c.png",
+      "background_target": "#050811",
+      "background_sample_rgb": [
+        [
+          3,
+          8,
+          15
+        ],
+        [
+          3,
+          6,
+          15
+        ],
+        [
+          2,
+          7,
+          12
+        ],
+        [
+          2,
+          8,
+          14
+        ],
+        [
+          2,
+          6,
+          13
+        ],
+        [
+          2,
+          6,
+          13
+        ]
+      ],
+      "background_exact_flat_verified": false,
+      "v1_image_sha256_preserved": "1a4cf3ef9b12194f83579a4ba008a27a60c85de71d415cfe3822b6a4a44b7e34",
+      "v1_unchanged": true,
+      "status": "HOLD",
+      "founder_approval": "NONE",
+      "review": "Style now follows the broad horizontal open-top platform with thick rocky sidewall and cyan-left/gold-right rim. Blank tag and fully sheet-covered form; no visible body. Figure and generic clinical props require scene and likeness review. Background fails exact RGB uniformity."
+    }
+  ],
+  "limitations": [
+    "Both backgrounds remain non-uniform and not exact #050811 at sampled corner/edge pixels despite a built-in image edit pass; exact-flat gate FAIL.",
+    "R15 event cues identify Train and Morgue, but exact production set appearance is not verified. Both environments remain generic provisional interpretations.",
+    "Image generation does not verify actor-likeness absence; hold for independent source and likeness review.",
+    "Images are 2D generated storyboard art only; no genuine 3D asset, WebGL scene, camera sequence, or interaction evidence is included.",
+    "No flags, national or religious symbols, logos, readable text or watermarks are visible in the delivered images after visual inspection; recheck before reuse."
+  ],
+  "release_state": "HOLD",
+  "founder_approval": "NONE",
+  "production_imported": false,
+  "production_index_modified": false
+}

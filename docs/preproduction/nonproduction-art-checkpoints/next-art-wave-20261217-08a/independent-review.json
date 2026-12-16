@@ -1,0 +1,57 @@
+{
+  "wave": "08a",
+  "reviewerRole": "Independent full-size source-fidelity reviewer",
+  "reviewDate": "2026-12-17",
+  "productionModified": false,
+  "productionApprovalGranted": false,
+  "evidence": {
+    "manifest": "/Users/madhuram/Projects/Loreverse-checkpoints/next-art-wave-20261217-08a/manifest.json",
+    "canonicalFiles": [
+      "/Volumes/TradeBot/marvel universe/work/Loreverse_Codex_Handoff/production/data/R15_scene_contracts.json",
+      "/Volumes/TradeBot/marvel universe/work/Loreverse_Codex_Handoff/production/docs/preproduction/CINEMATIC_VISUAL_BRIEFS.json",
+      "/Volumes/TradeBot/marvel universe/work/Loreverse_Codex_Handoff/production/reference/R5_reference/DIRECTORS_BIBLE.md",
+      "/Volumes/TradeBot/marvel universe/work/Loreverse_Codex_Handoff/reference/Loreverse_R6_Shooting/shooting_registry.json"
+    ],
+    "methods": ["full-size visual inspection", "SHA-256", "sips dimensions", "Tesseract OCR", "PIL border-pixel sampling"]
+  },
+  "candidates": [
+    {
+      "eventId": "w33-s6",
+      "file": "w33-s6.png",
+      "sha256": "5837f96c6a0eeb4451bb330cb77ae91c3e320a01535a8e7176741e0ce9ddea3b",
+      "dimensions": [1672, 941],
+      "integrity": "PASS",
+      "sourceFit": "R15 names Beast examining Monica at a hospital; the visual brief asks for their conversation-focused composition and R5 permits a wide or neutral slate with a small approach to the evidence marker. The image shows a blue-furred adult figure speaking with an adult woman seated beside a hospital bed, which broadly matches the conversation framing.",
+      "limitations": ["R15/R6 mark the hospital as a provisional blocking-only set, not a verified film room; generated bed, furniture, window, plant and room layout are interpretive.", "The image reads primarily as conversation rather than a concrete examination action; no medical action or diagnosis is evidenced in the source contract.", "Generated faces, glasses, fur treatment and clothes are not verified as source likeness or costume."],
+      "visualPolicy": {
+        "flagsNationalOrReligiousSymbols": "NONE_OBSERVED",
+        "logosOrReadableText": "NONE_OBSERVED; OCR returned no text",
+        "watermarks": "NONE_OBSERVED",
+        "exactBackgroundHex050811": false,
+        "cornerRGB": [[2,7,15],[3,6,16],[1,6,12],[2,7,15]]
+      },
+      "decision": "HOLD_NOT_APPROVED",
+      "reason": "The broad conversation beat fits, but the depicted examination remains ambiguous, most room details are invented, and background pixels do not match exact #050811."
+    },
+    {
+      "eventId": "w56-s4",
+      "file": "w56-s4.png",
+      "sha256": "075610b473b54a415edabf71ffd781ee8ea86f8e6a630575b809722c442338d5",
+      "dimensions": [1672, 941],
+      "integrity": "PASS",
+      "sourceFit": "R15 identifies MJ kissing a masked Peter in an alley; the visual brief calls for a rain-darkened street and the pair. The image clearly shows that named action and uses generic alley cues without a recognizable landmark.",
+      "limitations": ["R15/R6 identify a provisional street set, not exact alley geometry; brick wall, wet paving, rain and scene staging are illustrative.", "Mask, costume construction and the woman's face/clothes may be read as specific screen costume or likeness; not independently cleared.", "The image is a proposed still and does not establish a verified film frame or event-state timing."],
+      "visualPolicy": {
+        "flagsNationalOrReligiousSymbols": "NONE_OBSERVED",
+        "logosOrReadableText": "NONE_OBSERVED; OCR returned no text",
+        "watermarks": "NONE_OBSERVED",
+        "exactBackgroundHex050811": false,
+        "cornerRGB": [[3,6,16],[3,6,15],[2,7,14],[2,8,16]]
+      },
+      "decision": "HOLD_NOT_APPROVED",
+      "reason": "The named action and generic alley cue are represented, but set/costume/likeness are unverified and the background does not match exact #050811."
+    }
+  ],
+  "batchDecision": "HOLD_BOTH; DO_NOT_IMPORT",
+  "reviewLimitations": ["This report is not rights clearance, founder approval, or production release authorization.", "OCR and visual inspection can miss small marks."]
+}

@@ -1,0 +1,327 @@
+{
+  "batch": "next-art-wave-20261217-09c",
+  "scope": "Two unassigned source-guided image proposals, checkpoint only; no repo or production-index edits.",
+  "style": "Cinematic stylized digital diorama node; open horizontal circular cutaway platform, thick rocky sidewall, cyan-left/gold-right glowing rim, solid #050811 target; explicitly no flags/symbols/logos/text, arch/dome/tunnel/cloche/enclosing walls.",
+  "source_checkout": "/Users/madhuram/Projects/Loreverse-working",
+  "art_map_checked": "docs/preproduction/CINEMATIC_ART_MAP.json; selected IDs have no image entries.",
+  "blocked_scene_map_checked": "cinematic/blocked-scenes.json; selected IDs not blocked.",
+  "queue_checked": "docs/preproduction/CINEMATIC_ART_QUEUE.json; selected IDs marked DIRECTION_REQUIRED, no block reason.",
+  "records": [
+    {
+      "eventId": "w10-1",
+      "file": "w10-1.png",
+      "promptFile": "w10-1.prompt.txt",
+      "prompt": "Use case: stylized-concept\nAsset type: held storyboard proposal for Loreverse event w10-1\nPrimary request: Show the source beat “Quill steals the Orb” as a premium cinematic stylized digital diorama. One anonymous adult explorer carefully lifts a plain luminous sphere from a low stone dais among barren, eroded alien ruins. The orb has no markings, symbols, writing, embedded patterns or recognizable franchise design. Use only a restrained theft gesture; do not add combat or other characters.\nScene/backdrop: Generic low broken columns and weathered stone fragments on a sparse alien plain, with an open distant horizon. Morag is the source cue, but exact architecture, geography and staging are unverified; keep the set interpretive and simplified.\nStyle/medium: Cinematic 2D stylized illustration with richly modeled sculptural 3D volume and tactile materials; floating circular cutaway platform, open top, broad horizontal disk, crisp glowing cyan rim on the left and warm gold rim on the right, thick visible rocky sidewall.\nComposition/framing: Wide 16:9, elevated three-quarter camera, centered full platform with generous dark margin. Keep all scene elements on the broad disk. No upright ring, arch, dome, tunnel, glass cloche or enclosing walls.\nLighting/mood: Dramatic cyan/gold studio rim light on the platform, restrained warm light on the ruin, sharp cinematic focus.\nColor palette: Muted stone, cool slate, dusty amber, cyan and gold accents.\nMaterials/textures: Sculpted weathered stone, fine sandy ground, softly glowing smooth sphere.\nConstraints: Background must be a perfectly flat solid #050811, with no gradient, vignette, haze or texture. No text, flags (especially Pakistani flag), national or religious symbols, logos, watermark, actor likeness, costume replicas, or identifiable location claims. Proposed illustration only, not a verified film frame or approved event state. The Orb appearance and figure pose are interpretive.\nAvoid: Tall arches, monumental gateways, domes, ring-shaped structures, scenic effects outside the platform, recognizable faces/costumes, extra story beats.",
+      "sha256": "2cf8e9cc3f805b33949b44c224f65ced1266a1e9554a41909e0be908b51d6d51",
+      "size_bytes": 2227986,
+      "dimensions_px": [
+        1672,
+        941
+      ],
+      "format": "PNG",
+      "sampled_background_rgb": {
+        "coordinates": [
+          [
+            0,
+            0
+          ],
+          [
+            1671,
+            0
+          ],
+          [
+            0,
+            940
+          ],
+          [
+            1671,
+            940
+          ],
+          [
+            836,
+            0
+          ],
+          [
+            0,
+            470
+          ],
+          [
+            1671,
+            470
+          ],
+          [
+            836,
+            940
+          ]
+        ],
+        "rgb": [
+          [
+            4,
+            8,
+            14
+          ],
+          [
+            4,
+            6,
+            15
+          ],
+          [
+            3,
+            7,
+            13
+          ],
+          [
+            3,
+            8,
+            16
+          ],
+          [
+            2,
+            6,
+            13
+          ],
+          [
+            2,
+            5,
+            13
+          ],
+          [
+            3,
+            6,
+            13
+          ],
+          [
+            3,
+            6,
+            13
+          ]
+        ]
+      },
+      "source_refs": [
+        {
+          "file": "data/R15_scene_contracts.json",
+          "pointer": "/w10-1/source",
+          "claim": "Recap event source detail “Quill steals the Orb”; supplied location “Morag · Orb temple ruins”; direction is rule-generated draft and primary asset is a manifest anchor study."
+        },
+        {
+          "file": "data/R15_scene_contracts.json",
+          "pointer": "/w10-1/source/visible_set_policy",
+          "claim": "Existing Morag study is not event-specific; staging/continuity/locator need review."
+        },
+        {
+          "file": "data/source_atlas.json",
+          "pointer": "/events/w10-1",
+          "claim": "Atlas detail and cue for source beat."
+        },
+        {
+          "file": "data/r6_shooting_registry.json",
+          "pointer": "/scenes/w10-1",
+          "claim": "R6 event identity, visitor/camera policy and chronology retained."
+        },
+        {
+          "file": "data/R7_asset_manifest.json",
+          "pointer": "/assets[id=morag]",
+          "claim": "Morag is an interpretive environment study; its form and exact architecture are not verified."
+        },
+        {
+          "file": "docs/preproduction/CINEMATIC_ART_MAP.json",
+          "pointer": "/events/w10-1",
+          "claim": "No existing image candidate is assigned to this event."
+        },
+        {
+          "file": "docs/preproduction/CINEMATIC_ART_QUEUE.json",
+          "pointer": "/jobs[eventId=w10-1]",
+          "claim": "Direction required; no block reason."
+        },
+        {
+          "file": "cinematic/blocked-scenes.json",
+          "pointer": "/w10-1",
+          "claim": "No blocked-scene record."
+        }
+      ],
+      "visual_review": {
+        "flags_national_or_religious_symbols": "NONE_OBSERVED",
+        "logos_or_readable_text": "NONE_OBSERVED",
+        "watermarks": "NONE_OBSERVED",
+        "horizontal_open_cutaway_platform": "OBSERVED",
+        "thick_rocky_sidewall": "OBSERVED",
+        "no_arch_dome_or_tunnel": "OBSERVED"
+      },
+      "limitations": [
+        "Image depicts a generic fictional adult and does not establish Quill likeness, costume, identity, or exact action choreography.",
+        "Orb appearance, lift gesture, dais placement, and ruin layout are interpretive; R15/R7 do not certify this event-specific staging or exact Morag architecture.",
+        "Source event is recap-kind; it remains distinct from observation records.",
+        "Generated image is a visual proposal, not a film frame, approved artwork, or actual WebGL render.",
+        "Background prompt requested solid #050811; sampled edge pixels are recorded and may differ slightly from exact RGB #050811."
+      ],
+      "disposition": "PROPOSED_DIRECTION_HOLD",
+      "approval": "NONE"
+    },
+    {
+      "eventId": "w9-s2",
+      "file": "w9-s2.png",
+      "promptFile": "w9-s2.prompt.txt",
+      "prompt": "Use case: stylized-concept\nAsset type: held storyboard proposal for Loreverse event w9-s2\nPrimary request: Show the source beat “Fury turns up injured” as a restrained cinematic stylized digital diorama. One anonymous adult man has just arrived in a modest apartment living space, standing near a small table and couch with one hand held protectively at his side; show no blood, wound, weapon, medical treatment or additional action. The figure is generic and non-identifiable, not an actor likeness or costume replica.\nScene/backdrop: Minimal provisional apartment interior cues on a cutaway floor slice: plain neutral floor, one simple couch and small table; no visible door frame, windows, signage, city view, or exact movie set geometry. R15 gives only the Apartment cue and says the set is provisional.\nStyle/medium: Cinematic 2D stylized illustration with believable sculptural 3D volume, refined materials and subtle subsurface scattering; floating circular cutaway platform, open top, broad horizontal disk, crisp glowing cyan rim on the left and warm gold rim on the right, thick visible rocky sidewall.\nComposition/framing: Wide 16:9, elevated three-quarter camera, centered full platform with generous dark margin. Keep all objects on the broad disk. No upright ring, arch, dome, tunnel, glass cloche or enclosing walls.\nLighting/mood: Dramatic cyan/gold studio rim lighting, soft domestic practical glow, restrained cinematic shadows, sharp focus.\nColor palette: Deep neutral blue-gray, warm wood, muted fabric, cyan and gold accents.\nMaterials/textures: Smooth sculpted surfaces, understated fabric and wood grain.\nConstraints: Background must be a perfectly flat solid #050811, with no gradient, vignette, haze or texture. No text, flags (especially Pakistani flag), national or religious symbols, logos, watermark, identifiable city/location, actor likeness or costume replica. Proposed illustration only, not a verified film frame or approved event state. Injury state is suggested non-graphically; exact staging and identity are not asserted.\nAvoid: Blood, wounds, weapons, police or medical details, extra characters, distinctive apartment architecture, enclosed walls, extra story beats.",
+      "sha256": "6e95724b7cfe57744dd6743fb37a3e35c2cc724229200dcaf927978a4142c1b9",
+      "size_bytes": 1890760,
+      "dimensions_px": [
+        1672,
+        941
+      ],
+      "format": "PNG",
+      "sampled_background_rgb": {
+        "coordinates": [
+          [
+            0,
+            0
+          ],
+          [
+            1671,
+            0
+          ],
+          [
+            0,
+            940
+          ],
+          [
+            1671,
+            940
+          ],
+          [
+            836,
+            0
+          ],
+          [
+            0,
+            470
+          ],
+          [
+            1671,
+            470
+          ],
+          [
+            836,
+            940
+          ]
+        ],
+        "rgb": [
+          [
+            3,
+            6,
+            15
+          ],
+          [
+            3,
+            5,
+            14
+          ],
+          [
+            2,
+            7,
+            13
+          ],
+          [
+            2,
+            7,
+            15
+          ],
+          [
+            1,
+            5,
+            11
+          ],
+          [
+            1,
+            5,
+            12
+          ],
+          [
+            2,
+            5,
+            13
+          ],
+          [
+            1,
+            5,
+            12
+          ]
+        ]
+      },
+      "source_refs": [
+        {
+          "file": "data/R15_scene_contracts.json",
+          "pointer": "/w9-s2/source",
+          "claim": "Observation source detail “Fury turns up injured”; supplied location cue “Apartment”; status is BLOCKING_ONLY and the set is provisional."
+        },
+        {
+          "file": "data/R15_scene_contracts.json",
+          "pointer": "/w9-s2/source/visible_set_policy",
+          "claim": "Provisional set_apartment study, not an exact location."
+        },
+        {
+          "file": "data/source_atlas.json",
+          "pointer": "/events/w9-s2",
+          "claim": "Atlas detail and cue for source beat."
+        },
+        {
+          "file": "data/r6_shooting_registry.json",
+          "pointer": "/scenes/w9-s2",
+          "claim": "R6 event identity, visitor/camera policy and chronology retained."
+        },
+        {
+          "file": "data/R7_asset_manifest.json",
+          "pointer": "/assets[id=set_apartment]",
+          "claim": "Generic apartment blocking kit, not canon-specific."
+        },
+        {
+          "file": "docs/preproduction/CINEMATIC_ART_MAP.json",
+          "pointer": "/events/w9-s2",
+          "claim": "No existing image candidate is assigned to this event."
+        },
+        {
+          "file": "docs/preproduction/CINEMATIC_ART_QUEUE.json",
+          "pointer": "/jobs[eventId=w9-s2]",
+          "claim": "Direction required; no block reason."
+        },
+        {
+          "file": "cinematic/blocked-scenes.json",
+          "pointer": "/w9-s2",
+          "claim": "No blocked-scene record."
+        }
+      ],
+      "visual_review": {
+        "flags_national_or_religious_symbols": "NONE_OBSERVED",
+        "logos_or_readable_text": "NONE_OBSERVED",
+        "watermarks": "NONE_OBSERVED",
+        "horizontal_open_cutaway_platform": "OBSERVED",
+        "thick_rocky_sidewall": "OBSERVED",
+        "no_arch_dome_or_tunnel": "OBSERVED"
+      },
+      "limitations": [
+        "Image depicts an anonymous adult and does not establish Fury likeness, costume, or exact staging.",
+        "Injury is suggested only by posture; no specific wound, medical condition, or treatment is asserted.",
+        "Apartment layout and arrival position are interpretive; the exact film location and set geometry are not established.",
+        "Source event is an observation; it remains distinct from recap records.",
+        "Generated image is a visual proposal, not a film frame, approved artwork, or actual WebGL render.",
+        "Background prompt requested solid #050811; sampled edge pixels are recorded and may differ slightly from exact RGB #050811."
+      ],
+      "disposition": "PROPOSED_DIRECTION_HOLD",
+      "approval": "NONE"
+    }
+  ],
+  "excluded_ids": [
+    "w65-s4",
+    "w40.3-s1",
+    "w70-s1",
+    "w83-s2",
+    "w33-s6",
+    "w56-s4",
+    "w83-s5",
+    "w9-s5",
+    "w10-s2",
+    "w11-s7"
+  ],
+  "review_status": "HOLD_SOURCE_FIDELITY_REVIEW",
+  "approval": "NONE",
+  "created_date": "2026-12-17"
+}
