@@ -1019,6 +1019,119 @@
         "Architectural interior only. Exact location and staging remain unverified. Characters, samples and discovery are unmodeled.",
         "The next event has an unavailable slate. Visual fidelity and rights remain under review."
       ]
+    },
+    {
+      "id": "roadside-diner",
+      "eventIds": [
+        "w4-s3"
+      ],
+      "sourceLocators": [
+        {
+          "id": "w4-s3",
+          "unit": "w4",
+          "title": "Thor (film)",
+          "kind": "observation",
+          "source_page": 14,
+          "plot_source": "https://en.wikipedia.org/wiki/Thor_(film)#Plot"
+        }
+      ],
+      "status": "PRIVATE_STUDY_REVIEW_REQUIRED",
+      "founderApproval": "NONE",
+      "viewer": {
+        "path": "previs/roadside-diner-pilot/index.html",
+        "sha256": "0532364652cb5a152b54c631a36a74eb4041c46bfbca3cbc2879cb3397820444",
+        "bytes": 1639
+      },
+      "contract": {
+        "path": "previs/roadside-diner-pilot/study.json",
+        "sha256": "24f611bbd284334db54f16802ddda072d90c9e931595934590d62f51f6157490",
+        "bytes": 4616
+      },
+      "assets": [
+        {
+          "path": "spatial/roadside-diner/roadside-diner.glb",
+          "sha256": "f38833567dffffb16ac8699ad3c83fbc4164150a2ee1ded4b90faedc097dcb3f",
+          "bytes": 6004612
+        }
+      ],
+      "editable": [
+        {
+          "path": "spatial/roadside-diner/roadside-diner.blend",
+          "sha256": "eebfcbb040203e2004bed5cd9bbf2aa55fe14b20b499aba30fe232b3b15c7bda",
+          "bytes": 2622642
+        }
+      ],
+      "camera": {
+        "type": "Blender Z-up rail converted to glTF Y-up",
+        "path": {
+          "path": "spatial/roadside-diner/camera-rail.json",
+          "sha256": "2d1a5408f3761714a3aeeb8d4f2fde37759e8fa5ba81aadb2a463ae0f1f1ddca",
+          "bytes": 471
+        },
+        "note": "Static ceramic locator only."
+      },
+      "evidence": {
+        "report": {
+          "path": "previs/roadside-diner-pilot/evidence/browser-results.json",
+          "sha256": "c4378df4367fb793da08cd2f419e7396510a5a0f216ffd48b8f82eb5bc95fddc",
+          "bytes": 1113
+        },
+        "status": "PASS",
+        "browser": "159.0.8154.59",
+        "checks": {
+          "consentBeforeGeometry": true,
+          "drawAndFramebuffer": true,
+          "cameraPlayback": true,
+          "markerAndInspectionGate": true,
+          "explicitSlateAndReturn": true,
+          "keyboardOrbit": true,
+          "reducedMotion": true,
+          "mobileFit": true
+        },
+        "captures": [
+          {
+            "path": "previs/roadside-diner-pilot/evidence/01-establish.png",
+            "sha256": "d2d28361dcb102c41071203fa0da89b46f5b2ee657cb2bbd5a354aac6f0f43be",
+            "bytes": 478855
+          },
+          {
+            "path": "previs/roadside-diner-pilot/evidence/02-camera-end.png",
+            "sha256": "a5bfa1797852f2edababd443c0143ab7fb68ff692777855d708a77244beb0133",
+            "bytes": 589206
+          },
+          {
+            "path": "previs/roadside-diner-pilot/evidence/03-mobile.png",
+            "sha256": "bc8ea6e17f1d372bf89d24a115aed1b5da9f30fdc64dbc01db46b6f4bf6aeedb",
+            "bytes": 220885
+          }
+        ]
+      },
+      "validation": {
+        "path": "spatial/roadside-diner/validation.json",
+        "sha256": "917e89727a23486fafb59c1bb86806d4c75ebfa9e339e7f61c2e6637992a968b",
+        "bytes": 1173
+      },
+      "renders": [
+        {
+          "path": "spatial/roadside-diner/cycles-001.png",
+          "sha256": "1764dd7a6877d6dab2abd88bd39263aa710861d77a3ae760070a51dd8178074a",
+          "bytes": 961222
+        },
+        {
+          "path": "spatial/roadside-diner/cycles-071.png",
+          "sha256": "9489654a241cb1513f2baec4a16514e355cb645a3dec38e1d2df0f919defecd1",
+          "bytes": 1282794
+        },
+        {
+          "path": "spatial/roadside-diner/cycles-108.png",
+          "sha256": "404b2498d5867639941c6022518513a5795336d9aed04a78d8f9d894f8c9cad0",
+          "bytes": 1213741
+        }
+      ],
+      "limitations": [
+        "Interpretive diner with static ceramic fragments. Character and action unmodeled; exact set and rights unverified.",
+        "Next w4-s4 unavailable slate."
+      ]
     }
   ]
 }

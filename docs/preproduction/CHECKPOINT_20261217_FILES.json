@@ -1,0 +1,2090 @@
+{
+  "scope": "Private pre-production checkpoint. All visual approvals remain pending.",
+  "inventoryFile": "This inventory lists the checkpoint files and their purpose.",
+  "files": [
+    {
+      "path": "cinematic/audio/render_editorial_scores.py",
+      "why": "Render original timed score studies and editable stems."
+    },
+    {
+      "path": "cinematic/audio/render_reels.py",
+      "why": "Maintain source-linked review tooling and validation."
+    },
+    {
+      "path": "cinematic/build_production_index.py",
+      "why": "Maintain source-linked review tooling and validation."
+    },
+    {
+      "path": "cinematic/import_reviewed_candidates.py",
+      "why": "Import reviewed candidates as holds with provenance and locking."
+    },
+    {
+      "path": "cinematic/production-review.js",
+      "why": "Maintain source-linked review tooling and validation."
+    },
+    {
+      "path": "cinematic/review_direction_addenda.json",
+      "why": "Maintain source-linked review tooling and validation."
+    },
+    {
+      "path": "cinematic/reviewed-art.json",
+      "why": "Maintain source-linked review tooling and validation."
+    },
+    {
+      "path": "cinematic/source_audit_policy.json",
+      "why": "Maintain source-linked review tooling and validation."
+    },
+    {
+      "path": "cinematic/test_import_reviewed_candidates.py",
+      "why": "Test candidate intake and fail-closed decisions."
+    },
+    {
+      "path": "cinematic/test_production_review.py",
+      "why": "Maintain source-linked review tooling and validation."
+    },
+    {
+      "path": "cinematic/validate_production_index.py",
+      "why": "Maintain source-linked review tooling and validation."
+    },
+    {
+      "path": "docs/preproduction/CINEMATIC_ART_MAP.json",
+      "why": "Update source-linked coverage, direction or review instructions."
+    },
+    {
+      "path": "docs/preproduction/CINEMATIC_ART_QUEUE.json",
+      "why": "Update source-linked coverage, direction or review instructions."
+    },
+    {
+      "path": "docs/preproduction/CINEMATIC_COVERAGE.json",
+      "why": "Update source-linked coverage, direction or review instructions."
+    },
+    {
+      "path": "docs/preproduction/CINEMATIC_DIRECTOR.json",
+      "why": "Update source-linked coverage, direction or review instructions."
+    },
+    {
+      "path": "docs/preproduction/CINEMATIC_INDEX.json",
+      "why": "Update source-linked coverage, direction or review instructions."
+    },
+    {
+      "path": "docs/preproduction/CINEMATIC_STORYBOARD.json",
+      "why": "Update source-linked coverage, direction or review instructions."
+    },
+    {
+      "path": "docs/preproduction/HELD_CANDIDATES.md",
+      "why": "Update source-linked coverage, direction or review instructions."
+    },
+    {
+      "path": "docs/preproduction/NEXT.md",
+      "why": "Update source-linked coverage, direction or review instructions."
+    },
+    {
+      "path": "docs/preproduction/PRODUCTION_REVIEW.md",
+      "why": "Update source-linked coverage, direction or review instructions."
+    },
+    {
+      "path": "docs/preproduction/SPATIAL_COVERAGE.json",
+      "why": "Update source-linked coverage, direction or review instructions."
+    },
+    {
+      "path": "docs/preproduction/SPATIAL_COVERAGE.md",
+      "why": "Update source-linked coverage, direction or review instructions."
+    },
+    {
+      "path": "docs/preproduction/cinematic-art/reviewed-20261217-altb/diorama/provenance.json",
+      "why": "Preserve reviewed artwork and its source provenance."
+    },
+    {
+      "path": "docs/preproduction/cinematic-art/reviewed-20261217-altb/diorama/w58-s3-70494f3b72.png",
+      "why": "Preserve reviewed artwork and its source provenance."
+    },
+    {
+      "path": "docs/preproduction/cinematic-art/reviewed-20261217-altb/diorama/w62-s3-f5dcff6cf8.png",
+      "why": "Preserve reviewed artwork and its source provenance."
+    },
+    {
+      "path": "docs/preproduction/cinematic-art/reviewed-20261217-altnew/diorama/provenance.json",
+      "why": "Preserve reviewed artwork and its source provenance."
+    },
+    {
+      "path": "docs/preproduction/cinematic-art/reviewed-20261217-altnew/diorama/w41.5-3-3bc7ece8dc.png",
+      "why": "Preserve reviewed artwork and its source provenance."
+    },
+    {
+      "path": "docs/preproduction/cinematic-art/reviewed-20261217-altnew/diorama/w42.3-1-3182546965.png",
+      "why": "Preserve reviewed artwork and its source provenance."
+    },
+    {
+      "path": "docs/preproduction/cinematic-art/reviewed-20261217-altnew/diorama/w43.5-3-32e9274265.png",
+      "why": "Preserve reviewed artwork and its source provenance."
+    },
+    {
+      "path": "docs/preproduction/cinematic-art/reviewed-20261217-navb/diorama/provenance.json",
+      "why": "Preserve reviewed artwork and its source provenance."
+    },
+    {
+      "path": "docs/preproduction/cinematic-art/reviewed-20261217-navb/diorama/w49.1-s1-ceea4c38b2.png",
+      "why": "Preserve reviewed artwork and its source provenance."
+    },
+    {
+      "path": "docs/preproduction/cinematic-art/reviewed-20261217-navb/diorama/w49.3-s1-628d2bc7e0.png",
+      "why": "Preserve reviewed artwork and its source provenance."
+    },
+    {
+      "path": "docs/preproduction/cinematic-art/reviewed-20261217-navb/diorama/w52.6-s1-2bbb291a8e.png",
+      "why": "Preserve reviewed artwork and its source provenance."
+    },
+    {
+      "path": "docs/preproduction/cinematic-art/reviewed-20261217-navc/diorama/provenance.json",
+      "why": "Preserve reviewed artwork and its source provenance."
+    },
+    {
+      "path": "docs/preproduction/cinematic-art/reviewed-20261217-navc/diorama/w49.5-s1-51b29662bd.png",
+      "why": "Preserve reviewed artwork and its source provenance."
+    },
+    {
+      "path": "docs/preproduction/cinematic-art/reviewed-20261217-navc/diorama/w79.7-s1-5a4ff3ef8c.png",
+      "why": "Preserve reviewed artwork and its source provenance."
+    },
+    {
+      "path": "docs/preproduction/cinematic-art/reviewed-20261217-navigation/diorama/provenance.json",
+      "why": "Preserve reviewed artwork and its source provenance."
+    },
+    {
+      "path": "docs/preproduction/cinematic-art/reviewed-20261217-navigation/diorama/w25-s3-e3a75aba52.png",
+      "why": "Preserve reviewed artwork and its source provenance."
+    },
+    {
+      "path": "docs/preproduction/cinematic-art/reviewed-20261217-navigation/diorama/w26-s3-dac041a5a7.png",
+      "why": "Preserve reviewed artwork and its source provenance."
+    },
+    {
+      "path": "docs/preproduction/cinematic-art/reviewed-20261217-navigation/diorama/w27-s1-d4bbfb93bd.png",
+      "why": "Preserve reviewed artwork and its source provenance."
+    },
+    {
+      "path": "docs/preproduction/cinematic-art/reviewed-20261217-navigation/diorama/w27-s2-6ef85830e5.png",
+      "why": "Preserve reviewed artwork and its source provenance."
+    },
+    {
+      "path": "docs/preproduction/cinematic-art/reviewed-20261217-navigation/diorama/w27-s4-18364646cb.png",
+      "why": "Preserve reviewed artwork and its source provenance."
+    },
+    {
+      "path": "docs/preproduction/cinematic-art/reviewed-20261217-navigation/diorama/w27-s6-8fac049824.png",
+      "why": "Preserve reviewed artwork and its source provenance."
+    },
+    {
+      "path": "docs/preproduction/cinematic-art/reviewed-20261217-navigation/diorama/w29-s3-f7ddf98934.png",
+      "why": "Preserve reviewed artwork and its source provenance."
+    },
+    {
+      "path": "docs/preproduction/cinematic-art/reviewed-20261217-navnew/diorama/provenance.json",
+      "why": "Preserve reviewed artwork and its source provenance."
+    },
+    {
+      "path": "docs/preproduction/cinematic-art/reviewed-20261217-navnew/diorama/w31-s2-04800c128b.png",
+      "why": "Preserve reviewed artwork and its source provenance."
+    },
+    {
+      "path": "docs/preproduction/cinematic-art/reviewed-20261217-navnew/diorama/w33-s7-d8a588c03a.png",
+      "why": "Preserve reviewed artwork and its source provenance."
+    },
+    {
+      "path": "docs/preproduction/cinematic-art/reviewed-20261217-navnew/diorama/w37-s2-33a7ee8006.png",
+      "why": "Preserve reviewed artwork and its source provenance."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/manifest.json",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w11-s4-keys.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w11-s4-pad.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w11-s4-pulse.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w11-s4.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w13-s1-keys.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w13-s1-pad.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w13-s1-pulse.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w13-s1.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w14-s6-keys.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w14-s6-pad.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w14-s6-pulse.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w14-s6.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w20-1-keys.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w20-1-pad.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w20-1-pulse.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w20-1.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w20-s7-keys.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w20-s7-pad.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w20-s7-pulse.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w20-s7.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w24-1-keys.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w24-1-pad.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w24-1-pulse.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w24-1.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w26-s3-keys.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w26-s3-pad.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w26-s3-pulse.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w26-s3.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w26-s4-keys.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w26-s4-pad.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w26-s4-pulse.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w26-s4.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w27-1-keys.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w27-1-pad.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w27-1-pulse.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w27-1.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w28-s3-keys.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w28-s3-pad.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w28-s3-pulse.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w28-s3.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w28-s4-keys.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w28-s4-pad.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w28-s4-pulse.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w28-s4.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w30-s3-keys.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w30-s3-pad.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w30-s3-pulse.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w30-s3.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w30-s4-keys.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w30-s4-pad.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w30-s4-pulse.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w30-s4.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w30-s5-keys.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w30-s5-pad.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w30-s5-pulse.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w30-s5.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w31-s4-keys.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w31-s4-pad.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w31-s4-pulse.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w31-s4.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w32-s1-keys.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w32-s1-pad.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w32-s1-pulse.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w32-s1.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w32-s4-keys.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w32-s4-pad.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w32-s4-pulse.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w32-s4.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w34-s7-keys.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w34-s7-pad.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w34-s7-pulse.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w34-s7.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w36-s7-keys.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w36-s7-pad.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w36-s7-pulse.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w36-s7.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w37-1-keys.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w37-1-pad.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w37-1-pulse.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w37-1.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w37-s1-keys.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w37-s1-pad.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w37-s1-pulse.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w37-s1.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w37-s3-keys.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w37-s3-pad.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w37-s3-pulse.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w37-s3.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w38-6-keys.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w38-6-pad.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w38-6-pulse.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w38-6.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w38-s1-keys.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w38-s1-pad.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w38-s1-pulse.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w38-s1.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w39.3-4-keys.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w39.3-4-pad.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w39.3-4-pulse.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w39.3-4.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w39.5-7-keys.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w39.5-7-pad.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w39.5-7-pulse.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w39.5-7.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w41.5-s1-keys.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w41.5-s1-pad.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w41.5-s1-pulse.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w41.5-s1.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w7-1-keys.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w7-1-pad.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w7-1-pulse.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w7-1.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w8-2-keys.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w8-2-pad.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w8-2-pulse.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-editorial-audio/w8-2.wav",
+      "why": "Provide original score mixes, stems and their manifest."
+    },
+    {
+      "path": "docs/preproduction/cinematic-panels/manifest.json",
+      "why": "Record proposed framing crops and source hashes."
+    },
+    {
+      "path": "docs/preproduction/cinematic-panels/w25-s3/approach.webp",
+      "why": "Provide a proposed 2D framing crop linked to source artwork."
+    },
+    {
+      "path": "docs/preproduction/cinematic-panels/w25-s3/establish.webp",
+      "why": "Provide a proposed 2D framing crop linked to source artwork."
+    },
+    {
+      "path": "docs/preproduction/cinematic-panels/w25-s3/hold.webp",
+      "why": "Provide a proposed 2D framing crop linked to source artwork."
+    },
+    {
+      "path": "docs/preproduction/cinematic-panels/w26-s3/approach.webp",
+      "why": "Provide a proposed 2D framing crop linked to source artwork."
+    },
+    {
+      "path": "docs/preproduction/cinematic-panels/w26-s3/establish.webp",
+      "why": "Provide a proposed 2D framing crop linked to source artwork."
+    },
+    {
+      "path": "docs/preproduction/cinematic-panels/w26-s3/hold.webp",
+      "why": "Provide a proposed 2D framing crop linked to source artwork."
+    },
+    {
+      "path": "docs/preproduction/cinematic-panels/w27-s1/approach.webp",
+      "why": "Provide a proposed 2D framing crop linked to source artwork."
+    },
+    {
+      "path": "docs/preproduction/cinematic-panels/w27-s1/establish.webp",
+      "why": "Provide a proposed 2D framing crop linked to source artwork."
+    },
+    {
+      "path": "docs/preproduction/cinematic-panels/w27-s1/hold.webp",
+      "why": "Provide a proposed 2D framing crop linked to source artwork."
+    },
+    {
+      "path": "docs/preproduction/cinematic-panels/w27-s2/approach.webp",
+      "why": "Provide a proposed 2D framing crop linked to source artwork."
+    },
+    {
+      "path": "docs/preproduction/cinematic-panels/w27-s2/establish.webp",
+      "why": "Provide a proposed 2D framing crop linked to source artwork."
+    },
+    {
+      "path": "docs/preproduction/cinematic-panels/w27-s2/hold.webp",
+      "why": "Provide a proposed 2D framing crop linked to source artwork."
+    },
+    {
+      "path": "docs/preproduction/cinematic-panels/w27-s4/approach.webp",
+      "why": "Provide a proposed 2D framing crop linked to source artwork."
+    },
+    {
+      "path": "docs/preproduction/cinematic-panels/w27-s4/establish.webp",
+      "why": "Provide a proposed 2D framing crop linked to source artwork."
+    },
+    {
+      "path": "docs/preproduction/cinematic-panels/w27-s4/hold.webp",
+      "why": "Provide a proposed 2D framing crop linked to source artwork."
+    },
+    {
+      "path": "docs/preproduction/cinematic-panels/w27-s6/approach.webp",
+      "why": "Provide a proposed 2D framing crop linked to source artwork."
+    },
+    {
+      "path": "docs/preproduction/cinematic-panels/w27-s6/establish.webp",
+      "why": "Provide a proposed 2D framing crop linked to source artwork."
+    },
+    {
+      "path": "docs/preproduction/cinematic-panels/w27-s6/hold.webp",
+      "why": "Provide a proposed 2D framing crop linked to source artwork."
+    },
+    {
+      "path": "docs/preproduction/cinematic-panels/w29-s3/approach.webp",
+      "why": "Provide a proposed 2D framing crop linked to source artwork."
+    },
+    {
+      "path": "docs/preproduction/cinematic-panels/w29-s3/establish.webp",
+      "why": "Provide a proposed 2D framing crop linked to source artwork."
+    },
+    {
+      "path": "docs/preproduction/cinematic-panels/w29-s3/hold.webp",
+      "why": "Provide a proposed 2D framing crop linked to source artwork."
+    },
+    {
+      "path": "docs/preproduction/cinematic-panels/w31-s2/approach.webp",
+      "why": "Provide a proposed 2D framing crop linked to source artwork."
+    },
+    {
+      "path": "docs/preproduction/cinematic-panels/w31-s2/establish.webp",
+      "why": "Provide a proposed 2D framing crop linked to source artwork."
+    },
+    {
+      "path": "docs/preproduction/cinematic-panels/w31-s2/hold.webp",
+      "why": "Provide a proposed 2D framing crop linked to source artwork."
+    },
+    {
+      "path": "docs/preproduction/cinematic-panels/w33-s7/approach.webp",
+      "why": "Provide a proposed 2D framing crop linked to source artwork."
+    },
+    {
+      "path": "docs/preproduction/cinematic-panels/w33-s7/establish.webp",
+      "why": "Provide a proposed 2D framing crop linked to source artwork."
+    },
+    {
+      "path": "docs/preproduction/cinematic-panels/w33-s7/hold.webp",
+      "why": "Provide a proposed 2D framing crop linked to source artwork."
+    },
+    {
+      "path": "docs/preproduction/cinematic-panels/w37-s2/approach.webp",
+      "why": "Provide a proposed 2D framing crop linked to source artwork."
+    },
+    {
+      "path": "docs/preproduction/cinematic-panels/w37-s2/establish.webp",
+      "why": "Provide a proposed 2D framing crop linked to source artwork."
+    },
+    {
+      "path": "docs/preproduction/cinematic-panels/w37-s2/hold.webp",
+      "why": "Provide a proposed 2D framing crop linked to source artwork."
+    },
+    {
+      "path": "docs/preproduction/cinematic-panels/w41.5-3/approach.webp",
+      "why": "Provide a proposed 2D framing crop linked to source artwork."
+    },
+    {
+      "path": "docs/preproduction/cinematic-panels/w41.5-3/establish.webp",
+      "why": "Provide a proposed 2D framing crop linked to source artwork."
+    },
+    {
+      "path": "docs/preproduction/cinematic-panels/w41.5-3/hold.webp",
+      "why": "Provide a proposed 2D framing crop linked to source artwork."
+    },
+    {
+      "path": "docs/preproduction/cinematic-panels/w42.3-1/approach.webp",
+      "why": "Provide a proposed 2D framing crop linked to source artwork."
+    },
+    {
+      "path": "docs/preproduction/cinematic-panels/w42.3-1/establish.webp",
+      "why": "Provide a proposed 2D framing crop linked to source artwork."
+    },
+    {
+      "path": "docs/preproduction/cinematic-panels/w42.3-1/hold.webp",
+      "why": "Provide a proposed 2D framing crop linked to source artwork."
+    },
+    {
+      "path": "docs/preproduction/cinematic-panels/w43.5-3/approach.webp",
+      "why": "Provide a proposed 2D framing crop linked to source artwork."
+    },
+    {
+      "path": "docs/preproduction/cinematic-panels/w43.5-3/establish.webp",
+      "why": "Provide a proposed 2D framing crop linked to source artwork."
+    },
+    {
+      "path": "docs/preproduction/cinematic-panels/w43.5-3/hold.webp",
+      "why": "Provide a proposed 2D framing crop linked to source artwork."
+    },
+    {
+      "path": "docs/preproduction/cinematic-panels/w49.1-s1/approach.webp",
+      "why": "Provide a proposed 2D framing crop linked to source artwork."
+    },
+    {
+      "path": "docs/preproduction/cinematic-panels/w49.1-s1/establish.webp",
+      "why": "Provide a proposed 2D framing crop linked to source artwork."
+    },
+    {
+      "path": "docs/preproduction/cinematic-panels/w49.1-s1/hold.webp",
+      "why": "Provide a proposed 2D framing crop linked to source artwork."
+    },
+    {
+      "path": "docs/preproduction/cinematic-panels/w49.3-s1/approach.webp",
+      "why": "Provide a proposed 2D framing crop linked to source artwork."
+    },
+    {
+      "path": "docs/preproduction/cinematic-panels/w49.3-s1/establish.webp",
+      "why": "Provide a proposed 2D framing crop linked to source artwork."
+    },
+    {
+      "path": "docs/preproduction/cinematic-panels/w49.3-s1/hold.webp",
+      "why": "Provide a proposed 2D framing crop linked to source artwork."
+    },
+    {
+      "path": "docs/preproduction/cinematic-panels/w49.5-s1/approach.webp",
+      "why": "Provide a proposed 2D framing crop linked to source artwork."
+    },
+    {
+      "path": "docs/preproduction/cinematic-panels/w49.5-s1/establish.webp",
+      "why": "Provide a proposed 2D framing crop linked to source artwork."
+    },
+    {
+      "path": "docs/preproduction/cinematic-panels/w49.5-s1/hold.webp",
+      "why": "Provide a proposed 2D framing crop linked to source artwork."
+    },
+    {
+      "path": "docs/preproduction/cinematic-panels/w52.6-s1/approach.webp",
+      "why": "Provide a proposed 2D framing crop linked to source artwork."
+    },
+    {
+      "path": "docs/preproduction/cinematic-panels/w52.6-s1/establish.webp",
+      "why": "Provide a proposed 2D framing crop linked to source artwork."
+    },
+    {
+      "path": "docs/preproduction/cinematic-panels/w52.6-s1/hold.webp",
+      "why": "Provide a proposed 2D framing crop linked to source artwork."
+    },
+    {
+      "path": "docs/preproduction/cinematic-panels/w58-s3/approach.webp",
+      "why": "Provide a proposed 2D framing crop linked to source artwork."
+    },
+    {
+      "path": "docs/preproduction/cinematic-panels/w58-s3/establish.webp",
+      "why": "Provide a proposed 2D framing crop linked to source artwork."
+    },
+    {
+      "path": "docs/preproduction/cinematic-panels/w58-s3/hold.webp",
+      "why": "Provide a proposed 2D framing crop linked to source artwork."
+    },
+    {
+      "path": "docs/preproduction/cinematic-panels/w62-s3/approach.webp",
+      "why": "Provide a proposed 2D framing crop linked to source artwork."
+    },
+    {
+      "path": "docs/preproduction/cinematic-panels/w62-s3/establish.webp",
+      "why": "Provide a proposed 2D framing crop linked to source artwork."
+    },
+    {
+      "path": "docs/preproduction/cinematic-panels/w62-s3/hold.webp",
+      "why": "Provide a proposed 2D framing crop linked to source artwork."
+    },
+    {
+      "path": "docs/preproduction/cinematic-panels/w79.7-s1/approach.webp",
+      "why": "Provide a proposed 2D framing crop linked to source artwork."
+    },
+    {
+      "path": "docs/preproduction/cinematic-panels/w79.7-s1/establish.webp",
+      "why": "Provide a proposed 2D framing crop linked to source artwork."
+    },
+    {
+      "path": "docs/preproduction/cinematic-panels/w79.7-s1/hold.webp",
+      "why": "Provide a proposed 2D framing crop linked to source artwork."
+    },
+    {
+      "path": "docs/preproduction/cinematic-qa/atlas-desktop.png",
+      "why": "Preserve actual review evidence and browser captures."
+    },
+    {
+      "path": "docs/preproduction/cinematic-qa/atlas-mobile.png",
+      "why": "Preserve actual review evidence and browser captures."
+    },
+    {
+      "path": "docs/preproduction/cinematic-qa/held-candidate-audit-20261217-altb.json",
+      "why": "Record held-art decisions and provenance hashes."
+    },
+    {
+      "path": "docs/preproduction/cinematic-qa/held-candidate-audit-20261217-altnew.json",
+      "why": "Record held-art decisions and provenance hashes."
+    },
+    {
+      "path": "docs/preproduction/cinematic-qa/held-candidate-audit-20261217-navb.json",
+      "why": "Record held-art decisions and provenance hashes."
+    },
+    {
+      "path": "docs/preproduction/cinematic-qa/held-candidate-audit-20261217-navc.json",
+      "why": "Record held-art decisions and provenance hashes."
+    },
+    {
+      "path": "docs/preproduction/cinematic-qa/held-candidate-audit-20261217-navigation.json",
+      "why": "Record held-art decisions and provenance hashes."
+    },
+    {
+      "path": "docs/preproduction/cinematic-qa/held-candidate-audit-20261217-navnew.json",
+      "why": "Record held-art decisions and provenance hashes."
+    },
+    {
+      "path": "docs/preproduction/cinematic-qa/monica-scene-desktop.png",
+      "why": "Preserve actual review evidence and browser captures."
+    },
+    {
+      "path": "docs/preproduction/cinematic-qa/panel-integrity.json",
+      "why": "Record verified 2D crop integrity and source linkage."
+    },
+    {
+      "path": "docs/preproduction/cinematic-qa/production-review-browser.json",
+      "why": "Record actual private-review browser test evidence."
+    },
+    {
+      "path": "docs/preproduction/cinematic-qa/production-review-mobile.png",
+      "why": "Record actual private-review browser test evidence."
+    },
+    {
+      "path": "docs/preproduction/cinematic-qa/production-review-scene.png",
+      "why": "Record actual private-review browser test evidence."
+    },
+    {
+      "path": "docs/preproduction/cinematic-qa/visual-reviews/20261217-altb.json",
+      "why": "Preserve exact visual review snapshots."
+    },
+    {
+      "path": "docs/preproduction/cinematic-qa/visual-reviews/20261217-navc.json",
+      "why": "Preserve exact visual review snapshots."
+    },
+    {
+      "path": "docs/preproduction/cinematic-qa/visual-reviews/alt-independent-20261217.json",
+      "why": "Preserve exact visual review snapshots."
+    },
+    {
+      "path": "docs/preproduction/cinematic-qa/visual-reviews/nav-b-review-20261217.json",
+      "why": "Preserve exact visual review snapshots."
+    },
+    {
+      "path": "docs/preproduction/cinematic-qa/visual-reviews/nav-review-20261217.json",
+      "why": "Preserve exact visual review snapshots."
+    },
+    {
+      "path": "docs/preproduction/cinematic-qa/visual-reviews/navigation-visual-review-20261217.json",
+      "why": "Preserve exact visual review snapshots."
+    },
+    {
+      "path": "docs/preproduction/cinematic-reels/manifest.json",
+      "why": "Include source-timed editorial scores in recap playback."
+    },
+    {
+      "path": "docs/preproduction/cinematic-reels/w20.m4a",
+      "why": "Include source-timed editorial scores in recap playback."
+    },
+    {
+      "path": "docs/preproduction/cinematic-reels/w24.m4a",
+      "why": "Include source-timed editorial scores in recap playback."
+    },
+    {
+      "path": "docs/preproduction/cinematic-reels/w27.m4a",
+      "why": "Include source-timed editorial scores in recap playback."
+    },
+    {
+      "path": "docs/preproduction/cinematic-reels/w37.m4a",
+      "why": "Include source-timed editorial scores in recap playback."
+    },
+    {
+      "path": "docs/preproduction/cinematic-reels/w38.m4a",
+      "why": "Include source-timed editorial scores in recap playback."
+    },
+    {
+      "path": "docs/preproduction/cinematic-reels/w39.3.m4a",
+      "why": "Include source-timed editorial scores in recap playback."
+    },
+    {
+      "path": "docs/preproduction/cinematic-reels/w39.5.m4a",
+      "why": "Include source-timed editorial scores in recap playback."
+    },
+    {
+      "path": "docs/preproduction/cinematic-reels/w7.m4a",
+      "why": "Include source-timed editorial scores in recap playback."
+    },
+    {
+      "path": "docs/preproduction/cinematic-reels/w8.m4a",
+      "why": "Include source-timed editorial scores in recap playback."
+    },
+    {
+      "path": "docs/preproduction/held-candidates/alternate-december-17/manifest.json",
+      "why": "Preserve unapproved candidate artwork and review evidence."
+    },
+    {
+      "path": "docs/preproduction/held-candidates/alternate-december-17/w40.2-s1.png",
+      "why": "Preserve unapproved candidate artwork and review evidence."
+    },
+    {
+      "path": "docs/preproduction/held-candidates/alternate-december-17/w41.5-3.png",
+      "why": "Preserve unapproved candidate artwork and review evidence."
+    },
+    {
+      "path": "docs/preproduction/held-candidates/alternate-december-17/w42.3-1.png",
+      "why": "Preserve unapproved candidate artwork and review evidence."
+    },
+    {
+      "path": "docs/preproduction/held-candidates/alternate-december-17/w43.5-3.png",
+      "why": "Preserve unapproved candidate artwork and review evidence."
+    },
+    {
+      "path": "docs/preproduction/held-candidates/alternate-december-17/w48.3-s1.png",
+      "why": "Preserve unapproved candidate artwork and review evidence."
+    },
+    {
+      "path": "docs/preproduction/held-candidates/alternate-december-17b/manifest.json",
+      "why": "Preserve unapproved candidate artwork and review evidence."
+    },
+    {
+      "path": "docs/preproduction/held-candidates/alternate-december-17b/w58-s3.png",
+      "why": "Preserve unapproved candidate artwork and review evidence."
+    },
+    {
+      "path": "docs/preproduction/held-candidates/alternate-december-17b/w62-s3.png",
+      "why": "Preserve unapproved candidate artwork and review evidence."
+    },
+    {
+      "path": "docs/preproduction/held-candidates/alternate-december-17c/manifest.json",
+      "why": "Preserve unapproved candidate artwork and review evidence."
+    },
+    {
+      "path": "docs/preproduction/held-candidates/alternate-december-17c/visual-review.json",
+      "why": "Preserve unapproved candidate artwork and review evidence."
+    },
+    {
+      "path": "docs/preproduction/held-candidates/alternate-december-17c/w40.5-5.png",
+      "why": "Preserve unapproved candidate artwork and review evidence."
+    },
+    {
+      "path": "docs/preproduction/held-candidates/alternate-december-17c/w52.2-1.png",
+      "why": "Preserve unapproved candidate artwork and review evidence."
+    },
+    {
+      "path": "docs/preproduction/held-candidates/alternate-december-17c/w77-s5.png",
+      "why": "Preserve unapproved candidate artwork and review evidence."
+    },
+    {
+      "path": "docs/preproduction/held-candidates/navigation-december-17/manifest.json",
+      "why": "Preserve unapproved candidate artwork and review evidence."
+    },
+    {
+      "path": "docs/preproduction/held-candidates/navigation-december-17/w31-s2.png",
+      "why": "Preserve unapproved candidate artwork and review evidence."
+    },
+    {
+      "path": "docs/preproduction/held-candidates/navigation-december-17/w33-s7.png",
+      "why": "Preserve unapproved candidate artwork and review evidence."
+    },
+    {
+      "path": "docs/preproduction/held-candidates/navigation-december-17/w37-s2.png",
+      "why": "Preserve unapproved candidate artwork and review evidence."
+    },
+    {
+      "path": "docs/preproduction/held-candidates/navigation-december-17b/manifest.json",
+      "why": "Preserve unapproved candidate artwork and review evidence."
+    },
+    {
+      "path": "docs/preproduction/held-candidates/navigation-december-17b/w49.1-s1.png",
+      "why": "Preserve unapproved candidate artwork and review evidence."
+    },
+    {
+      "path": "docs/preproduction/held-candidates/navigation-december-17b/w49.3-s1.png",
+      "why": "Preserve unapproved candidate artwork and review evidence."
+    },
+    {
+      "path": "docs/preproduction/held-candidates/navigation-december-17b/w52.6-s1.png",
+      "why": "Preserve unapproved candidate artwork and review evidence."
+    },
+    {
+      "path": "docs/preproduction/held-candidates/navigation-december-17b/w55-s2.png",
+      "why": "Preserve unapproved candidate artwork and review evidence."
+    },
+    {
+      "path": "docs/preproduction/held-candidates/navigation-december-17c/manifest.json",
+      "why": "Preserve unapproved candidate artwork and review evidence."
+    },
+    {
+      "path": "docs/preproduction/held-candidates/navigation-december-17c/w49.5-s1.png",
+      "why": "Preserve unapproved candidate artwork and review evidence."
+    },
+    {
+      "path": "docs/preproduction/held-candidates/navigation-december-17c/w79.7-s1.png",
+      "why": "Preserve unapproved candidate artwork and review evidence."
+    },
+    {
+      "path": "docs/preproduction/held-candidates/navigation-december-17d/manifest.json",
+      "why": "Preserve unapproved candidate artwork and review evidence."
+    },
+    {
+      "path": "docs/preproduction/held-candidates/navigation-december-17d/visual-review.json",
+      "why": "Preserve unapproved candidate artwork and review evidence."
+    },
+    {
+      "path": "docs/preproduction/held-candidates/navigation-december-17d/w53.9-3.png",
+      "why": "Preserve unapproved candidate artwork and review evidence."
+    },
+    {
+      "path": "docs/preproduction/held-candidates/navigation-december-17d/w72-2.png",
+      "why": "Preserve unapproved candidate artwork and review evidence."
+    },
+    {
+      "path": "docs/preproduction/held-candidates/navigation-december-17d/w81-s5.png",
+      "why": "Preserve unapproved candidate artwork and review evidence."
+    },
+    {
+      "path": "docs/preproduction/production-review/catalog.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w1.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w10.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w11.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w12.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w13.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w14.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w15.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w16.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w17.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w18.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w19.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w2.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w20.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w21.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w22.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w23.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w24.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w25.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w26.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w27.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w28.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w29.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w3.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w30.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w31.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w32.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w33.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w34.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w35.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w36.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w37.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w38.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w39.1.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w39.2.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w39.3.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w39.4.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w39.5.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w39.6.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w39.7.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w39.8.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w39.9.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w4.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w40.1.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w40.2.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w40.3.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w40.4.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w40.5.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w40.6.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w41.1.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w41.2.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w41.3.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w41.4.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w41.5.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w41.6.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w42.1.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w42.2.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w42.3.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w42.4.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w42.5.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w42.6.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w43.1.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w43.2.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w43.3.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w43.4.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w43.5.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w43.6.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w44.1.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w44.2.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w44.3.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w44.4.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w44.5.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w44.6.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w45.1.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w45.2.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w45.3.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w45.4.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w45.5.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w45.6.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w45.7.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w45.8.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w45.9.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w46.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w47.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w48.1.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w48.2.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w48.3.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w48.4.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w48.5.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w48.6.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w49.1.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w49.2.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w49.3.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w49.4.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w49.5.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w49.6.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w5.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w51.1.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w51.2.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w51.3.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w51.4.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w51.5.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w52.1.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w52.2.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w52.3.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w52.4.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w52.5.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w52.6.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w52.7.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w52.8.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w52.9.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w53.1.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w53.2.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w53.3.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w53.4.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w53.5.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w53.6.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w53.7.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w53.8.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w53.9.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w54.1.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w54.2.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w54.3.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w54.4.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w54.5.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w54.6.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w55.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w56.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w57.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w58.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w59.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w6.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w60.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w61.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w62.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w63.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w64.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w65.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w66.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w67.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w68.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w69.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w7.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w70.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w71.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w72.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w73.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w74.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w75.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w76.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w77.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w78.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w79.1.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w79.2.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w79.3.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w79.4.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w79.5.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w79.6.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w79.7.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w79.8.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w8.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w80.1.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w80.2.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w80.3.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w80.4.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w80.5.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w80.6.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w80.7.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w80.8.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w81.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w82.1.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w82.2.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w82.3.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w82.4.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w82.5.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w82.6.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w82.7.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w82.8.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w83.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/w9.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/what1.1.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/what1.2.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/what1.3.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/what1.4.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/what1.5.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/what1.6.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/what1.7.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/what1.8.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/what1.9.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/what2.1.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/what2.2.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/what2.3.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/what2.4.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/what2.5.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/what2.6.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/what2.7.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/what2.8.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/what2.9.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/what3.1.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/what3.2.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/what3.3.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/what3.4.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/what3.5.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/what3.6.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/what3.7.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/production-review/paths/what3.8.json",
+      "why": "Join source-linked scenes and evidence in the private review."
+    },
+    {
+      "path": "docs/preproduction/qa/NAVIGATION_REVIEW_TEST.json",
+      "why": "Record verified navigation behavior."
+    },
+    {
+      "path": "previs/roadside-diner-pilot/evidence/01-establish.png",
+      "why": "Provide the playable diner viewer and browser evidence."
+    },
+    {
+      "path": "previs/roadside-diner-pilot/evidence/02-camera-end.png",
+      "why": "Provide the playable diner viewer and browser evidence."
+    },
+    {
+      "path": "previs/roadside-diner-pilot/evidence/03-mobile.png",
+      "why": "Provide the playable diner viewer and browser evidence."
+    },
+    {
+      "path": "previs/roadside-diner-pilot/evidence/browser-results.json",
+      "why": "Provide the playable diner viewer and browser evidence."
+    },
+    {
+      "path": "previs/roadside-diner-pilot/index.html",
+      "why": "Provide the playable diner viewer and browser evidence."
+    },
+    {
+      "path": "previs/roadside-diner-pilot/prepare.py",
+      "why": "Provide the playable diner viewer and browser evidence."
+    },
+    {
+      "path": "previs/roadside-diner-pilot/study.json",
+      "why": "Provide the playable diner viewer and browser evidence."
+    },
+    {
+      "path": "previs/roadside-diner-pilot/test_browser.py",
+      "why": "Provide the playable diner viewer and browser evidence."
+    },
+    {
+      "path": "previs/roadside-diner-pilot/viewer.js",
+      "why": "Provide the playable diner viewer and browser evidence."
+    },
+    {
+      "path": "spatial/build_spatial_index.py",
+      "why": "Integrate the scoped geometric study and its evidence."
+    },
+    {
+      "path": "spatial/manifest.json",
+      "why": "Integrate the scoped geometric study and its evidence."
+    },
+    {
+      "path": "spatial/roadside-diner/README.md",
+      "why": "Provide editable diner geometry, textures, renders and validation."
+    },
+    {
+      "path": "spatial/roadside-diner/build.py",
+      "why": "Provide editable diner geometry, textures, renders and validation."
+    },
+    {
+      "path": "spatial/roadside-diner/camera-rail.json",
+      "why": "Provide editable diner geometry, textures, renders and validation."
+    },
+    {
+      "path": "spatial/roadside-diner/cycles-001.png",
+      "why": "Provide editable diner geometry, textures, renders and validation."
+    },
+    {
+      "path": "spatial/roadside-diner/cycles-071.png",
+      "why": "Provide editable diner geometry, textures, renders and validation."
+    },
+    {
+      "path": "spatial/roadside-diner/cycles-108.png",
+      "why": "Provide editable diner geometry, textures, renders and validation."
+    },
+    {
+      "path": "spatial/roadside-diner/make_textures.py",
+      "why": "Provide editable diner geometry, textures, renders and validation."
+    },
+    {
+      "path": "spatial/roadside-diner/roadside-diner.blend",
+      "why": "Provide editable diner geometry, textures, renders and validation."
+    },
+    {
+      "path": "spatial/roadside-diner/roadside-diner.glb",
+      "why": "Provide editable diner geometry, textures, renders and validation."
+    },
+    {
+      "path": "spatial/roadside-diner/textures/enamel-color.png",
+      "why": "Provide editable diner geometry, textures, renders and validation."
+    },
+    {
+      "path": "spatial/roadside-diner/textures/enamel-normal.png",
+      "why": "Provide editable diner geometry, textures, renders and validation."
+    },
+    {
+      "path": "spatial/roadside-diner/textures/vinyl-color.png",
+      "why": "Provide editable diner geometry, textures, renders and validation."
+    },
+    {
+      "path": "spatial/roadside-diner/textures/vinyl-normal.png",
+      "why": "Provide editable diner geometry, textures, renders and validation."
+    },
+    {
+      "path": "spatial/roadside-diner/textures/wood-color.png",
+      "why": "Provide editable diner geometry, textures, renders and validation."
+    },
+    {
+      "path": "spatial/roadside-diner/textures/wood-normal.png",
+      "why": "Provide editable diner geometry, textures, renders and validation."
+    },
+    {
+      "path": "spatial/roadside-diner/validate.py",
+      "why": "Provide editable diner geometry, textures, renders and validation."
+    },
+    {
+      "path": "spatial/roadside-diner/validation.json",
+      "why": "Provide editable diner geometry, textures, renders and validation."
+    }
+  ]
+}

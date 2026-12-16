@@ -1,7 +1,7 @@
 'use strict';
 (() => {
  const $=id=>document.getElementById(id), base='../docs/preproduction/production-review/';
- let catalog,path,scene,permitted=false,request=0,wantedEvent=null,mediaToken=0,mediaUrls=[],cutRun=0,cutFrame=0,cutState=null,cutAudio=null;
+ let catalog,path,scene,permitted=false,request=0,wantedEvent=null,mediaToken=0,audioRequest=0,mediaUrls=[],cutRun=0,cutFrame=0,cutState=null,cutAudio=null;
  const element=(tag,text)=>{const n=document.createElement(tag);n.textContent=text;return n};
  const link=(text,url)=>{const a=element('a',text);a.href=url;return a};
  const local=p=>'../'+p.split('/').map(encodeURIComponent).join('/');
@@ -31,7 +31,7 @@
   $('cut-status').textContent='Framing cuts use 2D crops. Motion is limited to cuts.';
  }
  function clearMedia(){
-  stopCuts();mediaToken++;for(const url of mediaUrls)URL.revokeObjectURL(url);mediaUrls=[];
+  stopCuts();mediaToken++;audioRequest++;for(const url of mediaUrls)URL.revokeObjectURL(url);mediaUrls=[];
   $('image').hidden=true;$('image').removeAttribute('src');$('image').alt='';
   const a=$('audio');a.pause();a.removeAttribute('src');a.load();a.hidden=true;
   $('sound').disabled=false;$('reel').disabled=false;
@@ -63,9 +63,10 @@
   $('source-link').hidden=sourceUrl.protocol!=='https:';
   if(sourceUrl.protocol==='https:')$('source-link').href=sourceUrl.href;
   const proposal=s.editorialProposal;
+  $('reel').title=path.reelEditorialEvents?.length?'Includes editorial score studies for listed recap events.':'Uses the original proposed score library.';
   $('direction-status').textContent=proposal?'Editorial camera proposal · source and visual review pending.':
    'Source direction · '+(s.direction.opening.sourceStoryboardStatus||'Review required');
-  $('sound-note').textContent=proposal?proposal.sound+' This cue is proposed. The available score may differ.':
+  $('sound-note').textContent=s.sound.editorialScore?proposal.sound+' Original timed score study. Listening and rights review remain pending.':proposal?proposal.sound+' This cue is proposed. The available score may differ.':
    'Available score is a private study. Listening and rights review remain pending.';
   $('beats').replaceChildren(...['opening','progression','ending'].map(k=>{
    const v=s.direction[k];return element('li',k+' '+v.time.join('–')+' s · '+(proposal?.[k]||v.direction));
@@ -189,7 +190,7 @@
  }
  $('play-cuts').onclick=async()=>{
   if(!permitted||!scene)return;
-  $('audio').pause();
+  audioRequest++;$('audio').pause();$('sound').disabled=false;$('reel').disabled=false;
   if(cutState){
    if(cutState.playing){
     cutState.offset=Math.min(cutState.duration,cutState.offset+(performance.now()-cutState.started)/1000);
@@ -227,19 +228,23 @@
  };
  $('cut-sound').onchange=()=>stopCuts();
  $('stop-cuts').onclick=()=>{stopCuts();$('play-cuts').disabled=!scene?.panels.some(p=>p.file);};
- $('reel').onclick=async()=>{
-  if(!permitted||!path)return;
-  stopCuts();const a=$('audio'),p=path;$('reel').disabled=true;
-  try{const url=await media(p.reel,p.reelSha256,'audio/mp4');
-   if(url){a.src=url;a.hidden=false;}
-  }catch(e){$('status').textContent=e.message;$('reel').disabled=false;}
+ async function selectAudio(file,hash,type,selected,other){
+  const id=++audioRequest;
+  stopCuts();
+  const a=$('audio');a.pause();
+  $(selected).disabled=true;$(other).disabled=false;
+  try{
+   const url=await media(file,hash,type);
+   if(url&&id===audioRequest){a.src=url;a.hidden=false;}
+  }catch(e){
+   if(id===audioRequest){$('status').textContent=e.message;$(selected).disabled=false;}
+  }
+ }
+ $('reel').onclick=()=>{
+  if(permitted&&path)selectAudio(path.reel,path.reelSha256,'audio/mp4','reel','sound');
  };
- $('sound').onclick=async()=>{
-  if(!permitted||!scene)return;
-  stopCuts();const a=$('audio'),s=scene;$('sound').disabled=true;
-  try{const url=await media('docs/preproduction/'+s.sound.file,s.sound.sha256,'audio/wav');
-   if(url){a.src=url;a.hidden=false;}
-  }catch(e){$('status').textContent=e.message;$('sound').disabled=false;$('reel').disabled=false;}
+ $('sound').onclick=()=>{
+  if(permitted&&scene)selectAudio('docs/preproduction/'+scene.sound.file,scene.sound.sha256,'audio/wav','sound','reel');
  };
  get(base+'catalog.json').then(data=>{
   catalog=data;

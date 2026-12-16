@@ -220,6 +220,18 @@ def main():
             validation="spatial/lab-interior/validation.json",
             renders=[f"spatial/lab-interior/cycles-{n:03d}.png" for n in (1, 71, 108)])
 
+    diner = read("previs/roadside-diner-pilot/study.json")
+    add("roadside-diner", ["w4-s3"], "previs/roadside-diner-pilot",
+        "previs/roadside-diner-pilot/study.json",
+        [{"path": diner["file"], "sha256": diner["sha256"]}],
+        {"type": "Blender Z-up rail converted to glTF Y-up", "path": file_record(
+            "spatial/roadside-diner/camera-rail.json"), "note": "Static ceramic locator only."},
+        ["spatial/roadside-diner/roadside-diner.blend"],
+        ["Interpretive diner with static ceramic fragments. Character and action unmodeled; exact set and rights unverified.",
+         "Next w4-s4 unavailable slate."],
+        validation="spatial/roadside-diner/validation.json",
+        renders=[f"spatial/roadside-diner/cycles-{n:03d}.png" for n in (1, 71, 108)])
+
     # Additional studies are admitted only when explicitly integrated with a validated report.
     result = {"schemaVersion": 1, "source": pinned(SOURCE, source_hash),
               "scope": "Private spatial pilots only; no production or founder approval implied.",

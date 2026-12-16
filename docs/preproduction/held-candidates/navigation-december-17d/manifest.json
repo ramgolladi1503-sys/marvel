@@ -1,0 +1,370 @@
+{
+  "scope": "Private candidates only. No source, rights or founder approval.",
+  "records": [
+    {
+      "eventId": "w81-s5",
+      "file": "w81-s5.png",
+      "sha256": "1a0477fbd132e9ff18d569120caf664194f1783a8b1871b27920bbb8d3989139",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "source": {
+        "id": "w81-s5",
+        "unit": "w81",
+        "title": "The Punisher: One Last Kill",
+        "kind": "observation",
+        "order": null,
+        "observation_index": 5,
+        "source_detail": "Frank remembers Lisa",
+        "source_cue": "Grave",
+        "source_page": 180,
+        "plot_source": "https://en.wikipedia.org/wiki/The_Punisher:_One_Last_Kill#Plot",
+        "location": "Grave",
+        "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+        "model_status": "BLOCKING_ONLY",
+        "primary_asset": "set_cemetery",
+        "related_props": [],
+        "other_associated_assets": [],
+        "manifest_asset_associations": [],
+        "preview": "qa/set_cemetery.png",
+        "visible_set_policy": "Provisional study set_cemetery; not an exact set. Preview in production mode only.",
+        "opening_frame": "Begin with context visible and discovery marker concealed. Proposed context: Grave.",
+        "camera_movement": "Dolly to the candidate evidence zone; switch from obscured to visible only after consent. R5 blocking direction: Oblique wide, then controlled dolly; isolate the discovered object or evidence marker for “Frank remembers Lisa”; hold the revealed state; expose source and related decisions.",
+        "hold_frame": "Hold on the evidence; distinguish observed fact from interpretation. Source focus: Frank remembers Lisa.",
+        "atmosphere": "Small light shift on reveal; never use color alone.",
+        "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+        "exit_transition": "Companion observation gallery only; End of this sequence. Offer return to chapter, companion gallery or independently allowed cross-story connection. Never insert into recap chronology without editorial review.",
+        "build_requirements": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+        "source_links": [],
+        "next": null,
+        "previous": "w81-s4",
+        "return": "w81",
+        "camera_blocking": {
+          "style": "Reveal / discovery",
+          "duration_seconds": 5.0,
+          "easing": "smoothstep",
+          "lens_fov_deg": 47,
+          "keyframes": [
+            {
+              "time": 0,
+              "azimuth_rad": 0.6,
+              "elevation_rad": 0.35,
+              "distance_radius": 2.3,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 3.25,
+              "azimuth_rad": 0.82,
+              "elevation_rad": 0.18,
+              "distance_radius": 1.0,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 5.0,
+              "azimuth_rad": 0.82,
+              "elevation_rad": 0.18,
+              "distance_radius": 1.0,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+          "reduced_motion": "Cut directly to final keyframe."
+        },
+        "shot_beats": [
+          {
+            "phase": "Establish",
+            "start": 0,
+            "end": 1.25
+          },
+          {
+            "phase": "Approach / focus",
+            "start": 1.25,
+            "end": 3.25
+          },
+          {
+            "phase": "Hold for visitor",
+            "start": 3.25,
+            "end": 5.0
+          }
+        ],
+        "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+        "camera_executable_status": "NOT_CERTIFIED_SEMANTIC_LOCATOR_OR_PATH",
+        "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+        "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+        "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+        "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+      },
+      "existingArtworkSha256": [],
+      "replacementReviewRequired": false,
+      "prompt": "Create one cinematic realistic digital diorama still for a private storyboard. Source beat w81-s5. A solitary adult man in a dark civilian coat quietly remembers his wife Lisa beside a modest unlettered grave marker in a peaceful landscaped cemetery at dusk. Restrained reflective mood, flowers and soft distant trees. No text on stone. Center the entire floating circular cutaway platform with generous dark margins on all sides, detailed sculpted layers, crisp glowing cyan left and gold right rims, dramatic cyan and gold studio rim lighting, refined realistic materials and soft subsurface skin, sharp focus, high-end 3D render aesthetic. Surrounding background pure solid #050811. Wide horizontal composition. No flags, national symbols, logos, lettering, text, weapons, violence or watermark.",
+      "visualReview": "A seated adult beside an unlettered grave and flowers conveys remembrance. No obvious flags or logos.",
+      "limitations": "Identity and cemetery are interpretive; the grave has no identifying text.",
+      "checkpoint": "next-wave-a-20261217",
+      "status": "CANDIDATE_REVIEW_REQUIRED",
+      "approval": "NONE"
+    },
+    {
+      "eventId": "w53.9-3",
+      "file": "w53.9-3.png",
+      "sha256": "9a3213e12a5ae8d5a86575ca3e698d77b3abba6a3e920ba1603a3e991a463da7",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "source": {
+        "id": "w53.9-3",
+        "unit": "w53.9",
+        "title": "Daredevil: Born Again • S1 E09 / Straight to Hell",
+        "kind": "recap",
+        "order": 3,
+        "observation_index": null,
+        "source_detail": "Matt learns more about Foggy’s case",
+        "source_cue": null,
+        "source_page": 133,
+        "plot_source": "https://en.wikipedia.org/wiki/Daredevil:_Born_Again_season_1#Episodes",
+        "location": "Location not supplied in source beat",
+        "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+        "model_status": "UNRESOLVED_LOCATION",
+        "primary_asset": null,
+        "related_props": [],
+        "other_associated_assets": [],
+        "manifest_asset_associations": [],
+        "preview": null,
+        "visible_set_policy": "Neutral production slate only; no location geometry or camera path asserted.",
+        "opening_frame": "Begin with context visible and discovery marker concealed. Proposed context: Location not supplied in source beat.",
+        "camera_movement": "Dolly to the candidate evidence zone; switch from obscured to visible only after consent. R5 blocking direction: Oblique wide, then controlled dolly; isolate the discovered object or evidence marker for “Matt learns more about Foggy’s case”; hold the revealed state; expose source and related decisions.",
+        "hold_frame": "Hold on the evidence; distinguish observed fact from interpretation. Source focus: Matt learns more about Foggy’s case.",
+        "atmosphere": "Small light shift on reveal; never use color alone.",
+        "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+        "exit_transition": "Next → w53.9-4. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination).",
+        "build_requirements": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+        "source_links": [
+          {
+            "target": "w53.9-4",
+            "relationship": "next_in_recap",
+            "reason": null,
+            "target_unit": "w53.9",
+            "target_title": "Daredevil: Born Again • S1 E09 / Straight to Hell",
+            "gate": "current_title_permission",
+            "transition": "explicit labeled connection; no auto-travel"
+          }
+        ],
+        "next": "w53.9-4",
+        "previous": "w53.9-2",
+        "return": "w53.9",
+        "camera_blocking": {
+          "style": "Reveal / discovery",
+          "duration_seconds": 5.0,
+          "easing": "smoothstep",
+          "lens_fov_deg": 47,
+          "keyframes": [
+            {
+              "time": 0,
+              "azimuth_rad": 0.6,
+              "elevation_rad": 0.35,
+              "distance_radius": 2.3,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 3.25,
+              "azimuth_rad": 0.82,
+              "elevation_rad": 0.18,
+              "distance_radius": 1.0,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 5.0,
+              "azimuth_rad": 0.82,
+              "elevation_rad": 0.18,
+              "distance_radius": 1.0,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+          "reduced_motion": "Cut directly to final keyframe."
+        },
+        "shot_beats": [
+          {
+            "phase": "Establish",
+            "start": 0,
+            "end": 1.25
+          },
+          {
+            "phase": "Approach / focus",
+            "start": 1.25,
+            "end": 3.25
+          },
+          {
+            "phase": "Hold for visitor",
+            "start": 3.25,
+            "end": 5.0
+          }
+        ],
+        "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+        "camera_executable_status": "NO_MODEL_NO_CAMERA_EXECUTION",
+        "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+        "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+        "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+        "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+      },
+      "existingArtworkSha256": [],
+      "replacementReviewRequired": false,
+      "prompt": "Create one cinematic realistic digital diorama still for a private storyboard. Source beat w53.9-3. A thoughtful adult lawyer in a plain dark suit sits at a modest office desk reviewing closed unmarked folders, with a concerned colleague nearby discussing a case. Intimate quiet law office, warm window light. No readable text. Center the entire floating circular cutaway platform with generous dark margins on all sides, detailed sculpted layers, crisp glowing cyan left and gold right rims, dramatic cyan and gold studio rim lighting, refined realistic materials and soft subsurface skin, sharp focus, high-end 3D render aesthetic. Surrounding background pure solid #050811. Wide horizontal composition. No flags, national symbols, logos, lettering, text, weapons, violence or watermark.",
+      "visualReview": "Two adults discuss folders in a law office. No obvious flags or logos.",
+      "limitations": "Case details, identities and setting are interpretive.",
+      "checkpoint": "next-wave-a-20261217",
+      "status": "CANDIDATE_REVIEW_REQUIRED",
+      "approval": "NONE"
+    },
+    {
+      "eventId": "w72-2",
+      "file": "w72-2.png",
+      "sha256": "8ae4e3e04ffa9c92a705bbba16b9276be7feda84d046031b2948ea96842cceea",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "source": {
+        "id": "w72-2",
+        "unit": "w72",
+        "title": "Logan (film)",
+        "kind": "recap",
+        "order": 2,
+        "observation_index": null,
+        "source_detail": "Logan meets Laura",
+        "source_cue": null,
+        "source_page": 157,
+        "plot_source": "https://en.wikipedia.org/wiki/Logan_(film)#Plot",
+        "location": "Location not supplied in source beat",
+        "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+        "model_status": "UNRESOLVED_LOCATION",
+        "primary_asset": null,
+        "related_props": [],
+        "other_associated_assets": [],
+        "manifest_asset_associations": [],
+        "preview": null,
+        "visible_set_policy": "Neutral production slate only; no location geometry or camera path asserted.",
+        "opening_frame": "Establish the full context with a readable horizon and one quiet focal zone. Proposed context: Location not supplied in source beat.",
+        "camera_movement": "Arc gently toward the evidence zone; stop before revealing its annotation. R5 blocking direction: Wide setting or neutral production slate; small parallax arc toward cue marker for “Logan meets Laura”; pause for evidence, then allow explicit next.",
+        "hold_frame": "Keep a single visible marker and pause; no inferred character movement. Source focus: Logan meets Laura.",
+        "atmosphere": "Neutral ambience appropriate to a reviewed set; no film score.",
+        "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+        "exit_transition": "Next → w72-3. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination).",
+        "build_requirements": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+        "source_links": [
+          {
+            "target": "w72-3",
+            "relationship": "next_in_recap",
+            "reason": null,
+            "target_unit": "w72",
+            "target_title": "Logan (film)",
+            "gate": "current_title_permission",
+            "transition": "explicit labeled connection; no auto-travel"
+          }
+        ],
+        "next": "w72-3",
+        "previous": "w72-1",
+        "return": "w72",
+        "camera_blocking": {
+          "style": "Observation / context",
+          "duration_seconds": 4.5,
+          "easing": "smoothstep",
+          "lens_fov_deg": 47,
+          "keyframes": [
+            {
+              "time": 0,
+              "azimuth_rad": 0.65,
+              "elevation_rad": 0.42,
+              "distance_radius": 2.35,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 2.9250000000000003,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 4.5,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+          "reduced_motion": "Cut directly to final keyframe."
+        },
+        "shot_beats": [
+          {
+            "phase": "Establish",
+            "start": 0,
+            "end": 1.12
+          },
+          {
+            "phase": "Approach / focus",
+            "start": 1.12,
+            "end": 2.93
+          },
+          {
+            "phase": "Hold for visitor",
+            "start": 2.93,
+            "end": 4.5
+          }
+        ],
+        "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+        "camera_executable_status": "NO_MODEL_NO_CAMERA_EXECUTION",
+        "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+        "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+        "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+        "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+      },
+      "existingArtworkSha256": [],
+      "replacementReviewRequired": false,
+      "prompt": "Create one cinematic realistic digital diorama still for a private storyboard. Source beat w72-2. A rugged adult man in plain civilian clothing encounters a young girl in a quiet roadside outdoor setting, both standing at a respectful distance, cautious and curious expressions. Open hills and warm evening sunlight, no confrontation. Center the entire floating circular cutaway platform with generous dark margins on all sides, detailed sculpted layers, crisp glowing cyan left and gold right rims, dramatic cyan and gold studio rim lighting, refined realistic materials and soft subsurface skin, sharp focus, high-end 3D render aesthetic. Surrounding background pure solid #050811. Wide horizontal composition. No flags, national symbols, logos, lettering, text, weapons, violence or watermark.",
+      "visualReview": "An adult and young girl face one another along a quiet roadside. No obvious flags or logos.",
+      "limitations": "Exact likenesses and location remain unverified; upper tree canopy meets the frame.",
+      "checkpoint": "next-wave-a-20261217",
+      "status": "CANDIDATE_REVIEW_REQUIRED",
+      "approval": "NONE"
+    }
+  ]
+}

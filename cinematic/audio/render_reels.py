@@ -1,6 +1,7 @@
 """Assemble timed original score studies for each proposed recap."""
 from pathlib import Path
 import argparse
+import hashlib
 import json
 import shutil
 import subprocess
@@ -18,12 +19,28 @@ manifest = json.loads((SCORES / 'manifest.json').read_text())
 ffmpeg = shutil.which('ffmpeg')
 if not ffmpeg:
     raise RuntimeError('ffmpeg is required for local score encoding')
+editorial_dir = OUT / 'cinematic-editorial-audio'
+editorial = json.loads((editorial_dir / 'manifest.json').read_text())['scores']
+def sha(path):
+    with path.open('rb') as stream:
+        return hashlib.file_digest(stream, 'sha256').hexdigest()
 rate = manifest['sampleRate']
 tracks = {}
 for track in manifest['tracks']:
     with wave.open(str(SCORES / track['mix'])) as f:
         assert f.getnchannels() == 2 and f.getsampwidth() == 2 and f.getframerate() == rate
         tracks[track['id']] = np.frombuffer(f.readframes(f.getnframes()), dtype='<i2').astype(np.float32).reshape(-1,2) / 32768
+
+for eid, score in editorial.items():
+    mix = score['files']['mix']
+    path = editorial_dir / mix['file']
+    if sha(path) != mix['sha256']:
+        raise ValueError('Editorial mix hash mismatch: ' + eid)
+    with wave.open(str(path)) as f:
+        if (f.getnchannels(), f.getsampwidth(), f.getframerate()) != (2, 2, rate):
+            raise ValueError('Editorial mix format mismatch: ' + eid)
+        tracks['editorial-' + eid] = np.frombuffer(
+            f.readframes(f.getnframes()), dtype='<i2').astype(np.float32).reshape(-1,2) / 32768
 
 parser = argparse.ArgumentParser()
 parser.add_argument('--path-id', action='append', default=[], help='Render only these path IDs')
@@ -44,8 +61,11 @@ else:
 def render(path):
     scenes = path['recap']
     chunks, previous, cursor = [], None, 0
+    names = [('editorial-' + s['id']) if s['id'] in editorial else s['sound']['track'] for s in scenes]
     for i, scene in enumerate(scenes):
-        name = scene['sound']['track']
+        name = names[i]
+        if scene['id'] in editorial and editorial[scene['id']]['sourceBeat'] != scene['sourceBeat']:
+            raise ValueError('Editorial source mismatch: ' + scene['id'])
         track = tracks[name]
         n = round(scene['durationSeconds'] * rate)
         if name != previous:
@@ -55,7 +75,7 @@ def render(path):
         if name != previous:
             fade = min(n, round(scene['sound']['fadeInSeconds'] * rate))
             samples[:fade] *= np.linspace(0,1,fade, dtype=np.float32)[:,None]
-        following = scenes[i+1]['sound']['track'] if i+1 < len(scenes) else None
+        following = names[i+1] if i+1 < len(scenes) else None
         if following != name:
             fade = min(n, round((1.6 if following is None else scene['sound']['fadeOutSeconds']) * rate))
             samples[-fade:] *= np.linspace(1,0,fade, dtype=np.float32)[:,None]
@@ -80,7 +100,8 @@ def render(path):
         if temp.exists(): temp.unlink()
         raise
     return {'pathId':path['id'], 'file':target.name, 'durationSeconds':path['durationSeconds'],
-            'cues':path['soundArc']}
+            'cues':path['soundArc'], 'sha256':sha(target),
+            'editorialEvents':[s['id'] for s in scenes if s['id'] in editorial]}
 
 selected = [p for p in plan['paths'] if not args.path_id or p['id'] in args.path_id]
 with ThreadPoolExecutor(max_workers=args.workers) as pool:

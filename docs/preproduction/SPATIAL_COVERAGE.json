@@ -4,20 +4,20 @@
   "sources": {
     "data/R15_scene_contracts.json": "fc720a899f5af9b02560a5c980d8ee314e7e271931b19e1f16c804b65aae6ed0",
     "spatial/ASSET_AUDIT.json": "29356a3a92fc29e02c77a1f3affe6f09682105476a87ff8206dfe93b347d9a79",
-    "spatial/manifest.json": "4d1961816fe04b79f2834ee6906ba5bcd6259a38f00d9578c0c6330bf9cef2bc",
-    "docs/preproduction/CINEMATIC_ART_MAP.json": "032d2019fdf25fee02116646149bf3a1cac37914686f1d5100bc3adfc6248aa5"
+    "spatial/manifest.json": "605212b31d1434e0c5ab00b99b902a8f5063541fbc3e36c7c617e90ef02e7882",
+    "docs/preproduction/CINEMATIC_ART_MAP.json": "bf1289b5775e08ef88ad2953245694c8317c2d8da706be359d5369bda29da8b6"
   },
   "counts": {
     "events": 2139,
     "legacyPrimaryLinked": 549,
     "primaryWithDeclaredEventLink": 121,
-    "partialSceneStudyEvents": 9,
-    "eventsWithSpatialStudyLink": 10,
-    "eventsWithHeldArtwork": 792,
+    "partialSceneStudyEvents": 10,
+    "eventsWithSpatialStudyLink": 11,
+    "eventsWithHeldArtwork": 812,
     "approvedEvents": 0,
     "legacyStructuralPass": 86,
     "legacyAssetCount": 86,
-    "spatialStudies": 9
+    "spatialStudies": 10
   },
   "events": {
     "w1-1": {
@@ -1109,8 +1109,15 @@
       "proposedPrimaryLegacyAsset": "models/set_diner.glb",
       "primaryHasDeclaredEventLink": false,
       "declaredAssetIds": [],
-      "spatialStudyIds": [],
-      "spatialStudyLinks": [],
+      "spatialStudyIds": [
+        "roadside-diner"
+      ],
+      "spatialStudyLinks": [
+        {
+          "id": "roadside-diner",
+          "role": "partial-scene-study"
+        }
+      ],
       "heldArtwork": [],
       "indexedArtwork": [],
       "archivedArtwork": [],
@@ -6639,7 +6646,9 @@
       "declaredAssetIds": [],
       "spatialStudyIds": [],
       "spatialStudyLinks": [],
-      "heldArtwork": [],
+      "heldArtwork": [
+        "docs/preproduction/cinematic-art/reviewed-20261217-navigation/diorama/w25-s3-e3a75aba52.png"
+      ],
       "indexedArtwork": [],
       "archivedArtwork": [],
       "visualApproval": "NONE"
@@ -6874,7 +6883,9 @@
       "declaredAssetIds": [],
       "spatialStudyIds": [],
       "spatialStudyLinks": [],
-      "heldArtwork": [],
+      "heldArtwork": [
+        "docs/preproduction/cinematic-art/reviewed-20261217-navigation/diorama/w26-s3-dac041a5a7.png"
+      ],
       "indexedArtwork": [],
       "archivedArtwork": [],
       "visualApproval": "NONE"
@@ -7109,7 +7120,9 @@
       "declaredAssetIds": [],
       "spatialStudyIds": [],
       "spatialStudyLinks": [],
-      "heldArtwork": [],
+      "heldArtwork": [
+        "docs/preproduction/cinematic-art/reviewed-20261217-navigation/diorama/w27-s1-d4bbfb93bd.png"
+      ],
       "indexedArtwork": [],
       "archivedArtwork": [],
       "visualApproval": "NONE"
@@ -7122,7 +7135,9 @@
       "declaredAssetIds": [],
       "spatialStudyIds": [],
       "spatialStudyLinks": [],
-      "heldArtwork": [],
+      "heldArtwork": [
+        "docs/preproduction/cinematic-art/reviewed-20261217-navigation/diorama/w27-s2-6ef85830e5.png"
+      ],
       "indexedArtwork": [],
       "archivedArtwork": [],
       "visualApproval": "NONE"
@@ -7150,7 +7165,9 @@
       "declaredAssetIds": [],
       "spatialStudyIds": [],
       "spatialStudyLinks": [],
-      "heldArtwork": [],
+      "heldArtwork": [
+        "docs/preproduction/cinematic-art/reviewed-20261217-navigation/diorama/w27-s4-18364646cb.png"
+      ],
       "indexedArtwork": [],
       "archivedArtwork": [],
       "visualApproval": "NONE"
@@ -7176,7 +7193,9 @@
       "declaredAssetIds": [],
       "spatialStudyIds": [],
       "spatialStudyLinks": [],
-      "heldArtwork": [],
+      "heldArtwork": [
+        "docs/preproduction/cinematic-art/reviewed-20261217-navigation/diorama/w27-s6-8fac049824.png"
+      ],
       "indexedArtwork": [],
       "archivedArtwork": [],
       "visualApproval": "NONE"
@@ -7678,7 +7697,9 @@
       "declaredAssetIds": [],
       "spatialStudyIds": [],
       "spatialStudyLinks": [],
-      "heldArtwork": [],
+      "heldArtwork": [
+        "docs/preproduction/cinematic-art/reviewed-20261217-navigation/diorama/w29-s3-f7ddf98934.png"
+      ],
       "indexedArtwork": [],
       "archivedArtwork": [],
       "visualApproval": "NONE"
@@ -8195,7 +8216,9 @@
       "declaredAssetIds": [],
       "spatialStudyIds": [],
       "spatialStudyLinks": [],
-      "heldArtwork": [],
+      "heldArtwork": [
+        "docs/preproduction/cinematic-art/reviewed-20261217-navnew/diorama/w31-s2-04800c128b.png"
+      ],
       "indexedArtwork": [],
       "archivedArtwork": [],
       "visualApproval": "NONE"
@@ -8741,7 +8764,9 @@
       "declaredAssetIds": [],
       "spatialStudyIds": [],
       "spatialStudyLinks": [],
-      "heldArtwork": [],
+      "heldArtwork": [
+        "docs/preproduction/cinematic-art/reviewed-20261217-navnew/diorama/w33-s7-d8a588c03a.png"
+      ],
       "indexedArtwork": [],
       "archivedArtwork": [],
       "visualApproval": "NONE"
@@ -9710,7 +9735,9 @@
       "declaredAssetIds": [],
       "spatialStudyIds": [],
       "spatialStudyLinks": [],
-      "heldArtwork": [],
+      "heldArtwork": [
+        "docs/preproduction/cinematic-art/reviewed-20261217-navnew/diorama/w37-s2-33a7ee8006.png"
+      ],
       "indexedArtwork": [],
       "archivedArtwork": [],
       "visualApproval": "NONE"
@@ -12205,7 +12232,9 @@
       "declaredAssetIds": [],
       "spatialStudyIds": [],
       "spatialStudyLinks": [],
-      "heldArtwork": [],
+      "heldArtwork": [
+        "docs/preproduction/cinematic-art/reviewed-20261217-altnew/diorama/w41.5-3-3bc7ece8dc.png"
+      ],
       "indexedArtwork": [],
       "archivedArtwork": [],
       "visualApproval": "NONE"
@@ -12632,7 +12661,9 @@
       "declaredAssetIds": [],
       "spatialStudyIds": [],
       "spatialStudyLinks": [],
-      "heldArtwork": [],
+      "heldArtwork": [
+        "docs/preproduction/cinematic-art/reviewed-20261217-altnew/diorama/w42.3-1-3182546965.png"
+      ],
       "indexedArtwork": [],
       "archivedArtwork": [],
       "visualApproval": "NONE"
@@ -13563,7 +13594,9 @@
       "declaredAssetIds": [],
       "spatialStudyIds": [],
       "spatialStudyLinks": [],
-      "heldArtwork": [],
+      "heldArtwork": [
+        "docs/preproduction/cinematic-art/reviewed-20261217-altnew/diorama/w43.5-3-32e9274265.png"
+      ],
       "indexedArtwork": [],
       "archivedArtwork": [],
       "visualApproval": "NONE"
@@ -16478,7 +16511,9 @@
       "declaredAssetIds": [],
       "spatialStudyIds": [],
       "spatialStudyLinks": [],
-      "heldArtwork": [],
+      "heldArtwork": [
+        "docs/preproduction/cinematic-art/reviewed-20261217-navb/diorama/w49.1-s1-ceea4c38b2.png"
+      ],
       "indexedArtwork": [],
       "archivedArtwork": [],
       "visualApproval": "NONE"
@@ -16681,7 +16716,9 @@
       "declaredAssetIds": [],
       "spatialStudyIds": [],
       "spatialStudyLinks": [],
-      "heldArtwork": [],
+      "heldArtwork": [
+        "docs/preproduction/cinematic-art/reviewed-20261217-navb/diorama/w49.3-s1-628d2bc7e0.png"
+      ],
       "indexedArtwork": [],
       "archivedArtwork": [],
       "visualApproval": "NONE"
@@ -16876,7 +16913,9 @@
       "declaredAssetIds": [],
       "spatialStudyIds": [],
       "spatialStudyLinks": [],
-      "heldArtwork": [],
+      "heldArtwork": [
+        "docs/preproduction/cinematic-art/reviewed-20261217-navc/diorama/w49.5-s1-51b29662bd.png"
+      ],
       "indexedArtwork": [],
       "archivedArtwork": [],
       "visualApproval": "NONE"
@@ -18141,7 +18180,9 @@
       "declaredAssetIds": [],
       "spatialStudyIds": [],
       "spatialStudyLinks": [],
-      "heldArtwork": [],
+      "heldArtwork": [
+        "docs/preproduction/cinematic-art/reviewed-20261217-navb/diorama/w52.6-s1-2bbb291a8e.png"
+      ],
       "indexedArtwork": [],
       "archivedArtwork": [],
       "visualApproval": "NONE"
@@ -20668,7 +20709,9 @@
       "declaredAssetIds": [],
       "spatialStudyIds": [],
       "spatialStudyLinks": [],
-      "heldArtwork": [],
+      "heldArtwork": [
+        "docs/preproduction/cinematic-art/reviewed-20261217-altb/diorama/w58-s3-70494f3b72.png"
+      ],
       "indexedArtwork": [],
       "archivedArtwork": [],
       "visualApproval": "NONE"
@@ -21398,7 +21441,9 @@
       "declaredAssetIds": [],
       "spatialStudyIds": [],
       "spatialStudyLinks": [],
-      "heldArtwork": [],
+      "heldArtwork": [
+        "docs/preproduction/cinematic-art/reviewed-20261217-altb/diorama/w62-s3-f5dcff6cf8.png"
+      ],
       "indexedArtwork": [],
       "archivedArtwork": [],
       "visualApproval": "NONE"
@@ -25008,7 +25053,9 @@
       "declaredAssetIds": [],
       "spatialStudyIds": [],
       "spatialStudyLinks": [],
-      "heldArtwork": [],
+      "heldArtwork": [
+        "docs/preproduction/cinematic-art/reviewed-20261217-navc/diorama/w79.7-s1-5a4ff3ef8c.png"
+      ],
       "indexedArtwork": [],
       "archivedArtwork": [],
       "visualApproval": "NONE"

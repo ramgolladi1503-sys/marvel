@@ -28,6 +28,22 @@ def main():
     source_panels={p['id']:p for path in board['paths'] for p in path['panels']}
     director=load(ROOT/'docs/preproduction/CINEMATIC_DIRECTOR.json')
     expected={s['id'] for p in director['paths'] for s in p['recap']+p['observations']}
+    audit_policy=load(ROOT/'cinematic/source_audit_policy.json')
+    for ref in audit_policy['holdAudits']:
+        if 'held-candidate-audit-20261217-' not in ref['file']:continue
+        audit=load(file(ref['file']))
+        if sha(file(audit['reviewFile']))!=audit['reviewSha256']:raise ValueError('Review snapshot hash')
+        if sha(file(audit['packageManifest']))!=audit['packageManifestSha256']:raise ValueError('Package snapshot hash')
+        findings={r['eventId']:r for r in audit['reviewRecords']}
+        package=load(file(audit['packageManifest']))
+        candidates={r['eventId']:r for r in package['records']}
+        for row in audit['records']:
+            eid=row['eventId'];finding=findings[eid]
+            if (finding['decision']!='ELIGIBLE_HOLD' or finding['flagReview']!='PASS'
+                or row['sha256']!=finding['sha256'] or row['sha256']!=candidates[eid]['sha256']):
+                raise ValueError('Review provenance mismatch: '+eid)
+    scores=load(ROOT/'docs/preproduction/cinematic-editorial-audio/manifest.json')['scores']
+    source_scenes={s['id']:s for p in director['paths'] for s in p['recap']+p['observations']}
     seen=set();panels=set();images=0
     for path in catalog['paths']:
         p=BASE/'paths'/(path['id']+'.json')
@@ -64,6 +80,18 @@ def main():
                 if args.verify_media and sha(p)!=art['sha256']:raise ValueError('Art hash: '+eid)
             audio=event['sound'];p=file('docs/preproduction/'+audio['file'])
             if args.verify_media and sha(p)!=audio['sha256']:raise ValueError('Score hash: '+eid)
+            if audio.get('editorialScore'):
+                score=scores[eid];source=source_scenes[eid]
+                bounds=[0,source['opening']['time'][1],source['progression']['time'][1],source['ending']['time'][1]]
+                if score['sourceBeat']!=source['sourceBeat'] or score['boundariesSeconds']!=bounds:
+                    raise ValueError('Score timing mismatch: '+eid)
+                if set(audio['stems'])!={'pad','keys','pulse'}:raise ValueError('Missing stems: '+eid)
+                for name,stem in audio['stems'].items():
+                    stem_expected=score['files'][name]
+                    if (stem['file'],stem['sha256'])!=('cinematic-editorial-audio/'+stem_expected['file'],stem_expected['sha256']):
+                        raise ValueError('Stem provenance mismatch: '+eid)
+                    p=file('docs/preproduction/'+stem['file'])
+                    if args.verify_media and sha(p)!=stem['sha256']:raise ValueError('Stem hash: '+eid)
             for asset in event['assets']:
                 p=file(asset['file'])
                 if args.verify_media and sha(p)!=asset['sha256']:raise ValueError('Legacy asset hash: '+asset['id'])

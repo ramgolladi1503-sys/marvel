@@ -14,6 +14,8 @@ SOURCES=['docs/preproduction/CINEMATIC_DIRECTOR.json',
  'docs/preproduction/qa/NAVIGATION_REVIEW_TEST.json']
 CAPTURES='docs/preproduction/screen-studies-qa/manifest.json'
 ADDENDA='cinematic/review_direction_addenda.json'
+SCORE_MANIFEST='docs/preproduction/cinematic-editorial-audio/manifest.json'
+REEL_MANIFEST='docs/preproduction/cinematic-reels/manifest.json'
 def read(p):return json.loads((ROOT/p).read_text())
 @lru_cache(maxsize=None)
 def digest(p):
@@ -29,6 +31,8 @@ def build():
     director,board,index,screen,studies,coverage,spatial,audit,blocked,policy,nav=map(read,SOURCES)
     assets={a["id"]:a for a in audit["assets"]}
     addenda=read(ADDENDA);used_addenda=set()
+    scores=read(SCORE_MANIFEST)["scores"];used_scores=set()
+    reels={r["pathId"]:r for r in read(REEL_MANIFEST)["paths"]}
     if nav['status']!='PASS':raise ValueError('Navigation evidence not passing')
     for name,pin in nav['sources'].items():
         if digest(local_file(name))!=pin:raise ValueError('Stale navigation evidence: '+name)
@@ -104,6 +108,22 @@ def build():
                     'viewer':local_file(st['viewer']['path']),
                     'evidence':local_file(st['evidence']['report']['path']),
                     'limitations':st['limitations']})
+            sound={**scene['sound'],'sha256':digest('docs/preproduction/'+scene['sound']['file'])}
+            if eid in scores:
+                score=scores[eid]
+                if is_blocked or score['sourceBeat']!=scene['sourceBeat'] or eid not in addenda:
+                    raise ValueError('Invalid editorial score: '+eid)
+                bounds=[0,scene['opening']['time'][1],scene['progression']['time'][1],scene['ending']['time'][1]]
+                if score['boundariesSeconds']!=bounds:raise ValueError('Stale score timing: '+eid)
+                prefix='cinematic-editorial-audio/'
+                mix=score['files']['mix']
+                if digest('docs/preproduction/'+prefix+mix['file'])!=mix['sha256']:
+                    raise ValueError('Stale editorial score: '+eid)
+                sound={**sound,'sourceSound':sound.copy(),'track':'editorial-'+eid,
+                    'file':prefix+mix['file'],'sha256':mix['sha256'],'default':'OFF',
+                    'fadeInSeconds':0.12,'fadeOutSeconds':0.65,'editorialScore':True,
+                    'stems':{k:{'file':prefix+v['file'],'sha256':v['sha256']} for k,v in score['files'].items() if k!='mix'}}
+                used_scores.add(eid)
             events.append({'id':eid,'kind':scene['kind'],'permission':pid,
                 'source':{'page':scene['sourcePage'],'url':scene['sourceUrl'],'beat':scene['sourceBeat'],
                           'location':scene['location']},
@@ -114,16 +134,23 @@ def build():
                 'proposedLegacyAsset':cv['proposedPrimaryLegacyAsset'],
                 'legacyDeclared':cv['primaryHasDeclaredEventLink'],
                 'direction':{k:scene[k] for k in ('offsetSeconds','durationSeconds','opening','progression','ending')},
-                'interaction':scene['sourceInteraction'],'sound':{**scene['sound'],
-                    'sha256':digest('docs/preproduction/'+scene['sound']['file'])},
+                'interaction':scene['sourceInteraction'],'sound':sound,
                 'sourceCamera':scene.get('sourceCamera'),'cameraProposal':scene.get('cameraProposal'),
                 'editorialProposal':proposal})
+        reel=reels[pid]
+        expected_reel_events=[e['id'] for e in path['recap'] if e['id'] in scores]
+        if reel.get('editorialEvents',[])!=expected_reel_events:
+            raise ValueError('Stale reel score selection: '+pid)
+        if expected_reel_events and reel.get('sha256')!=digest('docs/preproduction/cinematic-reels/'+reel['file']):
+            raise ValueError('Stale editorial reel: '+pid)
         paths[pid]={'id':pid,'title':path['title'],'events':events,
                     'reel':f'docs/preproduction/cinematic-reels/{pid}.m4a',
-                    'reelSha256':digest(f'docs/preproduction/cinematic-reels/{pid}.m4a')}
+                    'reelSha256':digest(f'docs/preproduction/cinematic-reels/{pid}.m4a'),
+                    'reelEditorialEvents':expected_reel_events}
     if events_seen!=set(index['events']) or events_seen!=set(coverage['events']):
         raise ValueError('Source event coverage differs')
     if used_addenda!=set(addenda):raise ValueError('Unused editorial proposal')
+    if used_scores!=set(scores):raise ValueError('Unused editorial score')
     events=[e for p in paths.values() for e in p['events']]
     all_panels=[p for path in paths.values() for e in path['events'] for p in e['panels']]
     coverage_summary={
@@ -132,12 +159,12 @@ def build():
         'withheldIndexedEvents':sum(bool(index['events'][e['id']]['art']) and not e['art'] for e in events),
         'displayableCropSlots':sum(bool(p['file']) for p in all_panels),
         'independentShotSlots':sum(bool(p['independentShot']) for p in all_panels),
-        'editorialAddenda':len(used_addenda),
+        'editorialAddenda':len(used_addenda),'editorialScores':len(used_scores),
         'sourceAuthoredDirections':sum(e['direction']['opening'].get('sourceStoryboardStatus')=='INDIVIDUALLY_AUTHORED_PROPOSAL' for e in events),
         'spatialStudies':len(spatial['studies']),
         'approvedEvents':coverage['counts']['approvedEvents']}
     catalog={'version':1,'coverage':coverage_summary,'scope':'Private review. All imagery and timing remain proposed unless separately approved.',
-        'sources':{p:digest(p) for p in SOURCES+[CAPTURES,ADDENDA]},
+        'sources':{p:digest(p) for p in SOURCES+[CAPTURES,ADDENDA,SCORE_MANIFEST,REEL_MANIFEST]},
         'paths':[{'id':p['id'],'title':p['title'],'events':len(p['events']),
                   'sha256':hashlib.sha256(encode(p).encode()).hexdigest()} for p in paths.values()],
         'screens':screens,'transitions':transitions,

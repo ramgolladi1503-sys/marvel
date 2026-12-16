@@ -46,8 +46,11 @@ def main():
             result['checks']['timedCutsPauseAndStop']=True
             page.locator('#sound').click()
             page.locator('#audio').wait_for(state='visible')
-            page.locator('#reel').click()
-            page.wait_for_function("document.querySelector('#audio').src.startsWith('blob:')")
+            previous_audio=page.locator('#audio').get_attribute('src')
+            with page.expect_response(lambda r: 'cinematic-reels/w1.m4a' in r.url) as reel:
+                page.locator('#reel').click()
+            assert reel.value.ok
+            page.wait_for_function("old => document.querySelector('#audio').src.startsWith('blob:') && document.querySelector('#audio').src !== old",arg=previous_audio)
             result['checks']['eventDeepLinkFramesSoundAndSpatial']=True
             page.locator('#lock').click()
             assert page.locator('#scene').is_hidden() and page.locator('#image').get_attribute('src') is None
@@ -57,7 +60,11 @@ def main():
             page.wait_for_function("!document.querySelector('#scene').hidden")
             page.locator('#event').select_option('w7-1')
             assert 'Editorial camera proposal' in page.locator('#direction-status').inner_text()
-            assert 'This cue is proposed' in page.locator('#sound-note').inner_text()
+            assert 'Original timed score study' in page.locator('#sound-note').inner_text()
+            with page.expect_response(lambda r: 'cinematic-editorial-audio/w7-1.wav' in r.url) as score:
+                page.locator('#sound').click()
+            assert score.value.ok
+            page.wait_for_function("document.querySelector('#audio').src.startsWith('blob:')")
             assert page.locator('#source-link').get_attribute('href').startswith('https:')
             result['checks']['editorialSourceLink']=True
             page.locator('#lock').click()

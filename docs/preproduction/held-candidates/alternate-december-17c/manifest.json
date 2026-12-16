@@ -1,0 +1,370 @@
+{
+  "scope": "Private candidates only. No source, rights or founder approval.",
+  "records": [
+    {
+      "eventId": "w77-s5",
+      "file": "w77-s5.png",
+      "sha256": "745e56a5161169caf27382fb28a6fe3d7878bb10bb6dc3933f17eae506814b7d",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "source": {
+        "id": "w77-s5",
+        "unit": "w77",
+        "title": "Venom: Let There Be Carnage",
+        "kind": "observation",
+        "order": null,
+        "observation_index": 5,
+        "source_detail": "Eddie sees Peter on television",
+        "source_cue": "Hotel",
+        "source_page": 162,
+        "plot_source": "https://en.wikipedia.org/wiki/Venom:_Let_There_Be_Carnage#Plot",
+        "location": "Hotel",
+        "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+        "model_status": "BLOCKING_ONLY",
+        "primary_asset": "set_office",
+        "related_props": [],
+        "other_associated_assets": [],
+        "manifest_asset_associations": [],
+        "preview": "qa/set_office.png",
+        "visible_set_policy": "Provisional study set_office; not an exact set. Preview in production mode only.",
+        "opening_frame": "Begin with context visible and discovery marker concealed. Proposed context: Hotel.",
+        "camera_movement": "Dolly to the candidate evidence zone; switch from obscured to visible only after consent. R5 blocking direction: Oblique wide, then controlled dolly; isolate the discovered object or evidence marker for “Eddie sees Peter on television”; hold the revealed state; expose source and related decisions.",
+        "hold_frame": "Hold on the evidence; distinguish observed fact from interpretation. Source focus: Eddie sees Peter on television.",
+        "atmosphere": "Small light shift on reveal; never use color alone.",
+        "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+        "exit_transition": "Companion observation gallery only; End of this sequence. Offer return to chapter, companion gallery or independently allowed cross-story connection. Never insert into recap chronology without editorial review.",
+        "build_requirements": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+        "source_links": [],
+        "next": null,
+        "previous": "w77-s4",
+        "return": "w77",
+        "camera_blocking": {
+          "style": "Reveal / discovery",
+          "duration_seconds": 5.0,
+          "easing": "smoothstep",
+          "lens_fov_deg": 47,
+          "keyframes": [
+            {
+              "time": 0,
+              "azimuth_rad": 0.6,
+              "elevation_rad": 0.35,
+              "distance_radius": 2.3,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 3.25,
+              "azimuth_rad": 0.82,
+              "elevation_rad": 0.18,
+              "distance_radius": 1.0,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 5.0,
+              "azimuth_rad": 0.82,
+              "elevation_rad": 0.18,
+              "distance_radius": 1.0,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+          "reduced_motion": "Cut directly to final keyframe."
+        },
+        "shot_beats": [
+          {
+            "phase": "Establish",
+            "start": 0,
+            "end": 1.25
+          },
+          {
+            "phase": "Approach / focus",
+            "start": 1.25,
+            "end": 3.25
+          },
+          {
+            "phase": "Hold for visitor",
+            "start": 3.25,
+            "end": 5.0
+          }
+        ],
+        "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+        "camera_executable_status": "NOT_CERTIFIED_SEMANTIC_LOCATOR_OR_PATH",
+        "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+        "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+        "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+        "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+      },
+      "existingArtworkSha256": [],
+      "replacementReviewRequired": false,
+      "prompt": "Wide horizontal cinematic photorealistic stylized 3D digital diorama. An adult man in a rumpled dark casual shirt sits in a modest hotel room, leaning forward attentively to watch a small television displaying a distant young adult in a plain red and blue outfit on a city street. Quiet observational moment, soft bedside lamp and warm evening light. Entire scene on a centered floating circular cutaway platform fully visible, richly detailed stone edge, crisp glowing cyan and gold rims, dramatic cyan and gold studio rim lighting, realistic materials, smooth sculpting, sharp focus, pure solid #050811 background. No flags, national symbols, banners, logos, readable text, lettering, weapons, violence or watermark.",
+      "visualReview": "A man watches a television in a hotel room. The screen suggests the source beat. Character identities and exact broadcast remain unverified. Cyan/gold cutaway visible. No obvious flags, logos or readable lettering observed.",
+      "limitations": "Interpretive still. Identity, exact staging, source fidelity, rights and founder approval pending.",
+      "checkpoint": "next-wave-b-20261217",
+      "status": "CANDIDATE_REVIEW_REQUIRED",
+      "approval": "NONE"
+    },
+    {
+      "eventId": "w52.2-1",
+      "file": "w52.2-1.png",
+      "sha256": "bab6f7ec32134f47eeab97fb5de63edf468ad8aa35b9e3c3caad6d4f5bebc09b",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "source": {
+        "id": "w52.2-1",
+        "unit": "w52.2",
+        "title": "Agatha All Along • S1 E02 / Circle Sewn with Fate Unlock Thy Hidden Gate",
+        "kind": "recap",
+        "order": 1,
+        "observation_index": null,
+        "source_detail": "Teen asks for the Road",
+        "source_cue": null,
+        "source_page": 117,
+        "plot_source": "https://en.wikipedia.org/wiki/Agatha_All_Along_(miniseries)#Episodes",
+        "location": "Location not supplied in source beat",
+        "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+        "model_status": "UNRESOLVED_LOCATION",
+        "primary_asset": null,
+        "related_props": [],
+        "other_associated_assets": [],
+        "manifest_asset_associations": [],
+        "preview": null,
+        "visible_set_policy": "Neutral production slate only; no location geometry or camera path asserted.",
+        "opening_frame": "Start at neutral eye height, leaving room for a decision marker. Proposed context: Location not supplied in source beat.",
+        "camera_movement": "Slide laterally toward the marker; avoid lip-sync or unverified character placement. R5 blocking direction: Eye-level establishing frame; slow lateral slide toward decision marker for “Teen asks for the Road”; hold on consequence card; no new fact without permission.",
+        "hold_frame": "Reveal the recorded decision and its source-linked consequences. Source focus: Teen asks for the Road.",
+        "atmosphere": "Low ambience; no invented dialogue.",
+        "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+        "exit_transition": "Next → w52.2-2. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination).",
+        "build_requirements": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+        "source_links": [
+          {
+            "target": "w52.2-2",
+            "relationship": "contributes_to",
+            "reason": null,
+            "target_unit": "w52.2",
+            "target_title": "Agatha All Along • S1 E02 / Circle Sewn with Fate Unlock Thy Hidden Gate",
+            "gate": "current_title_permission",
+            "transition": "explicit labeled connection; no auto-travel"
+          }
+        ],
+        "next": "w52.2-2",
+        "previous": null,
+        "return": "w52.2",
+        "camera_blocking": {
+          "style": "Decision / conversation",
+          "duration_seconds": 5.5,
+          "easing": "smoothstep",
+          "lens_fov_deg": 47,
+          "keyframes": [
+            {
+              "time": 0,
+              "azimuth_rad": 0.48,
+              "elevation_rad": 0.22,
+              "distance_radius": 2.1,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 3.575,
+              "azimuth_rad": 0.1,
+              "elevation_rad": 0.12,
+              "distance_radius": 1.32,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 5.5,
+              "azimuth_rad": 0.1,
+              "elevation_rad": 0.12,
+              "distance_radius": 1.32,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+          "reduced_motion": "Cut directly to final keyframe."
+        },
+        "shot_beats": [
+          {
+            "phase": "Establish",
+            "start": 0,
+            "end": 1.38
+          },
+          {
+            "phase": "Approach / focus",
+            "start": 1.38,
+            "end": 3.58
+          },
+          {
+            "phase": "Hold for visitor",
+            "start": 3.58,
+            "end": 5.5
+          }
+        ],
+        "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+        "camera_executable_status": "NO_MODEL_NO_CAMERA_EXECUTION",
+        "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+        "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+        "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+        "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+      },
+      "existingArtworkSha256": [],
+      "replacementReviewRequired": false,
+      "prompt": "Wide horizontal cinematic photorealistic stylized 3D digital diorama. A curious young adult in a simple dark sweater asks an older woman in layered everyday clothes about a mysterious road, inside a cozy candlelit old house gathering room. The younger person gestures in a questioning manner, the woman listens thoughtfully, a round table and a few unmarked candles. Quiet conversational moment. Entire scene on a centered floating circular cutaway platform fully visible, richly detailed stone edge, crisp glowing cyan and gold rims, dramatic cyan and gold studio rim lighting, realistic materials, smooth sculpting, sharp focus, pure solid #050811 background. No flags, national symbols, banners, logos, readable text, lettering, weapons, violence or watermark.",
+      "visualReview": "A younger adult gestures toward an older woman in a candlelit room. The question is visually suggested; the Road and identities are unverified. Cyan/gold cutaway visible. No obvious flags, logos or readable lettering observed.",
+      "limitations": "Interpretive still. Identity, exact staging, source fidelity, rights and founder approval pending.",
+      "checkpoint": "next-wave-b-20261217",
+      "status": "CANDIDATE_REVIEW_REQUIRED",
+      "approval": "NONE"
+    },
+    {
+      "eventId": "w40.5-5",
+      "file": "w40.5-5.png",
+      "sha256": "6fd0bcf265e55895ff69c2c164b792e0353178b23e3ce3be258d7952c2acd346",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "source": {
+        "id": "w40.5-5",
+        "unit": "w40.5",
+        "title": "The Falcon and the Winter Soldier • S1 E05 / Truth",
+        "kind": "recap",
+        "order": 5,
+        "observation_index": null,
+        "source_detail": "Isaiah explains his imprisonment",
+        "source_cue": null,
+        "source_page": 62,
+        "plot_source": "https://en.wikipedia.org/wiki/The_Falcon_and_the_Winter_Soldier#Episodes",
+        "location": "Location not supplied in source beat",
+        "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+        "model_status": "UNRESOLVED_LOCATION",
+        "primary_asset": null,
+        "related_props": [],
+        "other_associated_assets": [],
+        "manifest_asset_associations": [],
+        "preview": null,
+        "visible_set_policy": "Neutral production slate only; no location geometry or camera path asserted.",
+        "opening_frame": "Establish the full context with a readable horizon and one quiet focal zone. Proposed context: Location not supplied in source beat.",
+        "camera_movement": "Arc gently toward the evidence zone; stop before revealing its annotation. R5 blocking direction: Wide setting or neutral production slate; small parallax arc toward cue marker for “Isaiah explains his imprisonment”; pause for evidence, then allow explicit next.",
+        "hold_frame": "Keep a single visible marker and pause; no inferred character movement. Source focus: Isaiah explains his imprisonment.",
+        "atmosphere": "Neutral ambience appropriate to a reviewed set; no film score.",
+        "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+        "exit_transition": "Next → w40.5-6. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination).",
+        "build_requirements": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+        "source_links": [
+          {
+            "target": "w40.5-6",
+            "relationship": "next_in_recap",
+            "reason": null,
+            "target_unit": "w40.5",
+            "target_title": "The Falcon and the Winter Soldier • S1 E05 / Truth",
+            "gate": "current_title_permission",
+            "transition": "explicit labeled connection; no auto-travel"
+          }
+        ],
+        "next": "w40.5-6",
+        "previous": "w40.5-4",
+        "return": "w40.5",
+        "camera_blocking": {
+          "style": "Observation / context",
+          "duration_seconds": 4.5,
+          "easing": "smoothstep",
+          "lens_fov_deg": 47,
+          "keyframes": [
+            {
+              "time": 0,
+              "azimuth_rad": 0.65,
+              "elevation_rad": 0.42,
+              "distance_radius": 2.35,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 2.9250000000000003,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 4.5,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+          "reduced_motion": "Cut directly to final keyframe."
+        },
+        "shot_beats": [
+          {
+            "phase": "Establish",
+            "start": 0,
+            "end": 1.12
+          },
+          {
+            "phase": "Approach / focus",
+            "start": 1.12,
+            "end": 2.93
+          },
+          {
+            "phase": "Hold for visitor",
+            "start": 2.93,
+            "end": 4.5
+          }
+        ],
+        "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+        "camera_executable_status": "NO_MODEL_NO_CAMERA_EXECUTION",
+        "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+        "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+        "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+        "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+      },
+      "existingArtworkSha256": [],
+      "replacementReviewRequired": false,
+      "prompt": "Wide horizontal cinematic photorealistic stylized 3D digital diorama. An elderly Black man in a modest sweater sits at a wooden table talking thoughtfully to a younger Black man in plain casual clothes in a warmly lit family living room. The older man gestures gently as he recounts a difficult period of his past, the younger man listens. Understated emotional dialogue, soft afternoon window light. Entire scene on a centered floating circular cutaway platform fully visible, richly detailed stone edge, crisp glowing cyan and gold rims, dramatic cyan and gold studio rim lighting, realistic materials, smooth sculpting, sharp focus, pure solid #050811 background. No flags, national symbols, banners, logos, readable text, lettering, weapons, violence or watermark.",
+      "visualReview": "An older man explains something to a younger listener. Identities and imprisonment context are unverified; room is interpretive. Cyan/gold cutaway visible. No obvious flags, logos or readable lettering observed.",
+      "limitations": "Interpretive still. Identity, exact staging, source fidelity, rights and founder approval pending.",
+      "checkpoint": "next-wave-b-20261217",
+      "status": "CANDIDATE_REVIEW_REQUIRED",
+      "approval": "NONE"
+    }
+  ]
+}
