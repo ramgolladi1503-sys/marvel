@@ -20,7 +20,8 @@ EVENTS = {'w45.1-s1': ('Beach', 'tidal-balance'),
           'w60-s5': ('Park', 'chess-tremor'),
           'w49.2-s1': ('Restaurant', 'service-counter'),
           'w33-s7': ('Apartment', 'team-pitch'),
-          'w39.1-s1': ('Office', 'office-rhythm')}
+          'w39.1-s1': ('Office', 'office-rhythm'),
+          'w18-11': ('Wakanda outreach context', 'outreach-courtyard')}
 
 
 def render(name, seed):
@@ -63,6 +64,12 @@ def render(name, seed):
             signal += (1 - np.exp(-u * 100)) * np.exp(-u * 18) * np.sin(2 * np.pi * 810 * u)
     elif name == 'team-pitch':
         signal = np.sin(2 * np.pi * 196 * t) * (.6 + .4 * np.sin(2 * np.pi * .7 * t))
+    elif name == 'outreach-courtyard':
+        # Designed ambience, not a field recording or an assertion of action.
+        signal = .22 * noise * (.72 + .28 * np.sin(2 * np.pi * .28 * t))
+        for onset, hz in ((.65, 1175), (2.15, 1397)):
+            u = np.maximum(t - onset, 0)
+            signal += .10 * (1 - np.exp(-u * 70)) * np.exp(-u * 16) * np.sin(2 * np.pi * hz * u)
     elif name == 'office-rhythm':
         signal = noise * sum(np.exp(-((t - p) / .025) ** 2) for p in np.arange(.2, 3.8, .23))
     else:

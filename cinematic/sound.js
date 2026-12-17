@@ -53,7 +53,7 @@ Promise.all([
  fetch('../docs/preproduction/CINEMATIC_DIRECTOR.json').then(r=>{if(!r.ok)throw Error(r.status);return r.json();})
 ]).then(([manifest,director])=>{
  const scenes=new Map(director.paths.flatMap(p=>[...p.recap,...p.observations]).map(s=>[s.id,s]));
- const allowed=new Set(['tidal-balance.wav','projection-hum.wav','cave-vision.wav','expo-model.wav','museum-reading.wav','garden-bells.wav','breath-study.wav','coin-trick.wav','chess-tremor.wav','service-counter.wav','team-pitch.wav','office-rhythm.wav']);
+ const allowed=new Set(['tidal-balance.wav','projection-hum.wav','cave-vision.wav','expo-model.wav','museum-reading.wav','garden-bells.wav','breath-study.wav','coin-trick.wav','chess-tremor.wav','service-counter.wav','team-pitch.wav','office-rhythm.wav','outreach-courtyard.wav']);
  for(const row of manifest.records){
   const scene=scenes.get(row.eventId);
   if(!scene||scene.sourceBeat!==row.sourceDetail||!allowed.has(row.file)||row.status!=='HOLD_LISTENING_REVIEW')continue;

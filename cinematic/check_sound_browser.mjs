@@ -25,8 +25,9 @@ try{
  if(!mapped)throw Error('Source mapping missing');
  await evaluate("[...document.querySelectorAll('button')].find(b=>b.textContent==='Audition source cue').click()");
  await wait("[...document.querySelectorAll('audio')].some(a=>a.src.includes('recap-cadence') && a.currentTime > 0 && !a.paused)");
- await wait("[...document.querySelectorAll('button')].filter(b=>b.textContent==='Audition environment cue').length===12");
- await evaluate("[...document.querySelectorAll('button')].find(b=>b.textContent==='Audition environment cue').click()");
+ await wait("[...document.querySelectorAll('button')].filter(b=>b.textContent==='Audition environment cue').length===13");
+ await wait("document.body.textContent.includes('w18-11 · Wakanda opens outreach')");
+ await evaluate("[...document.querySelectorAll('section')].find(s=>s.textContent.includes('w18-11 · Wakanda opens outreach')).querySelector('button').click()");
  await wait("[...document.querySelectorAll('audio')].some(a=>a.src.includes('cinematic-environment-audio') && a.currentTime > 0 && !a.paused)");
- console.log(JSON.stringify({initialSilent:initial,cadenceAdvanced:true,exclusivePlayback:true,sourceEvent:'w1-11',consentButtonPlayed:true,environmentCues:12,environmentPlayback:true}));
+ console.log(JSON.stringify({initialSilent:initial,cadenceAdvanced:true,exclusivePlayback:true,sourceEvent:'w1-11',consentButtonPlayed:true,environmentCues:13,environmentPlayback:true}));
 }finally{socket.close();}
