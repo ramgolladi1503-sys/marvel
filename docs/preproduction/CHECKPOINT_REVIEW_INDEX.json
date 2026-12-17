@@ -8,9 +8,9 @@
       "neutralSlate": 1590,
       "provisional": 425
     },
-    "playableHeldStudies": 71,
+    "playableHeldStudies": 75,
     "excludedCheckpointStudies": 8,
-    "provisionalEventsWithoutCheckpointStudy": 354,
+    "provisionalEventsWithoutCheckpointStudy": 350,
     "approvedPanels": 0
   },
   "records": [
@@ -3139,6 +3139,77 @@
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
     {
+      "id": "w40.6-s1",
+      "title": "Isaiah reads the new inscription",
+      "unit": "w40.6",
+      "pathId": "w40.6",
+      "pathTitle": "The Falcon and the Winter Soldier • S1 E06 / One World, One People",
+      "kind": "observation",
+      "location": "Museum",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18d/w40.6-s1.png",
+      "sha256": "3cff42a1dd6b4f9f14c5d52e7699fe6c98fde0b2debf4365fdc075a921555e9f",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18d/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame the new inscription when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Museum"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Frame Isaiah in context, then favor the new inscription if visible",
+        "reveal": "Isaiah reads the new inscription",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          7.0
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "discovery",
+        "file": "cinematic-audio/discovery.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "discovery-pad.wav",
+          "keys": "discovery-keys.wav",
+          "pulse": "discovery-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "focus": "the new inscription",
+        "direction": "Frame Isaiah in context, then favor the new inscription if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "durationSeconds": 7.0,
+      "sourceUrl": "https://en.wikipedia.org/wiki/The_Falcon_and_the_Winter_Soldier#Episodes",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
       "id": "w42.1-s1",
       "title": "Clint leaves the musical",
       "unit": "w42.1",
@@ -3281,6 +3352,77 @@
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
     {
+      "id": "w45.6-s1",
+      "title": "Jen dances",
+      "unit": "w45.6",
+      "pathId": "w45.6",
+      "pathTitle": "She-Hulk: Attorney at Law • S1 E06 / Just Jen",
+      "kind": "observation",
+      "location": "Reception",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18d/w45.6-s1.png",
+      "sha256": "5451f6cad1afe3965c1bdfa26b05387b132150667ca246c6a5eaac6be2757fef",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18d/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Jen dancing when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Reception"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Hold Jen dancing.",
+        "reveal": "Jen dances",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          7.0
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "transition",
+        "file": "cinematic-audio/transition.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "transition-pad.wav",
+          "keys": "transition-keys.wav",
+          "pulse": "transition-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "focus": "Jen dancing",
+        "direction": "Hold Jen dancing.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "durationSeconds": 7.0,
+      "sourceUrl": "https://en.wikipedia.org/wiki/She-Hulk:_Attorney_at_Law#Episodes",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
       "id": "w45.8-s1",
       "title": "Matt identifies a heartbeat",
       "unit": "w45.8",
@@ -3419,6 +3561,77 @@
         "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
       },
       "durationSeconds": 7.0,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Werewolf_by_Night_(TV_special)#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "id": "w46-s5",
+      "title": "Ted shares breakfast",
+      "unit": "w46",
+      "pathId": "w46",
+      "pathTitle": "Werewolf by Night (TV special)",
+      "kind": "observation",
+      "location": "Camp",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18d/w46-s5.png",
+      "sha256": "a72000c56c48fda905a884ee6d006e74cab8b183d7b4084b43fc9bf59d1e6c5a",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18d/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Ted breakfast when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Camp"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Hold a wide view of Ted breakfast.",
+        "reveal": "Ted shares breakfast",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          8.5
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "arrival",
+        "file": "cinematic-audio/arrival.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "arrival-pad.wav",
+          "keys": "arrival-keys.wav",
+          "pulse": "arrival-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "focus": "Ted breakfast",
+        "direction": "Hold a wide view of Ted breakfast.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "durationSeconds": 8.5,
       "sourceUrl": "https://en.wikipedia.org/wiki/Werewolf_by_Night_(TV_special)#Plot",
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
@@ -4612,6 +4825,77 @@
       "cameraProposal": {
         "focus": "Caliban beside Charles",
         "direction": "Establish the full composition, ease toward caliban beside charles, then hold for the visitor. Crop only if the focal subject is visible.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "durationSeconds": 8.5,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Logan_(film)#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "id": "w72-s4",
+      "title": "Charles enjoys a family meal",
+      "unit": "w72",
+      "pathId": "w72",
+      "pathTitle": "Logan (film)",
+      "kind": "observation",
+      "location": "Farm",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18d/w72-s4.png",
+      "sha256": "fc571ddbb03d1cbb0982ad8e7227d31d744290bd1c363e63fa2d53334a4899f2",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18d/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Charles at the family table when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Farm"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Establish the full composition, ease toward charles at the family table, then hold for the visitor. Crop only if the focal subject is visible.",
+        "reveal": "Charles enjoys a family meal",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          8.5
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "reflection",
+        "file": "cinematic-audio/reflection.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "reflection-pad.wav",
+          "keys": "reflection-keys.wav",
+          "pulse": "reflection-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "focus": "Charles at the family table",
+        "direction": "Establish the full composition, ease toward charles at the family table, then hold for the visitor. Crop only if the focal subject is visible.",
         "mode": "IMAGE_CROP_PROPOSAL",
         "normalizedTiming": [
           0,
