@@ -62,8 +62,10 @@ def build(base=BASE, root=ROOT):
         brief_manual = brief.get('status') == 'MANUAL_REVIEW'
         if has_candidate and eid not in authored_ids:
             continue
+        direction_proposed = brief.get('status') == 'DIRECTION_PROPOSAL'
         status = ('MANUAL_REVIEW' if eid in blocked or eid in rejected or brief_manual else
-                  'CANDIDATE_HELD' if has_candidate else 'DIRECTION_REQUIRED')
+                  'CANDIDATE_HELD' if has_candidate else
+                  'ART_REQUIRED' if direction_proposed else 'DIRECTION_REQUIRED')
         brief_reason = ('VISUAL_BRIEF_MANUAL_REVIEW: ' + brief['reason']
                         if brief_manual and brief.get('reason') else
                         'VISUAL_BRIEF_MANUAL_REVIEW' if brief_manual else None)
@@ -95,9 +97,9 @@ def main():
             raise SystemExit('Art queue missing or stale')
     else:
         OUTPUT.write_text(rendered)
-    held = sum(job['status'] == 'CANDIDATE_HELD' for job in data['jobs'])
-    print(f"{len(data['jobs']) - held} events without indexed art or awaiting manual review; "
-          f"{held} authored candidates held")
+    counts = {status: sum(job['status'] == status for job in data['jobs'])
+              for status in ('MANUAL_REVIEW', 'DIRECTION_REQUIRED', 'ART_REQUIRED', 'CANDIDATE_HELD')}
+    print('queue status counts:', json.dumps(counts, sort_keys=True))
     if args.next:
         print(json.dumps(data['jobs'][:args.next], ensure_ascii=False, indent=2))
 

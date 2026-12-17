@@ -51,6 +51,21 @@ class ArtQueueTest(unittest.TestCase):
             self.assertEqual(job['blockReason'],
                              'VISUAL_BRIEF_MANUAL_REVIEW: Manual editorial review required.')
 
+    def test_direction_proposal_is_ready_for_art_not_more_direction(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / 'cinematic').mkdir()
+            (root / 'cinematic/blocked-scenes.json').write_text('{}')
+            event = {'id': 'a', 'unit': 'w', 'title': 'title', 'sourcePage': 1,
+                     'sourceUrl': 'source', 'detail': 'quiet discussion', 'location': 'Lab'}
+            (root / 'CINEMATIC_INDEX.json').write_text(json.dumps({'events': {'a': event}}))
+            (root / 'CINEMATIC_ART_MAP.json').write_text('{"events":{}}')
+            (root / 'cinematic/visual_briefs_batch_001.json').write_text(json.dumps(
+                {'events': [{'eventId': 'a', 'status': 'DIRECTION_PROPOSAL',
+                             'composition': 'Two figures in a quiet lab.'}]}))
+            job = build(root, root)['jobs'][0]
+            self.assertEqual(job['status'], 'ART_REQUIRED')
+
     def test_id_mismatch_fails_closed(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
