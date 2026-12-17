@@ -2,6 +2,12 @@
   "status": "HOLD",
   "scope": "Declared source links only; visitor permission required before loading destination geometry.",
   "routes": {
+    "ancestral-w18-s6": {
+      "eventId": "w18-s6",
+      "sourceSha256": "de5074d8ac44c2439d9a62e8017eb377dcfb450bed207e34dcb16515d46bc9e2",
+      "next": "w18-s7",
+      "links": []
+    },
     "asgard-w22-s4": {
       "eventId": "w22-s4",
       "sourceSha256": "e3842af65b950693383e64e2440b580379ed16390286c56de9ee4bbb05709ee1",
@@ -48,6 +54,12 @@
       "eventId": "w14-s6",
       "sourceSha256": "5b77e3154b9dbe7f1f666631569e1c1910a6815b8304b5dcb6bff37120342ce4",
       "next": "w14-s7",
+      "links": []
+    },
+    "centre-w18-s7": {
+      "eventId": "w18-s7",
+      "sourceSha256": "2f59af96bc2f32689afbcc563f2f75dad936ba2fc80f8344437b32fb97bf1438",
+      "next": null,
       "links": []
     },
     "compound-w22-3": {

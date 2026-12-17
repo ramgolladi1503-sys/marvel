@@ -1,10 +1,17 @@
 {
   "sources": {
-    "studies/index.json": "4fd8e5d985e1f92f0ab63334901e4f4957cc87ec70c09583b5ff96ea203f63be",
+    "studies/index.json": "cc3d59e018bed5232bb517bcf227741c2cb15cfa06dc71f1b69781b565878d24",
     "data/R15_scene_contracts.json": "fc720a899f5af9b02560a5c980d8ee314e7e271931b19e1f16c804b65aae6ed0",
     "cinematic/blocked-scenes.json": "f2569bed55fed9e031e0b7a8456aa82e731946ea60497f00c30d3ef5a072a28b"
   },
   "events": {
+    "w18-s6": {
+      "unit": "w18",
+      "title": "Black Panther (film)",
+      "study": "ancestral-w18-s6",
+      "camera": "studies/ancestral-w18-s6/camera.json",
+      "states": null
+    },
     "w22-s4": {
       "unit": "w22",
       "title": "Avengers: Endgame",
@@ -34,6 +41,13 @@
       "title": "Doctor Strange (2016 film)",
       "study": "balcony-w14-s6",
       "camera": "studies/balcony-w14-s6/camera.json",
+      "states": null
+    },
+    "w18-s7": {
+      "unit": "w18",
+      "title": "Black Panther (film)",
+      "study": "centre-w18-s7",
+      "camera": "studies/centre-w18-s7/camera.json",
       "states": null
     },
     "w22-3": {

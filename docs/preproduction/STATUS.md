@@ -10,7 +10,7 @@ The [private production review](../../cinematic/production-review.html) links so
 |---|---|---|
 | S0.1 | PARTIAL | Five archives, three source files and 86 inherited GLBs match the source lock. Source fidelity, rights and visual review remain open. |
 | S0.2 | PARTIAL | 36 held desktop and mobile compositions and 107 tested review-shell routes. Screens 01–03 include a WebGL opening stage and entry choices. Screens 06–11 use available held world geometry, camera approach and responsive controls. Remaining cinematic transitions and screen approval remain open. |
-| S0.3 | HOLD | 2,139 events and 6,417 panel slots indexed. 41 events have stored WebGL evidence. None approved. |
+| S0.3 | HOLD | 2,139 events and 6,417 panel slots indexed. 43 events have stored WebGL evidence. None approved. |
 | S0.4 | HOLD | The 86 inherited models have structural identity checks. Source-specific visual improvement and full model review remain open. New editable studies are provisional. |
 | S0.5 | PARTIAL | Opening overview and scoped scene cameras support interaction. Complete scene-specific choreography and transitions remain open. |
 | S0.6 | PARTIAL | Private review tools and linked event records exist. Full approved visual and sound programme remains open. |
@@ -54,3 +54,5 @@ The held w18-s2 waterfall adds an editable cliff, textured pool, foliage and bro
 The held w6-s7 restaurant adds an editable interior, baked GLB, table inspection and an optional source-timed score. The actual site, participants and performances remain unverified.
 
 The held w18-s5 laboratory adds an editable cutaway, camera, inspection point and optional timed score. Character placement and treatment remain unverified.
+
+The held w18-s6 ancestral landscape and w18-s7 Oakland design room have editable geometry, browser captures and optional timed scores. Character staging and source fidelity remain unverified.

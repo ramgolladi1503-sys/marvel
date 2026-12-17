@@ -1,6 +1,6 @@
 {
   "origin": "Original locally synthesized score studies",
-  "rendererSha256": "31c109f7c910cd5c57c49969738eeaff963af76dd2a062723ff7801fff64d526",
+  "rendererSha256": "b217b866052c8ca23e62a5f7ca10c7aa67be45185b0022f2962f672cd765f43c",
   "sampleRate": 44100,
   "format": "Stereo PCM 16-bit WAV",
   "approval": "NONE",
@@ -1089,6 +1089,72 @@
         "pulse": {
           "file": "w18-s5-pulse.wav",
           "sha256": "5a65dd825c72541f4e011f6aab248f3a7f545635c8b1489e2a31aa0a46712ef2"
+        }
+      },
+      "peak": 0.58,
+      "approval": "NONE"
+    },
+    "w18-s6": {
+      "eventId": "w18-s6",
+      "sourceBeat": "T\u2019Challa challenges his father",
+      "boundariesSeconds": [
+        0,
+        2.0,
+        5.0,
+        8.5
+      ],
+      "durationSeconds": 8.5,
+      "theme": "dream",
+      "bpm": 62,
+      "files": {
+        "mix": {
+          "file": "w18-s6.wav",
+          "sha256": "12598689bd3cf49f691bfc4c9ce95808c5fd73e69291b44a9dce92d353273325"
+        },
+        "pad": {
+          "file": "w18-s6-pad.wav",
+          "sha256": "d37868959c04f0c92ca6c3225e302363b144deff57e9030c6e88dc951e107a88"
+        },
+        "keys": {
+          "file": "w18-s6-keys.wav",
+          "sha256": "abcfee6fcabadef649b7ba378fd68fcb97cf006a44c6e3c9e0d3254555a26059"
+        },
+        "pulse": {
+          "file": "w18-s6-pulse.wav",
+          "sha256": "9482279803ccc73a7f8a5d801a143f7ceb618ff26667db55806895fa4fff9866"
+        }
+      },
+      "peak": 0.58,
+      "approval": "NONE"
+    },
+    "w18-s7": {
+      "eventId": "w18-s7",
+      "sourceBeat": "Shuri sees the planned centre",
+      "boundariesSeconds": [
+        0,
+        2.0,
+        5.0,
+        7.0
+      ],
+      "durationSeconds": 7.0,
+      "theme": "arrival",
+      "bpm": 76,
+      "files": {
+        "mix": {
+          "file": "w18-s7.wav",
+          "sha256": "06ef9fcc1411d1f0d2805afbd773ce99c575ac9861a10c20c77bd47547b964d7"
+        },
+        "pad": {
+          "file": "w18-s7-pad.wav",
+          "sha256": "7a5ec0e80556709aec49fe0e259629087083f610d95c2f8e94a8f00441cc16e0"
+        },
+        "keys": {
+          "file": "w18-s7-keys.wav",
+          "sha256": "4bcb52b781666da098755e0c01f0fc5e2f2e03acde63645ec302f6c8cb864e21"
+        },
+        "pulse": {
+          "file": "w18-s7-pulse.wav",
+          "sha256": "43cd85d0511363b55a670e3e232d12ab4d8bc4649fd7a8f080934d1ff1088497"
         }
       },
       "peak": 0.58,

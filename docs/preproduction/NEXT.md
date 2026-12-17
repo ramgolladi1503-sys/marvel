@@ -62,3 +62,5 @@ For w18-s2, verify the waterfall layout and encounter blocking against the sourc
 For w6-s7, review the restaurant and table continuity against the source. Stage the participants only after verifying their placement.
 
 Review the w18-s5 laboratory and its character continuity against the source before promoting the study.
+
+Review w18-s6 and w18-s7 against the source for setting, model design and character continuity.

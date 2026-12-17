@@ -1,15 +1,101 @@
 {
   "scope": "Additional private studies. Hashes bind local files at indexing time. Stored browser evidence is not rerun by this index.",
-  "studyRevisions": 36,
-  "uniqueEvents": 23,
+  "studyRevisions": 38,
+  "uniqueEvents": 25,
   "approved": 0,
   "sharedFiles": {
     "interaction.js": "d00a00186e35d4ef5c53c7cce0d53a64789c1adf56287a6f0a04014ba7e3e01b",
-    "interaction_contracts.json": "13062ce9a277208500dd9b9023ca42c64369d8fc7624be915f6763e34553dd23",
+    "interaction_contracts.json": "145a3f208639ea26cbee1bf6480a4e709f2138f8e66ba2b7a6afc2b62e17045d",
     "camera_contracts.json": "1435de01e7d2d9c03db2975fb6bf66781cfdcfbd805576a3ae49dd152f7bbb1c",
     "revisions.json": "6fba1b72ce6790134c5b47396b5ab6da779ed58bbe5ac3a4744c4c1d9012cc15"
   },
   "studies": [
+    {
+      "id": "ancestral-w18-s6",
+      "eventId": "w18-s6",
+      "status": "HOLD",
+      "limitations": [
+        "Interpretive setting based on the source location",
+        "Exact site, character staging and visual approval remain unverified"
+      ],
+      "webglGeometry": {
+        "primitives": 9,
+        "triangles": 59008,
+        "embeddedImages": 0,
+        "normalMappedMaterials": 0
+      },
+      "files": {
+        "source.json": {
+          "sha256": "de5074d8ac44c2439d9a62e8017eb377dcfb450bed207e34dcb16515d46bc9e2",
+          "bytes": 6979
+        },
+        "build.py": {
+          "sha256": "f6f239bd2f6bfac4d6b716c11e9daf3d2f8b8d2a076e700314a573f6c6c47049",
+          "bytes": 4349
+        },
+        "webgl.glb": {
+          "sha256": "8354ab42ac022efa9bb2c995ec48874981512dea476bfe4e63374a90e2ba1e15",
+          "bytes": 2775120
+        },
+        "webgl.json": {
+          "sha256": "d20b25a1c3d63b6098c387e84beda9b046cd4f1b2e963bbd299e5a8dd3b883f8",
+          "bytes": 245
+        },
+        "preview.png": {
+          "sha256": "99dd512f146a4b598aca08f4447612215eb21859a72ad59f634c182e0efd63d8",
+          "bytes": 1602194
+        },
+        "webgl-screenshot.png": {
+          "sha256": "72911cfe07c934f745fbd60ec9be81b4034cbd0ce946200c077ef6e574155c1a",
+          "bytes": 231770
+        },
+        "webgl-evidence.json": {
+          "sha256": "2c6ffd71689175fa7da3f419f7da7baa31330de0dc21d24aef6c024673f7e465",
+          "bytes": 480
+        },
+        "view.html": {
+          "sha256": "2b393988d6c33fc39e5edc7d2a326dabaf38822410a7dacbb0700cfef63c9fe5",
+          "bytes": 991
+        },
+        "view.js": {
+          "sha256": "46670ab07899629956a7e3460cf25f3fcbe99283a7a8bf7f60a31f1cf2174dc3",
+          "bytes": 3998
+        },
+        "capture.py": {
+          "sha256": "a3a49f6e753775daa286768d0032c2e72023dcdf70506c91a78f3d85ada813e1",
+          "bytes": 2408
+        },
+        "ancestral.blend": {
+          "sha256": "579cbd7a56c98c7b1d515711e1f2971874fa01357fc6bd13ebd68898d32c72aa",
+          "bytes": 1046561
+        },
+        "export.py": {
+          "sha256": "297c941f5f988fb4aebbcb8174fe8c6989a68aeb39769c02c6a0b6aa292c94bf",
+          "bytes": 1420
+        },
+        "camera.json": {
+          "sha256": "08d0b223ffafbe236fd3487f1fc8ceac502783d4994cfd9d422026b4275087e3",
+          "bytes": 486
+        },
+        "captures/ancestral-w18-s6/manifest.json": {
+          "sha256": "50b509dd2b5f7d4941880978fb7c424ced8764f1f53554c8786350a1f986d1dc",
+          "bytes": 2526
+        },
+        "captures/ancestral-w18-s6/01.png": {
+          "sha256": "72911cfe07c934f745fbd60ec9be81b4034cbd0ce946200c077ef6e574155c1a",
+          "bytes": 231770
+        },
+        "captures/ancestral-w18-s6/02.png": {
+          "sha256": "35e6b5a5b0c9f06bed2595fa5faafd3befb4fec6635e616f5f10000ae69f1225",
+          "bytes": 279001
+        },
+        "captures/ancestral-w18-s6/03.png": {
+          "sha256": "85b459bee5f14a739fb6998c38c8aa633782c8be61d81f097e5ab4a41ef24921",
+          "bytes": 307404
+        }
+      },
+      "interactionAvailable": true
+    },
     {
       "id": "asgard-w22-s4",
       "eventId": "w22-s4",
@@ -509,6 +595,92 @@
         "captures/balcony-w14-s6/03.png": {
           "sha256": "9b252d093a66f7e318a0fdd88996f636c1354d291ccf4c1e274ed771fb918479",
           "bytes": 207127
+        }
+      },
+      "interactionAvailable": true
+    },
+    {
+      "id": "centre-w18-s7",
+      "eventId": "w18-s7",
+      "status": "HOLD",
+      "limitations": [
+        "Interpretive setting based on the source location",
+        "Exact site, character staging and visual approval remain unverified"
+      ],
+      "webglGeometry": {
+        "primitives": 9,
+        "triangles": 22032,
+        "embeddedImages": 0,
+        "normalMappedMaterials": 0
+      },
+      "files": {
+        "source.json": {
+          "sha256": "2f59af96bc2f32689afbcc563f2f75dad936ba2fc80f8344437b32fb97bf1438",
+          "bytes": 6851
+        },
+        "build.py": {
+          "sha256": "28165d308853b6a29f5689ad8db8d388f92a984b052b9c812b185d06ed2219e7",
+          "bytes": 2753
+        },
+        "webgl.glb": {
+          "sha256": "3094ee2d4bac5ffd94e29b46995aca403c90ac2421d62277976a7884645d98ef",
+          "bytes": 1177212
+        },
+        "webgl.json": {
+          "sha256": "c52b58febb7010ccc329a2d910a0a52d7e194acaa5f5115726b20d11cccd6504",
+          "bytes": 246
+        },
+        "preview.png": {
+          "sha256": "8fb267e7ee3f11427c7386e1f708a03fe0ddbb964dcacad334811ae3e7d421dd",
+          "bytes": 1534718
+        },
+        "webgl-screenshot.png": {
+          "sha256": "b8d50a21eab32b37737483b42d63a7dce2869906f9281486cb1796a57435f1c4",
+          "bytes": 242398
+        },
+        "webgl-evidence.json": {
+          "sha256": "a392efad42537a40442121310f6387d3f8118a229a8ec5c31e67f2a8ceeb6434",
+          "bytes": 478
+        },
+        "view.html": {
+          "sha256": "c97875c2d5144800c936390055b77c17fe93bb821aa2eaa5ec7371413af7d433",
+          "bytes": 988
+        },
+        "view.js": {
+          "sha256": "35bd0ef640d4c8fa9efd62f91b5936152b2e8795252171bcefc93c275c9128cb",
+          "bytes": 3995
+        },
+        "capture.py": {
+          "sha256": "9da99c26c9170e8987fec5c6df9998ef60022f0412107856c561fce1d5170897",
+          "bytes": 2405
+        },
+        "centre.blend": {
+          "sha256": "88d45ed0f11e0bd0b8157265dfdef06210981519d3c351f8cbdeb21d73b07959",
+          "bytes": 160000
+        },
+        "export.py": {
+          "sha256": "3b95ffd75e2536a8a7d29d29d8d491b0efcd173a3405ba21cf1f665fc22a52d4",
+          "bytes": 1417
+        },
+        "camera.json": {
+          "sha256": "6c4153aeeb4e7b06ef1c0513896c665b9378163bf7c0207fc1959bcf855facc3",
+          "bytes": 486
+        },
+        "captures/centre-w18-s7/manifest.json": {
+          "sha256": "e133cc22a980ae21992a49f9f61192653d77ed71b36c274816914af22a2a06bf",
+          "bytes": 2576
+        },
+        "captures/centre-w18-s7/01.png": {
+          "sha256": "b8d50a21eab32b37737483b42d63a7dce2869906f9281486cb1796a57435f1c4",
+          "bytes": 242398
+        },
+        "captures/centre-w18-s7/02.png": {
+          "sha256": "a045497cf36eba5735139d199aeeb4674f87268a3bbcefee37db6c0b000c69a5",
+          "bytes": 227788
+        },
+        "captures/centre-w18-s7/03.png": {
+          "sha256": "ddc09cf12b44cefd671af4f89352ebbd7b8ee4092c5b2a1e17fded52496439ac",
+          "bytes": 196720
         }
       },
       "interactionAvailable": true
