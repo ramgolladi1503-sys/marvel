@@ -1,11 +1,11 @@
 {
   "scope": "Additional private studies. Hashes bind local files at indexing time. Stored browser evidence is not rerun by this index.",
-  "studyRevisions": 23,
-  "uniqueEvents": 12,
+  "studyRevisions": 26,
+  "uniqueEvents": 15,
   "approved": 0,
   "sharedFiles": {
-    "interaction.js": "7c92c1a5430932c9deba4e6d0ae19d3825dbeeaafdef9fc50363c8607d88f75e",
-    "interaction_contracts.json": "5df052dcf3f730cbe17ad6b6e316cff4d0be405a85ac914fc4fc40c36b4ca85c",
+    "interaction.js": "d00a00186e35d4ef5c53c7cce0d53a64789c1adf56287a6f0a04014ba7e3e01b",
+    "interaction_contracts.json": "54728f97f2034522d586457f9eb7dfe3754270ebdbda494263853e50a3ef9b95",
     "camera_contracts.json": "1435de01e7d2d9c03db2975fb6bf66781cfdcfbd805576a3ae49dd152f7bbb1c",
     "revisions.json": "b668e82b11867d0317d12efc13969ad387993939578d27681414ebeb57b03c9e"
   },
@@ -621,6 +621,275 @@
         "textures/Travel coat.png": {
           "sha256": "bb4b15843b61dec71da49e55cbc29d975a38143448c6c89d4773e8218622d63c",
           "bytes": 265807
+        }
+      },
+      "interactionAvailable": true
+    },
+    {
+      "id": "dinner-w39.1-4",
+      "eventId": "w39.1-4",
+      "status": "HOLD",
+      "limitations": [
+        "Interpretive Westview dining room",
+        "No verified cast or animated performance"
+      ],
+      "webglGeometry": {
+        "primitives": 12,
+        "triangles": 60780,
+        "embeddedImages": 22,
+        "normalMappedMaterials": 11
+      },
+      "files": {
+        "source.json": {
+          "sha256": "e792d32419d5e6bcfdd46e1afeb82a967b128d29c30e830ab3f8b08545b0d5f1",
+          "bytes": 7734
+        },
+        "build.py": {
+          "sha256": "afd396af990bc623d67033ef1ef7832442d28450ec60cab346aad45e9afe8af9",
+          "bytes": 9946
+        },
+        "webgl.glb": {
+          "sha256": "a3af129f2e7d61438558671ae801c7a872f14de0614cdd3cdd2a4bedab5be960",
+          "bytes": 6288000
+        },
+        "webgl.json": {
+          "sha256": "7349941ee74ac6ec1a49f82f40cca2bcadada581843a3ea0c6098e6f3c6f3f78",
+          "bytes": 272
+        },
+        "preview.png": {
+          "sha256": "101d3ff1c230d89e6c29b60f09ad91a9374919456771430c473ee83a72b02c8b",
+          "bytes": 1369673
+        },
+        "webgl-screenshot.png": {
+          "sha256": "7e51b538d0969561c0e6de228b97dc71e1ae9384d0c8c7108e3012b438ade48f",
+          "bytes": 454365
+        },
+        "webgl-evidence.json": {
+          "sha256": "b183afef90568771d0d897f2eede201404a71dfec23dab94e8d5b66af7c6cfa3",
+          "bytes": 480
+        },
+        "view.html": {
+          "sha256": "b7e8480197f88e14926cddd069807a242a8887364d132d4212cfbd49dcc3ab02",
+          "bytes": 1018
+        },
+        "view.js": {
+          "sha256": "6168b7731f8883e1426c8ac030d4791125b0515623e905608d279b20a639055a",
+          "bytes": 3996
+        },
+        "capture.py": {
+          "sha256": "ece039a0f86b81008d2ead67b8d049b3e86f0e4eddd1478695d30b47571900b9",
+          "bytes": 2406
+        },
+        "dinner.blend": {
+          "sha256": "42a819b69b6a43bf9e8d8b09ab66d6931214f57fca275dcf62cf85d131f8ffdc",
+          "bytes": 292509
+        },
+        "export.py": {
+          "sha256": "57b160898526ce015144bc22ec43edf061a699bc27a536ccf5fad94b0f4fadc9",
+          "bytes": 4175
+        },
+        "camera.json": {
+          "sha256": "7554ce119939a15f3fdfc363718d8b471dd31138082effeed085e370f8d0db88",
+          "bytes": 497
+        },
+        "captures/dinner-w39.1-4/manifest.json": {
+          "sha256": "d5c156f6d339b220b5cbdd74f39a3b05e5df39162a08f2b1f2650ca8ee132e83",
+          "bytes": 2552
+        },
+        "captures/dinner-w39.1-4/01.png": {
+          "sha256": "8d371579cb1c8593e8d023550fbf8538d8758b379a1e99dcb1ca3b9c32b07c8c",
+          "bytes": 607298
+        },
+        "captures/dinner-w39.1-4/02.png": {
+          "sha256": "e9b88cc26cf4489ad54d17379a107cb266bf059524b836f8863a49fdd9784bf0",
+          "bytes": 607287
+        },
+        "captures/dinner-w39.1-4/03.png": {
+          "sha256": "ab7be0c271871b0ad8b1484599015bd33923c4b1710d6fa9f1179ef3a882365b",
+          "bytes": 503991
+        },
+        "textures/auburn-hair-color.png": {
+          "sha256": "0eccf0fe03181a2e8e93bcf9b8b40e726c704e2b146ff77bb8d721c56d3d50c4",
+          "bytes": 57810
+        },
+        "textures/auburn-hair-normal.png": {
+          "sha256": "74c380b79874037b17fb6136eab047de7bf709cb2bcacfef8cf1845a8eea82bd",
+          "bytes": 190368
+        },
+        "textures/brass-fittings-color.png": {
+          "sha256": "21742ad45d5f85df0006c334babeadd91df5d3bc432e4dc6ce71f47aaf8daa25",
+          "bytes": 125290
+        },
+        "textures/brass-fittings-normal.png": {
+          "sha256": "74c380b79874037b17fb6136eab047de7bf709cb2bcacfef8cf1845a8eea82bd",
+          "bytes": 190368
+        },
+        "textures/forest-fabric-color.png": {
+          "sha256": "b096b38294e8abb8f249e70b7520aced40efb5877f908baf17b91c3ab14345d6",
+          "bytes": 49853
+        },
+        "textures/forest-fabric-normal.png": {
+          "sha256": "74c380b79874037b17fb6136eab047de7bf709cb2bcacfef8cf1845a8eea82bd",
+          "bytes": 190368
+        },
+        "textures/ink-charcoal-color.png": {
+          "sha256": "f134384c2ca0a79e2771e9d1b0518a3289b3dcabb6486c6927bf3b66822ed80e",
+          "bytes": 30502
+        },
+        "textures/ink-charcoal-normal.png": {
+          "sha256": "74c380b79874037b17fb6136eab047de7bf709cb2bcacfef8cf1845a8eea82bd",
+          "bytes": 190368
+        },
+        "textures/ivory-paper-color.png": {
+          "sha256": "b336b58beb64d73fd6316165aacc7092ad003ba2f411be66209fd416341387ad",
+          "bytes": 173570
+        },
+        "textures/ivory-paper-normal.png": {
+          "sha256": "74c380b79874037b17fb6136eab047de7bf709cb2bcacfef8cf1845a8eea82bd",
+          "bytes": 190368
+        },
+        "textures/ivory-plaster-color.png": {
+          "sha256": "6a5271b3506f3ee87a0c203cb2f7bdd95a3e9783e80b702aee28047ce4c5b317",
+          "bytes": 156316
+        },
+        "textures/ivory-plaster-normal.png": {
+          "sha256": "74c380b79874037b17fb6136eab047de7bf709cb2bcacfef8cf1845a8eea82bd",
+          "bytes": 190368
+        },
+        "textures/material-color.png": {
+          "sha256": "bc97bc10d81b8568e0516408ab7115f3dfc15430c89afe8fbb956d4a255c3cfc",
+          "bytes": 96983
+        },
+        "textures/material-normal.png": {
+          "sha256": "74c380b79874037b17fb6136eab047de7bf709cb2bcacfef8cf1845a8eea82bd",
+          "bytes": 190368
+        },
+        "textures/sea-glass-upholstery-color.png": {
+          "sha256": "672bcd59e40b86b846b25766698f34d42cd88cfcd35344f1b4441fb9bd7e69a0",
+          "bytes": 102799
+        },
+        "textures/sea-glass-upholstery-normal.png": {
+          "sha256": "74c380b79874037b17fb6136eab047de7bf709cb2bcacfef8cf1845a8eea82bd",
+          "bytes": 190368
+        },
+        "textures/vermilion-ink-color.png": {
+          "sha256": "6b55619b0a5cf4f6b4eced3225a553dd9825f28604743e0f512ef25386f7f03e",
+          "bytes": 92230
+        },
+        "textures/vermilion-ink-normal.png": {
+          "sha256": "74c380b79874037b17fb6136eab047de7bf709cb2bcacfef8cf1845a8eea82bd",
+          "bytes": 190368
+        },
+        "textures/walnut-veneer-color.png": {
+          "sha256": "0aa2dec8e265604c15dc31586e4f7754e32a93969fa4806017294f2117f7f1b2",
+          "bytes": 202144
+        },
+        "textures/walnut-veneer-normal.png": {
+          "sha256": "b80d5605aa78008c98fe9d3aa1a6e39ee00ed08215f04fe6bfd2fc5c9fbe7229",
+          "bytes": 529012
+        },
+        "textures/warm-complexion-color.png": {
+          "sha256": "28afd9e817eac978d5a26e93d9b06b8ae2679b46cd4bf3e14a26095c378f674b",
+          "bytes": 110559
+        },
+        "textures/warm-complexion-normal.png": {
+          "sha256": "74c380b79874037b17fb6136eab047de7bf709cb2bcacfef8cf1845a8eea82bd",
+          "bytes": 190368
+        },
+        "textures/wool-rug-color.png": {
+          "sha256": "e472211ef808f19e49448bae8aa6bd1127cea98e2864d003b7444830ebf00f77",
+          "bytes": 74513
+        },
+        "textures/wool-rug-normal.png": {
+          "sha256": "74c380b79874037b17fb6136eab047de7bf709cb2bcacfef8cf1845a8eea82bd",
+          "bytes": 190368
+        }
+      },
+      "interactionAvailable": true
+    },
+    {
+      "id": "everest-w14-s4",
+      "eventId": "w14-s4",
+      "status": "HOLD",
+      "limitations": [
+        "Mountain terrain is an interpretive setting",
+        "No event action or character performance depicted",
+        "Exact location and continuity require review"
+      ],
+      "webglGeometry": {
+        "primitives": 3,
+        "triangles": 129664,
+        "embeddedImages": 0,
+        "normalMappedMaterials": 0
+      },
+      "files": {
+        "source.json": {
+          "sha256": "18121abc72310b1794ea5ef5f75c7f710ad679cc84cc78641f600ebc9db5aa96",
+          "bytes": 7048
+        },
+        "build.py": {
+          "sha256": "64c91ca49502a0dae08d58118b256db276d43334e9b9d5f01a6dbabd8d75a262",
+          "bytes": 4056
+        },
+        "webgl.glb": {
+          "sha256": "4d6b750ebed871abffa500b0c712b7bf9fe9f661110678c3ccc0a9e02e12f478",
+          "bytes": 3402500
+        },
+        "webgl.json": {
+          "sha256": "575fc7f1e4b8b2ccc9c0a10fe7b74510de78c737c81b9198512f87b629c6092e",
+          "bytes": 262
+        },
+        "preview.png": {
+          "sha256": "587f494a435bd5fc4d61a6863b38e13636380a900cc272e3d8285b64981fcccc",
+          "bytes": 1243077
+        },
+        "webgl-screenshot.png": {
+          "sha256": "290a216e8bcabe65698221f54fc51a69fab57cd24c06a32a166d5221638c2655",
+          "bytes": 418370
+        },
+        "webgl-evidence.json": {
+          "sha256": "0eaeb3141d4cd29f8584dc70aadcde84a10c12139cab23633fba7a654c7cffec",
+          "bytes": 483
+        },
+        "view.html": {
+          "sha256": "9346543ea6c8f9aa4d8e5a1b3838d41cad90a9dae9fca326a0526f21fe66bccd",
+          "bytes": 987
+        },
+        "view.js": {
+          "sha256": "bd27b746c59509c2c49f02a3bfa0ca91227e28535aac8770d33cf4062d4cd654",
+          "bytes": 3996
+        },
+        "capture.py": {
+          "sha256": "9ce2042b183dde27e27cf1260922432c760d08bd89656798928f39808fdb2755",
+          "bytes": 2406
+        },
+        "everest.blend": {
+          "sha256": "98cc9e79568f19eb4fbf3018e5983637a12e55ac364a7d05f4b20db87164f587",
+          "bytes": 2794756
+        },
+        "export.py": {
+          "sha256": "e7b794b8422ea4f9fa6a686bd05fb8e99f5362a6715c9bf740e8f13aec3e1d96",
+          "bytes": 873
+        },
+        "camera.json": {
+          "sha256": "f46398965742324e250efd9605f5ca2018719c0a7abbef5da5d9811e1d4ee836",
+          "bytes": 485
+        },
+        "captures/everest-w14-s4/manifest.json": {
+          "sha256": "7eaa9131abe00c02d1651564254215817e60cc978a6152323c1f2441fbed48a8",
+          "bytes": 2527
+        },
+        "captures/everest-w14-s4/01.png": {
+          "sha256": "290a216e8bcabe65698221f54fc51a69fab57cd24c06a32a166d5221638c2655",
+          "bytes": 418370
+        },
+        "captures/everest-w14-s4/02.png": {
+          "sha256": "d369349d35d4802f2dae9d1d0394c4ef218a9f048847d316309124412f6dfdea",
+          "bytes": 609632
+        },
+        "captures/everest-w14-s4/03.png": {
+          "sha256": "9e711c79b7fac562d85467ba2673c29f2751ac5c056beeb010f4a69455d1d6cb",
+          "bytes": 765298
         }
       },
       "interactionAvailable": true
@@ -1439,6 +1708,90 @@
         "textures/warm-skin-normal.png": {
           "sha256": "74c380b79874037b17fb6136eab047de7bf709cb2bcacfef8cf1845a8eea82bd",
           "bytes": 190368
+        }
+      },
+      "interactionAvailable": true
+    },
+    {
+      "id": "newyork-portal-w6-9",
+      "eventId": "w6-9",
+      "status": "HOLD",
+      "limitations": [
+        "Original New York branch interpreted from the inherited architectural study",
+        "Portal is an original spatial interpretation",
+        "No invading characters or action are modeled",
+        "Visual approval pending"
+      ],
+      "webglGeometry": {
+        "primitives": 10,
+        "triangles": 291682,
+        "embeddedImages": 3,
+        "normalMappedMaterials": 0
+      },
+      "files": {
+        "source.json": {
+          "sha256": "b2c41f71df6a8a849920f5472ee2b874de1472a354eac633f89095642c4e48ad",
+          "bytes": 9020
+        },
+        "build.py": {
+          "sha256": "4b03a0a3160b9d51a50a607bd781e4ab9da3c1689ecac25e88862bb4c995805a",
+          "bytes": 3032
+        },
+        "webgl.glb": {
+          "sha256": "d6ecc226655bbd5e8a568ac38260de5325121abd3abf45b272c98ffeabc84924",
+          "bytes": 21167912
+        },
+        "webgl.json": {
+          "sha256": "60bb819fde0e8459d74ec693b62dc60feeb29d13a85a4da6adb8cf1c37343e2e",
+          "bytes": 262
+        },
+        "preview.png": {
+          "sha256": "fb8ff4291e6b8284909ae276be0b3f136a2963af68767cae4eba319e3b96d7d3",
+          "bytes": 1975999
+        },
+        "webgl-screenshot.png": {
+          "sha256": "232b9d02ce54538bfaf7e3d7950074d1777c1d2cd8d640f993b3cfc89da29b33",
+          "bytes": 538368
+        },
+        "webgl-evidence.json": {
+          "sha256": "3f4dc33d88de20eb2d2f1ccce752880e949485cc36975f421594939b75460cd3",
+          "bytes": 488
+        },
+        "view.html": {
+          "sha256": "89e703810eaf015042ace456388737f6fa7c17e3f2f35705294a2e8b9363d516",
+          "bytes": 988
+        },
+        "view.js": {
+          "sha256": "33d3f2b2c8c2ebd2192c5270da93da0407ca40c2ba37a9a1bd96e58ddb2e1f39",
+          "bytes": 4020
+        },
+        "capture.py": {
+          "sha256": "e0870639a1ebb39e2932cfb4a9bf38a5db90e86410f388d4ff0a96c45794839d",
+          "bytes": 2411
+        },
+        "newyork.blend": {
+          "sha256": "1721d868713786baa541ad424b7c21ef315dceebcb4c3e051c71eac3bd4f321f",
+          "bytes": 6239052
+        },
+        "camera.json": {
+          "sha256": "d05b2f916d4518bf8320bd37a8680a0e852a59973e590755520a0e96a16803fa",
+          "bytes": 481
+        },
+        "captures/newyork-portal-w6-9/manifest.json": {
+          "sha256": "0c2c988e064c0778e38fe907e9307e79eb6a723d31a400fb318d949c025ce285",
+          "bytes": 2512
+        },
+        "captures/newyork-portal-w6-9/01.png": {
+          "sha256": "232b9d02ce54538bfaf7e3d7950074d1777c1d2cd8d640f993b3cfc89da29b33",
+          "bytes": 538368
+        },
+        "captures/newyork-portal-w6-9/02.png": {
+          "sha256": "960bf71961d14016566c54799cd8a8b1c28fa77cc36aadfe78e24dae38d2e4db",
+          "bytes": 578361
+        },
+        "captures/newyork-portal-w6-9/03.png": {
+          "sha256": "97d81fd42de2f4ef2e5423f19770d982762d0bf1f20f1175309a9a446aae4c89",
+          "bytes": 499245
         }
       },
       "interactionAvailable": true

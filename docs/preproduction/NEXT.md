@@ -23,6 +23,7 @@ The five immutable archives are referenced by ignored links in `handoff/inputs/`
 (cd handoff && python3 prepare_inputs.py)
 python3 cinematic/lock_sources.py --check
 python3 studies/build_index.py --check
+python3 studies/build_scene_routes.py --check
 python3 cinematic/build_production_index.py --check
 python3 cinematic/build_live_coverage.py --check
 python3 previs/audit_event_frames.py --check
@@ -34,3 +35,5 @@ python3 previs/check_navigation_compositions.py
 Browser checks additionally require Python Playwright and local Chrome. Set `CHROME_PATH` if Chrome is installed elsewhere. Run `cinematic/test_spatial_book.py`, `previs/check_event_review.py --studies` and `previs/opening-overview/test_browser.py` with that Python environment. Reports are written under `docs/preproduction/`.
 
 The Asgard state comparison can be reproduced with `studies/test_state_comparison.py` using the Playwright environment.
+
+Run `studies/test_scene_routes.py` with Playwright to verify the declared New York handoff. Only source-declared links to available studies can transition. Missing destinations remain on a slate.

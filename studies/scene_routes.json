@@ -1,0 +1,277 @@
+{
+  "status": "HOLD",
+  "scope": "Declared source links only; visitor permission required before loading destination geometry.",
+  "routes": {
+    "asgard-w22-s4": {
+      "eventId": "w22-s4",
+      "sourceSha256": "e3842af65b950693383e64e2440b580379ed16390286c56de9ee4bbb05709ee1",
+      "next": "w22-s5",
+      "links": []
+    },
+    "asgard-w4-9-r2": {
+      "eventId": "w4-9",
+      "sourceSha256": "786c170b98f52b34cd2cf612ef75f5aa05cab9c3d5f29b1db16d8b0d164f1081",
+      "next": "w4-10",
+      "links": [
+        {
+          "target": "w4-10",
+          "title": "Thor (film)",
+          "gate": "current_title_permission",
+          "relationship": "contributes_to",
+          "study": null,
+          "status": "UNAVAILABLE"
+        }
+      ]
+    },
+    "asgard-w4-9-r3": {
+      "eventId": "w4-9",
+      "sourceSha256": "c41b3ed9eba41946328b9e8cd8a2223950d3e85ebc549c169faeed159b399d0b",
+      "next": "w4-10",
+      "links": [
+        {
+          "target": "w4-10",
+          "title": "Thor (film)",
+          "gate": "current_title_permission",
+          "relationship": "contributes_to",
+          "study": null,
+          "status": "UNAVAILABLE"
+        }
+      ]
+    },
+    "awards-w1-s1-r2": {
+      "eventId": "w1-s1",
+      "sourceSha256": "122fa78076c3d80fab4c6ddc585a5cdd01530329268b396e21a63bcd0aed2434",
+      "next": "w1-s2",
+      "links": []
+    },
+    "court-w14-s2": {
+      "eventId": "w14-s2",
+      "sourceSha256": "724213b9eba908dd3f3ca5ee553b13c9536073018ad25efc5e26229d336044aa",
+      "next": "w14-s3",
+      "links": []
+    },
+    "courtyard-w14-3": {
+      "eventId": "w14-3",
+      "sourceSha256": "1df5f454e35441078f8cb73e725c7e8995933a19e6ac2d99de68e00c53e4feb5",
+      "next": "w14-4",
+      "links": [
+        {
+          "target": "w14-4",
+          "title": "Doctor Strange (2016 film)",
+          "gate": "current_title_permission",
+          "relationship": "next_in_recap",
+          "study": null,
+          "status": "UNAVAILABLE"
+        }
+      ]
+    },
+    "dinner-w39.1-4": {
+      "eventId": "w39.1-4",
+      "sourceSha256": "e792d32419d5e6bcfdd46e1afeb82a967b128d29c30e830ab3f8b08545b0d5f1",
+      "next": "w39.1-5",
+      "links": [
+        {
+          "target": "w39.1-5",
+          "title": "WandaVision • S1 E01 / Filmed Before a Live Studio Audience",
+          "gate": "current_title_permission",
+          "relationship": "next_in_recap",
+          "study": null,
+          "status": "UNAVAILABLE"
+        }
+      ]
+    },
+    "everest-w14-s4": {
+      "eventId": "w14-s4",
+      "sourceSha256": "18121abc72310b1794ea5ef5f75c7f710ad679cc84cc78641f600ebc9db5aa96",
+      "next": "w14-s5",
+      "links": []
+    },
+    "greenhouse-w52.8-s1": {
+      "eventId": "w52.8-s1",
+      "sourceSha256": "ea1e5d7c38c71feb394194b9506c579a5f104259852db33da54b85a0be0b6f4a",
+      "next": null,
+      "links": []
+    },
+    "greenhouse-w52.8-s1-r2": {
+      "eventId": "w52.8-s1",
+      "sourceSha256": "9aef6b18edd9320f7ac7b541abe93b326e1e04d2c6383322ad7eee378354bd34",
+      "next": null,
+      "links": []
+    },
+    "greenhouse-w52.8-s1-r3": {
+      "eventId": "w52.8-s1",
+      "sourceSha256": "f2f7f4b830699aca789f89b203c042add20d956c5063ecb992cccf8c395d866b",
+      "next": null,
+      "links": []
+    },
+    "library-w14-s3": {
+      "eventId": "w14-s3",
+      "sourceSha256": "f55cac4e927f19544259d566d0f043222bdac610cbb668c14522bd54bd43b3d4",
+      "next": "w14-s4",
+      "links": []
+    },
+    "library-w14-s3-r2": {
+      "eventId": "w14-s3",
+      "sourceSha256": "f55cac4e927f19544259d566d0f043222bdac610cbb668c14522bd54bd43b3d4",
+      "next": "w14-s4",
+      "links": []
+    },
+    "library-w14-s3-r3": {
+      "eventId": "w14-s3",
+      "sourceSha256": "f55cac4e927f19544259d566d0f043222bdac610cbb668c14522bd54bd43b3d4",
+      "next": "w14-s4",
+      "links": []
+    },
+    "library-w14-s3-r4": {
+      "eventId": "w14-s3",
+      "sourceSha256": "f55cac4e927f19544259d566d0f043222bdac610cbb668c14522bd54bd43b3d4",
+      "next": "w14-s4",
+      "links": []
+    },
+    "library-w14-s3-r5": {
+      "eventId": "w14-s3",
+      "sourceSha256": "305d53f70573877bcfb6fcdc644cdb5e6d971b2fe7feb27fda93d4293175b3ca",
+      "next": "w14-s4",
+      "links": []
+    },
+    "newyork-portal-w6-9": {
+      "eventId": "w6-9",
+      "sourceSha256": "b2c41f71df6a8a849920f5472ee2b874de1472a354eac633f89095642c4e48ad",
+      "next": "w6-10",
+      "links": [
+        {
+          "target": "w6-10",
+          "title": "The Avengers (2012 film)",
+          "gate": "current_title_permission",
+          "relationship": "next_in_recap",
+          "study": null,
+          "status": "UNAVAILABLE"
+        },
+        {
+          "target": "w16-1",
+          "title": "Spider-Man: Homecoming",
+          "gate": "independent_title_permission",
+          "relationship": "cross_story_editorial",
+          "study": null,
+          "status": "UNAVAILABLE"
+        },
+        {
+          "target": "w11-2",
+          "title": "Avengers: Age of Ultron",
+          "gate": "independent_title_permission",
+          "relationship": "cross_story_editorial",
+          "study": null,
+          "status": "UNAVAILABLE"
+        }
+      ]
+    },
+    "newyork-w6-s8": {
+      "eventId": "w6-8",
+      "sourceSha256": "acb6133e21bde383fa640bfc4cb48c3e32cccd11bce088167d9764027803d906",
+      "next": "w6-9",
+      "links": [
+        {
+          "target": "w6-9",
+          "title": "The Avengers (2012 film)",
+          "gate": "current_title_permission",
+          "relationship": "contributes_to",
+          "study": "newyork-portal-w6-9",
+          "status": "PROVISIONAL"
+        }
+      ]
+    },
+    "newyork-w6-s8-r2": {
+      "eventId": "w6-8",
+      "sourceSha256": "acb6133e21bde383fa640bfc4cb48c3e32cccd11bce088167d9764027803d906",
+      "next": "w6-9",
+      "links": [
+        {
+          "target": "w6-9",
+          "title": "The Avengers (2012 film)",
+          "gate": "current_title_permission",
+          "relationship": "contributes_to",
+          "study": "newyork-portal-w6-9",
+          "status": "PROVISIONAL"
+        }
+      ]
+    },
+    "office-w39.1-s1": {
+      "eventId": "w39.1-s1",
+      "sourceSha256": "ff4613b17b1d79b91014a9c501d82ebd3c2b82adf4e67c5c5464c5971fdd25bb",
+      "next": null,
+      "links": []
+    },
+    "theatre-w61-s1": {
+      "eventId": "w61-s1",
+      "sourceSha256": "83e9910d5722ac4223b3e6d8a2c835afd366bef0671747790162b253ef8932ba",
+      "next": "w61-s2",
+      "links": []
+    },
+    "theatre-w61-s1-r2": {
+      "eventId": "w61-s1",
+      "sourceSha256": "67dcf0b997f8acaa55150ffc58d39293ad456efa04b01fcfbf27dd5c3b2c45de",
+      "next": "w61-s2",
+      "links": []
+    },
+    "wakanda-w18-1": {
+      "eventId": "w18-1",
+      "sourceSha256": "6692b0d0c06338cd15f4f8d5ada0a48dfa5b77f979578392365e6308687fcd62",
+      "next": "w18-2",
+      "links": [
+        {
+          "target": "w18-2",
+          "title": "Black Panther (film)",
+          "gate": "current_title_permission",
+          "relationship": "next_in_recap",
+          "study": null,
+          "status": "UNAVAILABLE"
+        }
+      ]
+    },
+    "wakanda-w18-1-r2": {
+      "eventId": "w18-1",
+      "sourceSha256": "9f02f6fdd02d935a20f3d32e3917f47c24593bbe40af7e5fe465d95c9737db96",
+      "next": "w18-2",
+      "links": [
+        {
+          "target": "w18-2",
+          "title": "Black Panther (film)",
+          "gate": "current_title_permission",
+          "relationship": "next_in_recap",
+          "study": null,
+          "status": "UNAVAILABLE"
+        }
+      ]
+    },
+    "wakanda-w18-1-r3": {
+      "eventId": "w18-1",
+      "sourceSha256": "4b7b3f57e4b92c6eeebd02bb4aaa5d8f2b664fdce633dd0151421fe97845970b",
+      "next": "w18-2",
+      "links": [
+        {
+          "target": "w18-2",
+          "title": "Black Panther (film)",
+          "gate": "current_title_permission",
+          "relationship": "next_in_recap",
+          "study": null,
+          "status": "UNAVAILABLE"
+        }
+      ]
+    },
+    "westview-calendar-w39.1-1": {
+      "eventId": "w39.1-1",
+      "sourceSha256": "db4d03954cf930828d8e689d7603b5bdfecb07018221a01e2d9f615c41d19d36",
+      "next": "w39.1-2",
+      "links": [
+        {
+          "target": "w39.1-2",
+          "title": "WandaVision • S1 E01 / Filmed Before a Live Studio Audience",
+          "gate": "current_title_permission",
+          "relationship": "contributes_to",
+          "study": null,
+          "status": "UNAVAILABLE"
+        }
+      ]
+    }
+  }
+}

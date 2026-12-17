@@ -33,13 +33,19 @@ try {
   const focused=await evaluate('studyPose()');
   if(JSON.stringify(before.target)===JSON.stringify(focused.target))throw Error('Focus did not move');
   await evaluate("document.querySelector('section button').click()");
-  await wait("document.querySelector('section [role=status]').textContent.includes('requires a separate')");
-  await evaluate("document.querySelectorAll('section button')[1].click()");
+  const confirmation=await evaluate("!document.querySelector('section section') && [...document.querySelectorAll('section button')].some(b=>b.textContent==='Continue to scene'&&!b.parentElement.hidden)");
+  if(confirmation){
+   await evaluate("[...document.querySelectorAll('section button')].find(b=>b.textContent==='Cancel').click()");
+   await evaluate("[...document.querySelectorAll('section button')].find(b=>b.textContent==='Return to study').click()");
+  }else{
+   await wait("document.querySelector('section [role=status]').textContent.includes('requires a separate')");
+   await evaluate("[...document.querySelectorAll('section button')].find(b=>b.textContent==='Return to study').click()");
+  }
   const restored=await evaluate('studyPose()');
   if(JSON.stringify(before)!==JSON.stringify(restored))throw Error('Camera was not restored');
   const evidence=await evaluate('studyEvidence()');
   if(evidence.glError!==0||evidence.drawCalls<=0||evidence.visiblePixels<=100)throw Error('Draw failed');
-  results.push({study,focus:true,nextSlate:true,restored:true,drawCalls:evidence.drawCalls,glError:evidence.glError});
+  results.push({study,focus:true,nextReviewed:true,restored:true,drawCalls:evidence.drawCalls,glError:evidence.glError});
  }
  console.log(JSON.stringify({status:'PASS',results,browser:(await send('Browser.getVersion')).product}));
 } finally {socket?.close();}

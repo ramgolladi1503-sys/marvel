@@ -1,0 +1,205 @@
+{
+  "eventId": "w39.1-4",
+  "source": {
+    "source": {
+      "id": "w39.1-4",
+      "unit": "w39.1",
+      "title": "WandaVision • S1 E01 / Filmed Before a Live Studio Audience",
+      "kind": "recap",
+      "order": 4,
+      "observation_index": null,
+      "source_detail": "Wanda improvises dinner",
+      "source_cue": null,
+      "source_page": 49,
+      "plot_source": "https://en.wikipedia.org/wiki/WandaVision#Episodes",
+      "location": "Westview · Suburban street",
+      "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+      "model_status": "MANIFEST_ANCHOR_STUDY",
+      "primary_asset": "westview",
+      "related_props": [],
+      "other_associated_assets": [],
+      "manifest_asset_associations": [
+        "westview"
+      ],
+      "preview": "qa/westview.png",
+      "visible_set_policy": "Existing environment/asset study westview; event-specific staging, continuity and locator require review.",
+      "opening_frame": "Establish the full context with a readable horizon and one quiet focal zone. Proposed context: Westview · Suburban street.",
+      "camera_movement": "Arc gently toward the evidence zone; stop before revealing its annotation. R5 blocking direction: Wide setting or neutral production slate; small parallax arc toward cue marker for “Wanda improvises dinner”; pause for evidence, then allow explicit next.",
+      "hold_frame": "Keep a single visible marker and pause; no inferred character movement. Source focus: Wanda improvises dinner.",
+      "atmosphere": "Neutral ambience appropriate to a reviewed set; no film score.",
+      "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+      "exit_transition": "Next → w39.1-5. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination).",
+      "build_requirements": "Review anchor, verify scale and sightlines; add event-specific acting, props, animation and before/after geometry as applicable.",
+      "source_links": [
+        {
+          "target": "w39.1-5",
+          "relationship": "next_in_recap",
+          "reason": null,
+          "target_unit": "w39.1",
+          "target_title": "WandaVision • S1 E01 / Filmed Before a Live Studio Audience",
+          "gate": "current_title_permission",
+          "transition": "explicit labeled connection; no auto-travel"
+        }
+      ],
+      "next": "w39.1-5",
+      "previous": "w39.1-3",
+      "return": "w39.1",
+      "camera_blocking": {
+        "style": "Observation / context",
+        "duration_seconds": 4.5,
+        "easing": "smoothstep",
+        "lens_fov_deg": 47,
+        "keyframes": [
+          {
+            "time": 0,
+            "azimuth_rad": 0.65,
+            "elevation_rad": 0.42,
+            "distance_radius": 2.35,
+            "target_normalized": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "time": 2.9250000000000003,
+            "azimuth_rad": 0.25,
+            "elevation_rad": 0.24,
+            "distance_radius": 1.65,
+            "target_normalized": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "time": 4.5,
+            "azimuth_rad": 0.25,
+            "elevation_rad": 0.24,
+            "distance_radius": 1.65,
+            "target_normalized": [
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+        "reduced_motion": "Cut directly to final keyframe."
+      },
+      "shot_beats": [
+        {
+          "phase": "Establish",
+          "start": 0,
+          "end": 1.12
+        },
+        {
+          "phase": "Approach / focus",
+          "start": 1.12,
+          "end": 2.93
+        },
+        {
+          "phase": "Hold for visitor",
+          "start": 2.93,
+          "end": 4.5
+        }
+      ],
+      "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+      "camera_executable_status": "NOT_CERTIFIED_SEMANTIC_LOCATOR_OR_PATH",
+      "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+      "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+      "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+      "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+    },
+    "geography": {
+      "place_id": "study:westview",
+      "location_as_supplied": "Westview · Suburban street",
+      "model_status": "MANIFEST_ANCHOR_STUDY",
+      "primary_asset": "westview",
+      "source_unit": "w39.1"
+    },
+    "state_id": "state:w39.1-4",
+    "camera": {
+      "status": "BOUNDS_BLOCKING_DRAFT",
+      "asset": "westview",
+      "source": {
+        "style": "Observation / context",
+        "duration_seconds": 4.5,
+        "easing": "smoothstep",
+        "lens_fov_deg": 47,
+        "keyframes": [
+          {
+            "time": 0,
+            "azimuth_rad": 0.65,
+            "elevation_rad": 0.42,
+            "distance_radius": 2.35,
+            "target_normalized": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "time": 2.9250000000000003,
+            "azimuth_rad": 0.25,
+            "elevation_rad": 0.24,
+            "distance_radius": 1.65,
+            "target_normalized": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "time": 4.5,
+            "azimuth_rad": 0.25,
+            "elevation_rad": 0.24,
+            "distance_radius": 1.65,
+            "target_normalized": [
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+        "reduced_motion": "Cut directly to final keyframe."
+      },
+      "collision_certified": false,
+      "semantic_locator": null,
+      "transition": "CUT_AFTER_READY",
+      "reduced_motion": "final keyframe"
+    },
+    "interaction": {
+      "title_gate": "w39.1",
+      "discover": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+      "next": "w39.1-5",
+      "previous": "w39.1-3",
+      "related": [
+        {
+          "target": "w39.1-5",
+          "relationship": "next_in_recap",
+          "reason": null,
+          "target_unit": "w39.1",
+          "target_title": "WandaVision • S1 E01 / Filmed Before a Live Studio Audience",
+          "gate": "current_title_permission",
+          "transition": "explicit labeled connection; no auto-travel"
+        }
+      ],
+      "object_binding": "REVIEW_REQUIRED",
+      "return_policy": "restore prior event and camera; no implicit next"
+    },
+    "audio": {
+      "direction": "Neutral ambience appropriate to a reviewed set; no film score.",
+      "audio_asset": null,
+      "default": "silent",
+      "rights": "original or cleared only",
+      "mix": "voice optional; no autoplay"
+    },
+    "production_status": "NOT_RELEASE_READY"
+  },
+  "limitations": [
+    "Interpretive Westview dining room",
+    "No verified cast or animated performance"
+  ]
+}
