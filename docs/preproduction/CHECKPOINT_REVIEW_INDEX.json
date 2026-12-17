@@ -8,9 +8,9 @@
       "neutralSlate": 1590,
       "provisional": 425
     },
-    "playableHeldStudies": 144,
+    "playableHeldStudies": 152,
     "excludedCheckpointStudies": 8,
-    "provisionalEventsWithoutCheckpointStudy": 281,
+    "provisionalEventsWithoutCheckpointStudy": 273,
     "approvedPanels": 0
   },
   "records": [
@@ -342,6 +342,100 @@
         "method": "2D_STILL_CROP",
         "status": "PROPOSED",
         "focus": "Betty recognizes the fugitive",
+        "origin": [
+          0.5,
+          0.42
+        ],
+        "limits": {
+          "maxScale": 1.12,
+          "maxOffsetPercent": 0
+        },
+        "frames": [
+          {
+            "at": 0,
+            "scale": 1,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 0.6,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 1,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          }
+        ]
+      },
+      "durationSeconds": 7.0,
+      "sourceUrl": "https://en.wikipedia.org/wiki/The_Incredible_Hulk_(film)#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "visualReview": {
+        "sha256": "490b9ecbdd5480360e36333c2307982d9c95cbbedb8e481ce86452587a3b4957",
+        "status": "PROVISIONAL_COMPOSITION_REVIEW",
+        "observation": "A man approaches a seated patron at a bar. Character identity remains unverified.",
+        "productionApproved": false
+      },
+      "id": "w2-s7",
+      "title": "Tony approaches Ross",
+      "unit": "w2",
+      "pathId": "w2",
+      "pathTitle": "The Incredible Hulk (film)",
+      "kind": "observation",
+      "location": "Bar",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18v/w2-s7.png",
+      "sha256": "490b9ecbdd5480360e36333c2307982d9c95cbbedb8e481ce86452587a3b4957",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18v/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Tony and Ross when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Bar"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Hold a wide view of Tony and Ross.",
+        "reveal": "Tony approaches Ross",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          7.0
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "mystery",
+        "file": "cinematic-audio/mystery.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "mystery-pad.wav",
+          "keys": "mystery-keys.wav",
+          "pulse": "mystery-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "method": "2D_STILL_CROP",
+        "status": "PROPOSED",
+        "focus": "Tony approaches Ross",
         "origin": [
           0.5,
           0.42
@@ -1131,6 +1225,100 @@
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
     {
+      "visualReview": {
+        "sha256": "39e9bd857b39b70686c082e491f313037f15a56a3943bb6d343a539d6cd835c8",
+        "status": "PROVISIONAL_COMPOSITION_REVIEW",
+        "observation": "Two men discuss a newspaper at a restaurant table. The specific event requires the source reveal.",
+        "productionApproved": false
+      },
+      "id": "w7-s2",
+      "title": "Rhodey discusses the attacks",
+      "unit": "w7",
+      "pathId": "w7",
+      "pathTitle": "Iron Man 3",
+      "kind": "observation",
+      "location": "Restaurant",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18v/w7-s2.png",
+      "sha256": "39e9bd857b39b70686c082e491f313037f15a56a3943bb6d343a539d6cd835c8",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18v/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Rhodey conversation when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Restaurant"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Hold a wide view of Rhodey conversation.",
+        "reveal": "Rhodey discusses the attacks",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          7.0
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "discovery",
+        "file": "cinematic-audio/discovery.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "discovery-pad.wav",
+          "keys": "discovery-keys.wav",
+          "pulse": "discovery-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "method": "2D_STILL_CROP",
+        "status": "PROPOSED",
+        "focus": "Rhodey discusses the attacks",
+        "origin": [
+          0.5,
+          0.42
+        ],
+        "limits": {
+          "maxScale": 1.12,
+          "maxOffsetPercent": 0
+        },
+        "frames": [
+          {
+            "at": 0,
+            "scale": 1,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 0.6,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 1,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          }
+        ]
+      },
+      "durationSeconds": 7.0,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Iron_Man_3#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
       "visualReview": null,
       "id": "w8-s1",
       "title": "Bor hides the Aether",
@@ -1293,6 +1481,100 @@
         ]
       },
       "durationSeconds": 7.0,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Thor:_The_Dark_World#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "visualReview": {
+        "sha256": "384d105ef0ba4ca9f1917ace1f5cd73f2e8f7c2fb6cf4ae99fb24d0a86a4145f",
+        "status": "PROVISIONAL_COMPOSITION_REVIEW",
+        "observation": "A translucent veil surrounds a guest in a palace. Character identity remains unverified.",
+        "productionApproved": false
+      },
+      "id": "w8-s3",
+      "title": "Frigga hides Jane with an illusion",
+      "unit": "w8",
+      "pathId": "w8",
+      "pathTitle": "Thor: The Dark World",
+      "kind": "observation",
+      "location": "Palace",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18v/w8-s3.png",
+      "sha256": "384d105ef0ba4ca9f1917ace1f5cd73f2e8f7c2fb6cf4ae99fb24d0a86a4145f",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18v/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Frigga and Jane when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Palace"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Hold a wide view of Frigga and Jane.",
+        "reveal": "Frigga hides Jane with an illusion",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          8.5
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "arrival",
+        "file": "cinematic-audio/arrival.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "arrival-pad.wav",
+          "keys": "arrival-keys.wav",
+          "pulse": "arrival-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "method": "2D_STILL_CROP",
+        "status": "PROPOSED",
+        "focus": "Frigga hides Jane with an illusion",
+        "origin": [
+          0.5,
+          0.4
+        ],
+        "limits": {
+          "maxScale": 1.12,
+          "maxOffsetPercent": 0
+        },
+        "frames": [
+          {
+            "at": 0,
+            "scale": 1,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 0.6,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 1,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          }
+        ]
+      },
+      "durationSeconds": 8.5,
       "sourceUrl": "https://en.wikipedia.org/wiki/Thor:_The_Dark_World#Plot",
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
@@ -2196,6 +2478,100 @@
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
     {
+      "visualReview": {
+        "sha256": "dd322ab02a2817880b472e86535a48be7465194b8b913d4f822a150f35f8d0e6",
+        "status": "PROVISIONAL_COMPOSITION_REVIEW",
+        "observation": "A woman touches a man’s shoulder in a spacecraft lounge. The emotional revelation requires the source reveal.",
+        "productionApproved": false
+      },
+      "id": "w15-s2",
+      "title": "Mantis reveals Quill’s feelings",
+      "unit": "w15",
+      "pathId": "w15",
+      "pathTitle": "Guardians of the Galaxy Vol. 2",
+      "kind": "observation",
+      "location": "Ship",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18v/w15-s2.png",
+      "sha256": "dd322ab02a2817880b472e86535a48be7465194b8b913d4f822a150f35f8d0e6",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18v/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Mantis and Quill when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Ship"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Hold a wide view of Mantis and Quill.",
+        "reveal": "Mantis reveals Quill’s feelings",
+        "attentionAnchor": "Mantis",
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          7.0
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "discovery",
+        "file": "cinematic-audio/discovery.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "discovery-pad.wav",
+          "keys": "discovery-keys.wav",
+          "pulse": "discovery-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "method": "2D_STILL_CROP",
+        "status": "PROPOSED",
+        "focus": "Mantis",
+        "origin": [
+          0.5,
+          0.42
+        ],
+        "limits": {
+          "maxScale": 1.12,
+          "maxOffsetPercent": 0
+        },
+        "frames": [
+          {
+            "at": 0,
+            "scale": 1,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 0.6,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 1,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          }
+        ]
+      },
+      "durationSeconds": 7.0,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_Vol._2#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
       "visualReview": null,
       "id": "w15-s5",
       "title": "Quill plays catch with Ego",
@@ -2853,6 +3229,100 @@
         "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
       },
       "durationSeconds": 7.0,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Thor:_Ragnarok#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "visualReview": {
+        "sha256": "ad63810b156cf746d4f35bb2ce62996da288f664fef98da26d6c829d0cc5ff7f",
+        "status": "PROVISIONAL_COMPOSITION_REVIEW",
+        "observation": "A recording device and a stylized voice portrait are visible. The portrait is an editorial interpretation.",
+        "productionApproved": false
+      },
+      "id": "w17-s5",
+      "title": "A recording brings Banner back",
+      "unit": "w17",
+      "pathId": "w17",
+      "pathTitle": "Thor: Ragnarok",
+      "kind": "observation",
+      "location": "Quarters",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18v/w17-s5.png",
+      "sha256": "ad63810b156cf746d4f35bb2ce62996da288f664fef98da26d6c829d0cc5ff7f",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18v/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Banner’s response when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Quarters"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Frame the viewing context, approach Banner’s face",
+        "reveal": "A recording brings Banner back",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          8.5
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "reflection",
+        "file": "cinematic-audio/reflection.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "reflection-pad.wav",
+          "keys": "reflection-keys.wav",
+          "pulse": "reflection-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "method": "2D_STILL_CROP",
+        "status": "PROPOSED",
+        "focus": "A recording brings Banner back",
+        "origin": [
+          0.5,
+          0.42
+        ],
+        "limits": {
+          "maxScale": 1.12,
+          "maxOffsetPercent": 0
+        },
+        "frames": [
+          {
+            "at": 0,
+            "scale": 1,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 0.6,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 1,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          }
+        ]
+      },
+      "durationSeconds": 8.5,
       "sourceUrl": "https://en.wikipedia.org/wiki/Thor:_Ragnarok#Plot",
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
@@ -4122,6 +4592,100 @@
     },
     {
       "visualReview": {
+        "sha256": "c211b3c5da2d11fb26ab2b536137cc18de3a2cd50b894e9313f46eddb882b7f5",
+        "status": "PROVISIONAL_COMPOSITION_REVIEW",
+        "observation": "A farmer gestures toward a seated pig. Character identity remains unverified.",
+        "productionApproved": false
+      },
+      "id": "w24-s5",
+      "title": "Melina commands a pig",
+      "unit": "w24",
+      "pathId": "w24",
+      "pathTitle": "Black Widow (2021 film)",
+      "kind": "observation",
+      "location": "Farm",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18v/w24-s5.png",
+      "sha256": "c211b3c5da2d11fb26ab2b536137cc18de3a2cd50b894e9313f46eddb882b7f5",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18v/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Melina at the farm when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Farm"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Hold the farm context, settle on Melina’s reaction",
+        "reveal": "Melina commands a pig",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          7.0
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "transition",
+        "file": "cinematic-audio/transition.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "transition-pad.wav",
+          "keys": "transition-keys.wav",
+          "pulse": "transition-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "method": "2D_STILL_CROP",
+        "status": "PROPOSED",
+        "focus": "Melina commands a pig",
+        "origin": [
+          0.5,
+          0.42
+        ],
+        "limits": {
+          "maxScale": 1.12,
+          "maxOffsetPercent": 0
+        },
+        "frames": [
+          {
+            "at": 0,
+            "scale": 1,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 0.6,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 1,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          }
+        ]
+      },
+      "durationSeconds": 7.0,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Black_Widow_(2021_film)#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "visualReview": {
         "sha256": "88f533aea7685719bb75ab780cf53f82db392b0da91479300917ded5aaf28fcb",
         "status": "PROVISIONAL_COMPOSITION_REVIEW",
         "observation": "Two women talk across a diner table. The childhood discussion is conveyed by the source beat and reveal.",
@@ -4864,6 +5428,100 @@
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
     {
+      "visualReview": {
+        "sha256": "58240a4bc63899b6fc973fa58ff47b6e6d0497bb88cce7ec408f2a5ea0dca5f6",
+        "status": "PROVISIONAL_COMPOSITION_REVIEW",
+        "observation": "A guest watches a couple exchange vows. Character identity remains unverified.",
+        "productionApproved": false
+      },
+      "id": "w28-s1",
+      "title": "Stephen sees Christine marry",
+      "unit": "w28",
+      "pathId": "w28",
+      "pathTitle": "Doctor Strange in the Multiverse of Madness",
+      "kind": "observation",
+      "location": "Wedding",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18v/w28-s1.png",
+      "sha256": "58240a4bc63899b6fc973fa58ff47b6e6d0497bb88cce7ec408f2a5ea0dca5f6",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18v/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Stephen at the wedding when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Wedding"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Hold the wedding context, ease toward Stephen’s expression",
+        "reveal": "Stephen sees Christine marry",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          8.5
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "reflection",
+        "file": "cinematic-audio/reflection.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "reflection-pad.wav",
+          "keys": "reflection-keys.wav",
+          "pulse": "reflection-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "method": "2D_STILL_CROP",
+        "status": "PROPOSED",
+        "focus": "Stephen sees Christine marry",
+        "origin": [
+          0.52,
+          0.42
+        ],
+        "limits": {
+          "maxScale": 1.12,
+          "maxOffsetPercent": 0
+        },
+        "frames": [
+          {
+            "at": 0,
+            "scale": 1,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 0.6,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 1,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          }
+        ]
+      },
+      "durationSeconds": 8.5,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Doctor_Strange_in_the_Multiverse_of_Madness#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
       "visualReview": null,
       "id": "w28-s3",
       "title": "America explains dreams",
@@ -4950,6 +5608,100 @@
       },
       "durationSeconds": 7.0,
       "sourceUrl": "https://en.wikipedia.org/wiki/Doctor_Strange_in_the_Multiverse_of_Madness#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "visualReview": {
+        "sha256": "51d52cba5dc25ffe87c4af6288cca42c07013d5d384186c2e341367886d8bf21",
+        "status": "PROVISIONAL_COMPOSITION_REVIEW",
+        "observation": "Two adults talk aboard a small sailboat. The illness disclosure requires the source reveal.",
+        "productionApproved": false
+      },
+      "id": "w29-s4",
+      "title": "Jane reveals her illness",
+      "unit": "w29",
+      "pathId": "w29",
+      "pathTitle": "Thor: Love and Thunder",
+      "kind": "observation",
+      "location": "Boat",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18v/w29-s4.png",
+      "sha256": "51d52cba5dc25ffe87c4af6288cca42c07013d5d384186c2e341367886d8bf21",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18v/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Jane and Thor when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Boat"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Hold both figures on the boat, favor Jane’s response",
+        "reveal": "Jane reveals her illness",
+        "attentionAnchor": "Jane",
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          8.5
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "reflection",
+        "file": "cinematic-audio/reflection.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "reflection-pad.wav",
+          "keys": "reflection-keys.wav",
+          "pulse": "reflection-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "method": "2D_STILL_CROP",
+        "status": "PROPOSED",
+        "focus": "Jane",
+        "origin": [
+          0.5,
+          0.42
+        ],
+        "limits": {
+          "maxScale": 1.12,
+          "maxOffsetPercent": 0
+        },
+        "frames": [
+          {
+            "at": 0,
+            "scale": 1,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 0.6,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 1,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          }
+        ]
+      },
+      "durationSeconds": 8.5,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Thor:_Love_and_Thunder#Plot",
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
     {
