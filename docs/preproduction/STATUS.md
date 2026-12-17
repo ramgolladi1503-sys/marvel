@@ -83,3 +83,7 @@ Ten distinct Codex-generated stills are source-linked to `w10-1`, `w10-9`, `w17-
 ## Current image checkpoint
 
 The cinematic index contains 925 of 2,139 events with held artwork, 965 held image files and 2,775 proposed framing crops. The remaining 1,214 events have no indexed scene candidate. There are 3,642 panel slots without crops and zero approved independent shots. The 1,888-event image target is 963 candidates away. Five supplementary symbolic concepts do not count toward scene coverage. New scene candidates remain subject to source-fidelity and rights review.
+
+## Current image batch
+
+948 of 2,139 events have indexed held candidates, including 988 image files and 2,844 reused-still framing crops. The 1,888-event target needs 940 more candidates. Independent shots, source fidelity, rights and final founder approval remain open.
