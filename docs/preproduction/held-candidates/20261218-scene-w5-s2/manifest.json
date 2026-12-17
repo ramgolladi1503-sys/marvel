@@ -1,0 +1,122 @@
+{
+  "scope": "Private candidate only. No source-frame, rights, or founder approval.",
+  "records": [
+    {
+      "eventId": "w5-s2",
+      "file": "w5-s2.png",
+      "sha256": "c9dd962ba6571da30dc692ec7c5cc2ad579f2c0b7ef258cba442551ed4ca4ad0",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "source": {
+        "id": "w5-s2",
+        "unit": "w5",
+        "title": "Captain America: The First Avenger",
+        "kind": "observation",
+        "order": null,
+        "observation_index": 2,
+        "source_detail": "Steve tries another enlistment",
+        "source_cue": "Expo",
+        "source_page": 15,
+        "plot_source": "https://en.wikipedia.org/wiki/Captain_America:_The_First_Avenger#Plot",
+        "location": "Expo",
+        "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+        "model_status": "MISSING_NAMED_OR_SPECIAL_SET",
+        "primary_asset": null,
+        "related_props": [],
+        "other_associated_assets": [],
+        "manifest_asset_associations": [],
+        "preview": null,
+        "visible_set_policy": "Neutral production slate only; no location geometry or camera path asserted.",
+        "opening_frame": "Establish the full context with a readable horizon and one quiet focal zone. Proposed context: Expo.",
+        "camera_movement": "Arc gently toward the evidence zone; stop before revealing its annotation. R5 blocking direction: Wide setting or neutral production slate; small parallax arc toward cue marker for “Steve tries another enlistment”; pause for evidence, then allow explicit next.",
+        "hold_frame": "Keep a single visible marker and pause; no inferred character movement. Source focus: Steve tries another enlistment.",
+        "atmosphere": "Neutral ambience appropriate to a reviewed set; no film score.",
+        "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+        "exit_transition": "Companion observation gallery only; Next → w5-s3. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination). Never insert into recap chronology without editorial review.",
+        "build_requirements": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+        "source_links": [],
+        "next": "w5-s3",
+        "previous": "w5-s1",
+        "return": "w5",
+        "camera_blocking": {
+          "style": "Observation / context",
+          "duration_seconds": 4.5,
+          "easing": "smoothstep",
+          "lens_fov_deg": 47,
+          "keyframes": [
+            {
+              "time": 0,
+              "azimuth_rad": 0.65,
+              "elevation_rad": 0.42,
+              "distance_radius": 2.35,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 2.9250000000000003,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 4.5,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+          "reduced_motion": "Cut directly to final keyframe."
+        },
+        "shot_beats": [
+          {
+            "phase": "Establish",
+            "start": 0,
+            "end": 1.12
+          },
+          {
+            "phase": "Approach / focus",
+            "start": 1.12,
+            "end": 2.93
+          },
+          {
+            "phase": "Hold for visitor",
+            "start": 2.93,
+            "end": 4.5
+          }
+        ],
+        "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+        "camera_executable_status": "NO_MODEL_NO_CAMERA_EXECUTION",
+        "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+        "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+        "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+        "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+      },
+      "existingArtworkSha256": [
+        "bb39fbd42f9b0d5fa4000a97493b6bf00c8901a92932c5da52048d23c79bb2ea"
+      ],
+      "replacementReviewRequired": true,
+      "prompt": "Premium stylized 3D digital diorama for a cinematic storyboard: 1940s science and industry exposition hall, a slight young man stands at a recruitment desk receiving a respectful but firm rejection, his close friend waits behind him, glass display cases and early industrial exhibits establish the exposition setting. Quiet determination and friendship, no conflict. Floating circular cutaway platform with crisp glowing cyan and gold rim edges and visible layered stone/architectural underside, richly sculpted period interior, dramatic cyan and gold studio rim lighting, subtle subsurface scattering. Pure solid #050811 background, centered composition, sharp focus, 3D UI asset aesthetic. No text, no signage, no flags, no national symbols, no logos, no recognizable actor likeness.",
+      "visualReview": "Independent review: floating circular cyan/gold-rimmed diorama, dark background, no visible flags, national symbols, readable text, or logos. Recruitment desk and expo-like exhibits support the event. Hall, figures, costumes and staging are interpretive.",
+      "limitations": "The plot source supports the broad Stark Expo enlistment attempt, but the locked R15 visual-set policy requires a neutral slate and does not authorize location geometry. This is a concept candidate only; exact set, identities, likeness, costume and staging are unverified. Rights and founder approval remain open.",
+      "checkpoint": "20261218-source-linked-candidate",
+      "status": "CANDIDATE_REVIEW_REQUIRED",
+      "approval": "NONE"
+    }
+  ]
+}
