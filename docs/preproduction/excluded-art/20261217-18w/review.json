@@ -1,0 +1,38 @@
+{
+  "status": "EXCLUDED_FROM_PLAYBACK",
+  "records": [
+    {
+      "id": "w39.5-s1",
+      "filename": "w39.5-s1.png",
+      "sha256": "46d92518b3bb0eb663fcc0bb60f17087fa128a2da11ef3f627aede8da74daa42",
+      "size_bytes": 2486564,
+      "dimensions_px": [
+        1536,
+        1024
+      ],
+      "status": "EXCLUDED_VISUAL_MISMATCH",
+      "prompt": "A performer requests another take; cinematic floating diorama.",
+      "source_mapping": {
+        "R15": {
+          "id": "w39.5-s1",
+          "unit": "w39.5",
+          "title": "WandaVision \u2022 S1 E05 / On a Very Special Episode\u2026",
+          "kind": "observation",
+          "order": null,
+          "observation_index": 1,
+          "source_detail": "Agnes requests another take",
+          "source_cue": "Kitchen",
+          "source_page": 53,
+          "location": "Kitchen"
+        }
+      },
+      "review": {
+        "flags": "PENDING_FULL_RESOLUTION_REVIEW",
+        "location": "INTERPRETIVE_UNVERIFIED",
+        "identity": "UNVERIFIED",
+        "productionApproved": false
+      },
+      "exclusionReason": "The performer is depicted as a man; the source specifies Agnes."
+    }
+  ]
+}

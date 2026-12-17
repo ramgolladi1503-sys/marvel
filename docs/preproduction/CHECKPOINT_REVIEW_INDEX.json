@@ -8,9 +8,9 @@
       "neutralSlate": 1590,
       "provisional": 425
     },
-    "playableHeldStudies": 152,
+    "playableHeldStudies": 158,
     "excludedCheckpointStudies": 8,
-    "provisionalEventsWithoutCheckpointStudy": 273,
+    "provisionalEventsWithoutCheckpointStudy": 267,
     "approvedPanels": 0
   },
   "records": [
@@ -6100,6 +6100,100 @@
     },
     {
       "visualReview": {
+        "sha256": "9a863bbeba3effb9506ccfd138dde0e8f616694459144b32e2f48262ccb2d49e",
+        "status": "PROVISIONAL_COMPOSITION_REVIEW",
+        "observation": "A large man reclines across a small couch. Character identity remains unverified.",
+        "productionApproved": false
+      },
+      "id": "w32-s3",
+      "title": "Drax rests on a couch",
+      "unit": "w32",
+      "pathId": "w32",
+      "pathTitle": "Guardians of the Galaxy Vol. 3",
+      "kind": "observation",
+      "location": "House",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18w/w32-s3.png",
+      "sha256": "9a863bbeba3effb9506ccfd138dde0e8f616694459144b32e2f48262ccb2d49e",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18w/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish Drax resting on a couch.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "House"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Move toward Drax’s relaxed posture.",
+        "reveal": "Drax rests on a couch",
+        "attentionAnchor": null,
+        "visitorAction": "Select Drax to reveal the observation."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          8.5
+        ],
+        "direction": "Hold the couch and the room.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "reflection",
+        "file": "cinematic-audio/reflection.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "reflection-pad.wav",
+          "keys": "reflection-keys.wav",
+          "pulse": "reflection-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "method": "2D_STILL_CROP",
+        "status": "PROPOSED",
+        "focus": "Drax rests on a couch",
+        "origin": [
+          0.5,
+          0.42
+        ],
+        "limits": {
+          "maxScale": 1.12,
+          "maxOffsetPercent": 0
+        },
+        "frames": [
+          {
+            "at": 0,
+            "scale": 1,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 0.6,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 1,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          }
+        ]
+      },
+      "durationSeconds": 8.5,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_Vol._3#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "visualReview": {
         "sha256": "66491821c417cc0e35e39ff3257c657e3bb60ba18a85358005a349369faf7c2f",
         "status": "PROVISIONAL_COMPOSITION_REVIEW",
         "observation": "A family and travelers stand by a car. The key handoff is difficult to distinguish.",
@@ -6583,6 +6677,100 @@
         "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
       },
       "durationSeconds": 7.0,
+      "sourceUrl": "https://en.wikipedia.org/wiki/The_Marvels#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "visualReview": {
+        "sha256": "d29b84cefa8f106a6a23f4588cff07bd1f7b04bdbe8a8b9014493d21f215b8c4",
+        "status": "PROVISIONAL_COMPOSITION_REVIEW",
+        "observation": "Two women discuss a notebook in an apartment. The team proposal requires the source reveal.",
+        "productionApproved": false
+      },
+      "id": "w33-s7",
+      "title": "Kamala pitches Kate a team",
+      "unit": "w33",
+      "pathId": "w33",
+      "pathTitle": "The Marvels",
+      "kind": "observation",
+      "location": "Apartment",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18w/w33-s7.png",
+      "sha256": "d29b84cefa8f106a6a23f4588cff07bd1f7b04bdbe8a8b9014493d21f215b8c4",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18w/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish Kamala speaking with Kate.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Apartment"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Move toward Kamala’s enthusiastic pitch.",
+        "reveal": "Kamala pitches Kate a team",
+        "attentionAnchor": null,
+        "visitorAction": "Select Kamala to reveal the observation."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          8.5
+        ],
+        "direction": "Hold Kate’s response.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "arrival",
+        "file": "cinematic-audio/arrival.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "arrival-pad.wav",
+          "keys": "arrival-keys.wav",
+          "pulse": "arrival-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "method": "2D_STILL_CROP",
+        "status": "PROPOSED",
+        "focus": "Kamala pitches Kate a team",
+        "origin": [
+          0.5,
+          0.42
+        ],
+        "limits": {
+          "maxScale": 1.12,
+          "maxOffsetPercent": 0
+        },
+        "frames": [
+          {
+            "at": 0,
+            "scale": 1,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 0.6,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 1,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          }
+        ]
+      },
+      "durationSeconds": 8.5,
       "sourceUrl": "https://en.wikipedia.org/wiki/The_Marvels#Plot",
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
@@ -7413,6 +7601,100 @@
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
     {
+      "visualReview": {
+        "sha256": "54429fc03250e79df632dac54995de6c05825d0b5feae19657a446161ee7b8d6",
+        "status": "PROVISIONAL_COMPOSITION_REVIEW",
+        "observation": "A woman speaks to a gathered crowd. Character identity remains unverified.",
+        "productionApproved": false
+      },
+      "id": "w37-s5",
+      "title": "Sue addresses anxious residents",
+      "unit": "w37",
+      "pathId": "w37",
+      "pathTitle": "The Fantastic Four: First Steps",
+      "kind": "observation",
+      "location": "Square",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18w/w37-s5.png",
+      "sha256": "54429fc03250e79df632dac54995de6c05825d0b5feae19657a446161ee7b8d6",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18w/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish Sue addressing anxious residents.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Square"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Ease toward Sue while retaining the residents.",
+        "reveal": "Sue addresses anxious residents",
+        "attentionAnchor": null,
+        "visitorAction": "Select the residents to reveal the observation."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          8.5
+        ],
+        "direction": "Hold their reactions.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "reflection",
+        "file": "cinematic-audio/reflection.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "reflection-pad.wav",
+          "keys": "reflection-keys.wav",
+          "pulse": "reflection-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "method": "2D_STILL_CROP",
+        "status": "PROPOSED",
+        "focus": "Sue addresses anxious residents",
+        "origin": [
+          0.5,
+          0.42
+        ],
+        "limits": {
+          "maxScale": 1.12,
+          "maxOffsetPercent": 0
+        },
+        "frames": [
+          {
+            "at": 0,
+            "scale": 1,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 0.6,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 1,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          }
+        ]
+      },
+      "durationSeconds": 8.5,
+      "sourceUrl": "https://en.wikipedia.org/wiki/The_Fantastic_Four:_First_Steps#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
       "visualReview": null,
       "id": "w37-s6",
       "title": "Harvey shelters civilians",
@@ -7629,6 +7911,194 @@
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
     {
+      "visualReview": {
+        "sha256": "ed1f18712693de3e2888f30284e8bc45237f332e2271fbe34d029609e43a110e",
+        "status": "PROVISIONAL_COMPOSITION_REVIEW",
+        "observation": "A man stands at a cemetery with two distant figures. The decision requires the source reveal.",
+        "productionApproved": false
+      },
+      "id": "w38-s7",
+      "title": "Peter reconsiders solitude",
+      "unit": "w38",
+      "pathId": "w38",
+      "pathTitle": "Spider-Man: Brand New Day",
+      "kind": "observation",
+      "location": "Cemetery",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18w/w38-s7.png",
+      "sha256": "ed1f18712693de3e2888f30284e8bc45237f332e2271fbe34d029609e43a110e",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18w/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish Peter reconsidering solitude.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Cemetery"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Ease toward Peter's thoughtful expression.",
+        "reveal": "Peter reconsiders solitude",
+        "attentionAnchor": null,
+        "visitorAction": "Select Peter to reveal the observation."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          8.5
+        ],
+        "direction": "Hold his decision before ending.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "resolve",
+        "file": "cinematic-audio/resolve.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "resolve-pad.wav",
+          "keys": "resolve-keys.wav",
+          "pulse": "resolve-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "method": "2D_STILL_CROP",
+        "status": "PROPOSED",
+        "focus": "Peter reconsiders solitude",
+        "origin": [
+          0.5,
+          0.42
+        ],
+        "limits": {
+          "maxScale": 1.12,
+          "maxOffsetPercent": 0
+        },
+        "frames": [
+          {
+            "at": 0,
+            "scale": 1,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 0.6,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 1,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          }
+        ]
+      },
+      "durationSeconds": 8.5,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Spider-Man:_Brand_New_Day#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "visualReview": {
+        "sha256": "3c6e86ca66c12b562f76358df7f0b82ae2d2fe7953de5f3e18fba4e015f4fea6",
+        "status": "PROVISIONAL_COMPOSITION_REVIEW",
+        "observation": "A stork remains in a living room as two adults gesture toward the door.",
+        "productionApproved": false
+      },
+      "id": "w39.3-s1",
+      "title": "A stork resists removal",
+      "unit": "w39.3",
+      "pathId": "w39.3",
+      "pathTitle": "WandaVision • S1 E03 / Now in Color",
+      "kind": "observation",
+      "location": "Living room",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18w/w39.3-s1.png",
+      "sha256": "3c6e86ca66c12b562f76358df7f0b82ae2d2fe7953de5f3e18fba4e015f4fea6",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18w/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame removal when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Living room"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Frame A stork in context, then favor removal if visible",
+        "reveal": "A stork resists removal",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          7.0
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "discovery",
+        "file": "cinematic-audio/discovery.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "discovery-pad.wav",
+          "keys": "discovery-keys.wav",
+          "pulse": "discovery-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "method": "2D_STILL_CROP",
+        "status": "PROPOSED",
+        "focus": "A stork resists removal",
+        "origin": [
+          0.5,
+          0.42
+        ],
+        "limits": {
+          "maxScale": 1.12,
+          "maxOffsetPercent": 0
+        },
+        "frames": [
+          {
+            "at": 0,
+            "scale": 1,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 0.6,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 1,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          }
+        ]
+      },
+      "durationSeconds": 7.0,
+      "sourceUrl": "https://en.wikipedia.org/wiki/WandaVision#Episodes",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
       "visualReview": null,
       "id": "w39.7-s1",
       "title": "Wanda finds an unfamiliar book",
@@ -7686,6 +8156,100 @@
         "focus": "Wanda",
         "origin": [
           0.6,
+          0.42
+        ],
+        "limits": {
+          "maxScale": 1.12,
+          "maxOffsetPercent": 0
+        },
+        "frames": [
+          {
+            "at": 0,
+            "scale": 1,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 0.6,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 1,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          }
+        ]
+      },
+      "durationSeconds": 7.0,
+      "sourceUrl": "https://en.wikipedia.org/wiki/WandaVision#Episodes",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "visualReview": {
+        "sha256": "ee7a9863e154b08621ce74ea13bd8ef94905e5782678f90703cc8213ed216e82",
+        "status": "PROVISIONAL_COMPOSITION_REVIEW",
+        "observation": "A woman reads a large paper on a grassy lot. The deed text and identity remain unverified.",
+        "productionApproved": false
+      },
+      "id": "w39.8-s1",
+      "title": "Wanda unfolds the property deed",
+      "unit": "w39.8",
+      "pathId": "w39.8",
+      "pathTitle": "WandaVision • S1 E08 / Previously On",
+      "kind": "observation",
+      "location": "Lot",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18w/w39.8-s1.png",
+      "sha256": "ee7a9863e154b08621ce74ea13bd8ef94905e5782678f90703cc8213ed216e82",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18w/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame the property deed when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Lot"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Frame Wanda in context, then favor the property deed if visible",
+        "reveal": "Wanda unfolds the property deed",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          7.0
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "discovery",
+        "file": "cinematic-audio/discovery.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "discovery-pad.wav",
+          "keys": "discovery-keys.wav",
+          "pulse": "discovery-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "method": "2D_STILL_CROP",
+        "status": "PROPOSED",
+        "focus": "Wanda unfolds the property deed",
+        "origin": [
+          0.5,
           0.42
         ],
         "limits": {
