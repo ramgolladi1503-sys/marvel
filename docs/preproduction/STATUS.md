@@ -19,6 +19,10 @@ The [private production review](../../cinematic/production-review.html) links so
 
 ## Evidence limits
 
+### Handoff source preparation · 2026-12-18
+
+Ran `python3 prepare_inputs.py` from `handoff/`. SHA-256 verification passed for all five immutable archives (`repo`, `r5`, `r6`, `r7_r16`, and `s0`); the existing extracted references matched and were preserved. The authoritative digests and extraction targets are in [INPUTS.json](../../handoff/INPUTS.json). The preparation script reported no Git working-tree modifications.
+
 ### Current image checkpoint · 2026-12-18
 
 The latest hash-verified index contains held image candidates for 1,183/2,139 events (55.3%). This is 62.7% of the 1,888-event image target, with 705 more distinct event candidates needed to reach it. The index contains 1,223 image records across those events; 40 are alternatives and do not add event coverage. The 6,417 required storyboard slots have 3,549 proposed framing associations and 2,868 without a frame. All 1,183 events remain on source-fidelity hold; approved panels: 0; production release: false. The image and framing integrity validators pass for this checkpoint, and the browser navigation review passes all 107 declared routes. These results do not close rights, source-fidelity, founder, WebGL, or complete pre-production gates.
