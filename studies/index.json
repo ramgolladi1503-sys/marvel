@@ -1,11 +1,11 @@
 {
   "scope": "Additional private studies. Hashes bind local files at indexing time. Stored browser evidence is not rerun by this index.",
-  "studyRevisions": 39,
-  "uniqueEvents": 25,
+  "studyRevisions": 41,
+  "uniqueEvents": 27,
   "approved": 0,
   "sharedFiles": {
     "interaction.js": "d00a00186e35d4ef5c53c7cce0d53a64789c1adf56287a6f0a04014ba7e3e01b",
-    "interaction_contracts.json": "ecff30b1c4d44c7620b2f034020eedc36b431913395fff290909282a056b8d65",
+    "interaction_contracts.json": "0d7df6475c7e6c3d6580c0d16ff2c01e45bc2fb986cf19492c6865adf17a8723",
     "camera_contracts.json": "1435de01e7d2d9c03db2975fb6bf66781cfdcfbd805576a3ae49dd152f7bbb1c",
     "revisions.json": "9da7b08a7fc778c056bccc1e06b98769cea0ece101040d763d2c6565d39f42db"
   },
@@ -595,6 +595,92 @@
         "captures/balcony-w14-s6/03.png": {
           "sha256": "9b252d093a66f7e318a0fdd88996f636c1354d291ccf4c1e274ed771fb918479",
           "bytes": 207127
+        }
+      },
+      "interactionAvailable": true
+    },
+    {
+      "id": "casino-w18-s3",
+      "eventId": "w18-s3",
+      "status": "HOLD",
+      "limitations": [
+        "Interpretive casino interior; exact site and continuity unverified",
+        "Character performance remains held"
+      ],
+      "webglGeometry": {
+        "primitives": 7,
+        "triangles": 39088,
+        "embeddedImages": 0,
+        "normalMappedMaterials": 0
+      },
+      "files": {
+        "source.json": {
+          "sha256": "33512441bf4cedbeabd7d28dfe8b17846b2ca82f17e658ffaebcf8f7e01149b2",
+          "bytes": 6880
+        },
+        "build.py": {
+          "sha256": "baadce401b2331c8eabbf319e5747dab7e923273d6bd9df79961406f45aa2988",
+          "bytes": 1764
+        },
+        "webgl.glb": {
+          "sha256": "2346a1663dfc8092b76ca3be5f018e613de70ae7e1a1c511e8b091c3c8241e90",
+          "bytes": 2167460
+        },
+        "webgl.json": {
+          "sha256": "5425bcab0e11dc847d868aa50c67ed9900cdab15e14933a6f44f9562513b9355",
+          "bytes": 175
+        },
+        "preview.png": {
+          "sha256": "29d960b70d3ac5a9845fc3aec965ff150a798217ed32f94cab542d655ec5eb2e",
+          "bytes": 1440226
+        },
+        "webgl-screenshot.png": {
+          "sha256": "fbfeb9a62c777e371387c4572f896557735d4121c9bb72b770f55ec341251689",
+          "bytes": 191953
+        },
+        "webgl-evidence.json": {
+          "sha256": "7d39cece529e576e4065bb2ff6c827105c6bfde950c2d09368e4034e82c0c1a5",
+          "bytes": 481
+        },
+        "view.html": {
+          "sha256": "cdcd505581e05df71053f9182c6a2709640dbb58584fca9c768de4e55ff49286",
+          "bytes": 972
+        },
+        "view.js": {
+          "sha256": "841cd834e5ba4dbd2394386eb072e00f793f498c41cf4f799ff57178eda34108",
+          "bytes": 3995
+        },
+        "capture.py": {
+          "sha256": "e00746ff6ae3ca4995f6579271c89166f5ebd5ac3b943da28922a19d06c1cbd0",
+          "bytes": 2405
+        },
+        "casino.blend": {
+          "sha256": "9c655b15f516ce097942912e4a0882b3e567df0e64b2130668a716c4b9fc2ee0",
+          "bytes": 171113
+        },
+        "export.py": {
+          "sha256": "40787861fdf01525e9d5270f56249606b1f1e99aac6be8ddfbf2e1e88a979618",
+          "bytes": 1417
+        },
+        "camera.json": {
+          "sha256": "aaddde812144398240103286b9cc8e0841b34e3d0bc533a17d85acc06d19b288",
+          "bytes": 488
+        },
+        "captures/casino-w18-s3/manifest.json": {
+          "sha256": "dd8b77b0235da0ba1832ba88bad62826a1ff3f27d2aa1ae7bde7701487170c0f",
+          "bytes": 2497
+        },
+        "captures/casino-w18-s3/01.png": {
+          "sha256": "fbfeb9a62c777e371387c4572f896557735d4121c9bb72b770f55ec341251689",
+          "bytes": 191953
+        },
+        "captures/casino-w18-s3/02.png": {
+          "sha256": "021fd2f9d5a0e788a09dcd9154f42c3f586e978be7f6d2fa8f30ae8e10b79bb5",
+          "bytes": 185944
+        },
+        "captures/casino-w18-s3/03.png": {
+          "sha256": "e52e4338fcf636a444c7621262dce707468c03cf3058867c08957d0c2dd2aeb3",
+          "bytes": 179611
         }
       },
       "interactionAvailable": true
@@ -2949,6 +3035,92 @@
         "captures/restaurant-w6-s7-r2/03.png": {
           "sha256": "1d13e5c498cfb399a66372a703fc47d15e5c6caa00d062106ff2b8d10051f34a",
           "bytes": 389424
+        }
+      },
+      "interactionAvailable": true
+    },
+    {
+      "id": "sanctum-w14-s5",
+      "eventId": "w14-s5",
+      "status": "HOLD",
+      "limitations": [
+        "Interpretive Sanctum room and garment display",
+        "Character, garment movement and exact room continuity remain unverified"
+      ],
+      "webglGeometry": {
+        "primitives": 9,
+        "triangles": 81072,
+        "embeddedImages": 0,
+        "normalMappedMaterials": 0
+      },
+      "files": {
+        "source.json": {
+          "sha256": "cd88fa38fa2e082500cfb1efa4be722ec4398b1e93faaae50e3fd4a5f07c2d23",
+          "bytes": 6962
+        },
+        "build.py": {
+          "sha256": "2fa9841383a77705e9a8a7a078f4d9d1e56fe22ed79c38046bdbef11a954b618",
+          "bytes": 3333
+        },
+        "webgl.glb": {
+          "sha256": "23d070200bfd18fe92df0edab0c49907879c33304668337d54a2cdebd0d90056",
+          "bytes": 3928444
+        },
+        "webgl.json": {
+          "sha256": "0252842a4243c4f45ea3ffa8d67d73c1f4a7acf22068c6aa0ca28f9adb8663a4",
+          "bytes": 263
+        },
+        "preview.png": {
+          "sha256": "aa36a7ab328f07c3f0d63b5705e61cb9830e1cc125d718e77533fa38a3b1ea10",
+          "bytes": 1628750
+        },
+        "webgl-screenshot.png": {
+          "sha256": "7b36a1bee8deec63ba25f6d767c0348cc04f14156f21e449d42d96cd4c618e7d",
+          "bytes": 360766
+        },
+        "webgl-evidence.json": {
+          "sha256": "92b7d3eacbe2eda52cb6dcb697ff1933080dce21c283956c03a576d2883356d1",
+          "bytes": 477
+        },
+        "view.html": {
+          "sha256": "21ab7e454b7056557c27f20dd3d78a74a8a4f2ebae6d91afe27a2c7284e04bec",
+          "bytes": 975
+        },
+        "view.js": {
+          "sha256": "fb1b9d41591329a39ddc90d5e250070d933dffac2b903a645c32e8f5f2fd7557",
+          "bytes": 3996
+        },
+        "capture.py": {
+          "sha256": "d8166bd3ab7a32967d26728ab05568951b1c2804920dc3a0589fa8f7e308c3bb",
+          "bytes": 2406
+        },
+        "sanctum.blend": {
+          "sha256": "137be44762fd018317466e65646f2ec6b204715de21000c1b0c59d378134bd7a",
+          "bytes": 355077
+        },
+        "export.py": {
+          "sha256": "c1326eb05dd60eb963539cf454e997920150dd55ec4c1975df8e1ba749acd995",
+          "bytes": 1418
+        },
+        "camera.json": {
+          "sha256": "e74f80e4d99ff0b6cba54639fbe9550a3ec22ef318d5a3ae3d7b5bc591fec230",
+          "bytes": 490
+        },
+        "captures/sanctum-w14-s5/manifest.json": {
+          "sha256": "8e7f99fcb6d759a9cef309fd71623bd8bdcf3f885fa19da58eb64b5e9110557f",
+          "bytes": 2620
+        },
+        "captures/sanctum-w14-s5/01.png": {
+          "sha256": "7b36a1bee8deec63ba25f6d767c0348cc04f14156f21e449d42d96cd4c618e7d",
+          "bytes": 360766
+        },
+        "captures/sanctum-w14-s5/02.png": {
+          "sha256": "ac7b9f3b153a018e9af8dfea0d45171cb3cd271370734e3a0494f6f45db09997",
+          "bytes": 363309
+        },
+        "captures/sanctum-w14-s5/03.png": {
+          "sha256": "956a7524d1407c7762f0b258623d67e2fa88188883a41a4eadec49d113d58567",
+          "bytes": 277977
         }
       },
       "interactionAvailable": true

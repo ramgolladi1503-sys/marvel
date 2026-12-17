@@ -25,6 +25,8 @@ THEMES = {
 }
 # Theme, semitone shift, notes in scale order, pulse rate, intensity.
 SPECS = {
+ 'w14-s5':('wonder',-3,[0,2,3,2,1,0],68,.35),
+ 'w18-s3':('quiet',-1,[0,1,2,1,0,0],72,.32),
  'w18-s6':('dream',-2,[0,2,3,4,3,0],62,.29),
  'w18-s7':('arrival',-1,[0,1,2,3,2,0],76,.34),
  'w18-s5':('quiet',-3,[0,1,2,1,0,0],60,.28),

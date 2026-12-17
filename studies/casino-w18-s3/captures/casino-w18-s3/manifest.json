@@ -1,0 +1,104 @@
+{
+  "study": "casino-w18-s3",
+  "eventId": "w18-s3",
+  "status": "CAPTURED_REVIEW_REQUIRED",
+  "approval": "NONE",
+  "browser": "Chrome/159.0.8154.59",
+  "viewport": [
+    1440,
+    900
+  ],
+  "dpr": 1,
+  "motion": "reduced",
+  "backend": "Chrome WebGL2 SwiftShader requested",
+  "sourceSha256": "33512441bf4cedbeabd7d28dfe8b17846b2ca82f17e658ffaebcf8f7e01149b2",
+  "glbSha256": "2346a1663dfc8092b76ca3be5f018e613de70ae7e1a1c511e8b091c3c8241e90",
+  "viewerSha256": "841cd834e5ba4dbd2394386eb072e00f793f498c41cf4f799ff57178eda34108",
+  "cameraContractSha256": "aaddde812144398240103286b9cc8e0841b34e3d0bc533a17d85acc06d19b288",
+  "frames": [
+    {
+      "slot": 1,
+      "phase": "establish",
+      "time": 0,
+      "pose": {
+        "az": 0.55,
+        "el": 0.48,
+        "dist": 13.573871960498229,
+        "target": [
+          0,
+          -0.55,
+          0
+        ]
+      },
+      "evidence": {
+        "eye": [
+          6.293130982711501,
+          5.7181314028245245,
+          10.264357317989356
+        ],
+        "drawCalls": 7,
+        "triangles": 39088,
+        "visiblePixels": 608758,
+        "glError": 0
+      },
+      "file": "01.png",
+      "sha256": "fbfeb9a62c777e371387c4572f896557735d4121c9bb72b770f55ec341251689"
+    },
+    {
+      "slot": 2,
+      "phase": "approach",
+      "time": 3,
+      "pose": {
+        "az": 0.24,
+        "el": 0.32,
+        "dist": 10.519750769386128,
+        "target": [
+          0,
+          -0.6499999999999999,
+          -1
+        ]
+      },
+      "evidence": {
+        "eye": [
+          2.3736318754490218,
+          2.659161818064553,
+          8.69950906137605
+        ],
+        "drawCalls": 7,
+        "triangles": 39088,
+        "visiblePixels": 1007929,
+        "glError": 0
+      },
+      "file": "02.png",
+      "sha256": "021fd2f9d5a0e788a09dcd9154f42c3f586e978be7f6d2fa8f30ae8e10b79bb5"
+    },
+    {
+      "slot": 3,
+      "phase": "detail hold",
+      "time": 6,
+      "pose": {
+        "az": 0.04999999999999999,
+        "el": 0.22,
+        "dist": 8.483669975311393,
+        "target": [
+          0,
+          -0.7,
+          -1.6
+        ]
+      },
+      "evidence": {
+        "eye": [
+          0.41378713288819136,
+          1.1513881010546934,
+          6.668845055866587
+        ],
+        "drawCalls": 7,
+        "triangles": 39088,
+        "visiblePixels": 1161898,
+        "glError": 0
+      },
+      "file": "03.png",
+      "sha256": "e52e4338fcf636a444c7621262dce707468c03cf3058867c08957d0c2dd2aeb3"
+    }
+  ]
+}
