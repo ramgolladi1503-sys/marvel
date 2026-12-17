@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Loreverse | Opening Scene Review</title>
+<style>
+:root{color-scheme:dark;--bg:#050811;--panel:#101725;--line:#263349;--text:#eef4ff;--muted:#a9b7cb;--cyan:#47dfff;--gold:#ffd16c;--hold:#f3c36a}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -15%,#16243a 0,var(--bg) 52%);color:var(--text);font:16px/1.5 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+button,a{font:inherit}button{color:var(--text);background:#172235;border:1px solid #3b506c;border-radius:10px;padding:.68rem .9rem;cursor:pointer}button:hover,button:focus-visible{border-color:var(--cyan);outline:2px solid transparent}button[aria-pressed="true"]{background:#183447;border-color:var(--cyan)}a{color:#8eeaff}a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1180px;margin:auto;padding:clamp(1rem,3vw,2.5rem)}header{display:flex;gap:1rem;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:1rem}.eyebrow,.badge,.status{font-size:.75rem;letter-spacing:.09em;text-transform:uppercase}.eyebrow{color:var(--cyan)}h1{font-size:clamp(1.5rem,4vw,2.5rem);line-height:1.1;margin:.25rem 0}h2{font-size:1.25rem;margin:.1rem 0 .5rem}h3{font-size:1rem;margin:0 0 .35rem}.badge{border:1px solid var(--hold);color:var(--hold);border-radius:999px;padding:.35rem .65rem;white-space:nowrap}
+.lede{max-width:72ch;color:var(--muted)}.gate,.panel{background:linear-gradient(145deg,#111b2b,#0a101b);border:1px solid var(--line);border-radius:16px;padding:clamp(1rem,2.5vw,1.5rem);margin:1.2rem 0}.gate{max-width:760px;margin:3rem auto}.gate[hidden],.board[hidden],.reveal[hidden]{display:none}.board{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(280px,.8fr);gap:1rem;margin-top:1rem}.stage{min-width:0}.toolbar,.scene-tabs,.actions,.audio-row,.meta-row{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center}.scene-tabs{margin:.8rem 0}.stage-frame{position:relative;overflow:hidden;background:#050811;border:1px solid #34465d;border-radius:14px;min-height:250px;aspect-ratio:16/9;display:grid;place-items:center}.stage-frame img{width:100%;height:100%;object-fit:contain;transform-origin:center;will-change:transform}.stage-frame img.current{opacity:.86}.current-label{position:absolute;left:.8rem;top:.8rem;background:#07101ccc;border:1px solid var(--hold);border-radius:999px;padding:.28rem .55rem;font-size:.72rem;color:var(--hold)}.sequence{display:grid;grid-template-columns:2fr 3fr 2fr;gap:3px;margin:.7rem 0}.sequence span{font-size:.72rem;color:#d2dced;text-align:center;padding:.35rem;background:#182337}.sequence span:first-child{border-radius:6px 0 0 6px}.sequence span:last-child{border-radius:0 6px 6px 0}.caption{color:var(--muted);font-size:.88rem}.side{display:grid;align-content:start;gap:1rem}.status{color:var(--hold)}.note{border-left:2px solid var(--gold);padding:.4rem .75rem;color:#f2dfb6;background:#161a21}.small{font-size:.84rem;color:var(--muted)}.audio-row{margin-top:.8rem}.audio-row audio{width:min(100%,390px);height:38px}.reveal{padding:.75rem;border-radius:10px;background:#141f2f;margin-top:.7rem}.links{display:flex;gap:1rem;flex-wrap:wrap;margin-top:.75rem}.error{color:#ffb8b8;min-height:1.4em}.footer{color:#8392a9;border-top:1px solid var(--line);margin-top:1.6rem;padding-top:1rem;font-size:.82rem}
+@media(max-width:850px){.board{grid-template-columns:1fr}.side{grid-template-columns:1fr 1fr}.stage-frame{aspect-ratio:4/3}}@media(max-width:560px){header{align-items:flex-start;flex-direction:column}.badge{white-space:normal}.side{grid-template-columns:1fr}.toolbar button,.actions button{flex:1 1 auto}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <header>
+    <div><div class="eyebrow">Private pre-production · local review only</div><h1>Iron Man opening · image and direction review</h1></div>
+    <div class="badge">Held candidates · not approved</div>
+  </header>
+  <p class="lede">Compare the currently indexed still with the source-limited revisions for the first two beats. The proposed move is a restrained 2D crop of a still image; it is not spatial exploration. Nothing advances automatically, and sound starts only when you press play.</p>
+
+  <section class="gate panel" id="gate" aria-labelledby="gate-title">
+    <h2 id="gate-title">Open the w1 review</h2>
+    <p class="small">Story details and images stay hidden until you choose to open this local review. This is a pre-production convenience, not a production access control.</p>
+    <button id="unlock" type="button">Open Iron Man opening</button>
+  </section>
+
+  <section class="board" id="board" hidden aria-label="Opening scene storyboard review">
+    <section class="panel stage" aria-labelledby="scene-title">
+      <div class="meta-row"><span class="eyebrow" id="scene-id">w1-1</span><span class="status">Source-fidelity hold</span></div>
+      <h2 id="scene-title"></h2>
+      <div class="scene-tabs" role="group" aria-label="Choose scene">
+        <button type="button" data-scene="w1-1" aria-pressed="true">1 · Convoy aftermath</button>
+        <button type="button" data-scene="w1-2" aria-pressed="false">2 · Cave device fitting</button>
+      </div>
+      <div class="toolbar" role="group" aria-label="Compare image versions">
+        <button type="button" id="image-mode" aria-pressed="true">Showing held revision</button>
+        <button type="button" id="play-shot">Play 7-second crop</button>
+        <button type="button" id="reset-shot">Reset frame</button>
+        <button type="button" id="reveal-button" aria-expanded="false">Reveal source note</button>
+      </div>
+      <figure style="margin:.8rem 0 0">
+        <div class="stage-frame"><img id="scene-image" alt="" decoding="async"><span class="current-label" id="image-label">Held revision · unapproved</span></div>
+        <figcaption class="caption" id="image-caption"></figcaption>
+      </figure>
+      <div class="sequence" aria-label="Proposed shot timing"><span>Establish · 2s</span><span>Approach · 3s</span><span>Hold · 2s</span></div>
+      <p class="small">Camera proposal: settle on the full diorama, make a gentle 2D scale move toward the focal detail, then hold. Reduced-motion preference keeps the complete still in view.</p>
+      <div class="reveal" id="reveal" hidden></div>
+      <div class="audio-row"><label class="small" for="score">Original score cue · silent until play</label><audio id="score" controls preload="none"></audio></div>
+      <div class="error" id="audio-error" role="status" aria-live="polite"></div>
+      <div class="actions" style="margin-top:.75rem"><button id="next-scene" type="button">Continue to next beat</button><button id="back-gate" type="button">Close review</button></div>
+    </section>
+
+    <aside class="side">
+      <section class="panel"><h3>Visitor interaction</h3><p class="small">Select a scene, compare its held revision with the currently indexed image, play or reset the crop, then reveal the source note. Use “Continue” to move to the next beat. No timer changes story state.</p><div class="links"><a id="panel-link" href="../../cinematic/panels.html?event=w1-1">Open event panel record</a><a href="../../data/R15_scene_contracts.json">R15 contracts</a></div></section>
+      <section class="panel"><h3>Source and review limits</h3><p class="note" id="limits"></p><p class="small">Both images remain non-indexed candidates. Rights, likeness, exact staging and founder approval remain unresolved. Review this page as a proposed board, not as a production release.</p></section>
+      <section class="panel"><h3>Story progression</h3><p class="small">Roadside consequence → cave treatment. The transition waits for an explicit click; chapter permission is scoped to <code>w1</code>. The third beat, “Raza demands a missile,” remains a neutral production slate because the source does not provide a location.</p></section>
+    </aside>
+  </section>
+  <p class="footer">This board uses genuine generated diorama stills and source-linked notes. Motion is a 2D crop only. No character likeness, canonical set, event action or rights status is certified by this preview.</p>
+</main>
+<script>
+(()=>{
+  const scenes={
+    'w1-1':{title:'Convoy ambush wounds Tony',candidate:'held-candidates/non-indexed-20261218-c6/w1-1.png',current:'cinematic-art/stark/diorama/w1-1.png',audio:'cinematic-audio/stark-awakening.wav',origin:'36% 40%',alt:'Held stylized diorama revision of a stopped convoy on a rocky mountain road; the lead vehicle has a cracked windshield.',caption:'Held revision: stopped convoy and cracked windshield. No people, injury, weapons or attack are depicted.',limit:'R15 specifies an Afghanistan roadside convoy aftermath. The image does not show Tony, his injury or the ambush; the exact geography and vehicle designs are unverified.'},
+    'w1-2':{title:'Yinsen fits an electromagnet',candidate:'held-candidates/non-indexed-20261218-c6/w1-2.png',current:'cinematic-art/stark/diorama/w1-2-horizontal.png',audio:'cinematic-audio/cave-resolve.wav',origin:'35% 39%',alt:'Held stylized diorama revision of an anonymous figure fitting a wired device to another figure in a cave.',caption:'Held revision: wired chest device fitting in a provisional cave. Device function, identities and exact layout remain unverified.',limit:'R15 specifies a captivity cave and electromagnet fitting. The still suggests a device fitting but does not establish its function, medical accuracy, character likeness or canonical cave.'}
+  };
+  const gate=document.querySelector('#gate'),board=document.querySelector('#board'),image=document.querySelector('#scene-image'),imageMode=document.querySelector('#image-mode'),imageLabel=document.querySelector('#image-label'),play=document.querySelector('#play-shot'),reset=document.querySelector('#reset-shot'),revealButton=document.querySelector('#reveal-button'),reveal=document.querySelector('#reveal'),sceneId=document.querySelector('#scene-id'),sceneTitle=document.querySelector('#scene-title'),caption=document.querySelector('#image-caption'),limits=document.querySelector('#limits'),score=document.querySelector('#score'),audioError=document.querySelector('#audio-error'),panelLink=document.querySelector('#panel-link');
+  let active='w1-1',candidate=true,animation=null,opened=false;
+  function stopMove(){if(animation){animation.cancel();animation=null}image.style.transform='';image.style.transformOrigin='center';play.textContent='Play 7-second crop'}
+  function showScene(id){active=id;candidate=true;stopMove();const s=scenes[id];sceneId.textContent=id;sceneTitle.textContent=s.title;image.src=s.candidate;image.alt=s.alt;image.classList.remove('current');imageLabel.textContent='Held revision · unapproved';imageMode.textContent='Show currently indexed image';imageMode.setAttribute('aria-pressed','true');caption.textContent=s.caption;limits.textContent=s.limit;score.pause();score.currentTime=0;score.src=s.audio;score.load();audioError.textContent='';reveal.hidden=true;reveal.textContent='';revealButton.setAttribute('aria-expanded','false');panelLink.href='../../cinematic/panels.html?event='+id;document.querySelectorAll('[data-scene]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.scene===id)));}
+  function startMove(){stopMove();const s=scenes[active];image.style.transformOrigin=s.origin;const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;animation=image.animate([{transform:'scale(1)'},{transform:'scale(1)',offset:.2857},{transform:'scale(1.1)',offset:.7143},{transform:'scale(1.1)'}],{duration:reduced?1:7000,easing:'ease-in-out',fill:'forwards'});play.textContent='Crop playing · reset to stop';animation.onfinish=()=>{animation=null;play.textContent='Replay 7-second crop'};}
+  document.querySelector('#unlock').addEventListener('click',()=>{opened=true;gate.hidden=true;board.hidden=false;showScene('w1-1');});
+  document.querySelector('#back-gate').addEventListener('click',()=>{score.pause();stopMove();board.hidden=true;gate.hidden=false;opened=false;});
+  document.querySelectorAll('[data-scene]').forEach(b=>b.addEventListener('click',()=>showScene(b.dataset.scene)));
+  imageMode.addEventListener('click',()=>{candidate=!candidate;stopMove();const s=scenes[active];image.src=candidate?s.candidate:s.current;image.alt=s.alt;image.classList.toggle('current',!candidate);imageLabel.textContent=candidate?'Held revision · unapproved':'Currently indexed image · source-fidelity hold';imageMode.textContent=candidate?'Show currently indexed image':'Show held revision';imageMode.setAttribute('aria-pressed',String(candidate));caption.textContent=candidate?s.caption:'Existing indexed still. The revision is not promoted or substituted in the production index.';});
+  play.addEventListener('click',()=>startMove());reset.addEventListener('click',stopMove);
+  revealButton.addEventListener('click',()=>{const s=scenes[active];reveal.hidden=!reveal.hidden;reveal.textContent=reveal.hidden?'':`Source beat: ${s.title}. ${s.limit}`;revealButton.setAttribute('aria-expanded',String(!reveal.hidden));});
+  document.querySelector('#next-scene').addEventListener('click',()=>showScene(active==='w1-1'?'w1-2':'w1-1'));
+  score.addEventListener('error',()=>{audioError.textContent='Score cue could not be loaded in this local review.';});
+  document.addEventListener('visibilitychange',()=>{if(document.hidden){score.pause();stopMove();}});
+})();
+</script>
+</body>
+</html>
