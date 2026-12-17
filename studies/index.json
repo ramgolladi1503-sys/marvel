@@ -1,11 +1,11 @@
 {
   "scope": "Additional private studies. Hashes bind local files at indexing time. Stored browser evidence is not rerun by this index.",
-  "studyRevisions": 41,
-  "uniqueEvents": 27,
+  "studyRevisions": 44,
+  "uniqueEvents": 30,
   "approved": 0,
   "sharedFiles": {
     "interaction.js": "d00a00186e35d4ef5c53c7cce0d53a64789c1adf56287a6f0a04014ba7e3e01b",
-    "interaction_contracts.json": "0d7df6475c7e6c3d6580c0d16ff2c01e45bc2fb986cf19492c6865adf17a8723",
+    "interaction_contracts.json": "15c88d53f68378cce2aeefbf3d656769044d0874131b2337050b212b11de8ab9",
     "camera_contracts.json": "1435de01e7d2d9c03db2975fb6bf66781cfdcfbd805576a3ae49dd152f7bbb1c",
     "revisions.json": "9da7b08a7fc778c056bccc1e06b98769cea0ece101040d763d2c6565d39f42db"
   },
@@ -1142,6 +1142,92 @@
       "interactionAvailable": true
     },
     {
+      "id": "diner-w4-s3",
+      "eventId": "w4-s3",
+      "status": "HOLD",
+      "limitations": [
+        "Interpretive architecture. Exact site and continuity remain unverified",
+        "Character placement and performance remain held"
+      ],
+      "webglGeometry": {
+        "primitives": 8,
+        "triangles": 74856,
+        "embeddedImages": 0,
+        "normalMappedMaterials": 0
+      },
+      "files": {
+        "source.json": {
+          "sha256": "60df7647beb6c5a6fa6bd40ca81beed791a31883de64a6367b412d0a38ece6dd",
+          "bytes": 6900
+        },
+        "build.py": {
+          "sha256": "81231e217666cc25ca3c6ff2f2eb5a3e97d9195228812cfb9e1453eb6a0ded1b",
+          "bytes": 2066
+        },
+        "webgl.glb": {
+          "sha256": "db693cc934a831f12647da092adce57a17bafeb302e1aa5b73e60871d77c5c23",
+          "bytes": 3925268
+        },
+        "webgl.json": {
+          "sha256": "df89316d2adf993d4fbd51798a59f38f50026aeef42627645c9db73d236d8460",
+          "bytes": 236
+        },
+        "preview.png": {
+          "sha256": "f2e7f49284bb8093be890e5c0d6ffe1dcdb008d28cf4496f330702817ca27d79",
+          "bytes": 1569638
+        },
+        "webgl-screenshot.png": {
+          "sha256": "9f763d4a5405eb5d5e3037f827e4d0b549da6eb92a78e7a24aaf27e72c2b4424",
+          "bytes": 291671
+        },
+        "webgl-evidence.json": {
+          "sha256": "dc4337c5f4a0bee5b321eeef32e2470bce7014ce03649eaedf1dfcab96fd8084",
+          "bytes": 478
+        },
+        "view.html": {
+          "sha256": "93b4aecef5fa3defdc780d139d1f77723bda5411cd7cf29e50ac973db64296bd",
+          "bytes": 987
+        },
+        "view.js": {
+          "sha256": "5f87e6e35dbdf927b2d582dbdfcd13737e09124953491ffcbdba80394b1765bc",
+          "bytes": 3993
+        },
+        "capture.py": {
+          "sha256": "1f1336337184abdcaefd116aa22e8de0e81a3cd195bb138105ebd3db743ebd30",
+          "bytes": 2403
+        },
+        "diner.blend": {
+          "sha256": "90032fca67d726c7bfd10837881a083f932d168fa323907b66088fb655931cc1",
+          "bytes": 264324
+        },
+        "export.py": {
+          "sha256": "e968661b43aa9f3827b40dc217ba7de5b4cc29d097645b599c578ef21a234496",
+          "bytes": 1415
+        },
+        "camera.json": {
+          "sha256": "6b8a32f97acbf0b227ea4d08d3c3c61dd5ea6197659b1b4096f1ed5b2bc596c7",
+          "bytes": 489
+        },
+        "captures/diner-w4-s3/manifest.json": {
+          "sha256": "44c282a77e3d0b9aec6661267126853a677d8f2f15a8b0df0c2d4fba4d961045",
+          "bytes": 2571
+        },
+        "captures/diner-w4-s3/01.png": {
+          "sha256": "9f763d4a5405eb5d5e3037f827e4d0b549da6eb92a78e7a24aaf27e72c2b4424",
+          "bytes": 291671
+        },
+        "captures/diner-w4-s3/02.png": {
+          "sha256": "f7880d17ea60f2fd1d6a35ae317913c748146c0b14e2670e41d4ffb126e09f87",
+          "bytes": 291097
+        },
+        "captures/diner-w4-s3/03.png": {
+          "sha256": "ba4b13e737cbbd96b1ebe7394ce67931109e04669cd0378d0c9891f4900f31fe",
+          "bytes": 230750
+        }
+      },
+      "interactionAvailable": true
+    },
+    {
       "id": "dinner-w39.1-4",
       "eventId": "w39.1-4",
       "status": "HOLD",
@@ -1406,6 +1492,92 @@
         "captures/everest-w14-s4/03.png": {
           "sha256": "9e711c79b7fac562d85467ba2673c29f2751ac5c056beeb010f4a69455d1d6cb",
           "bytes": 765298
+        }
+      },
+      "interactionAvailable": true
+    },
+    {
+      "id": "gallery-w18-s1",
+      "eventId": "w18-s1",
+      "status": "HOLD",
+      "limitations": [
+        "Interpretive architecture. Exact site and continuity remain unverified",
+        "Character placement and performance remain held"
+      ],
+      "webglGeometry": {
+        "primitives": 7,
+        "triangles": 6208,
+        "embeddedImages": 0,
+        "normalMappedMaterials": 0
+      },
+      "files": {
+        "source.json": {
+          "sha256": "5ad137c94c771109c7fcaaaadc925173e5d5e9342df5c19a2ae84fe01ac6482d",
+          "bytes": 6929
+        },
+        "build.py": {
+          "sha256": "165479c97ad696cb61063b358efec87a97865efa6ae2e4394a17dd5187f01e71",
+          "bytes": 2095
+        },
+        "webgl.glb": {
+          "sha256": "8ea1c53feb07d34bf673ca3d0e9735810eb23c1334afb22cac02d7ddedc7e8d1",
+          "bytes": 332928
+        },
+        "webgl.json": {
+          "sha256": "ea2bb17a386ce9a482ed484d703ccfa82db1e45449d5bf1f52f2e1b826a37fa0",
+          "bytes": 248
+        },
+        "preview.png": {
+          "sha256": "a179564fb462b6aa9b2c4fc4c0ad5a1a2e7d7bd3595d3f00e780b5397063f3ae",
+          "bytes": 1465455
+        },
+        "webgl-screenshot.png": {
+          "sha256": "2184949eca599d2ca30c701cf7331397a39b742d9f88cd5a268ac7d6b34da210",
+          "bytes": 180881
+        },
+        "webgl-evidence.json": {
+          "sha256": "df60892b846d296b35a3a30a30da52d70d410a51a3dca8d15b2aaa2cbe56f67c",
+          "bytes": 473
+        },
+        "view.html": {
+          "sha256": "c98b5887ebddb3d53f6ea7ebb19a4100896981a4b6126c0d8392b1bc533e7265",
+          "bytes": 988
+        },
+        "view.js": {
+          "sha256": "965d3163832a0c1927707f88e5a544ecdd189ac81c996b5b24727b72183ab05e",
+          "bytes": 3996
+        },
+        "capture.py": {
+          "sha256": "c4c4538388c271ab7121df3a881776a76e01f17331eac73717fbbbb54a1a1cb5",
+          "bytes": 2406
+        },
+        "gallery.blend": {
+          "sha256": "bc36bc838741d49fd1e81171ecf8c447bd01b2ca80738763f82c584ae45816bc",
+          "bytes": 121099
+        },
+        "export.py": {
+          "sha256": "6db5f559774597d2aaf5571e83db85e999ab08aa80e628d1021597b32d0f7bcd",
+          "bytes": 1418
+        },
+        "camera.json": {
+          "sha256": "70f94d5a7a075de67bb636acb4a909460520c9d0c5b105610155fc0cef703c9b",
+          "bytes": 490
+        },
+        "captures/gallery-w18-s1/manifest.json": {
+          "sha256": "250979ca05d2246ad4e7195f7eb21f9523ba82290027478def183761d9bfe005",
+          "bytes": 2567
+        },
+        "captures/gallery-w18-s1/01.png": {
+          "sha256": "2184949eca599d2ca30c701cf7331397a39b742d9f88cd5a268ac7d6b34da210",
+          "bytes": 180881
+        },
+        "captures/gallery-w18-s1/02.png": {
+          "sha256": "aef136e52a4f49d71f5219ee7e2b53b822781cf816b0ddc84e5d30d4398f7e34",
+          "bytes": 143951
+        },
+        "captures/gallery-w18-s1/03.png": {
+          "sha256": "36a14aa319307b723ae43bb3ea37fbb2dc4567c8f634a70572df90db98f3a214",
+          "bytes": 121810
         }
       },
       "interactionAvailable": true
@@ -2857,6 +3029,92 @@
         "captures/outreach-w18-11/03.png": {
           "sha256": "727cda481b2cd6f14729018f8003e8c79d04694fde048df74ce77c6519d36276",
           "bytes": 461709
+        }
+      },
+      "interactionAvailable": true
+    },
+    {
+      "id": "plaza-w6-s3",
+      "eventId": "w6-s3",
+      "status": "HOLD",
+      "limitations": [
+        "Interpretive architecture. Exact site and continuity remain unverified",
+        "Character placement and performance remain held"
+      ],
+      "webglGeometry": {
+        "primitives": 10,
+        "triangles": 91844,
+        "embeddedImages": 0,
+        "normalMappedMaterials": 0
+      },
+      "files": {
+        "source.json": {
+          "sha256": "3c28180f1bd4f601d5cf623fb491b7beeacc8d9a2460073e9aa6c81898108358",
+          "bytes": 6856
+        },
+        "build.py": {
+          "sha256": "329ca6627a595ca36c64b72f251c012cb153447333d0f031d76e602730c084e7",
+          "bytes": 2357
+        },
+        "webgl.glb": {
+          "sha256": "63e8ea8c330f776acb4956d0fea5a31b9096b4d48d0edc5b21e9928264e99774",
+          "bytes": 4807484
+        },
+        "webgl.json": {
+          "sha256": "03eb7f534bea7b592daa4d8c714b1ac4c064521a0c4cc2c7c6e5e185eb590ae3",
+          "bytes": 219
+        },
+        "preview.png": {
+          "sha256": "886a67274d1be62bf0cbde86d07b147392bfb376f6cee5d149c4465083372ecb",
+          "bytes": 1507043
+        },
+        "webgl-screenshot.png": {
+          "sha256": "136d1a1d82e51f1bdfcddb9561bd20396c4fe7116387836f65ead0fd15b5de3a",
+          "bytes": 317026
+        },
+        "webgl-evidence.json": {
+          "sha256": "7d018873c4fc86f33e86a8099715a97936fa4599fb0c302ab25a04380d19b19c",
+          "bytes": 481
+        },
+        "view.html": {
+          "sha256": "831be72119d0a218473650f57ad8317ef0ad769609b3871be78a184349e75c44",
+          "bytes": 990
+        },
+        "view.js": {
+          "sha256": "37f883d2f5546b947d8e951f933986585bb31664023a41e5405144ac79381590",
+          "bytes": 3993
+        },
+        "capture.py": {
+          "sha256": "6f34e1e10c4bf820b056afbe01c401a94478de72645f5dcd0edaed4c0000cf07",
+          "bytes": 2403
+        },
+        "plaza.blend": {
+          "sha256": "487aa477e179030723de6fe72631a964e3d871fac8e05db361b46caca1f82c6d",
+          "bytes": 322481
+        },
+        "export.py": {
+          "sha256": "c67d75b4370c08c9f5cf97e5542f6c22d1267db95af070f382bdf0d140c436f6",
+          "bytes": 1415
+        },
+        "camera.json": {
+          "sha256": "0eca795a54a4f605ac071935505fc108c961c13b15980b4d879303c12b110ed9",
+          "bytes": 489
+        },
+        "captures/plaza-w6-s3/manifest.json": {
+          "sha256": "76dae12cc416c0e8bb384df076e5de09bc0bd8edb4b67c6fdc1be6b87d3cee2a",
+          "bytes": 2573
+        },
+        "captures/plaza-w6-s3/01.png": {
+          "sha256": "136d1a1d82e51f1bdfcddb9561bd20396c4fe7116387836f65ead0fd15b5de3a",
+          "bytes": 317026
+        },
+        "captures/plaza-w6-s3/02.png": {
+          "sha256": "65563824224a7edb8a352737f5fd08a89818a96e66df5cb8428b5ae7cf164416",
+          "bytes": 354763
+        },
+        "captures/plaza-w6-s3/03.png": {
+          "sha256": "87386ed1e4bc69729037ae5db3117c66f717a459c941a9c77ffb93a566d45fa1",
+          "bytes": 288240
         }
       },
       "interactionAvailable": true
