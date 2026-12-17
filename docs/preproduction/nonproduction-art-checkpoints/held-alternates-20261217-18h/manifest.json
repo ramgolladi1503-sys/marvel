@@ -1,0 +1,38 @@
+{
+  "batch": "held-alternates-20261217-18h",
+  "status": "HOLD",
+  "records": [
+    {
+      "id": "w20-s4",
+      "filename": "w20-s4.png",
+      "sha256": "a18fa41b33b16227adbd6d8b5122215254e2b87b58654f1fbaf47b505243636b",
+      "size_bytes": 2646477,
+      "dimensions_px": [
+        1672,
+        941
+      ],
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW",
+      "prompt": "Projection shown; source specifies speaking through Scott. Requires revision.",
+      "source_mapping": {
+        "R15": {
+          "id": "w20-s4",
+          "unit": "w20",
+          "title": "Ant-Man and the Wasp",
+          "kind": "observation",
+          "order": null,
+          "observation_index": 4,
+          "source_detail": "Janet speaks through Scott",
+          "source_cue": "Lab",
+          "source_page": 30,
+          "location": "Lab"
+        }
+      },
+      "review": {
+        "flags": "PENDING_FULL_RESOLUTION_REVIEW",
+        "location": "INTERPRETIVE_UNVERIFIED",
+        "identity": "UNVERIFIED",
+        "productionApproved": false
+      }
+    }
+  ]
+}

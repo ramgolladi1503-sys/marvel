@@ -8,9 +8,9 @@
       "neutralSlate": 1590,
       "provisional": 425
     },
-    "playableHeldStudies": 87,
+    "playableHeldStudies": 89,
     "excludedCheckpointStudies": 8,
-    "provisionalEventsWithoutCheckpointStudy": 338,
+    "provisionalEventsWithoutCheckpointStudy": 336,
     "approvedPanels": 0
   },
   "records": [
@@ -3139,6 +3139,77 @@
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
     {
+      "id": "w37-s3",
+      "title": "Ben meets a teacher",
+      "unit": "w37",
+      "pathId": "w37",
+      "pathTitle": "The Fantastic Four: First Steps",
+      "kind": "observation",
+      "location": "Street",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18h/w37-s3.png",
+      "sha256": "21464f6054a735fff608b51f68c75b8882c07db840401a0d12abd8fd42f55673",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18h/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish Ben meeting a teacher.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Street"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Ease toward Ben and the teacher.",
+        "reveal": "Ben meets a teacher",
+        "attentionAnchor": "Ben",
+        "visitorAction": "Select the teacher to reveal the observation."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          8.5
+        ],
+        "direction": "Hold their exchange.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "arrival",
+        "file": "cinematic-audio/arrival.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "arrival-pad.wav",
+          "keys": "arrival-keys.wav",
+          "pulse": "arrival-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "focus": "a teacher",
+        "direction": "Frame Ben in context, then favor a teacher if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "durationSeconds": 8.5,
+      "sourceUrl": "https://en.wikipedia.org/wiki/The_Fantastic_Four:_First_Steps#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
       "id": "w37-s4",
       "title": "Sue gives birth",
       "unit": "w37",
@@ -6118,6 +6189,77 @@
       },
       "durationSeconds": 8.5,
       "sourceUrl": "https://en.wikipedia.org/wiki/Spider-Man:_Across_the_Spider-Verse#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "id": "what1.4-s1",
+      "title": "Stephen meets O’Bengh",
+      "unit": "what1.4",
+      "pathId": "what1.4",
+      "pathTitle": "What If...? • S1 E04 / What If… Doctor Strange Lost His Heart Instead of His Hands?",
+      "kind": "observation",
+      "location": "Library",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18h/what1.4-s1.png",
+      "sha256": "02a253339a67ee28230a11cc9e9c353d0aca1f76fed2e88caf5ec5eea3c870e8",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18h/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Stephen when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Library"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Hold Stephen in the wider context; ease toward the clearest visible response to this beat",
+        "reveal": "Stephen meets O’Bengh",
+        "attentionAnchor": "Stephen",
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          8.5
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "arrival",
+        "file": "cinematic-audio/arrival.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "arrival-pad.wav",
+          "keys": "arrival-keys.wav",
+          "pulse": "arrival-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "focus": "Stephen",
+        "direction": "Hold Stephen in the wider context; ease toward the clearest visible response to this beat",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "durationSeconds": 8.5,
+      "sourceUrl": "https://en.wikipedia.org/wiki/What_If...%3F_season_1#Episodes",
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
     {

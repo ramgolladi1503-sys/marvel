@@ -1,0 +1,70 @@
+{
+  "batch": "next-art-wave-20261217-18h",
+  "status": "HOLD",
+  "records": [
+    {
+      "id": "w37-s3",
+      "filename": "w37-s3.png",
+      "sha256": "21464f6054a735fff608b51f68c75b8882c07db840401a0d12abd8fd42f55673",
+      "size_bytes": 2960030,
+      "dimensions_px": [
+        1536,
+        1024
+      ],
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW",
+      "prompt": "Teacher meeting on street",
+      "source_mapping": {
+        "R15": {
+          "id": "w37-s3",
+          "unit": "w37",
+          "title": "The Fantastic Four: First Steps",
+          "kind": "observation",
+          "order": null,
+          "observation_index": 3,
+          "source_detail": "Ben meets a teacher",
+          "source_cue": "Street",
+          "source_page": 47,
+          "location": "Street"
+        }
+      },
+      "review": {
+        "flags": "PENDING_FULL_RESOLUTION_REVIEW",
+        "location": "INTERPRETIVE_UNVERIFIED",
+        "identity": "UNVERIFIED",
+        "productionApproved": false
+      }
+    },
+    {
+      "id": "what1.4-s1",
+      "filename": "what1.4-s1.png",
+      "sha256": "02a253339a67ee28230a11cc9e9c353d0aca1f76fed2e88caf5ec5eea3c870e8",
+      "size_bytes": 3037491,
+      "dimensions_px": [
+        1536,
+        1024
+      ],
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW",
+      "prompt": "Meeting in mystical library",
+      "source_mapping": {
+        "R15": {
+          "id": "what1.4-s1",
+          "unit": "what1.4",
+          "title": "What If...? \u2022 S1 E04 / What If\u2026 Doctor Strange Lost His Heart Instead of His Hands?",
+          "kind": "observation",
+          "order": null,
+          "observation_index": 1,
+          "source_detail": "Stephen meets O\u2019Bengh",
+          "source_cue": "Library",
+          "source_page": 193,
+          "location": "Library"
+        }
+      },
+      "review": {
+        "flags": "PENDING_FULL_RESOLUTION_REVIEW",
+        "location": "INTERPRETIVE_UNVERIFIED",
+        "identity": "UNVERIFIED",
+        "productionApproved": false
+      }
+    }
+  ]
+}
