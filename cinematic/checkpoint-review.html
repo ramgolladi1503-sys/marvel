@@ -4,7 +4,10 @@
 <link rel="stylesheet" href="atlas.css">
 <style>
  main{display:block;width:min(1100px,94%);margin:24px auto} .stage{background:#050811;overflow:hidden;border:1px solid #344357;border-radius:12px}
- .stage img{display:block;width:100%;height:min(55vh,560px);object-fit:contain} .controls{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
+ .frame{position:relative;overflow:hidden;width:min(100%,90vh,1000px);margin:auto}
+ .stage img{display:block;width:100%;height:auto;transform-origin:50% 50%}
+ #hotspot{position:absolute;transform:translate(-50%,-50%);width:30px;height:30px;padding:0;border-radius:50%;border:2px solid #fff1c6;background:#122637dd;color:#fff1c6;cursor:pointer}
+ #hotspot:focus-visible{outline:3px solid #63e8ff;outline-offset:3px} .controls{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
  .details{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}.details section{border:1px solid #344357;padding:14px;border-radius:10px}
  select{max-width:100%} .hold{color:#e7ba72} [hidden]{display:none!important}
 </style>
@@ -16,7 +19,7 @@
 <p></p>
 <label for="scene">Scene </label><select id="scene" disabled></select>
 <p id="status" role="status">Loading checkpoint index.</p>
-<div class="stage"><img id="still" alt="" hidden><div id="slate" hidden style="min-height:270px;display:grid;align-content:center;text-align:center;border:1px solid #344357;padding:24px"><p class="eyebrow">Loreverse · Production slate</p><h2 id="slate-id"></h2><p class="muted">Source policy permits a neutral slate only.</p></div></div>
+<div class="stage"><div class="frame" id="frame" hidden><img id="still" alt="" hidden><button id="hotspot" aria-label="Reveal scene detail" title="Reveal scene detail" hidden>+</button></div><div id="slate" hidden style="min-height:270px;display:grid;align-content:center;text-align:center;border:1px solid #344357;padding:24px"><p class="eyebrow">Loreverse · Production slate</p><h2 id="slate-id"></h2><p class="muted">Source policy permits a neutral slate only.</p></div></div>
 <div class="controls"><button id="previous" disabled>Previous</button><button id="next" disabled>Next</button>
 <button id="play" disabled>Play framing</button><button id="stop" disabled>Stop</button><button id="reveal" disabled aria-expanded="false">Reveal beat</button></div>
 <h2 id="beat" hidden></h2><div class="details" id="details"></div>

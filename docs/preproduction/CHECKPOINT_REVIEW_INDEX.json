@@ -421,20 +421,37 @@
         "default": "OFF"
       },
       "cameraProposal": {
-        "focus": "Bucky reading",
-        "direction": "Hold Bucky reading in context.",
-        "mode": "IMAGE_CROP_PROPOSAL",
-        "normalizedTiming": [
-          0,
-          0.6,
-          1
+        "method": "2D_STILL_CROP",
+        "status": "PROPOSED",
+        "focus": "Bucky reads his own history",
+        "origin": [
+          0.54,
+          0.59
         ],
-        "scale": [
-          1,
-          1.06,
-          1.06
-        ],
-        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+        "limits": {
+          "maxScale": 1.12,
+          "maxOffsetPercent": 0
+        },
+        "frames": [
+          {
+            "at": 0,
+            "scale": 1,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 0.6,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 1,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          }
+        ]
       },
       "durationSeconds": 7.0,
       "sourceUrl": "https://en.wikipedia.org/wiki/Captain_America:_The_Winter_Soldier#Plot",
@@ -2125,20 +2142,37 @@
         "default": "OFF"
       },
       "cameraProposal": {
-        "focus": "Riri’s reaction",
-        "direction": "Hold the dorm, ease toward Riri’s face",
-        "mode": "IMAGE_CROP_PROPOSAL",
-        "normalizedTiming": [
-          0,
-          0.6,
-          1
+        "method": "2D_STILL_CROP",
+        "status": "PROPOSED",
+        "focus": "Riri",
+        "origin": [
+          0.57,
+          0.58
         ],
-        "scale": [
-          1,
-          1.06,
-          1.06
-        ],
-        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+        "limits": {
+          "maxScale": 1.12,
+          "maxOffsetPercent": 0
+        },
+        "frames": [
+          {
+            "at": 0,
+            "scale": 1,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 0.6,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 1,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          }
+        ]
       },
       "durationSeconds": 8.5,
       "sourceUrl": "https://en.wikipedia.org/wiki/Black_Panther:_Wakanda_Forever#Plot",
@@ -2267,20 +2301,37 @@
         "default": "OFF"
       },
       "cameraProposal": {
-        "focus": "Janet and Krylar",
-        "direction": "Hold both figures in the restaurant, settle on their exchange",
-        "mode": "IMAGE_CROP_PROPOSAL",
-        "normalizedTiming": [
-          0,
-          0.6,
-          1
+        "method": "2D_STILL_CROP",
+        "status": "PROPOSED",
+        "focus": "Janet",
+        "origin": [
+          0.5,
+          0.57
         ],
-        "scale": [
-          1,
-          1.06,
-          1.06
-        ],
-        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+        "limits": {
+          "maxScale": 1.12,
+          "maxOffsetPercent": 0
+        },
+        "frames": [
+          {
+            "at": 0,
+            "scale": 1,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 0.6,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 1,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          }
+        ]
       },
       "durationSeconds": 8.5,
       "sourceUrl": "https://en.wikipedia.org/wiki/Ant-Man_and_the_Wasp:_Quantumania#Plot",
@@ -2409,20 +2460,37 @@
         "default": "OFF"
       },
       "cameraProposal": {
-        "focus": "the dancing residents",
-        "direction": "Hold Knowhere, ease toward the shared celebration",
-        "mode": "IMAGE_CROP_PROPOSAL",
-        "normalizedTiming": [
-          0,
-          0.6,
-          1
+        "method": "2D_STILL_CROP",
+        "status": "PROPOSED",
+        "focus": "The residents dance",
+        "origin": [
+          0.5,
+          0.62
         ],
-        "scale": [
-          1,
-          1.06,
-          1.06
-        ],
-        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+        "limits": {
+          "maxScale": 1.12,
+          "maxOffsetPercent": 0
+        },
+        "frames": [
+          {
+            "at": 0,
+            "scale": 1,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 0.6,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 1,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          }
+        ]
       },
       "durationSeconds": 8.5,
       "sourceUrl": "https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_Vol._3#Plot",
@@ -3190,20 +3258,37 @@
         "default": "OFF"
       },
       "cameraProposal": {
-        "focus": "a teacher",
-        "direction": "Frame Ben in context, then favor a teacher if visible",
-        "mode": "IMAGE_CROP_PROPOSAL",
-        "normalizedTiming": [
-          0,
-          0.6,
-          1
+        "method": "2D_STILL_CROP",
+        "status": "PROPOSED",
+        "focus": "Ben",
+        "origin": [
+          0.48,
+          0.6
         ],
-        "scale": [
-          1,
-          1.06,
-          1.06
-        ],
-        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+        "limits": {
+          "maxScale": 1.12,
+          "maxOffsetPercent": 0
+        },
+        "frames": [
+          {
+            "at": 0,
+            "scale": 1,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 0.6,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 1,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          }
+        ]
       },
       "durationSeconds": 8.5,
       "sourceUrl": "https://en.wikipedia.org/wiki/The_Fantastic_Four:_First_Steps#Plot",
@@ -3758,20 +3843,37 @@
         "default": "OFF"
       },
       "cameraProposal": {
-        "focus": "Steven and reflection",
-        "direction": "Hold Steven and reflection.",
-        "mode": "IMAGE_CROP_PROPOSAL",
-        "normalizedTiming": [
-          0,
-          0.6,
-          1
+        "method": "2D_STILL_CROP",
+        "status": "PROPOSED",
+        "focus": "Steven talks to his reflection",
+        "origin": [
+          0.62,
+          0.56
         ],
-        "scale": [
-          1,
-          1.06,
-          1.06
-        ],
-        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+        "limits": {
+          "maxScale": 1.12,
+          "maxOffsetPercent": 0
+        },
+        "frames": [
+          {
+            "at": 0,
+            "scale": 1,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 0.6,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 1,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          }
+        ]
       },
       "durationSeconds": 8.5,
       "sourceUrl": "https://en.wikipedia.org/wiki/Moon_Knight_(miniseries)#Episodes",
@@ -3829,20 +3931,37 @@
         "default": "OFF"
       },
       "cameraProposal": {
-        "focus": "Kamala and Kamran",
-        "direction": "Hold Kamala and Kamran.",
-        "mode": "IMAGE_CROP_PROPOSAL",
-        "normalizedTiming": [
-          0,
-          0.6,
-          1
+        "method": "2D_STILL_CROP",
+        "status": "PROPOSED",
+        "focus": "Kamala speaks with Kamran",
+        "origin": [
+          0.5,
+          0.63
         ],
-        "scale": [
-          1,
-          1.06,
-          1.06
-        ],
-        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+        "limits": {
+          "maxScale": 1.12,
+          "maxOffsetPercent": 0
+        },
+        "frames": [
+          {
+            "at": 0,
+            "scale": 1,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 0.6,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 1,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          }
+        ]
       },
       "durationSeconds": 8.5,
       "sourceUrl": "https://en.wikipedia.org/wiki/Ms._Marvel_(miniseries)#Episodes",
@@ -4965,20 +5084,37 @@
         "default": "OFF"
       },
       "cameraProposal": {
-        "focus": "MJ at the wedding",
-        "direction": "Establish the full composition, ease toward mj at the wedding, then hold for the visitor. Crop only if the focal subject is visible.",
-        "mode": "IMAGE_CROP_PROPOSAL",
-        "normalizedTiming": [
-          0,
-          0.6,
-          1
+        "method": "2D_STILL_CROP",
+        "status": "PROPOSED",
+        "focus": "MJ runs from her wedding plans",
+        "origin": [
+          0.64,
+          0.58
         ],
-        "scale": [
-          1,
-          1.06,
-          1.06
-        ],
-        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+        "limits": {
+          "maxScale": 1.12,
+          "maxOffsetPercent": 0
+        },
+        "frames": [
+          {
+            "at": 0,
+            "scale": 1,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 0.6,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 1,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          }
+        ]
       },
       "durationSeconds": 8.5,
       "sourceUrl": "https://en.wikipedia.org/wiki/Spider-Man_2#Plot",
@@ -5107,20 +5243,37 @@
         "default": "OFF"
       },
       "cameraProposal": {
-        "focus": "Charles and Moira",
-        "direction": "Establish the full composition, ease toward charles and moira, then hold for the visitor. Crop only if the focal subject is visible.",
-        "mode": "IMAGE_CROP_PROPOSAL",
-        "normalizedTiming": [
-          0,
-          0.6,
-          1
+        "method": "2D_STILL_CROP",
+        "status": "PROPOSED",
+        "focus": "Charles",
+        "origin": [
+          0.5,
+          0.57
         ],
-        "scale": [
-          1,
-          1.06,
-          1.06
-        ],
-        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+        "limits": {
+          "maxScale": 1.12,
+          "maxOffsetPercent": 0
+        },
+        "frames": [
+          {
+            "at": 0,
+            "scale": 1,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 0.6,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 1,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          }
+        ]
       },
       "durationSeconds": 8.5,
       "sourceUrl": "https://en.wikipedia.org/wiki/X-Men:_First_Class#Plot",
@@ -5604,20 +5757,37 @@
         "default": "OFF"
       },
       "cameraProposal": {
-        "focus": "Charles at the family table",
-        "direction": "Establish the full composition, ease toward charles at the family table, then hold for the visitor. Crop only if the focal subject is visible.",
-        "mode": "IMAGE_CROP_PROPOSAL",
-        "normalizedTiming": [
-          0,
-          0.6,
-          1
+        "method": "2D_STILL_CROP",
+        "status": "PROPOSED",
+        "focus": "Charles enjoys a family meal",
+        "origin": [
+          0.47,
+          0.56
         ],
-        "scale": [
-          1,
-          1.06,
-          1.06
-        ],
-        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+        "limits": {
+          "maxScale": 1.12,
+          "maxOffsetPercent": 0
+        },
+        "frames": [
+          {
+            "at": 0,
+            "scale": 1,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 0.6,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 1,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          }
+        ]
       },
       "durationSeconds": 8.5,
       "sourceUrl": "https://en.wikipedia.org/wiki/Logan_(film)#Plot",
@@ -5746,20 +5916,37 @@
         "default": "OFF"
       },
       "cameraProposal": {
-        "focus": "Jefferson",
-        "direction": "Establish Jefferson in context; ease toward their visible response",
-        "mode": "IMAGE_CROP_PROPOSAL",
-        "normalizedTiming": [
-          0,
-          0.6,
-          1
+        "method": "2D_STILL_CROP",
+        "status": "PROPOSED",
+        "focus": "Jefferson speaks through a door",
+        "origin": [
+          0.62,
+          0.51
         ],
-        "scale": [
-          1,
-          1.06,
-          1.06
-        ],
-        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+        "limits": {
+          "maxScale": 1.12,
+          "maxOffsetPercent": 0
+        },
+        "frames": [
+          {
+            "at": 0,
+            "scale": 1,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 0.6,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 1,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          }
+        ]
       },
       "durationSeconds": 7.0,
       "sourceUrl": "https://en.wikipedia.org/wiki/Spider-Man:_Into_the_Spider-Verse#Plot",
@@ -6243,20 +6430,37 @@
         "default": "OFF"
       },
       "cameraProposal": {
+        "method": "2D_STILL_CROP",
+        "status": "PROPOSED",
         "focus": "Stephen",
-        "direction": "Hold Stephen in the wider context; ease toward the clearest visible response to this beat",
-        "mode": "IMAGE_CROP_PROPOSAL",
-        "normalizedTiming": [
-          0,
-          0.6,
-          1
+        "origin": [
+          0.51,
+          0.61
         ],
-        "scale": [
-          1,
-          1.06,
-          1.06
-        ],
-        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+        "limits": {
+          "maxScale": 1.12,
+          "maxOffsetPercent": 0
+        },
+        "frames": [
+          {
+            "at": 0,
+            "scale": 1,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 0.6,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 1,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          }
+        ]
       },
       "durationSeconds": 8.5,
       "sourceUrl": "https://en.wikipedia.org/wiki/What_If...%3F_season_1#Episodes",

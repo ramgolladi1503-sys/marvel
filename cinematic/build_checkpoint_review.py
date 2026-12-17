@@ -25,6 +25,7 @@ def build():
                 scenes[scene['id']] = scene
                 order[scene['id']] = (len(order), path['id'], path['title'])
     blocked = read(ROOT / 'cinematic/blocked-scenes.json')
+    framing = read(ROOT / 'cinematic/checkpoint_framing.json')
     policy = read(ROOT / 'cinematic/art_policy.json')
     rows, excluded, seen = [], [], set()
     for manifest in sorted(CHECKPOINTS.glob('next-art-wave-20261217-*/manifest.json')):
@@ -56,6 +57,24 @@ def build():
                                  'manifest': str(manifest.relative_to(ROOT))})
                 continue
             scene = scenes[eid]
+            authored = framing.get(eid)
+            if authored:
+                if authored['sha256'] != digest:
+                    raise ValueError('Framing image hash mismatch: ' + eid)
+                focus = authored['focus']
+                timing, scales = authored['timing'], authored['scale']
+                if (len(focus) != 2 or not all(0 <= v <= 1 for v in focus)
+                    or len(timing) != len(scales) or len(timing) < 2
+                    or timing != sorted(timing) or timing[0] != 0 or timing[-1] != 1
+                    or not all(1 <= v <= 1.12 for v in scales)):
+                    raise ValueError('Invalid framing: ' + eid)
+                proposal = {'method': '2D_STILL_CROP', 'status': 'PROPOSED',
+                    'focus': scene['progression'].get('attentionAnchor') or scene['sourceBeat'],
+                    'origin': focus, 'limits': {'maxScale': 1.12, 'maxOffsetPercent': 0},
+                    'frames': [{'at': t, 'scale': scale, 'xPercent': 0, 'yPercent': 0}
+                               for t, scale in zip(timing, scales)]}
+            else:
+                proposal = scene.get('cameraProposal')
             rows.append({
                 'id': eid, 'title': scene['sourceBeat'], 'unit': scene['unit'],
                 'pathId': order[eid][1], 'pathTitle': order[eid][2],
@@ -64,7 +83,7 @@ def build():
                 'manifest': str(manifest.relative_to(ROOT)),
                 'opening': scene['opening'], 'progression': scene['progression'],
                 'ending': scene['ending'], 'sound': scene['sound'],
-                'cameraProposal': scene.get('cameraProposal'),
+                'cameraProposal': proposal,
                 'durationSeconds': scene['durationSeconds'], 'sourceUrl': scene['sourceUrl'],
                 'status': 'HOLD_SOURCE_FIDELITY_REVIEW',
             })

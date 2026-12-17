@@ -7,6 +7,7 @@ function stop() {
   if (audio) { audio.pause(); audio.removeAttribute('src'); audio.load(); audio = null; }
   clearTimeout(timer); clearTimeout(endTimer);
   $('stop').disabled = true;
+  $('hotspot').hidden = !(current && !current.slate && current.cameraProposal?.origin);
 }
 function section(title, text) {
   const box = document.createElement('section'), h = document.createElement('h3'), p = document.createElement('p');
@@ -15,7 +16,7 @@ function section(title, text) {
 async function select(index) {
   const token = ++generation; stop(); current = null;
   if (imageUrl) URL.revokeObjectURL(imageUrl);
-  imageUrl = null; $('still').hidden = true; $('still').removeAttribute('src');
+  imageUrl = null; $('frame').hidden = $('hotspot').hidden = true; $('still').style.transformOrigin = ''; $('still').hidden = true; $('still').removeAttribute('src');
   $('slate').hidden = true;
   $('beat').hidden = true; $('reveal').setAttribute('aria-expanded', 'false');
   $('play').disabled = $('reveal').disabled = true;
@@ -46,6 +47,14 @@ async function select(index) {
     imageUrl = URL.createObjectURL(new Blob([bytes], {type:'image/png'}));
     $('still').src = imageUrl; $('still').alt = 'Held scene study ' + row.id; $('still').hidden = false;
     current = row; $('play').disabled = $('reveal').disabled = false;
+    $('frame').hidden = false;
+    const origin = row.cameraProposal?.origin;
+    if (Array.isArray(origin) && origin.length === 2 && origin.every(v => Number.isFinite(v) && v >= 0 && v <= 1)) {
+      const position = origin.map(v => (v * 100) + '%');
+      $('still').style.transformOrigin = position.join(' ');
+      $('hotspot').style.left = position[0]; $('hotspot').style.top = position[1];
+      $('hotspot').hidden = false;
+    }
     $('status').textContent = row.id + ' · ' + row.kind + ' · Image verified · Source fidelity pending';
     section('Story path', row.pathTitle);
     section('Establish', row.opening.direction);
@@ -65,9 +74,10 @@ $('previous').onclick = () => select($('scene').selectedIndex - 1);
 $('next').onclick = () => select($('scene').selectedIndex + 1);
 $('reveal').onclick = () => { $('beat').hidden = false; $('reveal').setAttribute('aria-expanded', 'true'); };
 $('stop').onclick = stop;
+$('hotspot').onclick = () => $('reveal').click();
 $('play').onclick = () => {
   if (!current) return;
-  stop(); const row = current; $('stop').disabled = false;
+  stop(); const row = current; $('stop').disabled = false; $('hotspot').hidden = true;
   $('beat').hidden = true; $('reveal').setAttribute('aria-expanded', 'false');
   const duration = Math.max(1, Number(row.durationSeconds) || 7) * 1000;
   if (!row.slate && !matchMedia('(prefers-reduced-motion: reduce)').matches) {

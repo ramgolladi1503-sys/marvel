@@ -350,3 +350,16 @@ scale and a final hold. It avoids an unverified object-level focus. The status
 identifies this framing proposal. Reduced-motion mode retains the full still.
 Missing artwork stays unavailable. The visual treatment requires editorial
 review and does not establish action or spatial movement.
+
+### Authored checkpoint framing
+
+`checkpoint_framing.json` records proposed image-space focus points and timing
+for individually inspected 2D studies. Each entry is tied to the exact image
+hash. Rebuild the review index with `python3 cinematic/build_checkpoint_review.py`.
+The scene marker reveals the source beat. Playback hides the marker while
+cropping, and Stop restores it. Reduced-motion mode holds the full image.
+These crops do not provide spatial exploration or WebGL evidence.
+
+Run `cinematic/test_checkpoint_framing.py` with the QA Python environment to
+verify the markers, reveals and playback at desktop and mobile sizes. Update
+the focus coordinates and hash after changing an image, then rerun the test.
