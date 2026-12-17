@@ -40,6 +40,10 @@ def build(base=BASE, root=ROOT):
     events = json.loads(raw)['events']
     art = json.loads((base / 'CINEMATIC_ART_MAP.json').read_text())['events']
     blocked = json.loads((root / 'cinematic/blocked-scenes.json').read_text())
+    rejection_file = root / 'cinematic/generation_rejections.json'
+    rejected = set(json.loads(rejection_file.read_text())['eventIds']) if rejection_file.exists() else set()
+    if rejected - events.keys():
+        raise ValueError('Generation rejection ID absent from source index')
     authored = authored_ids(root)
     if authored - events.keys():
         raise ValueError('Brief ID absent from source index')
@@ -50,13 +54,13 @@ def build(base=BASE, root=ROOT):
         has_candidate = bool(art.get(eid))
         if has_candidate and eid not in authored:
             continue
-        status = ('MANUAL_REVIEW' if eid in blocked else
+        status = ('MANUAL_REVIEW' if eid in blocked or eid in rejected else
                   'CANDIDATE_HELD' if has_candidate else 'DIRECTION_REQUIRED')
         jobs.append({'eventId': eid, 'unit': event['unit'], 'title': event['title'],
                      'sourcePage': event['sourcePage'], 'sourceUrl': event['sourceUrl'],
                      'detail': event['detail'], 'location': event['location'],
                      'status': status,
-                     'blockReason': blocked.get(eid)})
+                     'blockReason': blocked.get(eid) or ('IMAGE_GENERATION_SAFETY_REJECTED_NO_RETRY' if eid in rejected else None)})
     priority = {eid: index for index, eid in enumerate(PRIORITY)}
     jobs.sort(key=lambda job: priority.get(job['eventId'], len(priority)))
     return {'version': 1, 'sourceSha256': hashlib.sha256(raw).hexdigest(),

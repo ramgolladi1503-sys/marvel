@@ -20,6 +20,20 @@ class ArtQueueTest(unittest.TestCase):
             self.assertEqual([j['eventId'] for j in jobs], ['b', 'c'])
             self.assertEqual([j['status'] for j in jobs], ['MANUAL_REVIEW', 'DIRECTION_REQUIRED'])
 
+    def test_rejected_generation_requires_manual_review(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / 'cinematic').mkdir()
+            (root / 'cinematic/blocked-scenes.json').write_text('{}')
+            (root / 'cinematic/generation_rejections.json').write_text('{"eventIds":["a"]}')
+            event = {'id': 'a', 'unit': 'w', 'title': 'title', 'sourcePage': 1,
+                     'sourceUrl': 'source', 'detail': 'detail', 'location': 'place'}
+            (root / 'CINEMATIC_INDEX.json').write_text(json.dumps({'events': {'a': event}}))
+            (root / 'CINEMATIC_ART_MAP.json').write_text('{"events":{}}')
+            job = build(root, root)['jobs'][0]
+            self.assertEqual(job['status'], 'MANUAL_REVIEW')
+            self.assertEqual(job['blockReason'], 'IMAGE_GENERATION_SAFETY_REJECTED_NO_RETRY')
+
     def test_id_mismatch_fails_closed(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
