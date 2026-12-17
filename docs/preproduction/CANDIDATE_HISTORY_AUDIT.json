@@ -2,9 +2,9 @@
   "status": "INVENTORY_ONLY",
   "generatedAt": "2026-12-18",
   "scope": "Preserved manifests under indexed held candidates and next-art-wave checkpoint folders",
-  "manifestsScanned": 443,
-  "sourceEventsWithSavedCandidates": 125,
-  "sourceEventsWithOneSavedImage": 121,
+  "manifestsScanned": 446,
+  "sourceEventsWithSavedCandidates": 128,
+  "sourceEventsWithOneSavedImage": 124,
   "sourceEventsWithMultipleDistinctSavedImages": 4,
   "sourceEventsWithFiveOrMoreDistinctSavedImages": 0,
   "sourceEvents": {
@@ -40,6 +40,18 @@
           "manifest": "/Users/madhuram/projects/Loreverse-checkpoints/next-art-wave-20261217-09a/manifest.json",
           "image": "w10-s6.png",
           "sha256": "ca0a75a74757991eb389de4f8bb5a328227c8183f520c37767bcc0ca1f7cfe00",
+          "disposition": "NONE"
+        }
+      ]
+    },
+    "w16-10": {
+      "savedManifestEntries": 1,
+      "uniqueHashedImages": 1,
+      "entries": [
+        {
+          "manifest": "docs/preproduction/held-candidates/20261218-art-wave-16/manifest.json",
+          "image": "w16-10.png",
+          "sha256": "5bf2499fc8296831ad7f3aedbdebd72d8bb290c571e37f6a95a25e94bbcb8e7b",
           "disposition": "NONE"
         }
       ]
@@ -122,6 +134,18 @@
         }
       ]
     },
+    "w19-11": {
+      "savedManifestEntries": 1,
+      "uniqueHashedImages": 1,
+      "entries": [
+        {
+          "manifest": "docs/preproduction/held-candidates/20261218-art-wave-17/manifest.json",
+          "image": "w19-11.png",
+          "sha256": "74437e1405344b7bf6dbf2adadfcd65cccf3614eef79b65ed108a50e919922b8",
+          "disposition": "NONE"
+        }
+      ]
+    },
     "w22-1": {
       "savedManifestEntries": 1,
       "uniqueHashedImages": 1,
@@ -130,6 +154,18 @@
           "manifest": "docs/preproduction/held-candidates/20261218-art-wave-13/manifest.json",
           "image": "w22-1.png",
           "sha256": "1ac1e886eb3868c0134880a5bffa0ac1ca826403cda876457fe114517df5af9b",
+          "disposition": "NONE"
+        }
+      ]
+    },
+    "w22-12": {
+      "savedManifestEntries": 1,
+      "uniqueHashedImages": 1,
+      "entries": [
+        {
+          "manifest": "docs/preproduction/held-candidates/20261218-art-wave-18/manifest.json",
+          "image": "w22-12.png",
+          "sha256": "177c5b137aa4ed19dfb4af970ee5e74a47beb9a94e83a63e88dabc8ab72106f6",
           "disposition": "NONE"
         }
       ]

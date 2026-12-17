@@ -2,7 +2,7 @@
 
 ## Immediate image-coverage batch
 
-Founder priority: generate and hash source-specific images across the remaining event backlog before expanding camera, sound, or scene-direction work. Latest hash-verified baseline (2026-12-18): 1,164 of 2,139 events have indexed image candidates; 975 have none. The requested 1,888-event target is 724 candidates away. The 1,204 image records include 40 alternates and 3,492 proposed framing associations; these are not independent shots. Keep each new candidate private and source-linked. Do not illustrate neutral-slate-only or blocked records until their governing review changes. Keep source fidelity and rights holds explicit. Do not count repeated crops as independent images or shots.
+Founder priority: generate and hash source-specific images across the remaining event backlog before expanding camera, sound, or scene-direction work. Latest hash-verified baseline (2026-12-18): 1,167 of 2,139 events have indexed image candidates; 972 have none. The requested 1,888-event target is 721 candidates away. The 1,207 image records include 40 alternates and 3,501 proposed framing associations; these are not independent shots. Keep each new candidate private and source-linked. Do not illustrate neutral-slate-only or blocked records until their governing review changes. Keep source fidelity and rights holds explicit. Do not count repeated crops as independent images or shots.
 
 The 983 uncovered events include source-location gaps, neutral-slate-only records, blocked scenes, and other events needing individual R15 source and content review. Do not override those gates or infer staging to reach the numerical target.
 
