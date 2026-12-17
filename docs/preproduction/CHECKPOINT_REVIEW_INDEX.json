@@ -8,12 +8,276 @@
       "neutralSlate": 1590,
       "provisional": 425
     },
-    "playableHeldStudies": 119,
+    "playableHeldStudies": 125,
     "excludedCheckpointStudies": 8,
-    "provisionalEventsWithoutCheckpointStudy": 306,
+    "provisionalEventsWithoutCheckpointStudy": 300,
     "approvedPanels": 0
   },
   "records": [
+    {
+      "id": "w1-s1",
+      "title": "Rhodey accepts an award for the absent Tony",
+      "unit": "w1",
+      "pathId": "w1",
+      "pathTitle": "Iron Man (2008 film)",
+      "kind": "observation",
+      "location": "Casino",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18q/w1-s1.png",
+      "sha256": "49ecf88e3d47fc6d129ead1a817889c5a44a98f9af6048dd9d85143b0384e091",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18q/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting in a wide frame.",
+        "sourceStoryboardStatus": "INDIVIDUALLY_AUTHORED_PROPOSAL",
+        "setting": "Casino"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Establish the ceremony floor. Ease toward the award handoff between the two figures, then hold on Rhodey.",
+        "reveal": "Rhodey accepts an award for the absent Tony",
+        "attentionAnchor": "Rhodey",
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          8.5
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "resolve",
+        "file": "cinematic-audio/resolve.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "resolve-pad.wav",
+          "keys": "resolve-keys.wav",
+          "pulse": "resolve-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "method": "2D_STILL_CROP",
+        "status": "PROPOSED",
+        "focus": "Rhodey",
+        "origin": [
+          0.5,
+          0.4
+        ],
+        "limits": {
+          "maxScale": 1.12,
+          "maxOffsetPercent": 0
+        },
+        "frames": [
+          {
+            "at": 0,
+            "scale": 1,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 0.6,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 1,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          }
+        ]
+      },
+      "durationSeconds": 8.5,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Iron_Man_(2008_film)#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "id": "w2-s2",
+      "title": "Bruce practices breathing",
+      "unit": "w2",
+      "pathId": "w2",
+      "pathTitle": "The Incredible Hulk (film)",
+      "kind": "observation",
+      "location": "Apartment",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18q/w2-s2.png",
+      "sha256": "c7676aa666955c6942523f5283dffc5e5a4673aac56b9bdcfdc4ee6ad0af9c43",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18q/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Bruce breathing when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Apartment"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Hold Bruce breathing in context.",
+        "reveal": "Bruce practices breathing",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          8.5
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "reflection",
+        "file": "cinematic-audio/reflection.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "reflection-pad.wav",
+          "keys": "reflection-keys.wav",
+          "pulse": "reflection-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "method": "2D_STILL_CROP",
+        "status": "PROPOSED",
+        "focus": "Bruce practices breathing",
+        "origin": [
+          0.5,
+          0.45
+        ],
+        "limits": {
+          "maxScale": 1.12,
+          "maxOffsetPercent": 0
+        },
+        "frames": [
+          {
+            "at": 0,
+            "scale": 1,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 0.6,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 1,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          }
+        ]
+      },
+      "durationSeconds": 8.5,
+      "sourceUrl": "https://en.wikipedia.org/wiki/The_Incredible_Hulk_(film)#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "id": "w3-s7",
+      "title": "Fury limits Tony’s role",
+      "unit": "w3",
+      "pathId": "w3",
+      "pathTitle": "Iron Man 2",
+      "kind": "observation",
+      "location": "Diner",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18q/w3-s7.png",
+      "sha256": "ca32dfe5fc4a6ea03283b05eaddd0ce08cb76ed0e0149924b9aee482ed0b8939",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18q/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Fury and Tony when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Diner"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Hold a wide view of Fury and Tony.",
+        "reveal": "Fury limits Tony’s role",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          7.0
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "mystery",
+        "file": "cinematic-audio/mystery.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "mystery-pad.wav",
+          "keys": "mystery-keys.wav",
+          "pulse": "mystery-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "method": "2D_STILL_CROP",
+        "status": "PROPOSED",
+        "focus": "Fury limits Tony’s role",
+        "origin": [
+          0.5,
+          0.42
+        ],
+        "limits": {
+          "maxScale": 1.12,
+          "maxOffsetPercent": 0
+        },
+        "frames": [
+          {
+            "at": 0,
+            "scale": 1,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 0.6,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 1,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          }
+        ]
+      },
+      "durationSeconds": 7.0,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Iron_Man_2#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
     {
       "id": "w4-s3",
       "title": "Thor smashes a cup",
@@ -157,6 +421,94 @@
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
     {
+      "id": "w5-s4",
+      "title": "Steve performs for bond buyers",
+      "unit": "w5",
+      "pathId": "w5",
+      "pathTitle": "Captain America: The First Avenger",
+      "kind": "observation",
+      "location": "Stage",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18q/w5-s4.png",
+      "sha256": "212734f71898a8c0a4b960ef093a1415228038653bd33fd5a19e96ee69f3027c",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18q/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Steve performance when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Stage"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Hold a wide view of Steve performance.",
+        "reveal": "Steve performs for bond buyers",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          7.0
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "public-reveal",
+        "file": "cinematic-audio/public-reveal.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "public-reveal-pad.wav",
+          "keys": "public-reveal-keys.wav",
+          "pulse": "public-reveal-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "method": "2D_STILL_CROP",
+        "status": "PROPOSED",
+        "focus": "Steve performs for bond buyers",
+        "origin": [
+          0.5,
+          0.35
+        ],
+        "limits": {
+          "maxScale": 1.12,
+          "maxOffsetPercent": 0
+        },
+        "frames": [
+          {
+            "at": 0,
+            "scale": 1,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 0.6,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 1,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          }
+        ]
+      },
+      "durationSeconds": 7.0,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Captain_America:_The_First_Avenger#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
       "id": "w6-s2",
       "title": "Natasha reverses an interrogation",
       "unit": "w6",
@@ -228,6 +580,94 @@
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
     {
+      "id": "w6-s7",
+      "title": "Exhausted heroes eat together",
+      "unit": "w6",
+      "pathId": "w6",
+      "pathTitle": "The Avengers (2012 film)",
+      "kind": "observation",
+      "location": "Restaurant",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18q/w6-s7.png",
+      "sha256": "dc2469dbedd4f56f8c92255b48f2e721a65a89664dd57608eebbc5c9753818a5",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18q/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame heroes meal when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Restaurant"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Hold a wide view of heroes meal.",
+        "reveal": "Exhausted heroes eat together",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          8.5
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "reflection",
+        "file": "cinematic-audio/reflection.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "reflection-pad.wav",
+          "keys": "reflection-keys.wav",
+          "pulse": "reflection-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "method": "2D_STILL_CROP",
+        "status": "PROPOSED",
+        "focus": "Exhausted heroes eat together",
+        "origin": [
+          0.5,
+          0.43
+        ],
+        "limits": {
+          "maxScale": 1.12,
+          "maxOffsetPercent": 0
+        },
+        "frames": [
+          {
+            "at": 0,
+            "scale": 1,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 0.6,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 1,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          }
+        ]
+      },
+      "durationSeconds": 8.5,
+      "sourceUrl": "https://en.wikipedia.org/wiki/The_Avengers_(2012_film)#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
       "id": "w8-s1",
       "title": "Bor hides the Aether",
       "unit": "w8",
@@ -293,6 +733,94 @@
           1.06
         ],
         "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "durationSeconds": 8.5,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Thor:_The_Dark_World#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "id": "w8-s7",
+      "title": "Thor declines kingship",
+      "unit": "w8",
+      "pathId": "w8",
+      "pathTitle": "Thor: The Dark World",
+      "kind": "observation",
+      "location": "Throne",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18q/w8-s7.png",
+      "sha256": "dbbe3b2c2a686ba72399bf73fdb4d8b973d6dea3a2dbaeec32db94a4d890ab96",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18q/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Thor and Odin when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Throne"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Hold a wide view of Thor and Odin.",
+        "reveal": "Thor declines kingship",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          8.5
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "resolve",
+        "file": "cinematic-audio/resolve.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "resolve-pad.wav",
+          "keys": "resolve-keys.wav",
+          "pulse": "resolve-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "method": "2D_STILL_CROP",
+        "status": "PROPOSED",
+        "focus": "Thor declines kingship",
+        "origin": [
+          0.5,
+          0.43
+        ],
+        "limits": {
+          "maxScale": 1.12,
+          "maxOffsetPercent": 0
+        },
+        "frames": [
+          {
+            "at": 0,
+            "scale": 1,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 0.6,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 1,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          }
+        ]
       },
       "durationSeconds": 8.5,
       "sourceUrl": "https://en.wikipedia.org/wiki/Thor:_The_Dark_World#Plot",
