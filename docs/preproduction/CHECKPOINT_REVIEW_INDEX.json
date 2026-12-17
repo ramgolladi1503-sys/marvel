@@ -8,9 +8,9 @@
       "neutralSlate": 1590,
       "provisional": 425
     },
-    "playableHeldStudies": 133,
+    "playableHeldStudies": 134,
     "excludedCheckpointStudies": 8,
-    "provisionalEventsWithoutCheckpointStudy": 292,
+    "provisionalEventsWithoutCheckpointStudy": 291,
     "approvedPanels": 0
   },
   "records": [
@@ -3351,6 +3351,94 @@
       },
       "durationSeconds": 7.0,
       "sourceUrl": "https://en.wikipedia.org/wiki/Avengers:_Endgame#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "id": "w23-s1",
+      "title": "A memorial video marks the Blip",
+      "unit": "w23",
+      "pathId": "w23",
+      "pathTitle": "Spider-Man: Far From Home",
+      "kind": "observation",
+      "location": "School",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18s/w23-s1.png",
+      "sha256": "503a14d6d8cb608b59b0d73d29ccf373cd80e12814db8e16f4cf2733d4c5b09c",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18s/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame school memorial when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "School"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Hold the school context, settle on the students’ reactions",
+        "reveal": "A memorial video marks the Blip",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          8.5
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "reflection",
+        "file": "cinematic-audio/reflection.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "reflection-pad.wav",
+          "keys": "reflection-keys.wav",
+          "pulse": "reflection-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "method": "2D_STILL_CROP",
+        "status": "PROPOSED",
+        "focus": "A memorial video marks the Blip",
+        "origin": [
+          0.5,
+          0.4
+        ],
+        "limits": {
+          "maxScale": 1.12,
+          "maxOffsetPercent": 0
+        },
+        "frames": [
+          {
+            "at": 0,
+            "scale": 1,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 0.6,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 1,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          }
+        ]
+      },
+      "durationSeconds": 8.5,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Spider-Man:_Far_From_Home#Plot",
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
     {

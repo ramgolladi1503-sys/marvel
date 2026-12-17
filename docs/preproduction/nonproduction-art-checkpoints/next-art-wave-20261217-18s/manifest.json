@@ -1,0 +1,37 @@
+{
+  "batch": "next-art-wave-20261217-18s",
+  "status": "HOLD",
+  "records": [
+    {
+      "id": "w23-s1",
+      "filename": "w23-s1.png",
+      "sha256": "503a14d6d8cb608b59b0d73d29ccf373cd80e12814db8e16f4cf2733d4c5b09c",
+      "size_bytes": 2141222,
+      "dimensions_px": [
+        1536,
+        1024
+      ],
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW",
+      "source_mapping": {
+        "R15": {
+          "id": "w23-s1",
+          "unit": "w23",
+          "title": "Spider-Man: Far From Home",
+          "kind": "observation",
+          "order": null,
+          "observation_index": 1,
+          "source_detail": "A memorial video marks the Blip",
+          "source_cue": "School",
+          "source_page": 33,
+          "location": "School"
+        }
+      },
+      "review": {
+        "flags": "PENDING_FULL_RESOLUTION_REVIEW",
+        "location": "INTERPRETIVE_UNVERIFIED",
+        "identity": "UNVERIFIED",
+        "productionApproved": false
+      }
+    }
+  ]
+}

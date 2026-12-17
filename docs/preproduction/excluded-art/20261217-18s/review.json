@@ -1,0 +1,133 @@
+{
+  "status": "EXCLUDED_FROM_PLAYBACK",
+  "records": [
+    {
+      "id": "w20-s1",
+      "filename": "w20-s1.png",
+      "sha256": "75d5ba904697b37915ed531eb1dc71d304dbb0b9fd8dd01b2f646a7898886e6a",
+      "size_bytes": 2735376,
+      "dimensions_px": [
+        1536,
+        1024
+      ],
+      "status": "EXCLUDED_VISUAL_MISMATCH",
+      "source_mapping": {
+        "R15": {
+          "id": "w20-s1",
+          "unit": "w20",
+          "title": "Ant-Man and the Wasp",
+          "kind": "observation",
+          "order": null,
+          "observation_index": 1,
+          "source_detail": "Scott creates a cardboard adventure",
+          "source_cue": "House",
+          "source_page": 30,
+          "location": "House"
+        }
+      },
+      "review": {
+        "flags": "PENDING_FULL_RESOLUTION_REVIEW",
+        "location": "INTERPRETIVE_UNVERIFIED",
+        "identity": "UNVERIFIED",
+        "productionApproved": false
+      },
+      "exclusionReason": "Lead identity mismatches Scott; cardboard adventure is visible."
+    },
+    {
+      "id": "w24-s2",
+      "filename": "w24-s2.png",
+      "sha256": "f15ddf20741bef0a4b18940418478273772ddbb0f4d895a14ffbb53050ca469c",
+      "size_bytes": 2660592,
+      "dimensions_px": [
+        1536,
+        1024
+      ],
+      "status": "EXCLUDED_VISUAL_MISMATCH",
+      "source_mapping": {
+        "R15": {
+          "id": "w24-s2",
+          "unit": "w24",
+          "title": "Black Widow (2021 film)",
+          "kind": "observation",
+          "order": null,
+          "observation_index": 2,
+          "source_detail": "Natasha repeats a film\u2019s dialogue",
+          "source_cue": "Safe house",
+          "source_page": 34,
+          "location": "Safe house"
+        }
+      },
+      "review": {
+        "flags": "PENDING_FULL_RESOLUTION_REVIEW",
+        "location": "INTERPRETIVE_UNVERIFIED",
+        "identity": "UNVERIFIED",
+        "productionApproved": false
+      },
+      "exclusionReason": "Dialogue repetition and source film reference are not visually established."
+    },
+    {
+      "id": "w24-s6",
+      "filename": "w24-s6.png",
+      "sha256": "3ce0d004aeaa09f116637de848451c45b7f42441403c07ce821773110b8a979b",
+      "size_bytes": 2665436,
+      "dimensions_px": [
+        1536,
+        1024
+      ],
+      "status": "EXCLUDED_VISUAL_MISMATCH",
+      "source_mapping": {
+        "R15": {
+          "id": "w24-s6",
+          "unit": "w24",
+          "title": "Black Widow (2021 film)",
+          "kind": "observation",
+          "order": null,
+          "observation_index": 6,
+          "source_detail": "Yelena defends her childhood",
+          "source_cue": "Dinner",
+          "source_page": 34,
+          "location": "Dinner"
+        }
+      },
+      "review": {
+        "flags": "PENDING_FULL_RESOLUTION_REVIEW",
+        "location": "INTERPRETIVE_UNVERIFIED",
+        "identity": "UNVERIFIED",
+        "productionApproved": false
+      },
+      "exclusionReason": "Domestic interior and generic conversation do not establish the specified dinner scene."
+    },
+    {
+      "id": "w27-s7",
+      "filename": "w27-s7.png",
+      "sha256": "1dd422f3ec2fb95d5dcbf0b62366d5e6af359a89aaa48b5da246f23505558ecc",
+      "size_bytes": 2596047,
+      "dimensions_px": [
+        1536,
+        1024
+      ],
+      "status": "EXCLUDED_VISUAL_MISMATCH",
+      "source_mapping": {
+        "R15": {
+          "id": "w27-s7",
+          "unit": "w27",
+          "title": "Spider-Man: No Way Home",
+          "kind": "observation",
+          "order": null,
+          "observation_index": 7,
+          "source_detail": "Peter puts away his prepared introduction",
+          "source_cue": "Caf\u00e9",
+          "source_page": 37,
+          "location": "Caf\u00e9"
+        }
+      },
+      "review": {
+        "flags": "PENDING_FULL_RESOLUTION_REVIEW",
+        "location": "INTERPRETIVE_UNVERIFIED",
+        "identity": "UNVERIFIED",
+        "productionApproved": false
+      },
+      "exclusionReason": "The note is held by the other person rather than Peter."
+    }
+  ]
+}
