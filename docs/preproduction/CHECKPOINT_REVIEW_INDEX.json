@@ -8,9 +8,9 @@
       "neutralSlate": 1590,
       "provisional": 425
     },
-    "playableHeldStudies": 75,
+    "playableHeldStudies": 79,
     "excludedCheckpointStudies": 8,
-    "provisionalEventsWithoutCheckpointStudy": 350,
+    "provisionalEventsWithoutCheckpointStudy": 346,
     "approvedPanels": 0
   },
   "records": [
@@ -2056,6 +2056,77 @@
       "cameraProposal": {
         "focus": "Drax and the children",
         "direction": "Hold the ship context, favor Drax’s listening expression",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "durationSeconds": 8.5,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_Vol._3#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "id": "w32-s7",
+      "title": "The residents dance",
+      "unit": "w32",
+      "pathId": "w32",
+      "pathTitle": "Guardians of the Galaxy Vol. 3",
+      "kind": "observation",
+      "location": "Knowhere",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18e/w32-s7.png",
+      "sha256": "8ff55ec499f71388460f634f7a22fcbaab69b62321b8cf4d5fdf05c64c17ac0b",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18e/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the residents dancing.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Knowhere"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Move toward the shared celebration.",
+        "reveal": "The residents dance",
+        "attentionAnchor": null,
+        "visitorAction": "Select the residents to reveal the observation."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          8.5
+        ],
+        "direction": "Hold the group in the public space.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "resolve",
+        "file": "cinematic-audio/resolve.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "resolve-pad.wav",
+          "keys": "resolve-keys.wav",
+          "pulse": "resolve-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "focus": "the dancing residents",
+        "direction": "Hold Knowhere, ease toward the shared celebration",
         "mode": "IMAGE_CROP_PROPOSAL",
         "normalizedTiming": [
           0,
@@ -4346,6 +4417,77 @@
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
     {
+      "id": "w58-s4",
+      "title": "MJ runs from her wedding plans",
+      "unit": "w58",
+      "pathId": "w58",
+      "pathTitle": "Spider-Man 2",
+      "kind": "observation",
+      "location": "Apartment",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18e/w58-s4.png",
+      "sha256": "571bc56ac7472068a6c84bda89850e86c921881c9be746554b08c147eb2245a0",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18e/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame MJ at the wedding when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Apartment"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Establish the full composition, ease toward mj at the wedding, then hold for the visitor. Crop only if the focal subject is visible.",
+        "reveal": "MJ runs from her wedding plans",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          8.5
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "reflection",
+        "file": "cinematic-audio/reflection.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "reflection-pad.wav",
+          "keys": "reflection-keys.wav",
+          "pulse": "reflection-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "focus": "MJ at the wedding",
+        "direction": "Establish the full composition, ease toward mj at the wedding, then hold for the visitor. Crop only if the focal subject is visible.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "durationSeconds": 8.5,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Spider-Man_2#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
       "id": "w59-s3",
       "title": "Johnny tests his temperature",
       "unit": "w59",
@@ -5056,6 +5198,77 @@
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
     {
+      "id": "w81-s1",
+      "title": "Frank encounters the local family",
+      "unit": "w81",
+      "pathId": "w81",
+      "pathTitle": "The Punisher: One Last Kill",
+      "kind": "observation",
+      "location": "Street",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18e/w81-s1.png",
+      "sha256": "3e26d84bffef789aab45254ea66e307a44f51241bb25d7bd0a607ff3994b9bcc",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18e/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Frank when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Street"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Establish Frank in context; ease toward their visible response",
+        "reveal": "Frank encounters the local family",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          8.5
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "reflection",
+        "file": "cinematic-audio/reflection.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "reflection-pad.wav",
+          "keys": "reflection-keys.wav",
+          "pulse": "reflection-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "focus": "Frank",
+        "direction": "Establish Frank in context; ease toward their visible response",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "durationSeconds": 8.5,
+      "sourceUrl": "https://en.wikipedia.org/wiki/The_Punisher:_One_Last_Kill#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
       "id": "w82.1-s1",
       "title": "Vision works among ordinary customers",
       "unit": "w82.1",
@@ -5337,6 +5550,77 @@
       },
       "durationSeconds": 8.5,
       "sourceUrl": "https://en.wikipedia.org/wiki/Spider-Man:_Across_the_Spider-Verse#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "id": "what2.2-s1",
+      "title": "Hope plays music for Peter",
+      "unit": "what2.2",
+      "pathId": "what2.2",
+      "pathTitle": "What If...? • S2 E02 / What If... Peter Quill Attacked Earth's Mightiest Heroes?",
+      "kind": "observation",
+      "location": "Base",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18e/what2.2-s1.png",
+      "sha256": "bd52a0e98426b2481002fcfd8e1916dee40f6bea883b0c6adc2789f9fb7b0704",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18e/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Full composition when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Base"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Hold the full composition. Ease toward a visible response only after the image has been reviewed.",
+        "reveal": "Hope plays music for Peter",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          7.0
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "discovery",
+        "file": "cinematic-audio/discovery.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "discovery-pad.wav",
+          "keys": "discovery-keys.wav",
+          "pulse": "discovery-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "focus": "Full composition",
+        "direction": "Hold the full composition. Ease toward a visible response only after the image has been reviewed.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "durationSeconds": 7.0,
+      "sourceUrl": "https://en.wikipedia.org/wiki/What_If...%3F_season_2#Episodes",
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     }
   ],
