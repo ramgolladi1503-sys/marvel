@@ -8,9 +8,9 @@
       "neutralSlate": 1590,
       "provisional": 425
     },
-    "playableHeldStudies": 97,
+    "playableHeldStudies": 101,
     "excludedCheckpointStudies": 8,
-    "provisionalEventsWithoutCheckpointStudy": 328,
+    "provisionalEventsWithoutCheckpointStudy": 324,
     "approvedPanels": 0
   },
   "records": [
@@ -830,6 +830,94 @@
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
     {
+      "id": "w15-s5",
+      "title": "Quill plays catch with Ego",
+      "unit": "w15",
+      "pathId": "w15",
+      "pathTitle": "Guardians of the Galaxy Vol. 2",
+      "kind": "observation",
+      "location": "Palace",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18k/w15-s5.png",
+      "sha256": "f460a1d8c5361fefa0225864aa0669ab920b35c9a7b5f377c6aa19572227a206",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18k/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Quill and Ego when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Palace"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Hold a wide view of Quill and Ego.",
+        "reveal": "Quill plays catch with Ego",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          8.5
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "reflection",
+        "file": "cinematic-audio/reflection.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "reflection-pad.wav",
+          "keys": "reflection-keys.wav",
+          "pulse": "reflection-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "method": "2D_STILL_CROP",
+        "status": "PROPOSED",
+        "focus": "Quill plays catch with Ego",
+        "origin": [
+          0.5,
+          0.44
+        ],
+        "limits": {
+          "maxScale": 1.12,
+          "maxOffsetPercent": 0
+        },
+        "frames": [
+          {
+            "at": 0,
+            "scale": 1,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 0.6,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 1,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          }
+        ]
+      },
+      "durationSeconds": 8.5,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_Vol._2#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
       "id": "w16-s4",
       "title": "Peter catches the elevator",
       "unit": "w16",
@@ -1540,6 +1628,94 @@
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
     {
+      "id": "w21-s4",
+      "title": "Fury finds a project file",
+      "unit": "w21",
+      "pathId": "w21",
+      "pathTitle": "Captain Marvel (film)",
+      "kind": "observation",
+      "location": "Archive",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18k/w21-s4.png",
+      "sha256": "f703ece0ca9853378bddce751528833a82667d9c368e69fb749d451097f2dabe",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18k/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Fury’s discovery when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Archive"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Hold the archive, settle on Fury’s face",
+        "reveal": "Fury finds a project file",
+        "attentionAnchor": "Fury",
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          7.0
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "mystery",
+        "file": "cinematic-audio/mystery.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "mystery-pad.wav",
+          "keys": "mystery-keys.wav",
+          "pulse": "mystery-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "method": "2D_STILL_CROP",
+        "status": "PROPOSED",
+        "focus": "Fury",
+        "origin": [
+          0.54,
+          0.44
+        ],
+        "limits": {
+          "maxScale": 1.12,
+          "maxOffsetPercent": 0
+        },
+        "frames": [
+          {
+            "at": 0,
+            "scale": 1,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 0.6,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 1,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          }
+        ]
+      },
+      "durationSeconds": 7.0,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Captain_Marvel_(film)#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
       "id": "w21-s7",
       "title": "Fury revises his initiative’s name",
       "unit": "w21",
@@ -1891,6 +2067,94 @@
         "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
       },
       "durationSeconds": 7.0,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Shang-Chi_and_the_Legend_of_the_Ten_Rings#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "id": "w25-s7",
+      "title": "Wong arrives by portal",
+      "unit": "w25",
+      "pathId": "w25",
+      "pathTitle": "Shang-Chi and the Legend of the Ten Rings",
+      "kind": "observation",
+      "location": "Restaurant",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18k/w25-s7.png",
+      "sha256": "2be95c3beae1e7b3b9d42ba7b03d1cc300b5fbb874de08165e48d6c1f8cd4c0d",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18k/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Wong’s arrival when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Restaurant"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Hold the restaurant context, approach the group’s reactions",
+        "reveal": "Wong arrives by portal",
+        "attentionAnchor": "Wong",
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          8.5
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "arrival",
+        "file": "cinematic-audio/arrival.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "arrival-pad.wav",
+          "keys": "arrival-keys.wav",
+          "pulse": "arrival-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "method": "2D_STILL_CROP",
+        "status": "PROPOSED",
+        "focus": "Wong",
+        "origin": [
+          0.78,
+          0.42
+        ],
+        "limits": {
+          "maxScale": 1.12,
+          "maxOffsetPercent": 0
+        },
+        "frames": [
+          {
+            "at": 0,
+            "scale": 1,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 0.6,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 1,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          }
+        ]
+      },
+      "durationSeconds": 8.5,
       "sourceUrl": "https://en.wikipedia.org/wiki/Shang-Chi_and_the_Legend_of_the_Ten_Rings#Plot",
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
@@ -5805,6 +6069,94 @@
       },
       "durationSeconds": 8.5,
       "sourceUrl": "https://en.wikipedia.org/wiki/Spider-Man_3#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "id": "w62-s5",
+      "title": "The team receives another alert",
+      "unit": "w62",
+      "pathId": "w62",
+      "pathTitle": "Fantastic Four: Rise of the Silver Surfer",
+      "kind": "observation",
+      "location": "Wedding",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18k/w62-s5.png",
+      "sha256": "7cfd323f7cfa626f1a7a89a2b5843b4d5ea497a9e7100e94616588f453fcbd0a",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18k/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame The team’s alert display when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Wedding"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Establish the full composition, ease toward the team’s alert display, then hold for the visitor. Crop only if the focal subject is visible.",
+        "reveal": "The team receives another alert",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          7.0
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "tension",
+        "file": "cinematic-audio/tension.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "tension-pad.wav",
+          "keys": "tension-keys.wav",
+          "pulse": "tension-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "method": "2D_STILL_CROP",
+        "status": "PROPOSED",
+        "focus": "The team receives another alert",
+        "origin": [
+          0.53,
+          0.42
+        ],
+        "limits": {
+          "maxScale": 1.12,
+          "maxOffsetPercent": 0
+        },
+        "frames": [
+          {
+            "at": 0,
+            "scale": 1,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 0.6,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 1,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          }
+        ]
+      },
+      "durationSeconds": 7.0,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Fantastic_Four:_Rise_of_the_Silver_Surfer#Plot",
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
     {
