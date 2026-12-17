@@ -1,0 +1,888 @@
+{
+  "status": "INVENTORY_ONLY",
+  "generatedAt": "2026-12-17",
+  "scope": "Preserved manifests under indexed held candidates and next-art-wave checkpoint folders",
+  "manifestsScanned": 33,
+  "sourceEventsWithSavedCandidates": 71,
+  "sourceEventsWithOneSavedImage": 70,
+  "sourceEventsWithMultipleDistinctSavedImages": 1,
+  "sourceEventsWithFiveOrMoreDistinctSavedImages": 0,
+  "sourceEvents": {
+    "w10-1": {
+      "savedManifestEntries": 1,
+      "uniqueHashedImages": 1,
+      "entries": [
+        {
+          "manifest": "/Users/madhuram/projects/Loreverse-checkpoints/next-art-wave-20261217-09c/manifest.json",
+          "image": "w10-1.png",
+          "sha256": "2cf8e9cc3f805b33949b44c224f65ced1266a1e9554a41909e0be908b51d6d51",
+          "disposition": "NONE"
+        }
+      ]
+    },
+    "w10-s3": {
+      "savedManifestEntries": 1,
+      "uniqueHashedImages": 1,
+      "entries": [
+        {
+          "manifest": "docs/preproduction/held-candidates/wave-s-prison-cell/manifest.json",
+          "image": "w10-s3.png",
+          "sha256": "7fe288b5a4225528aca0b40accf15251821181df7e561d51bd4c1ad98f4cd5e5",
+          "disposition": "NONE"
+        }
+      ]
+    },
+    "w10-s6": {
+      "savedManifestEntries": 1,
+      "uniqueHashedImages": 1,
+      "entries": [
+        {
+          "manifest": "/Users/madhuram/projects/Loreverse-checkpoints/next-art-wave-20261217-09a/manifest.json",
+          "image": "w10-s6.png",
+          "sha256": "ca0a75a74757991eb389de4f8bb5a328227c8183f520c37767bcc0ca1f7cfe00",
+          "disposition": "NONE"
+        }
+      ]
+    },
+    "w16-s4": {
+      "savedManifestEntries": 1,
+      "uniqueHashedImages": 1,
+      "entries": [
+        {
+          "manifest": "/Users/madhuram/projects/Loreverse-checkpoints/next-art-wave-20261217-09a/manifest.json",
+          "image": "w16-s4.png",
+          "sha256": "eeeaf8d2bdcc68afe6adf9b20a7a9a7e2bd01c33128d6bd841483b766b38af5b",
+          "disposition": "NONE"
+        }
+      ]
+    },
+    "w17-4": {
+      "savedManifestEntries": 1,
+      "uniqueHashedImages": 1,
+      "entries": [
+        {
+          "manifest": "/Users/madhuram/projects/Loreverse-checkpoints/next-art-wave-20261217-10a/manifest.json",
+          "image": "w17-4.png",
+          "sha256": "531aef8822fea94dd67dec6411e9347b4cd8965a68f58c4eed7c29df19b6713c",
+          "disposition": "NONE"
+        }
+      ]
+    },
+    "w18-5": {
+      "savedManifestEntries": 1,
+      "uniqueHashedImages": 1,
+      "entries": [
+        {
+          "manifest": "docs/preproduction/held-candidates/alternate-december-17d/manifest.json",
+          "image": "w18-5.png",
+          "sha256": "ed0d670f673719bb4542baafd20609b7a3f73517a4776900d95a23e3bb8f846d",
+          "disposition": "NONE"
+        }
+      ]
+    },
+    "w22-14": {
+      "savedManifestEntries": 1,
+      "uniqueHashedImages": 1,
+      "entries": [
+        {
+          "manifest": "/Users/madhuram/projects/Loreverse-checkpoints/next-art-wave-20261217-10a/manifest.json",
+          "image": "w22-14.png",
+          "sha256": "2ae24db0e4b2b83e7cbda49020b3b67c25d392a1b8df018eab93e7cd517d9c8c",
+          "disposition": "NONE"
+        }
+      ]
+    },
+    "w25-s1": {
+      "savedManifestEntries": 1,
+      "uniqueHashedImages": 1,
+      "entries": [
+        {
+          "manifest": "docs/preproduction/held-candidates/navigation-december-16/manifest.json",
+          "image": "w25-s1.png",
+          "sha256": "1f74ba5ea682e89fa70bba2e4d1ebfa3f00c6df97b6048c6a1741d4ca7cd990f",
+          "disposition": "NONE"
+        }
+      ]
+    },
+    "w25-s3": {
+      "savedManifestEntries": 1,
+      "uniqueHashedImages": 1,
+      "entries": [
+        {
+          "manifest": "docs/preproduction/held-candidates/navigation-december-16/manifest.json",
+          "image": "w25-s3.png",
+          "sha256": "e3a75aba52e27151ac639f800c407b6c0105411512de768bb8a143bd4cedef0d",
+          "disposition": "NONE"
+        }
+      ]
+    },
+    "w26-s3": {
+      "savedManifestEntries": 1,
+      "uniqueHashedImages": 1,
+      "entries": [
+        {
+          "manifest": "docs/preproduction/held-candidates/navigation-december-16/manifest.json",
+          "image": "w26-s3.png",
+          "sha256": "dac041a5a750f89f077f448d7831dc54cc5d5753ec32690be45e110e9380167d",
+          "disposition": "NONE"
+        }
+      ]
+    },
+    "w27-s1": {
+      "savedManifestEntries": 1,
+      "uniqueHashedImages": 1,
+      "entries": [
+        {
+          "manifest": "docs/preproduction/held-candidates/navigation-december-16/manifest.json",
+          "image": "w27-s1.png",
+          "sha256": "d4bbfb93bd65730beaabb45ce5ab64c2c8af773a48b2bd9ed9e77b69b3a4f856",
+          "disposition": "NONE"
+        }
+      ]
+    },
+    "w27-s2": {
+      "savedManifestEntries": 1,
+      "uniqueHashedImages": 1,
+      "entries": [
+        {
+          "manifest": "docs/preproduction/held-candidates/navigation-december-16/manifest.json",
+          "image": "w27-s2.png",
+          "sha256": "6ef85830e5207b96fb2d0257bcf5853e3ee1d26bf3d270d1878f47a32653db75",
+          "disposition": "NONE"
+        }
+      ]
+    },
+    "w27-s4": {
+      "savedManifestEntries": 1,
+      "uniqueHashedImages": 1,
+      "entries": [
+        {
+          "manifest": "docs/preproduction/held-candidates/navigation-december-16/manifest.json",
+          "image": "w27-s4.png",
+          "sha256": "18364646cb91696052ba09c50606df5906b11b4fe225d9be67563a47ce39f238",
+          "disposition": "NONE"
+        }
+      ]
+    },
+    "w27-s5": {
+      "savedManifestEntries": 1,
+      "uniqueHashedImages": 1,
+      "entries": [
+        {
+          "manifest": "docs/preproduction/held-candidates/navigation-december-16/manifest.json",
+          "image": "w27-s5.png",
+          "sha256": "3ff9267e19fb4605437d1ab857be9141b1ac3b9b3b445558212e507df816a2a4",
+          "disposition": "NONE"
+        }
+      ]
+    },
+    "w27-s6": {
+      "savedManifestEntries": 1,
+      "uniqueHashedImages": 1,
+      "entries": [
+        {
+          "manifest": "docs/preproduction/held-candidates/navigation-december-16/manifest.json",
+          "image": "w27-s6.png",
+          "sha256": "8fac0498243bf23831cd83528bbb2d8b22ea0f7e7e8aaba1abeeee284fc30b3b",
+          "disposition": "NONE"
+        }
+      ]
+    },
+    "w28-s1": {
+      "savedManifestEntries": 1,
+      "uniqueHashedImages": 1,
+      "entries": [
+        {
+          "manifest": "docs/preproduction/held-candidates/december-16/manifest.json",
+          "image": "w28-s1.png",
+          "sha256": "d0411541f977fd49326dc7c7d32d5d3acafd6062ad569113dfa210429967647b",
+          "disposition": "NONE"
+        }
+      ]
+    },
+    "w28-s2": {
+      "savedManifestEntries": 1,
+      "uniqueHashedImages": 1,
+      "entries": [
+        {
+          "manifest": "docs/preproduction/held-candidates/december-16/manifest.json",
+          "image": "w28-s2.png",
+          "sha256": "f532c469970be2a4e462172a32d52254f87d5fec0212e89cd941526800beed1e",
+          "disposition": "NONE"
+        }
+      ]
+    },
+    "w28-s3": {
+      "savedManifestEntries": 1,
+      "uniqueHashedImages": 1,
+      "entries": [
+        {
+          "manifest": "docs/preproduction/held-candidates/december-16/manifest.json",
+          "image": "w28-s3.png",
+          "sha256": "bc697bbb4c38c5dd60ccc1c9f8a00c6ef9ade16f027534cd2710052b543e871e",
+          "disposition": "NONE"
+        }
+      ]
+    },
+    "w28-s4": {
+      "savedManifestEntries": 1,
+      "uniqueHashedImages": 1,
+      "entries": [
+        {
+          "manifest": "docs/preproduction/held-candidates/december-16/manifest.json",
+          "image": "w28-s4.png",
+          "sha256": "d5a21a442887edb20ade632ca599286ee0266a01cf9b888243790d87dd43a57b",
+          "disposition": "NONE"
+        }
+      ]
+    },
+    "w29-s2": {
+      "savedManifestEntries": 1,
+      "uniqueHashedImages": 1,
+      "entries": [
+        {
+          "manifest": "docs/preproduction/held-candidates/december-16/manifest.json",
+          "image": "w29-s2.png",
+          "sha256": "bbb411f2a518f7ec59f496d811d04ff8e74b9a0c73866d54f10bcfc43a79c90b",
+          "disposition": "NONE"
+        }
+      ]
+    },
+    "w29-s3": {
+      "savedManifestEntries": 1,
+      "uniqueHashedImages": 1,
+      "entries": [
+        {
+          "manifest": "docs/preproduction/held-candidates/navigation-december-16/manifest.json",
+          "image": "w29-s3.png",
+          "sha256": "f7ddf98934812d02cc3c99943937b1af0f449b2d1cd1ecc96477fe9c0e0333ff",
+          "disposition": "NONE"
+        }
+      ]
+    },
+    "w29-s7": {
+      "savedManifestEntries": 1,
+      "uniqueHashedImages": 1,
+      "entries": [
+        {
+          "manifest": "docs/preproduction/held-candidates/december-16/manifest.json",
+          "image": "w29-s7.png",
+          "sha256": "643ded6404b54186445bb335721c6d56ac7f42b4e126fa3df29dfda7ec7c6f27",
+          "disposition": "NONE"
+        }
+      ]
+    },
+    "w30-s3": {
+      "savedManifestEntries": 1,
+      "uniqueHashedImages": 1,
+      "entries": [
+        {
+          "manifest": "docs/preproduction/held-candidates/december-16/manifest.json",
+          "image": "w30-s3.png",
+          "sha256": "13446b5abe9e6993a95a74c0b690ed95ce224871b8eaf0f99a5f6f1de61a251e",
+          "disposition": "NONE"
+        }
+      ]
+    },
+    "w30-s4": {
+      "savedManifestEntries": 1,
+      "uniqueHashedImages": 1,
+      "entries": [
+        {
+          "manifest": "docs/preproduction/held-candidates/december-16/manifest.json",
+          "image": "w30-s4.png",
+          "sha256": "4445ca7c931d92211bcf5da66b55f83b0b38a3f5db8168c9eea7c05e87e8e393",
+          "disposition": "NONE"
+        }
+      ]
+    },
+    "w30-s6": {
+      "savedManifestEntries": 1,
+      "uniqueHashedImages": 1,
+      "entries": [
+        {
+          "manifest": "docs/preproduction/held-candidates/december-16/manifest.json",
+          "image": "w30-s6.png",
+          "sha256": "acb95e2f7b29001361fbe7de8a0ebc65adeab7acf3ba6e310e17a8b9d5108d6c",
+          "disposition": "NONE"
+        }
+      ]
+    },
+    "w30-s7": {
+      "savedManifestEntries": 1,
+      "uniqueHashedImages": 1,
+      "entries": [
+        {
+          "manifest": "docs/preproduction/held-candidates/december-16/manifest.json",
+          "image": "w30-s7.png",
+          "sha256": "aa3b91abeb226735f8cd003ef4ba6b04738bd4d49fa4e5727d9e8616546da421",
+          "disposition": "NONE"
+        }
+      ]
+    },
+    "w31-s2": {
+      "savedManifestEntries": 1,
+      "uniqueHashedImages": 1,
+      "entries": [
+        {
+          "manifest": "docs/preproduction/held-candidates/navigation-december-17/manifest.json",
+          "image": "w31-s2.png",
+          "sha256": "04800c128b4242154722777458316a84da3092d79f816433ff900fa1a53d861b",
+          "disposition": "NONE"
+        }
+      ]
+    },
+    "w33-s6": {
+      "savedManifestEntries": 1,
+      "uniqueHashedImages": 1,
+      "entries": [
+        {
+          "manifest": "/Users/madhuram/projects/Loreverse-checkpoints/next-art-wave-20261217-08a/manifest.json",
+          "image": "w33-s6.png",
+          "sha256": "5837f96c6a0eeb4451bb330cb77ae91c3e320a01535a8e7176741e0ce9ddea3b",
+          "disposition": "NONE"
+        }
+      ]
+    },
+    "w33-s7": {
+      "savedManifestEntries": 1,
+      "uniqueHashedImages": 1,
+      "entries": [
+        {
+          "manifest": "docs/preproduction/held-candidates/navigation-december-17/manifest.json",
+          "image": "w33-s7.png",
+          "sha256": "d8a588c03a62ec5c516ae9e57551466918fa49fce2a16002818cd5b0c72aa562",
+          "disposition": "NONE"
+        }
+      ]
+    },
+    "w37-s2": {
+      "savedManifestEntries": 1,
+      "uniqueHashedImages": 1,
+      "entries": [
+        {
+          "manifest": "docs/preproduction/held-candidates/navigation-december-17/manifest.json",
+          "image": "w37-s2.png",
+          "sha256": "33a7ee80061ded6a053816ebed6c11cf630fb55602c60c41d4ff4d46f86b739a",
+          "disposition": "NONE"
+        }
+      ]
+    },
+    "w39.9-s1": {
+      "savedManifestEntries": 1,
+      "uniqueHashedImages": 1,
+      "entries": [
+        {
+          "manifest": "docs/preproduction/held-candidates/alternate-december-17d/manifest.json",
+          "image": "w39.9-s1.png",
+          "sha256": "31190fa684f10bf38025d54c7b583a3e9f46c89f84b3a486e1aea078a9b4f938",
+          "disposition": "NONE"
+        }
+      ]
+    },
+    "w4-8": {
+      "savedManifestEntries": 1,
+      "uniqueHashedImages": 1,
+      "entries": [
+        {
+          "manifest": "docs/preproduction/held-candidates/wave-k-hammer/manifest.json",
+          "image": "w4-8.png",
+          "sha256": "8b37b9e4c18083cd431516aff6273c2ef1003e5f07485e1761fd38c14cb9aa84",
+          "disposition": "NONE"
+        }
+      ]
+    },
+    "w4-9": {
+      "savedManifestEntries": 1,
+      "uniqueHashedImages": 1,
+      "entries": [
+        {
+          "manifest": "docs/preproduction/held-candidates/wave-p-bifrost/manifest.json",
+          "image": "w4-9.png",
+          "sha256": "259458afbbe1ab2efc812c5288d26a3cd2c23675304f2ee7176f347578f70f34",
+          "disposition": "NONE"
+        }
+      ]
+    },
+    "w4-s3": {
+      "savedManifestEntries": 1,
+      "uniqueHashedImages": 1,
+      "entries": [
+        {
+          "manifest": "docs/preproduction/held-candidates/wave-h-diner/manifest.json",
+          "image": "w4-s3.png",
+          "sha256": "b2bdeaac8cd505467766d675b8dcdf6f4f1dd2326452d38916c0a99b004860a2",
+          "disposition": "NONE"
+        }
+      ]
+    },
+    "w4-s5": {
+      "savedManifestEntries": 1,
+      "uniqueHashedImages": 1,
+      "entries": [
+        {
+          "manifest": "docs/preproduction/held-candidates/wave-j-crater/manifest.json",
+          "image": "w4-s5.png",
+          "sha256": "0a8b16afa638e1f6fdf76a28cb15fb9ad64bdaaa222d984ff2a09c3d1aa3f8d6",
+          "disposition": "NONE"
+        }
+      ]
+    },
+    "w40.2-s1": {
+      "savedManifestEntries": 1,
+      "uniqueHashedImages": 1,
+      "entries": [
+        {
+          "manifest": "docs/preproduction/held-candidates/alternate-december-17/manifest.json",
+          "image": "w40.2-s1.png",
+          "sha256": "daafe37e933b0b82938e320afbd6fce95becff68c478aa7ee1cb3a4e02ceb264",
+          "disposition": "NONE"
+        }
+      ]
+    },
+    "w40.3-s1": {
+      "savedManifestEntries": 1,
+      "uniqueHashedImages": 1,
+      "entries": [
+        {
+          "manifest": "/Users/madhuram/projects/Loreverse-checkpoints/next-art-wave-20261217-07a/manifest.json",
+          "image": "w40.3-s1.png",
+          "sha256": "5c010c966084347dda3b456d0fb49199349160aadad29ebe05cd2fa8217c85ba",
+          "disposition": "NONE"
+        }
+      ]
+    },
+    "w40.5-5": {
+      "savedManifestEntries": 1,
+      "uniqueHashedImages": 1,
+      "entries": [
+        {
+          "manifest": "docs/preproduction/held-candidates/alternate-december-17c/manifest.json",
+          "image": "w40.5-5.png",
+          "sha256": "6fd0bcf265e55895ff69c2c164b792e0353178b23e3ce3be258d7952c2acd346",
+          "disposition": "NONE"
+        }
+      ]
+    },
+    "w41.5-3": {
+      "savedManifestEntries": 1,
+      "uniqueHashedImages": 1,
+      "entries": [
+        {
+          "manifest": "docs/preproduction/held-candidates/alternate-december-17/manifest.json",
+          "image": "w41.5-3.png",
+          "sha256": "3bc7ece8dc65b78ff2a45e13c96b7cfcd1e8751bb1d6f05eba647d502d4f275a",
+          "disposition": "NONE"
+        }
+      ]
+    },
+    "w42.3-1": {
+      "savedManifestEntries": 1,
+      "uniqueHashedImages": 1,
+      "entries": [
+        {
+          "manifest": "docs/preproduction/held-candidates/alternate-december-17/manifest.json",
+          "image": "w42.3-1.png",
+          "sha256": "3182546965fc38b83023603206441aefd907eb6c75d86c3cbff81b62a966303c",
+          "disposition": "NONE"
+        }
+      ]
+    },
+    "w43.5-3": {
+      "savedManifestEntries": 1,
+      "uniqueHashedImages": 1,
+      "entries": [
+        {
+          "manifest": "docs/preproduction/held-candidates/alternate-december-17/manifest.json",
+          "image": "w43.5-3.png",
+          "sha256": "32e9274265b393b8ab3b60fbc00b0832d801325606b0ed43a804eac61a307641",
+          "disposition": "NONE"
+        }
+      ]
+    },
+    "w48.3-s1": {
+      "savedManifestEntries": 1,
+      "uniqueHashedImages": 1,
+      "entries": [
+        {
+          "manifest": "docs/preproduction/held-candidates/alternate-december-17/manifest.json",
+          "image": "w48.3-s1.png",
+          "sha256": "101bd10717f2c54d9a3b150435cd598a9064843654894695a7bbf789b565845f",
+          "disposition": "NONE"
+        }
+      ]
+    },
+    "w49.1-s1": {
+      "savedManifestEntries": 1,
+      "uniqueHashedImages": 1,
+      "entries": [
+        {
+          "manifest": "docs/preproduction/held-candidates/navigation-december-17b/manifest.json",
+          "image": "w49.1-s1.png",
+          "sha256": "ceea4c38b29f52c8edd2b2d6a6cf9a9abb9cbc96d5d48150ef1827ba060d27ae",
+          "disposition": "NONE"
+        }
+      ]
+    },
+    "w49.3-s1": {
+      "savedManifestEntries": 1,
+      "uniqueHashedImages": 1,
+      "entries": [
+        {
+          "manifest": "docs/preproduction/held-candidates/navigation-december-17b/manifest.json",
+          "image": "w49.3-s1.png",
+          "sha256": "628d2bc7e0983100ff0f5f6306ee5028888ab356c458900a91493bb752f60c60",
+          "disposition": "NONE"
+        }
+      ]
+    },
+    "w49.5-s1": {
+      "savedManifestEntries": 1,
+      "uniqueHashedImages": 1,
+      "entries": [
+        {
+          "manifest": "docs/preproduction/held-candidates/navigation-december-17c/manifest.json",
+          "image": "w49.5-s1.png",
+          "sha256": "51b29662bdf75418b345075422dcac361b5fd1653b6c5408d0895b76641ebdec",
+          "disposition": "NONE"
+        }
+      ]
+    },
+    "w5-s6": {
+      "savedManifestEntries": 1,
+      "uniqueHashedImages": 1,
+      "entries": [
+        {
+          "manifest": "docs/preproduction/held-candidates/wave-i-shield/manifest.json",
+          "image": "w5-s6.png",
+          "sha256": "aee40daed63efaca9e92fc3cb308fea772ca9c2f6e5b15464e5a3b792361cc45",
+          "disposition": "NONE"
+        }
+      ]
+    },
+    "w52.2-1": {
+      "savedManifestEntries": 1,
+      "uniqueHashedImages": 1,
+      "entries": [
+        {
+          "manifest": "docs/preproduction/held-candidates/alternate-december-17c/manifest.json",
+          "image": "w52.2-1.png",
+          "sha256": "bab6f7ec32134f47eeab97fb5de63edf468ad8aa35b9e3c3caad6d4f5bebc09b",
+          "disposition": "NONE"
+        }
+      ]
+    },
+    "w52.6-s1": {
+      "savedManifestEntries": 1,
+      "uniqueHashedImages": 1,
+      "entries": [
+        {
+          "manifest": "docs/preproduction/held-candidates/navigation-december-17b/manifest.json",
+          "image": "w52.6-s1.png",
+          "sha256": "2bbb291a8e9f23f7f7d4f9e9b990bb28c082f935141df5aaf82114d82365b242",
+          "disposition": "NONE"
+        }
+      ]
+    },
+    "w53.9-3": {
+      "savedManifestEntries": 1,
+      "uniqueHashedImages": 1,
+      "entries": [
+        {
+          "manifest": "docs/preproduction/held-candidates/navigation-december-17d/manifest.json",
+          "image": "w53.9-3.png",
+          "sha256": "9a3213e12a5ae8d5a86575ca3e698d77b3abba6a3e920ba1603a3e991a463da7",
+          "disposition": "NONE"
+        }
+      ]
+    },
+    "w55-s2": {
+      "savedManifestEntries": 1,
+      "uniqueHashedImages": 1,
+      "entries": [
+        {
+          "manifest": "docs/preproduction/held-candidates/navigation-december-17b/manifest.json",
+          "image": "w55-s2.png",
+          "sha256": "234d7f92ecb10bbea871a3d947b6255ddc75f1587297166f189ab47b3cc14c96",
+          "disposition": "NONE"
+        }
+      ]
+    },
+    "w56-s4": {
+      "savedManifestEntries": 1,
+      "uniqueHashedImages": 1,
+      "entries": [
+        {
+          "manifest": "/Users/madhuram/projects/Loreverse-checkpoints/next-art-wave-20261217-08a/manifest.json",
+          "image": "w56-s4.png",
+          "sha256": "075610b473b54a415edabf71ffd781ee8ea86f8e6a630575b809722c442338d5",
+          "disposition": "NONE"
+        }
+      ]
+    },
+    "w57-s5": {
+      "savedManifestEntries": 2,
+      "uniqueHashedImages": 1,
+      "entries": [
+        {
+          "manifest": "docs/preproduction/held-candidates/navigation-december-17e/manifest.json",
+          "image": "w57-s5.png",
+          "sha256": "8003c6322a0632b5336b0885ffc8d95fcb3326282f8adf926dd712c2aaf7ba8e",
+          "disposition": "NONE"
+        },
+        {
+          "manifest": "docs/preproduction/held-candidates/navigation-december-17f/manifest.json",
+          "image": "w57-s5.png",
+          "sha256": "8003c6322a0632b5336b0885ffc8d95fcb3326282f8adf926dd712c2aaf7ba8e",
+          "disposition": "NONE"
+        }
+      ]
+    },
+    "w58-s3": {
+      "savedManifestEntries": 1,
+      "uniqueHashedImages": 1,
+      "entries": [
+        {
+          "manifest": "docs/preproduction/held-candidates/alternate-december-17b/manifest.json",
+          "image": "w58-s3.png",
+          "sha256": "70494f3b72e7fa5763c75f5337ebb66543c885f07112cb4d4b1e44d021975cd6",
+          "disposition": "NONE"
+        }
+      ]
+    },
+    "w6-1": {
+      "savedManifestEntries": 1,
+      "uniqueHashedImages": 1,
+      "entries": [
+        {
+          "manifest": "docs/preproduction/held-candidates/wave-t-cube/manifest.json",
+          "image": "w6-1.png",
+          "sha256": "95224a3c5749e08ec29c100176e8765279c244fe1c252d19c0e8a15116deb08d",
+          "disposition": "NONE"
+        }
+      ]
+    },
+    "w6-12": {
+      "savedManifestEntries": 1,
+      "uniqueHashedImages": 1,
+      "entries": [
+        {
+          "manifest": "docs/preproduction/held-candidates/wave-n-portal/manifest.json",
+          "image": "w6-12.png",
+          "sha256": "aba2af6afe4233dcba69de68a139cb8b9801ffb7cbacb7eef361fa09525f45f7",
+          "disposition": "NONE"
+        }
+      ]
+    },
+    "w6-3": {
+      "savedManifestEntries": 1,
+      "uniqueHashedImages": 1,
+      "entries": [
+        {
+          "manifest": "docs/preproduction/held-candidates/wave-m-capture/manifest.json",
+          "image": "w6-3.png",
+          "sha256": "5d8eeb5d3bbf9183dbddfc5081f765158556afbe39a045af850d13ffa3171137",
+          "disposition": "NONE"
+        }
+      ]
+    },
+    "w6-5": {
+      "savedManifestEntries": 1,
+      "uniqueHashedImages": 1,
+      "entries": [
+        {
+          "manifest": "docs/preproduction/held-candidates/wave-u-transform/manifest.json",
+          "image": "w6-5.png",
+          "sha256": "5a57cb57445365addfe0f1e6e46930d51c201e754fec4b5041937c11f3501236",
+          "disposition": "NONE"
+        }
+      ]
+    },
+    "w62-s3": {
+      "savedManifestEntries": 1,
+      "uniqueHashedImages": 1,
+      "entries": [
+        {
+          "manifest": "docs/preproduction/held-candidates/alternate-december-17b/manifest.json",
+          "image": "w62-s3.png",
+          "sha256": "f5dcff6cf8b0602ef71583b1d2c5fb99f89d3b422b977421ce35691af3261236",
+          "disposition": "NONE"
+        }
+      ]
+    },
+    "w65-s4": {
+      "savedManifestEntries": 1,
+      "uniqueHashedImages": 1,
+      "entries": [
+        {
+          "manifest": "/Users/madhuram/projects/Loreverse-checkpoints/next-art-wave-20261217-07a/manifest.json",
+          "image": "w65-s4.png",
+          "sha256": "95aba7a00ea0b263cc4eee228470059caf53a706e23ef9a399399070933642a6",
+          "disposition": "NONE"
+        }
+      ]
+    },
+    "w70-s1": {
+      "savedManifestEntries": 1,
+      "uniqueHashedImages": 1,
+      "entries": [
+        {
+          "manifest": "/Users/madhuram/projects/Loreverse-checkpoints/next-art-wave-20261217-07b/manifest.json",
+          "image": "w70-s1.png",
+          "sha256": "017665f19b72dee1b9e2641ff3aef6320a8ec9e8add5b303184d6ba64965a9c9",
+          "disposition": "HOLD_SOURCE_FIDELITY_REVIEW"
+        }
+      ]
+    },
+    "w70-s2": {
+      "savedManifestEntries": 2,
+      "uniqueHashedImages": 2,
+      "entries": [
+        {
+          "manifest": "docs/preproduction/held-candidates/alternate-december-17d/manifest.json",
+          "image": "w70-s2.png",
+          "sha256": "e6a29df441c1c58f4f102e4985138138b1aa9a1cb5c961e7e959d0358a2bd84f",
+          "disposition": "NONE"
+        },
+        {
+          "manifest": "docs/preproduction/held-candidates/navigation-december-17e/manifest.json",
+          "image": "w70-s2.png",
+          "sha256": "4bb07252d139973e6cdfa2781935d6a6847a7a3bf1a302721ff87ceb9f2e3068",
+          "disposition": "NONE"
+        }
+      ]
+    },
+    "w72-2": {
+      "savedManifestEntries": 1,
+      "uniqueHashedImages": 1,
+      "entries": [
+        {
+          "manifest": "docs/preproduction/held-candidates/navigation-december-17d/manifest.json",
+          "image": "w72-2.png",
+          "sha256": "8ae4e3e04ffa9c92a705bbba16b9276be7feda84d046031b2948ea96842cceea",
+          "disposition": "NONE"
+        }
+      ]
+    },
+    "w77-s5": {
+      "savedManifestEntries": 1,
+      "uniqueHashedImages": 1,
+      "entries": [
+        {
+          "manifest": "docs/preproduction/held-candidates/alternate-december-17c/manifest.json",
+          "image": "w77-s5.png",
+          "sha256": "745e56a5161169caf27382fb28a6fe3d7878bb10bb6dc3933f17eae506814b7d",
+          "disposition": "NONE"
+        }
+      ]
+    },
+    "w79.7-s1": {
+      "savedManifestEntries": 1,
+      "uniqueHashedImages": 1,
+      "entries": [
+        {
+          "manifest": "docs/preproduction/held-candidates/navigation-december-17c/manifest.json",
+          "image": "w79.7-s1.png",
+          "sha256": "5a4ff3ef8c72bd572fab170b7e444a50239f7aae2f8303ca4a17e236af32f9e7",
+          "disposition": "NONE"
+        }
+      ]
+    },
+    "w8-s6": {
+      "savedManifestEntries": 1,
+      "uniqueHashedImages": 1,
+      "entries": [
+        {
+          "manifest": "docs/preproduction/held-candidates/wave-v-neutral-hammer/manifest.json",
+          "image": "w8-s6.png",
+          "sha256": "3ee3ce5f7d253348b505e2f1f9258229f1897664b457dae22783b57631006dce",
+          "disposition": "NONE"
+        }
+      ]
+    },
+    "w81-s5": {
+      "savedManifestEntries": 1,
+      "uniqueHashedImages": 1,
+      "entries": [
+        {
+          "manifest": "docs/preproduction/held-candidates/navigation-december-17d/manifest.json",
+          "image": "w81-s5.png",
+          "sha256": "1a0477fbd132e9ff18d569120caf664194f1783a8b1871b27920bbb8d3989139",
+          "disposition": "NONE"
+        }
+      ]
+    },
+    "w83-s2": {
+      "savedManifestEntries": 1,
+      "uniqueHashedImages": 1,
+      "entries": [
+        {
+          "manifest": "/Users/madhuram/projects/Loreverse-checkpoints/next-art-wave-20261217-07b/manifest.json",
+          "image": "w83-s2.png",
+          "sha256": "0bf3d664ae937278516b1b6b04f33cc8abd2888549808f9b268f1f60eaec0290",
+          "disposition": "HOLD_SOURCE_FIDELITY_REVIEW"
+        }
+      ]
+    },
+    "w83-s5": {
+      "savedManifestEntries": 1,
+      "uniqueHashedImages": 1,
+      "entries": [
+        {
+          "manifest": "/Users/madhuram/projects/Loreverse-checkpoints/next-art-wave-20261217-08b/manifest.json",
+          "image": "w83-s5.png",
+          "sha256": "66f05c7ad586b7731026f70255589894d580075d65a154b16744263bf74ee566",
+          "disposition": "PROPOSED_DIRECTION_HOLD"
+        }
+      ]
+    },
+    "w9-s2": {
+      "savedManifestEntries": 1,
+      "uniqueHashedImages": 1,
+      "entries": [
+        {
+          "manifest": "/Users/madhuram/projects/Loreverse-checkpoints/next-art-wave-20261217-09c/manifest.json",
+          "image": "w9-s2.png",
+          "sha256": "6e95724b7cfe57744dd6743fb37a3e35c2cc724229200dcaf927978a4142c1b9",
+          "disposition": "NONE"
+        }
+      ]
+    },
+    "w9-s5": {
+      "savedManifestEntries": 1,
+      "uniqueHashedImages": 1,
+      "entries": [
+        {
+          "manifest": "docs/preproduction/held-candidates/wave-q-overpass/manifest.json",
+          "image": "w9-s5.png",
+          "sha256": "8635af1bc198a2c914f8fc70bee8c977ba7f4f76d39fae3a37a7a55a49d74697",
+          "disposition": "NONE"
+        }
+      ]
+    },
+    "what1.2-s1": {
+      "savedManifestEntries": 2,
+      "uniqueHashedImages": 1,
+      "entries": [
+        {
+          "manifest": "docs/preproduction/held-candidates/navigation-december-17e/manifest.json",
+          "image": "what1.2-s1.png",
+          "sha256": "12acf723edfc179618b3460530ca21eef4bc8db0296cd36ffcaadd5a3fb7d5e7",
+          "disposition": "NONE"
+        },
+        {
+          "manifest": "docs/preproduction/held-candidates/navigation-december-17f/manifest.json",
+          "image": "what1.2-s1.png",
+          "sha256": "12acf723edfc179618b3460530ca21eef4bc8db0296cd36ffcaadd5a3fb7d5e7",
+          "disposition": "NONE"
+        }
+      ]
+    }
+  },
+  "limitations": [
+    "This counts distinct hashes recorded in preserved manifests, not total image-generation attempts.",
+    "Failed requests, overwritten outputs, and discarded candidates without manifests are not observable.",
+    "A saved image count does not establish source fidelity, image quality, rights, or approval.",
+    "Images remain held unless a separate approval record states otherwise."
+  ]
+}

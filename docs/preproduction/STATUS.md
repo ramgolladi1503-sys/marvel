@@ -21,6 +21,8 @@ The [private production review](../../cinematic/production-review.html) links so
 
 The current spatial studies do not meet the supplied reference quality. Geometry and browser captures demonstrate rendering and interaction only. Legacy 2D artwork and framing remain separately labeled. No captured frame establishes canonical location fidelity or permission to publish. No final website production or deployment is authorized.
 
+The [candidate history audit](CANDIDATE_HISTORY_AUDIT.json) covers 71 scene IDs with saved images in the preserved held-candidate and checkpoint manifests. Seventy have one distinct saved image and one has two; none has five or more. This counts preserved files, not provider attempts, so unrecorded or failed generations cannot be inferred. Recent held scenes also reuse the same still across establish, approach and hold slots, which does not constitute three distinct shots. All candidates remain unapproved.
+
 The [opening stage test](qa/OPENING_STAGE_TEST.json) records desktop and mobile framebuffer checks and the animated and reduced-motion routes. The [street comparison test](qa/street-state-comparison/manifest.json) records two aligned interpretive states. The hospital balcony and Hong Kong street remain held architectural studies with no approved performances or reconstruction animation.
 
 This checkpoint adds no runtime configuration keys. The existing CHROME_PATH override selects Chrome for browser tests. Reproduce the opening test with the QA Python environment and run studies/test_street_comparison.py for the street comparison. Review the captures locally before promoting any study.

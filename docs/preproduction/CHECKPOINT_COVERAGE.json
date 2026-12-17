@@ -1,0 +1,30 @@
+{
+  "status": "HOLD",
+  "founderApproval": "PENDING",
+  "source": {
+    "R15Events": 2139,
+    "provisionalSceneEvents": 425
+  },
+  "checkpointStudies": {
+    "playableHeld": 190,
+    "provisionalWithoutStudy": 235,
+    "excludedOtherSourcePolicy": 8,
+    "productionApproved": 0,
+    "reviewIndex": "CHECKPOINT_REVIEW_INDEX.json"
+  },
+  "reviewShellNavigation": {
+    "declaredEdges": 107,
+    "desktopAndMobileChecks": 214,
+    "passedChecks": 214,
+    "allDestinationsLoaded": true,
+    "evidence": "qa/SCREEN_NAVIGATION_BROWSER.json",
+    "productionEdgesCertified": 0
+  },
+  "blockedSourceIDs": 36,
+  "limitations": [
+    "Checkpoint studies are interpretive 2D compositions and do not establish character likeness, canonical location, rights or approval.",
+    "Framing motion uses crops of still images and is not spatial camera movement.",
+    "Review-shell navigation does not certify production application routes.",
+    "Genuine event-level WebGL coverage, independent visual approval and founder approval remain incomplete."
+  ]
+}
