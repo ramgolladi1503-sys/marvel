@@ -2,12 +2,36 @@
   "status": "INVENTORY_ONLY",
   "generatedAt": "2026-12-18",
   "scope": "Preserved manifests under indexed held candidates and next-art-wave checkpoint folders",
-  "manifestsScanned": 455,
-  "sourceEventsWithSavedCandidates": 145,
-  "sourceEventsWithOneSavedImage": 140,
+  "manifestsScanned": 461,
+  "sourceEventsWithSavedCandidates": 149,
+  "sourceEventsWithOneSavedImage": 144,
   "sourceEventsWithMultipleDistinctSavedImages": 5,
   "sourceEventsWithFiveOrMoreDistinctSavedImages": 0,
   "sourceEvents": {
+    "w1-1": {
+      "savedManifestEntries": 1,
+      "uniqueHashedImages": 1,
+      "entries": [
+        {
+          "manifest": "docs/preproduction/held-candidates/non-indexed-20261218-c6/manifest.json",
+          "image": "w1-1.png",
+          "sha256": "108930b37ef5052ee18e0fed867aed3625517ed27e431c0f61b1507a5f4cbf4e",
+          "disposition": "NONE"
+        }
+      ]
+    },
+    "w1-2": {
+      "savedManifestEntries": 1,
+      "uniqueHashedImages": 1,
+      "entries": [
+        {
+          "manifest": "docs/preproduction/held-candidates/non-indexed-20261218-c6/manifest.json",
+          "image": "w1-2.png",
+          "sha256": "1ef07897436a52d2bfb9885ad6156a805c37f449019b6b745db50d1008d55f37",
+          "disposition": "NONE"
+        }
+      ]
+    },
     "w10-1": {
       "savedManifestEntries": 1,
       "uniqueHashedImages": 1,
@@ -842,6 +866,18 @@
         }
       ]
     },
+    "w41.4-s1": {
+      "savedManifestEntries": 1,
+      "uniqueHashedImages": 1,
+      "entries": [
+        {
+          "manifest": "docs/preproduction/held-candidates/20261218-scene-w41.4-s1/manifest.json",
+          "image": "w41.4-s1.png",
+          "sha256": "a40b9f20bd0b7efb622d957262d728c798087a79a46aba78ad2af812a79483e6",
+          "disposition": "NONE"
+        }
+      ]
+    },
     "w41.5-3": {
       "savedManifestEntries": 1,
       "uniqueHashedImages": 1,
@@ -1528,6 +1564,18 @@
           "manifest": "docs/preproduction/held-candidates/20261218-art-wave-8/manifest.json",
           "image": "w69-6.png",
           "sha256": "eaf21e1c1e807db8eab1b2c96d9a066860b3ecb0b2ef8c337c58f1b3bcbf0bfe",
+          "disposition": "NONE"
+        }
+      ]
+    },
+    "w7-s5": {
+      "savedManifestEntries": 1,
+      "uniqueHashedImages": 1,
+      "entries": [
+        {
+          "manifest": "docs/preproduction/held-candidates/non-indexed-20261218-c5/manifest.json",
+          "image": "w7-s5.png",
+          "sha256": "2104f803d56be6c527fbe5357a27515241a389ed6f3d2e885d8902e3ed1a27e0",
           "disposition": "NONE"
         }
       ]
