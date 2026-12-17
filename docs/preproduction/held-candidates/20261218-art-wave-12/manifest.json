@@ -1,0 +1,259 @@
+{
+  "scope": "Private candidate package; source fidelity, rights and founder approval remain open.",
+  "records": [
+    {
+      "eventId": "w28-12",
+      "file": "w28-12.png",
+      "sha256": "9553b808e86a2473c2ed5f890b0dd3274f9998437f94daab5e1e876948cbad7a",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "source": {
+        "id": "w28-12",
+        "unit": "w28",
+        "title": "Doctor Strange in the Multiverse of Madness",
+        "kind": "recap",
+        "order": 12,
+        "observation_index": null,
+        "source_detail": "Wanda destroys the Darkhold",
+        "source_cue": null,
+        "source_page": 38,
+        "plot_source": "https://en.wikipedia.org/wiki/Doctor_Strange_in_the_Multiverse_of_Madness#Plot",
+        "location": "Mount Wundagore · Mountain shrine",
+        "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+        "model_status": "MANIFEST_ANCHOR_STUDY",
+        "primary_asset": "wundagore",
+        "related_props": [],
+        "other_associated_assets": [],
+        "manifest_asset_associations": [
+          "wundagore"
+        ],
+        "preview": "qa/wundagore.png",
+        "visible_set_policy": "Existing environment/asset study wundagore; event-specific staging, continuity and locator require review.",
+        "opening_frame": "Establish an uncluttered, respectful wide frame. Proposed context: Mount Wundagore · Mountain shrine.",
+        "camera_movement": "Slow down and settle; avoid spectacle and unsupported reenactment. R5 blocking direction: Stable wide with environmental context; slow push or fixed eye-level hold for “Wanda destroys the Darkhold”; hold silence; separate later consequence from source event.",
+        "hold_frame": "Use a static consequence annotation after reveal, then leave room for a quiet pause. Source focus: Wanda destroys the Darkhold.",
+        "atmosphere": "Reduce motion and ambient sound; no gore or strobing.",
+        "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+        "exit_transition": "End of this sequence. Offer return to chapter, companion gallery or independently allowed cross-story connection.",
+        "build_requirements": "Review anchor, verify scale and sightlines; add event-specific acting, props, animation and before/after geometry as applicable.",
+        "source_links": [
+          {
+            "target": "w82.8-s1",
+            "relationship": "cross_story_editorial",
+            "reason": "The collapse at Wundagore supplies the location for the later credits scene.",
+            "target_unit": "w82.8",
+            "target_title": "VisionQuest • S1 E08 / Forever",
+            "gate": "independent_title_permission",
+            "transition": "explicit labeled connection; no auto-travel"
+          }
+        ],
+        "next": null,
+        "previous": "w28-11",
+        "return": "w28",
+        "camera_blocking": {
+          "style": "Loss / consequence",
+          "duration_seconds": 6.0,
+          "easing": "smoothstep",
+          "lens_fov_deg": 47,
+          "keyframes": [
+            {
+              "time": 0,
+              "azimuth_rad": 0.35,
+              "elevation_rad": 0.18,
+              "distance_radius": 2.2,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 3.9000000000000004,
+              "azimuth_rad": 0.22,
+              "elevation_rad": 0.12,
+              "distance_radius": 1.42,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 6.0,
+              "azimuth_rad": 0.22,
+              "elevation_rad": 0.12,
+              "distance_radius": 1.42,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+          "reduced_motion": "Cut directly to final keyframe."
+        },
+        "shot_beats": [
+          {
+            "phase": "Establish",
+            "start": 0,
+            "end": 1.5
+          },
+          {
+            "phase": "Approach / focus",
+            "start": 1.5,
+            "end": 3.9
+          },
+          {
+            "phase": "Hold for visitor",
+            "start": 3.9,
+            "end": 6.0
+          }
+        ],
+        "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+        "camera_executable_status": "NOT_CERTIFIED_SEMANTIC_LOCATOR_OR_PATH",
+        "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+        "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+        "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+        "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+      },
+      "existingArtworkSha256": [],
+      "replacementReviewRequired": false,
+      "prompt": "Create a non-graphic cinematic stylized 3D digital diorama inspired by the source beat “Wanda destroys the Darkhold,” set as an interpretive Mount Wundagore mountain shrine study, not an exact film location or frame. Center a closed ancient unmarked book on a floating circular cutaway platform. Show the book quietly breaking into small luminous fragments and soft gold-cyan motes, fading into calm light; no flame, smoke, injury, people, violence, or threatening imagery. Sculpted stone shrine fragments and a restrained mountain ledge establish the supplied setting without claiming exact architecture. Crisp cyan and gold glowing platform rim, smooth sculptural detail, dramatic studio rim lighting, pure solid #050811 backdrop, centered sharp composition. No letters, readable text, symbols, runes, flags or national symbols (especially Pakistani), logos, watermarks, actor likeness, or copied film frame.",
+      "visualReview": "Independent exact-byte review: unmarked closed book breaks into quiet light, fitting “Wanda destroys the Darkhold.” No text, runes, flags, national symbols, logos, or watermark observed. Shrine and action are interpretive; source fidelity, rights, approval remain open.",
+      "limitations": "Interpretive candidate only; source fidelity, rights and founder approval remain open.",
+      "checkpoint": "next-art-wave-20261218-w28-12",
+      "status": "CANDIDATE_REVIEW_REQUIRED",
+      "approval": "NONE"
+    },
+    {
+      "eventId": "w30-3",
+      "file": "w30-3.png",
+      "sha256": "507153f1bced22eb8d21b46044f891469e4343c5c129194f13cf47eed0e18585",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "source": {
+        "id": "w30-3",
+        "unit": "w30",
+        "title": "Black Panther: Wakanda Forever",
+        "kind": "recap",
+        "order": 3,
+        "observation_index": null,
+        "source_detail": "Namor confronts Ramonda",
+        "source_cue": null,
+        "source_page": 40,
+        "plot_source": "https://en.wikipedia.org/wiki/Black_Panther:_Wakanda_Forever#Plot",
+        "location": "Coastal confrontation context",
+        "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+        "model_status": "AUTHORED_STUDY",
+        "primary_asset": "wakanda_coast",
+        "related_props": [],
+        "other_associated_assets": [],
+        "manifest_asset_associations": [
+          "wakanda_coast"
+        ],
+        "preview": "qa/wakanda_coast.png",
+        "visible_set_policy": "Existing environment/asset study wakanda_coast; event-specific staging, continuity and locator require review.",
+        "opening_frame": "Establish the full context with a readable horizon and one quiet focal zone. Proposed context: Coastal confrontation context.",
+        "camera_movement": "Arc gently toward the evidence zone; stop before revealing its annotation. R5 blocking direction: Low shoreline view, lateral move toward meeting point.",
+        "hold_frame": "Keep a single visible marker and pause; no inferred character movement. Source focus: Namor confronts Ramonda.",
+        "atmosphere": "Neutral ambience appropriate to a reviewed set; no film score.",
+        "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+        "exit_transition": "Next → w30-4. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination).",
+        "build_requirements": "Ramonda/Namor blocking, location-specific layout.",
+        "source_links": [
+          {
+            "target": "w30-4",
+            "relationship": "next_in_recap",
+            "reason": null,
+            "target_unit": "w30",
+            "target_title": "Black Panther: Wakanda Forever",
+            "gate": "current_title_permission",
+            "transition": "explicit labeled connection; no auto-travel"
+          }
+        ],
+        "next": "w30-4",
+        "previous": "w30-2",
+        "return": "w30",
+        "camera_blocking": {
+          "style": "Observation / context",
+          "duration_seconds": 4.5,
+          "easing": "smoothstep",
+          "lens_fov_deg": 47,
+          "keyframes": [
+            {
+              "time": 0,
+              "azimuth_rad": 0.65,
+              "elevation_rad": 0.42,
+              "distance_radius": 2.35,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 2.9250000000000003,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 4.5,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+          "reduced_motion": "Cut directly to final keyframe."
+        },
+        "shot_beats": [
+          {
+            "phase": "Establish",
+            "start": 0,
+            "end": 1.12
+          },
+          {
+            "phase": "Approach / focus",
+            "start": 1.12,
+            "end": 2.93
+          },
+          {
+            "phase": "Hold for visitor",
+            "start": 2.93,
+            "end": 4.5
+          }
+        ],
+        "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+        "camera_executable_status": "NOT_CERTIFIED_SEMANTIC_LOCATOR_OR_PATH",
+        "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+        "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+        "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+        "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+      },
+      "existingArtworkSha256": [],
+      "replacementReviewRequired": false,
+      "prompt": "Stylized cinematic 3D digital diorama for the source beat “Namor confronts Ramonda” (Black Panther: Wakanda Forever). Depict only a restrained, nonviolent coastal meeting tableau: two anonymous adult figures standing at a clear respectful distance on a simple shoreline, facing one another, calm posture, no physical contact. Do not depict recognizable actors, costumes, weapons, confrontation action, exact shoreline layout, or assert a canonical location. Use a floating circular cutaway platform with crisp cyan and gold glowing rim edges, elegant simplified coast geometry, calm sea, smooth sculpting, dramatic cyan/gold studio rim lighting. Centered on pure solid #050811 background, sharp focus, premium 3D UI asset aesthetic. No flags or national symbols of any kind (especially no Pakistani flag), text, logos, watermarks, labels, or copied film frame. Wide 3:2 composition.",
+      "visualReview": "Independent exact-byte review: nonviolent shoreline meeting fits “Namor confronts Ramonda.” No flags, text, logos, or watermarks observed. Clothing and coastal staging are interpretive; source fidelity, rights, approval remain open.",
+      "limitations": "Interpretive candidate only; source fidelity, rights and founder approval remain open.",
+      "checkpoint": "next-art-wave-20261218-w30-3",
+      "status": "CANDIDATE_REVIEW_REQUIRED",
+      "approval": "NONE"
+    }
+  ]
+}
