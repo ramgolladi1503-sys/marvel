@@ -10,7 +10,7 @@ The [private production review](../../cinematic/production-review.html) links so
 |---|---|---|
 | S0.1 | PARTIAL | Five archives, three source files and 86 inherited GLBs match the source lock. Source fidelity, rights and visual review remain open. |
 | S0.2 | PARTIAL | 36 held desktop and mobile compositions and 107 tested review-shell routes. Screens 01–03 include a WebGL opening stage and entry choices. Screens 06–11 use available held world geometry, camera approach and responsive controls. Remaining cinematic transitions and screen approval remain open. |
-| S0.3 | HOLD | 2,139 events and 6,417 panel slots indexed. 48 events have stored WebGL evidence. None approved. |
+| S0.3 | HOLD | 2,139 events and 6,417 panel slots indexed. Current image audit: 1,157 events with image candidates, 982 without, 3,471 proposed frame associations and zero approved panels. 48 events have stored WebGL evidence. None approved. |
 | S0.4 | HOLD | The 86 inherited models have structural identity checks. Source-specific visual improvement and full model review remain open. New editable studies are provisional. |
 | S0.5 | PARTIAL | Opening overview and scoped scene cameras support interaction. Complete scene-specific choreography and transitions remain open. |
 | S0.6 | PARTIAL | Private review tools and linked event records exist. Full approved visual and sound programme remains open. |
@@ -19,9 +19,13 @@ The [private production review](../../cinematic/production-review.html) links so
 
 ## Evidence limits
 
+### Current image checkpoint · 2026-12-18
+
+The latest hash-verified index contains image candidates for 1,159/2,139 events (54.2%). This is 61.4% of the 1,888-event image target, with 729 more event candidates needed to reach it. The index contains 1,199 image records across those events; 40 are alternatives and do not add event coverage. The 6,417 required storyboard slots have 3,477 proposed framing associations and 2,940 without a frame. All 1,159 events remain on source-fidelity hold; approved panels: 0; production release: false. The corrected wave 9 and the following one- and two-image batches passed source/hash integrity with no duplicate cross-event image hashes. The previous incorrect w67-2 import was replaced by independently reviewed checkpoint `next-art-wave-20261218-w67-2-v2`. Browser navigation composition check passed for 107 declared routes after the rebuild. These results do not close rights, source-fidelity, founder, WebGL, or complete pre-production gates.
+
 The current spatial studies do not meet the supplied reference quality. Geometry and browser captures demonstrate rendering and interaction only. Legacy 2D artwork and framing remain separately labeled. No captured frame establishes canonical location fidelity or permission to publish. No final website production or deployment is authorized.
 
-The [candidate history audit](CANDIDATE_HISTORY_AUDIT.json) covers 90 scene IDs with saved images in the preserved held-candidate and checkpoint manifests. Seventy have one distinct saved image and one has two; none has five or more. This counts preserved files, not provider attempts, so unrecorded or failed generations cannot be inferred. Recent held scenes also reuse the same still across establish, approach and hold slots, which does not constitute three distinct shots. All candidates remain unapproved.
+The [candidate history audit](CANDIDATE_HISTORY_AUDIT.json) currently covers 120 scene IDs with saved candidates in preserved manifests; 116 have one distinct saved image and 4 have multiple. This counts saved manifests, not provider attempts, so unrecorded or failed generations cannot be inferred. Recent held scenes also reuse the same still across establish, approach and hold slots, which does not constitute three distinct shots. All candidates remain unapproved. Two separate requests were safety-rejected and recorded in `cinematic-qa/generation-rejections-20261218.json`; neither produced an image or counts toward coverage, and those requests were not retried.
 
 The unsupported Thor-expression cue for artifact-only event `w4-8` has been removed from the camera direction and all three generated storyboard cues. The candidate remains held and the other issues listed in the [scene direction audit](cinematic-qa/scene-direction-audit-20261217.md) remain open.
 

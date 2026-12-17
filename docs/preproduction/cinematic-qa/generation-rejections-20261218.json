@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-18",
+  "scope": "Image requests stopped after safety rejection; no image was saved, imported, or counted. Do not retry these same event requests.",
+  "records": [
+    {
+      "eventId": "w39.1-s1",
+      "result": "SAFETY_REJECTED",
+      "detail": "Image service returned HTTP 400 moderation_blocked, category other. Exact rejected prompt was not retained in the checkpoint.",
+      "imageCreated": false,
+      "retry": "DO_NOT_RETRY_SAME_REQUEST",
+      "coverageCounted": false
+    },
+    {
+      "eventId": "w19-1",
+      "result": "SAFETY_REJECTED",
+      "detail": "Image generation was rejected; response category and exact prompt were not retained in the checkpoint.",
+      "imageCreated": false,
+      "retry": "DO_NOT_RETRY_SAME_REQUEST",
+      "coverageCounted": false
+    }
+  ]
+}

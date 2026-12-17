@@ -1,0 +1,380 @@
+{
+  "scope": "Private candidate package; source fidelity, rights, and founder approval remain open.",
+  "records": [
+    {
+      "eventId": "what1.8-3",
+      "file": "what1.8-3.png",
+      "sha256": "cfb210a3a9c5c22c1511d7eda2756fb2282089c57a27072adb5eb22bc068b67c",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "source": {
+        "id": "what1.8-3",
+        "unit": "what1.8",
+        "title": "What If...? • S1 E08 / What If... Ultron Won?",
+        "kind": "recap",
+        "order": 3,
+        "observation_index": null,
+        "source_detail": "Thanos arrives",
+        "source_cue": null,
+        "source_page": 197,
+        "plot_source": "https://en.wikipedia.org/wiki/What_If...%3F_season_1#Episodes",
+        "location": "Location not supplied in source beat",
+        "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+        "model_status": "UNRESOLVED_LOCATION",
+        "primary_asset": null,
+        "related_props": [],
+        "other_associated_assets": [],
+        "manifest_asset_associations": [],
+        "preview": null,
+        "visible_set_policy": "Neutral production slate only; no location geometry or camera path asserted.",
+        "opening_frame": "Show the current context and a proposed exit marker. Proposed context: Location not supplied in source beat.",
+        "camera_movement": "Approach the threshold only in reviewed geometry; otherwise hold the last safe frame. R5 blocking direction: High establishing angle; dolly toward entry landmark for “Thanos arrives”; cut only after new scene has loaded; preserve return target.",
+        "hold_frame": "Load destination behind a labeled cut; no false spatial continuity. Source focus: Thanos arrives.",
+        "atmosphere": "Subtle transition tone if opted in; no flashing tunnel.",
+        "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+        "exit_transition": "Next → what1.8-4. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination).",
+        "build_requirements": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+        "source_links": [
+          {
+            "target": "what1.8-4",
+            "relationship": "contributes_to",
+            "reason": null,
+            "target_unit": "what1.8",
+            "target_title": "What If...? • S1 E08 / What If... Ultron Won?",
+            "gate": "current_title_permission",
+            "transition": "explicit labeled connection; no auto-travel"
+          }
+        ],
+        "next": "what1.8-4",
+        "previous": "what1.8-2",
+        "return": "what1.8",
+        "camera_blocking": {
+          "style": "Travel / threshold",
+          "duration_seconds": 6.0,
+          "easing": "smoothstep",
+          "lens_fov_deg": 47,
+          "keyframes": [
+            {
+              "time": 0,
+              "azimuth_rad": 0.7,
+              "elevation_rad": 0.48,
+              "distance_radius": 2.6,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 3.9000000000000004,
+              "azimuth_rad": 0.08,
+              "elevation_rad": 0.15,
+              "distance_radius": 1.26,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 6.0,
+              "azimuth_rad": 0.08,
+              "elevation_rad": 0.15,
+              "distance_radius": 1.26,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+          "reduced_motion": "Cut directly to final keyframe."
+        },
+        "shot_beats": [
+          {
+            "phase": "Establish",
+            "start": 0,
+            "end": 1.5
+          },
+          {
+            "phase": "Approach / focus",
+            "start": 1.5,
+            "end": 3.9
+          },
+          {
+            "phase": "Hold for visitor",
+            "start": 3.9,
+            "end": 6.0
+          }
+        ],
+        "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+        "camera_executable_status": "NO_MODEL_NO_CAMERA_EXECUTION",
+        "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+        "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+        "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+        "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+      },
+      "existingArtworkSha256": [],
+      "replacementReviewRequired": false,
+      "prompt": "Large distant anonymous cosmic silhouette arriving through restrained vertical light on a neutral floating circular cutaway platform; cyan and gold rim; pure #050811. No location, scenery, planets, landmarks, weapon, recognizable costume/face, flags, text, logos, violence, actor likeness, or copied frame.",
+      "visualReview": "Independent visual review: anonymous large silhouette arrives onto a neutral cyan-and-gold platform. No location cues, flags, readable text, or logos. Figure and staging are interpretive. Hold for source fidelity; not production-approved.",
+      "limitations": "Interpretive silhouette and staging. Candidate only; source fidelity, rights, and founder approval remain open.",
+      "checkpoint": "next-art-wave-20261218-what1.8-3",
+      "status": "CANDIDATE_REVIEW_REQUIRED",
+      "approval": "NONE"
+    },
+    {
+      "eventId": "w48.6-2",
+      "file": "w48.6-2.png",
+      "sha256": "3bea3f564663fec6c0157bd0ea639bb05b6d8165cf84d5ecdb80a997defbfcc5",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "source": {
+        "id": "w48.6-2",
+        "unit": "w48.6",
+        "title": "Secret Invasion • S1 E06 / Home",
+        "kind": "recap",
+        "order": 2,
+        "observation_index": null,
+        "source_detail": "Gravik activates the machine",
+        "source_cue": null,
+        "source_page": 104,
+        "plot_source": "https://en.wikipedia.org/wiki/Secret_Invasion_(miniseries)#Episodes",
+        "location": "Location not supplied in source beat",
+        "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+        "model_status": "UNRESOLVED_LOCATION",
+        "primary_asset": null,
+        "related_props": [],
+        "other_associated_assets": [],
+        "manifest_asset_associations": [],
+        "preview": null,
+        "visible_set_policy": "Neutral production slate only; no location geometry or camera path asserted.",
+        "opening_frame": "Begin wide or with a separate neutral artifact display. Proposed context: Location not supplied in source beat.",
+        "camera_movement": "Approach the artifact proxy; retain clear silhouette and avoid implying physical placement. R5 blocking direction: Wide context or isolated prop; push toward object; maintain clear silhouette for “Gravik activates the machine”; open artifact details and source link.",
+        "hold_frame": "Hold for inspection, source and state comparison if verified. Source focus: Gravik activates the machine.",
+        "atmosphere": "Restrained material illumination; no copied audio.",
+        "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+        "exit_transition": "Next → w48.6-3. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination).",
+        "build_requirements": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+        "source_links": [
+          {
+            "target": "w48.6-3",
+            "relationship": "contributes_to",
+            "reason": null,
+            "target_unit": "w48.6",
+            "target_title": "Secret Invasion • S1 E06 / Home",
+            "gate": "current_title_permission",
+            "transition": "explicit labeled connection; no auto-travel"
+          }
+        ],
+        "next": "w48.6-3",
+        "previous": "w48.6-1",
+        "return": "w48.6",
+        "camera_blocking": {
+          "style": "Artifact / mechanism",
+          "duration_seconds": 4.0,
+          "easing": "smoothstep",
+          "lens_fov_deg": 47,
+          "keyframes": [
+            {
+              "time": 0,
+              "azimuth_rad": 0.65,
+              "elevation_rad": 0.38,
+              "distance_radius": 2.4,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 2.6,
+              "azimuth_rad": 0.22,
+              "elevation_rad": 0.22,
+              "distance_radius": 1.18,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 4.0,
+              "azimuth_rad": 0.22,
+              "elevation_rad": 0.22,
+              "distance_radius": 1.18,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+          "reduced_motion": "Cut directly to final keyframe."
+        },
+        "shot_beats": [
+          {
+            "phase": "Establish",
+            "start": 0,
+            "end": 1.0
+          },
+          {
+            "phase": "Approach / focus",
+            "start": 1.0,
+            "end": 2.6
+          },
+          {
+            "phase": "Hold for visitor",
+            "start": 2.6,
+            "end": 4.0
+          }
+        ],
+        "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+        "camera_executable_status": "NO_MODEL_NO_CAMERA_EXECUTION",
+        "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+        "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+        "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+        "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+      },
+      "existingArtworkSha256": [],
+      "replacementReviewRequired": false,
+      "prompt": "Stylized 3D digital diorama asset for private visual preproduction: isolated abstract unbranded machine core switching on, restrained luminous rings and one small central energy glow, no people or threat. Neutral production slate with no room, terrain, skyline, or location geometry. Floating circular cutaway platform, crisp cyan and gold glowing rim edges, sculpted geometry, cinematic studio rim lighting, pure solid #050811 background, centered sharp composition. No flags, national symbols, readable text, logos, franchise-specific design, or watermark. Candidate image only; the machine and activation state are interpretive.",
+      "visualReview": "Independent visual review: abstract machine core activating on a floating cyan-and-gold diorama. No location, flags, readable text, or logos. Machine design and activation state are interpretive. Hold for source fidelity; not production-approved.",
+      "limitations": "Interpretive machine and activation state; no location or source frame asserted. No source fidelity, rights, or founder approval.",
+      "checkpoint": "next-art-wave-20261218-w48.6-2",
+      "status": "CANDIDATE_REVIEW_REQUIRED",
+      "approval": "NONE"
+    },
+    {
+      "eventId": "w67-2",
+      "file": "w67-2.png",
+      "sha256": "7120f00305ca3798be448af4784fe11abf08204d2c6ae625359caa4a4a0c51df",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "source": {
+        "id": "w67-2",
+        "unit": "w67",
+        "title": "The Amazing Spider-Man 2",
+        "kind": "recap",
+        "order": 2,
+        "observation_index": null,
+        "source_detail": "Electro emerges",
+        "source_cue": null,
+        "source_page": 152,
+        "plot_source": "https://en.wikipedia.org/wiki/The_Amazing_Spider-Man_2#Plot",
+        "location": "Location not supplied in source beat",
+        "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+        "model_status": "UNRESOLVED_LOCATION",
+        "primary_asset": null,
+        "related_props": [],
+        "other_associated_assets": [],
+        "manifest_asset_associations": [],
+        "preview": null,
+        "visible_set_policy": "Neutral production slate only; no location geometry or camera path asserted.",
+        "opening_frame": "Establish the full context with a readable horizon and one quiet focal zone. Proposed context: Location not supplied in source beat.",
+        "camera_movement": "Arc gently toward the evidence zone; stop before revealing its annotation. R5 blocking direction: Wide setting or neutral production slate; small parallax arc toward cue marker for “Electro emerges”; pause for evidence, then allow explicit next.",
+        "hold_frame": "Keep a single visible marker and pause; no inferred character movement. Source focus: Electro emerges.",
+        "atmosphere": "Neutral ambience appropriate to a reviewed set; no film score.",
+        "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+        "exit_transition": "Next → w67-3. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination).",
+        "build_requirements": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+        "source_links": [
+          {
+            "target": "w67-3",
+            "relationship": "next_in_recap",
+            "reason": null,
+            "target_unit": "w67",
+            "target_title": "The Amazing Spider-Man 2",
+            "gate": "current_title_permission",
+            "transition": "explicit labeled connection; no auto-travel"
+          }
+        ],
+        "next": "w67-3",
+        "previous": "w67-1",
+        "return": "w67",
+        "camera_blocking": {
+          "style": "Observation / context",
+          "duration_seconds": 4.5,
+          "easing": "smoothstep",
+          "lens_fov_deg": 47,
+          "keyframes": [
+            {
+              "time": 0,
+              "azimuth_rad": 0.65,
+              "elevation_rad": 0.42,
+              "distance_radius": 2.35,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 2.9250000000000003,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 4.5,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+          "reduced_motion": "Cut directly to final keyframe."
+        },
+        "shot_beats": [
+          {
+            "phase": "Establish",
+            "start": 0,
+            "end": 1.12
+          },
+          {
+            "phase": "Approach / focus",
+            "start": 1.12,
+            "end": 2.93
+          },
+          {
+            "phase": "Hold for visitor",
+            "start": 2.93,
+            "end": 4.5
+          }
+        ],
+        "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+        "camera_executable_status": "NO_MODEL_NO_CAMERA_EXECUTION",
+        "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+        "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+        "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+        "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+      },
+      "existingArtworkSha256": [],
+      "replacementReviewRequired": false,
+      "prompt": "Neutral stylized floating cyan-and-gold circular diorama on #050811; interpretive, no exact likeness/location/flags/text/logos.",
+      "visualReview": "Independent visual review: abstract electrical humanoid emergence on a circular cyan-and-gold platform. No location cues, flags, readable text, or logos. Body design and staging are interpretive. Hold for source fidelity; not production-approved.",
+      "limitations": "Candidate only; staging and subject are interpretive. No source-fidelity, rights, or founder approval.",
+      "checkpoint": "next-art-wave-20261218-w67-2-v2",
+      "status": "CANDIDATE_REVIEW_REQUIRED",
+      "approval": "NONE"
+    }
+  ]
+}

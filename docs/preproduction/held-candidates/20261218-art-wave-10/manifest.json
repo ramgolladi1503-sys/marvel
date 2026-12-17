@@ -1,0 +1,120 @@
+{
+  "scope": "Private candidate package; source fidelity, rights and founder approval remain open.",
+  "records": [
+    {
+      "eventId": "w7-s7",
+      "file": "w7-s7.png",
+      "sha256": "8b66ca5ff7ea6ed62ed053876b7c4fdeec73eb96a6509bf2f59886cabf79cad0",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "source": {
+        "id": "w7-s7",
+        "unit": "w7",
+        "title": "Iron Man 3",
+        "kind": "observation",
+        "order": null,
+        "observation_index": 7,
+        "source_detail": "Surgeons remove the fragments",
+        "source_cue": "Operating room",
+        "source_page": 17,
+        "plot_source": "https://en.wikipedia.org/wiki/Iron_Man_3#Plot",
+        "location": "Operating room",
+        "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+        "model_status": "BLOCKING_ONLY",
+        "primary_asset": "set_lab",
+        "related_props": [],
+        "other_associated_assets": [],
+        "manifest_asset_associations": [],
+        "preview": "qa/set_lab.png",
+        "visible_set_policy": "Provisional study set_lab; not an exact set. Preview in production mode only.",
+        "opening_frame": "Establish the full context with a readable horizon and one quiet focal zone. Proposed context: Operating room.",
+        "camera_movement": "Arc gently toward the evidence zone; stop before revealing its annotation. R5 blocking direction: Wide setting or neutral production slate; small parallax arc toward cue marker for “Surgeons remove the fragments”; pause for evidence, then allow explicit next.",
+        "hold_frame": "Keep a single visible marker and pause; no inferred character movement. Source focus: Surgeons remove the fragments.",
+        "atmosphere": "Neutral ambience appropriate to a reviewed set; no film score.",
+        "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+        "exit_transition": "Companion observation gallery only; End of this sequence. Offer return to chapter, companion gallery or independently allowed cross-story connection. Never insert into recap chronology without editorial review.",
+        "build_requirements": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+        "source_links": [],
+        "next": null,
+        "previous": "w7-s6",
+        "return": "w7",
+        "camera_blocking": {
+          "style": "Observation / context",
+          "duration_seconds": 4.5,
+          "easing": "smoothstep",
+          "lens_fov_deg": 47,
+          "keyframes": [
+            {
+              "time": 0,
+              "azimuth_rad": 0.65,
+              "elevation_rad": 0.42,
+              "distance_radius": 2.35,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 2.9250000000000003,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 4.5,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+          "reduced_motion": "Cut directly to final keyframe."
+        },
+        "shot_beats": [
+          {
+            "phase": "Establish",
+            "start": 0,
+            "end": 1.12
+          },
+          {
+            "phase": "Approach / focus",
+            "start": 1.12,
+            "end": 2.93
+          },
+          {
+            "phase": "Hold for visitor",
+            "start": 2.93,
+            "end": 4.5
+          }
+        ],
+        "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+        "camera_executable_status": "NOT_CERTIFIED_SEMANTIC_LOCATOR_OR_PATH",
+        "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+        "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+        "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+        "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+      },
+      "existingArtworkSha256": [],
+      "replacementReviewRequired": false,
+      "prompt": "Create a cinematic stylized 3D digital diorama illustration for the source event: “Surgeons remove the fragments” from Iron Man 3. The source supplies only an operating room setting and this event beat; do not assert exact canonical set design. Show a non-graphic, respectful operating-room tableau: a patient fully covered beneath clean teal surgical drapes, anonymous surgeons in simple sterile gowns and masks working carefully at a nearby instrument trolley, a small sealed fragment container visible as a symbolic focal prop. No exposed body, wound, blood, surgery in progress on body, sharp instrument touching anyone, distress, gore, or recognizable actors. Floating circular cutaway platform with crisp glowing cyan and gold rim edges, smooth geometric sculpting, elegant subsurface light, dramatic cyan and warm gold studio rim lighting. Isolated centered composition on pure solid #050811 background, sharp focus, polished 3D UI asset aesthetic, no text, flags or national symbols (especially no Pakistani flag), logos, labels, watermark, exact recognizable Marvel location, or copied film frame. Wide 3:2 image.",
+      "visualReview": "Independent exact-byte review: non-graphic operating-room diorama, covered patient, anonymous surgeons, fragment container. No flags/national symbols, readable text, logos, or watermarks observed. Staging and set are interpretive; source fidelity, rights and production approval remain open.",
+      "limitations": "Interpretive non-graphic candidate only; source fidelity, exact set, rights and founder approval remain open.",
+      "checkpoint": "next-art-wave-20261218-w7-s7",
+      "status": "CANDIDATE_REVIEW_REQUIRED",
+      "approval": "NONE"
+    }
+  ]
+}

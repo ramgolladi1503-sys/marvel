@@ -5,6 +5,7 @@ discarded, or unrecorded generations cannot be reconstructed from manifests.
 """
 import json
 import argparse
+from datetime import date
 from collections import defaultdict
 from pathlib import Path
 
@@ -60,7 +61,7 @@ def build_report():
     counts = [row["uniqueHashedImages"] for row in events.values()]
     report = {
         "status": "INVENTORY_ONLY",
-        "generatedAt": "2026-12-17",
+        "generatedAt": date.today().isoformat(),
         "scope": "Preserved manifests under indexed held candidates and next-art-wave checkpoint folders",
         "manifestsScanned": manifests_seen,
         "sourceEventsWithSavedCandidates": len(events),

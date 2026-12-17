@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "date": "2026-12-18",
+  "command": "python3 previs/check_navigation_compositions.py",
+  "result": {
+    "declaredDestinations": 107,
+    "compositionDesktop": true,
+    "compositionMobile": true,
+    "permissionGate": true,
+    "closeRestoresBoard": true
+  },
+  "sourceSha256": {
+    "docs/preproduction/CINEMATIC_INDEX.json": "5989cc9f75f6c3ba999c847e0007ac5bd15734bacbb7a1ea89c0966d5174c4dd"
+  },
+  "scope": "Browser route and composition smoke check after three image-index updates. Does not certify artwork fidelity, rights, WebGL evidence, or founder approval."
+}

@@ -1,0 +1,250 @@
+{
+  "scope": "Private candidate package; source fidelity, rights and founder approval remain open.",
+  "records": [
+    {
+      "eventId": "w49.6-6",
+      "file": "w49.6-6.png",
+      "sha256": "9d6d0d4cef1fe3e4307cf5155e49a19c3d2b6d4ee39b0eb26d51863a1f2db192",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "source": {
+        "id": "w49.6-6",
+        "unit": "w49.6",
+        "title": "Loki • S2 E06 / Glorious Purpose",
+        "kind": "recap",
+        "order": 6,
+        "observation_index": null,
+        "source_detail": "Loki destroys the Loom",
+        "source_cue": null,
+        "source_page": 110,
+        "plot_source": "https://en.wikipedia.org/wiki/Loki_season_2#Episodes",
+        "location": "TVA / Loom later chapter",
+        "direction_status": "INDIVIDUALLY_AUTHORED_PROPOSAL",
+        "model_status": "AUTHORED_STUDY",
+        "primary_asset": "temporal_loom",
+        "related_props": [
+          "timeline_tree"
+        ],
+        "other_associated_assets": [],
+        "manifest_asset_associations": [
+          "temporal_loom",
+          "timeline_tree"
+        ],
+        "preview": "qa/temporal_loom.png",
+        "visible_set_policy": "Existing environment/asset study temporal_loom; event-specific staging, continuity and locator require review.",
+        "opening_frame": "Return to the earlier Loom camera position.",
+        "camera_movement": "Compare intact and destroyed machine states at matched pose, using an explicit editorial cut if geometry is missing.",
+        "hold_frame": "Hold on the stated discovery or consequence, then wait for an explicit visitor action.",
+        "atmosphere": "Reduce motion and ambient sound; no gore or strobing.",
+        "visitor_action": "Click destruction; Next opens independent branches visualization.",
+        "exit_transition": "Next → w49.6-7. Same study retained; match framing only after history/state and locator review, otherwise use an explicit cut.",
+        "build_requirements": "Destroyed Loom GLB and reviewed state animation.",
+        "source_links": [
+          {
+            "target": "w49.6-7",
+            "relationship": "contributes_to",
+            "reason": null,
+            "target_unit": "w49.6",
+            "target_title": "Loki • S2 E06 / Glorious Purpose",
+            "gate": "current_title_permission",
+            "transition": "explicit labeled connection; no auto-travel"
+          }
+        ],
+        "next": "w49.6-7",
+        "previous": "w49.6-5",
+        "return": "w49.6",
+        "camera_blocking": {
+          "style": "Loss / consequence",
+          "duration_seconds": 6.0,
+          "easing": "smoothstep",
+          "lens_fov_deg": 47,
+          "keyframes": [
+            {
+              "time": 0,
+              "azimuth_rad": 0.35,
+              "elevation_rad": 0.18,
+              "distance_radius": 2.2,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 3.9000000000000004,
+              "azimuth_rad": 0.22,
+              "elevation_rad": 0.12,
+              "distance_radius": 1.42,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 6.0,
+              "azimuth_rad": 0.22,
+              "elevation_rad": 0.12,
+              "distance_radius": 1.42,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+          "reduced_motion": "Cut directly to final keyframe."
+        },
+        "shot_beats": [
+          {
+            "phase": "Establish",
+            "start": 0,
+            "end": 1.5
+          },
+          {
+            "phase": "Approach / focus",
+            "start": 1.5,
+            "end": 3.9
+          },
+          {
+            "phase": "Hold for visitor",
+            "start": 3.9,
+            "end": 6.0
+          }
+        ],
+        "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+        "camera_executable_status": "NOT_CERTIFIED_SEMANTIC_LOCATOR_OR_PATH",
+        "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+        "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+        "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+        "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+      },
+      "existingArtworkSha256": [],
+      "replacementReviewRequired": false,
+      "prompt": "Symbolic non-graphic destroyed dormant temporal machine on a cyan-and-gold circular diorama; pure #050811. No flames, strobing, injury, flags, text, logos, or copied film frame. Interpretive study only.",
+      "visualReview": "Eligible for hold: image shows a broken temporal ring on a floating cyan-and-gold diorama. No flags, readable text, or logos observed. The design and scene state remain interpretive; source fidelity, rights and production approval remain open.",
+      "limitations": "Interpretive candidate only; source fidelity, rights and founder approval remain open.",
+      "checkpoint": "next-art-wave-20261218-w49.6-6",
+      "status": "CANDIDATE_REVIEW_REQUIRED",
+      "approval": "NONE"
+    },
+    {
+      "eventId": "w40.2-s1",
+      "file": "w40.2-s1.png",
+      "sha256": "7fc8ae3d28ee48ba304febc64d25f5e7420c797c670cb379d53bb63fc9eada98",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "source": {
+        "id": "w40.2-s1",
+        "unit": "w40.2",
+        "title": "The Falcon and the Winter Soldier • S1 E02 / The Star Spangled Man",
+        "kind": "observation",
+        "order": null,
+        "observation_index": 1,
+        "source_detail": "Officers demand Sam’s identification",
+        "source_cue": "Station",
+        "source_page": 59,
+        "plot_source": "https://en.wikipedia.org/wiki/The_Falcon_and_the_Winter_Soldier#Episodes",
+        "location": "Station",
+        "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+        "model_status": "BLOCKING_ONLY",
+        "primary_asset": "set_train",
+        "related_props": [],
+        "other_associated_assets": [],
+        "manifest_asset_associations": [],
+        "preview": "qa/set_train.png",
+        "visible_set_policy": "Provisional study set_train; not an exact set. Preview in production mode only.",
+        "opening_frame": "Establish the full context with a readable horizon and one quiet focal zone. Proposed context: Station.",
+        "camera_movement": "Arc gently toward the evidence zone; stop before revealing its annotation. R5 blocking direction: Wide setting or neutral production slate; small parallax arc toward cue marker for “Officers demand Sam’s identification”; pause for evidence, then allow explicit next.",
+        "hold_frame": "Keep a single visible marker and pause; no inferred character movement. Source focus: Officers demand Sam’s identification.",
+        "atmosphere": "Neutral ambience appropriate to a reviewed set; no film score.",
+        "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+        "exit_transition": "Companion observation gallery only; End of this sequence. Offer return to chapter, companion gallery or independently allowed cross-story connection. Never insert into recap chronology without editorial review.",
+        "build_requirements": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+        "source_links": [],
+        "next": null,
+        "previous": null,
+        "return": "w40.2",
+        "camera_blocking": {
+          "style": "Observation / context",
+          "duration_seconds": 4.5,
+          "easing": "smoothstep",
+          "lens_fov_deg": 47,
+          "keyframes": [
+            {
+              "time": 0,
+              "azimuth_rad": 0.65,
+              "elevation_rad": 0.42,
+              "distance_radius": 2.35,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 2.9250000000000003,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 4.5,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+          "reduced_motion": "Cut directly to final keyframe."
+        },
+        "shot_beats": [
+          {
+            "phase": "Establish",
+            "start": 0,
+            "end": 1.12
+          },
+          {
+            "phase": "Approach / focus",
+            "start": 1.12,
+            "end": 2.93
+          },
+          {
+            "phase": "Hold for visitor",
+            "start": 2.93,
+            "end": 4.5
+          }
+        ],
+        "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+        "camera_executable_status": "NOT_CERTIFIED_SEMANTIC_LOCATOR_OR_PATH",
+        "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+        "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+        "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+        "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+      },
+      "existingArtworkSha256": [],
+      "replacementReviewRequired": false,
+      "prompt": "A cinematic stylized 3D digital diorama of a calm interaction at a generic train station counter: an adult Black man in plain civilian clothes stands peacefully while a uniformed officer calmly asks to see identification; both faces are anonymous, non-likeness, neutral expressions, hands visible, no physical contact or threat. The source moment is “Officers demand Sam’s identification.” Keep it interpretive, not an exact film frame or real station. Floating circular cutaway platform with station counter, benches, departure board shapes with no writing, and subtle platform details; crisp cyan and gold glowing rim edges, smooth sculpted geometry, dramatic studio rim lighting, centered composition on a pure solid #050811 background, sharp focus. No weapon, arrest, aggression, readable ID or text, badges, insignia, flags or national symbols (especially Pakistani), logos, watermarks, celebrity likeness, or copied frame.",
+      "visualReview": "Eligible for hold: image shows a calm generic station interaction. No flags, readable text, or logos observed. The set, identity and staging remain interpretive; source fidelity, rights and production approval remain open.",
+      "limitations": "Interpretive candidate only; source fidelity, rights and founder approval remain open.",
+      "checkpoint": "next-art-wave-20261218-w40.2-s1",
+      "status": "CANDIDATE_REVIEW_REQUIRED",
+      "approval": "NONE"
+    }
+  ]
+}
