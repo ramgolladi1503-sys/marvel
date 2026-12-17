@@ -23,7 +23,7 @@ def main():
     thread = Thread(target=server.serve_forever, daemon=True)
     thread.start()
     try:
-        with tempfile.TemporaryDirectory(prefix='loreverse-pilot-') as profile:
+        with tempfile.TemporaryDirectory(prefix='loreverse-pilot-', ignore_cleanup_errors=True) as profile:
             process = subprocess.Popen([CHROME, '--headless=new', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--no-first-run',
                 '--remote-debugging-port=0', '--user-data-dir=' + profile, 'about:blank'],
                 stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)

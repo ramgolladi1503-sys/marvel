@@ -30,3 +30,5 @@ The [atlas captures](screen-composition-atlas/manifest.json) include actual draw
 The Compound studies w22-3 and w22-4 share an interpretive facility design with distinct camera framing. The [handoff test](qa/COMPOUND_ROUTE_TEST.json) verifies consent, destination geometry and camera restoration. Scott’s performance and the proposal remain unmodeled.
 
 Screen 04 now uses a modal permission picker. Screen 12 filters safe title metadata by source format and session permission. Reproduce the metadata with `python3 cinematic/screen-composition-types/build_title_metadata.py --check`. Source format is classified from the atlas cast link domain and remains unclassified when no matching link exists.
+
+Screens 15–17 can open source-matched held spatial studies after title permission. Screen 16 plays and scrubs the authored camera rail. Screen 18 compares the two available source-matched state pairs and holds other events. The [scene preview test](qa/SCENE_PREVIEW_TEST.json) covers permission, camera movement, responsive rendering, a state comparison and the unavailable slate. Object-specific geometry and performances remain unapproved.

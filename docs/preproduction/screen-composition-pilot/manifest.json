@@ -1,12 +1,9 @@
 {
   "screen": "15",
   "event": "w39.1-1",
-  "imageSha256": "63ac4ea47d46fd7d2fa012f5ab49aa5f57f6182470a2b1228dc6d082e8fa8b8c",
-  "source": "docs/preproduction/SCREEN_STUDIES.json",
   "status": "PRIVATE_HELD_COMPOSITION",
   "limitations": [
-    "2D crop only",
-    "No genuine scene geometry",
+    "Provisional spatial study",
     "Founder approval pending"
   ],
   "captures": [
@@ -17,7 +14,18 @@
         900
       ],
       "file": "desktop.png",
-      "sha256": "e468f229bb1ac254993f1ce1242dbe1c040be1b9e0c0b9b262dedd596c55b930"
+      "evidence": {
+        "eye": [
+          5.212550092185006,
+          5.704140266624738,
+          10.012373254119266
+        ],
+        "drawCalls": 8,
+        "triangles": 34856,
+        "visiblePixels": 171145,
+        "glError": 0
+      },
+      "sha256": "8d456667c576b22c1c41377647a0c73769b5ed31b70d50ebf0e415f7583cd4ff"
     },
     {
       "device": "mobile",
@@ -26,14 +34,18 @@
         844
       ],
       "file": "mobile.png",
-      "sha256": "2f4ce3f6e75aca6505408f624387061a06afc2526c3aa376fa11c375def942f2"
+      "evidence": {
+        "eye": [
+          7.55745084998743,
+          8.347786467501493,
+          14.516506781043981
+        ],
+        "drawCalls": 8,
+        "triangles": 34856,
+        "visiblePixels": 69049,
+        "glError": 0
+      },
+      "sha256": "0a53c50d35ff1066854945e37844b883bb16e1e97704a6da94960dea6f83bb6b"
     }
-  ],
-  "checks": [
-    "image loaded",
-    "no horizontal overflow",
-    "play",
-    "inspect",
-    "unavailable geometry"
   ]
 }

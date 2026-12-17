@@ -42,3 +42,5 @@ Run `studies/test_scene_routes.py` with Playwright to verify the declared New Yo
 6. Extend geometry-backed transitions beyond the opening and atlas screens. Screens 06–11 now use held world geometry, with mobile world selection. Screens 01 and 02 have scoped browser evidence only. Run cinematic/screen-composition-entry/test_stage.py with the QA Python environment.
 
 7. Review the Compound return and proposal framing. Add source-reviewed performance and dialogue staging before approval. The next source link from w22-4 to w22-5 still needs its own geometry.
+
+8. Extend the source-matched scene preview to additional reviewed events and object bindings. Rebuild `python3 cinematic/build_scene_preview_map.py` after changing the spatial index. Screen 18 currently supports only the Asgard crossing and Hong Kong street state pairs.

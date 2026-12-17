@@ -1,0 +1,55 @@
+{
+  "status": "PASS",
+  "approval": "NONE",
+  "browser": "159.0.8154.59",
+  "results": [
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "event": "w39.1-1",
+      "evidence": {
+        "eye": [
+          5.212550092185006,
+          5.704140266624738,
+          10.012373254119266
+        ],
+        "drawCalls": 8,
+        "triangles": 34856,
+        "visiblePixels": 171145,
+        "glError": 0
+      },
+      "seekMoved": true,
+      "permissionBeforeGeometry": true
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "event": "w14-s3",
+      "evidence": {
+        "eye": [
+          10.778250634863209,
+          10.197213364585458,
+          14.178095584748037
+        ],
+        "drawCalls": 12,
+        "triangles": 131816,
+        "visiblePixels": 37154,
+        "glError": 0
+      },
+      "seekMoved": true,
+      "permissionBeforeGeometry": true
+    }
+  ],
+  "unavailableSlate": true,
+  "stateComparison": true,
+  "sources": {
+    "cinematic/scene-preview.js": "8c0f31aacf4419a0d505397dcf84bab324f47afa981c7b134264d509f81f7616",
+    "cinematic/scene-preview-map.json": "b2985b8c22c1c0b191387d2fefd860ad81c52e89d89ee32a4829f5f7d078ccb7",
+    "cinematic/screen-composition-pilot/pilot.js": "0b4e18e33d149deaecff126a6a80fabb612e1e0300913dfe750b237c3d1bc11b",
+    "cinematic/screen-composition-scenes/app.js": "7828be09fd037faa47c81922f803e66fa2520b6395df8551650c86a57849ff9e"
+  }
+}

@@ -52,7 +52,9 @@ function render(){
  if(!detail||requestedEvent&&!detail.observations.includes(requestedEvent)){panel.append(el('output','Source event unavailable.'));return}
  consent=true;saved=route;
  sessionStorage.setItem('loreverse-study-permitted',JSON.stringify({route:route.id,event:requestedEvent}));
- location.href=requestedEvent?'../../../docs/preproduction/screens/15/study.html?route='+encodeURIComponent(route.id)+'&event='+encodeURIComponent(requestedEvent):'../screen-composition-discovery/?screen=19&route='+encodeURIComponent(route.id)},true],['Cancel / restore',()=>go('13')]]);
+ let permissions={};try{permissions=JSON.parse(sessionStorage.getItem('loreverse-study-titles'))||{}}catch{}
+ permissions.allowed=[...new Set([...(permissions.allowed||[]),route.id])];sessionStorage.setItem('loreverse-study-titles',JSON.stringify(permissions));
+ location.href=requestedEvent?'../screen-composition-pilot/?event='+encodeURIComponent(requestedEvent):'../screen-composition-discovery/?screen=19&route='+encodeURIComponent(route.id)},true],['Cancel / restore',()=>go('13')]]);
  }
  if(screen==='34'){
   heading('Still mode','Text-only fallback · no automatic motion or live geometry.');

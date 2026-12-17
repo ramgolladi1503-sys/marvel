@@ -2,9 +2,9 @@
   "status": "PRIVATE_HELD_COMPOSITIONS",
   "source": "docs/preproduction/SCREEN_CONTRACTS.json",
   "limitations": [
-    "UI studies only",
+    "Provisional geometry on screen 16",
     "Session-only state",
-    "No live scene requests",
+    "Other screens require visual review",
     "No founder approval"
   ],
   "captures": [
@@ -16,7 +16,18 @@
         900
       ],
       "file": "16-desktop.png",
-      "sha256": "295f7608a030fd0a300e5259d06764be8ddea9417cc171a20c1f0b8c78018227"
+      "evidence": {
+        "eye": [
+          5.212550092185006,
+          5.704140266624738,
+          10.012373254119266
+        ],
+        "drawCalls": 8,
+        "triangles": 34856,
+        "visiblePixels": 171145,
+        "glError": 0
+      },
+      "sha256": "50ab0122d7ba020fdd9b81acd453a5af37e0df932305fa58d2d542e9ac5dfc83"
     },
     {
       "screen": "16",
@@ -26,7 +37,18 @@
         844
       ],
       "file": "16-mobile.png",
-      "sha256": "cffe6c4e32069b300da3b3e7f193f478432c50efb0be4bb88dd75bed485b8ee9"
+      "evidence": {
+        "eye": [
+          7.388096209091353,
+          8.15685567799322,
+          14.191206909199858
+        ],
+        "drawCalls": 8,
+        "triangles": 34856,
+        "visiblePixels": 72300,
+        "glError": 0
+      },
+      "sha256": "90c4cff4e4d57a381d1267df72237a4b8653a8be5aa49570e33ef44bda21db2b"
     },
     {
       "screen": "17",
@@ -36,7 +58,8 @@
         900
       ],
       "file": "17-desktop.png",
-      "sha256": "c5556c5a651c665d6f8886026d707e4b70755b1dc03aa0e40f9d54eff931a6c9"
+      "evidence": null,
+      "sha256": "1fa741be26d32282530c015bd8a6b5428c6b766b9baa18e094255f400e9302be"
     },
     {
       "screen": "17",
@@ -46,7 +69,8 @@
         844
       ],
       "file": "17-mobile.png",
-      "sha256": "49ea84baa1ad131044b1357068af3712df06f2a79b138c5a00829d796033bde4"
+      "evidence": null,
+      "sha256": "02416d9c3b03d19fc790edd5a86e13d01093df0fe1e418bedc2c8b14bb2fdd6a"
     },
     {
       "screen": "18",
@@ -56,7 +80,8 @@
         900
       ],
       "file": "18-desktop.png",
-      "sha256": "9dc1507997894ffc6abd0d892869f2b43e943649d1e6b26249c349280045ec54"
+      "evidence": null,
+      "sha256": "e987ae1c8bd7ede5770f18171ea65418c1230439861a58e252ed23bf99dfca82"
     },
     {
       "screen": "18",
@@ -66,7 +91,8 @@
         844
       ],
       "file": "18-mobile.png",
-      "sha256": "1e0d91566e670ba741a31eaeac2cd4ed109b5da78430f5ab2bf61a06534b285e"
+      "evidence": null,
+      "sha256": "dbcbcbb28553aaf54e2414209d77c9bda1f2ecb1dfc8ce7bc0b8a5fc5adcf2b3"
     },
     {
       "screen": "28",
@@ -76,7 +102,8 @@
         900
       ],
       "file": "28-desktop.png",
-      "sha256": "a447d99efd439c0367fa239b1a9b6cb679784d44b27f24ab1af6abc75ff6e03c"
+      "evidence": null,
+      "sha256": "eb7dd4f9dea1c436cd9b4f0ea3fd835e91b221a93ccc01943b2f11d497cbfb0a"
     },
     {
       "screen": "28",
@@ -86,7 +113,8 @@
         844
       ],
       "file": "28-mobile.png",
-      "sha256": "7fbc3efdad55ada4daab34e5d10d437e50115acb9c2219664e8661caa9781551"
+      "evidence": null,
+      "sha256": "ae611a5deb304dd3d8a84f1456aaf3746adab60e092b36a0cd2e2958885dce71"
     },
     {
       "screen": "29",
@@ -96,7 +124,8 @@
         900
       ],
       "file": "29-desktop.png",
-      "sha256": "df384f19a03caf4f19e089ae09f71b7da55dbe073021b10d9bcf18123ef334f6"
+      "evidence": null,
+      "sha256": "72519fbffbbee8c6e10b209ce4668a73611572d759264ab8fce3442d881dfcb6"
     },
     {
       "screen": "29",
@@ -106,7 +135,8 @@
         844
       ],
       "file": "29-mobile.png",
-      "sha256": "50c2434c29496daa60114c5581b08af40fdc224f4300ccfdc2ffa70a3bc36def"
+      "evidence": null,
+      "sha256": "fdc8613064ed12fda840993dc8d152d587f0515d1367246f6488c8001271b25f"
     },
     {
       "screen": "32",
@@ -116,7 +146,8 @@
         900
       ],
       "file": "32-desktop.png",
-      "sha256": "0a29d5070abe003758cda6e68248ddbd692ed171e414246739e2a8ce6eff1ed3"
+      "evidence": null,
+      "sha256": "3a3b130166a6b580bb7d507efd5e47a65fb60443fb0b3cfb2c478297941d2a33"
     },
     {
       "screen": "32",
@@ -126,7 +157,8 @@
         844
       ],
       "file": "32-mobile.png",
-      "sha256": "a06dacaf12146995ed3259882c020481843cca6166817d27351c6786b1bbbceb"
+      "evidence": null,
+      "sha256": "6b064c08ecaf2fc49c447c0aabbb4c5704db2ecc8a82fa87ebb3b9c79f569f28"
     }
   ],
   "checks": [

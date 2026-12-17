@@ -1,18 +1,10 @@
-const frame = document.querySelector('.frame');
-const status = document.querySelector('#status');
-document.querySelectorAll('[data-action]').forEach(button => {
-  button.addEventListener('click', () => {
-    const action = button.dataset.action;
-    frame.className = 'frame';
-    void frame.offsetWidth;
-    if (action === 'play') {
-      frame.classList.add('play');
-      status.textContent = 'Playing a 2D crop study · no spatial camera';
-    } else if (action === 'inspect') {
-      frame.classList.add('inspect');
-      status.textContent = 'Inspection crop · held source study';
-    } else {
-      status.textContent = 'Geometry unavailable · genuine scene model required';
-    }
-  });
-});
+import {scenePreview} from '../scene-preview.js';
+const params=new URLSearchParams(location.search),event=params.get('event')||'w39.1-1';
+const status=document.querySelector('#status'),preview=scenePreview(event,text=>status.textContent=text);
+document.querySelector('#preview').append(preview.host);
+const play=document.querySelector('#play'),inspect=document.querySelector('#inspect');
+preview.host.addEventListener('preview-ready',()=>{play.disabled=false;inspect.disabled=false});
+play.onclick=()=>location.href='../screen-composition-scenes/?screen=16&event='+encodeURIComponent(event)+'&play=1';
+inspect.onclick=()=>location.href='../screen-composition-scenes/?screen=17&event='+encodeURIComponent(event);
+document.querySelector('#unavailable').onclick=()=>location.href='../screen-composition-scenes/?screen=32&event='+encodeURIComponent(event);
+window.addEventListener('pagehide',()=>preview.dispose(),{once:true});
