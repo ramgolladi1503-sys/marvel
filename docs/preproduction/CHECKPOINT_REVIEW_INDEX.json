@@ -8,9 +8,9 @@
       "neutralSlate": 1590,
       "provisional": 425
     },
-    "playableHeldStudies": 177,
+    "playableHeldStudies": 189,
     "excludedCheckpointStudies": 8,
-    "provisionalEventsWithoutCheckpointStudy": 248,
+    "provisionalEventsWithoutCheckpointStudy": 236,
     "approvedPanels": 0
   },
   "records": [
@@ -12509,6 +12509,100 @@
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
     {
+      "visualReview": {
+        "sha256": "5cbe546440e40c4ea91bfc3d28039a3e2d274a71f77f9186d6557c79f311ae54",
+        "status": "PROVISIONAL_COMPOSITION_REVIEW",
+        "observation": "Two people reach across a nightclub table. Identity remains unverified.",
+        "productionApproved": false
+      },
+      "id": "w61-s5",
+      "title": "Peter and MJ reconcile",
+      "unit": "w61",
+      "pathId": "w61",
+      "pathTitle": "Spider-Man 3",
+      "kind": "observation",
+      "location": "Club",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18z/w61-s5.png",
+      "sha256": "5cbe546440e40c4ea91bfc3d28039a3e2d274a71f77f9186d6557c79f311ae54",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18z/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Peter and MJ when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Club"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Establish the full composition, ease toward peter and mj, then hold for the visitor. Crop only if the focal subject is visible.",
+        "reveal": "Peter and MJ reconcile",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          8.5
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "resolve",
+        "file": "cinematic-audio/resolve.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "resolve-pad.wav",
+          "keys": "resolve-keys.wav",
+          "pulse": "resolve-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "method": "2D_STILL_CROP",
+        "status": "PROPOSED",
+        "focus": "Peter and MJ reconcile",
+        "origin": [
+          0.5,
+          0.42
+        ],
+        "limits": {
+          "maxScale": 1.12,
+          "maxOffsetPercent": 0
+        },
+        "frames": [
+          {
+            "at": 0,
+            "scale": 1,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 0.6,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 1,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          }
+        ]
+      },
+      "durationSeconds": 8.5,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Spider-Man_3#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
       "visualReview": null,
       "id": "w62-s5",
       "title": "The team receives another alert",
@@ -12595,6 +12689,100 @@
       },
       "durationSeconds": 7.0,
       "sourceUrl": "https://en.wikipedia.org/wiki/Fantastic_Four:_Rise_of_the_Silver_Surfer#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "visualReview": {
+        "sha256": "0eedaf74dd5be12548e7f1c02f16e2a06fb0762829c1abcc39af5c6f017dad3e",
+        "status": "PROVISIONAL_COMPOSITION_REVIEW",
+        "observation": "An older couple welcomes a traveler at a farmhouse door. Identity remains unverified.",
+        "productionApproved": false
+      },
+      "id": "w63-s3",
+      "title": "A couple shelters Logan",
+      "unit": "w63",
+      "pathId": "w63",
+      "pathTitle": "X-Men Origins: Wolverine",
+      "kind": "observation",
+      "location": "Farm",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18z/w63-s3.png",
+      "sha256": "0eedaf74dd5be12548e7f1c02f16e2a06fb0762829c1abcc39af5c6f017dad3e",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18z/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame The couple sheltering Logan when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Farm"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Establish the full composition, ease toward the couple sheltering logan, then hold for the visitor. Crop only if the focal subject is visible.",
+        "reveal": "A couple shelters Logan",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          8.5
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "arrival",
+        "file": "cinematic-audio/arrival.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "arrival-pad.wav",
+          "keys": "arrival-keys.wav",
+          "pulse": "arrival-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "method": "2D_STILL_CROP",
+        "status": "PROPOSED",
+        "focus": "A couple shelters Logan",
+        "origin": [
+          0.5,
+          0.42
+        ],
+        "limits": {
+          "maxScale": 1.12,
+          "maxOffsetPercent": 0
+        },
+        "frames": [
+          {
+            "at": 0,
+            "scale": 1,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 0.6,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 1,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          }
+        ]
+      },
+      "durationSeconds": 8.5,
+      "sourceUrl": "https://en.wikipedia.org/wiki/X-Men_Origins:_Wolverine#Plot",
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
     {
@@ -12687,6 +12875,100 @@
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
     {
+      "visualReview": {
+        "sha256": "6f07e7c66968ec63542de6aa7adf2cc1de3a1f19f3d21fc1806a77eae7f4b3e2",
+        "status": "PROVISIONAL_COMPOSITION_REVIEW",
+        "observation": "A group talks around a table. The names require the source reveal.",
+        "productionApproved": false
+      },
+      "id": "w64-s3",
+      "title": "Recruits invent names",
+      "unit": "w64",
+      "pathId": "w64",
+      "pathTitle": "X-Men: First Class",
+      "kind": "observation",
+      "location": "Facility",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18z/w64-s3.png",
+      "sha256": "6f07e7c66968ec63542de6aa7adf2cc1de3a1f19f3d21fc1806a77eae7f4b3e2",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18z/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Recruits sharing their names when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Facility"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Establish the full composition, ease toward recruits sharing their names, then hold for the visitor. Crop only if the focal subject is visible.",
+        "reveal": "Recruits invent names",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          7.0
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "wonder",
+        "file": "cinematic-audio/wonder.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "wonder-pad.wav",
+          "keys": "wonder-keys.wav",
+          "pulse": "wonder-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "method": "2D_STILL_CROP",
+        "status": "PROPOSED",
+        "focus": "Recruits invent names",
+        "origin": [
+          0.5,
+          0.42
+        ],
+        "limits": {
+          "maxScale": 1.12,
+          "maxOffsetPercent": 0
+        },
+        "frames": [
+          {
+            "at": 0,
+            "scale": 1,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 0.6,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 1,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          }
+        ]
+      },
+      "durationSeconds": 7.0,
+      "sourceUrl": "https://en.wikipedia.org/wiki/X-Men:_First_Class#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
       "visualReview": null,
       "id": "w65-s2",
       "title": "Peter breaks a backboard",
@@ -12755,6 +13037,100 @@
         "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
       },
       "durationSeconds": 7.0,
+      "sourceUrl": "https://en.wikipedia.org/wiki/The_Amazing_Spider-Man_(film)#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "visualReview": {
+        "sha256": "7debcb2e0619d50914292d9b2c64c1f8a6239b0a88f53197a114e82410987e99",
+        "status": "PROVISIONAL_COMPOSITION_REVIEW",
+        "observation": "An adult family discusses a meal at a table. The topic requires the source reveal.",
+        "productionApproved": false
+      },
+      "id": "w65-s3",
+      "title": "Captain Stacy questions vigilantism",
+      "unit": "w65",
+      "pathId": "w65",
+      "pathTitle": "The Amazing Spider-Man (film)",
+      "kind": "observation",
+      "location": "Dinner",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18z/w65-s3.png",
+      "sha256": "7debcb2e0619d50914292d9b2c64c1f8a6239b0a88f53197a114e82410987e99",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18z/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Stacy questioning Peter when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Dinner"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Establish the full composition, ease toward stacy questioning peter, then hold for the visitor. Crop only if the focal subject is visible.",
+        "reveal": "Captain Stacy questions vigilantism",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          8.5
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "reflection",
+        "file": "cinematic-audio/reflection.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "reflection-pad.wav",
+          "keys": "reflection-keys.wav",
+          "pulse": "reflection-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "method": "2D_STILL_CROP",
+        "status": "PROPOSED",
+        "focus": "Captain Stacy questions vigilantism",
+        "origin": [
+          0.5,
+          0.42
+        ],
+        "limits": {
+          "maxScale": 1.12,
+          "maxOffsetPercent": 0
+        },
+        "frames": [
+          {
+            "at": 0,
+            "scale": 1,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 0.6,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 1,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          }
+        ]
+      },
+      "durationSeconds": 8.5,
       "sourceUrl": "https://en.wikipedia.org/wiki/The_Amazing_Spider-Man_(film)#Plot",
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
@@ -12831,6 +13207,194 @@
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
     {
+      "visualReview": {
+        "sha256": "055af2cf17f2c8eeb9838dfc0f858dd38fe8c230c3fa668ffeaf6d6c0039d4ed",
+        "status": "PROVISIONAL_COMPOSITION_REVIEW",
+        "observation": "A woman rests a hand on a village well. Identity remains unverified.",
+        "productionApproved": false
+      },
+      "id": "w66-s4",
+      "title": "Mariko recalls the well",
+      "unit": "w66",
+      "pathId": "w66",
+      "pathTitle": "The Wolverine (film)",
+      "kind": "observation",
+      "location": "Village",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18z/w66-s4.png",
+      "sha256": "055af2cf17f2c8eeb9838dfc0f858dd38fe8c230c3fa668ffeaf6d6c0039d4ed",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18z/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Mariko recalling the well when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Village"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Establish the full composition, ease toward mariko recalling the well, then hold for the visitor. Crop only if the focal subject is visible.",
+        "reveal": "Mariko recalls the well",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          8.5
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "arrival",
+        "file": "cinematic-audio/arrival.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "arrival-pad.wav",
+          "keys": "arrival-keys.wav",
+          "pulse": "arrival-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "method": "2D_STILL_CROP",
+        "status": "PROPOSED",
+        "focus": "Mariko recalls the well",
+        "origin": [
+          0.5,
+          0.42
+        ],
+        "limits": {
+          "maxScale": 1.12,
+          "maxOffsetPercent": 0
+        },
+        "frames": [
+          {
+            "at": 0,
+            "scale": 1,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 0.6,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 1,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          }
+        ]
+      },
+      "durationSeconds": 8.5,
+      "sourceUrl": "https://en.wikipedia.org/wiki/The_Wolverine_(film)#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "visualReview": {
+        "sha256": "40f1437ebcc453d1b258f131c7c5228fef14a1d4a15758f3fc6a8fc4d3a042a1",
+        "status": "PROVISIONAL_COMPOSITION_REVIEW",
+        "observation": "A speaker addresses a graduation audience. Identity remains unverified.",
+        "productionApproved": false
+      },
+      "id": "w67-s2",
+      "title": "Gwen delivers a speech",
+      "unit": "w67",
+      "pathId": "w67",
+      "pathTitle": "The Amazing Spider-Man 2",
+      "kind": "observation",
+      "location": "Ceremony",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18z/w67-s2.png",
+      "sha256": "40f1437ebcc453d1b258f131c7c5228fef14a1d4a15758f3fc6a8fc4d3a042a1",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18z/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Gwen addressing the audience when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Ceremony"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Establish the full composition, ease toward gwen addressing the audience, then hold for the visitor. Crop only if the focal subject is visible.",
+        "reveal": "Gwen delivers a speech",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          8.5
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "arrival",
+        "file": "cinematic-audio/arrival.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "arrival-pad.wav",
+          "keys": "arrival-keys.wav",
+          "pulse": "arrival-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "method": "2D_STILL_CROP",
+        "status": "PROPOSED",
+        "focus": "Gwen delivers a speech",
+        "origin": [
+          0.5,
+          0.42
+        ],
+        "limits": {
+          "maxScale": 1.12,
+          "maxOffsetPercent": 0
+        },
+        "frames": [
+          {
+            "at": 0,
+            "scale": 1,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 0.6,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 1,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          }
+        ]
+      },
+      "durationSeconds": 8.5,
+      "sourceUrl": "https://en.wikipedia.org/wiki/The_Amazing_Spider-Man_2#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
       "visualReview": null,
       "id": "w67-s3",
       "title": "Max sees his image replaced",
@@ -12900,6 +13464,100 @@
       },
       "durationSeconds": 7.0,
       "sourceUrl": "https://en.wikipedia.org/wiki/The_Amazing_Spider-Man_2#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "visualReview": {
+        "sha256": "66fef4c9a6ec2c85c2f68c08aa6d3e9bcb430b7d6a45c564c8ecfdf025e81e7e",
+        "status": "PROVISIONAL_COMPOSITION_REVIEW",
+        "observation": "A child watches an adult demonstrate a model. Identity remains unverified.",
+        "productionApproved": false
+      },
+      "id": "w69-s2",
+      "title": "Franklin notices Reed’s work",
+      "unit": "w69",
+      "pathId": "w69",
+      "pathTitle": "Fantastic Four (2015 film)",
+      "kind": "observation",
+      "location": "Fair",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18z/w69-s2.png",
+      "sha256": "66fef4c9a6ec2c85c2f68c08aa6d3e9bcb430b7d6a45c564c8ecfdf025e81e7e",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18z/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Franklin observing Reed when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Fair"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Establish the full composition, ease toward franklin observing reed, then hold for the visitor. Crop only if the focal subject is visible.",
+        "reveal": "Franklin notices Reed’s work",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          7.0
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "mystery",
+        "file": "cinematic-audio/mystery.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "mystery-pad.wav",
+          "keys": "mystery-keys.wav",
+          "pulse": "mystery-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "method": "2D_STILL_CROP",
+        "status": "PROPOSED",
+        "focus": "Franklin notices Reed’s work",
+        "origin": [
+          0.5,
+          0.42
+        ],
+        "limits": {
+          "maxScale": 1.12,
+          "maxOffsetPercent": 0
+        },
+        "frames": [
+          {
+            "at": 0,
+            "scale": 1,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 0.6,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 1,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          }
+        ]
+      },
+      "durationSeconds": 7.0,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Fantastic_Four_(2015_film)#Plot",
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
     {
@@ -13314,6 +13972,100 @@
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
     {
+      "visualReview": {
+        "sha256": "936a92ac10b0004a90cc9d5191d278e268369011b983ad78a60a025579ad1023",
+        "status": "PROVISIONAL_COMPOSITION_REVIEW",
+        "observation": "A driver and passengers travel on a highway. Identity remains unverified.",
+        "productionApproved": false
+      },
+      "id": "w72-s1",
+      "title": "Logan drives passengers",
+      "unit": "w72",
+      "pathId": "w72",
+      "pathTitle": "Logan (film)",
+      "kind": "observation",
+      "location": "Road",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18z/w72-s1.png",
+      "sha256": "936a92ac10b0004a90cc9d5191d278e268369011b983ad78a60a025579ad1023",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18z/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Logan at the wheel when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Road"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Establish the full composition, ease toward logan at the wheel, then hold for the visitor. Crop only if the focal subject is visible.",
+        "reveal": "Logan drives passengers",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          7.0
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "discovery",
+        "file": "cinematic-audio/discovery.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "discovery-pad.wav",
+          "keys": "discovery-keys.wav",
+          "pulse": "discovery-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "method": "2D_STILL_CROP",
+        "status": "PROPOSED",
+        "focus": "Logan drives passengers",
+        "origin": [
+          0.5,
+          0.42
+        ],
+        "limits": {
+          "maxScale": 1.12,
+          "maxOffsetPercent": 0
+        },
+        "frames": [
+          {
+            "at": 0,
+            "scale": 1,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 0.6,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 1,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          }
+        ]
+      },
+      "durationSeconds": 7.0,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Logan_(film)#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
       "visualReview": null,
       "id": "w72-s2",
       "title": "Caliban cares for Charles",
@@ -13564,6 +14316,194 @@
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
     {
+      "visualReview": {
+        "sha256": "b15f957dc3e611cfd764c45972a3652e6bb1326c8e6c933cbdb2b335468deac1",
+        "status": "PROVISIONAL_COMPOSITION_REVIEW",
+        "observation": "A woman speaks in a filmed interview. The subject requires the source reveal.",
+        "productionApproved": false
+      },
+      "id": "w73-s3",
+      "title": "Domino describes luck",
+      "unit": "w73",
+      "pathId": "w73",
+      "pathTitle": "Deadpool 2",
+      "kind": "observation",
+      "location": "Interview",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18z/w73-s3.png",
+      "sha256": "b15f957dc3e611cfd764c45972a3652e6bb1326c8e6c933cbdb2b335468deac1",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18z/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Domino discussing luck when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Interview"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Establish the full composition, ease toward domino discussing luck, then hold for the visitor. Crop only if the focal subject is visible.",
+        "reveal": "Domino describes luck",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          7.0
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "wonder",
+        "file": "cinematic-audio/wonder.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "wonder-pad.wav",
+          "keys": "wonder-keys.wav",
+          "pulse": "wonder-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "method": "2D_STILL_CROP",
+        "status": "PROPOSED",
+        "focus": "Domino describes luck",
+        "origin": [
+          0.5,
+          0.42
+        ],
+        "limits": {
+          "maxScale": 1.12,
+          "maxOffsetPercent": 0
+        },
+        "frames": [
+          {
+            "at": 0,
+            "scale": 1,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 0.6,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 1,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          }
+        ]
+      },
+      "durationSeconds": 7.0,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Deadpool_2#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "visualReview": {
+        "sha256": "b778986cd38159734609362a6d147fcfe46065be5ee80ab7cdfc0dc63213036b",
+        "status": "PROVISIONAL_COMPOSITION_REVIEW",
+        "observation": "Two men sit beside a chessboard at a cafe. Identity remains unverified.",
+        "productionApproved": false
+      },
+      "id": "w75-s5",
+      "title": "Erik offers Charles a game",
+      "unit": "w75",
+      "pathId": "w75",
+      "pathTitle": "Dark Phoenix (film)",
+      "kind": "observation",
+      "location": "Café",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18z/w75-s5.png",
+      "sha256": "b778986cd38159734609362a6d147fcfe46065be5ee80ab7cdfc0dc63213036b",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18z/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Erik offering Charles a game when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Café"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Establish the full composition, ease toward erik offering charles a game, then hold for the visitor. Crop only if the focal subject is visible.",
+        "reveal": "Erik offers Charles a game",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          8.5
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "reflection",
+        "file": "cinematic-audio/reflection.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "reflection-pad.wav",
+          "keys": "reflection-keys.wav",
+          "pulse": "reflection-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "method": "2D_STILL_CROP",
+        "status": "PROPOSED",
+        "focus": "Erik offers Charles a game",
+        "origin": [
+          0.5,
+          0.42
+        ],
+        "limits": {
+          "maxScale": 1.12,
+          "maxOffsetPercent": 0
+        },
+        "frames": [
+          {
+            "at": 0,
+            "scale": 1,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 0.6,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 1,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          }
+        ]
+      },
+      "durationSeconds": 8.5,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Dark_Phoenix_(film)#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
       "visualReview": null,
       "id": "w77-s1",
       "title": "Eddie interviews Cletus",
@@ -13633,6 +14573,194 @@
       },
       "durationSeconds": 7.0,
       "sourceUrl": "https://en.wikipedia.org/wiki/Venom:_Let_There_Be_Carnage#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "visualReview": {
+        "sha256": "6e6d61ae4e9285428d9add784c78564b0e0d0da78286c3440aeecb18b914d5a2",
+        "status": "PROVISIONAL_COMPOSITION_REVIEW",
+        "observation": "A man reacts to a face on a hotel television. Identity remains unverified.",
+        "productionApproved": false
+      },
+      "id": "w77-s5",
+      "title": "Eddie sees Peter on television",
+      "unit": "w77",
+      "pathId": "w77",
+      "pathTitle": "Venom: Let There Be Carnage",
+      "kind": "observation",
+      "location": "Hotel",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18z/w77-s5.png",
+      "sha256": "6e6d61ae4e9285428d9add784c78564b0e0d0da78286c3440aeecb18b914d5a2",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18z/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Eddie when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Hotel"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Establish Eddie in context; ease toward their visible response",
+        "reveal": "Eddie sees Peter on television",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          7.0
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "discovery",
+        "file": "cinematic-audio/discovery.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "discovery-pad.wav",
+          "keys": "discovery-keys.wav",
+          "pulse": "discovery-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "method": "2D_STILL_CROP",
+        "status": "PROPOSED",
+        "focus": "Eddie sees Peter on television",
+        "origin": [
+          0.5,
+          0.42
+        ],
+        "limits": {
+          "maxScale": 1.12,
+          "maxOffsetPercent": 0
+        },
+        "frames": [
+          {
+            "at": 0,
+            "scale": 1,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 0.6,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 1,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          }
+        ]
+      },
+      "durationSeconds": 7.0,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Venom:_Let_There_Be_Carnage#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "visualReview": {
+        "sha256": "a8fff41d92240b142aacc100a4a95eb1c984f1bf9b4c27421c643492c9d19c01",
+        "status": "PROVISIONAL_COMPOSITION_REVIEW",
+        "observation": "Two people examine a sketchbook in a graffiti tunnel. Identity remains unverified.",
+        "productionApproved": false
+      },
+      "id": "w78-s1",
+      "title": "Aaron encourages Miles’s art",
+      "unit": "w78",
+      "pathId": "w78",
+      "pathTitle": "Spider-Man: Into the Spider-Verse",
+      "kind": "observation",
+      "location": "Tunnel",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18z/w78-s1.png",
+      "sha256": "a8fff41d92240b142aacc100a4a95eb1c984f1bf9b4c27421c643492c9d19c01",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18z/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Aaron when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Tunnel"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Establish Aaron in context; ease toward their visible response",
+        "reveal": "Aaron encourages Miles’s art",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          8.5
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "resolve",
+        "file": "cinematic-audio/resolve.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "resolve-pad.wav",
+          "keys": "resolve-keys.wav",
+          "pulse": "resolve-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "method": "2D_STILL_CROP",
+        "status": "PROPOSED",
+        "focus": "Aaron encourages Miles’s art",
+        "origin": [
+          0.5,
+          0.42
+        ],
+        "limits": {
+          "maxScale": 1.12,
+          "maxOffsetPercent": 0
+        },
+        "frames": [
+          {
+            "at": 0,
+            "scale": 1,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 0.6,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 1,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          }
+        ]
+      },
+      "durationSeconds": 8.5,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Spider-Man:_Into_the_Spider-Verse#Plot",
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
     {

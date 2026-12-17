@@ -20,3 +20,23 @@ Open http://127.0.0.1:8765/cinematic/checkpoint-review.html?scene=w27-s7 .
 The visual review card appears with the scene details. Existing production
 assets are unchanged. To reverse this change, revert the corresponding commit
 and rebuild the index. Retain the rejection record for subsequent review.
+
+## Import a reviewed batch
+
+Prepare a JSON recipe with a unique batch name and one record per scene.
+Each record needs `id`, `image` (local PNG path), `sha256`, `prompt`,
+`observation` and `focus` (two coordinates between 0 and 1). The observation
+must describe what is actually visible. Exclude mismatches from the recipe
+and retain their review records separately.
+
+    python3 cinematic/import_checkpoint_batch.py /path/to/recipe.json
+    python3 cinematic/import_checkpoint_batch.py /path/to/recipe.json --write
+    python3 cinematic/build_checkpoint_review.py
+    python3 cinematic/build_checkpoint_review.py --check
+    python3 -m unittest discover -s cinematic -p 'test_import_checkpoint_batch.py'
+
+The first command validates without staging artwork. The write option creates
+held studies and updates the framing and review notes. It does not grant
+production approval. Rebuild the index and run browser QA after importing.
+The import uses the existing review-import lock. To undo a committed batch,
+revert its commit and rebuild the index.
