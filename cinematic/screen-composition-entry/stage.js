@@ -16,9 +16,9 @@ export function openingStage(screen, isReduced=()=>false) {
  const program=gl.createProgram();
  gl.attachShader(program,shader(gl.VERTEX_SHADER,`#version 300 es
  precision highp float;
- in vec3 pos;in vec3 color;in vec3 normal;uniform float aspect;uniform float travel;
+ in vec3 pos;in vec3 color;in vec3 normal;uniform float aspect;uniform float travel;uniform float zoom;
  out vec3 col;out vec3 norm;out vec3 p;
- void main(){float z=pos.z+18.0+travel*5.0;gl_Position=vec4(pos.x*3.2/aspect,pos.y*3.2,0.98*z-0.2,z);
+ void main(){float z=pos.z+18.0+travel*5.0;gl_Position=vec4(pos.x*zoom/aspect,pos.y*zoom,0.98*z-0.2,z);
  gl_PointSize=2.0;col=color;norm=normal;p=pos;}`));
  gl.attachShader(program,shader(gl.FRAGMENT_SHADER,`#version 300 es
  precision highp float;in vec3 col;in vec3 norm;in vec3 p;uniform float shade;uniform float fade;
@@ -81,7 +81,7 @@ export function openingStage(screen, isReduced=()=>false) {
   let dpr=Math.min(devicePixelRatio||1,1.5),w=Math.max(1,Math.round(canvas.clientWidth*dpr)),h=Math.max(1,Math.round(canvas.clientHeight*dpr));
   if(canvas.width!==w||canvas.height!==h){canvas.width=w;canvas.height=h}
   gl.viewport(0,0,w,h);gl.clearColor(.0196,.0314,.0667,1);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);
-  gl.useProgram(program);gl.uniform1f(loc('aspect'),w/h);gl.uniform1f(loc('travel'),travel);
+  gl.useProgram(program);gl.uniform1f(loc('aspect'),w/h);gl.uniform1f(loc('travel'),travel);gl.uniform1f(loc('zoom'),screen==='03'?1.45:3.2);
   let fade=(reduce.matches||isReduced())?1:Math.min(1,(t-start)/900);
   gl.uniform1f(loc('fade'),Math.max(.06,fade));
   draws=0;for(let b of batches){gl.bindVertexArray(b.vao);gl.uniform1f(loc('shade'),b.shaded);gl.drawArrays(b.mode,0,b.count);draws++}

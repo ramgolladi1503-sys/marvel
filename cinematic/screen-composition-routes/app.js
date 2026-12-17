@@ -1,3 +1,4 @@
+import {openingStage} from '../screen-composition-entry/stage.js';
 const $=s=>document.querySelector(s);
 const screens=await (await fetch('./source.json')).json();
 const routes=await (await fetch('./routes.json')).json();
@@ -11,17 +12,25 @@ let route=routes.find(r=>r.id===params.get('route'))||routes[0], requestedEvent=
 const el=(tag,text,cls)=>{let n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n};
 const btn=(text,fn,primary=false)=>{let n=el('button',text,primary?'primary':'');n.onclick=fn;return n};
 const panel=$('#panel');
+let backdrop=null;
 function go(id){if(!screens[id]){panel.append(el('p','Destination '+id+' requires its own review board.','muted'));return}screen=id;history.replaceState(null,'','?screen='+id);render()}
 function actions(items){let row=el('div',undefined,'actions');for(const [label,fn,primary] of items)row.append(btn(label,fn,primary));panel.append(row)}
 function heading(text,body){panel.append(el('h2',text),el('p',body,'muted'))}
 function render(){
+ document.body.dataset.screen=screen;
+ if(backdrop){backdrop.dispose();backdrop.stage.remove();backdrop=null}
+ if(screen==='03'){
+  backdrop=openingStage('03',()=>true);backdrop.stage.classList.add('entry-backdrop');
+  backdrop.stage.setAttribute('aria-hidden','true');document.body.prepend(backdrop.stage);
+ }
  $('#tabs').replaceChildren(...ids.map(id=>{let b=btn(id,()=>go(id));b.setAttribute('aria-current',String(id===screen));return b}));
  $('#kicker').textContent='SCREEN '+screen;$('#title').textContent=screens[screen].title;$('#description').textContent=screens[screen].visual;
  panel.replaceChildren();panel.className='panel';
  if(screen==='03'){
   heading('Choose your entry','Set a starting point for this visit.');
   for(const [label,target] of [['Start fresh','06'],['After Endgame','04'],['Select watched titles','04'],['Explore safely','06']]){
-   let row=el('div',undefined,'row');row.append(el('span',label),btn('Choose',()=>{if(target==='04')location.href='../screen-composition-types/?screen=04';else location.href='../screen-composition-atlas/?screen=06'}));panel.append(row)
+   let row=btn(label,()=>{if(target==='04')location.href='../screen-composition-types/?screen=04';else location.href='../screen-composition-atlas/?screen=06'});
+   row.className='row';panel.append(row)
   }
  }
  if(screen==='05'){

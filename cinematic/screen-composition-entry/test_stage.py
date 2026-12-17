@@ -50,7 +50,7 @@ def main():
                         page.wait_for_function("document.querySelector('#stage-sound').getAttribute('aria-pressed') === 'true'")
                         page.get_by_role('button', name='Mute sound').click()
                         page.get_by_role('button', name='Skip', exact=True).click()
-                        page.wait_for_function("location.pathname.includes('/screens/03/')")
+                        page.wait_for_function("location.pathname.includes('screen-composition-routes') && location.search.includes('03')")
                         assert not errors, errors
                         results.append({'viewport': [width, height], 'frames': frames, 'reducedMotionRoute': 'PASS'})
                         page.close()

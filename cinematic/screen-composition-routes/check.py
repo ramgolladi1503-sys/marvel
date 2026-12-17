@@ -24,7 +24,7 @@ def main():
     thread.start()
     try:
         with tempfile.TemporaryDirectory(prefix='loreverse-pilot-') as profile:
-            process = subprocess.Popen([CHROME, '--headless=new', '--disable-gpu', '--no-first-run',
+            process = subprocess.Popen([CHROME, '--headless=new', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--no-first-run',
                 '--remote-debugging-port=0', '--user-data-dir=' + profile, 'about:blank'],
                 stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
             try:
@@ -40,7 +40,7 @@ def main():
                 env = dict(os.environ, CHROME_DEBUG_PORT=port.read_text().splitlines()[0],
                            PILOT_URL=f'http://127.0.0.1:{server.server_port}')
                 subprocess.run(['node', str(Path(__file__).with_suffix('.mjs'))], cwd=ROOT,
-                               env=env, check=True, timeout=45)
+                               env=env, check=True, timeout=120)
             finally:
                 process.terminate()
                 process.wait(timeout=10)

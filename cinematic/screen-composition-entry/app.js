@@ -15,7 +15,7 @@ function startSound(){
  ambience.loop=true;ambience.volume=.25;
  ambience.play().catch(()=>{sound=false;stopSound();let b=document.querySelector('#stage-sound');if(b){b.textContent='Enable sound';b.setAttribute('aria-pressed','false')}});
 }
-function go(id){if(screens[id]){screen=id;history.replaceState(null,'','?screen='+id);render()}else location.href='../../../docs/preproduction/screens/'+id+'/study.html'}
+function go(id){if(id==='03'){location.href='../screen-composition-routes/?screen=03';return}if(screens[id]){screen=id;history.replaceState(null,'','?screen='+id);render()}else location.href='../../../docs/preproduction/screens/'+id+'/study.html'}
 function heading(t,sub){panel.append(el('h2',t),el('p',sub,'muted'))}
 function actions(items){let row=el('div',undefined,'actions');for(let [label,fn,primary] of items)row.append(btn(label,fn,primary));panel.append(row)}
 function render(){
