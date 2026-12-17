@@ -8,9 +8,9 @@
       "neutralSlate": 1590,
       "provisional": 425
     },
-    "playableHeldStudies": 83,
+    "playableHeldStudies": 87,
     "excludedCheckpointStudies": 8,
-    "provisionalEventsWithoutCheckpointStudy": 342,
+    "provisionalEventsWithoutCheckpointStudy": 338,
     "approvedPanels": 0
   },
   "records": [
@@ -651,6 +651,77 @@
       },
       "durationSeconds": 8.5,
       "sourceUrl": "https://en.wikipedia.org/wiki/Avengers:_Age_of_Ultron#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "id": "w13-s2",
+      "title": "Sharon speaks about compromise",
+      "unit": "w13",
+      "pathId": "w13",
+      "pathTitle": "Captain America: Civil War",
+      "kind": "observation",
+      "location": "Funeral",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18g/w13-s2.png",
+      "sha256": "5ec1ab1cff3374ec70e99022ab160fa5cf83eb0e998348e9c8c5ccb5a29722cf",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18g/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Sharon and Steve when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Funeral"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Hold a wide view of Sharon and Steve.",
+        "reveal": "Sharon speaks about compromise",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          8.5
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "resolve",
+        "file": "cinematic-audio/resolve.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "resolve-pad.wav",
+          "keys": "resolve-keys.wav",
+          "pulse": "resolve-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "focus": "Sharon and Steve",
+        "direction": "Hold a wide view of Sharon and Steve.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "durationSeconds": 8.5,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Captain_America:_Civil_War#Plot",
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
     {
@@ -2145,6 +2216,77 @@
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
     {
+      "id": "w31-s4",
+      "title": "Janet meets Krylar",
+      "unit": "w31",
+      "pathId": "w31",
+      "pathTitle": "Ant-Man and the Wasp: Quantumania",
+      "kind": "observation",
+      "location": "Restaurant",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18g/w31-s4.png",
+      "sha256": "c5fbd944eebf2f2dadf276a0366871a8e07da87a10005faae0420c1648f02284",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18g/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish Janet meeting Krylar.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Restaurant"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Move toward their first exchange.",
+        "reveal": "Janet meets Krylar",
+        "attentionAnchor": "Janet",
+        "visitorAction": "Select Krylar to reveal the observation."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          8.5
+        ],
+        "direction": "Hold both figures in frame.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "arrival",
+        "file": "cinematic-audio/arrival.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "arrival-pad.wav",
+          "keys": "arrival-keys.wav",
+          "pulse": "arrival-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "focus": "Janet and Krylar",
+        "direction": "Hold both figures in the restaurant, settle on their exchange",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "durationSeconds": 8.5,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ant-Man_and_the_Wasp:_Quantumania#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
       "id": "w32-s5",
       "title": "Drax understands the children",
       "unit": "w32",
@@ -3491,6 +3633,77 @@
       },
       "durationSeconds": 7.0,
       "sourceUrl": "https://en.wikipedia.org/wiki/Hawkeye_(miniseries)#Episodes",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "id": "w43.2-s1",
+      "title": "Steven talks to his reflection",
+      "unit": "w43.2",
+      "pathId": "w43.2",
+      "pathTitle": "Moon Knight • S1 E02 / Summon the Suit",
+      "kind": "observation",
+      "location": "Storage",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18g/w43.2-s1.png",
+      "sha256": "ad1022a6da0aec45142bb43d88727eae86b8576cbc718082ac8270dab1f4220f",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18g/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Steven and reflection when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Storage"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Hold Steven and reflection.",
+        "reveal": "Steven talks to his reflection",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          8.5
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "reflection",
+        "file": "cinematic-audio/reflection.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "reflection-pad.wav",
+          "keys": "reflection-keys.wav",
+          "pulse": "reflection-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "focus": "Steven and reflection",
+        "direction": "Hold Steven and reflection.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "durationSeconds": 8.5,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Moon_Knight_(miniseries)#Episodes",
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
     {
@@ -5408,6 +5621,77 @@
       },
       "durationSeconds": 7.0,
       "sourceUrl": "https://en.wikipedia.org/wiki/Venom:_Let_There_Be_Carnage#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "id": "w78-s2",
+      "title": "Jefferson speaks through a door",
+      "unit": "w78",
+      "pathId": "w78",
+      "pathTitle": "Spider-Man: Into the Spider-Verse",
+      "kind": "observation",
+      "location": "Dorm",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18g/w78-s2.png",
+      "sha256": "4639330cccc3ef324338fa630c4e5ebf0b1569e6380fdba85737be852d3b337d",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18g/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Jefferson when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Dorm"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Establish Jefferson in context; ease toward their visible response",
+        "reveal": "Jefferson speaks through a door",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          7.0
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "discovery",
+        "file": "cinematic-audio/discovery.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "discovery-pad.wav",
+          "keys": "discovery-keys.wav",
+          "pulse": "discovery-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "focus": "Jefferson",
+        "direction": "Establish Jefferson in context; ease toward their visible response",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "durationSeconds": 7.0,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Spider-Man:_Into_the_Spider-Verse#Plot",
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
     {
