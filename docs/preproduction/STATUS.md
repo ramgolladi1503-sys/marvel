@@ -110,7 +110,7 @@ Three generated drafts were preserved in the [non-indexed archive manifest](held
 
 ### Source-policy queue correction · 2026-12-18
 
-The art queue reads each event's R15 `visible_set_policy` and fails closed if a source contract or event policy is missing. Neutral-slate-only records are held for manual review: this corrected 96 entries previously labeled `ART_REQUIRED` and 236 existing candidate rows whose source policy also forbids location geometry/camera-path claims. After indexing three candidates below, queue counts are 1,498 `MANUAL_REVIEW`, 191 `CANDIDATE_HELD`, 0 `ART_REQUIRED`, and 0 `DIRECTION_REQUIRED`. Current indexed image coverage is 1,183/2,139; approved independent shots remain zero.
+The art queue reads each event's R15 `visible_set_policy` and fails closed if a source contract or event policy is missing. Neutral-slate-only records are held for manual review: this corrected 96 entries previously labeled `ART_REQUIRED` and 236 existing candidate rows whose source policy also forbids location geometry/camera-path claims. After indexing three candidates below, queue counts are 1,497 `MANUAL_REVIEW`, 192 `CANDIDATE_HELD`, 0 `ART_REQUIRED`, and 0 `DIRECTION_REQUIRED`. Current indexed image coverage is 1,183/2,139; approved independent shots remain zero.
 
 ### Held image candidate · 2026-12-18 · what1.6-s1
 
@@ -123,3 +123,7 @@ One image for `w53.7-s1` (“Heather defends herself”) is now indexed as a sou
 ### Held revision candidate · 2026-12-18 · w39.1-s1
 
 The replacement for `w39.1-s1` now depicts one stylized, non-identifiable figure striding past seated workers in a generic office, making the source’s relative-pace beat legible. Independent review found no flags, national symbols, readable text, logos or watermark. Desks, laptops, partitions, workers and staging are interpretive; no canonical character identity, office, animation or movement path is asserted. The prior static image remains preserved as `EXCLUDED_FIDELITY`; the new image is linked as a revision candidate and remains source-fidelity/rights held, not approved. See the [revision candidate](held-candidates/20261218-revision-w39.1-s1/w39.1-s1.png) and [manifest](held-candidates/20261218-revision-w39.1-s1/manifest.json).
+
+### Source-backed direction · 2026-12-18 · w62-s3
+
+The existing held `w62-s3` image’s metallic board-shaped object is supported by the linked plot source; a source locator and excerpt hash are recorded in the [evidence note](source-notes/w62-s3-plot-evidence-20261218.md). Its visual brief now directs only an anonymous researcher examining an unmarked object in a provisional lab. The image remains `HOLD_SOURCE_FIDELITY_REVIEW`; identity, exact laboratory, equipment, board function, result, rights and approval remain open. This changes no image coverage.

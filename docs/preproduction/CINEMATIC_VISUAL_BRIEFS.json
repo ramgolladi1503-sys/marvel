@@ -4,8 +4,8 @@
   "counts": {
     "queue": 1689,
     "covered": 1689,
-    "directionProposals": 569,
-    "manualReview": 1120
+    "directionProposals": 570,
+    "manualReview": 1119
   },
   "events": {
     "w39.4-6": {
@@ -12222,12 +12222,22 @@
       "eventId": "w62-s3",
       "sourcePage": 147,
       "sourceDetailSha256": "d7402b57fb3858a0eef6d451955783c8783b8dbf8c2432c2a0a123d0a6341af0",
-      "status": "MANUAL_REVIEW",
-      "beat": null,
-      "composition": null,
-      "camera": null,
-      "interaction": null,
-      "soundOrReviewReason": "Sensitive, action-dependent or ambiguous source beat. Manual editorial review required."
+      "status": "DIRECTION_PROPOSAL",
+      "beat": "Reed investigates the board",
+      "composition": "In a generic provisional laboratory, an anonymous researcher leans toward an unmarked metallic board-shaped object on a worktable. Keep equipment generic and displays unreadable. Show investigation only; do not show a measurement, device design, separation action, or outcome.",
+      "camera": "Single wide three-quarter view balancing researcher and board on the table. This is a still composition; no exact camera path or canonical laboratory is asserted.",
+      "interaction": "Select the board marker to reveal the source beat and linked plot note.",
+      "soundOrReviewReason": "Existing image remains source-fidelity-held. Face, exact lab, equipment, board markings, source continuity, rights and final approval remain unresolved.",
+      "sourceEvidence": [
+        {
+          "file": "docs/preproduction/source-notes/w62-s3-plot-evidence-20261218.md",
+          "url": "https://en.wikipedia.org/wiki/Fantastic_Four:_Rise_of_the_Silver_Surfer#Plot",
+          "section": "Plot",
+          "locator": "Paragraph beginning “The US government asks Reed Richards…”, sentence concerning the board.",
+          "accessedDate": "2026-12-18",
+          "excerptSha256": "d6ae1934e76ec539450e3d1a3d973d6efd55888facd390b3d78cd0cbe35387f3"
+        }
+      ]
     },
     "w62-s4": {
       "eventId": "w62-s4",
