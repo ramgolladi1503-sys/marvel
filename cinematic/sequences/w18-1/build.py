@@ -27,7 +27,7 @@ def build():
         files = {name: {'path': str((folder / name).relative_to(ROOT)),
                         'sha256': sha(folder / name)}
                  for name in ('source.json', 'camera.json', 'webgl.json', 'webgl.glb')}
-        shots.append({'label': label, 'study': study, 'duration': duration, 'railDuration': rail_duration, 'files': files})
+        shots.append({'label': label, 'eventId': 'w18-1', 'study': study, 'duration': duration, 'railDuration': rail_duration, 'files': files})
     score_dir = ROOT / 'docs/preproduction/cinematic-editorial-audio'
     score = json.loads((score_dir / 'manifest.json').read_text())['scores']['w18-1']
     mix = score['files']['mix']
@@ -35,7 +35,7 @@ def build():
     if sha(file) != mix['sha256'] or score['durationSeconds'] != sum(s['duration'] for s in shots):
         raise ValueError('Score timing or hash mismatch')
     audio = {'path': str(file.relative_to(ROOT)), 'sha256': mix['sha256']}
-    return {'audio': audio, 'eventId': 'w18-1', 'status': 'HOLD_EDITORIAL_PROPOSAL',
+    return {'title': 'Valley to throne', 'audio': audio, 'eventId': 'w18-1', 'status': 'HOLD_EDITORIAL_PROPOSAL',
             'transition': 'cut', 'reason': 'Separate exterior and ceremonial interior',
             'shots': shots}
 

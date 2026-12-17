@@ -11,14 +11,14 @@ small,output{display:block;margin:5px 0}
 input{width:100%}
 </style>
 <canvas aria-label="Geometry-backed valley and throne sequence"></canvas>
-<aside><strong>Valley to throne · w18-1</strong>
+<aside><strong id="sequence-title">Loading sequence</strong>
 <small>Interpretive shots. Character performance remains unverified.</small>
 <button id="play">Play sequence</button> <button id="reset">Reset</button>
 <label>Sequence position <input id="seek" type="range" min="0" max="8.5" step=".05" value="0"></label>
-<button id="valley">Valley</button> <button id="throne">Throne</button>
+<button id="shot0">Valley</button> <button id="shot1">Throne</button>
 <output id="status" aria-live="polite">Loading</output>
 <button id="sound" aria-pressed="false">Sound off</button>
 <small>Cut between separately modeled spaces. Score is optional.</small>
 </aside>
-<script src="../../../renderer.js"></script><script src="sequence.js"></script>
+<script src="../../../renderer.js"></script><script src="../player.js"></script>
 </html>

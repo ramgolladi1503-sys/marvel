@@ -44,3 +44,5 @@ The held Wakanda opening revision r4 adds 8,968 rooted meadow tufts to the edita
 The w18-1 throne hall now provides an additional editable ceremonial setting and browser evidence. The preceding valley revision remains preserved. The hall is interpretive, with character performance and the exterior-to-interior transition still held.
 
 The [valley-to-throne sequence](../../cinematic/sequences/w18-1/index.html) cuts between two geometry-backed studies, with an optional source-timed score. Desktop and mobile browser evidence is in [the sequence manifest](qa/w18-1-sequence/manifest.json). This remains an editorial proposal. Character staging and visual approval are open.
+
+The shared sequence player also supports the [New York continuation](../../cinematic/sequences/w6-8/index.html). Its source-declared next link, geometry and camera cuts passed [desktop and mobile checks](qa/w6-8-sequence/manifest.json). Action staging and sound remain unapproved.

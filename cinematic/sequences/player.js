@@ -1,7 +1,8 @@
 'use strict';
 (async()=>{
 const root=new URL('../../../',location.href), manifest=await (await fetch('manifest.json')).json();
-if(manifest.eventId!=='w18-1'||manifest.transition!=='cut'||manifest.shots.length!==2)throw Error('Invalid sequence');
+if(!manifest.eventId||manifest.transition!=='cut'||manifest.shots.length!==2)throw Error('Invalid sequence');
+document.querySelector('#sequence-title').textContent=manifest.title+' · '+manifest.eventId;
 const canvas=document.querySelector('canvas'), renderer=new Renderer(canvas);
 const cache=new Map(), status=document.querySelector('#status'), seek=document.querySelector('#seek');
 const play=document.querySelector('#play'), reduce=matchMedia('(prefers-reduced-motion: reduce)');
@@ -19,6 +20,7 @@ function syncAudio(){
   status.textContent='Score playback unavailable';
  });
 }
+soundButton.hidden=!manifest.audio;
 soundButton.onclick=async()=>{
  if(soundEnabled){soundEnabled=false;syncAudio();soundButton.textContent='Sound off';soundButton.setAttribute('aria-pressed','false');return}
  soundButton.disabled=true;
@@ -42,7 +44,7 @@ async function load(index){
  const shot=manifest.shots[index];
  const parse=async name=>JSON.parse(new TextDecoder().decode(await bytes(shot.files[name])));
  const [meta,rail,source]=await Promise.all([parse('webgl.json'),parse('camera.json'),parse('source.json')]);
- if(rail.eventId!==manifest.eventId||source.eventId!==manifest.eventId||meta.sourceId!==manifest.eventId)throw Error('Source mismatch');
+ if(rail.eventId!==shot.eventId||source.eventId!==shot.eventId||meta.sourceId!==shot.eventId)throw Error('Source mismatch');
  const asset={id:shot.study,index}, mesh=await renderer.load(asset);
  const b=meta.bounds,center=b.min.map((v,i)=>(v+b.max[i])/2);
  const radius=Math.hypot(...b.max.map((v,i)=>(v-b.min[i])/2));
@@ -62,7 +64,7 @@ function draw(){
  eye=M.add(target,[Math.cos(el)*Math.sin(az)*dist,Math.sin(el)*dist,Math.cos(el)*Math.cos(az)*dist]);
  renderer.draw(eye,target);
  seek.value=time;
- status.textContent=(active?'Throne':'Valley')+' · '+time.toFixed(1)+' s · '+renderer.triangles+' triangles';
+ status.textContent=manifest.shots[active].label+' · '+time.toFixed(1)+' s · '+renderer.triangles+' triangles';
 }
 async function position(t){
  time=Math.max(0,Math.min(duration,t));
@@ -96,8 +98,8 @@ play.onclick=()=>{
  position(begin).then(ok=>{if(!ok)return;playing=true;syncAudio();play.textContent='Pause';frame=requestAnimationFrame(tick)}).catch(fail);
 };
 document.querySelector('#reset').onclick=()=>{stop();position(0).catch(fail)};
-document.querySelector('#valley').onclick=()=>{stop();position(0).catch(fail)};
-document.querySelector('#throne').onclick=()=>{stop();position(cut).catch(fail)};
+document.querySelector('#shot0').onclick=()=>{stop();position(0).catch(fail)};
+document.querySelector('#shot1').onclick=()=>{stop();position(cut).catch(fail)};
 seek.oninput=()=>{stop();position(Number(seek.value)).catch(fail)};
 window.sequenceState=()=>({active,time,eye:eye.slice(),triangles:renderer.triangles,glError:renderer.g.getError(),soundEnabled,audioPlaying:!!audio&&!audio.paused});
 window.sequenceEvidence=()=>{

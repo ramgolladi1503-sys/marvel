@@ -1,0 +1,59 @@
+{
+  "title": "New York continuation",
+  "eventId": "w6-8",
+  "status": "HOLD_EDITORIAL_PROPOSAL",
+  "transition": "cut",
+  "reason": "Source-declared next event, same title",
+  "shots": [
+    {
+      "label": "City approach",
+      "eventId": "w6-8",
+      "study": "newyork-w6-s8-r2",
+      "duration": 2.5,
+      "railDuration": 5.5,
+      "files": {
+        "source.json": {
+          "path": "studies/newyork-w6-s8-r2/source.json",
+          "sha256": "acb6133e21bde383fa640bfc4cb48c3e32cccd11bce088167d9764027803d906"
+        },
+        "camera.json": {
+          "path": "studies/newyork-w6-s8-r2/camera.json",
+          "sha256": "f28d1d0c1d6721507c862ebdf0fa43526f196bd3e3442743fa38911de95b9235"
+        },
+        "webgl.json": {
+          "path": "studies/newyork-w6-s8-r2/webgl.json",
+          "sha256": "d9a9cde71c610c1b3e4c29e2d812cde1df331b0fbc136f21a9936a0fd2878607"
+        },
+        "webgl.glb": {
+          "path": "studies/newyork-w6-s8-r2/webgl.glb",
+          "sha256": "126b343098ac89881eb38a3b03a84bdb9879c5160a27745f07e95759d3abbf21"
+        }
+      }
+    },
+    {
+      "label": "Portal context",
+      "eventId": "w6-9",
+      "study": "newyork-portal-w6-9",
+      "duration": 4,
+      "railDuration": 5.5,
+      "files": {
+        "source.json": {
+          "path": "studies/newyork-portal-w6-9/source.json",
+          "sha256": "b2c41f71df6a8a849920f5472ee2b874de1472a354eac633f89095642c4e48ad"
+        },
+        "camera.json": {
+          "path": "studies/newyork-portal-w6-9/camera.json",
+          "sha256": "d05b2f916d4518bf8320bd37a8680a0e852a59973e590755520a0e96a16803fa"
+        },
+        "webgl.json": {
+          "path": "studies/newyork-portal-w6-9/webgl.json",
+          "sha256": "60bb819fde0e8459d74ec693b62dc60feeb29d13a85a4da6adb8cf1c37343e2e"
+        },
+        "webgl.glb": {
+          "path": "studies/newyork-portal-w6-9/webgl.glb",
+          "sha256": "d6ecc226655bbd5e8a568ac38260de5325121abd3abf45b272c98ffeabc84924"
+        }
+      }
+    }
+  ]
+}

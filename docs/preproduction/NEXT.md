@@ -52,3 +52,5 @@ Review r4 against the opening reference. The added meadow geometry improves surf
 For w18-1, connect the valley and throne studies with a reviewed transition and source-specific character staging. Validate the hall design against the shooting Bible before promotion.
 
 Review the valley-to-throne cut and its score with the source Bible. Reproduce with `python3 cinematic/sequences/w18-1/build.py --check` and the QA Python interpreter running `cinematic/sequences/w18-1/test_browser.py`.
+
+Run the shared browser test with `cinematic/sequences/test_browser.py w6-8` or `w18-1` using the QA Python interpreter. Rebuild each sequence manifest with its local `build.py` after changing source geometry.

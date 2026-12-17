@@ -1,0 +1,83 @@
+{
+  "status": "PASS",
+  "scope": "Geometry, framebuffer, camera, cut and reduced motion",
+  "sequenceManifestSha256": "567ea9ae2d35041db79d0dead8de75ae97168e436b1ebf239a96bb5d402f861c",
+  "records": [
+    {
+      "device": "desktop",
+      "city": {
+        "active": 0,
+        "time": 0,
+        "eye": [
+          20.413747249136406,
+          18.95077697392534,
+          26.85297174338872
+        ],
+        "triangles": 269282,
+        "glError": 0,
+        "soundEnabled": false,
+        "audioPlaying": false,
+        "visiblePixels": 241367,
+        "drawCalls": 9,
+        "frame": "docs/preproduction/qa/w6-8-sequence/desktop-city.png",
+        "sha256": "37fbb96886a7b381e7a607f09bbab27429e1174768f41b5d60966806de43f4ef"
+      },
+      "portal": {
+        "active": 1,
+        "time": 2.5,
+        "eye": [
+          18.485838870606866,
+          17.667526204355738,
+          24.316932250948827
+        ],
+        "triangles": 291682,
+        "glError": 0,
+        "soundEnabled": false,
+        "audioPlaying": false,
+        "visiblePixels": 301486,
+        "drawCalls": 10,
+        "frame": "docs/preproduction/qa/w6-8-sequence/desktop-portal.png",
+        "sha256": "f0942b9d675c23ad713c24943dc69eea60854528e35e45f2c30bc5074291dd00"
+      },
+      "reducedMotion": false
+    },
+    {
+      "device": "mobile",
+      "city": {
+        "active": 0,
+        "time": 0,
+        "eye": [
+          20.413747249136406,
+          18.95077697392534,
+          26.85297174338872
+        ],
+        "triangles": 269282,
+        "glError": 0,
+        "soundEnabled": false,
+        "audioPlaying": false,
+        "visiblePixels": 159819,
+        "drawCalls": 9,
+        "frame": "docs/preproduction/qa/w6-8-sequence/mobile-city.png",
+        "sha256": "5c98d3d9bb74df58f87e67d0afff43df412f833b5358dcc6c55d4ca2a7f6cb2a"
+      },
+      "portal": {
+        "active": 1,
+        "time": 2.5,
+        "eye": [
+          18.485838870606866,
+          17.667526204355738,
+          24.316932250948827
+        ],
+        "triangles": 291682,
+        "glError": 0,
+        "soundEnabled": false,
+        "audioPlaying": false,
+        "visiblePixels": 189104,
+        "drawCalls": 10,
+        "frame": "docs/preproduction/qa/w6-8-sequence/mobile-portal.png",
+        "sha256": "d6004f4637e179b8c4321aeeafceb3682c5e799077ca11f783bacbf57532955e"
+      },
+      "reducedMotion": true
+    }
+  ]
+}
