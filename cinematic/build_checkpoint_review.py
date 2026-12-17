@@ -27,6 +27,7 @@ def build():
     blocked = read(ROOT / 'cinematic/blocked-scenes.json')
     framing = read(ROOT / 'cinematic/checkpoint_framing.json')
     policy = read(ROOT / 'cinematic/art_policy.json')
+    visual_notes = read(ROOT / 'cinematic/visual_review_notes.json')
     rows, excluded, seen = [], [], set()
     for manifest in sorted(CHECKPOINTS.glob('next-art-wave-20261217-*/manifest.json')):
         data = read(manifest)
@@ -75,7 +76,11 @@ def build():
                                for t, scale in zip(timing, scales)]}
             else:
                 proposal = scene.get('cameraProposal')
+            note = visual_notes.get(eid)
+            if note and (note.get('sha256') != digest or note.get('productionApproved') is not False):
+                raise ValueError('Visual review binding mismatch: ' + eid)
             rows.append({
+                'visualReview': note,
                 'id': eid, 'title': scene['sourceBeat'], 'unit': scene['unit'],
                 'pathId': order[eid][1], 'pathTitle': order[eid][2],
                 'kind': scene['kind'], 'location': scene['location'],

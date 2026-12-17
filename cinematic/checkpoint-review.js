@@ -61,6 +61,7 @@ async function select(index) {
     section('Progression', row.progression.direction + ' ' + row.progression.visitorAction);
     section('End', row.ending.direction + ' ' + row.ending.transition);
     section('Location cue', row.location || 'Unspecified');
+    section('Visual review', row.visualReview?.observation || 'Source fidelity and character likeness remain unverified.');
     if (row.cameraProposal) section('Camera proposal', row.cameraProposal.focus + ' · Check focus against this image.');
     $('beat').textContent = row.title;
     $('manifest').href = '../' + row.manifest; $('manifest').textContent = 'Source checkpoint manifest'; $('manifest').hidden = false;
