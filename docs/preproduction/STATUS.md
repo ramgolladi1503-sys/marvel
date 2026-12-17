@@ -110,7 +110,7 @@ Three generated drafts were preserved in the [non-indexed archive manifest](held
 
 ### Source-policy queue correction · 2026-12-18
 
-The art queue reads each event's R15 `visible_set_policy` and fails closed if a source contract or event policy is missing. Neutral-slate-only records are held for manual review: this corrected 96 entries previously labeled `ART_REQUIRED` and 236 existing candidate rows whose source policy also forbids location geometry/camera-path claims. After indexing three candidates below, queue counts are 1,496 `MANUAL_REVIEW`, 193 `CANDIDATE_HELD`, 0 `ART_REQUIRED`, and 0 `DIRECTION_REQUIRED`. Current indexed image coverage is 1,183/2,139; approved independent shots remain zero.
+The art queue reads each event's R15 `visible_set_policy` and fails closed if a source contract or event policy is missing. Neutral-slate-only records are held for manual review: this corrected 96 entries previously labeled `ART_REQUIRED` and 236 existing candidate rows whose source policy also forbids location geometry/camera-path claims. After indexing three candidates below, queue counts were 1,496 `MANUAL_REVIEW`, 193 `CANDIDATE_HELD`, 0 `ART_REQUIRED`, and 0 `DIRECTION_REQUIRED`. Current indexed image coverage is 1,183/2,139; approved independent shots remain zero.
 
 ### Held image candidate · 2026-12-18 · what1.6-s1
 
@@ -131,3 +131,7 @@ The existing held `w62-s3` image’s metallic board-shaped object is supported b
 ### Held direction proposal · 2026-12-18 · what1.8-s1
 
 The existing `what1.8-s1` candidate now has a restricted direction proposal: two anonymous figures locate an unmarked folder in a provisional archive study. Independent review confirmed the broad beat and style, while identifying the elaborate archive, props, clothing and staging as interpretive. No identities, file contents, discovery method, exact setting or chronology are asserted. The image remains source-fidelity- and rights-held; no new image or coverage was added.
+
+### Held direction proposals · 2026-12-18 · w35-s2, w37-s7, w40.1-s1, w40.5-s1
+
+Four existing held images now have narrow direction proposals: a garden conversation related to Sam remembering training, a shield discussion, throwing practice, and a metallic mask beside Franklin. The exact stills were inspected; no flags, national symbols, logos, readable text or watermarks were observed. Figures, likenesses, locations, staging and prop details remain interpretive. The proposals explicitly avoid depicting an unverified flashback, throw animation, mask ownership or exact identities. All four remain `HOLD_SOURCE_FIDELITY_REVIEW`; rights and founder approval remain open. This changed the queue from 1,496 manual holds / 193 held candidates to 1,492 / 197, but added no image files, events or framing slots. Coverage remains 1,183/2,139 events, 1,223 image records, 3,549 proposed crops and zero approved panels.
