@@ -1,11 +1,11 @@
 {
   "scope": "Additional private studies. Hashes bind local files at indexing time. Stored browser evidence is not rerun by this index.",
-  "studyRevisions": 26,
-  "uniqueEvents": 15,
+  "studyRevisions": 28,
+  "uniqueEvents": 17,
   "approved": 0,
   "sharedFiles": {
     "interaction.js": "d00a00186e35d4ef5c53c7cce0d53a64789c1adf56287a6f0a04014ba7e3e01b",
-    "interaction_contracts.json": "54728f97f2034522d586457f9eb7dfe3754270ebdbda494263853e50a3ef9b95",
+    "interaction_contracts.json": "29b7b900b4d39f514ad4c6793d69c2e6f8f5523b0e75b01b25d806207ec0e5f8",
     "camera_contracts.json": "1435de01e7d2d9c03db2975fb6bf66781cfdcfbd805576a3ae49dd152f7bbb1c",
     "revisions.json": "b668e82b11867d0317d12efc13969ad387993939578d27681414ebeb57b03c9e"
   },
@@ -423,6 +423,92 @@
         "textures/walnut-normal.png": {
           "sha256": "88124b93a0bd7a223827c7b969937f449bc6242ab720dc54bc008ad2275a9a83",
           "bytes": 143752
+        }
+      },
+      "interactionAvailable": true
+    },
+    {
+      "id": "balcony-w14-s6",
+      "eventId": "w14-s6",
+      "status": "HOLD",
+      "limitations": [
+        "Hospital architecture is interpretive.",
+        "The final conversation and performances are not depicted."
+      ],
+      "webglGeometry": {
+        "primitives": 15,
+        "triangles": 22940,
+        "embeddedImages": 0,
+        "normalMappedMaterials": 0
+      },
+      "files": {
+        "source.json": {
+          "sha256": "5b77e3154b9dbe7f1f666631569e1c1910a6815b8304b5dcb6bff37120342ce4",
+          "bytes": 7049
+        },
+        "build.py": {
+          "sha256": "91e6e148fccd471216044adf5a8764a89a646329ff44433787ef97227a244715",
+          "bytes": 8078
+        },
+        "webgl.glb": {
+          "sha256": "e791a0e3fb4c9d09898fb697c37b7fbc2debb54e70c1b4fc33e7ab58701cace5",
+          "bytes": 1404020
+        },
+        "webgl.json": {
+          "sha256": "4679b9580048072dfa815e300912b8ac0e8a63e892564ef68eb818a585ccad24",
+          "bytes": 259
+        },
+        "preview.png": {
+          "sha256": "9457f35085b325cc64ba99c0bdfca499e0c3955493b1ba3780ceaf6f5344f5c7",
+          "bytes": 1211066
+        },
+        "webgl-screenshot.png": {
+          "sha256": "d5040c95d78f8610a59179971c024364b7a8f22f9981bfebea8bf5a444e00713",
+          "bytes": 192052
+        },
+        "webgl-evidence.json": {
+          "sha256": "d26743eae81a33df8b1c769e102c05e71e60c7150a3b08e249c54ede06f0eb72",
+          "bytes": 482
+        },
+        "view.html": {
+          "sha256": "075166d0ddfa6579ad01ef35bf3a290ee320841968f5ef488d22aff470f1b2ca",
+          "bytes": 1002
+        },
+        "view.js": {
+          "sha256": "0fca61a0e16d062a50f964cee9813fbeda5e976336f72840c164bccaf82f7287",
+          "bytes": 3996
+        },
+        "capture.py": {
+          "sha256": "7c58aa9d277007ea76496f9309046f01d20726fbe6c76d293b13612720ba5898",
+          "bytes": 2406
+        },
+        "balcony.blend": {
+          "sha256": "ec82306957930a6fb27c872c85db27f88094f4958fad8ac7d4c2bb8b17afbea5",
+          "bytes": 289409
+        },
+        "export.py": {
+          "sha256": "46542ee857f04f0e8c8a9410b2f7a3be9bd2b85a0ff47e86eaa52b42bd1d4bed",
+          "bytes": 989
+        },
+        "camera.json": {
+          "sha256": "0c08fcce1c0afc46d58eb683ee0b2257766e439793c75b8d36d6153629b13566",
+          "bytes": 484
+        },
+        "captures/balcony-w14-s6/manifest.json": {
+          "sha256": "91e91d85c000a72b8b3799b2a0c7630eb912dc534c0ba850b5015151c9f2ed0a",
+          "bytes": 2538
+        },
+        "captures/balcony-w14-s6/01.png": {
+          "sha256": "d5040c95d78f8610a59179971c024364b7a8f22f9981bfebea8bf5a444e00713",
+          "bytes": 192052
+        },
+        "captures/balcony-w14-s6/02.png": {
+          "sha256": "e40c71f2b7e61618ff9a5cbc5da0b7fa86f4a10efd3388d08c142feac1af57e9",
+          "bytes": 214990
+        },
+        "captures/balcony-w14-s6/03.png": {
+          "sha256": "9b252d093a66f7e318a0fdd88996f636c1354d291ccf4c1e274ed771fb918479",
+          "bytes": 207127
         }
       },
       "interactionAvailable": true
@@ -1192,6 +1278,100 @@
         "textures/warm-skin-normal.png": {
           "sha256": "74c380b79874037b17fb6136eab047de7bf709cb2bcacfef8cf1845a8eea82bd",
           "bytes": 190368
+        }
+      },
+      "interactionAvailable": true
+    },
+    {
+      "id": "hongkong-w14-s7",
+      "eventId": "w14-s7",
+      "status": "HOLD",
+      "limitations": [
+        "Street architecture is an interpretive Hong Kong setting.",
+        "Reassembly is a static state comparison, not a simulated sequence."
+      ],
+      "webglGeometry": {
+        "primitives": 18,
+        "triangles": 35340,
+        "embeddedImages": 0,
+        "normalMappedMaterials": 0
+      },
+      "files": {
+        "source.json": {
+          "sha256": "7a807be250a167ae8cd657cbd101885b76b9bf3a14e8fe46d6b7d048f0a21e64",
+          "bytes": 6928
+        },
+        "build.py": {
+          "sha256": "20889760a921ea880f55e9af265559f39cf4e67865fb41e92eba31d52544be82",
+          "bytes": 7901
+        },
+        "webgl.glb": {
+          "sha256": "5ffbdecabf34d9bc6ea63ee8cb15220bfabfce48a1171860b75ee1371a91c925",
+          "bytes": 2455140
+        },
+        "webgl.json": {
+          "sha256": "595d87deefd4cdc74141fefa121f3d6c6e61c45478b9481343690181ac906bac",
+          "bytes": 232
+        },
+        "preview.png": {
+          "sha256": "902af10da08bd8b659b559a1735f41b65aea0b84e970f4b0ad2666b578d05a3a",
+          "bytes": 1209666
+        },
+        "webgl-screenshot.png": {
+          "sha256": "983ea9329d8f5fb083bc45a42c45c927629d033b32832ef01bfcb11d5e9adb64",
+          "bytes": 160161
+        },
+        "webgl-evidence.json": {
+          "sha256": "08b5a187652c45bd6f95e992efed7b8f747f894c7a9ab5bd0378d214194fbb29",
+          "bytes": 482
+        },
+        "view.html": {
+          "sha256": "3cc107a9f9652a93790b3fb49a43020a0d3e4882a77512ddc44c1b6e1b1683f7",
+          "bytes": 1100
+        },
+        "view.js": {
+          "sha256": "1233273b3ee8ded5ca3091860ece6c72f009a515f9bdf72d1cccb37ba9ed310f",
+          "bytes": 5351
+        },
+        "capture.py": {
+          "sha256": "65b449a0f08ecb45de50222e86bb550d7bc810618129b66d43c02e43fcd6fbdd",
+          "bytes": 2407
+        },
+        "street.blend": {
+          "sha256": "46390921cd7d1a9e6d427887105e3a14e38a5224e44eb3a6c7094e595a47d6d9",
+          "bytes": 511607
+        },
+        "street-reassembling.glb": {
+          "sha256": "8120248436d75235b7a8eeb297b97ef987d2f8c98993693ec1aabffda728d415",
+          "bytes": 2787808
+        },
+        "export.py": {
+          "sha256": "e33e1de9ba290825aaeeef5823568e5b0c2aa66459fcbf8a5c3067f3a117dd77",
+          "bytes": 1804
+        },
+        "camera.json": {
+          "sha256": "3ec3335435bbe526d9eff2f9951e6611870f4912b678be1d5bbc0080e7d29e40",
+          "bytes": 483
+        },
+        "captures/hongkong-w14-s7/manifest.json": {
+          "sha256": "475af9e66e4f6579b5b37cb56c5ab7ebfaaea48e197d0829ebf2c26bb0b508f6",
+          "bytes": 2534
+        },
+        "captures/hongkong-w14-s7/01.png": {
+          "sha256": "983ea9329d8f5fb083bc45a42c45c927629d033b32832ef01bfcb11d5e9adb64",
+          "bytes": 160161
+        },
+        "captures/hongkong-w14-s7/02.png": {
+          "sha256": "0ecdc70ab8b61de0b72cb0dc584c944914a02961c333b7b8dc6db1d12d8b08cd",
+          "bytes": 201493
+        },
+        "captures/hongkong-w14-s7/03.png": {
+          "sha256": "6680786cbe1b8543b7f3e8218f0663cfdb1857211738488a8ce5250460439104",
+          "bytes": 267678
+        },
+        "states.json": {
+          "sha256": "9a04fc932653e0816fd25cbd4bf743096c0066db7ece6bf9baa26dbf1dccf768",
+          "bytes": 375
         }
       },
       "interactionAvailable": true

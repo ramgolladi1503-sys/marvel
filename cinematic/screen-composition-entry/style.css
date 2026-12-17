@@ -14,3 +14,14 @@ main{display:grid;grid-template-columns:minmax(250px,.7fr) minmax(0,1.3fr);align
 .star-stage{height:230px;background:radial-gradient(1px 1px at 13% 24%,#c8dce8 90%,transparent),radial-gradient(1px 1px at 60% 18%,#e2b867 90%,transparent),radial-gradient(1px 1px at 81% 68%,#c8dce8 90%,transparent),#050811;background-size:83px 72px,147px 94px,119px 111px;display:grid;place-items:center;position:relative}
 .star-stage:after{content:'';position:absolute;top:65%;left:10%;right:10%;height:1px;background:linear-gradient(90deg,transparent,#e2b867,transparent);box-shadow:0 0 15px #e2b86766}.wordmark{font:clamp(24px,5vw,56px) Georgia,serif;letter-spacing:.2em;color:var(--gold)}
 .entity-rail{margin:16px 0;padding:12px;border-left:2px solid var(--cyan);background:#152335}.chip{display:inline-block;border:1px solid var(--line);padding:4px 8px;margin:4px;font-size:12px}.slate{padding:24px;background:#080e19;border:1px solid var(--line);margin:12px 0;color:var(--cyan);font-size:12px}.mobile-scene{margin:10px 0}.mobile-scene img{width:100%;display:block}.mobile-scene figcaption{color:var(--gold);font-size:11px}.panel input,.panel select{max-width:100%;background:#152335;color:var(--text);padding:10px;border:1px solid var(--line);border-radius:5px}
+
+.opening-stage{height:clamp(250px,43vh,500px);position:relative;overflow:hidden;background:#050811;border:1px solid #263346}
+.opening-stage canvas{width:100%;height:100%;display:block}
+.opening-stage .wordmark{position:absolute;inset:0;display:grid;place-items:center;pointer-events:none;text-shadow:0 2px 18px #050811}
+.stage-notice{position:absolute;inset:0;display:grid;place-items:center;color:var(--gold)}
+.stage-notice[hidden]{display:none}
+@media(max-width:600px){.opening-stage{height:clamp(200px,34vh,340px)}}
+
+.opening-stage .wordmark{inset:6% 0 auto;display:block;text-align:center;letter-spacing:.18em;font-size:clamp(18px,3vw,42px)}
+
+.stage-controls{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:12px;color:var(--text);font-size:13px}.stage-controls input{vertical-align:middle}

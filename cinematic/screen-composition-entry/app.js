@@ -1,3 +1,4 @@
+import {openingStage} from './stage.js';
 const $=s=>document.querySelector(s);
 const screens=await (await fetch('./source.json')).json(), entities=await (await fetch('./entities.json')).json();
 const ids=Object.keys(screens).sort();
@@ -6,18 +7,32 @@ let person=entities.characters[0], artifact=entities.artifacts[0], query='', she
 const el=(tag,text,cls)=>{let n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n};
 const btn=(text,fn,primary=false)=>{let n=el('button',text,primary?'primary':'');n.onclick=fn;return n};
 const panel=$('#panel');
+let stageView=null, reduced=false, sound=false, ambience=null;
+function stopSound(){if(ambience){ambience.pause();ambience=null}}
+function startSound(){
+ if(!sound)return;
+ ambience=new Audio('../../docs/preproduction/cinematic-sfx/ambience-open.wav');
+ ambience.loop=true;ambience.volume=.25;
+ ambience.play().catch(()=>{sound=false;stopSound();let b=document.querySelector('#stage-sound');if(b){b.textContent='Enable sound';b.setAttribute('aria-pressed','false')}});
+}
 function go(id){if(screens[id]){screen=id;history.replaceState(null,'','?screen='+id);render()}else location.href='../../../docs/preproduction/screens/'+id+'/study.html'}
 function heading(t,sub){panel.append(el('h2',t),el('p',sub,'muted'))}
 function actions(items){let row=el('div',undefined,'actions');for(let [label,fn,primary] of items)row.append(btn(label,fn,primary));panel.append(row)}
 function render(){
+ if(stageView){stageView.dispose();stageView=null}
+ if(screen!=='01'&&screen!=='02'){sound=false;stopSound()}
  $('#tabs').replaceChildren(...ids.map(id=>{let b=btn(id,()=>go(id));b.setAttribute('aria-current',String(id===screen));return b}));
  $('#kicker').textContent='SCREEN '+screen;$('#title').textContent=screens[screen].title;$('#description').textContent=screens[screen].visual;panel.replaceChildren();panel.className='panel';
- if(screen==='01'){
-  panel.append(el('div','', 'star-stage'));actions([['Enter',()=>go('02'),true],['Skip intro',()=>go('03')]]);
- }
- if(screen==='02'){
-  let stage=el('div','LOREVERSE','star-stage wordmark');panel.append(stage);
-  panel.append(el('p','Opening title study · static frame','muted'));actions([['Continue',()=>go('03'),true],['Skip',()=>go('03')]]);
+ if(screen==='01'||screen==='02'){
+  stageView=openingStage(screen,()=>reduced);panel.append(stageView.stage);
+  let controls=el('div',undefined,'stage-controls');
+  let audio=btn(sound?'Mute sound':'Enable sound',()=>{sound=!sound;stopSound();if(sound)startSound();
+   audio.textContent=sound?'Mute sound':'Enable sound';audio.setAttribute('aria-pressed',String(sound))});
+  audio.id='stage-sound';audio.setAttribute('aria-pressed',String(sound));
+  let label=el('label','Reduce motion '),toggle=el('input');toggle.type='checkbox';toggle.checked=reduced;
+  toggle.onchange=()=>{reduced=toggle.checked};label.append(toggle);controls.append(audio,label);panel.append(controls);
+  if(screen==='01')actions([['Enter',()=>stageView.enter(()=>go('02')),true],['Skip intro',()=>go('03')]]);
+  else actions([['Continue',()=>go('03'),true],['Skip',()=>go('03')]]);
  }
  if(screen==='22'){
   heading('Character index','Source character labels · likenesses require clearance.');

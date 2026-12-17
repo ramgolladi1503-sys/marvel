@@ -1,0 +1,68 @@
+{
+  "status": "PASS",
+  "approval": "NONE",
+  "browser": "159.0.8154.59",
+  "scope": "Opening stage framebuffer and interaction only",
+  "animatedRoute": "PASS",
+  "viewports": [
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "frames": [
+        {
+          "screen": "01",
+          "evidence": {
+            "drawCalls": 2,
+            "litPixels": 1623,
+            "glError": 0,
+            "travel": 0
+          }
+        },
+        {
+          "screen": "02",
+          "evidence": {
+            "drawCalls": 3,
+            "litPixels": 31466,
+            "glError": 0,
+            "travel": 0
+          }
+        }
+      ],
+      "reducedMotionRoute": "PASS"
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "frames": [
+        {
+          "screen": "01",
+          "evidence": {
+            "drawCalls": 2,
+            "litPixels": 933,
+            "glError": 0,
+            "travel": 0
+          }
+        },
+        {
+          "screen": "02",
+          "evidence": {
+            "drawCalls": 3,
+            "litPixels": 16298,
+            "glError": 0,
+            "travel": 0
+          }
+        }
+      ],
+      "reducedMotionRoute": "PASS"
+    }
+  ],
+  "sources": {
+    "cinematic/screen-composition-entry/stage.js": "58c07fd6a407b52b6778e7f1224635b3431a3f0865f40b2fcc0bd629e7fbf169",
+    "cinematic/screen-composition-entry/app.js": "82cb91b9f358c3e1363ca4027f9acf8b9d4679fff45d08752f90905e248afcaf",
+    "cinematic/screen-composition-entry/style.css": "b75083023221a5ca66ab952f829ee910347e729d9e08a3a2181c7c20d60db287"
+  }
+}

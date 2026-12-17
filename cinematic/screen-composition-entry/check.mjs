@@ -18,10 +18,15 @@ try{
   let ready=false;
   for(let i=0;i<100&&!ready;i++){try{ready=await ev("document.querySelector('#kicker')?.textContent === 'SCREEN "+screen+"'")}catch{} if(!ready)await new Promise(r=>setTimeout(r,100))}
   if(!ready)throw Error('Screen unavailable '+screen);
+  if(screen==='01'||screen==='02'){await send('Emulation.setEmulatedMedia',{features:[{name:'prefers-reduced-motion',value:'reduce'}]});await new Promise(r=>setTimeout(r,250));}
   if(!await ev('document.documentElement.scrollWidth <= innerWidth'))throw Error('Overflow '+screen);
   const shot=await send('Page.captureScreenshot',{format:'png'}), bytes=Buffer.from(shot.data,'base64');
   const file=screen+'-'+device+'.png';fs.writeFileSync(out+'/'+file,bytes);
-  if(screen==='01'&&!await ev("!!document.querySelector('.star-stage')"))throw Error('Intro');
+  if(screen==='01'||screen==='02'){
+   let evidence=await ev("document.querySelector('.opening-stage canvas').stageEvidence?.()");
+   if(!evidence||evidence.drawCalls<2||evidence.litPixels<20||evidence.glError!==0)throw Error('WebGL evidence '+screen+': '+JSON.stringify(evidence));
+  }
+  if(screen==='01'&&!await ev("!!document.querySelector('.opening-stage canvas').getContext('webgl2')"))throw Error('Intro');
   if(screen==='02'&&!await ev("document.querySelector('.wordmark').textContent==='LOREVERSE'"))throw Error('Title');
   if(screen==='22'&&!await ev("document.querySelector('input').value='Tony Stark'; document.querySelector('input').dispatchEvent(new Event('input')); document.querySelectorAll('.row').length===1"))throw Error('Character filter');
   if(screen==='23'&&!await ev("document.querySelectorAll('.entity-rail').length===2"))throw Error('Character strands');

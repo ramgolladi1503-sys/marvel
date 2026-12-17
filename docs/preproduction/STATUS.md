@@ -9,8 +9,8 @@ The [private production review](../../cinematic/production-review.html) links so
 | Gate | Status | Remaining work |
 |---|---|---|
 | S0.1 | PARTIAL | Five archives, three source files and 86 inherited GLBs match the source lock. Source fidelity, rights and visual review remain open. |
-| S0.2 | PARTIAL | 36 held desktop and mobile compositions and 107 tested review-shell routes. Cinematic transitions and screen approval remain open. |
-| S0.3 | HOLD | 2,139 events and 6,417 panel slots indexed. 31 events have stored WebGL evidence. None approved. |
+| S0.2 | PARTIAL | 36 held desktop and mobile compositions and 107 tested review-shell routes. Screens 01 and 02 now include a WebGL stage with an explicitly triggered opening transition. Remaining cinematic transitions and screen approval remain open. |
+| S0.3 | HOLD | 2,139 events and 6,417 panel slots indexed. 35 events have stored WebGL evidence. None approved. |
 | S0.4 | HOLD | The 86 inherited models have structural identity checks. Source-specific visual improvement and full model review remain open. New editable studies are provisional. |
 | S0.5 | PARTIAL | Opening overview and scoped scene cameras support interaction. Complete scene-specific choreography and transitions remain open. |
 | S0.6 | PARTIAL | Private review tools and linked event records exist. Full approved visual and sound programme remains open. |
@@ -20,3 +20,7 @@ The [private production review](../../cinematic/production-review.html) links so
 ## Evidence limits
 
 The current spatial studies do not meet the supplied reference quality. Geometry and browser captures demonstrate rendering and interaction only. Legacy 2D artwork and framing remain separately labeled. No captured frame establishes canonical location fidelity or permission to publish. No final website production or deployment is authorized.
+
+The [opening stage test](qa/OPENING_STAGE_TEST.json) records desktop and mobile framebuffer checks and the animated and reduced-motion routes. The [street comparison test](qa/street-state-comparison/manifest.json) records two aligned interpretive states. The hospital balcony and Hong Kong street remain held architectural studies with no approved performances or reconstruction animation.
+
+This checkpoint adds no runtime configuration keys. The existing CHROME_PATH override selects Chrome for browser tests. Reproduce the opening test with the QA Python environment and run studies/test_street_comparison.py for the street comparison. Review the captures locally before promoting any study.

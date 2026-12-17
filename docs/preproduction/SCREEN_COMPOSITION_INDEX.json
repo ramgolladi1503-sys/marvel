@@ -25,13 +25,14 @@
       }
     },
     "screen-composition-entry": {
-      "manifestSha256": "a2490ee734677398279b2df588bd068b8418b52d502e6162385c1c493b802668",
+      "manifestSha256": "fbeecf76060a9781c100edb50ac935dd657d8d76e1063f570448d8b4f5207245",
       "files": {
-        "app.js": "a24e0f70b6554fc47720161a0ee08fac34bd28d61c17fd70e6e72bd10d0a04b1",
+        "app.js": "82cb91b9f358c3e1363ca4027f9acf8b9d4679fff45d08752f90905e248afcaf",
         "entities.json": "429f0e67348aa124d1dfb37e6b55bbaf4b880bedbccc0bc8ace3f5de47b8b14b",
         "index.html": "bd3354a56fe263fe1b748a7aaa61a79dfd5e627d10d40e293e0759c365b0da1a",
         "source.json": "de2248a6c46b70bce6c5d25084f5c71794090a5730bd2282779ae2099fc1121f",
-        "style.css": "0e202e4a0f6595ab71244a69927ad7675c9fecf6b170d525046271c790ff2f1e"
+        "stage.js": "58c07fd6a407b52b6778e7f1224635b3431a3f0865f40b2fcc0bd629e7fbf169",
+        "style.css": "b75083023221a5ca66ab952f829ee910347e729d9e08a3a2181c7c20d60db287"
       }
     },
     "screen-composition-pilot": {
@@ -80,7 +81,7 @@
       "captures": {
         "desktop": {
           "file": "docs/preproduction/screen-composition-entry/01-desktop.png",
-          "sha256": "7ad4faa3ae740139c95e598e0cac4c778079d16d0bc6d96dbf228316a365aa50",
+          "sha256": "a7bb57cc93483dd49d4223e8f2733c8463ca9ed1f0dacb51c9b605deda4ccd8f",
           "viewport": [
             1440,
             900
@@ -88,7 +89,7 @@
         },
         "mobile": {
           "file": "docs/preproduction/screen-composition-entry/01-mobile.png",
-          "sha256": "2dba593faf0db02bd393699fe46e9c28ca154ca4c02749eb60addef05ce6476a",
+          "sha256": "58f8c4d161863aa9d93436445b8fdf6f894fd58362f46b33a85b74a9f9fbeea9",
           "viewport": [
             390,
             844
@@ -104,7 +105,7 @@
       "captures": {
         "desktop": {
           "file": "docs/preproduction/screen-composition-entry/02-desktop.png",
-          "sha256": "f420c062bd39593331881ea50d220b533cf2df617f2ac53d55c360c4d6ab8e22",
+          "sha256": "15185de8cbbcae1ae579748b3350d5b7dbae505ad23be0430518747b5eaf7153",
           "viewport": [
             1440,
             900
@@ -112,7 +113,7 @@
         },
         "mobile": {
           "file": "docs/preproduction/screen-composition-entry/02-mobile.png",
-          "sha256": "d25148d0767405867ae262fcdf491004ba317861b9bf89974a62f143010ebc09",
+          "sha256": "07636ca75b23f07f842204fe7a164d90789f0f7de368ae6d03fbbcb6e842c5f0",
           "viewport": [
             390,
             844
@@ -584,7 +585,7 @@
       "captures": {
         "desktop": {
           "file": "docs/preproduction/screen-composition-entry/22-desktop.png",
-          "sha256": "70cdd1051827d9d3a323ea0b5e29d47c1b24e27ef75d9f0048decd18e09d2c78",
+          "sha256": "c0214ca61fdab12868ae3c02560f92c27ade7f0532b4d9cc68db4acf7cbdb785",
           "viewport": [
             1440,
             900
@@ -592,7 +593,7 @@
         },
         "mobile": {
           "file": "docs/preproduction/screen-composition-entry/22-mobile.png",
-          "sha256": "6eb29f74106c42125cc7c5266b596e7b0b13f9cf772090bf5c764d9b034c0ce7",
+          "sha256": "75c4c7c4c13827e5119a759cca999f13f54d3133c0b15c9e6c8e03edfc336b52",
           "viewport": [
             390,
             844
@@ -608,7 +609,7 @@
       "captures": {
         "desktop": {
           "file": "docs/preproduction/screen-composition-entry/23-desktop.png",
-          "sha256": "8ea384041d627974c0610518ff575c337071627676ef60bba7ce9b649522dd7f",
+          "sha256": "15047050281c59c823c6038edc300d8efd77c0433e7a5f99dd34e4d659fa3559",
           "viewport": [
             1440,
             900
@@ -616,7 +617,7 @@
         },
         "mobile": {
           "file": "docs/preproduction/screen-composition-entry/23-mobile.png",
-          "sha256": "35e3b90c8bc6d22ac57ee994f638df2c3321ebcde9de441f20f43ec3b2908c8e",
+          "sha256": "c1f1d68ed3e5bbcf113b8529baa56ec3fc2f89a55284aa825d9a4d81e6e8331a",
           "viewport": [
             390,
             844
@@ -632,7 +633,7 @@
       "captures": {
         "desktop": {
           "file": "docs/preproduction/screen-composition-entry/24-desktop.png",
-          "sha256": "46749a58026c7b4bb8a4497f58a72e7508e868d2afde305b452d54248faf33b2",
+          "sha256": "5ec50a059867e1f9a8627947aa54cce153499a52a7c07c3b2bb64970fe0d9a30",
           "viewport": [
             1440,
             900
@@ -640,7 +641,7 @@
         },
         "mobile": {
           "file": "docs/preproduction/screen-composition-entry/24-mobile.png",
-          "sha256": "028882ab6bd38ba367afdf10101e0d4fedd51189a9cb11e7a7cec83d57f08d20",
+          "sha256": "9ba30a6b9b28d74b3facb219c009e65285a9cb4dd2573d8c4c2574094d484916",
           "viewport": [
             390,
             844
@@ -848,7 +849,7 @@
       "captures": {
         "desktop": {
           "file": "docs/preproduction/screen-composition-entry/33-desktop.png",
-          "sha256": "5980861652b5722d3c263a38f4e13f9dd871b146c009a1aea757c89731016779",
+          "sha256": "1c6e04283b4702f4d018ea11ce1813819613768a40712e9046670147e6820c2e",
           "viewport": [
             1440,
             900
@@ -856,7 +857,7 @@
         },
         "mobile": {
           "file": "docs/preproduction/screen-composition-entry/33-mobile.png",
-          "sha256": "33fffe8052a53f9cc63f414fb68693336c276edb230030e3d675fc0291484297",
+          "sha256": "3fdfdade10a3d4c5ccb8bc649c2b1a9cae2dc70f19e288aa68e3a0346e351291",
           "viewport": [
             390,
             844
@@ -896,7 +897,7 @@
       "captures": {
         "desktop": {
           "file": "docs/preproduction/screen-composition-entry/35-desktop.png",
-          "sha256": "563cfab4ef6d6b95db110423263647d8822114c0598fb6860eb1addc404d52d8",
+          "sha256": "6855d8751e8fcf8151a69cf083d28960804fcdab28027800125fa4ff4d038b9f",
           "viewport": [
             1440,
             900
@@ -904,7 +905,7 @@
         },
         "mobile": {
           "file": "docs/preproduction/screen-composition-entry/35-mobile.png",
-          "sha256": "581b43687a9a85773e70267f5a75f1b1b18bcef17fc809d56dbf7575b2d2d9ff",
+          "sha256": "dde4379126b11c83972dd7c94a44d8de6db36b961106583454353a2973b8ca93",
           "viewport": [
             390,
             844

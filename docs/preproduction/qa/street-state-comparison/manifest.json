@@ -1,0 +1,41 @@
+{
+  "status": "PASS",
+  "approval": "NONE",
+  "browser": "159.0.8154.59",
+  "scope": "Aligned interpretive state switching and WebGL output only",
+  "frames": [
+    {
+      "state": "rebuilt",
+      "file": "rebuilt.png",
+      "sha256": "983ea9329d8f5fb083bc45a42c45c927629d033b32832ef01bfcb11d5e9adb64",
+      "evidence": {
+        "eye": [
+          5.514203591668988,
+          6.3970641708694895,
+          15.588432911592351
+        ],
+        "drawCalls": 18,
+        "triangles": 35340,
+        "visiblePixels": 410069,
+        "glError": 0
+      }
+    },
+    {
+      "state": "reassembling",
+      "file": "reassembling.png",
+      "sha256": "89ade8053901f9dfabd1b70fa8afbbd5092d3a0893e629cd10ef1f86fa01db0e",
+      "evidence": {
+        "eye": [
+          5.514203591668988,
+          6.3970641708694895,
+          15.588432911592351
+        ],
+        "drawCalls": 18,
+        "triangles": 40092,
+        "visiblePixels": 382484,
+        "glError": 0
+      }
+    }
+  ],
+  "statesSha256": "9a04fc932653e0816fd25cbd4bf743096c0066db7ece6bf9baa26dbf1dccf768"
+}

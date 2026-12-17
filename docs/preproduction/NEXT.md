@@ -37,3 +37,6 @@ Browser checks additionally require Python Playwright and local Chrome. Set `CHR
 The Asgard state comparison can be reproduced with `studies/test_state_comparison.py` using the Playwright environment.
 
 Run `studies/test_scene_routes.py` with Playwright to verify the declared New York handoff. Only source-declared links to available studies can transition. Missing destinations remain on a slate.
+
+5. Review the hospital balcony w14-s6 and Hong Kong street w14-s7 against the source and supplied references. Add the missing conversation and a reviewed reconstruction sequence before any approval. The street comparison currently cuts between two static states.
+6. Extend the opening WebGL stage to the remaining declared screen transitions. Screens 01 and 02 have scoped browser evidence only. Run cinematic/screen-composition-entry/test_stage.py with the QA Python environment.
