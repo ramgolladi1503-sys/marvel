@@ -60,3 +60,5 @@ Reproduce the Asgard matched-state sequence with `python3 cinematic/sequences/w4
 For w18-s2, verify the waterfall layout and encounter blocking against the source before promotion.
 
 For w6-s7, review the restaurant and table continuity against the source. Stage the participants only after verifying their placement.
+
+Review the w18-s5 laboratory and its character continuity against the source before promoting the study.

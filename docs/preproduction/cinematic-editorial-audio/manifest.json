@@ -1,6 +1,6 @@
 {
   "origin": "Original locally synthesized score studies",
-  "rendererSha256": "0e199d02f5612695a4c30492906f7b7ff5572c46ffcc17ce222f819fe70160cc",
+  "rendererSha256": "31c109f7c910cd5c57c49969738eeaff963af76dd2a062723ff7801fff64d526",
   "sampleRate": 44100,
   "format": "Stereo PCM 16-bit WAV",
   "approval": "NONE",
@@ -1056,6 +1056,39 @@
         "pulse": {
           "file": "w6-s7-pulse.wav",
           "sha256": "05883570ffa2d9e5887ac6ccd5a8f022622c41c277555ea45839d21c11eb5d5b"
+        }
+      },
+      "peak": 0.58,
+      "approval": "NONE"
+    },
+    "w18-s5": {
+      "eventId": "w18-s5",
+      "sourceBeat": "Shuri treats Ross",
+      "boundariesSeconds": [
+        0,
+        2.0,
+        5.0,
+        8.5
+      ],
+      "durationSeconds": 8.5,
+      "theme": "quiet",
+      "bpm": 60,
+      "files": {
+        "mix": {
+          "file": "w18-s5.wav",
+          "sha256": "bbd5a7dfebc84774970c1d88f6cc5646a505298e13e0a1e4fc4293b49cd40a0c"
+        },
+        "pad": {
+          "file": "w18-s5-pad.wav",
+          "sha256": "d23c9a10f1bba7892a1e4733880e6d7d45da01710847658efe422819d573ae66"
+        },
+        "keys": {
+          "file": "w18-s5-keys.wav",
+          "sha256": "1fa952da511cc7cb9a3e5ea174bfd06427c686c2d0fa6353389196d9b0a4fdc3"
+        },
+        "pulse": {
+          "file": "w18-s5-pulse.wav",
+          "sha256": "5a65dd825c72541f4e011f6aab248f3a7f545635c8b1489e2a31aa0a46712ef2"
         }
       },
       "peak": 0.58,

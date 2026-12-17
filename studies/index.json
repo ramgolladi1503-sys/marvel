@@ -1,11 +1,11 @@
 {
   "scope": "Additional private studies. Hashes bind local files at indexing time. Stored browser evidence is not rerun by this index.",
-  "studyRevisions": 35,
-  "uniqueEvents": 22,
+  "studyRevisions": 36,
+  "uniqueEvents": 23,
   "approved": 0,
   "sharedFiles": {
     "interaction.js": "d00a00186e35d4ef5c53c7cce0d53a64789c1adf56287a6f0a04014ba7e3e01b",
-    "interaction_contracts.json": "c607b97c95c6504fbb9d3724c1f63780a49f8f6e6e273175d8a5d7f5ee77d237",
+    "interaction_contracts.json": "13062ce9a277208500dd9b9023ca42c64369d8fc7624be915f6763e34553dd23",
     "camera_contracts.json": "1435de01e7d2d9c03db2975fb6bf66781cfdcfbd805576a3ae49dd152f7bbb1c",
     "revisions.json": "6fba1b72ce6790134c5b47396b5ab6da779ed58bbe5ac3a4744c4c1d9012cc15"
   },
@@ -1544,6 +1544,92 @@
         "states.json": {
           "sha256": "9a04fc932653e0816fd25cbd4bf743096c0066db7ece6bf9baa26dbf1dccf768",
           "bytes": 375
+        }
+      },
+      "interactionAvailable": true
+    },
+    {
+      "id": "laboratory-w18-s5",
+      "eventId": "w18-s5",
+      "status": "HOLD",
+      "limitations": [
+        "Interpretive laboratory, exact site and continuity unverified",
+        "Character performance and treatment staging remain held"
+      ],
+      "webglGeometry": {
+        "primitives": 7,
+        "triangles": 36592,
+        "embeddedImages": 0,
+        "normalMappedMaterials": 0
+      },
+      "files": {
+        "source.json": {
+          "sha256": "b82ed8af114c83c72a49ac09bb6d5f007932e31d8117ec50792a52401af31199",
+          "bytes": 6937
+        },
+        "build.py": {
+          "sha256": "7a4e38d0d8e10cd9acd8849f31a34fddca22104a3232f00c4d75ffae9ad30b76",
+          "bytes": 6425
+        },
+        "webgl.glb": {
+          "sha256": "9dae9aabf2a70729f67262034db67d49d12d80a82addf51793ea662971745b0e",
+          "bytes": 1510056
+        },
+        "webgl.json": {
+          "sha256": "dd6ac64291aaa979a5587afdd172e95357bc20c533845f986bc8b9f797a0f4d2",
+          "bytes": 259
+        },
+        "preview.png": {
+          "sha256": "9d222d8bfefb617b87622e6b259f5a5cd000296fcd21ece1b12c51402eb512d4",
+          "bytes": 1735798
+        },
+        "webgl-screenshot.png": {
+          "sha256": "b2b9fe96bc01bce2b5470e090c3f20ac9f6fe0ac26e978d4912e764635c2e594",
+          "bytes": 273285
+        },
+        "webgl-evidence.json": {
+          "sha256": "95de31f54e5653b5a0b58ae1b216e892ddf501777d79961d423da508cb705436",
+          "bytes": 480
+        },
+        "view.html": {
+          "sha256": "84e0ecb9b5bbb581567db5f9260aee3f395f02d760ce0153f22bf04b8f75e19d",
+          "bytes": 1008
+        },
+        "view.js": {
+          "sha256": "1939e45c2b40fe0cfb159e091e2bdfbeccdd8239e9f857b6bfce7b1bd8d7af66",
+          "bytes": 3999
+        },
+        "capture.py": {
+          "sha256": "a176c0084d19eec5f0c165938ba0572c87ced4a8ffcd04b20038d444f8805915",
+          "bytes": 2409
+        },
+        "laboratory.blend": {
+          "sha256": "4ae06a1921358cfe154684a039b249374fb506ed6022af8bbb7514729d993b91",
+          "bytes": 224944
+        },
+        "export.py": {
+          "sha256": "43aa9b6942d8a2714615c0c5d7680f05a3ef240bf98db82520c0c3d8ec0982d5",
+          "bytes": 1421
+        },
+        "camera.json": {
+          "sha256": "9be506288a56bb66d590d407ac4c4b375912c92d7e9a63b8ca716cc861da7a43",
+          "bytes": 488
+        },
+        "captures/laboratory-w18-s5/manifest.json": {
+          "sha256": "7c59e7be8523547cbdeb4799d5acb6b23f10f24b9f4700b60b257d18e31b0412",
+          "bytes": 2527
+        },
+        "captures/laboratory-w18-s5/01.png": {
+          "sha256": "b2b9fe96bc01bce2b5470e090c3f20ac9f6fe0ac26e978d4912e764635c2e594",
+          "bytes": 273285
+        },
+        "captures/laboratory-w18-s5/02.png": {
+          "sha256": "71adc0b91c45e86d4633f8c74e17229e7dc8601299cc424eddf1214befb5ece5",
+          "bytes": 368269
+        },
+        "captures/laboratory-w18-s5/03.png": {
+          "sha256": "260f69135c4ac54e798ed6622214e948e30ba2499c2a383643bfeaf9762cceb4",
+          "bytes": 361585
         }
       },
       "interactionAvailable": true

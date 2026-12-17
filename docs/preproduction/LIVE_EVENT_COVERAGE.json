@@ -3586,7 +3586,16 @@
     "requiredSlots": 3,
     "approvedSlots": 0,
     "storedLegacyEvidence": null,
-    "spatialStudies": [],
+    "spatialStudies": [
+      {
+        "study": "laboratory-w18-s5",
+        "viewer": "studies/laboratory-w18-s5/view.html",
+        "captureManifest": "studies/laboratory-w18-s5/captures/laboratory-w18-s5/manifest.json",
+        "model": "studies/laboratory-w18-s5/webgl.glb",
+        "camera": "studies/laboratory-w18-s5/camera.json",
+        "status": "HOLD"
+      }
+    ],
     "review": "cinematic/production-review.html?event=w18-s5",
     "status": "HOLD"
   },
