@@ -100,3 +100,6 @@ Some artwork requests were safety-rejected without retries. Distinct eligible sc
 ### Image candidate wave · 2026-12-18 · c3
 
 Two source-linked candidates were added as held references: `w20-s6` (exhausted person struggling in water beside a ferry) and `w80.3-s1` (captives notice light at a detention-site door). Independent exact-image review found no flags, national symbols, readable text, logos or watermarks. The ferry, room, figures and staging remain interpretive; the `w80.3-s1` door does not verify a usable escape route. The `w20-s6` original provider prompt was not retained; its checkpoint records a reconstructed prompt brief. Neither image is approved, rights-cleared, or WebGL evidence. A second `w80.3-s1` image is preserved as a non-indexed alternate and does not add event coverage. The `w4-10` falling-figure image is preserved as excluded because its physical diorama platform conflicts with R15 neutral-slate-only policy.
+## Workspace storage
+
+See [the storage report](WORKSPACE_STORAGE.md) for the no-loss duplicate-cache audit and preserved unique generated outputs.
