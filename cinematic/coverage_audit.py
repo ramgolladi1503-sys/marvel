@@ -47,12 +47,12 @@ def audit(root=DEFAULT_ROOT, verify_hash=False):
         seen.add(name)
         statuses[row["status"]] += 1
         event = row.get("eventId")
-        if event in events and row.get("sha256") and row.get("status") != "ARCHIVED_SUPERSEDED":
+        if event in events and row.get("sha256") and row.get("status") not in {"ARCHIVED_SUPERSEDED", "EXCLUDED_FIDELITY"}:
             hash_events[row["sha256"]].add(event)
         if event:
             if event not in events:
                 unknown.add(event)
-            else:
+            elif row["status"] not in {"ARCHIVED_SUPERSEDED", "EXCLUDED_FIDELITY", "BLOCKED"}:
                 candidate_events.add(event)
                 if row["status"] == "HOLD_SOURCE_FIDELITY_REVIEW":
                     held_events.add(event)

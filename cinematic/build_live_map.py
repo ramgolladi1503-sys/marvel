@@ -17,6 +17,7 @@ def build():
     seals = read(ROOT / 'cinematic/reviewed-art.json')
     policy = read(ROOT / 'cinematic/art_policy.json')
     historical = read(ROOT / 'cinematic/historical-art-map.json')
+    exclusions = {r['image']: r for r in read(ROOT / 'cinematic/fidelity_exclusions.json')}
     indexed = {row['image']: row['sha256'] for event in index['events'].values() for row in event['art']}
     indexed.update({row['image']: row['sha256'] for rows in index['worlds'].values() for row in rows})
     held = {row['image'] for event in index['events'].values() for row in event['art']
@@ -29,7 +30,9 @@ def build():
         rel = str(path.relative_to(ROOT))
         known.add(rel)
         sha = cache.digest(path)
-        if rel in policy['blockedPaths'] or sha in policy['blockedSha256']:
+        if rel in exclusions and exclusions[rel]['sha256'] == sha:
+            state = 'EXCLUDED_FIDELITY'
+        elif rel in policy['blockedPaths'] or sha in policy['blockedSha256']:
             state = 'BLOCKED'
         elif association == 'HISTORICAL_PROVENANCE' and historical.get(rel, {}).get('sha256') == sha:
             state = 'ARCHIVED_SUPERSEDED'

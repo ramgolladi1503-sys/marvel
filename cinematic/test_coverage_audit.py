@@ -54,6 +54,14 @@ class CoverageAuditTests(unittest.TestCase):
         self.assertEqual(result["unknownSourceIds"], ["other"])
         self.assertEqual(result["duplicateImagePaths"], ["image.png"])
 
+    def test_excluded_fidelity_does_not_count_as_candidate(self):
+        self.art["images"][0]["status"] = "EXCLUDED_FIDELITY"
+        self.save()
+        result = audit(self.root, True)
+        self.assertEqual(result["sourceEventsWithImageCandidate"], 0)
+        self.assertEqual(result["proposedSlotAssociations"], 0)
+        self.assertEqual(result["hashMismatches"], [])
+
     def test_hash_check_is_explicit(self):
         (self.root / "image.png").write_bytes(b"changed")
         self.assertEqual(audit(self.root)["hashMismatches"], [])

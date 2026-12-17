@@ -10,6 +10,7 @@ cache = ArtMetadataCache()
 policy = read(ROOT / 'cinematic/art_policy.json')
 blocked_hashes = set(policy['blockedSha256'])
 blocked_paths = set(policy['blockedPaths'])
+exclusions = {r['image']: r for r in read(ROOT / 'cinematic/fidelity_exclusions.json')}
 seals = read(ROOT / 'cinematic/reviewed-art.json')
 contracts = read(ROOT / 'data/R15_scene_contracts.json')
 blocked_scenes = read(ROOT / 'cinematic/blocked-scenes.json')
@@ -48,6 +49,11 @@ for manifest in sorted((OUT / 'cinematic-art').rglob('provenance.json')):
         if reason:
             issues.append({'file': relative, 'issue': reason})
             continue
+        if relative in exclusions:
+            exclusion = exclusions[relative]
+            if actual != exclusion['sha256'] or entry.get('eventId') != exclusion['eventId']:
+                raise ValueError('Fidelity exclusion identity changed: ' + relative)
+            continue
         image_digest, size = cache.image(path)
         if image_digest != actual:
             raise OSError('Artwork changed during indexing: ' + relative)
@@ -69,7 +75,8 @@ for manifest in sorted((OUT / 'cinematic-art').rglob('provenance.json')):
             issues.append({'file': relative, 'issue': 'UNKNOWN_SOURCE_ID'})
 
 seen_holds = {(eid, row['sha256']) for eid, rows in records.items() for row in rows}
-missing_holds = set(audited_holds) - seen_holds
+excluded_holds = {(r['eventId'], r['sha256']) for r in exclusions.values()}
+missing_holds = set(audited_holds) - seen_holds - excluded_holds
 if missing_holds:
     raise ValueError('Audited image missing or changed: ' + str(sorted(missing_holds)))
 
