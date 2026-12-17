@@ -1,0 +1,42 @@
+{
+  "scope": "Supplied visual review. Source fidelity and rights remain on hold.",
+  "packageManifest": "docs/preproduction/held-candidates/20261218-c3/manifest.json",
+  "packageManifestSha256": "75ca88c006ab3646db4a9cc8c5bb0276981b4c54bd37cf4646ac2037c14d3cf3",
+  "reviewSha256": "392455bc7baa05ca983cfbee16465b97f56f5d6b5dfbd6425b1caec2998f0d85",
+  "reviewFile": "docs/preproduction/cinematic-qa/visual-reviews/20261218-c3.json",
+  "records": [
+    {
+      "eventId": "w20-s6",
+      "sha256": "62c35342ca9528762ec49be5ca3cc5275ac08c479a50654fb8748eafac897340",
+      "image": "docs/preproduction/cinematic-art/reviewed-20261218-c3/diorama/w20-s6-62c35342ca.png",
+      "disposition": "HOLD_SOURCE_FIDELITY_REVIEW",
+      "inspection": "Independent review and exact-image inspection found a broad match to the exhausted-in-water ferry beat. No flag, national symbol, readable text, logo or watermark observed. Ferry design, adult figure and staging are interpretive; exact identity, location, rights and timeline remain unverified. Original prompt text was not retained. Not WebGL evidence.",
+      "approval": "NONE"
+    },
+    {
+      "eventId": "w80.3-s1",
+      "sha256": "5287d4c059b0303777b58f6cdd435a7711a527c8eeb3f67135d93052d9ae7338",
+      "image": "docs/preproduction/cinematic-art/reviewed-20261218-c3/diorama/w80.3-s1-5287d4c059.png",
+      "disposition": "HOLD_SOURCE_FIDELITY_REVIEW",
+      "inspection": "Independent exact-image review found a broad match to captives noticing light at a door in a generic detention room permitted as provisional set_cell study. No flag, national symbol, readable text, logo or watermark observed. Cell room, door, number and appearance of captives and staging are interpretive. The door appears closed or only slightly ajar; no usable escape route is verified. Not WebGL evidence.",
+      "approval": "NONE"
+    }
+  ],
+  "reviewRecords": [
+    {
+      "eventId": "w20-s6",
+      "sha256": "62c35342ca9528762ec49be5ca3cc5275ac08c479a50654fb8748eafac897340",
+      "decision": "ELIGIBLE_HOLD",
+      "flagReview": "PASS",
+      "inspection": "Independent review and exact-image inspection found a broad match to the exhausted-in-water ferry beat. No flag, national symbol, readable text, logo or watermark observed. Ferry design, adult figure and staging are interpretive; exact identity, location, rights and timeline remain unverified. Original prompt text was not retained. Not WebGL evidence."
+    },
+    {
+      "eventId": "w80.3-s1",
+      "sha256": "5287d4c059b0303777b58f6cdd435a7711a527c8eeb3f67135d93052d9ae7338",
+      "decision": "ELIGIBLE_HOLD",
+      "flagReview": "PASS",
+      "inspection": "Independent exact-image review found a broad match to captives noticing light at a door in a generic detention room permitted as provisional set_cell study. No flag, national symbol, readable text, logo or watermark observed. Cell room, door, number and appearance of captives and staging are interpretive. The door appears closed or only slightly ajar; no usable escape route is verified. Not WebGL evidence."
+    }
+  ],
+  "approval": "NONE"
+}

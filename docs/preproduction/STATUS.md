@@ -10,7 +10,7 @@ The [private production review](../../cinematic/production-review.html) links so
 |---|---|---|
 | S0.1 | PARTIAL | Five archives, three source files and 86 inherited GLBs match the source lock. Source fidelity, rights and visual review remain open. |
 | S0.2 | PARTIAL | 36 held desktop and mobile compositions and 107 tested review-shell routes. Screens 01–03 include a WebGL opening stage and entry choices. Screens 06–11 use available held world geometry, camera approach and responsive controls. Remaining cinematic transitions and screen approval remain open. |
-| S0.3 | HOLD | 2,139 events and 6,417 panel slots indexed. Current image audit: 1,167 events with image candidates, 972 without, 3,501 proposed frame associations and zero approved panels. 48 events have stored WebGL evidence. None approved. |
+| S0.3 | HOLD | 2,139 events and 6,417 panel slots indexed. Current image audit: 1,180 events with held image candidates, 959 without, 3,540 proposed framing associations and zero approved panels. 48 events have stored WebGL evidence. None approved. |
 | S0.4 | HOLD | The 86 inherited models have structural identity checks. Source-specific visual improvement and full model review remain open. New editable studies are provisional. |
 | S0.5 | PARTIAL | Opening overview and scoped scene cameras support interaction. Complete scene-specific choreography and transitions remain open. |
 | S0.6 | PARTIAL | Private review tools and linked event records exist. Full approved visual and sound programme remains open. |
@@ -21,7 +21,7 @@ The [private production review](../../cinematic/production-review.html) links so
 
 ### Current image checkpoint · 2026-12-18
 
-The latest hash-verified index contains image candidates for 1,167/2,139 events (54.6%). This is 61.8% of the 1,888-event image target, with 721 more event candidates needed to reach it. The index contains 1,207 image records across those events; 40 are alternatives and do not add event coverage. The 6,417 required storyboard slots have 3,501 proposed framing associations and 2,916 without a frame. All 1,167 events remain on source-fidelity hold; approved panels: 0; production release: false. The corrected wave 9 and subsequent held batches passed source/hash integrity with no duplicate cross-event image hashes. The previous incorrect w67-2 import was replaced by independently reviewed checkpoint `next-art-wave-20261218-w67-2-v2`. Browser navigation composition check passed for 107 declared routes after the rebuild. These results do not close rights, source-fidelity, founder, WebGL, or complete pre-production gates.
+The latest hash-verified index contains held image candidates for 1,180/2,139 events (55.2%). This is 62.5% of the 1,888-event image target, with 708 more distinct event candidates needed to reach it. The index contains 1,220 image records across those events; 40 are alternatives and do not add event coverage. The 6,417 required storyboard slots have 3,540 proposed framing associations and 2,877 without a frame. All 1,180 events remain on source-fidelity hold; approved panels: 0; production release: false. The image and framing integrity validators pass for this checkpoint, and the browser navigation review passes all 107 declared routes. These results do not close rights, source-fidelity, founder, WebGL, or complete pre-production gates.
 
 The current spatial studies do not meet the supplied reference quality. Geometry and browser captures demonstrate rendering and interaction only. Legacy 2D artwork and framing remain separately labeled. No captured frame establishes canonical location fidelity or permission to publish. No final website production or deployment is authorized.
 
@@ -86,12 +86,17 @@ Ten distinct Codex-generated stills are source-linked to `w10-1`, `w10-9`, `w17-
 
 ## Current image checkpoint
 
-The cinematic index contains 925 of 2,139 events with held artwork, 965 held image files and 2,775 proposed framing crops. The remaining 1,214 events have no indexed scene candidate. There are 3,642 panel slots without crops and zero approved independent shots. The 1,888-event image target is 963 candidates away. Five supplementary symbolic concepts do not count toward scene coverage. New scene candidates remain subject to source-fidelity and rights review.
+The cinematic index contains 1,180 of 2,139 events with held artwork, 1,220 held image files and 3,540 proposed framing crops. The remaining 959 events have no indexed scene candidate. There are 2,877 panel slots without crops and zero approved independent shots. The 1,888-event image target is 708 candidates away. New scene candidates remain subject to source-fidelity and rights review.
 
 ## Current image batch
 
-1,059 of 2,139 events have indexed held candidates, including 1,099 image files and 3,177 reused-still framing crops. The 1,888-event target needs 829 more candidates. Independent shots, source fidelity, rights and final founder approval remain open.
+1,180 of 2,139 events have indexed held candidates, including 1,220 image files and 3,540 reused-still framing crops. The 1,888-event target needs 708 more distinct event candidates. Independent shots, source fidelity, rights and final founder approval remain open.
 
 Source review excluded mismatched images recorded in [the fidelity exclusions](../../cinematic/fidelity_exclusions.json). Original files remain preserved. Excluded images do not count toward coverage.
 
 Some artwork requests were safety-rejected without retries. Distinct eligible scenes continue. See [next steps](NEXT.md). Source-fidelity exclusions remain preserved and excluded from coverage.
+
+
+### Image candidate wave · 2026-12-18 · c3
+
+Two source-linked candidates were added as held references: `w20-s6` (exhausted person struggling in water beside a ferry) and `w80.3-s1` (captives notice light at a detention-site door). Independent exact-image review found no flags, national symbols, readable text, logos or watermarks. The ferry, room, figures and staging remain interpretive; the `w80.3-s1` door does not verify a usable escape route. The `w20-s6` original provider prompt was not retained; its checkpoint records a reconstructed prompt brief. Neither image is approved, rights-cleared, or WebGL evidence. A second `w80.3-s1` image is preserved as a non-indexed alternate and does not add event coverage. The `w4-10` falling-figure image is preserved as excluded because its physical diorama platform conflicts with R15 neutral-slate-only policy.

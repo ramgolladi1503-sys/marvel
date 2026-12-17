@@ -1,0 +1,231 @@
+{
+  "scope": "Non-indexed alternate and excluded draft; these do not add event coverage.",
+  "records": [
+    {
+      "eventId": "w80.3-s1",
+      "file": "docs/preproduction/held-candidates/non-indexed-20261218-c3/w80.3-s1-alt.png",
+      "sha256": "67c1b6f8cc2d255a3130a4574f198afd4fc2f8d26d37ea2e338a6c6092066f5c",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "decision": "ALTERNATE_NOT_SELECTED",
+      "promptProvenance": "VERBATIM_FROM_GENERATION_PROVENANCE",
+      "prompt": "Create a cinematic, realistic stylized 3D digital diorama image for Loreverse event w80.3-s1, source beat: “Captives see a route out,” detention site; exact set is unspecified. Show a small circular floating cutaway platform with a restrained, plausible detention-room interior: three anonymous adult captives in plain neutral clothing notice a thin line of warm light under a slightly open distant service door, communicating a possible route out. Compose the door and their shared glance clearly. No guards, weapons, violence, injuries, restraints, flags, national symbols, readable text, logos, watermarks, or recognizable actor likeness. Do not claim a named or verified canonical location; keep architectural details interpretive. User-approved visual language: cinematic miniature, smooth geometric sculpting, crisp cyan and gold glowing rim edges, dramatic cyan/gold studio rim light, sharp focus, centered composition, isolated on pure solid #050811 background. One image only.",
+      "source": {
+        "id": "w80.3-s1",
+        "unit": "w80.3",
+        "title": "Daredevil: Born Again • S2 E03 / The Scales & the Sword",
+        "kind": "observation",
+        "order": null,
+        "observation_index": 1,
+        "source_detail": "Captives see a route out",
+        "source_cue": "Detention site",
+        "source_page": 174,
+        "plot_source": "https://en.wikipedia.org/wiki/Daredevil:_Born_Again_season_2#Episodes",
+        "location": "Detention site",
+        "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+        "model_status": "BLOCKING_ONLY",
+        "primary_asset": "set_cell",
+        "related_props": [],
+        "other_associated_assets": [],
+        "manifest_asset_associations": [],
+        "preview": "qa/set_cell.png",
+        "visible_set_policy": "Provisional study set_cell; not an exact set. Preview in production mode only.",
+        "opening_frame": "Establish the full context with a readable horizon and one quiet focal zone. Proposed context: Detention site.",
+        "camera_movement": "Arc gently toward the evidence zone; stop before revealing its annotation. R5 blocking direction: Wide setting or neutral production slate; small parallax arc toward cue marker for “Captives see a route out”; pause for evidence, then allow explicit next.",
+        "hold_frame": "Keep a single visible marker and pause; no inferred character movement. Source focus: Captives see a route out.",
+        "atmosphere": "Neutral ambience appropriate to a reviewed set; no film score.",
+        "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+        "exit_transition": "Companion observation gallery only; End of this sequence. Offer return to chapter, companion gallery or independently allowed cross-story connection. Never insert into recap chronology without editorial review.",
+        "build_requirements": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+        "source_links": [],
+        "next": null,
+        "previous": null,
+        "return": "w80.3",
+        "camera_blocking": {
+          "style": "Observation / context",
+          "duration_seconds": 4.5,
+          "easing": "smoothstep",
+          "lens_fov_deg": 47,
+          "keyframes": [
+            {
+              "time": 0,
+              "azimuth_rad": 0.65,
+              "elevation_rad": 0.42,
+              "distance_radius": 2.35,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 2.9250000000000003,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 4.5,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+          "reduced_motion": "Cut directly to final keyframe."
+        },
+        "shot_beats": [
+          {
+            "phase": "Establish",
+            "start": 0,
+            "end": 1.12
+          },
+          {
+            "phase": "Approach / focus",
+            "start": 1.12,
+            "end": 2.93
+          },
+          {
+            "phase": "Hold for visitor",
+            "start": 2.93,
+            "end": 4.5
+          }
+        ],
+        "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+        "camera_executable_status": "NOT_CERTIFIED_SEMANTIC_LOCATOR_OR_PATH",
+        "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+        "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+        "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+        "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+      },
+      "visualReview": "Generator reported no flags, national symbols, readable text, logos or watermarks. Not selected; no independent exact-image review performed.",
+      "limitations": "Second generated version of the same source event; not counted as another covered event. Image-review result is generator-attested only; keep unindexed.",
+      "approval": "NONE"
+    },
+    {
+      "eventId": "w4-10",
+      "file": "docs/preproduction/held-candidates/non-indexed-20261218-c3/w4-10-excluded.png",
+      "sha256": "fb62e18d8d7f077c24c92168857e0fe8e60f3b3aa262d92f13dd01d09a3a32bc",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "decision": "EXCLUDE",
+      "promptProvenance": "VERBATIM_FROM_PARENT_IMAGEGEN_CALL",
+      "prompt": "Use case: stylized-concept. Asset type: held visual storyboard reference for source event w4-10. Primary request: A cinematic circular cutaway diorama on a floating round platform, showing one anonymous, non-identifiable adult silhouette in a long cloak suspended in a falling pose over an abstract dark void, with only a few distant soft points of light to suggest depth. The figure is small in frame and no impact, injury, weapon, battle, architecture, bridge, or specific location is shown. Scene/backdrop: location-neutral near-black void, not a recognizable place. Style/medium: highly polished stylized 3D digital diorama, smooth geometric sculpting, realistic miniature materials, subtle subsurface scattering. Composition/framing: centered horizontal landscape composition, complete floating circular platform visible with crisp glowing cyan and gold rim edges; clear negative space around the figure. Lighting/mood: dramatic cyan and gold studio rim lighting, restrained and solemn. Color palette: cyan, warm gold, charcoal and deep navy. Text: none. Constraints: pure solid #050811 background outside the diorama; sharp focus; one image only; no labels, typography, logos, watermark, flags or national symbols; do not depict a recognizable actor or assert a canonical location. This is a source-limited interpretive visual candidate, not verified Marvel location art.",
+      "source": {
+        "id": "w4-10",
+        "unit": "w4",
+        "title": "Thor (film)",
+        "kind": "recap",
+        "order": 10,
+        "observation_index": null,
+        "source_detail": "Loki falls",
+        "source_cue": null,
+        "source_page": 14,
+        "plot_source": "https://en.wikipedia.org/wiki/Thor_(film)#Plot",
+        "location": "Location not supplied in source beat",
+        "direction_status": "INDIVIDUALLY_AUTHORED_PROPOSAL",
+        "model_status": "UNRESOLVED_LOCATION",
+        "primary_asset": null,
+        "related_props": [],
+        "other_associated_assets": [],
+        "manifest_asset_associations": [],
+        "preview": null,
+        "visible_set_policy": "Neutral production slate only; no location geometry or camera path asserted.",
+        "opening_frame": "Keep a neutral edge-of-frame composition rather than asserting a location.",
+        "camera_movement": "Let the camera stop and the atmosphere settle; present Loki's fall as an annotation, with no physical fall animation.",
+        "hold_frame": "Hold on the stated discovery or consequence, then wait for an explicit visitor action.",
+        "atmosphere": "Reduce motion and ambient sound; no gore or strobing.",
+        "visitor_action": "Click consequence marker; return to Thor map or choose independently allowed related title.",
+        "exit_transition": "End of this sequence. Offer return to chapter, companion gallery or independently allowed cross-story connection.",
+        "build_requirements": "Confirm exact set, version identity and safe non-graphic presentation.",
+        "source_links": [],
+        "next": null,
+        "previous": "w4-9",
+        "return": "w4",
+        "camera_blocking": {
+          "style": "Loss / consequence",
+          "duration_seconds": 6.0,
+          "easing": "smoothstep",
+          "lens_fov_deg": 47,
+          "keyframes": [
+            {
+              "time": 0,
+              "azimuth_rad": 0.35,
+              "elevation_rad": 0.18,
+              "distance_radius": 2.2,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 3.9000000000000004,
+              "azimuth_rad": 0.22,
+              "elevation_rad": 0.12,
+              "distance_radius": 1.42,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 6.0,
+              "azimuth_rad": 0.22,
+              "elevation_rad": 0.12,
+              "distance_radius": 1.42,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+          "reduced_motion": "Cut directly to final keyframe."
+        },
+        "shot_beats": [
+          {
+            "phase": "Establish",
+            "start": 0,
+            "end": 1.5
+          },
+          {
+            "phase": "Approach / focus",
+            "start": 1.5,
+            "end": 3.9
+          },
+          {
+            "phase": "Hold for visitor",
+            "start": 3.9,
+            "end": 6.0
+          }
+        ],
+        "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+        "camera_executable_status": "NO_MODEL_NO_CAMERA_EXECUTION",
+        "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+        "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+        "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+        "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+      },
+      "visualReview": "Independent exact-image review excluded it from indexing: depicted physical platform/rim is location geometry despite neutral void. No flag, national symbol, readable text, logo or watermark observed.",
+      "limitations": "Physical diorama platform conflicts with R15 neutral-slate-only source policy; no verified character identity or location. Preserve outside event art coverage.",
+      "approval": "NONE"
+    }
+  ]
+}
