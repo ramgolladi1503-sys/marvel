@@ -1,0 +1,120 @@
+{
+  "scope": "Private candidate only. No source-frame, rights, or founder approval.",
+  "records": [
+    {
+      "eventId": "w16-s3",
+      "file": "w16-s3.png",
+      "sha256": "6292e0b66ca095fa95e4804941557b48c0ae24ebfc98ee869ee9d96645016f80",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "source": {
+        "id": "w16-s3",
+        "unit": "w16",
+        "title": "Spider-Man: Homecoming",
+        "kind": "observation",
+        "order": null,
+        "observation_index": 3,
+        "source_detail": "Peter discovers a vault delay",
+        "source_cue": "Container",
+        "source_page": 26,
+        "plot_source": "https://en.wikipedia.org/wiki/Spider-Man:_Homecoming#Plot",
+        "location": "Container",
+        "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+        "model_status": "MISSING_NAMED_OR_SPECIAL_SET",
+        "primary_asset": null,
+        "related_props": [],
+        "other_associated_assets": [],
+        "manifest_asset_associations": [],
+        "preview": null,
+        "visible_set_policy": "Neutral production slate only; no location geometry or camera path asserted.",
+        "opening_frame": "Begin with context visible and discovery marker concealed. Proposed context: Container.",
+        "camera_movement": "Dolly to the candidate evidence zone; switch from obscured to visible only after consent. R5 blocking direction: Oblique wide, then controlled dolly; isolate the discovered object or evidence marker for “Peter discovers a vault delay”; hold the revealed state; expose source and related decisions.",
+        "hold_frame": "Hold on the evidence; distinguish observed fact from interpretation. Source focus: Peter discovers a vault delay.",
+        "atmosphere": "Small light shift on reveal; never use color alone.",
+        "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+        "exit_transition": "Companion observation gallery only; Next → w16-s4. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination). Never insert into recap chronology without editorial review.",
+        "build_requirements": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+        "source_links": [],
+        "next": "w16-s4",
+        "previous": "w16-s2",
+        "return": "w16",
+        "camera_blocking": {
+          "style": "Reveal / discovery",
+          "duration_seconds": 5.0,
+          "easing": "smoothstep",
+          "lens_fov_deg": 47,
+          "keyframes": [
+            {
+              "time": 0,
+              "azimuth_rad": 0.6,
+              "elevation_rad": 0.35,
+              "distance_radius": 2.3,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 3.25,
+              "azimuth_rad": 0.82,
+              "elevation_rad": 0.18,
+              "distance_radius": 1.0,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 5.0,
+              "azimuth_rad": 0.82,
+              "elevation_rad": 0.18,
+              "distance_radius": 1.0,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+          "reduced_motion": "Cut directly to final keyframe."
+        },
+        "shot_beats": [
+          {
+            "phase": "Establish",
+            "start": 0,
+            "end": 1.25
+          },
+          {
+            "phase": "Approach / focus",
+            "start": 1.25,
+            "end": 3.25
+          },
+          {
+            "phase": "Hold for visitor",
+            "start": 3.25,
+            "end": 5.0
+          }
+        ],
+        "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+        "camera_executable_status": "NO_MODEL_NO_CAMERA_EXECUTION",
+        "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+        "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+        "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+        "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+      },
+      "existingArtworkSha256": [],
+      "replacementReviewRequired": false,
+      "prompt": "Premium stylized 3D digital diorama for a cinematic storyboard: on a small neutral circular display platform, an anonymous masked teenage hero in a simple red-and-blue suit crouches beside the heavy ribbed door of a shipping container, discovering a delayed security lock. A ring of small unmarked indicator lights suggests a timed delay; no readable digits or text. Keep the frame focused on the door mechanism and discovery gesture, with no full container interior or recognizable city. This is an interpretive private concept for the source beat “Peter discovers a vault delay”; do not recreate a film frame or actor likeness. Floating circular cutaway platform with crisp cyan and gold glowing rim edges, sculpted metal container-door panel and lock, visible layered underside, subtle subsurface scattering, dramatic cyan/gold studio rim lighting. Pure solid #050811 dark background, centered composition, sharp focus, high-end 3D UI asset aesthetic. No weapons, fighting, injury, flags, national symbols, logos, text, watermark, or spider insignia.",
+      "visualReview": "Independent visual review: floating cyan/gold-rimmed platform with a masked figure examining a container door and illuminated timer. No visible flags, national symbols, readable text, or logos. Character design and container details are interpretive; this is not an exact set or approved image.",
+      "limitations": "The event cue is Container and the beat is “Peter discovers a vault delay.” The production contract requires neutral-slate treatment and does not certify exact location geometry. This is an interpretive concept candidate only; the container details, character costume and staging are unverified. No rights clearance or founder approval.",
+      "checkpoint": "20261218-source-linked-candidate",
+      "status": "CANDIDATE_REVIEW_REQUIRED",
+      "approval": "NONE"
+    }
+  ]
+}

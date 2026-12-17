@@ -1,0 +1,134 @@
+{
+  "scope": "Private candidate only. No source-frame, rights, or founder approval.",
+  "records": [
+    {
+      "eventId": "w22-14",
+      "file": "w22-14.png",
+      "sha256": "17682b12ec084557f69589e9ccdd80525f202ca4a0a2c78d21d7029fc767486e",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "source": {
+        "id": "w22-14",
+        "unit": "w22",
+        "title": "Avengers: Endgame",
+        "kind": "recap",
+        "order": 14,
+        "observation_index": null,
+        "source_detail": "Steve gives Sam the shield",
+        "source_cue": null,
+        "source_page": 32,
+        "plot_source": "https://en.wikipedia.org/wiki/Avengers:_Endgame#Plot",
+        "location": "Setting unresolved; isolated artifact insert only",
+        "direction_status": "INDIVIDUALLY_AUTHORED_PROPOSAL",
+        "model_status": "PROP_ONLY",
+        "primary_asset": "captain_shield",
+        "related_props": [
+          "captain_shield"
+        ],
+        "other_associated_assets": [],
+        "manifest_asset_associations": [
+          "captain_shield"
+        ],
+        "preview": "qa/captain_shield.png",
+        "visible_set_policy": "Isolated artifact study captain_shield; do not claim scene setting.",
+        "opening_frame": "Open on the shield alone; do not assert handoff location from the current prop study.",
+        "camera_movement": "Perform a slow orbit, then reveal a two-person mantle relationship card without invented dialogue.",
+        "hold_frame": "Hold on the stated discovery or consequence, then wait for an explicit visitor action.",
+        "atmosphere": "Low ambience; no invented dialogue.",
+        "visitor_action": "Click shield to inspect the transfer; optional Falcon and Winter Soldier route requires new permission.",
+        "exit_transition": "End of this sequence. Offer return to chapter, companion gallery or independently allowed cross-story connection.",
+        "build_requirements": "Verified handoff setting, Steve/Sam versions and shield state.",
+        "source_links": [
+          {
+            "target": "w40.1-2",
+            "relationship": "cross_story_editorial",
+            "reason": "Sam receives the shield but initially chooses to put it in a museum.",
+            "target_unit": "w40.1",
+            "target_title": "The Falcon and the Winter Soldier • S1 E01 / New World Order",
+            "gate": "independent_title_permission",
+            "transition": "explicit labeled connection; no auto-travel"
+          }
+        ],
+        "next": null,
+        "previous": "w22-13",
+        "return": "w22",
+        "camera_blocking": {
+          "style": "Decision / conversation",
+          "duration_seconds": 5.5,
+          "easing": "smoothstep",
+          "lens_fov_deg": 47,
+          "keyframes": [
+            {
+              "time": 0,
+              "azimuth_rad": 0.48,
+              "elevation_rad": 0.22,
+              "distance_radius": 2.1,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 3.575,
+              "azimuth_rad": 0.1,
+              "elevation_rad": 0.12,
+              "distance_radius": 1.32,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 5.5,
+              "azimuth_rad": 0.1,
+              "elevation_rad": 0.12,
+              "distance_radius": 1.32,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+          "reduced_motion": "Cut directly to final keyframe."
+        },
+        "shot_beats": [
+          {
+            "phase": "Establish",
+            "start": 0,
+            "end": 1.38
+          },
+          {
+            "phase": "Approach / focus",
+            "start": 1.38,
+            "end": 3.58
+          },
+          {
+            "phase": "Hold for visitor",
+            "start": 3.58,
+            "end": 5.5
+          }
+        ],
+        "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+        "camera_executable_status": "NOT_CERTIFIED_SEMANTIC_LOCATOR_OR_PATH",
+        "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+        "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+        "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+        "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+      },
+      "existingArtworkSha256": [],
+      "replacementReviewRequired": false,
+      "prompt": "Premium stylized 3D digital diorama for a cinematic storyboard: on a quiet neutral circular display platform, an elderly mentor gently passes a plain metallic circular heirloom shield to a younger adult successor; their hands meet at the center, making the transfer of responsibility the clear focal point. Two respectful, non-identifiable figures in simple muted clothing, no costumes that imitate a specific actor. Keep the shield unmarked silver with subtle concentric metal rings only. No location set, no background architecture, no flag, star, stripes, national emblem, logo, text, or watermark. Floating circular cutaway platform with crisp cyan and gold glowing rim edges and visible layered stone underside, finely sculpted figures and metal, dramatic cyan/gold studio rim lighting, subtle subsurface scattering. Pure solid #050811 background, centered composition, sharp focus, high-end 3D UI asset aesthetic.",
+      "visualReview": "Independent visual review: the image fits the floating cyan-and-gold diorama style and depicts an elder passing an unmarked circular shield to a younger successor. No visible flags, national symbols, text, or logos. The figures and shield design are interpretive; no handoff location is asserted.",
+      "limitations": "The R15 prop-only policy allows a two-person mantle relationship card but does not verify the handoff location or shield design. This is an interpretive held concept, not an exact film frame, approved asset, cleared likeness, or founder-approved image.",
+      "checkpoint": "20261218-source-linked-candidate",
+      "status": "CANDIDATE_REVIEW_REQUIRED",
+      "approval": "NONE"
+    }
+  ]
+}

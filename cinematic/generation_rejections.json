@@ -3,6 +3,7 @@
   "note": "Worker-reported image-generation safety rejections. Do not retry or rephrase these requests. This is separate from source policy exclusions.",
   "eventIds": [
     "w10-8",
+    "w16-10",
     "w18-s3",
     "w21-2",
     "w21-s2",
@@ -26,6 +27,7 @@
     "w49.3-4",
     "w49.4-3",
     "w65-4",
+    "w65-s4",
     "w73-6",
     "w79.1-6",
     "w80.4-6",
