@@ -1,11 +1,11 @@
 {
   "scope": "Additional private studies. Hashes bind local files at indexing time. Stored browser evidence is not rerun by this index.",
-  "studyRevisions": 34,
-  "uniqueEvents": 21,
+  "studyRevisions": 35,
+  "uniqueEvents": 22,
   "approved": 0,
   "sharedFiles": {
     "interaction.js": "d00a00186e35d4ef5c53c7cce0d53a64789c1adf56287a6f0a04014ba7e3e01b",
-    "interaction_contracts.json": "6bfcf1154781ae279e139c0b22cd62992123eb9f0870b582a9dd33bd32051be0",
+    "interaction_contracts.json": "c607b97c95c6504fbb9d3724c1f63780a49f8f6e6e273175d8a5d7f5ee77d237",
     "camera_contracts.json": "1435de01e7d2d9c03db2975fb6bf66781cfdcfbd805576a3ae49dd152f7bbb1c",
     "revisions.json": "6fba1b72ce6790134c5b47396b5ab6da779ed58bbe5ac3a4744c4c1d9012cc15"
   },
@@ -2513,6 +2513,92 @@
         "captures/outreach-w18-11/03.png": {
           "sha256": "727cda481b2cd6f14729018f8003e8c79d04694fde048df74ce77c6519d36276",
           "bytes": 461709
+        }
+      },
+      "interactionAvailable": true
+    },
+    {
+      "id": "restaurant-w6-s7",
+      "eventId": "w6-s7",
+      "status": "HOLD",
+      "limitations": [
+        "Interpretive restaurant interior, exact site unverified",
+        "Character performances, meal continuity and visual approval pending"
+      ],
+      "webglGeometry": {
+        "primitives": 14,
+        "triangles": 126264,
+        "embeddedImages": 0,
+        "normalMappedMaterials": 0
+      },
+      "files": {
+        "source.json": {
+          "sha256": "8de432129050680390353458d9a66e006e5ac1963bab0b94a42ca480964af519",
+          "bytes": 6984
+        },
+        "build.py": {
+          "sha256": "776239871c02467fbfc014a4afdfcd5174cfea655e3781ec1176c88b32fd9380",
+          "bytes": 7334
+        },
+        "webgl.glb": {
+          "sha256": "786a0cc9425562e3dfa64a0f847c3b0d3df8698e82c1f6b177553e3675f5c9fa",
+          "bytes": 6100124
+        },
+        "webgl.json": {
+          "sha256": "3082b249c64c91b9d77b5e98c4d057184aed96f8e4d0daf9c6cff36d4572cca7",
+          "bytes": 262
+        },
+        "preview.png": {
+          "sha256": "50e29c6712783897b2fc4b4b75d7680c0ecfb65f978ab7b50e22aed095be63d9",
+          "bytes": 1689181
+        },
+        "webgl-screenshot.png": {
+          "sha256": "bae568985f5eae504f7dbea56b6321d0932027e3ab1ec9ae13756547fe62ecd9",
+          "bytes": 385519
+        },
+        "webgl-evidence.json": {
+          "sha256": "3d0f3d84bcbc01b8d0b5560aaecaacd17d7dfe2915b4b6c9afea93f5e1d1d25c",
+          "bytes": 482
+        },
+        "view.html": {
+          "sha256": "4ee1876a8c0a55ec98a58d6958f9bd80251782cc22aa4244fbe98172c5be8b5b",
+          "bytes": 987
+        },
+        "view.js": {
+          "sha256": "81b9458e54963c4eb7fd93e846f9b61b914055a36edddd5f7741c34da52bee29",
+          "bytes": 3998
+        },
+        "capture.py": {
+          "sha256": "f9cb3142b603e6feb14cabdab91c1a68bddb7283ed27ba2d85423246b5766b9e",
+          "bytes": 2408
+        },
+        "restaurant.blend": {
+          "sha256": "b98eeef6c8216299b56c93642d042a20448217b61090d2d4cbcabc2be7091e24",
+          "bytes": 433849
+        },
+        "export.py": {
+          "sha256": "eb36fc4b5877596916c0206a169199881b56b8b20a50d6ad5485d30a5cf42fbe",
+          "bytes": 1420
+        },
+        "camera.json": {
+          "sha256": "e2d8e448d2c85fc6e1145d6b6a2cbfccd0314f4928754724dc6a2dd2c65d8cba",
+          "bytes": 487
+        },
+        "captures/restaurant-w6-s7/manifest.json": {
+          "sha256": "be1483a64e32f8ca39fcac769b283b0a7c05e8324055f9b43481d10dc8a87cfb",
+          "bytes": 2645
+        },
+        "captures/restaurant-w6-s7/01.png": {
+          "sha256": "bae568985f5eae504f7dbea56b6321d0932027e3ab1ec9ae13756547fe62ecd9",
+          "bytes": 385519
+        },
+        "captures/restaurant-w6-s7/02.png": {
+          "sha256": "895ea2fe2642b786a3b57bdc44f339ca55dfd7a9013dda6906f270e84c83157a",
+          "bytes": 399756
+        },
+        "captures/restaurant-w6-s7/03.png": {
+          "sha256": "76a39b6215aad6dc7a540155f8f4bc50bae9e39ae96865001c93ccbe54c1adbc",
+          "bytes": 360478
         }
       },
       "interactionAvailable": true

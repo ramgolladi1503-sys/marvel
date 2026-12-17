@@ -10,7 +10,7 @@ The [private production review](../../cinematic/production-review.html) links so
 |---|---|---|
 | S0.1 | PARTIAL | Five archives, three source files and 86 inherited GLBs match the source lock. Source fidelity, rights and visual review remain open. |
 | S0.2 | PARTIAL | 36 held desktop and mobile compositions and 107 tested review-shell routes. Screens 01–03 include a WebGL opening stage and entry choices. Screens 06–11 use available held world geometry, camera approach and responsive controls. Remaining cinematic transitions and screen approval remain open. |
-| S0.3 | HOLD | 2,139 events and 6,417 panel slots indexed. 39 events have stored WebGL evidence. None approved. |
+| S0.3 | HOLD | 2,139 events and 6,417 panel slots indexed. 40 events have stored WebGL evidence. None approved. |
 | S0.4 | HOLD | The 86 inherited models have structural identity checks. Source-specific visual improvement and full model review remain open. New editable studies are provisional. |
 | S0.5 | PARTIAL | Opening overview and scoped scene cameras support interaction. Complete scene-specific choreography and transitions remain open. |
 | S0.6 | PARTIAL | Private review tools and linked event records exist. Full approved visual and sound programme remains open. |
@@ -50,3 +50,5 @@ The shared sequence player also supports the [New York continuation](../../cinem
 The [Asgard comparison](../../cinematic/sequences/w4-9/index.html) cuts between the two stored geometry states at the same camera pose. [Browser evidence](qa/w4-9-sequence/manifest.json) verifies the matched pose and mobile reduced-motion controls. The intervening action remains unstaged.
 
 The held w18-s2 waterfall adds an editable cliff, textured pool, foliage and browser camera evidence. The encounter and exact location remain unverified.
+
+The held w6-s7 restaurant adds an editable interior, baked GLB, table inspection and an optional source-timed score. The actual site, participants and performances remain unverified.

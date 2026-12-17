@@ -58,3 +58,5 @@ Run the shared browser test with `cinematic/sequences/test_browser.py w6-8` or `
 Reproduce the Asgard matched-state sequence with `python3 cinematic/sequences/w4-9/build.py --check` and the QA interpreter running `cinematic/sequences/test_browser.py w4-9`.
 
 For w18-s2, verify the waterfall layout and encounter blocking against the source before promotion.
+
+For w6-s7, review the restaurant and table continuity against the source. Stage the participants only after verifying their placement.
