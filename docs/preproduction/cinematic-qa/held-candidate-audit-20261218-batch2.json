@@ -1,0 +1,42 @@
+{
+  "scope": "Supplied visual review. Source fidelity and rights remain on hold.",
+  "packageManifest": "docs/preproduction/held-candidates/20261218-batch2/manifest.json",
+  "packageManifestSha256": "564bebe76c4877b6cc5fff80fb486851ba040eb0fe6b504828b4f4bedb096318",
+  "reviewSha256": "8873bd18269e84a45cd9e5e4689322df994bceed409ee6feb70e8a00ada64392",
+  "reviewFile": "docs/preproduction/cinematic-qa/visual-reviews/20261218-batch2.json",
+  "records": [
+    {
+      "eventId": "w63-s1",
+      "sha256": "cc70ee6f95768012f497c71dba74361718700b308e6909f5312152625295407d",
+      "image": "docs/preproduction/cinematic-art/reviewed-20261218-batch2/diorama/w63-s1-cc70ee6f95.png",
+      "disposition": "HOLD_SOURCE_FIDELITY_REVIEW",
+      "inspection": "Exact image inspected at full size: no visible flag, national imagery, readable text, logo or watermark. Bone-claw count/appearance and home set are interpretive; keep held.",
+      "approval": "NONE"
+    },
+    {
+      "eventId": "w23-s3",
+      "sha256": "b96380be24776e3cbe4d28118b265939047053d32aafbd965250623b685c385b",
+      "image": "docs/preproduction/cinematic-art/reviewed-20261218-batch2/diorama/w23-s3-b96380be24.png",
+      "disposition": "HOLD_SOURCE_FIDELITY_REVIEW",
+      "inspection": "Exact image inspected at full size: no visible flag, national imagery, insignia, readable text, logo or watermark. Bus, student and targeting depiction are interpretive; keep held.",
+      "approval": "NONE"
+    }
+  ],
+  "reviewRecords": [
+    {
+      "eventId": "w63-s1",
+      "sha256": "cc70ee6f95768012f497c71dba74361718700b308e6909f5312152625295407d",
+      "decision": "ELIGIBLE_HOLD",
+      "flagReview": "PASS",
+      "inspection": "Exact image inspected at full size: no visible flag, national imagery, readable text, logo or watermark. Bone-claw count/appearance and home set are interpretive; keep held."
+    },
+    {
+      "eventId": "w23-s3",
+      "sha256": "b96380be24776e3cbe4d28118b265939047053d32aafbd965250623b685c385b",
+      "decision": "ELIGIBLE_HOLD",
+      "flagReview": "PASS",
+      "inspection": "Exact image inspected at full size: no visible flag, national imagery, insignia, readable text, logo or watermark. Bus, student and targeting depiction are interpretive; keep held."
+    }
+  ],
+  "approval": "NONE"
+}
