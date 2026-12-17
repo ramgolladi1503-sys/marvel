@@ -64,3 +64,5 @@ For w6-s7, review the restaurant and table continuity against the source. Stage 
 Review the w18-s5 laboratory and its character continuity against the source before promoting the study.
 
 Review w18-s6 and w18-s7 against the source for setting, model design and character continuity.
+
+Reproduce rig verification with Blender running `studies/restaurant-w6-s7-r2/check_rig.py`. Review anonymous blocking before any source-specific character work.

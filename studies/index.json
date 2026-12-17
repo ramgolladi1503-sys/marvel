@@ -1,13 +1,13 @@
 {
   "scope": "Additional private studies. Hashes bind local files at indexing time. Stored browser evidence is not rerun by this index.",
-  "studyRevisions": 38,
+  "studyRevisions": 39,
   "uniqueEvents": 25,
   "approved": 0,
   "sharedFiles": {
     "interaction.js": "d00a00186e35d4ef5c53c7cce0d53a64789c1adf56287a6f0a04014ba7e3e01b",
-    "interaction_contracts.json": "145a3f208639ea26cbee1bf6480a4e709f2138f8e66ba2b7a6afc2b62e17045d",
+    "interaction_contracts.json": "ecff30b1c4d44c7620b2f034020eedc36b431913395fff290909282a056b8d65",
     "camera_contracts.json": "1435de01e7d2d9c03db2975fb6bf66781cfdcfbd805576a3ae49dd152f7bbb1c",
-    "revisions.json": "6fba1b72ce6790134c5b47396b5ab6da779ed58bbe5ac3a4744c4c1d9012cc15"
+    "revisions.json": "9da7b08a7fc778c056bccc1e06b98769cea0ece101040d763d2c6565d39f42db"
   },
   "studies": [
     {
@@ -2857,6 +2857,98 @@
         "captures/restaurant-w6-s7/03.png": {
           "sha256": "76a39b6215aad6dc7a540155f8f4bc50bae9e39ae96865001c93ccbe54c1adbc",
           "bytes": 360478
+        }
+      },
+      "supersededBy": "restaurant-w6-s7-r2",
+      "interactionAvailable": true
+    },
+    {
+      "id": "restaurant-w6-s7-r2",
+      "eventId": "w6-s7",
+      "status": "HOLD",
+      "limitations": [
+        "Interpretive restaurant interior, exact site unverified",
+        "Character performances, meal continuity and visual approval pending",
+        "Anonymous seated blocking figures are not verified character likenesses or performances"
+      ],
+      "webglGeometry": {
+        "primitives": 24,
+        "triangles": 172632,
+        "embeddedImages": 0,
+        "normalMappedMaterials": 0
+      },
+      "files": {
+        "source.json": {
+          "sha256": "d5d35be8204d945b1d2579fff0a630bb8136bbdfa5fe0c9c6b89ab1990c10cf2",
+          "bytes": 7079
+        },
+        "build.py": {
+          "sha256": "b0a7faff199164165fff299db8df390dcd2573b94bc7b30958921eab78456a35",
+          "bytes": 6096
+        },
+        "webgl.glb": {
+          "sha256": "e7da772e4be526d2659d573db3b557fc0395633047c340f703082f9c0bfdb91e",
+          "bytes": 7162244
+        },
+        "webgl.json": {
+          "sha256": "3082b249c64c91b9d77b5e98c4d057184aed96f8e4d0daf9c6cff36d4572cca7",
+          "bytes": 262
+        },
+        "preview.png": {
+          "sha256": "d8518b5fecf6e593fb201fa9aa70421c0662eb460928bfd9cc46099ad4030cb1",
+          "bytes": 1700131
+        },
+        "webgl-screenshot.png": {
+          "sha256": "c8e8f6666091e47a9d6a8d0cf30890fb977835079305344ad8f49a3d4b6cc860",
+          "bytes": 398828
+        },
+        "webgl-evidence.json": {
+          "sha256": "52372f07ab6e895ee03854ab41099783f7a66f52bc8072cb415b130820eb0c1a",
+          "bytes": 483
+        },
+        "view.html": {
+          "sha256": "ebd1bd8530ca97010289a38a8985ba9b1dc320e12138f0f08d3ef16d839b580a",
+          "bytes": 992
+        },
+        "view.js": {
+          "sha256": "63876776ccbe7614f79aef07b93f4a2b2725e8e88ec437c3d286e76fbc516a3e",
+          "bytes": 4001
+        },
+        "capture.py": {
+          "sha256": "7a6c8e218bdfd2f28bdde77950f92bd5f1b38871878e71f9b3e3199c53462c6f",
+          "bytes": 2411
+        },
+        "restaurant.blend": {
+          "sha256": "d0c7cb5087f55da1d27f3f048009c4e6f917f0ea6d357885bc1f53be21d3bf27",
+          "bytes": 660206
+        },
+        "rigged.glb": {
+          "sha256": "3c4b1e26e00f8bf1c703aeeb0372cd9ac96559717dabc5d6334bf2a612b7116c",
+          "bytes": 7043620
+        },
+        "export.py": {
+          "sha256": "eb36fc4b5877596916c0206a169199881b56b8b20a50d6ad5485d30a5cf42fbe",
+          "bytes": 1420
+        },
+        "camera.json": {
+          "sha256": "e2d8e448d2c85fc6e1145d6b6a2cbfccd0314f4928754724dc6a2dd2c65d8cba",
+          "bytes": 487
+        },
+        "captures/restaurant-w6-s7-r2/manifest.json": {
+          "sha256": "8b75a5728c0d1731f21ac17b566e65bd479d4a5302bc17435986351eb4fb640e",
+          "bytes": 2648
+        },
+        "captures/restaurant-w6-s7-r2/01.png": {
+          "sha256": "c8e8f6666091e47a9d6a8d0cf30890fb977835079305344ad8f49a3d4b6cc860",
+          "bytes": 398828
+        },
+        "captures/restaurant-w6-s7-r2/02.png": {
+          "sha256": "1b7fb5f3234d488659ee6c468e9b247e332054903aab2653832dcf2b5f7dfc4b",
+          "bytes": 420621
+        },
+        "captures/restaurant-w6-s7-r2/03.png": {
+          "sha256": "1d13e5c498cfb399a66372a703fc47d15e5c6caa00d062106ff2b8d10051f34a",
+          "bytes": 389424
         }
       },
       "interactionAvailable": true

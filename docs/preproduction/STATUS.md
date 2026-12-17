@@ -56,3 +56,5 @@ The held w6-s7 restaurant adds an editable interior, baked GLB, table inspection
 The held w18-s5 laboratory adds an editable cutaway, camera, inspection point and optional timed score. Character placement and treatment remain unverified.
 
 The held w18-s6 ancestral landscape and w18-s7 Oakland design room have editable geometry, browser captures and optional timed scores. Character staging and source fidelity remain unverified.
+
+The held restaurant revision adds three anonymous seated blocking rigs and a separate skinned, animated GLB. [Rig evidence](../../studies/restaurant-w6-s7-r2/rig-evidence.json) verifies mesh deformation and the exported skins. The WebGL viewer shows the baked blocking frame. Character identity and performance remain unapproved.

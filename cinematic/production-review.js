@@ -98,6 +98,7 @@
    row.append(element('p',st.id+' · '+st.role+' · '+st.limitations.join(' ')),
     link('Open geometric viewer',local(st.viewer)), ' · ', link('Browser evidence',local(st.evidence)));
    if(st.asset)row.append(' · ',link('GLB',local(st.asset)),' · ',link('Camera contract',local(st.camera)));
+   if(st.id==='restaurant-w6-s7-r2')row.append(' · ',link('Skinned blocking GLB',local('studies/restaurant-w6-s7-r2/rigged.glb')));
    if(st.id==='asgard-w4-9-r3')row.append(' · ',link('Compare Asgard states',local('cinematic/sequences/w4-9/index.html')));
    if(st.id==='newyork-w6-s8-r2')row.append(' · ',link('Play New York continuation',local('cinematic/sequences/w6-8/index.html')));
    if(st.id==='throne-w18-1')row.append(' · ',link('Play valley to throne sequence',local('cinematic/sequences/w18-1/index.html')));
