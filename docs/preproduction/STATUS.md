@@ -10,7 +10,7 @@ The [private production review](../../cinematic/production-review.html) links so
 |---|---|---|
 | S0.1 | PARTIAL | Five archives, three source files and 86 inherited GLBs match the source lock. Source fidelity, rights and visual review remain open. |
 | S0.2 | PARTIAL | 36 held desktop and mobile compositions and 107 tested review-shell routes. Screens 01–03 include a WebGL opening stage and entry choices. Screens 06–11 use available held world geometry, camera approach and responsive controls. Remaining cinematic transitions and screen approval remain open. |
-| S0.3 | HOLD | 2,139 events and 6,417 panel slots indexed. 35 events have stored WebGL evidence. None approved. |
+| S0.3 | HOLD | 2,139 events and 6,417 panel slots indexed. 37 events have stored WebGL evidence. None approved. |
 | S0.4 | HOLD | The 86 inherited models have structural identity checks. Source-specific visual improvement and full model review remain open. New editable studies are provisional. |
 | S0.5 | PARTIAL | Opening overview and scoped scene cameras support interaction. Complete scene-specific choreography and transitions remain open. |
 | S0.6 | PARTIAL | Private review tools and linked event records exist. Full approved visual and sound programme remains open. |
@@ -26,3 +26,5 @@ The [opening stage test](qa/OPENING_STAGE_TEST.json) records desktop and mobile 
 This checkpoint adds no runtime configuration keys. The existing CHROME_PATH override selects Chrome for browser tests. Reproduce the opening test with the QA Python environment and run studies/test_street_comparison.py for the street comparison. Review the captures locally before promoting any study.
 
 The [atlas captures](screen-composition-atlas/manifest.json) include actual draw-call, framebuffer and camera evidence for screens 06–11. Only Asgard, Wakanda and New York studies are available in that stage. Titan, TVA and Malibu remain unmodeled there. Screen 10 demonstrates a proposed camera move over an exterior study. Screen 11 still needs reviewed interiors and object-specific geometry.
+
+The Compound studies w22-3 and w22-4 share an interpretive facility design with distinct camera framing. The [handoff test](qa/COMPOUND_ROUTE_TEST.json) verifies consent, destination geometry and camera restoration. Scott’s performance and the proposal remain unmodeled.

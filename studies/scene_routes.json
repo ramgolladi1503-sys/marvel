@@ -50,6 +50,36 @@
       "next": "w14-s7",
       "links": []
     },
+    "compound-w22-3": {
+      "eventId": "w22-3",
+      "sourceSha256": "16772235b3c162239528732f8efc27abb1ea2ce944d528dd869b658a9e5371d3",
+      "next": "w22-4",
+      "links": [
+        {
+          "target": "w22-4",
+          "title": "Avengers: Endgame",
+          "gate": "current_title_permission",
+          "relationship": "contributes_to",
+          "study": "compound-w22-4",
+          "status": "PROVISIONAL"
+        }
+      ]
+    },
+    "compound-w22-4": {
+      "eventId": "w22-4",
+      "sourceSha256": "1612cc5984c2e8cf87315406762f23d2857bfe857dba5d4d7e8e7dd58c016c0a",
+      "next": "w22-5",
+      "links": [
+        {
+          "target": "w22-5",
+          "title": "Avengers: Endgame",
+          "gate": "current_title_permission",
+          "relationship": "contributes_to",
+          "study": null,
+          "status": "UNAVAILABLE"
+        }
+      ]
+    },
     "court-w14-s2": {
       "eventId": "w14-s2",
       "sourceSha256": "724213b9eba908dd3f3ca5ee553b13c9536073018ad25efc5e26229d336044aa",

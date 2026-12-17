@@ -40,3 +40,5 @@ Run `studies/test_scene_routes.py` with Playwright to verify the declared New Yo
 
 5. Review the hospital balcony w14-s6 and Hong Kong street w14-s7 against the source and supplied references. Add the missing conversation and a reviewed reconstruction sequence before any approval. The street comparison currently cuts between two static states.
 6. Extend geometry-backed transitions beyond the opening and atlas screens. Screens 06–11 now use held world geometry, with mobile world selection. Screens 01 and 02 have scoped browser evidence only. Run cinematic/screen-composition-entry/test_stage.py with the QA Python environment.
+
+7. Review the Compound return and proposal framing. Add source-reviewed performance and dialogue staging before approval. The next source link from w22-4 to w22-5 still needs its own geometry.
