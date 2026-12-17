@@ -1,0 +1,255 @@
+{
+  "scope": "Private candidate package; no source, rights, or founder approval.",
+  "records": [
+    {
+      "eventId": "w26-3",
+      "file": "w26-3.png",
+      "sha256": "1cb86d7dbd6deb32c3d4faeae8bf562a9bea8a7f730ba037c9e041808e681808",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "source": {
+        "id": "w26-3",
+        "unit": "w26",
+        "title": "Eternals (film)",
+        "kind": "recap",
+        "order": 3,
+        "observation_index": null,
+        "source_detail": "Arishem reveals Earth’s purpose",
+        "source_cue": null,
+        "source_page": 36,
+        "plot_source": "https://en.wikipedia.org/wiki/Eternals_(film)#Plot",
+        "location": "Location not supplied in source beat",
+        "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+        "model_status": "UNRESOLVED_LOCATION",
+        "primary_asset": null,
+        "related_props": [],
+        "other_associated_assets": [],
+        "manifest_asset_associations": [],
+        "preview": null,
+        "visible_set_policy": "Neutral production slate only; no location geometry or camera path asserted.",
+        "opening_frame": "Begin with context visible and discovery marker concealed. Proposed context: Location not supplied in source beat.",
+        "camera_movement": "Dolly to the candidate evidence zone; switch from obscured to visible only after consent. R5 blocking direction: Oblique wide, then controlled dolly; isolate the discovered object or evidence marker for “Arishem reveals Earth’s purpose”; hold the revealed state; expose source and related decisions.",
+        "hold_frame": "Hold on the evidence; distinguish observed fact from interpretation. Source focus: Arishem reveals Earth’s purpose.",
+        "atmosphere": "Small light shift on reveal; never use color alone.",
+        "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+        "exit_transition": "Next → w26-4. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination).",
+        "build_requirements": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+        "source_links": [
+          {
+            "target": "w26-4",
+            "relationship": "contributes_to",
+            "reason": null,
+            "target_unit": "w26",
+            "target_title": "Eternals (film)",
+            "gate": "current_title_permission",
+            "transition": "explicit labeled connection; no auto-travel"
+          }
+        ],
+        "next": "w26-4",
+        "previous": "w26-2",
+        "return": "w26",
+        "camera_blocking": {
+          "style": "Reveal / discovery",
+          "duration_seconds": 5.0,
+          "easing": "smoothstep",
+          "lens_fov_deg": 47,
+          "keyframes": [
+            {
+              "time": 0,
+              "azimuth_rad": 0.6,
+              "elevation_rad": 0.35,
+              "distance_radius": 2.3,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 3.25,
+              "azimuth_rad": 0.82,
+              "elevation_rad": 0.18,
+              "distance_radius": 1.0,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 5.0,
+              "azimuth_rad": 0.82,
+              "elevation_rad": 0.18,
+              "distance_radius": 1.0,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+          "reduced_motion": "Cut directly to final keyframe."
+        },
+        "shot_beats": [
+          {
+            "phase": "Establish",
+            "start": 0,
+            "end": 1.25
+          },
+          {
+            "phase": "Approach / focus",
+            "start": 1.25,
+            "end": 3.25
+          },
+          {
+            "phase": "Hold for visitor",
+            "start": 3.25,
+            "end": 5.0
+          }
+        ],
+        "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+        "camera_executable_status": "NO_MODEL_NO_CAMERA_EXECUTION",
+        "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+        "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+        "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+        "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+      },
+      "existingArtworkSha256": [],
+      "replacementReviewRequired": false,
+      "prompt": "Stylized 3D digital diorama node, interpretive cosmic revelation: small luminous Earth sphere beneath an enormous abstract featureless cosmic silhouette formed from sculpted light and shadow, narrow gold light on the world. Floating circular cutaway platform, cyan/gold glowing rim, pure #050811 background, no location, text, logos, flags, symbols, or identifiable character likeness.",
+      "visualReview": "Independent visual review: strong cyan/gold diorama style with a symbolic cosmic revelation. No flags, readable text, or logos. Earth and abstract cosmic form are interpretive; no location is asserted. Hold for source-fidelity review, no production approval.",
+      "limitations": "Interpretive candidate only. Location/character/staging are not verified. No source-frame, rights, or founder approval.",
+      "checkpoint": "next-art-wave-20261218-w26-3",
+      "status": "CANDIDATE_REVIEW_REQUIRED",
+      "approval": "NONE"
+    },
+    {
+      "eventId": "w33-7",
+      "file": "w33-7.png",
+      "sha256": "cd6a3911bb488792bc515db72ab6f9683e65b99316429cdcd58b86e06b733f65",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "source": {
+        "id": "w33-7",
+        "unit": "w33",
+        "title": "The Marvels",
+        "kind": "recap",
+        "order": 7,
+        "observation_index": null,
+        "source_detail": "A breach opens",
+        "source_cue": null,
+        "source_page": 43,
+        "plot_source": "https://en.wikipedia.org/wiki/The_Marvels#Plot",
+        "location": "Location not supplied in source beat",
+        "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+        "model_status": "UNRESOLVED_LOCATION",
+        "primary_asset": null,
+        "related_props": [],
+        "other_associated_assets": [],
+        "manifest_asset_associations": [],
+        "preview": null,
+        "visible_set_policy": "Neutral production slate only; no location geometry or camera path asserted.",
+        "opening_frame": "Establish the pre-event context and keep a fixed landmark. Proposed context: Location not supplied in source beat.",
+        "camera_movement": "Move to a safe observation angle; after reveal compare proposed before/after states with matching pose. R5 blocking direction: Wide spatial orientation; measured arc around action marker, no invented choreography for “A breach opens”; reveal before/after state only when both assets exist.",
+        "hold_frame": "Hold on result; do not animate unsupported actions. Source focus: A breach opens.",
+        "atmosphere": "State change rather than continuous spectacle; no invented action audio.",
+        "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+        "exit_transition": "Next → w33-8. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination).",
+        "build_requirements": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+        "source_links": [
+          {
+            "target": "w33-8",
+            "relationship": "contributes_to",
+            "reason": null,
+            "target_unit": "w33",
+            "target_title": "The Marvels",
+            "gate": "current_title_permission",
+            "transition": "explicit labeled connection; no auto-travel"
+          }
+        ],
+        "next": "w33-8",
+        "previous": "w33-6",
+        "return": "w33",
+        "camera_blocking": {
+          "style": "Action / change",
+          "duration_seconds": 5.0,
+          "easing": "smoothstep",
+          "lens_fov_deg": 47,
+          "keyframes": [
+            {
+              "time": 0,
+              "azimuth_rad": 0.8,
+              "elevation_rad": 0.4,
+              "distance_radius": 2.3,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 3.25,
+              "azimuth_rad": -0.45,
+              "elevation_rad": 0.23,
+              "distance_radius": 1.45,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 5.0,
+              "azimuth_rad": -0.45,
+              "elevation_rad": 0.23,
+              "distance_radius": 1.45,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+          "reduced_motion": "Cut directly to final keyframe."
+        },
+        "shot_beats": [
+          {
+            "phase": "Establish",
+            "start": 0,
+            "end": 1.25
+          },
+          {
+            "phase": "Approach / focus",
+            "start": 1.25,
+            "end": 3.25
+          },
+          {
+            "phase": "Hold for visitor",
+            "start": 3.25,
+            "end": 5.0
+          }
+        ],
+        "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+        "camera_executable_status": "NO_MODEL_NO_CAMERA_EXECUTION",
+        "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+        "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+        "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+        "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+      },
+      "existingArtworkSha256": [],
+      "replacementReviewRequired": false,
+      "prompt": "Stylized 3D digital diorama node, isolated vertical spatial rift opening above a floating circular cutaway platform, luminous seam and restrained suspended light fragments, no explosion, people, landmark, or claimed location. Cyan/gold studio rim, pure #050811 background, no text, logos, flags, or national symbols.",
+      "visualReview": "Independent visual review: strong diorama style with an isolated rift on a neutral platform. No flags, readable text, logos, people, or location cues. Hold for source-fidelity review, no production approval.",
+      "limitations": "Interpretive candidate only. Location/character/staging are not verified. No source-frame, rights, or founder approval.",
+      "checkpoint": "next-art-wave-20261218-w33-7",
+      "status": "CANDIDATE_REVIEW_REQUIRED",
+      "approval": "NONE"
+    }
+  ]
+}
