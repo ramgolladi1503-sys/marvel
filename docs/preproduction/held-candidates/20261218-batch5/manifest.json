@@ -1,0 +1,243 @@
+{
+  "scope": "Private candidates only. No source, rights or founder approval.",
+  "records": [
+    {
+      "eventId": "w36-s1",
+      "file": "w36-s1.png",
+      "sha256": "b9ea464f52f8b1cccc69e1e38dddc12a914e9de020bd2e14b023427d69182947",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "source": {
+        "id": "w36-s1",
+        "unit": "w36",
+        "title": "Thunderbolts*",
+        "kind": "observation",
+        "order": null,
+        "observation_index": 1,
+        "source_detail": "Yelena destroys research",
+        "source_cue": "Tower",
+        "source_page": 46,
+        "plot_source": "https://en.wikipedia.org/wiki/Thunderbolts*#Plot",
+        "location": "Tower",
+        "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+        "model_status": "BLOCKING_ONLY",
+        "primary_asset": "set_street",
+        "related_props": [],
+        "other_associated_assets": [],
+        "manifest_asset_associations": [],
+        "preview": "qa/set_street.png",
+        "visible_set_policy": "Provisional study set_street; not an exact set. Preview in production mode only.",
+        "opening_frame": "Establish an uncluttered, respectful wide frame. Proposed context: Tower.",
+        "camera_movement": "Slow down and settle; avoid spectacle and unsupported reenactment. R5 blocking direction: Stable wide with environmental context; slow push or fixed eye-level hold for “Yelena destroys research”; hold silence; separate later consequence from source event.",
+        "hold_frame": "Use a static consequence annotation after reveal, then leave room for a quiet pause. Source focus: Yelena destroys research.",
+        "atmosphere": "Reduce motion and ambient sound; no gore or strobing.",
+        "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+        "exit_transition": "Companion observation gallery only; Next → w36-s2. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination). Never insert into recap chronology without editorial review.",
+        "build_requirements": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+        "source_links": [],
+        "next": "w36-s2",
+        "previous": null,
+        "return": "w36",
+        "camera_blocking": {
+          "style": "Loss / consequence",
+          "duration_seconds": 6.0,
+          "easing": "smoothstep",
+          "lens_fov_deg": 47,
+          "keyframes": [
+            {
+              "time": 0,
+              "azimuth_rad": 0.35,
+              "elevation_rad": 0.18,
+              "distance_radius": 2.2,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 3.9000000000000004,
+              "azimuth_rad": 0.22,
+              "elevation_rad": 0.12,
+              "distance_radius": 1.42,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 6.0,
+              "azimuth_rad": 0.22,
+              "elevation_rad": 0.12,
+              "distance_radius": 1.42,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+          "reduced_motion": "Cut directly to final keyframe."
+        },
+        "shot_beats": [
+          {
+            "phase": "Establish",
+            "start": 0,
+            "end": 1.5
+          },
+          {
+            "phase": "Approach / focus",
+            "start": 1.5,
+            "end": 3.9
+          },
+          {
+            "phase": "Hold for visitor",
+            "start": 3.9,
+            "end": 6.0
+          }
+        ],
+        "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+        "camera_executable_status": "NOT_CERTIFIED_SEMANTIC_LOCATOR_OR_PATH",
+        "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+        "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+        "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+        "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+      },
+      "existingArtworkSha256": [],
+      "replacementReviewRequired": false,
+      "prompt": "Create a single Loreverse storyboard still for source event w36-s1: Yelena destroys research; location is described only as a Tower, while the available set is explicitly provisional. This is an interpretive, non-canonical study, not a recreation of a movie frame. Show a small anonymous woman silhouette in a high-rise research archive turning away from a damaged data console; a few unmarked storage drives lie disabled on a workbench, with no explosion, injury, or dramatic action invented. Focus on the consequence: the research is no longer accessible. Do not show readable labels, text, corporate logos, flags, national symbols, insignia, recognizable actor likeness, or franchise marks. Stylized 3D digital diorama node, circular floating cutaway platform, complete compact tower archive room composed inside the disc, crisp glowing cyan and gold rim edges, smooth sculpted forms, cinematic studio rim lighting, pure solid #050811 dark background, centered composition, sharp focus, premium digital diorama UI asset aesthetic. Make no claim that this is the canonical tower or exact staging.",
+      "visualReview": "Independent reviewer: damaged console and disabled drives plausibly convey the beat; no flags/national symbols, text, logos, watermark, or graphic content. Tower and staging are interpretive; source fidelity and rights held.",
+      "limitations": [
+        "Interpretive tower archive and figure; not a verified canonical set",
+        "Exact staging is not sourced beyond the event beat",
+        "Rights and founder approval pending"
+      ],
+      "checkpoint": "next-art-wave-20261218-batch5",
+      "status": "CANDIDATE_REVIEW_REQUIRED",
+      "approval": "NONE"
+    },
+    {
+      "eventId": "w35-s5",
+      "file": "w35-s5.png",
+      "sha256": "163b510ccd04fa7ad65390f8b4ea6d801c7694894aa5c01e8e62009ed10611a6",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "source": {
+        "id": "w35-s5",
+        "unit": "w35",
+        "title": "Captain America: Brave New World",
+        "kind": "observation",
+        "order": null,
+        "observation_index": 5,
+        "source_detail": "Sam diverts a strike",
+        "source_cue": "Ocean",
+        "source_page": 45,
+        "plot_source": "https://en.wikipedia.org/wiki/Captain_America:_Brave_New_World#Plot",
+        "location": "Ocean",
+        "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+        "model_status": "BLOCKING_ONLY",
+        "primary_asset": "set_coast",
+        "related_props": [],
+        "other_associated_assets": [],
+        "manifest_asset_associations": [],
+        "preview": "qa/set_coast.png",
+        "visible_set_policy": "Provisional study set_coast; not an exact set. Preview in production mode only.",
+        "opening_frame": "Show the current context and a proposed exit marker. Proposed context: Ocean.",
+        "camera_movement": "Approach the threshold only in reviewed geometry; otherwise hold the last safe frame. R5 blocking direction: High establishing angle; dolly toward entry landmark for “Sam diverts a strike”; cut only after new scene has loaded; preserve return target.",
+        "hold_frame": "Load destination behind a labeled cut; no false spatial continuity. Source focus: Sam diverts a strike.",
+        "atmosphere": "Subtle transition tone if opted in; no flashing tunnel.",
+        "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+        "exit_transition": "Companion observation gallery only; Next → w35-s6. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination). Never insert into recap chronology without editorial review.",
+        "build_requirements": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+        "source_links": [],
+        "next": "w35-s6",
+        "previous": "w35-s4",
+        "return": "w35",
+        "camera_blocking": {
+          "style": "Travel / threshold",
+          "duration_seconds": 6.0,
+          "easing": "smoothstep",
+          "lens_fov_deg": 47,
+          "keyframes": [
+            {
+              "time": 0,
+              "azimuth_rad": 0.7,
+              "elevation_rad": 0.48,
+              "distance_radius": 2.6,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 3.9000000000000004,
+              "azimuth_rad": 0.08,
+              "elevation_rad": 0.15,
+              "distance_radius": 1.26,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 6.0,
+              "azimuth_rad": 0.08,
+              "elevation_rad": 0.15,
+              "distance_radius": 1.26,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+          "reduced_motion": "Cut directly to final keyframe."
+        },
+        "shot_beats": [
+          {
+            "phase": "Establish",
+            "start": 0,
+            "end": 1.5
+          },
+          {
+            "phase": "Approach / focus",
+            "start": 1.5,
+            "end": 3.9
+          },
+          {
+            "phase": "Hold for visitor",
+            "start": 3.9,
+            "end": 6.0
+          }
+        ],
+        "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+        "camera_executable_status": "NOT_CERTIFIED_SEMANTIC_LOCATOR_OR_PATH",
+        "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+        "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+        "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+        "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+      },
+      "existingArtworkSha256": [],
+      "replacementReviewRequired": false,
+      "prompt": "Corrected Loreverse candidate for source event w35-s5: Sam diverts a strike. The source character Sam is a male adult rescue pilot. Show an anonymous male figure with short hair and a compact mechanical flight-wing rig (not feathered angel wings), wearing an unmarked dark flight suit, no actor resemblance. In one static keyframe above rough ocean, he redirects a narrow luminous projectile path away from a small civilian vessel before impact. No explosion, injury, military insignia, flags, text, logos, watermarks, or franchise marks. Location is only Ocean and available coast geometry is provisional; do not claim any canonical film set or exact choreography. Stylized 3D digital diorama node, circular cutaway ocean platform with cross-section water and a small boat, crisp cyan and gold glowing rim, sculpted cinematic forms, dramatic studio rim light, solid #050811 dark background, centered sharp composition, premium cinematic UI asset aesthetic.",
+      "visualReview": "Independent reviewer: male figure with mechanical wings plausibly diverts a strike from a boat; no flags/national symbols, readable text, logos, watermark, injury, or actor likeness. Ocean, flight rig, projectile, and choreography are interpretive; source fidelity and rights held.",
+      "limitations": [
+        "Provisional coast setting; not a verified location",
+        "Sam and flight gear are generic; exact canonical staging unverified",
+        "Rights and founder approval pending"
+      ],
+      "checkpoint": "next-art-wave-20261218-batch5",
+      "status": "CANDIDATE_REVIEW_REQUIRED",
+      "approval": "NONE"
+    }
+  ]
+}
