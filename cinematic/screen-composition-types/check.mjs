@@ -27,6 +27,11 @@ try{
    let ok=false;for(let i=0;i<100&&!ok;i++){try{ok=await ev("location.pathname.includes('screen-composition-atlas') && document.querySelector('#kicker')?.textContent==='SCREEN 06' && JSON.parse(sessionStorage.getItem('loreverse-study-titles')).allowed.length===1")}catch{}if(!ok)await new Promise(r=>setTimeout(r,100))}if(!ok)throw Error('Permission destination');
    await ev("sessionStorage.removeItem('loreverse-study-titles')");
   }
+  if(screen==='12'){
+   if(!await ev("document.querySelector('select[aria-label=Format]').value='Episode'; document.querySelector('select[aria-label=Format]').dispatchEvent(new Event('change')); document.querySelectorAll('.row').length>0 && document.querySelectorAll('.row').length<205"))throw Error('Format filter');
+   if(!await ev("document.querySelector('select[aria-label=Permission]').value='Allowed'; document.querySelector('select[aria-label=Permission]').dispatchEvent(new Event('change')); document.querySelector('.rows').textContent.includes('No matching titles')"))throw Error('Permission filter');
+   await ev("document.querySelector('select[aria-label=Format]').value='All formats'; document.querySelector('select[aria-label=Permission]').value='All permissions'; document.querySelector('select[aria-label=Permission]').dispatchEvent(new Event('change'))");
+  }
   if(screen==='12'&&!await ev("document.querySelector('input[type=search]').value='Iron Man'; document.querySelector('input[type=search]').dispatchEvent(new Event('input')); document.querySelectorAll('.row').length > 0 && document.querySelectorAll('.row').length < 205"))throw Error('Filter');
   if(screen==='30'&&!await ev("document.querySelector('#panel').textContent.includes('No saved visits')"))throw Error('Journal');
   if(screen==='31'){

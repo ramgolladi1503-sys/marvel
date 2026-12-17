@@ -28,3 +28,5 @@ This checkpoint adds no runtime configuration keys. The existing CHROME_PATH ove
 The [atlas captures](screen-composition-atlas/manifest.json) include actual draw-call, framebuffer and camera evidence for screens 06–11. Only Asgard, Wakanda and New York studies are available in that stage. Titan, TVA and Malibu remain unmodeled there. Screen 10 demonstrates a proposed camera move over an exterior study. Screen 11 still needs reviewed interiors and object-specific geometry.
 
 The Compound studies w22-3 and w22-4 share an interpretive facility design with distinct camera framing. The [handoff test](qa/COMPOUND_ROUTE_TEST.json) verifies consent, destination geometry and camera restoration. Scott’s performance and the proposal remain unmodeled.
+
+Screen 04 now uses a modal permission picker. Screen 12 filters safe title metadata by source format and session permission. Reproduce the metadata with `python3 cinematic/screen-composition-types/build_title_metadata.py --check`. Source format is classified from the atlas cast link domain and remains unclassified when no matching link exists.
