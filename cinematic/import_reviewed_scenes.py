@@ -72,6 +72,8 @@ def prepare(root, ids, revisions=None):
         if manifest_path.parent != folder:
             raise ValueError("Invalid manifest path: " + eid)
         manifest = read(manifest_path)
+        if manifest.get("status") == "EXCLUDED_FIDELITY":
+            raise ValueError("Candidate explicitly excluded: " + eid)
         image_name = manifest.get("image", eid + ".png")
         image = (folder / image_name).resolve()
         if (Path(image_name).name != image_name or image.parent != folder

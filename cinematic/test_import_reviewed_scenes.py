@@ -36,6 +36,14 @@ class ImportTests(unittest.TestCase):
         self.assertEqual(additions[0][2]["status"], "SOURCE_FIDELITY_REVIEW_REQUIRED")
         self.assertFalse(additions[0][1].exists())
 
+    def test_excluded_candidate_rejected(self):
+        manifest = self.root / "docs/preproduction/held-candidates/20261218-scene-w1-1/manifest.json"
+        data = json.loads(manifest.read_text())
+        data["status"] = "EXCLUDED_FIDELITY"
+        manifest.write_text(json.dumps(data))
+        with self.assertRaises(ValueError):
+            prepare(self.root, ["w1-1"])
+
     def test_duplicate_id_rejected(self):
         with self.assertRaises(ValueError):
             prepare(self.root, ["w1-1", "w1-1"])
