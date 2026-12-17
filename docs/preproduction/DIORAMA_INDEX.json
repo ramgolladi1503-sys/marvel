@@ -151,6 +151,156 @@
       "status": "WEBGL_OVERVIEW_REVIEW_REQUIRED"
     }
   },
+  "asgard_arrival_r3": {
+    "sourceId": "asgard_arrival_r3",
+    "parentStudy": "asgard_arrival_v2",
+    "sourceManifest": "assets/preproduction/asgard/manifest.json",
+    "engine": "CYCLES",
+    "octane": "NOT_RENDERED",
+    "interiorCutaway": false,
+    "previewSize": [
+      1440,
+      810
+    ],
+    "fullSize": null,
+    "webglExport": true,
+    "approval": "PENDING",
+    "status": "INTERPRETIVE_TERRAIN_REVISION",
+    "folder": "asgard-arrival-r3",
+    "preview": "assets/dioramas/asgard-arrival-r3/preview.png",
+    "blend": "assets/dioramas/asgard-arrival-r3/diorama.blend",
+    "viewer": "../../diorama/view.html?id=asgard-arrival-r3",
+    "shots": [
+      {
+        "slot": 1,
+        "sourceKey": {
+          "time": 0,
+          "eye": [
+            12,
+            9,
+            32
+          ],
+          "target": [
+            0,
+            4,
+            -22
+          ]
+        },
+        "directionYUp": [
+          0.45003847993512197,
+          0.4400376248254526,
+          0.7770664420213106
+        ],
+        "preview": "assets/dioramas/asgard-arrival-r3/shot-1.png",
+        "full": "shot-1-8k.png"
+      },
+      {
+        "slot": 2,
+        "sourceKey": {
+          "time": 2.8,
+          "eye": [
+            5,
+            5,
+            15
+          ],
+          "target": [
+            0,
+            4,
+            -23
+          ]
+        },
+        "directionYUp": [
+          0.21992864473029972,
+          0.3598832368313995,
+          0.9067058216835538
+        ],
+        "preview": "assets/dioramas/asgard-arrival-r3/shot-2.png",
+        "full": "shot-2-8k.png"
+      },
+      {
+        "slot": 3,
+        "sourceKey": {
+          "time": 4,
+          "eye": [
+            5,
+            5,
+            15
+          ],
+          "target": [
+            0,
+            4,
+            -23
+          ]
+        },
+        "directionYUp": [
+          0.0400011200470422,
+          0.27000756031753487,
+          0.9620269371313648
+        ],
+        "preview": "assets/dioramas/asgard-arrival-r3/shot-3.png",
+        "full": "shot-3-8k.png"
+      }
+    ],
+    "webglEvidence": {
+      "browser": "159.0.8154.59",
+      "viewport": [
+        1280,
+        800
+      ],
+      "frames": [
+        {
+          "slot": 1,
+          "frame": "docs/preproduction/qa/diorama/asgard-arrival-r3/1.png",
+          "sha256": "341529b8e9e538ab0e1dc99242e5a82650d82f74c8e4f043df757024b267dc58",
+          "evidence": {
+            "eye": [
+              4.265080100607209,
+              4.170300542815937,
+              7.364371640381781
+            ],
+            "drawCalls": 92,
+            "visiblePixels": 164472,
+            "triangles": 357034,
+            "glError": 0
+          }
+        },
+        {
+          "slot": 2,
+          "frame": "docs/preproduction/qa/diorama/asgard-arrival-r3/2.png",
+          "sha256": "92975e14ee1aadb4a46bc007645315b1ba85c12de86a9ad5ca8d187f414a1bf2",
+          "evidence": {
+            "eye": [
+              2.0842957391731,
+              3.410665755010528,
+              8.592982888318192
+            ],
+            "drawCalls": 92,
+            "visiblePixels": 151535,
+            "triangles": 357034,
+            "glError": 0
+          }
+        },
+        {
+          "slot": 3,
+          "frame": "docs/preproduction/qa/diorama/asgard-arrival-r3/3.png",
+          "sha256": "0d868e0aafea3a21f6ef19daff0cdee348ace7c22cd29cc3818943ff5e4e7d75",
+          "evidence": {
+            "eye": [
+              0.3790964300191281,
+              2.558900902629115,
+              9.11726914196003
+            ],
+            "drawCalls": 92,
+            "visiblePixels": 135927,
+            "triangles": 357034,
+            "glError": 0
+          }
+        }
+      ],
+      "centerPick": "Mesh_0.002",
+      "status": "WEBGL_OVERVIEW_REVIEW_REQUIRED"
+    }
+  },
   "asgard_severed_v1": {
     "sourceId": "asgard_severed_v1",
     "sourceManifest": "assets/preproduction/asgard-severed/manifest.json",
@@ -617,13 +767,17 @@
       1228,
       691
     ],
-    "fullSize": null,
+    "fullSize": [
+      7680,
+      4320
+    ],
     "webglExport": true,
     "approval": "PENDING",
     "folder": "breathing-apartment",
     "preview": "assets/dioramas/breathing-apartment/preview.png",
     "blend": "assets/dioramas/breathing-apartment/diorama.blend",
     "viewer": "../../diorama/view.html?id=breathing-apartment",
+    "full": "assets/dioramas/breathing-apartment/diorama-8k.png",
     "shots": [
       {
         "slot": 1,

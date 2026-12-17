@@ -13,6 +13,24 @@ for obj in list(bpy.context.scene.objects):
  copy=bpy.data.objects.new(obj.name+' baked',mesh)
  bpy.context.collection.objects.link(copy);copies.append(copy)
 if not copies:raise RuntimeError('No mesh geometry')
+# Optional batching keeps the editable source objects intact while reducing
+# draw calls for repeated, static terrain details in the exported GLB.
+if '--batch-terrain' in sys.argv:
+ groups={}
+ for obj in copies:
+  name=obj.name
+  if not name.startswith(('Weathered outcrop','Tree trunk','Layered canopy')):
+   continue
+  key=(name.split('.')[0],tuple(m.name for m in obj.data.materials))
+  groups.setdefault(key,[]).append(obj)
+ for group in groups.values():
+  if len(group)<2:continue
+  bpy.ops.object.select_all(action='DESELECT')
+  for obj in group:obj.select_set(True)
+  bpy.context.view_layer.objects.active=group[0]
+  bpy.ops.object.join()
+  for obj in group[1:]:copies.remove(obj)
+
 bpy.ops.object.select_all(action='DESELECT')
 for obj in copies:obj.select_set(True)
 bpy.context.view_layer.objects.active=copies[0]
