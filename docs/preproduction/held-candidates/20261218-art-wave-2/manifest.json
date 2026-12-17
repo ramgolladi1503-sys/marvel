@@ -1,0 +1,249 @@
+{
+  "scope": "Private candidate package. No source, rights, or founder approval.",
+  "records": [
+    {
+      "eventId": "w4-7",
+      "file": "w4-7.png",
+      "sha256": "7a262f6b6f50022478b080f0cbb094e0d2b9313f62b2b8d34fb1c030c1386d95",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "source": {
+        "id": "w4-7",
+        "unit": "w4",
+        "title": "Thor (film)",
+        "kind": "recap",
+        "order": 7,
+        "observation_index": null,
+        "source_detail": "Thor offers his life",
+        "source_cue": null,
+        "source_page": 14,
+        "plot_source": "https://en.wikipedia.org/wiki/Thor_(film)#Plot",
+        "location": "Location not supplied in source beat",
+        "direction_status": "INDIVIDUALLY_AUTHORED_PROPOSAL",
+        "model_status": "UNRESOLVED_LOCATION",
+        "primary_asset": null,
+        "related_props": [],
+        "other_associated_assets": [],
+        "manifest_asset_associations": [],
+        "preview": null,
+        "visible_set_policy": "Neutral production slate only; no location geometry or camera path asserted.",
+        "opening_frame": "Hold a neutral eye-level decision frame.",
+        "camera_movement": "Dolly gently inward, then stop with an extended quiet hold on the choice marker.",
+        "hold_frame": "Hold on the stated discovery or consequence, then wait for an explicit visitor action.",
+        "atmosphere": "Low ambience; no invented dialogue.",
+        "visitor_action": "Click to reveal the offer; then explicit Next.",
+        "exit_transition": "Next → w4-8. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination).",
+        "build_requirements": "Verified setting and character rigs; no invented blocking.",
+        "source_links": [
+          {
+            "target": "w4-8",
+            "relationship": "contributes_to",
+            "reason": null,
+            "target_unit": "w4",
+            "target_title": "Thor (film)",
+            "gate": "current_title_permission",
+            "transition": "explicit labeled connection; no auto-travel"
+          }
+        ],
+        "next": "w4-8",
+        "previous": "w4-6",
+        "return": "w4",
+        "camera_blocking": {
+          "style": "Decision / conversation",
+          "duration_seconds": 5.5,
+          "easing": "smoothstep",
+          "lens_fov_deg": 47,
+          "keyframes": [
+            {
+              "time": 0,
+              "azimuth_rad": 0.48,
+              "elevation_rad": 0.22,
+              "distance_radius": 2.1,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 3.575,
+              "azimuth_rad": 0.1,
+              "elevation_rad": 0.12,
+              "distance_radius": 1.32,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 5.5,
+              "azimuth_rad": 0.1,
+              "elevation_rad": 0.12,
+              "distance_radius": 1.32,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+          "reduced_motion": "Cut directly to final keyframe."
+        },
+        "shot_beats": [
+          {
+            "phase": "Establish",
+            "start": 0,
+            "end": 1.38
+          },
+          {
+            "phase": "Approach / focus",
+            "start": 1.38,
+            "end": 3.58
+          },
+          {
+            "phase": "Hold for visitor",
+            "start": 3.58,
+            "end": 5.5
+          }
+        ],
+        "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+        "camera_executable_status": "NO_MODEL_NO_CAMERA_EXECUTION",
+        "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+        "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+        "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+        "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+      },
+      "existingArtworkSha256": [],
+      "replacementReviewRequired": false,
+      "prompt": "Interpretive, neutral-slate eye-level choice moment: two anonymous featureless humanoid forms facing one another across warm light, one calmly stepping forward with an open non-threatening posture; floating circular cutaway platform; cyan/gold rim; pure #050811 background; no location geometry, camera path, weapons, violence, text, runes, logos, flags or national symbols.",
+      "visualReview": "The image follows the cyan-and-gold floating diorama style and depicts a restrained two-figure decision moment on a neutral platform. No flags, national symbols, readable text, or logos are visible; it asserts no location. Figures and staging are interpretive. Keep on source-fidelity hold; no production approval.",
+      "limitations": "Candidate only. Human figures and staging are interpretive, not verified character likeness or source frame. No source-fidelity, rights or founder approval.",
+      "checkpoint": "next-art-wave-20261218-w4-7",
+      "status": "CANDIDATE_REVIEW_REQUIRED",
+      "approval": "NONE"
+    },
+    {
+      "eventId": "w7-s6",
+      "file": "w7-s6.png",
+      "sha256": "2760b40c1d0690503992379cc4ae10b838d0fde24568636299de539ba8662ed7",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "source": {
+        "id": "w7-s6",
+        "unit": "w7",
+        "title": "Iron Man 3",
+        "kind": "observation",
+        "order": null,
+        "observation_index": 6,
+        "source_detail": "Tony calls in spare suits",
+        "source_cue": "Docks",
+        "source_page": 17,
+        "plot_source": "https://en.wikipedia.org/wiki/Iron_Man_3#Plot",
+        "location": "Docks",
+        "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+        "model_status": "BLOCKING_ONLY",
+        "primary_asset": "set_coast",
+        "related_props": [
+          "iron_armor_display"
+        ],
+        "other_associated_assets": [],
+        "manifest_asset_associations": [
+          "iron_armor_display"
+        ],
+        "preview": "qa/set_coast.png",
+        "visible_set_policy": "Provisional study set_coast; not an exact set. Preview in production mode only.",
+        "opening_frame": "Establish the full context with a readable horizon and one quiet focal zone. Proposed context: Docks.",
+        "camera_movement": "Arc gently toward the evidence zone; stop before revealing its annotation. R5 blocking direction: Wide setting or neutral production slate; small parallax arc toward cue marker for “Tony calls in spare suits”; pause for evidence, then allow explicit next.",
+        "hold_frame": "Keep a single visible marker and pause; no inferred character movement. Source focus: Tony calls in spare suits.",
+        "atmosphere": "Neutral ambience appropriate to a reviewed set; no film score.",
+        "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+        "exit_transition": "Companion observation gallery only; Next → w7-s7. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination). Never insert into recap chronology without editorial review.",
+        "build_requirements": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+        "source_links": [],
+        "next": "w7-s7",
+        "previous": "w7-s5",
+        "return": "w7",
+        "camera_blocking": {
+          "style": "Observation / context",
+          "duration_seconds": 4.5,
+          "easing": "smoothstep",
+          "lens_fov_deg": 47,
+          "keyframes": [
+            {
+              "time": 0,
+              "azimuth_rad": 0.65,
+              "elevation_rad": 0.42,
+              "distance_radius": 2.35,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 2.9250000000000003,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 4.5,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+          "reduced_motion": "Cut directly to final keyframe."
+        },
+        "shot_beats": [
+          {
+            "phase": "Establish",
+            "start": 0,
+            "end": 1.12
+          },
+          {
+            "phase": "Approach / focus",
+            "start": 1.12,
+            "end": 2.93
+          },
+          {
+            "phase": "Hold for visitor",
+            "start": 2.93,
+            "end": 4.5
+          }
+        ],
+        "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+        "camera_executable_status": "NOT_CERTIFIED_SEMANTIC_LOCATOR_OR_PATH",
+        "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+        "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+        "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+        "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+      },
+      "existingArtworkSha256": [],
+      "replacementReviewRequired": false,
+      "prompt": "Stylized 3D diorama, neutral provisional coastal dock study; several distinct empty unbranded mechanical armor suits in formation, floating circular cutaway, cyan and gold rim lighting, solid #050811 background; no characters, text, insignia, logos, flags, violence, or exact MCU suit design.",
+      "visualReview": "The image follows the floating cyan-and-gold diorama style and shows unbranded armor suits on a stylized coastal platform. No flags, national symbols, readable text, or logos are visible. Suits, dock, and staging are interpretive; provisional study only, not a verified location. Keep on source-fidelity hold; no production approval.",
+      "limitations": "Interpretive suit and dock designs; generic provisional set, not verified location. Candidate only; source fidelity, rights, and founder approval pending.",
+      "checkpoint": "next-art-wave-20261218-w7-s6",
+      "status": "CANDIDATE_REVIEW_REQUIRED",
+      "approval": "NONE"
+    }
+  ]
+}
