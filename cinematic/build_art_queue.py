@@ -40,6 +40,26 @@ def authored_briefs(root):
     return briefs
 
 
+def source_policies(root):
+    """Load source-authoritative visual policies; missing data fails closed."""
+    path = root / 'data/R15_scene_contracts.json'
+    if not path.is_file():
+        raise ValueError('R15 scene contracts are required to build the art queue')
+    contracts = json.loads(path.read_text())
+    if not isinstance(contracts, dict):
+        raise ValueError('Invalid R15 scene contracts')
+    policies = {}
+    for eid, record in contracts.items():
+        source = record.get('source') if isinstance(record, dict) else None
+        if not isinstance(source, dict) or source.get('id') != eid:
+            raise ValueError(f'Invalid R15 source identity: {eid}')
+        policy = source.get('visible_set_policy')
+        if not isinstance(policy, str) or not policy.strip():
+            raise ValueError(f'Missing R15 visible-set policy: {eid}')
+        policies[eid] = policy.strip()
+    return policies
+
+
 def build(base=BASE, root=ROOT):
     raw = (base / 'CINEMATIC_INDEX.json').read_bytes()
     events = json.loads(raw)['events']
@@ -53,17 +73,21 @@ def build(base=BASE, root=ROOT):
     authored_ids = set(authored)
     if authored_ids - events.keys():
         raise ValueError('Brief ID absent from source index')
+    policies = source_policies(root)
     jobs = []
     for eid, event in events.items():
         if event['id'] != eid:
             raise ValueError('Source ID mismatch')
+        if eid not in policies:
+            raise ValueError(f'R15 source policy absent for indexed event: {eid}')
         has_candidate = bool(art.get(eid))
         brief = authored.get(eid, {})
         brief_manual = brief.get('status') == 'MANUAL_REVIEW'
         if has_candidate and eid not in authored_ids:
             continue
         direction_proposed = brief.get('status') == 'DIRECTION_PROPOSAL'
-        status = ('MANUAL_REVIEW' if eid in blocked or eid in rejected or brief_manual else
+        neutral_slate_only = policies[eid].lower().startswith('neutral production slate only')
+        status = ('MANUAL_REVIEW' if eid in blocked or eid in rejected or brief_manual or neutral_slate_only else
                   'CANDIDATE_HELD' if has_candidate else
                   'ART_REQUIRED' if direction_proposed else 'DIRECTION_REQUIRED')
         brief_reason = ('VISUAL_BRIEF_MANUAL_REVIEW: ' + brief['reason']
@@ -75,7 +99,8 @@ def build(base=BASE, root=ROOT):
                      'status': status,
                      'blockReason': (blocked.get(eid) or
                          ('IMAGE_GENERATION_SAFETY_REJECTED_NO_RETRY' if eid in rejected else None) or
-                         brief_reason)})
+                         brief_reason or
+                         ('R15_NEUTRAL_SLATE_ONLY: ' + policies[eid] if neutral_slate_only else None))})
     priority = {eid: index for index, eid in enumerate(PRIORITY)}
     jobs.sort(key=lambda job: priority.get(job['eventId'], len(priority)))
     return {'version': 1, 'sourceSha256': hashlib.sha256(raw).hexdigest(),
