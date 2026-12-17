@@ -8,9 +8,9 @@
       "neutralSlate": 1590,
       "provisional": 425
     },
-    "playableHeldStudies": 115,
+    "playableHeldStudies": 119,
     "excludedCheckpointStudies": 8,
-    "provisionalEventsWithoutCheckpointStudy": 310,
+    "provisionalEventsWithoutCheckpointStudy": 306,
     "approvedPanels": 0
   },
   "records": [
@@ -2187,6 +2187,94 @@
           1.06
         ],
         "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "durationSeconds": 7.0,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Black_Widow_(2021_film)#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "id": "w24-s7",
+      "title": "Val interrupts Yelena’s visit",
+      "unit": "w24",
+      "pathId": "w24",
+      "pathTitle": "Black Widow (2021 film)",
+      "kind": "observation",
+      "location": "Cemetery",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18p/w24-s7.png",
+      "sha256": "76e651b6494c9f589415d431e280a5207109d122507a075023b2a7d4c653aefb",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18p/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Yelena’s response when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Cemetery"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Hold the cemetery context, settle on Yelena’s face",
+        "reveal": "Val interrupts Yelena’s visit",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          7.0
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "mystery",
+        "file": "cinematic-audio/mystery.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "mystery-pad.wav",
+          "keys": "mystery-keys.wav",
+          "pulse": "mystery-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "method": "2D_STILL_CROP",
+        "status": "PROPOSED",
+        "focus": "Val interrupts Yelena’s visit",
+        "origin": [
+          0.5,
+          0.4
+        ],
+        "limits": {
+          "maxScale": 1.12,
+          "maxOffsetPercent": 0
+        },
+        "frames": [
+          {
+            "at": 0,
+            "scale": 1,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 0.6,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 1,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          }
+        ]
       },
       "durationSeconds": 7.0,
       "sourceUrl": "https://en.wikipedia.org/wiki/Black_Widow_(2021_film)#Plot",
@@ -5555,6 +5643,94 @@
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
     {
+      "id": "w47-s5",
+      "title": "Kevin learns Peter’s history",
+      "unit": "w47",
+      "pathId": "w47",
+      "pathTitle": "The Guardians of the Galaxy Holiday Special",
+      "kind": "observation",
+      "location": "Ship",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18p/w47-s5.png",
+      "sha256": "622e879e51f057c80f4a4d088775c5c151e90c0e837a9c05bd7e53b6bb5482e3",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18p/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Kevin listening when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Ship"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Hold Kevin listening in context.",
+        "reveal": "Kevin learns Peter’s history",
+        "attentionAnchor": "Kevin",
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          8.5
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "reflection",
+        "file": "cinematic-audio/reflection.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "reflection-pad.wav",
+          "keys": "reflection-keys.wav",
+          "pulse": "reflection-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "method": "2D_STILL_CROP",
+        "status": "PROPOSED",
+        "focus": "Kevin",
+        "origin": [
+          0.52,
+          0.42
+        ],
+        "limits": {
+          "maxScale": 1.12,
+          "maxOffsetPercent": 0
+        },
+        "frames": [
+          {
+            "at": 0,
+            "scale": 1,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 0.6,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 1,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          }
+        ]
+      },
+      "durationSeconds": 8.5,
+      "sourceUrl": "https://en.wikipedia.org/wiki/The_Guardians_of_the_Galaxy_Holiday_Special#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
       "id": "w48.3-s1",
       "title": "Fury finds a wedding ring",
       "unit": "w48.3",
@@ -8136,6 +8312,94 @@
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
     {
+      "id": "w79.8-s1",
+      "title": "Trevor greets an unexpected visitor",
+      "unit": "w79.8",
+      "pathId": "w79.8",
+      "pathTitle": "Wonder Man • S1 E08 / Yucca Valley",
+      "kind": "observation",
+      "location": "Prison",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18p/w79.8-s1.png",
+      "sha256": "1e685bf11c87c98ac14bc8e928890b263c0c417dc0816d635a86ffec177a6122",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18p/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Trevor when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Prison"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Establish Trevor in context; ease toward their visible response",
+        "reveal": "Trevor greets an unexpected visitor",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          7.0
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "discovery",
+        "file": "cinematic-audio/discovery.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "discovery-pad.wav",
+          "keys": "discovery-keys.wav",
+          "pulse": "discovery-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "method": "2D_STILL_CROP",
+        "status": "PROPOSED",
+        "focus": "Trevor greets an unexpected visitor",
+        "origin": [
+          0.56,
+          0.4
+        ],
+        "limits": {
+          "maxScale": 1.12,
+          "maxOffsetPercent": 0
+        },
+        "frames": [
+          {
+            "at": 0,
+            "scale": 1,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 0.6,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 1,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          }
+        ]
+      },
+      "durationSeconds": 7.0,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Wonder_Man_(miniseries)#Episodes",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
       "id": "w81-s1",
       "title": "Frank encounters the local family",
       "unit": "w81",
@@ -8575,6 +8839,94 @@
         ]
       },
       "durationSeconds": 8.5,
+      "sourceUrl": "https://en.wikipedia.org/wiki/What_If...%3F_season_1#Episodes",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "id": "what1.7-s1",
+      "title": "The Frost Giant prince greets Thor",
+      "unit": "what1.7",
+      "pathId": "what1.7",
+      "pathTitle": "What If...? • S1 E07 / What If… Thor Were an Only Child?",
+      "kind": "observation",
+      "location": "Party",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18p/what1.7-s1.png",
+      "sha256": "24c627a29e397af83a88f4a0f36fa4941dba85be836337edf9936ddbca8f4bef",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18p/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Full composition when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Party"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Hold the full composition. Ease toward a visible response only after the image has been reviewed.",
+        "reveal": "The Frost Giant prince greets Thor",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          7.0
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "discovery",
+        "file": "cinematic-audio/discovery.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "discovery-pad.wav",
+          "keys": "discovery-keys.wav",
+          "pulse": "discovery-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "method": "2D_STILL_CROP",
+        "status": "PROPOSED",
+        "focus": "The Frost Giant prince greets Thor",
+        "origin": [
+          0.5,
+          0.4
+        ],
+        "limits": {
+          "maxScale": 1.12,
+          "maxOffsetPercent": 0
+        },
+        "frames": [
+          {
+            "at": 0,
+            "scale": 1,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 0.6,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 1,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          }
+        ]
+      },
+      "durationSeconds": 7.0,
       "sourceUrl": "https://en.wikipedia.org/wiki/What_If...%3F_season_1#Episodes",
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
