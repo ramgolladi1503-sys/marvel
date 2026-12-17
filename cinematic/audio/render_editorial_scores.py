@@ -25,6 +25,7 @@ THEMES = {
 }
 # Theme, semitone shift, notes in scale order, pulse rate, intensity.
 SPECS = {
+ 'w18-11':('arrival',-2,[0,1,3,2,1,0],76,.36),
  'w7-1':('quiet',-2,[2,1,0,1,0,0],62,.34),
  'w8-2':('arrival',-2,[0,2,3,2,1,0],78,.42),
  'w11-s4':('family',0,[0,1,2,3,2,1],82,.45),
@@ -146,7 +147,7 @@ def check(events):
             raise ValueError('Stem length mismatch: ' + eid)
         if np.max(np.abs(arrays[0] - sum(arrays[1:]))) > 3 or np.max(np.abs(arrays[0])) >= 32767:
             raise ValueError('Stem sum or clipping mismatch: ' + eid)
-    print('PASS:', len(manifest['scores']), 'source-timed mixes and 87 editable stems')
+    print('PASS:', len(manifest['scores']), 'source-timed mixes and', 3*len(manifest['scores']), 'editable stems')
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
