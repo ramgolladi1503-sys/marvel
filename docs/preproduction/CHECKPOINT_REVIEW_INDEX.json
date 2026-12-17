@@ -8,9 +8,9 @@
       "neutralSlate": 1590,
       "provisional": 425
     },
-    "playableHeldStudies": 89,
+    "playableHeldStudies": 93,
     "excludedCheckpointStudies": 8,
-    "provisionalEventsWithoutCheckpointStudy": 336,
+    "provisionalEventsWithoutCheckpointStudy": 332,
     "approvedPanels": 0
   },
   "records": [
@@ -739,6 +739,94 @@
       },
       "durationSeconds": 8.5,
       "sourceUrl": "https://en.wikipedia.org/wiki/Captain_America:_Civil_War#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "id": "w14-s2",
+      "title": "Pangborn plays basketball",
+      "unit": "w14",
+      "pathId": "w14",
+      "pathTitle": "Doctor Strange (2016 film)",
+      "kind": "observation",
+      "location": "Court",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18i/w14-s2.png",
+      "sha256": "bc7acefa0495463971fa2c4676b4cc7c56e1225459408c890e5f504080d46113",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18i/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Pangborn basketball when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Court"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Hold a wide view of Pangborn basketball.",
+        "reveal": "Pangborn plays basketball",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          7.0
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "wonder",
+        "file": "cinematic-audio/wonder.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "wonder-pad.wav",
+          "keys": "wonder-keys.wav",
+          "pulse": "wonder-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "method": "2D_STILL_CROP",
+        "status": "PROPOSED",
+        "focus": "Pangborn plays basketball",
+        "origin": [
+          0.43,
+          0.48
+        ],
+        "limits": {
+          "maxScale": 1.12,
+          "maxOffsetPercent": 0
+        },
+        "frames": [
+          {
+            "at": 0,
+            "scale": 1,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 0.6,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 1,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          }
+        ]
+      },
+      "durationSeconds": 7.0,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Doctor_Strange_(2016_film)#Plot",
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
     {
@@ -3579,6 +3667,94 @@
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
     {
+      "id": "w39.7-s1",
+      "title": "Wanda finds an unfamiliar book",
+      "unit": "w39.7",
+      "pathId": "w39.7",
+      "pathTitle": "WandaVision • S1 E07 / Breaking the Fourth Wall",
+      "kind": "observation",
+      "location": "Basement",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18i/w39.7-s1.png",
+      "sha256": "4463d0190c87d6b6e9238760287059a4895f71431b840b9da3e1e69a2aea94b9",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18i/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame an unfamiliar book when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Basement"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Frame Wanda in context, then favor an unfamiliar book if visible",
+        "reveal": "Wanda finds an unfamiliar book",
+        "attentionAnchor": "Wanda",
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          7.0
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "mystery",
+        "file": "cinematic-audio/mystery.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "mystery-pad.wav",
+          "keys": "mystery-keys.wav",
+          "pulse": "mystery-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "method": "2D_STILL_CROP",
+        "status": "PROPOSED",
+        "focus": "Wanda",
+        "origin": [
+          0.6,
+          0.42
+        ],
+        "limits": {
+          "maxScale": 1.12,
+          "maxOffsetPercent": 0
+        },
+        "frames": [
+          {
+            "at": 0,
+            "scale": 1,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 0.6,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 1,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          }
+        ]
+      },
+      "durationSeconds": 7.0,
+      "sourceUrl": "https://en.wikipedia.org/wiki/WandaVision#Episodes",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
       "id": "w40.3-s1",
       "title": "A phone call breaks Sam’s cover",
       "unit": "w40.3",
@@ -3877,6 +4053,94 @@
       },
       "durationSeconds": 8.5,
       "sourceUrl": "https://en.wikipedia.org/wiki/Moon_Knight_(miniseries)#Episodes",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "id": "w44.1-s1",
+      "title": "Kamala finds the bracelet",
+      "unit": "w44.1",
+      "pathId": "w44.1",
+      "pathTitle": "Ms. Marvel • S1 E01 / Generation Why",
+      "kind": "observation",
+      "location": "Attic",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18i/w44.1-s1.png",
+      "sha256": "85013c654b055c1a74825ebbc9935ff4f18755bc102555c197c7ea706c7707b8",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18i/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame bracelet context to Kamala when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Attic"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Hold bracelet context, easing toward Kamala.",
+        "reveal": "Kamala finds the bracelet",
+        "attentionAnchor": "Kamala",
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          7.0
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "discovery",
+        "file": "cinematic-audio/discovery.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "discovery-pad.wav",
+          "keys": "discovery-keys.wav",
+          "pulse": "discovery-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "method": "2D_STILL_CROP",
+        "status": "PROPOSED",
+        "focus": "Kamala",
+        "origin": [
+          0.59,
+          0.34
+        ],
+        "limits": {
+          "maxScale": 1.12,
+          "maxOffsetPercent": 0
+        },
+        "frames": [
+          {
+            "at": 0,
+            "scale": 1,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 0.6,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 1,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          }
+        ]
+      },
+      "durationSeconds": 7.0,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ms._Marvel_(miniseries)#Episodes",
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
     {
@@ -5189,6 +5453,94 @@
       },
       "durationSeconds": 7.0,
       "sourceUrl": "https://en.wikipedia.org/wiki/Fantastic_Four_(2005_film)#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "id": "w61-s1",
+      "title": "MJ receives harsh reviews",
+      "unit": "w61",
+      "pathId": "w61",
+      "pathTitle": "Spider-Man 3",
+      "kind": "observation",
+      "location": "Theatre",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18i/w61-s1.png",
+      "sha256": "b1b86dd08ae0e5c1521c06f68abd1c5d18360dc17a8079a2f50ae050d273e683",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18i/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame MJ reading the reviews when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Theatre"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Establish the full composition, ease toward mj reading the reviews, then hold for the visitor. Crop only if the focal subject is visible.",
+        "reveal": "MJ receives harsh reviews",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          8.5
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "reflection",
+        "file": "cinematic-audio/reflection.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "reflection-pad.wav",
+          "keys": "reflection-keys.wav",
+          "pulse": "reflection-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "method": "2D_STILL_CROP",
+        "status": "PROPOSED",
+        "focus": "MJ receives harsh reviews",
+        "origin": [
+          0.61,
+          0.43
+        ],
+        "limits": {
+          "maxScale": 1.12,
+          "maxOffsetPercent": 0
+        },
+        "frames": [
+          {
+            "at": 0,
+            "scale": 1,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 0.6,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 1,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          }
+        ]
+      },
+      "durationSeconds": 8.5,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Spider-Man_3#Plot",
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
     {
