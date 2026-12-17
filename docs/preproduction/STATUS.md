@@ -86,7 +86,7 @@ The cinematic index contains 925 of 2,139 events with held artwork, 965 held ima
 
 ## Current image batch
 
-1,052 of 2,139 events have indexed held candidates, including 1,092 image files and 3,156 reused-still framing crops. The 1,888-event target needs 836 more candidates. Independent shots, source fidelity, rights and final founder approval remain open.
+1,056 of 2,139 events have indexed held candidates, including 1,096 image files and 3,168 reused-still framing crops. The 1,888-event target needs 832 more candidates. Independent shots, source fidelity, rights and final founder approval remain open.
 
 Source review excluded mismatched images recorded in [the fidelity exclusions](../../cinematic/fidelity_exclusions.json). Original files remain preserved. Excluded images do not count toward coverage.
 
