@@ -2,7 +2,7 @@
 
 ## Immediate image-coverage batch
 
-Founder priority: generate and hash source-specific images across the remaining event backlog before expanding camera, sound, or scene-direction work. Latest verified baseline: 881 of 2,139 events have indexed image candidates; 1,258 remain without image candidates. The requested 1,888-event target is 1,007 candidates away. The queue may also include manual-review records, so use the event coverage audit for the remaining-event count. Keep each new candidate private and source-linked. Do not illustrate neutral-slate-only or blocked records until their governing review changes. Keep source fidelity and rights holds explicit. Do not count repeated crops as independent images or shots.
+Founder priority: generate and hash source-specific images across the remaining event backlog before expanding camera, sound, or scene-direction work. Latest verified baseline: 907 of 2,139 events have indexed image candidates; 1,232 remain without image candidates. The requested 1,888-event target is 981 candidates away. The queue may also include manual-review records, so use the event coverage audit for the remaining-event count. Keep each new candidate private and source-linked. Do not illustrate neutral-slate-only or blocked records until their governing review changes. Keep source fidelity and rights holds explicit. Do not count repeated crops as independent images or shots.
 
 The uncovered set currently contains 1,016 events with `UNRESOLVED_LOCATION`, 168 with `BLOCKING_ONLY`, 47 with `MISSING_NAMED_OR_SPECIAL_SET`, and 27 with an anchor, prop-only, or authored-study status. Those 27 still require individual source and content review. Reaching 1,888 requires additional R15 source/setting decisions; do not override those gates or infer staging.
 
@@ -74,3 +74,11 @@ Review w18-s6 and w18-s7 against the source for setting, model design and charac
 Reproduce rig verification with Blender running `studies/restaurant-w6-s7-r2/check_rig.py`. Review anonymous blocking before any source-specific character work.
 
 Review the Sanctum cloak display and casino layout against their source beats before adding character staging.
+
+## Supplementary symbolic studies
+
+`python3 cinematic/build_symbolic_studies.py --check` checks the five reviewed symbolic concepts. They are available under the matching title in the private production review. Resolve source staging and location before producing scene-specific art. Symbolic concepts do not count toward the 1,888-event target. The blocked `w82.8-5` candidate is preserved outside the review index.
+
+## Importing reviewed scene candidates
+
+After visually screening final images, run `python3 cinematic/import_reviewed_scenes.py --reviewed EVENT_ID` for a dry run. Add `--apply` to write held provenance, then run the existing seal, index, panel, storyboard and review rebuild commands. The importer does not grant source or founder approval.

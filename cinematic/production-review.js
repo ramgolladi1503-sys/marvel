@@ -1,7 +1,7 @@
 'use strict';
 (() => {
  const $=id=>document.getElementById(id), base='../docs/preproduction/production-review/';
- let catalog,path,scene,permitted=false,request=0,wantedEvent=null,mediaToken=0,audioRequest=0,mediaUrls=[],cutRun=0,cutFrame=0,cutState=null,cutAudio=null;
+ let catalog,path,scene,permitted=false,request=0,wantedEvent=null,mediaToken=0,audioRequest=0,mediaUrls=[],cutRun=0,cutFrame=0,cutState=null,cutAudio=null,symbolicIndex=null;
  const element=(tag,text)=>{const n=document.createElement(tag);n.textContent=text;return n};
  const link=(text,url)=>{const a=element('a',text);a.href=url;return a};
  const local=p=>'../'+p.split('/').map(encodeURIComponent).join('/');
@@ -86,6 +86,14 @@
    const b=element('button','Show source still · '+a.status+' · '+a.sha256.slice(0,10));
    b.onclick=()=>{stopCuts();showImage(a.file,a.sha256,s.id+' held source still')};$('art-links').append(b);
   }
+  symbolicIndex ||= get('../docs/preproduction/SYMBOLIC_STUDIES.json').catch(()=>null);
+  symbolicIndex.then(index=>{
+   if(!permitted||scene!==s)return;
+   const study=index?.studies[s.id];if(!study||study.unit!==path.id)return;
+   const b=element('button','Show symbolic concept');
+   b.onclick=()=>{stopCuts();showImage(study.file,study.sha256,s.id+' symbolic concept')};
+   $('art-links').append(element('p','Symbolic concept · '+study.note+' Source fidelity and approval remain open.'),b);
+  });
   $('assets').replaceChildren();
   for(const a of s.assets){
    const row=element('p',a.id+' · '+(a.declaredEventLink?'Declared event link':'Association requires review')+' · '+a.sha256.slice(0,10)+' ');

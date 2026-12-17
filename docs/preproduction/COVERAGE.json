@@ -20,16 +20,16 @@
     "events": 2139,
     "recap": 1588,
     "observations": 551,
-    "events_with_proposed_frames": 861,
+    "events_with_proposed_frames": 907,
     "individually_reviewed": 0
   },
   "panels": {
     "required": 6417,
-    "captured_proposals": 2583,
+    "captured_proposals": 2721,
     "approved_actual": 0,
-    "unbuilt": 3834,
+    "unbuilt": 3696,
     "independent_shots_approved": 0,
-    "basis": "2,583 decoded and hash-verified 2D crops linked to 861 events. Ten distinct Codex stills were added during the current image waves; all remain source-fidelity holds. Crops reuse one still per event and are not independent shots."
+    "basis": "2,721 hash-verified 2D crops linked to 907 events. Crops reuse source stills and do not establish independent shots."
   },
   "assets": {
     "inherited_inventoried": 86,
@@ -76,22 +76,26 @@
   },
   "visual_mode": "2D_CINEMATIC_STUDY",
   "cinematic_art": {
-    "events_with_held_art": 861,
-    "held_image_files": 900,
-    "events_without_indexed_art": 1278,
-    "blocked_or_excluded": 31,
+    "events_with_held_art": 907,
+    "held_image_files": 947,
+    "events_without_indexed_art": 1232,
+    "blocked_or_excluded": 30,
     "approved": 0,
-    "indexed_blocked_or_excluded": 31,
-    "policy_listed_events": 35,
-    "policy_events_with_held_art": 4,
-    "policy_events_without_art": 31,
-    "policyNote": "The blocked-scenes list contains 35 IDs. Four have indexed held art and remain excluded from promotion. Thirty-one lack indexed art."
+    "indexed_blocked_or_excluded": 6,
+    "policy_listed_events": 36,
+    "policy_events_with_held_art": 6,
+    "policy_events_without_art": 30,
+    "policyNote": "Blocked IDs remain excluded from promotion. Indexed held art does not override source policy."
   },
   "founder_panel_approval": {
     "status": "APPROVED_IN_CONVERSATION",
     "date": "2026-12-17",
     "scope": "Panel set presented to the founder before the ten new image candidates added during the current image waves.",
-    "evidence": "Founder message in this conversation: “I approve the panel ... I approve all of them.”",
+    "evidence": "Founder message in this conversation: \u201cI approve the panel ... I approve all of them.\u201d",
     "limitations": "Does not cover the ten new images, future images, source-fidelity holds, rights clearance, or final S0.8 approval of the complete storyboard."
+  },
+  "symbolic_studies": {
+    "reviewable": 5,
+    "scope": "Supplementary concepts only. Excluded from scene coverage."
   }
 }

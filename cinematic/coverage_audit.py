@@ -4,7 +4,7 @@ INDEXED means an image has passed the existing indexing workflow. It does not
 establish founder approval. Panel counts represent proposed slot associations.
 """
 import argparse
-from collections import Counter
+from collections import Counter, defaultdict
 import hashlib
 import json
 from pathlib import Path
@@ -39,6 +39,7 @@ def audit(root=DEFAULT_ROOT, verify_hash=False):
     missing, invalid, mismatches, unknown = set(), set(), set(), set()
     seen = set()
     duplicate_files = set()
+    hash_events = defaultdict(set)
     for row in art["images"]:
         name = row["file"]
         if name in seen:
@@ -46,6 +47,8 @@ def audit(root=DEFAULT_ROOT, verify_hash=False):
         seen.add(name)
         statuses[row["status"]] += 1
         event = row.get("eventId")
+        if event in events and row.get("sha256") and row.get("status") != "ARCHIVED_SUPERSEDED":
+            hash_events[row["sha256"]].add(event)
         if event:
             if event not in events:
                 unknown.add(event)
@@ -81,6 +84,8 @@ def audit(root=DEFAULT_ROOT, verify_hash=False):
         "hashMismatches": sorted(mismatches),
         "unknownSourceIds": sorted(unknown),
         "duplicateImagePaths": sorted(duplicate_files),
+        "crossEventImageHashes": {digest: sorted(ids) for digest, ids in sorted(hash_events.items())
+                                  if len(ids) > 1},
     }
 
 
@@ -96,7 +101,7 @@ def main():
         parser.exit(2, f"Coverage audit failed: {exc}\n")
     print(json.dumps(result, indent=2))
     issues = ("missingFiles", "unsafePaths", "hashMismatches", "unknownSourceIds",
-              "duplicateImagePaths", "sourceEventsMissingFromIndex",
+              "duplicateImagePaths", "crossEventImageHashes", "sourceEventsMissingFromIndex",
               "indexEventsOutsideSource")
     return int(any(result[key] for key in issues))
 

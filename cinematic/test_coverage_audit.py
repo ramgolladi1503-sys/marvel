@@ -59,6 +59,15 @@ class CoverageAuditTests(unittest.TestCase):
         self.assertEqual(audit(self.root)["hashMismatches"], [])
         self.assertEqual(audit(self.root, True)["hashMismatches"], ["image.png"])
 
+    def test_cross_event_image_reuse_is_reported(self):
+        duplicate = dict(self.art["images"][0], file="other.png", eventId="b")
+        (self.root / "other.png").write_bytes(b"image")
+        self.art["images"].append(duplicate)
+        self.save()
+        digest = duplicate["sha256"]
+        self.assertEqual(audit(self.root, True)["crossEventImageHashes"],
+                         {digest: ["a", "b"]})
+
 
 if __name__ == "__main__":
     unittest.main()
