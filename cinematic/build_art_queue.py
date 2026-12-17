@@ -63,7 +63,13 @@ def source_policies(root):
 def build(base=BASE, root=ROOT):
     raw = (base / 'CINEMATIC_INDEX.json').read_bytes()
     events = json.loads(raw)['events']
-    art = json.loads((base / 'CINEMATIC_ART_MAP.json').read_text())['events']
+    art_map = json.loads((base / 'CINEMATIC_ART_MAP.json').read_text())
+    art = art_map['events']
+    image_status = {
+        row['file']: row.get('status')
+        for row in art_map.get('images', [])
+        if isinstance(row, dict) and isinstance(row.get('file'), str)
+    }
     blocked = json.loads((root / 'cinematic/blocked-scenes.json').read_text())
     rejection_file = root / 'cinematic/generation_rejections.json'
     rejected = set(json.loads(rejection_file.read_text())['eventIds']) if rejection_file.exists() else set()
@@ -80,7 +86,12 @@ def build(base=BASE, root=ROOT):
             raise ValueError('Source ID mismatch')
         if eid not in policies:
             raise ValueError(f'R15 source policy absent for indexed event: {eid}')
-        has_candidate = bool(art.get(eid))
+        linked_art = art.get(eid) or []
+        # The live map also lists excluded, pending, and unassigned files.
+        # Only indexed or source-fidelity-held images count as candidates.
+        has_candidate = (any(image_status.get(path) in ('HOLD_SOURCE_FIDELITY_REVIEW', 'INDEXED')
+                             for path in linked_art)
+                         if image_status else bool(linked_art))
         brief = authored.get(eid, {})
         brief_manual = brief.get('status') == 'MANUAL_REVIEW'
         if has_candidate and eid not in authored_ids:

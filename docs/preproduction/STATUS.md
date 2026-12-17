@@ -10,7 +10,7 @@ The [private production review](../../cinematic/production-review.html) links so
 |---|---|---|
 | S0.1 | PARTIAL | Five archives, three source files and 86 inherited GLBs match the source lock. Source fidelity, rights and visual review remain open. |
 | S0.2 | PARTIAL | 36 held desktop and mobile compositions and 107 tested review-shell routes. Screens 01–03 include a WebGL opening stage and entry choices. Screens 06–11 use available held world geometry, camera approach and responsive controls. Remaining cinematic transitions and screen approval remain open. |
-| S0.3 | HOLD | 2,139 events and 6,417 panel slots indexed. Current image audit: 1,182 events with held image candidates, 957 without, 3,546 proposed framing associations and zero approved panels. 48 events have stored WebGL evidence. None approved. |
+| S0.3 | HOLD | 2,139 events and 6,417 panel slots indexed. Current image audit: 1,183 events with held image candidates, 956 without, 3,549 proposed framing associations and zero approved panels. 48 events have stored WebGL evidence. None approved. |
 | S0.4 | HOLD | The 86 inherited models have structural identity checks. Source-specific visual improvement and full model review remain open. New editable studies are provisional. |
 | S0.5 | PARTIAL | Opening overview and scoped scene cameras support interaction. Complete scene-specific choreography and transitions remain open. |
 | S0.6 | PARTIAL | Private review tools and linked event records exist. Full approved visual and sound programme remains open. |
@@ -21,7 +21,7 @@ The [private production review](../../cinematic/production-review.html) links so
 
 ### Current image checkpoint · 2026-12-18
 
-The latest hash-verified index contains held image candidates for 1,182/2,139 events (55.3%). This is 62.6% of the 1,888-event image target, with 706 more distinct event candidates needed to reach it. The index contains 1,222 image records across those events; 40 are alternatives and do not add event coverage. The 6,417 required storyboard slots have 3,546 proposed framing associations and 2,871 without a frame. All 1,182 events remain on source-fidelity hold; approved panels: 0; production release: false. The image and framing integrity validators pass for this checkpoint, and the browser navigation review passes all 107 declared routes. These results do not close rights, source-fidelity, founder, WebGL, or complete pre-production gates.
+The latest hash-verified index contains held image candidates for 1,183/2,139 events (55.3%). This is 62.7% of the 1,888-event image target, with 705 more distinct event candidates needed to reach it. The index contains 1,223 image records across those events; 40 are alternatives and do not add event coverage. The 6,417 required storyboard slots have 3,549 proposed framing associations and 2,868 without a frame. All 1,183 events remain on source-fidelity hold; approved panels: 0; production release: false. The image and framing integrity validators pass for this checkpoint, and the browser navigation review passes all 107 declared routes. These results do not close rights, source-fidelity, founder, WebGL, or complete pre-production gates.
 
 The current spatial studies do not meet the supplied reference quality. Geometry and browser captures demonstrate rendering and interaction only. Legacy 2D artwork and framing remain separately labeled. No captured frame establishes canonical location fidelity or permission to publish. No final website production or deployment is authorized.
 
@@ -86,11 +86,11 @@ Ten distinct Codex-generated stills are source-linked to `w10-1`, `w10-9`, `w17-
 
 ## Current image checkpoint
 
-The cinematic index contains 1,182 of 2,139 events with held artwork, 1,222 held image files and 3,546 proposed framing crops. The remaining 957 events have no indexed scene candidate. There are 2,871 panel slots without crops and zero approved independent shots. The 1,888-event image target is 706 candidates away. New scene candidates remain subject to source-fidelity and rights review.
+The cinematic index contains 1,183 of 2,139 events with held artwork, 1,223 held image files and 3,549 proposed framing crops. The remaining 956 events have no indexed scene candidate. There are 2,868 panel slots without crops and zero approved independent shots. The 1,888-event image target is 705 candidates away. New scene candidates remain subject to source-fidelity and rights review.
 
 ## Current image batch
 
-1,182 of 2,139 events have indexed held candidates, including 1,222 image files and 3,546 reused-still framing crops. The 1,888-event target needs 706 more distinct event candidates. Independent shots, source fidelity, rights and final founder approval remain open.
+1,183 of 2,139 events have indexed held candidates, including 1,223 image files and 3,549 reused-still framing crops. The 1,888-event target needs 705 more distinct event candidates. Independent shots, source fidelity, rights and final founder approval remain open.
 
 Source review excluded mismatched images recorded in [the fidelity exclusions](../../cinematic/fidelity_exclusions.json). Original files remain preserved. Excluded images do not count toward coverage.
 
@@ -110,12 +110,16 @@ Three generated drafts were preserved in the [non-indexed archive manifest](held
 
 ### Source-policy queue correction · 2026-12-18
 
-The art queue reads each event's R15 `visible_set_policy` and fails closed if a source contract or event policy is missing. Neutral-slate-only records are held for manual review: this corrected 96 entries previously labeled `ART_REQUIRED` and 236 existing candidate rows whose source policy also forbids location geometry/camera-path claims. After indexing two candidates below, queue counts are 1,496 `MANUAL_REVIEW`, 190 `CANDIDATE_HELD`, 0 `ART_REQUIRED`, and 0 `DIRECTION_REQUIRED`. Current indexed image coverage is 1,182/2,139; approved independent shots remain zero.
+The art queue reads each event's R15 `visible_set_policy` and fails closed if a source contract or event policy is missing. Neutral-slate-only records are held for manual review: this corrected 96 entries previously labeled `ART_REQUIRED` and 236 existing candidate rows whose source policy also forbids location geometry/camera-path claims. After indexing three candidates below, queue counts are 1,498 `MANUAL_REVIEW`, 191 `CANDIDATE_HELD`, 0 `ART_REQUIRED`, and 0 `DIRECTION_REQUIRED`. Current indexed image coverage is 1,183/2,139; approved independent shots remain zero.
 
 ### Held image candidate · 2026-12-18 · what1.6-s1
 
-One image for `what1.6-s1` (“Tony challenges Erik”) is now indexed as source-fidelity-held art and mapped to three proposed 2D framing crops. The exact image was screened for visible flags/national symbols, readable text, logos and watermark; an independent reviewer agreed that the generic lab exchange fits broadly, but noted facial stylization may be actor-referential. Do not assert character identities. The room, wardrobe and staging remain interpretive; likeness, rights and founder approval remain unresolved. The image is not WebGL evidence or an approved shot. See the [held candidate](held-candidates/20261218-scene-what1.6-s1/what1.6-s1.png) and [manifest](held-candidates/20261218-scene-what1.6-s1/manifest.json). Browser routing still covers all 107 declared routes; panel-integrity validation reports 3,546 proposed crops across 1,182 events and zero approved independent shots.
+One image for `what1.6-s1` (“Tony challenges Erik”) is now indexed as source-fidelity-held art and mapped to three proposed 2D framing crops. The exact image was screened for visible flags/national symbols, readable text, logos and watermark; an independent reviewer agreed that the generic lab exchange fits broadly, but noted facial stylization may be actor-referential. Do not assert character identities. The room, wardrobe and staging remain interpretive; likeness, rights and founder approval remain unresolved. The image is not WebGL evidence or an approved shot. See the [held candidate](held-candidates/20261218-scene-what1.6-s1/what1.6-s1.png) and [manifest](held-candidates/20261218-scene-what1.6-s1/manifest.json). Browser routing still covers all 107 declared routes; panel-integrity validation reports 3,549 proposed crops across 1,183 events and zero approved independent shots.
 
 ### Held image candidate · 2026-12-18 · w53.7-s1
 
 One image for `w53.7-s1` (“Heather defends herself”) is now indexed as a source-fidelity-held candidate and mapped to three proposed 2D framing crops. The authored brief describes an office conversation; the image shows two adult women, one speaking and one listening, on the requested floating cyan/gold diorama. Independent review found no flags, national symbols, readable text, logos, watermark or violence. The faces, clothing, office decor, documents/books and staging are interpretive; identities and likeness are not asserted. Rights, source fidelity and founder approval remain open. See the [held candidate](held-candidates/20261218-scene-w53.7-s1/w53.7-s1.png) and [manifest](held-candidates/20261218-scene-w53.7-s1/manifest.json).
+
+### Held revision candidate · 2026-12-18 · w39.1-s1
+
+The replacement for `w39.1-s1` now depicts one stylized, non-identifiable figure striding past seated workers in a generic office, making the source’s relative-pace beat legible. Independent review found no flags, national symbols, readable text, logos or watermark. Desks, laptops, partitions, workers and staging are interpretive; no canonical character identity, office, animation or movement path is asserted. The prior static image remains preserved as `EXCLUDED_FIDELITY`; the new image is linked as a revision candidate and remains source-fidelity/rights held, not approved. See the [revision candidate](held-candidates/20261218-revision-w39.1-s1/w39.1-s1.png) and [manifest](held-candidates/20261218-revision-w39.1-s1/manifest.json).

@@ -2,10 +2,10 @@
   "version": 1,
   "approval": "PRIVATE_PROPOSALS_ONLY",
   "counts": {
-    "queue": 1686,
-    "covered": 1686,
-    "directionProposals": 568,
-    "manualReview": 1118
+    "queue": 1689,
+    "covered": 1689,
+    "directionProposals": 569,
+    "manualReview": 1120
   },
   "events": {
     "w39.4-6": {
@@ -18,6 +18,17 @@
       "camera": "Push toward the portrait group, then hold.",
       "interaction": "Select a portrait to reveal the source beat.",
       "soundOrReviewReason": "Distant room tone and paper movement."
+    },
+    "w3-9": {
+      "eventId": "w3-9",
+      "sourcePage": 13,
+      "sourceDetailSha256": "de9366898e50c85f3ddfb311596e05f6f04c35ea29d79cacafe065c454b9bf68",
+      "status": "MANUAL_REVIEW",
+      "beat": null,
+      "composition": null,
+      "camera": null,
+      "interaction": null,
+      "soundOrReviewReason": "R15 limits this source record to a neutral production slate; the fall is action-dependent. No location geometry or fall staging is authorized."
     },
     "w4-1": {
       "eventId": "w4-1",
@@ -601,6 +612,17 @@
       "camera": null,
       "interaction": null,
       "soundOrReviewReason": "Manual review required for sensitive action, object handling or unclear source staging."
+    },
+    "w7-s5": {
+      "eventId": "w7-s5",
+      "sourcePage": 17,
+      "sourceDetailSha256": "c8fb912ab848cc55dd6f36818a73036287ff0987fb8324d7ebb04d2242dfbedc",
+      "status": "MANUAL_REVIEW",
+      "beat": null,
+      "composition": null,
+      "camera": null,
+      "interaction": null,
+      "soundOrReviewReason": "The source beat is action-dependent and the interaction/staging is not specified. Manual editorial review required; do not depict a capture or infer physical contact."
     },
     "w8-3": {
       "eventId": "w8-3",
@@ -4001,6 +4023,17 @@
       "interaction": "Select the boy to reveal the name.",
       "soundOrReviewReason": "Soft outdoor ambience."
     },
+    "w31-1": {
+      "eventId": "w31-1",
+      "sourcePage": 41,
+      "sourceDetailSha256": "0ffb755700095b582594351a5815544be508794069893af98f4c314272c9f4f2",
+      "status": "MANUAL_REVIEW",
+      "beat": null,
+      "composition": null,
+      "camera": null,
+      "interaction": null,
+      "soundOrReviewReason": "R15 limits this source record to a neutral production slate with no location geometry or camera path. Do not invent a signal device or location."
+    },
     "w31-3": {
       "eventId": "w31-3",
       "sourcePage": 41,
@@ -5545,12 +5578,12 @@
       "eventId": "w39.1-s1",
       "sourcePage": 49,
       "sourceDetailSha256": "5472ff6e005e90a28198e82b7ba4d9e7e851d1d6de44d34555feac06bb9e4397",
-      "status": "MANUAL_REVIEW",
-      "beat": null,
-      "composition": null,
-      "camera": null,
-      "interaction": null,
-      "soundOrReviewReason": "Sensitive, action-dependent or ambiguous source beat. Manual editorial review required."
+      "status": "DIRECTION_PROPOSAL",
+      "beat": "Vision outpaces the other workers",
+      "composition": "In a provisional generic office study, one non-identifiable synthetic-looking adult figure strides briskly past anonymous workers at desks. Contrast relative pace with spacing and restrained worker poses; show no specific destination, impact, or exact chronology.",
+      "camera": "Single wide elevated three-quarter tableau. Emphasize the contrast between the brisk figure and the workers. This is a still-image composition; do not claim a verified movement path, animation, era, or canonical office.",
+      "interaction": "Select the relative-pace cue to reveal the recorded source beat and its interpretive-image note.",
+      "soundOrReviewReason": "Source-fidelity, character-identity, and rights review remain open. The image is a held interpretive study, not verified animation or location evidence."
     },
     "w39.2-5": {
       "eventId": "w39.2-5",

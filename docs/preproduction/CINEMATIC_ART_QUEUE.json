@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "sourceSha256": "f748a5fd8165ac643876e546cdb6b7ac41450744ee3abcd752f2c9bcf6724565",
+  "sourceSha256": "4a348887c966c3a22413bf0497f1916cc587e09ecee3dd203849f4e33fd99f4f",
   "style": "Horizontal circular floating cutaway diorama, realistic cinematic miniature, crisp cyan and gold rim lighting, centered composition, solid #050811 background. No flags, national symbols, logos or text. Preserve the source setting and era. No weapons or violent action. Require human source and flag review.",
   "note": "Source descriptions are context only. Author a safe, specific visual concept before generation. No job is approved.",
   "jobs": [
@@ -14,6 +14,17 @@
       "location": "Location not supplied in source beat",
       "status": "MANUAL_REVIEW",
       "blockReason": "R15_NEUTRAL_SLATE_ONLY: Neutral production slate only; no location geometry or camera path asserted."
+    },
+    {
+      "eventId": "w3-9",
+      "unit": "w3",
+      "title": "Iron Man 2",
+      "sourcePage": 13,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Iron_Man_2#Plot",
+      "detail": "Vanko falls",
+      "location": "Location not supplied in source beat",
+      "status": "MANUAL_REVIEW",
+      "blockReason": "VISUAL_BRIEF_MANUAL_REVIEW: R15 limits this source record to a neutral production slate; the fall is action-dependent. No location geometry or fall staging is authorized."
     },
     {
       "eventId": "w4-1",
@@ -597,6 +608,17 @@
       "location": "Portal",
       "status": "MANUAL_REVIEW",
       "blockReason": "Image tool blocked generation at output, request 9fe5a03e-d491-4d20-aedf-2bf26a23d532. No output retained or retried."
+    },
+    {
+      "eventId": "w7-s5",
+      "unit": "w7",
+      "title": "Iron Man 3",
+      "sourcePage": 17,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Iron_Man_3#Plot",
+      "detail": "Savin takes the president",
+      "location": "Airliner",
+      "status": "MANUAL_REVIEW",
+      "blockReason": "VISUAL_BRIEF_MANUAL_REVIEW: The source beat is action-dependent and the interaction/staging is not specified. Manual editorial review required; do not depict a capture or infer physical contact."
     },
     {
       "eventId": "w8-3",
@@ -3998,6 +4020,17 @@
       "blockReason": "R15_NEUTRAL_SLATE_ONLY: Neutral production slate only; no location geometry or camera path asserted."
     },
     {
+      "eventId": "w31-1",
+      "unit": "w31",
+      "title": "Ant-Man and the Wasp: Quantumania",
+      "sourcePage": 41,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ant-Man_and_the_Wasp:_Quantumania#Plot",
+      "detail": "Cassie sends a signal",
+      "location": "Location not supplied in source beat",
+      "status": "MANUAL_REVIEW",
+      "blockReason": "VISUAL_BRIEF_MANUAL_REVIEW: R15 limits this source record to a neutral production slate with no location geometry or camera path. Do not invent a signal device or location."
+    },
+    {
       "eventId": "w31-3",
       "unit": "w31",
       "title": "Ant-Man and the Wasp: Quantumania",
@@ -5545,8 +5578,8 @@
       "sourceUrl": "https://en.wikipedia.org/wiki/WandaVision#Episodes",
       "detail": "Vision outpaces the other workers",
       "location": "Office",
-      "status": "MANUAL_REVIEW",
-      "blockReason": "VISUAL_BRIEF_MANUAL_REVIEW: Sensitive, action-dependent or ambiguous source beat. Manual editorial review required."
+      "status": "CANDIDATE_HELD",
+      "blockReason": null
     },
     {
       "eventId": "w39.2-5",

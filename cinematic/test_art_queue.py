@@ -110,6 +110,25 @@ class ArtQueueTest(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, 'R15 source policy absent'):
                 build(root, root)
 
+    def test_excluded_image_does_not_suppress_replacement_job(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / 'cinematic').mkdir()
+            (root / 'cinematic/blocked-scenes.json').write_text('{}')
+            event = {'id': 'a', 'unit': 'w', 'title': 'title', 'sourcePage': 1,
+                     'sourceUrl': 'source', 'detail': 'relative pace', 'location': 'Office'}
+            (root / 'CINEMATIC_INDEX.json').write_text(json.dumps({'events': {'a': event}}))
+            (root / 'CINEMATIC_ART_MAP.json').write_text(json.dumps({
+                'events': {'a': ['excluded.png']},
+                'images': [{'file': 'excluded.png', 'eventId': 'a',
+                            'status': 'EXCLUDED_FIDELITY'}]}))
+            self.write_source_contracts(root, ['a'])
+            (root / 'cinematic/visual_briefs_batch_001.json').write_text(json.dumps(
+                {'events': [{'eventId': 'a', 'status': 'DIRECTION_PROPOSAL',
+                             'composition': 'Show relative pace in a generic office.'}]}))
+            job = build(root, root)['jobs'][0]
+            self.assertEqual(job['status'], 'ART_REQUIRED')
+
     def test_id_mismatch_fails_closed(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
