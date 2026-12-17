@@ -8,9 +8,9 @@
       "neutralSlate": 1590,
       "provisional": 425
     },
-    "playableHeldStudies": 79,
+    "playableHeldStudies": 83,
     "excludedCheckpointStudies": 8,
-    "provisionalEventsWithoutCheckpointStudy": 346,
+    "provisionalEventsWithoutCheckpointStudy": 342,
     "approvedPanels": 0
   },
   "records": [
@@ -352,6 +352,77 @@
       "cameraProposal": {
         "focus": "Fury recovery",
         "direction": "Hold a wide view of Fury recovery.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "durationSeconds": 7.0,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Captain_America:_The_Winter_Soldier#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "id": "w9-s7",
+      "title": "Bucky reads his own history",
+      "unit": "w9",
+      "pathId": "w9",
+      "pathTitle": "Captain America: The Winter Soldier",
+      "kind": "observation",
+      "location": "Museum",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18f/w9-s7.png",
+      "sha256": "e39cabad9cc5d6379e815fa5d1cac8b3b47d06bf17620af52e1f709d7c4f5625",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18f/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Bucky reading when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Museum"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Hold Bucky reading in context.",
+        "reveal": "Bucky reads his own history",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          7.0
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "discovery",
+        "file": "cinematic-audio/discovery.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "discovery-pad.wav",
+          "keys": "discovery-keys.wav",
+          "pulse": "discovery-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "focus": "Bucky reading",
+        "direction": "Hold Bucky reading in context.",
         "mode": "IMAGE_CROP_PROPOSAL",
         "normalizedTiming": [
           0,
@@ -1932,6 +2003,77 @@
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
     {
+      "id": "w30-s3",
+      "title": "Riri meets her visitors",
+      "unit": "w30",
+      "pathId": "w30",
+      "pathTitle": "Black Panther: Wakanda Forever",
+      "kind": "observation",
+      "location": "Dorm",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18f/w30-s3.png",
+      "sha256": "7cd1bbc3d02cc144ed6172e22994b7b8ce137f0fa249f732b4b9b760478fc7a4",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18f/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish Riri meeting her visitors.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Dorm"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Ease toward Riri at the meeting.",
+        "reveal": "Riri meets her visitors",
+        "attentionAnchor": "Riri",
+        "visitorAction": "Select Riri to reveal the observation."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          8.5
+        ],
+        "direction": "Hold the visitors and host together.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "arrival",
+        "file": "cinematic-audio/arrival.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "arrival-pad.wav",
+          "keys": "arrival-keys.wav",
+          "pulse": "arrival-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "focus": "Riri’s reaction",
+        "direction": "Hold the dorm, ease toward Riri’s face",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "durationSeconds": 8.5,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Black_Panther:_Wakanda_Forever#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
       "id": "w31-s1",
       "title": "Scott reads about his exploits",
       "unit": "w31",
@@ -3352,6 +3494,77 @@
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
     {
+      "id": "w44.2-s1",
+      "title": "Kamala speaks with Kamran",
+      "unit": "w44.2",
+      "pathId": "w44.2",
+      "pathTitle": "Ms. Marvel • S1 E02 / Crushed",
+      "kind": "observation",
+      "location": "Party",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18f/w44.2-s1.png",
+      "sha256": "c0e0e7497ba61ddf2c146fc44a20711960214bc672607f183d6decf78ec56771",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18f/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Kamala and Kamran when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Party"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Hold Kamala and Kamran.",
+        "reveal": "Kamala speaks with Kamran",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          8.5
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "arrival",
+        "file": "cinematic-audio/arrival.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "arrival-pad.wav",
+          "keys": "arrival-keys.wav",
+          "pulse": "arrival-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "focus": "Kamala and Kamran",
+        "direction": "Hold Kamala and Kamran.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "durationSeconds": 8.5,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ms._Marvel_(miniseries)#Episodes",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
       "id": "w44.3-s1",
       "title": "The family performs a dance",
       "unit": "w44.3",
@@ -4556,6 +4769,77 @@
       },
       "durationSeconds": 7.0,
       "sourceUrl": "https://en.wikipedia.org/wiki/Fantastic_Four_(2005_film)#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "id": "w64-s2",
+      "title": "Charles meets Moira",
+      "unit": "w64",
+      "pathId": "w64",
+      "pathTitle": "X-Men: First Class",
+      "kind": "observation",
+      "location": "Pub",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18f/w64-s2.png",
+      "sha256": "74e1a59f80c99bbaf78b5a52a098c71c67f203915a409b77e2b32c8940fc895e",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18f/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Charles and Moira when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Pub"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Establish the full composition, ease toward charles and moira, then hold for the visitor. Crop only if the focal subject is visible.",
+        "reveal": "Charles meets Moira",
+        "attentionAnchor": "Charles",
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          8.5
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "arrival",
+        "file": "cinematic-audio/arrival.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "arrival-pad.wav",
+          "keys": "arrival-keys.wav",
+          "pulse": "arrival-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "focus": "Charles and Moira",
+        "direction": "Establish the full composition, ease toward charles and moira, then hold for the visitor. Crop only if the focal subject is visible.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "durationSeconds": 8.5,
+      "sourceUrl": "https://en.wikipedia.org/wiki/X-Men:_First_Class#Plot",
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
     {
