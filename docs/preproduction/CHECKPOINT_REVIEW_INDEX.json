@@ -8,9 +8,9 @@
       "neutralSlate": 1590,
       "provisional": 425
     },
-    "playableHeldStudies": 67,
+    "playableHeldStudies": 71,
     "excludedCheckpointStudies": 8,
-    "provisionalEventsWithoutCheckpointStudy": 358,
+    "provisionalEventsWithoutCheckpointStudy": 354,
     "approvedPanels": 0
   },
   "records": [
@@ -509,6 +509,77 @@
       },
       "durationSeconds": 7.0,
       "sourceUrl": "https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_(film)#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "id": "w11-s4",
+      "title": "The team meets Clint’s family",
+      "unit": "w11",
+      "pathId": "w11",
+      "pathTitle": "Avengers: Age of Ultron",
+      "kind": "observation",
+      "location": "Farm",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18c/w11-s4.png",
+      "sha256": "b94ed2aaeb898ef422ed19aa938449b1dcdc4c72d7c0a1fa78bb9028ce03f8e1",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18c/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Clint family home when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Farm"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Hold a wide view of Clint family home.",
+        "reveal": "The team meets Clint’s family",
+        "attentionAnchor": "The team",
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          8.5
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "reflection",
+        "file": "cinematic-audio/reflection.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "reflection-pad.wav",
+          "keys": "reflection-keys.wav",
+          "pulse": "reflection-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "focus": "Clint family home",
+        "direction": "Hold a wide view of Clint family home.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "durationSeconds": 8.5,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Avengers:_Age_of_Ultron#Plot",
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
     {
@@ -1574,6 +1645,77 @@
       },
       "durationSeconds": 7.0,
       "sourceUrl": "https://en.wikipedia.org/wiki/Shang-Chi_and_the_Legend_of_the_Ten_Rings#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "id": "w26-s4",
+      "title": "Phastos introduces his family",
+      "unit": "w26",
+      "pathId": "w26",
+      "pathTitle": "Eternals (film)",
+      "kind": "observation",
+      "location": "School",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18c/w26-s4.png",
+      "sha256": "1d268344c8a2de85845eab1ecaa9cf5b4574c17743fcef8e7f751e8a05af35fc",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18c/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Phastos’s family when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "School"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Hold the school context, settle on the family’s exchange",
+        "reveal": "Phastos introduces his family",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          8.5
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "arrival",
+        "file": "cinematic-audio/arrival.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "arrival-pad.wav",
+          "keys": "arrival-keys.wav",
+          "pulse": "arrival-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "focus": "Phastos’s family",
+        "direction": "Hold the school context, settle on the family’s exchange",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "durationSeconds": 8.5,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Eternals_(film)#Plot",
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
     {
@@ -2997,6 +3139,77 @@
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
     {
+      "id": "w42.1-s1",
+      "title": "Clint leaves the musical",
+      "unit": "w42.1",
+      "pathId": "w42.1",
+      "pathTitle": "Hawkeye • S1 E01 / Never Meet Your Heroes",
+      "kind": "observation",
+      "location": "Theatre",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18c/w42.1-s1.png",
+      "sha256": "d7a12844cb28eb960a014d6f4285fa187ac62ed45c2151fad2e97ba00cbc5cc1",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18c/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame theatre / Clint when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Theatre"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Hold theatre in a wide frame, then ease toward Clint.",
+        "reveal": "Clint leaves the musical",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          7.0
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "transition",
+        "file": "cinematic-audio/transition.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "transition-pad.wav",
+          "keys": "transition-keys.wav",
+          "pulse": "transition-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "focus": "theatre / Clint",
+        "direction": "Hold theatre in a wide frame, then ease toward Clint.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "durationSeconds": 7.0,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Hawkeye_(miniseries)#Episodes",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
       "id": "w44.3-s1",
       "title": "The family performs a dance",
       "unit": "w44.3",
@@ -3349,6 +3562,77 @@
       },
       "durationSeconds": 8.5,
       "sourceUrl": "https://en.wikipedia.org/wiki/Secret_Invasion_(miniseries)#Episodes",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "id": "w53.8-s1",
+      "title": "Matt dances with Vanessa",
+      "unit": "w53.8",
+      "pathId": "w53.8",
+      "pathTitle": "Daredevil: Born Again • S1 E08 / Isle of Joy",
+      "kind": "observation",
+      "location": "Gala",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18c/w53.8-s1.png",
+      "sha256": "0bbfd038c16691b20d395d40ba1d135775b7245c544f347c25413e4a6b4193c6",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18c/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Matt and Vanessa when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Gala"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Hold a wide view of Matt and Vanessa.",
+        "reveal": "Matt dances with Vanessa",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          7.0
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "mystery",
+        "file": "cinematic-audio/mystery.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "mystery-pad.wav",
+          "keys": "mystery-keys.wav",
+          "pulse": "mystery-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "focus": "Matt and Vanessa",
+        "direction": "Hold a wide view of Matt and Vanessa.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "durationSeconds": 7.0,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Daredevil:_Born_Again_season_1#Episodes",
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
     {
