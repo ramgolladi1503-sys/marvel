@@ -1,0 +1,38 @@
+{
+  "batch": "next-art-wave-20261217-18zz",
+  "status": "HOLD",
+  "records": [
+    {
+      "id": "w60-s5",
+      "filename": "w60-s5.png",
+      "sha256": "0654b8d007ee5307e421799c9965abc46fb77019b258cfd43766547266f97200",
+      "size_bytes": 3102400,
+      "dimensions_px": [
+        1672,
+        941
+      ],
+      "prompt": "Park chess game with a trembling piece",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW",
+      "source_mapping": {
+        "R15": {
+          "id": "w60-s5",
+          "unit": "w60",
+          "title": "X-Men: The Last Stand",
+          "kind": "observation",
+          "order": null,
+          "observation_index": 5,
+          "source_detail": "A chess piece trembles",
+          "source_cue": "Park",
+          "source_page": 145,
+          "location": "Park"
+        }
+      },
+      "review": {
+        "flags": "PENDING_FULL_RESOLUTION_REVIEW",
+        "location": "INTERPRETIVE_UNVERIFIED",
+        "identity": "UNVERIFIED",
+        "productionApproved": false
+      }
+    }
+  ]
+}

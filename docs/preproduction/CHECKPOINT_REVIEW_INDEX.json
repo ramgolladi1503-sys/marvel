@@ -8,9 +8,9 @@
       "neutralSlate": 1590,
       "provisional": 425
     },
-    "playableHeldStudies": 189,
+    "playableHeldStudies": 190,
     "excludedCheckpointStudies": 8,
-    "provisionalEventsWithoutCheckpointStudy": 236,
+    "provisionalEventsWithoutCheckpointStudy": 235,
     "approvedPanels": 0
   },
   "records": [
@@ -12328,6 +12328,100 @@
       },
       "durationSeconds": 8.5,
       "sourceUrl": "https://en.wikipedia.org/wiki/Fantastic_Four_(2005_film)#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "visualReview": {
+        "sha256": "0654b8d007ee5307e421799c9965abc46fb77019b258cfd43766547266f97200",
+        "status": "PROVISIONAL_COMPOSITION_REVIEW",
+        "observation": "A chess piece appears to vibrate on a park chessboard; the exact piece and characters remain unverified.",
+        "productionApproved": false
+      },
+      "id": "w60-s5",
+      "title": "A chess piece trembles",
+      "unit": "w60",
+      "pathId": "w60",
+      "pathTitle": "X-Men: The Last Stand",
+      "kind": "observation",
+      "location": "Park",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18zz/w60-s5.png",
+      "sha256": "0654b8d007ee5307e421799c9965abc46fb77019b258cfd43766547266f97200",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18zz/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame The trembling chess piece when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Park"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Establish the full composition, ease toward the trembling chess piece, then hold for the visitor. Crop only if the focal subject is visible.",
+        "reveal": "A chess piece trembles",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          7.0
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "mystery",
+        "file": "cinematic-audio/mystery.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "mystery-pad.wav",
+          "keys": "mystery-keys.wav",
+          "pulse": "mystery-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "method": "2D_STILL_CROP",
+        "status": "PROPOSED",
+        "focus": "A chess piece trembles",
+        "origin": [
+          0.52,
+          0.52
+        ],
+        "limits": {
+          "maxScale": 1.12,
+          "maxOffsetPercent": 0
+        },
+        "frames": [
+          {
+            "at": 0,
+            "scale": 1,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 0.6,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 1,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          }
+        ]
+      },
+      "durationSeconds": 7.0,
+      "sourceUrl": "https://en.wikipedia.org/wiki/X-Men:_The_Last_Stand#Plot",
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
     {
