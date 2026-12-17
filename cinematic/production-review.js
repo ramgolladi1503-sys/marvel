@@ -98,6 +98,7 @@
    row.append(element('p',st.id+' · '+st.role+' · '+st.limitations.join(' ')),
     link('Open geometric viewer',local(st.viewer)), ' · ', link('Browser evidence',local(st.evidence)));
    if(st.asset)row.append(' · ',link('GLB',local(st.asset)),' · ',link('Camera contract',local(st.camera)));
+   if(st.id==='throne-w18-1')row.append(' · ',link('Play valley to throne sequence',local('cinematic/sequences/w18-1/index.html')));
    if(st.states)row.append(' · ',link('State asset contract',local(st.states)));
    for(const frame of st.frames||[]){
     const button=element('button','Show WebGL '+frame.phase+' · '+frame.time+' s');

@@ -1,0 +1,60 @@
+{
+  "audio": {
+    "path": "docs/preproduction/cinematic-editorial-audio/w18-1.wav",
+    "sha256": "2224481d84f8dbbc89d6f45ca5c44e4178633a6bc2dbabfc9c6513b0cebdfaa4"
+  },
+  "eventId": "w18-1",
+  "status": "HOLD_EDITORIAL_PROPOSAL",
+  "transition": "cut",
+  "reason": "Separate exterior and ceremonial interior",
+  "shots": [
+    {
+      "label": "valley",
+      "study": "wakanda-w18-1-r4",
+      "duration": 2,
+      "railDuration": 3,
+      "files": {
+        "source.json": {
+          "path": "studies/wakanda-w18-1-r4/source.json",
+          "sha256": "4b7b3f57e4b92c6eeebd02bb4aaa5d8f2b664fdce633dd0151421fe97845970b"
+        },
+        "camera.json": {
+          "path": "studies/wakanda-w18-1-r4/camera.json",
+          "sha256": "fe1a024603fd45f9ffe516d0e445dff4f03cb41426dbd312baca200a22a548a6"
+        },
+        "webgl.json": {
+          "path": "studies/wakanda-w18-1-r4/webgl.json",
+          "sha256": "70a2da2c4d500dfc4b4a771f8a00dd57c2f5c7b1d112839059199cc1dcf7201f"
+        },
+        "webgl.glb": {
+          "path": "studies/wakanda-w18-1-r4/webgl.glb",
+          "sha256": "1ade17c96c27d77f2373a4351fb9b8fddbeb26fc0d68eeafc9a123eceddbe30c"
+        }
+      }
+    },
+    {
+      "label": "throne",
+      "study": "throne-w18-1",
+      "duration": 6.5,
+      "railDuration": 6,
+      "files": {
+        "source.json": {
+          "path": "studies/throne-w18-1/source.json",
+          "sha256": "4b7b3f57e4b92c6eeebd02bb4aaa5d8f2b664fdce633dd0151421fe97845970b"
+        },
+        "camera.json": {
+          "path": "studies/throne-w18-1/camera.json",
+          "sha256": "d6bdf2583bddda9d4b2df70b03cc87718c6aed8a58bf0093e33a1a09d92e606c"
+        },
+        "webgl.json": {
+          "path": "studies/throne-w18-1/webgl.json",
+          "sha256": "9e12db3621ba497789f938ed1929bda01966b3c9017b78cf1cbfcf831eb65038"
+        },
+        "webgl.glb": {
+          "path": "studies/throne-w18-1/webgl.glb",
+          "sha256": "a884c026d5482140fec39736224290c718258e5d1f45b1641be6c4f601df8db7"
+        }
+      }
+    }
+  ]
+}

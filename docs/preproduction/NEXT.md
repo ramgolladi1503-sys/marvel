@@ -50,3 +50,5 @@ For w18-11, verify the Oakland outreach location and source-specified participan
 Review r4 against the opening reference. The added meadow geometry improves surface detail, while the throne setting and character staging still require source review.
 
 For w18-1, connect the valley and throne studies with a reviewed transition and source-specific character staging. Validate the hall design against the shooting Bible before promotion.
+
+Review the valley-to-throne cut and its score with the source Bible. Reproduce with `python3 cinematic/sequences/w18-1/build.py --check` and the QA Python interpreter running `cinematic/sequences/w18-1/test_browser.py`.

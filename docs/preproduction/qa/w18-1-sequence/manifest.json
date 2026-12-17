@@ -1,0 +1,83 @@
+{
+  "status": "PASS",
+  "scope": "Geometry, framebuffer, camera, cut and reduced motion",
+  "sequenceManifestSha256": "8f2a4e40772692fa31504a732e44c8ecc95e33a6a2a317df08a6c7865b8f05a1",
+  "records": [
+    {
+      "device": "desktop",
+      "valley": {
+        "active": 0,
+        "time": 0,
+        "eye": [
+          87.24803569532023,
+          82.7492939036379,
+          126.76918022935344
+        ],
+        "triangles": 382398,
+        "glError": 0,
+        "soundEnabled": false,
+        "audioPlaying": false,
+        "visiblePixels": 310454,
+        "drawCalls": 20,
+        "frame": "docs/preproduction/qa/w18-1-sequence/desktop-valley.png",
+        "sha256": "6200d59b02d732b0e6e090de1b6c8093338212735a4c62616feb3917efd7be25"
+      },
+      "throne": {
+        "active": 1,
+        "time": 2,
+        "eye": [
+          9.378218645269277,
+          8.444683992042679,
+          19.414388364396476
+        ],
+        "triangles": 25472,
+        "glError": 0,
+        "soundEnabled": false,
+        "audioPlaying": false,
+        "visiblePixels": 310112,
+        "drawCalls": 7,
+        "frame": "docs/preproduction/qa/w18-1-sequence/desktop-throne.png",
+        "sha256": "788e9cbdff24c489f2519fec316c55ac13387262c2690d9f1f5e5dae7b3e6274"
+      },
+      "reducedMotion": false
+    },
+    {
+      "device": "mobile",
+      "valley": {
+        "active": 0,
+        "time": 0,
+        "eye": [
+          87.24803569532023,
+          82.7492939036379,
+          126.76918022935344
+        ],
+        "triangles": 382398,
+        "glError": 0,
+        "soundEnabled": false,
+        "audioPlaying": false,
+        "visiblePixels": 167448,
+        "drawCalls": 20,
+        "frame": "docs/preproduction/qa/w18-1-sequence/mobile-valley.png",
+        "sha256": "0b976f1ae38e4ee3f5e41fb16e46281bd4b5e4db7ed19dede4ec3107494574cf"
+      },
+      "throne": {
+        "active": 1,
+        "time": 2,
+        "eye": [
+          9.378218645269277,
+          8.444683992042679,
+          19.414388364396476
+        ],
+        "triangles": 25472,
+        "glError": 0,
+        "soundEnabled": false,
+        "audioPlaying": false,
+        "visiblePixels": 176943,
+        "drawCalls": 7,
+        "frame": "docs/preproduction/qa/w18-1-sequence/mobile-throne.png",
+        "sha256": "549f039ce15f6f17f4ecbcb733e9acd778baa7e565de0ca3fb4686096210dce4"
+      },
+      "reducedMotion": true
+    }
+  ]
+}

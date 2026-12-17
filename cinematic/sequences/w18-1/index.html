@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wakanda · valley to throne</title>
+<style>
+html,body{margin:0;height:100%;background:#050811;color:#eedbb2;font:16px system-ui}
+canvas{width:100%;height:100%;display:block}
+aside{position:absolute;top:12px;left:12px;padding:12px;background:#050811e8;border:1px solid #b39459;max-width:320px}
+button{background:#162337;color:inherit;border:1px solid #b39459;padding:8px;cursor:pointer}
+small,output{display:block;margin:5px 0}
+input{width:100%}
+</style>
+<canvas aria-label="Geometry-backed valley and throne sequence"></canvas>
+<aside><strong>Valley to throne · w18-1</strong>
+<small>Interpretive shots. Character performance remains unverified.</small>
+<button id="play">Play sequence</button> <button id="reset">Reset</button>
+<label>Sequence position <input id="seek" type="range" min="0" max="8.5" step=".05" value="0"></label>
+<button id="valley">Valley</button> <button id="throne">Throne</button>
+<output id="status" aria-live="polite">Loading</output>
+<button id="sound" aria-pressed="false">Sound off</button>
+<small>Cut between separately modeled spaces. Score is optional.</small>
+</aside>
+<script src="../../../renderer.js"></script><script src="sequence.js"></script>
+</html>
