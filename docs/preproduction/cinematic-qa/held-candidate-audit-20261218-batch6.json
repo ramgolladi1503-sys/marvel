@@ -1,0 +1,42 @@
+{
+  "scope": "Supplied visual review. Source fidelity and rights remain on hold.",
+  "packageManifest": "docs/preproduction/held-candidates/20261218-batch6/manifest.json",
+  "packageManifestSha256": "eb2f8ca609b67ce14e8b7600f144d5ac534958876bc5ce5e68fe34616cddd439",
+  "reviewSha256": "60a051a125119dcee2c6f46795e1d23e53abd95e21480cf656a5e09e792ee5b3",
+  "reviewFile": "docs/preproduction/cinematic-qa/visual-reviews/20261218-batch6.json",
+  "records": [
+    {
+      "eventId": "w52.1-s1",
+      "sha256": "156331cffd9e8fed7a1bf7c2e44058a8ef833ae7a61659acffd8efd74ba5fdfb",
+      "image": "docs/preproduction/cinematic-art/reviewed-20261218-batch6/diorama/w52.1-s1-156331cffd.png",
+      "disposition": "HOLD_SOURCE_FIDELITY_REVIEW",
+      "inspection": "Independent review: fully covered body and blank tag plausibly match event; no flags, national symbols, readable text, logos, watermark, or graphic detail. Morgue and staging interpretive; source fidelity and rights held.",
+      "approval": "NONE"
+    },
+    {
+      "eventId": "w46-s1",
+      "sha256": "71de119ae5441d69686c2dc6673bc7413fda56e2ca332fa247c86b98b16606b0",
+      "image": "docs/preproduction/cinematic-art/reviewed-20261218-batch6/diorama/w46-s1-71de119ae5.png",
+      "disposition": "HOLD_SOURCE_FIDELITY_REVIEW",
+      "inspection": "Independent review: calm spectral address plausibly fits source beat; no flag/national symbol, readable text, logo, watermark, gore, or actor likeness. Hall, ghost and staging interpretive; differs from provisional set_office; source fidelity and rights held.",
+      "approval": "NONE"
+    }
+  ],
+  "reviewRecords": [
+    {
+      "eventId": "w52.1-s1",
+      "sha256": "156331cffd9e8fed7a1bf7c2e44058a8ef833ae7a61659acffd8efd74ba5fdfb",
+      "decision": "ELIGIBLE_HOLD",
+      "flagReview": "PASS",
+      "inspection": "Independent review: fully covered body and blank tag plausibly match event; no flags, national symbols, readable text, logos, watermark, or graphic detail. Morgue and staging interpretive; source fidelity and rights held."
+    },
+    {
+      "eventId": "w46-s1",
+      "sha256": "71de119ae5441d69686c2dc6673bc7413fda56e2ca332fa247c86b98b16606b0",
+      "decision": "ELIGIBLE_HOLD",
+      "flagReview": "PASS",
+      "inspection": "Independent review: calm spectral address plausibly fits source beat; no flag/national symbol, readable text, logo, watermark, gore, or actor likeness. Hall, ghost and staging interpretive; differs from provisional set_office; source fidelity and rights held."
+    }
+  ],
+  "approval": "NONE"
+}
