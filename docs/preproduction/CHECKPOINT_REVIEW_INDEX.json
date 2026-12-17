@@ -8,9 +8,9 @@
       "neutralSlate": 1590,
       "provisional": 425
     },
-    "playableHeldStudies": 138,
+    "playableHeldStudies": 144,
     "excludedCheckpointStudies": 8,
-    "provisionalEventsWithoutCheckpointStudy": 287,
+    "provisionalEventsWithoutCheckpointStudy": 281,
     "approvedPanels": 0
   },
   "records": [
@@ -278,6 +278,100 @@
         ]
       },
       "durationSeconds": 8.5,
+      "sourceUrl": "https://en.wikipedia.org/wiki/The_Incredible_Hulk_(film)#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "visualReview": {
+        "sha256": "942d9b1892a8be3d7ac7169dc483cebceb4bf4d40455cb600bbd7e8a584b53bc",
+        "status": "PROVISIONAL_COMPOSITION_REVIEW",
+        "observation": "Two people look toward one another on campus. Their identities remain unverified.",
+        "productionApproved": false
+      },
+      "id": "w2-s3",
+      "title": "Betty recognizes the fugitive",
+      "unit": "w2",
+      "pathId": "w2",
+      "pathTitle": "The Incredible Hulk (film)",
+      "kind": "observation",
+      "location": "Campus",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18u/w2-s3.png",
+      "sha256": "942d9b1892a8be3d7ac7169dc483cebceb4bf4d40455cb600bbd7e8a584b53bc",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18u/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Betty recognition when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Campus"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Hold Betty recognition in context.",
+        "reveal": "Betty recognizes the fugitive",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          7.0
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "discovery",
+        "file": "cinematic-audio/discovery.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "discovery-pad.wav",
+          "keys": "discovery-keys.wav",
+          "pulse": "discovery-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "method": "2D_STILL_CROP",
+        "status": "PROPOSED",
+        "focus": "Betty recognizes the fugitive",
+        "origin": [
+          0.5,
+          0.42
+        ],
+        "limits": {
+          "maxScale": 1.12,
+          "maxOffsetPercent": 0
+        },
+        "frames": [
+          {
+            "at": 0,
+            "scale": 1,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 0.6,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 1,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          }
+        ]
+      },
+      "durationSeconds": 7.0,
       "sourceUrl": "https://en.wikipedia.org/wiki/The_Incredible_Hulk_(film)#Plot",
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
@@ -693,6 +787,100 @@
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
     {
+      "visualReview": {
+        "sha256": "a426a36bce4901909a737f60e99e712e2714fd1ab17fc2f8f1b111107e9e5761",
+        "status": "PROVISIONAL_COMPOSITION_REVIEW",
+        "observation": "Two men recognize one another in a factory. The transformed appearance remains unverified.",
+        "productionApproved": false
+      },
+      "id": "w5-s5",
+      "title": "Bucky recognizes the transformed Steve",
+      "unit": "w5",
+      "pathId": "w5",
+      "pathTitle": "Captain America: The First Avenger",
+      "kind": "observation",
+      "location": "Factory",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18u/w5-s5.png",
+      "sha256": "a426a36bce4901909a737f60e99e712e2714fd1ab17fc2f8f1b111107e9e5761",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18u/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Bucky recognition when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Factory"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Hold Bucky recognition in context.",
+        "reveal": "Bucky recognizes the transformed Steve",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          7.0
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "wonder",
+        "file": "cinematic-audio/wonder.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "wonder-pad.wav",
+          "keys": "wonder-keys.wav",
+          "pulse": "wonder-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "method": "2D_STILL_CROP",
+        "status": "PROPOSED",
+        "focus": "Bucky recognizes the transformed Steve",
+        "origin": [
+          0.5,
+          0.42
+        ],
+        "limits": {
+          "maxScale": 1.12,
+          "maxOffsetPercent": 0
+        },
+        "frames": [
+          {
+            "at": 0,
+            "scale": 1,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 0.6,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 1,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          }
+        ]
+      },
+      "durationSeconds": 7.0,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Captain_America:_The_First_Avenger#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
       "visualReview": null,
       "id": "w5-s7",
       "title": "The radio broadcast gives away the deception",
@@ -1011,6 +1199,100 @@
         "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
       },
       "durationSeconds": 8.5,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Thor:_The_Dark_World#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "visualReview": {
+        "sha256": "c4d5f5bcdd19b3a34785b19fbc512bde5420af2aecdd8c1c3b3c9d08015d0c5b",
+        "status": "PROVISIONAL_COMPOSITION_REVIEW",
+        "observation": "An object appears between glowing spatial rings. Its identity is unspecified in the source cue.",
+        "productionApproved": false
+      },
+      "id": "w8-s2",
+      "title": "A dropped object loops through space",
+      "unit": "w8",
+      "pathId": "w8",
+      "pathTitle": "Thor: The Dark World",
+      "kind": "observation",
+      "location": "Warehouse",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18u/w8-s2.png",
+      "sha256": "c4d5f5bcdd19b3a34785b19fbc512bde5420af2aecdd8c1c3b3c9d08015d0c5b",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18u/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Jane and falling object when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Warehouse"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Hold a wide view of Jane and falling object.",
+        "reveal": "A dropped object loops through space",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          7.0
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "wonder",
+        "file": "cinematic-audio/wonder.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "wonder-pad.wav",
+          "keys": "wonder-keys.wav",
+          "pulse": "wonder-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "method": "2D_STILL_CROP",
+        "status": "PROPOSED",
+        "focus": "A dropped object loops through space",
+        "origin": [
+          0.5,
+          0.42
+        ],
+        "limits": {
+          "maxScale": 1.12,
+          "maxOffsetPercent": 0
+        },
+        "frames": [
+          {
+            "at": 0,
+            "scale": 1,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 0.6,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 1,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          }
+        ]
+      },
+      "durationSeconds": 7.0,
       "sourceUrl": "https://en.wikipedia.org/wiki/Thor:_The_Dark_World#Plot",
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
@@ -1567,6 +1849,100 @@
       },
       "durationSeconds": 8.5,
       "sourceUrl": "https://en.wikipedia.org/wiki/Avengers:_Age_of_Ultron#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "visualReview": {
+        "sha256": "55c4b89eebbe7ed9d54f8c889c1d54e5f861a91806ee2bf5d96937deba90c236",
+        "status": "PROVISIONAL_COMPOSITION_REVIEW",
+        "observation": "A small and a large train carriage are visible. Character identity and the size change remain interpretive.",
+        "productionApproved": false
+      },
+      "id": "w12-s6",
+      "title": "A toy train changes size",
+      "unit": "w12",
+      "pathId": "w12",
+      "pathTitle": "Ant-Man (film)",
+      "kind": "observation",
+      "location": "Bedroom",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18u/w12-s6.png",
+      "sha256": "55c4b89eebbe7ed9d54f8c889c1d54e5f861a91806ee2bf5d96937deba90c236",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18u/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame train scale change when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Bedroom"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Hold a wide view of train scale change.",
+        "reveal": "A toy train changes size",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          7.0
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "wonder",
+        "file": "cinematic-audio/wonder.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "wonder-pad.wav",
+          "keys": "wonder-keys.wav",
+          "pulse": "wonder-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "method": "2D_STILL_CROP",
+        "status": "PROPOSED",
+        "focus": "A toy train changes size",
+        "origin": [
+          0.62,
+          0.43
+        ],
+        "limits": {
+          "maxScale": 1.12,
+          "maxOffsetPercent": 0
+        },
+        "frames": [
+          {
+            "at": 0,
+            "scale": 1,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 0.6,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 1,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          }
+        ]
+      },
+      "durationSeconds": 7.0,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ant-Man_(film)#Plot",
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
     {
@@ -4971,6 +5347,100 @@
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
     {
+      "visualReview": {
+        "sha256": "66491821c417cc0e35e39ff3257c657e3bb60ba18a85358005a349369faf7c2f",
+        "status": "PROVISIONAL_COMPOSITION_REVIEW",
+        "observation": "A family and travelers stand by a car. The key handoff is difficult to distinguish.",
+        "productionApproved": false
+      },
+      "id": "w32-s4",
+      "title": "A family lends the team a car",
+      "unit": "w32",
+      "pathId": "w32",
+      "pathTitle": "Guardians of the Galaxy Vol. 3",
+      "kind": "observation",
+      "location": "City",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18u/w32-s4.png",
+      "sha256": "66491821c417cc0e35e39ff3257c657e3bb60ba18a85358005a349369faf7c2f",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18u/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish a family lending the team a car.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "City"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Ease toward the exchange beside the car.",
+        "reveal": "A family lends the team a car",
+        "attentionAnchor": null,
+        "visitorAction": "Select the car to reveal the observation."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          8.5
+        ],
+        "direction": "Hold the family and team together.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "arrival",
+        "file": "cinematic-audio/arrival.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "arrival-pad.wav",
+          "keys": "arrival-keys.wav",
+          "pulse": "arrival-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "method": "2D_STILL_CROP",
+        "status": "PROPOSED",
+        "focus": "A family lends the team a car",
+        "origin": [
+          0.52,
+          0.42
+        ],
+        "limits": {
+          "maxScale": 1.12,
+          "maxOffsetPercent": 0
+        },
+        "frames": [
+          {
+            "at": 0,
+            "scale": 1,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 0.6,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 1,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          }
+        ]
+      },
+      "durationSeconds": 8.5,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_Vol._3#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
       "visualReview": null,
       "id": "w32-s5",
       "title": "Drax understands the children",
@@ -6797,6 +7267,100 @@
         "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
       },
       "durationSeconds": 7.0,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Hawkeye_(miniseries)#Episodes",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "visualReview": {
+        "sha256": "d757644446a35653a4832d95be0124bcbe0e8206b5a1d1b609d2a12eca0033fb",
+        "status": "PROVISIONAL_COMPOSITION_REVIEW",
+        "observation": "A coin is held above a listener’s open hand. Character identity remains unverified.",
+        "productionApproved": false
+      },
+      "id": "w42.4-s1",
+      "title": "Clint teaches a coin trick",
+      "unit": "w42.4",
+      "pathId": "w42.4",
+      "pathTitle": "Hawkeye • S1 E04 / Partners, Am I Right?",
+      "kind": "observation",
+      "location": "Apartment",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18u/w42.4-s1.png",
+      "sha256": "d757644446a35653a4832d95be0124bcbe0e8206b5a1d1b609d2a12eca0033fb",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18u/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Clint and Kate when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Apartment"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Hold Clint and Kate.",
+        "reveal": "Clint teaches a coin trick",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          8.5
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "arrival",
+        "file": "cinematic-audio/arrival.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "arrival-pad.wav",
+          "keys": "arrival-keys.wav",
+          "pulse": "arrival-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "method": "2D_STILL_CROP",
+        "status": "PROPOSED",
+        "focus": "Clint teaches a coin trick",
+        "origin": [
+          0.5,
+          0.4
+        ],
+        "limits": {
+          "maxScale": 1.12,
+          "maxOffsetPercent": 0
+        },
+        "frames": [
+          {
+            "at": 0,
+            "scale": 1,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 0.6,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 1,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          }
+        ]
+      },
+      "durationSeconds": 8.5,
       "sourceUrl": "https://en.wikipedia.org/wiki/Hawkeye_(miniseries)#Episodes",
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
