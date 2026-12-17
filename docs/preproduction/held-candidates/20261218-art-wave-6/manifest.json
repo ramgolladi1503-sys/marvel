@@ -1,0 +1,255 @@
+{
+  "scope": "Private candidate package; source fidelity, rights, and founder approval remain open.",
+  "records": [
+    {
+      "eventId": "w44.5-5",
+      "file": "w44.5-5.png",
+      "sha256": "a785ecca64997c8fe1c011f8848a253114af6528a37c2cade38569f4e1fd28e9",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "source": {
+        "id": "w44.5-5",
+        "unit": "w44.5",
+        "title": "Ms. Marvel • S1 E05 / Time and Again",
+        "kind": "recap",
+        "order": 5,
+        "observation_index": null,
+        "source_detail": "The veil opens",
+        "source_cue": null,
+        "source_page": 86,
+        "plot_source": "https://en.wikipedia.org/wiki/Ms._Marvel_(miniseries)#Episodes",
+        "location": "Location not supplied in source beat",
+        "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+        "model_status": "UNRESOLVED_LOCATION",
+        "primary_asset": null,
+        "related_props": [],
+        "other_associated_assets": [],
+        "manifest_asset_associations": [],
+        "preview": null,
+        "visible_set_policy": "Neutral production slate only; no location geometry or camera path asserted.",
+        "opening_frame": "Establish the pre-event context and keep a fixed landmark. Proposed context: Location not supplied in source beat.",
+        "camera_movement": "Move to a safe observation angle; after reveal compare proposed before/after states with matching pose. R5 blocking direction: Wide spatial orientation; measured arc around action marker, no invented choreography for “The veil opens”; reveal before/after state only when both assets exist.",
+        "hold_frame": "Hold on result; do not animate unsupported actions. Source focus: The veil opens.",
+        "atmosphere": "State change rather than continuous spectacle; no invented action audio.",
+        "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+        "exit_transition": "Next → w44.5-6. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination).",
+        "build_requirements": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+        "source_links": [
+          {
+            "target": "w44.5-6",
+            "relationship": "contributes_to",
+            "reason": null,
+            "target_unit": "w44.5",
+            "target_title": "Ms. Marvel • S1 E05 / Time and Again",
+            "gate": "current_title_permission",
+            "transition": "explicit labeled connection; no auto-travel"
+          }
+        ],
+        "next": "w44.5-6",
+        "previous": "w44.5-4",
+        "return": "w44.5",
+        "camera_blocking": {
+          "style": "Action / change",
+          "duration_seconds": 5.0,
+          "easing": "smoothstep",
+          "lens_fov_deg": 47,
+          "keyframes": [
+            {
+              "time": 0,
+              "azimuth_rad": 0.8,
+              "elevation_rad": 0.4,
+              "distance_radius": 2.3,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 3.25,
+              "azimuth_rad": -0.45,
+              "elevation_rad": 0.23,
+              "distance_radius": 1.45,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 5.0,
+              "azimuth_rad": -0.45,
+              "elevation_rad": 0.23,
+              "distance_radius": 1.45,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+          "reduced_motion": "Cut directly to final keyframe."
+        },
+        "shot_beats": [
+          {
+            "phase": "Establish",
+            "start": 0,
+            "end": 1.25
+          },
+          {
+            "phase": "Approach / focus",
+            "start": 1.25,
+            "end": 3.25
+          },
+          {
+            "phase": "Hold for visitor",
+            "start": 3.25,
+            "end": 5.0
+          }
+        ],
+        "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+        "camera_executable_status": "NO_MODEL_NO_CAMERA_EXECUTION",
+        "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+        "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+        "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+        "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+      },
+      "existingArtworkSha256": [],
+      "replacementReviewRequired": false,
+      "prompt": "Stylized 3D diorama study, isolated neutral-slate opening state, floating circular cutaway platform, crisp cyan and gold rim, pure #050811, no people, location, text, logo, flag, national symbol, copied frame, or exact franchise design.",
+      "visualReview": "Independent visual review: abstract veil or passage on a cyan-and-gold diorama platform. No flags, readable text, or logos; no location asserted. Veil design and staging are interpretive. Hold for source fidelity; not production-approved.",
+      "limitations": "Interpretive candidate only. No source fidelity, rights, or founder approval.",
+      "checkpoint": "next-art-wave-20261218-w44.5-5",
+      "status": "CANDIDATE_REVIEW_REQUIRED",
+      "approval": "NONE"
+    },
+    {
+      "eventId": "w49.6-2",
+      "file": "w49.6-2.png",
+      "sha256": "40901025badc0ee818d7d5e93e4874739b0bbef6c9855eafc77303e1eeb86b92",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "source": {
+        "id": "w49.6-2",
+        "unit": "w49.6",
+        "title": "Loki • S2 E06 / Glorious Purpose",
+        "kind": "recap",
+        "order": 2,
+        "observation_index": null,
+        "source_detail": "Victor finally launches the device",
+        "source_cue": null,
+        "source_page": 110,
+        "plot_source": "https://en.wikipedia.org/wiki/Loki_season_2#Episodes",
+        "location": "Location not supplied in source beat",
+        "direction_status": "INDIVIDUALLY_AUTHORED_PROPOSAL",
+        "model_status": "UNRESOLVED_LOCATION",
+        "primary_asset": null,
+        "related_props": [],
+        "other_associated_assets": [],
+        "manifest_asset_associations": [],
+        "preview": null,
+        "visible_set_policy": "Neutral production slate only; no location geometry or camera path asserted.",
+        "opening_frame": "Keep neutral device stage; exact location not supplied in beat.",
+        "camera_movement": "Push toward the device marker and reveal launch; avoid asserting a specific machine model.",
+        "hold_frame": "Hold on the stated discovery or consequence, then wait for an explicit visitor action.",
+        "atmosphere": "Restrained material illumination; no copied audio.",
+        "visitor_action": "Click launch; Next returns to Loom growth context.",
+        "exit_transition": "Next → w49.6-3. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination).",
+        "build_requirements": "Verify device, setting and actor pose.",
+        "source_links": [
+          {
+            "target": "w49.6-3",
+            "relationship": "next_in_recap",
+            "reason": null,
+            "target_unit": "w49.6",
+            "target_title": "Loki • S2 E06 / Glorious Purpose",
+            "gate": "current_title_permission",
+            "transition": "explicit labeled connection; no auto-travel"
+          }
+        ],
+        "next": "w49.6-3",
+        "previous": "w49.6-1",
+        "return": "w49.6",
+        "camera_blocking": {
+          "style": "Artifact / mechanism",
+          "duration_seconds": 4.0,
+          "easing": "smoothstep",
+          "lens_fov_deg": 47,
+          "keyframes": [
+            {
+              "time": 0,
+              "azimuth_rad": 0.65,
+              "elevation_rad": 0.38,
+              "distance_radius": 2.4,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 2.6,
+              "azimuth_rad": 0.22,
+              "elevation_rad": 0.22,
+              "distance_radius": 1.18,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 4.0,
+              "azimuth_rad": 0.22,
+              "elevation_rad": 0.22,
+              "distance_radius": 1.18,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+          "reduced_motion": "Cut directly to final keyframe."
+        },
+        "shot_beats": [
+          {
+            "phase": "Establish",
+            "start": 0,
+            "end": 1.0
+          },
+          {
+            "phase": "Approach / focus",
+            "start": 1.0,
+            "end": 2.6
+          },
+          {
+            "phase": "Hold for visitor",
+            "start": 2.6,
+            "end": 4.0
+          }
+        ],
+        "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+        "camera_executable_status": "NO_MODEL_NO_CAMERA_EXECUTION",
+        "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+        "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+        "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+        "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+      },
+      "existingArtworkSha256": [],
+      "replacementReviewRequired": false,
+      "prompt": "Stylized 3D digital diorama node: abstract unbranded mechanical device core activating and launching a narrow column of light upward. Floating circular cutaway platform, cyan and gold glowing rim, pure #050811 dark background, sculpted cinematic geometry. No person, recognizable franchise design, room, location, text, logos, flags, national symbols, runes or watermark.",
+      "visualReview": "Independent visual review: abstract device core with a light beam on a cyan-and-gold circular diorama. No flags, national symbols, readable text, or logos; no location asserted. Device design and launch state are interpretive. Hold for source fidelity; not production-approved.",
+      "limitations": "Interpretive artifact and launch-state study only; device design, staging and exact launch appearance are unverified. No source-frame, rights or founder approval.",
+      "checkpoint": "next-art-wave-20261218-w49.6-2",
+      "status": "CANDIDATE_REVIEW_REQUIRED",
+      "approval": "NONE"
+    }
+  ]
+}
