@@ -8,9 +8,9 @@
       "neutralSlate": 1590,
       "provisional": 425
     },
-    "playableHeldStudies": 111,
+    "playableHeldStudies": 115,
     "excludedCheckpointStudies": 8,
-    "provisionalEventsWithoutCheckpointStudy": 314,
+    "provisionalEventsWithoutCheckpointStudy": 310,
     "approvedPanels": 0
   },
   "records": [
@@ -2491,6 +2491,94 @@
       },
       "durationSeconds": 8.5,
       "sourceUrl": "https://en.wikipedia.org/wiki/Eternals_(film)#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "id": "w27-s3",
+      "title": "The visitors compare histories",
+      "unit": "w27",
+      "pathId": "w27",
+      "pathTitle": "Spider-Man: No Way Home",
+      "kind": "observation",
+      "location": "Basement",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18o/w27-s3.png",
+      "sha256": "3dab67321d5bfe7180b4a2106c639bc11c20ddae8ac5902f964e47d6b0904a5c",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18o/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame the visitors’ exchange when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Basement"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Hold the basement group, ease toward the speaking visitor",
+        "reveal": "The visitors compare histories",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          8.5
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "arrival",
+        "file": "cinematic-audio/arrival.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "arrival-pad.wav",
+          "keys": "arrival-keys.wav",
+          "pulse": "arrival-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "method": "2D_STILL_CROP",
+        "status": "PROPOSED",
+        "focus": "The visitors compare histories",
+        "origin": [
+          0.5,
+          0.44
+        ],
+        "limits": {
+          "maxScale": 1.12,
+          "maxOffsetPercent": 0
+        },
+        "frames": [
+          {
+            "at": 0,
+            "scale": 1,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 0.6,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 1,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          }
+        ]
+      },
+      "durationSeconds": 8.5,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Spider-Man:_No_Way_Home#Plot",
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
     {
@@ -5609,6 +5697,94 @@
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
     {
+      "id": "w51.5-s1",
+      "title": "A report discusses the mayoralty",
+      "unit": "w51.5",
+      "pathId": "w51.5",
+      "pathTitle": "Echo • S1 E05 / Maya",
+      "kind": "observation",
+      "location": "Aircraft",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18o/w51.5-s1.png",
+      "sha256": "3119579a18d85115b7d0d9ed982f6aba9c4ee470f4655219fc207ad74826bdfd",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18o/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame election report context when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Aircraft"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Hold election report context in context.",
+        "reveal": "A report discusses the mayoralty",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          7.0
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "transition",
+        "file": "cinematic-audio/transition.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "transition-pad.wav",
+          "keys": "transition-keys.wav",
+          "pulse": "transition-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "method": "2D_STILL_CROP",
+        "status": "PROPOSED",
+        "focus": "A report discusses the mayoralty",
+        "origin": [
+          0.52,
+          0.4
+        ],
+        "limits": {
+          "maxScale": 1.12,
+          "maxOffsetPercent": 0
+        },
+        "frames": [
+          {
+            "at": 0,
+            "scale": 1,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 0.6,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 1,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          }
+        ]
+      },
+      "durationSeconds": 7.0,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Echo_(miniseries)#Episodes",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
       "id": "w53.8-s1",
       "title": "Matt dances with Vanessa",
       "unit": "w53.8",
@@ -8403,6 +8579,94 @@
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
     {
+      "id": "what1.9-s1",
+      "title": "The Watcher briefs the team",
+      "unit": "what1.9",
+      "pathId": "what1.9",
+      "pathTitle": "What If...? • S1 E09 / What If... The Watcher Broke His Oath?",
+      "kind": "observation",
+      "location": "Pub",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18o/what1.9-s1.png",
+      "sha256": "411d4375d358d97248d4382cba79e279f908d6f48321ca245857527601fa203a",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18o/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Full composition when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Pub"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Hold the full composition. Ease toward a visible response only after the image has been reviewed.",
+        "reveal": "The Watcher briefs the team",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          7.0
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "discovery",
+        "file": "cinematic-audio/discovery.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "discovery-pad.wav",
+          "keys": "discovery-keys.wav",
+          "pulse": "discovery-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "method": "2D_STILL_CROP",
+        "status": "PROPOSED",
+        "focus": "The Watcher briefs the team",
+        "origin": [
+          0.5,
+          0.4
+        ],
+        "limits": {
+          "maxScale": 1.12,
+          "maxOffsetPercent": 0
+        },
+        "frames": [
+          {
+            "at": 0,
+            "scale": 1,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 0.6,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 1,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          }
+        ]
+      },
+      "durationSeconds": 7.0,
+      "sourceUrl": "https://en.wikipedia.org/wiki/What_If...%3F_season_1#Episodes",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
       "id": "what2.2-s1",
       "title": "Hope plays music for Peter",
       "unit": "what2.2",
@@ -8471,6 +8735,94 @@
       },
       "durationSeconds": 7.0,
       "sourceUrl": "https://en.wikipedia.org/wiki/What_If...%3F_season_2#Episodes",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "id": "what3.8-s1",
+      "title": "The Watcher answers his peers",
+      "unit": "what3.8",
+      "pathId": "what3.8",
+      "pathTitle": "What If...? • S3 E08 / What If... What If?",
+      "kind": "observation",
+      "location": "Tribunal",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18o/what3.8-s1.png",
+      "sha256": "18c25fe9b88f207be64856f6cd6a5a7767e7d5a2a697c0717bf6d35d2258df07",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18o/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Full composition when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Tribunal"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Hold the full composition. Ease toward a visible response only after the image has been reviewed.",
+        "reveal": "The Watcher answers his peers",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          7.0
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "discovery",
+        "file": "cinematic-audio/discovery.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "discovery-pad.wav",
+          "keys": "discovery-keys.wav",
+          "pulse": "discovery-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "method": "2D_STILL_CROP",
+        "status": "PROPOSED",
+        "focus": "The Watcher answers his peers",
+        "origin": [
+          0.5,
+          0.4
+        ],
+        "limits": {
+          "maxScale": 1.12,
+          "maxOffsetPercent": 0
+        },
+        "frames": [
+          {
+            "at": 0,
+            "scale": 1,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 0.6,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 1,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          }
+        ]
+      },
+      "durationSeconds": 7.0,
+      "sourceUrl": "https://en.wikipedia.org/wiki/What_If...%3F_season_3#Episodes",
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     }
   ],
