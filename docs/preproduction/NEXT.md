@@ -54,3 +54,5 @@ For w18-1, connect the valley and throne studies with a reviewed transition and 
 Review the valley-to-throne cut and its score with the source Bible. Reproduce with `python3 cinematic/sequences/w18-1/build.py --check` and the QA Python interpreter running `cinematic/sequences/w18-1/test_browser.py`.
 
 Run the shared browser test with `cinematic/sequences/test_browser.py w6-8` or `w18-1` using the QA Python interpreter. Rebuild each sequence manifest with its local `build.py` after changing source geometry.
+
+Reproduce the Asgard matched-state sequence with `python3 cinematic/sequences/w4-9/build.py --check` and the QA interpreter running `cinematic/sequences/test_browser.py w4-9`.

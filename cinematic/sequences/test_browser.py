@@ -12,7 +12,7 @@ from playwright.sync_api import sync_playwright
 ROOT = Path(__file__).resolve().parents[2]
 import argparse
 parser = argparse.ArgumentParser()
-parser.add_argument('sequence', choices=['w18-1', 'w6-8'])
+parser.add_argument('sequence', choices=['w18-1', 'w6-8', 'w4-9'])
 args = parser.parse_args()
 HERE = Path(__file__).resolve().parent / args.sequence
 OUT = ROOT / 'docs/preproduction/qa' / (args.sequence + '-sequence')
@@ -31,7 +31,8 @@ def run():
     thread.start()
     base = f'http://127.0.0.1:{server.server_port}/cinematic/sequences/{args.sequence}/'
     records = []
-    labels = ('valley', 'throne') if args.sequence == 'w18-1' else ('city', 'portal')
+    labels = {'w18-1': ('valley', 'throne'), 'w6-8': ('city', 'portal'),
+              'w4-9': ('intact', 'changed')}[args.sequence]
     try:
         with sync_playwright() as pw:
             browser = pw.chromium.launch(executable_path=CHROME, headless=True,
@@ -68,9 +69,16 @@ def run():
                     page.locator('#seek').fill('1')
                     page.wait_for_function('sequenceState().time === 1')
                     assert page.evaluate('sequenceState().eye') != first['eye']
+                    if args.sequence == 'w4-9':
+                        page.locator('#seek').fill('2.95')
+                        page.wait_for_function('sequenceState().time === 2.95')
+                        before_cut = page.evaluate('sequenceState().eye')
                     page.locator('#shot1').click()
                     page.wait_for_function('sequenceState().active === 1', timeout=60000)
                     second = capture(labels[1], 1)
+                    if args.sequence == 'w4-9':
+                        assert sum((a-b)**2 for a,b in zip(before_cut, second['eye'])) ** .5 < .1
+
                     has_sound = args.sequence == 'w18-1'
                     if has_sound:
                         page.locator('#sound').click()

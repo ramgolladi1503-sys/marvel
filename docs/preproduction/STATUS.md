@@ -46,3 +46,5 @@ The w18-1 throne hall now provides an additional editable ceremonial setting and
 The [valley-to-throne sequence](../../cinematic/sequences/w18-1/index.html) cuts between two geometry-backed studies, with an optional source-timed score. Desktop and mobile browser evidence is in [the sequence manifest](qa/w18-1-sequence/manifest.json). This remains an editorial proposal. Character staging and visual approval are open.
 
 The shared sequence player also supports the [New York continuation](../../cinematic/sequences/w6-8/index.html). Its source-declared next link, geometry and camera cuts passed [desktop and mobile checks](qa/w6-8-sequence/manifest.json). Action staging and sound remain unapproved.
+
+The [Asgard comparison](../../cinematic/sequences/w4-9/index.html) cuts between the two stored geometry states at the same camera pose. [Browser evidence](qa/w4-9-sequence/manifest.json) verifies the matched pose and mobile reduced-motion controls. The intervening action remains unstaged.

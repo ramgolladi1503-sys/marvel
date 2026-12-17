@@ -1,0 +1,83 @@
+{
+  "status": "PASS",
+  "scope": "Geometry, framebuffer, camera, cut and reduced motion",
+  "sequenceManifestSha256": "ad90abb0880ae55a4c922b883d40881286a6b85bc884794fd4b49db20c6050ee",
+  "records": [
+    {
+      "device": "desktop",
+      "intact": {
+        "active": 0,
+        "time": 0,
+        "eye": [
+          12.059132575988768,
+          11.658860921859741,
+          20.073484897613525
+        ],
+        "triangles": 272636,
+        "glError": 0,
+        "soundEnabled": false,
+        "audioPlaying": false,
+        "visiblePixels": 460838,
+        "drawCalls": 49,
+        "frame": "docs/preproduction/qa/w4-9-sequence/desktop-intact.png",
+        "sha256": "ea70770adf17a5a4ca0957f01d3b651179356f4af139195859067d3b0686a6b0"
+      },
+      "changed": {
+        "active": 1,
+        "time": 3,
+        "eye": [
+          7.05913257598877,
+          6.658860921859741,
+          16.073484897613525
+        ],
+        "triangles": 272212,
+        "glError": 0,
+        "soundEnabled": false,
+        "audioPlaying": false,
+        "visiblePixels": 714056,
+        "drawCalls": 49,
+        "frame": "docs/preproduction/qa/w4-9-sequence/desktop-changed.png",
+        "sha256": "092c71e7b695ef3dde3ca2796ffaade6df3b1382075c9f31ddcf36a608b61085"
+      },
+      "reducedMotion": false
+    },
+    {
+      "device": "mobile",
+      "intact": {
+        "active": 0,
+        "time": 0,
+        "eye": [
+          12.059132575988768,
+          11.658860921859741,
+          20.073484897613525
+        ],
+        "triangles": 272636,
+        "glError": 0,
+        "soundEnabled": false,
+        "audioPlaying": false,
+        "visiblePixels": 238556,
+        "drawCalls": 49,
+        "frame": "docs/preproduction/qa/w4-9-sequence/mobile-intact.png",
+        "sha256": "0eab7fa978912d3d2f51a74da5daf1a2b0516ca7e763bf3f7893ab23f069f18d"
+      },
+      "changed": {
+        "active": 1,
+        "time": 3,
+        "eye": [
+          7.05913257598877,
+          6.658860921859741,
+          16.073484897613525
+        ],
+        "triangles": 272212,
+        "glError": 0,
+        "soundEnabled": false,
+        "audioPlaying": false,
+        "visiblePixels": 274740,
+        "drawCalls": 49,
+        "frame": "docs/preproduction/qa/w4-9-sequence/mobile-changed.png",
+        "sha256": "0e3ffbb20f1fcbd10911d77165dd8ee31525e95390ca5598579aa3d79267ccd6"
+      },
+      "reducedMotion": true
+    }
+  ]
+}

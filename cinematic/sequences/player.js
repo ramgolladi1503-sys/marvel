@@ -55,7 +55,7 @@ function draw(){
  const {rail,center,radius}=current;
  const shot=manifest.shots[active];
  const elapsed=Math.max(0,Math.min(shot.duration,time-(active?cut:0)));
- const local=elapsed/shot.duration*shot.railDuration;
+ const local=(shot.railStart||0)+elapsed/shot.duration*shot.railDuration;
  let i=rail.keys.findIndex(k=>k.time>=local);i=Math.max(1,i);
  const a=rail.keys[i-1],b=rail.keys[i];
  let u=Math.max(0,Math.min(1,(local-a.time)/(b.time-a.time)));u=u*u*(3-2*u);
