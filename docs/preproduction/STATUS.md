@@ -37,4 +37,4 @@ Screens 19 and 20 now use the source-ordered rail and declared relationships. Cr
 
 Screen 33 restores a saved camera frame within the current study session. Screen 35 uses a permission-gated spatial preview with a collapsible action sheet. The scene preview browser test verifies restoration on desktop and mobile.
 
-The held outreach study w18-11 adds an editable civic pavilion and a source-gated inspection point. Its browser capture and camera restoration passed. The location and ceremony remain interpretive and unapproved.
+The held outreach study w18-11 now uses a low-rise Oakland community exterior with masonry, glazing, courtyard planting and an entrance inspection point. The source specifies Oakland outreach. The building design and performances remain unverified.
