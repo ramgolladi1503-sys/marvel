@@ -8,9 +8,9 @@
       "neutralSlate": 1590,
       "provisional": 425
     },
-    "playableHeldStudies": 125,
+    "playableHeldStudies": 133,
     "excludedCheckpointStudies": 8,
-    "provisionalEventsWithoutCheckpointStudy": 300,
+    "provisionalEventsWithoutCheckpointStudy": 292,
     "approvedPanels": 0
   },
   "records": [
@@ -100,6 +100,94 @@
       },
       "durationSeconds": 8.5,
       "sourceUrl": "https://en.wikipedia.org/wiki/Iron_Man_(2008_film)#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "id": "w2-s1",
+      "title": "Bruce counts days without incident",
+      "unit": "w2",
+      "pathId": "w2",
+      "pathTitle": "The Incredible Hulk (film)",
+      "kind": "observation",
+      "location": "Factory",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18r/w2-s1.png",
+      "sha256": "c154715a1142cca9f56c5f23aff0220b2524b23f587666e70f96050dd74c778d",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18r/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Bruce calendar when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Factory"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Hold a wide view of Bruce calendar.",
+        "reveal": "Bruce counts days without incident",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          8.5
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "reflection",
+        "file": "cinematic-audio/reflection.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "reflection-pad.wav",
+          "keys": "reflection-keys.wav",
+          "pulse": "reflection-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "method": "2D_STILL_CROP",
+        "status": "PROPOSED",
+        "focus": "Bruce counts days without incident",
+        "origin": [
+          0.57,
+          0.42
+        ],
+        "limits": {
+          "maxScale": 1.12,
+          "maxOffsetPercent": 0
+        },
+        "frames": [
+          {
+            "at": 0,
+            "scale": 1,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 0.6,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 1,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          }
+        ]
+      },
+      "durationSeconds": 8.5,
+      "sourceUrl": "https://en.wikipedia.org/wiki/The_Incredible_Hulk_(film)#Plot",
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
     {
@@ -350,6 +438,94 @@
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
     {
+      "id": "w4-s6",
+      "title": "Loki lies about Odin",
+      "unit": "w4",
+      "pathId": "w4",
+      "pathTitle": "Thor (film)",
+      "kind": "observation",
+      "location": "Hospital room",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18r/w4-s6.png",
+      "sha256": "a31f2a81681e61f5b183c7695543a35df5516c621b09afe152a528ff3536fbd2",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18r/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Loki and Thor when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Hospital room"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Hold a wide view of Loki and Thor.",
+        "reveal": "Loki lies about Odin",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          7.0
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "mystery",
+        "file": "cinematic-audio/mystery.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "mystery-pad.wav",
+          "keys": "mystery-keys.wav",
+          "pulse": "mystery-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "method": "2D_STILL_CROP",
+        "status": "PROPOSED",
+        "focus": "Loki lies about Odin",
+        "origin": [
+          0.5,
+          0.43
+        ],
+        "limits": {
+          "maxScale": 1.12,
+          "maxOffsetPercent": 0
+        },
+        "frames": [
+          {
+            "at": 0,
+            "scale": 1,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 0.6,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 1,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          }
+        ]
+      },
+      "durationSeconds": 7.0,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Thor_(film)#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
       "id": "w5-s3",
       "title": "Steve lowers the flagpole",
       "unit": "w5",
@@ -478,6 +654,94 @@
         "origin": [
           0.5,
           0.35
+        ],
+        "limits": {
+          "maxScale": 1.12,
+          "maxOffsetPercent": 0
+        },
+        "frames": [
+          {
+            "at": 0,
+            "scale": 1,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 0.6,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 1,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          }
+        ]
+      },
+      "durationSeconds": 7.0,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Captain_America:_The_First_Avenger#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "id": "w5-s7",
+      "title": "The radio broadcast gives away the deception",
+      "unit": "w5",
+      "pathId": "w5",
+      "pathTitle": "Captain America: The First Avenger",
+      "kind": "observation",
+      "location": "Bedroom",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18r/w5-s7.png",
+      "sha256": "c23900b165aca21ea246680cf909a8ee3c986ec4e54208b0773d27081401347d",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18r/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame radio listeners when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Bedroom"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Hold a wide view of radio listeners.",
+        "reveal": "The radio broadcast gives away the deception",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          7.0
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "mystery",
+        "file": "cinematic-audio/mystery.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "mystery-pad.wav",
+          "keys": "mystery-keys.wav",
+          "pulse": "mystery-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "method": "2D_STILL_CROP",
+        "status": "PROPOSED",
+        "focus": "The radio broadcast gives away the deception",
+        "origin": [
+          0.55,
+          0.42
         ],
         "limits": {
           "maxScale": 1.12,
@@ -1128,6 +1392,94 @@
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
     {
+      "id": "w10-s7",
+      "title": "Peter opens his mother’s gift",
+      "unit": "w10",
+      "pathId": "w10",
+      "pathTitle": "Guardians of the Galaxy (film)",
+      "kind": "observation",
+      "location": "Cabin",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18r/w10-s7.png",
+      "sha256": "4d9e4d0d3014a106e68e64b1eff9bd2c13f613ce4bd0b7c9bb3143275ea91b99",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18r/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Peter gift when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Cabin"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Hold a wide view of Peter gift.",
+        "reveal": "Peter opens his mother’s gift",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          7.0
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "wonder",
+        "file": "cinematic-audio/wonder.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "wonder-pad.wav",
+          "keys": "wonder-keys.wav",
+          "pulse": "wonder-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "method": "2D_STILL_CROP",
+        "status": "PROPOSED",
+        "focus": "Peter opens his mother’s gift",
+        "origin": [
+          0.5,
+          0.43
+        ],
+        "limits": {
+          "maxScale": 1.12,
+          "maxOffsetPercent": 0
+        },
+        "frames": [
+          {
+            "at": 0,
+            "scale": 1,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 0.6,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 1,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          }
+        ]
+      },
+      "durationSeconds": 7.0,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_(film)#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
       "id": "w11-s4",
       "title": "The team meets Clint’s family",
       "unit": "w11",
@@ -1534,6 +1886,182 @@
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
     {
+      "id": "w16-s1",
+      "title": "Peter leaves academic practice",
+      "unit": "w16",
+      "pathId": "w16",
+      "pathTitle": "Spider-Man: Homecoming",
+      "kind": "observation",
+      "location": "School",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18r/w16-s1.png",
+      "sha256": "674149ffc848446d295accedc170de8c40d1abb1c03b9612e4381ed32bec194a",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18r/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame school corridor when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "School"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Hold the school context, follow Peter only if visible",
+        "reveal": "Peter leaves academic practice",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          7.0
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "transition",
+        "file": "cinematic-audio/transition.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "transition-pad.wav",
+          "keys": "transition-keys.wav",
+          "pulse": "transition-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "method": "2D_STILL_CROP",
+        "status": "PROPOSED",
+        "focus": "Peter leaves academic practice",
+        "origin": [
+          0.6,
+          0.42
+        ],
+        "limits": {
+          "maxScale": 1.12,
+          "maxOffsetPercent": 0
+        },
+        "frames": [
+          {
+            "at": 0,
+            "scale": 1,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 0.6,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 1,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          }
+        ]
+      },
+      "durationSeconds": 7.0,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Spider-Man:_Homecoming#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "id": "w16-s2",
+      "title": "Ned drops a model",
+      "unit": "w16",
+      "pathId": "w16",
+      "pathTitle": "Spider-Man: Homecoming",
+      "kind": "observation",
+      "location": "Bedroom",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18r/w16-s2.png",
+      "sha256": "095d2ef43b4ee93a24889ab23066442ce7c3786b5baebdca891494bb282791da",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18r/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Ned and the model when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Bedroom"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Frame the model area, ease toward Ned’s reaction",
+        "reveal": "Ned drops a model",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          7.0
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "mystery",
+        "file": "cinematic-audio/mystery.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "mystery-pad.wav",
+          "keys": "mystery-keys.wav",
+          "pulse": "mystery-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "method": "2D_STILL_CROP",
+        "status": "PROPOSED",
+        "focus": "Ned drops a model",
+        "origin": [
+          0.52,
+          0.45
+        ],
+        "limits": {
+          "maxScale": 1.12,
+          "maxOffsetPercent": 0
+        },
+        "frames": [
+          {
+            "at": 0,
+            "scale": 1,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 0.6,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 1,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          }
+        ]
+      },
+      "durationSeconds": 7.0,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Spider-Man:_Homecoming#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
       "id": "w16-s4",
       "title": "Peter catches the elevator",
       "unit": "w16",
@@ -1760,6 +2288,94 @@
         ]
       },
       "durationSeconds": 7.0,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Thor:_Ragnarok#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "id": "w17-s3",
+      "title": "Strange refills Thor’s drink",
+      "unit": "w17",
+      "pathId": "w17",
+      "pathTitle": "Thor: Ragnarok",
+      "kind": "observation",
+      "location": "Sanctum",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18r/w17-s3.png",
+      "sha256": "ac2a1e538f0619df3c025914d1743e4d94ce3d39ed836ccc701ea132a1d9b494",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18r/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Thor and Strange when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Sanctum"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Hold the conversation, favor the shared table",
+        "reveal": "Strange refills Thor’s drink",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          8.5
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "arrival",
+        "file": "cinematic-audio/arrival.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "arrival-pad.wav",
+          "keys": "arrival-keys.wav",
+          "pulse": "arrival-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "method": "2D_STILL_CROP",
+        "status": "PROPOSED",
+        "focus": "Strange refills Thor’s drink",
+        "origin": [
+          0.5,
+          0.43
+        ],
+        "limits": {
+          "maxScale": 1.12,
+          "maxOffsetPercent": 0
+        },
+        "frames": [
+          {
+            "at": 0,
+            "scale": 1,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 0.6,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 1,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          }
+        ]
+      },
+      "durationSeconds": 8.5,
       "sourceUrl": "https://en.wikipedia.org/wiki/Thor:_Ragnarok#Plot",
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
@@ -2389,6 +3005,94 @@
         "origin": [
           0.54,
           0.44
+        ],
+        "limits": {
+          "maxScale": 1.12,
+          "maxOffsetPercent": 0
+        },
+        "frames": [
+          {
+            "at": 0,
+            "scale": 1,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 0.6,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 1,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          }
+        ]
+      },
+      "durationSeconds": 7.0,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Captain_Marvel_(film)#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "id": "w21-s5",
+      "title": "Monica chooses new colours",
+      "unit": "w21",
+      "pathId": "w21",
+      "pathTitle": "Captain Marvel (film)",
+      "kind": "observation",
+      "location": "Farmhouse",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18r/w21-s5.png",
+      "sha256": "6121f972268845ebb78133e2f8239b760a9a05934c0eb16d1cb14ea687cf051c",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18r/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Monica’s choice when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Farmhouse"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Hold the farmhouse context, approach Monica’s expression",
+        "reveal": "Monica chooses new colours",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          7.0
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "wonder",
+        "file": "cinematic-audio/wonder.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "wonder-pad.wav",
+          "keys": "wonder-keys.wav",
+          "pulse": "wonder-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "method": "2D_STILL_CROP",
+        "status": "PROPOSED",
+        "focus": "Monica chooses new colours",
+        "origin": [
+          0.5,
+          0.43
         ],
         "limits": {
           "maxScale": 1.12,
