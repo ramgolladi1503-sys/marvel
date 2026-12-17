@@ -40,3 +40,15 @@ held studies and updates the framing and review notes. It does not grant
 production approval. Rebuild the index and run browser QA after importing.
 The import uses the existing review-import lock. To undo a committed batch,
 revert its commit and rebuild the index.
+
+## Screen navigation verification
+
+The private review viewer can be checked for every declared choice at both
+frame sizes. This verifies emitted edge IDs and loaded destinations. It does
+not verify production transitions, permissions or founder approval.
+
+    python3 cinematic/test_screen_navigation_browser.py --output docs/preproduction/qa/SCREEN_NAVIGATION_BROWSER.json
+
+The command requires Playwright and Chrome. Set `CHROME_PATH` to a Chrome
+executable if it is installed elsewhere. A failed choice is recorded in the
+report and causes a nonzero exit.

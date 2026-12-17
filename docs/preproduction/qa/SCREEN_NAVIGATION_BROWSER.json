@@ -1,0 +1,2146 @@
+{
+  "scope": "Private screen review navigation only",
+  "productionApproval": false,
+  "results": [
+    {
+      "device": "desktop",
+      "screen": "01",
+      "edge": "01-01",
+      "expected": "02",
+      "observed": "02",
+      "emitted": "01-01",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "01",
+      "edge": "01-02",
+      "expected": "03",
+      "observed": "03",
+      "emitted": "01-02",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "02",
+      "edge": "02-01",
+      "expected": "03",
+      "observed": "03",
+      "emitted": "02-01",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "02",
+      "edge": "02-02",
+      "expected": "03",
+      "observed": "03",
+      "emitted": "02-02",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "03",
+      "edge": "03-01",
+      "expected": "06",
+      "observed": "06",
+      "emitted": "03-01",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "03",
+      "edge": "03-02",
+      "expected": "04",
+      "observed": "04",
+      "emitted": "03-02",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "03",
+      "edge": "03-03",
+      "expected": "04",
+      "observed": "04",
+      "emitted": "03-03",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "03",
+      "edge": "03-04",
+      "expected": "06",
+      "observed": "06",
+      "emitted": "03-04",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "04",
+      "edge": "04-01",
+      "expected": "06",
+      "observed": "06",
+      "emitted": "04-01",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "04",
+      "edge": "04-02",
+      "expected": "03",
+      "observed": "03",
+      "emitted": "04-02",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "05",
+      "edge": "05-01",
+      "expected": "16",
+      "observed": "16",
+      "emitted": "05-01",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "05",
+      "edge": "05-02",
+      "expected": "03",
+      "observed": "03",
+      "emitted": "05-02",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "05",
+      "edge": "05-03",
+      "expected": "36",
+      "observed": "36",
+      "emitted": "05-03",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "06",
+      "edge": "06-01",
+      "expected": "08",
+      "observed": "08",
+      "emitted": "06-01",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "06",
+      "edge": "06-02",
+      "expected": "07",
+      "observed": "07",
+      "emitted": "06-02",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "06",
+      "edge": "06-03",
+      "expected": "12",
+      "observed": "12",
+      "emitted": "06-03",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "06",
+      "edge": "06-04",
+      "expected": "22",
+      "observed": "22",
+      "emitted": "06-04",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "06",
+      "edge": "06-05",
+      "expected": "24",
+      "observed": "24",
+      "emitted": "06-05",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "06",
+      "edge": "06-06",
+      "expected": "26",
+      "observed": "26",
+      "emitted": "06-06",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "06",
+      "edge": "06-07",
+      "expected": "05",
+      "observed": "05",
+      "emitted": "06-07",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "07",
+      "edge": "07-01",
+      "expected": "09",
+      "observed": "09",
+      "emitted": "07-01",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "07",
+      "edge": "07-02",
+      "expected": "25",
+      "observed": "25",
+      "emitted": "07-02",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "07",
+      "edge": "07-03",
+      "expected": "06",
+      "observed": "06",
+      "emitted": "07-03",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "08",
+      "edge": "08-01",
+      "expected": "09",
+      "observed": "09",
+      "emitted": "08-01",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "08",
+      "edge": "08-02",
+      "expected": "06",
+      "observed": "06",
+      "emitted": "08-02",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "09",
+      "edge": "09-01",
+      "expected": "10",
+      "observed": "10",
+      "emitted": "09-01",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "09",
+      "edge": "09-02",
+      "expected": "12",
+      "observed": "12",
+      "emitted": "09-02",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "09",
+      "edge": "09-03",
+      "expected": "06",
+      "observed": "06",
+      "emitted": "09-03",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "10",
+      "edge": "10-01",
+      "expected": "11",
+      "observed": "11",
+      "emitted": "10-01",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "10",
+      "edge": "10-02",
+      "expected": "09",
+      "observed": "09",
+      "emitted": "10-02",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "10",
+      "edge": "10-03",
+      "expected": "31",
+      "observed": "31",
+      "emitted": "10-03",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "11",
+      "edge": "11-01",
+      "expected": "17",
+      "observed": "17",
+      "emitted": "11-01",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "11",
+      "edge": "11-02",
+      "expected": "13",
+      "observed": "13",
+      "emitted": "11-02",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "11",
+      "edge": "11-03",
+      "expected": "15",
+      "observed": "15",
+      "emitted": "11-03",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "11",
+      "edge": "11-04",
+      "expected": "06",
+      "observed": "06",
+      "emitted": "11-04",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "12",
+      "edge": "12-01",
+      "expected": "13",
+      "observed": "13",
+      "emitted": "12-01",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "12",
+      "edge": "12-02",
+      "expected": "26",
+      "observed": "26",
+      "emitted": "12-02",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "12",
+      "edge": "12-03",
+      "expected": "06",
+      "observed": "06",
+      "emitted": "12-03",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "13",
+      "edge": "13-01",
+      "expected": "14",
+      "observed": "14",
+      "emitted": "13-01",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "13",
+      "edge": "13-02",
+      "expected": "21",
+      "observed": "21",
+      "emitted": "13-02",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "13",
+      "edge": "13-03",
+      "expected": "12",
+      "observed": "12",
+      "emitted": "13-03",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "14",
+      "edge": "14-01",
+      "expected": "15",
+      "observed": "15",
+      "emitted": "14-01",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "14",
+      "edge": "14-02",
+      "expected": "13",
+      "observed": "13",
+      "emitted": "14-02",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "15",
+      "edge": "15-01",
+      "expected": "16",
+      "observed": "16",
+      "emitted": "15-01",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "15",
+      "edge": "15-02",
+      "expected": "17",
+      "observed": "17",
+      "emitted": "15-02",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "15",
+      "edge": "15-03",
+      "expected": "32",
+      "observed": "32",
+      "emitted": "15-03",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "16",
+      "edge": "16-01",
+      "expected": "17",
+      "observed": "17",
+      "emitted": "16-01",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "16",
+      "edge": "16-02",
+      "expected": "19",
+      "observed": "19",
+      "emitted": "16-02",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "16",
+      "edge": "16-03",
+      "expected": "33",
+      "observed": "33",
+      "emitted": "16-03",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "17",
+      "edge": "17-01",
+      "expected": "18",
+      "observed": "18",
+      "emitted": "17-01",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "17",
+      "edge": "17-02",
+      "expected": "24",
+      "observed": "24",
+      "emitted": "17-02",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "17",
+      "edge": "17-03",
+      "expected": "28",
+      "observed": "28",
+      "emitted": "17-03",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "17",
+      "edge": "17-04",
+      "expected": "16",
+      "observed": "16",
+      "emitted": "17-04",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "18",
+      "edge": "18-01",
+      "expected": "19",
+      "observed": "19",
+      "emitted": "18-01",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "18",
+      "edge": "18-02",
+      "expected": "25",
+      "observed": "25",
+      "emitted": "18-02",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "18",
+      "edge": "18-03",
+      "expected": "17",
+      "observed": "17",
+      "emitted": "18-03",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "19",
+      "edge": "19-01",
+      "expected": "15",
+      "observed": "15",
+      "emitted": "19-01",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "19",
+      "edge": "19-02",
+      "expected": "20",
+      "observed": "20",
+      "emitted": "19-02",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "19",
+      "edge": "19-03",
+      "expected": "33",
+      "observed": "33",
+      "emitted": "19-03",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "19",
+      "edge": "19-04",
+      "expected": "29",
+      "observed": "29",
+      "emitted": "19-04",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "20",
+      "edge": "20-01",
+      "expected": "14",
+      "observed": "14",
+      "emitted": "20-01",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "20",
+      "edge": "20-02",
+      "expected": "19",
+      "observed": "19",
+      "emitted": "20-02",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "21",
+      "edge": "21-01",
+      "expected": "15",
+      "observed": "15",
+      "emitted": "21-01",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "21",
+      "edge": "21-02",
+      "expected": "13",
+      "observed": "13",
+      "emitted": "21-02",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "22",
+      "edge": "22-01",
+      "expected": "23",
+      "observed": "23",
+      "emitted": "22-01",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "22",
+      "edge": "22-02",
+      "expected": "06",
+      "observed": "06",
+      "emitted": "22-02",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "23",
+      "edge": "23-01",
+      "expected": "14",
+      "observed": "14",
+      "emitted": "23-01",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "23",
+      "edge": "23-02",
+      "expected": "22",
+      "observed": "22",
+      "emitted": "23-02",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "23",
+      "edge": "23-03",
+      "expected": "06",
+      "observed": "06",
+      "emitted": "23-03",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "24",
+      "edge": "24-01",
+      "expected": "14",
+      "observed": "14",
+      "emitted": "24-01",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "24",
+      "edge": "24-02",
+      "expected": "25",
+      "observed": "25",
+      "emitted": "24-02",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "24",
+      "edge": "24-03",
+      "expected": "06",
+      "observed": "06",
+      "emitted": "24-03",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "25",
+      "edge": "25-01",
+      "expected": "14",
+      "observed": "14",
+      "emitted": "25-01",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "25",
+      "edge": "25-02",
+      "expected": "06",
+      "observed": "06",
+      "emitted": "25-02",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "26",
+      "edge": "26-01",
+      "expected": "13",
+      "observed": "13",
+      "emitted": "26-01",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "26",
+      "edge": "26-02",
+      "expected": "09",
+      "observed": "09",
+      "emitted": "26-02",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "26",
+      "edge": "26-03",
+      "expected": "23",
+      "observed": "23",
+      "emitted": "26-03",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "26",
+      "edge": "26-04",
+      "expected": "24",
+      "observed": "24",
+      "emitted": "26-04",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "26",
+      "edge": "26-05",
+      "expected": "33",
+      "observed": "33",
+      "emitted": "26-05",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "27",
+      "edge": "27-01",
+      "expected": "13",
+      "observed": "13",
+      "emitted": "27-01",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "27",
+      "edge": "27-02",
+      "expected": "06",
+      "observed": "06",
+      "emitted": "27-02",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "28",
+      "edge": "28-01",
+      "expected": "17",
+      "observed": "17",
+      "emitted": "28-01",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "28",
+      "edge": "28-02",
+      "expected": "16",
+      "observed": "16",
+      "emitted": "28-02",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "29",
+      "edge": "29-01",
+      "expected": "27",
+      "observed": "27",
+      "emitted": "29-01",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "29",
+      "edge": "29-02",
+      "expected": "06",
+      "observed": "06",
+      "emitted": "29-02",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "29",
+      "edge": "29-03",
+      "expected": "13",
+      "observed": "13",
+      "emitted": "29-03",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "30",
+      "edge": "30-01",
+      "expected": "05",
+      "observed": "05",
+      "emitted": "30-01",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "30",
+      "edge": "30-02",
+      "expected": "06",
+      "observed": "06",
+      "emitted": "30-02",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "30",
+      "edge": "30-03",
+      "expected": "36",
+      "observed": "36",
+      "emitted": "30-03",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "31",
+      "edge": "31-01",
+      "expected": "10",
+      "observed": "10",
+      "emitted": "31-01",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "31",
+      "edge": "31-02",
+      "expected": "33",
+      "observed": "33",
+      "emitted": "31-02",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "31",
+      "edge": "31-03",
+      "expected": "34",
+      "observed": "34",
+      "emitted": "31-03",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "32",
+      "edge": "32-01",
+      "expected": "28",
+      "observed": "28",
+      "emitted": "32-01",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "32",
+      "edge": "32-02",
+      "expected": "19",
+      "observed": "19",
+      "emitted": "32-02",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "32",
+      "edge": "32-03",
+      "expected": "33",
+      "observed": "33",
+      "emitted": "32-03",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "33",
+      "edge": "33-01",
+      "expected": "16",
+      "observed": "16",
+      "emitted": "33-01",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "33",
+      "edge": "33-02",
+      "expected": "06",
+      "observed": "06",
+      "emitted": "33-02",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "33",
+      "edge": "33-03",
+      "expected": "30",
+      "observed": "30",
+      "emitted": "33-03",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "34",
+      "edge": "34-01",
+      "expected": "15",
+      "observed": "15",
+      "emitted": "34-01",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "34",
+      "edge": "34-02",
+      "expected": "31",
+      "observed": "31",
+      "emitted": "34-02",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "34",
+      "edge": "34-03",
+      "expected": "36",
+      "observed": "36",
+      "emitted": "34-03",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "35",
+      "edge": "35-01",
+      "expected": "17",
+      "observed": "17",
+      "emitted": "35-01",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "35",
+      "edge": "35-02",
+      "expected": "19",
+      "observed": "19",
+      "emitted": "35-02",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "35",
+      "edge": "35-03",
+      "expected": "06",
+      "observed": "06",
+      "emitted": "35-03",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "36",
+      "edge": "36-01",
+      "expected": "33",
+      "observed": "33",
+      "emitted": "36-01",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "36",
+      "edge": "36-02",
+      "expected": "03",
+      "observed": "03",
+      "emitted": "36-02",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "desktop",
+      "screen": "36",
+      "edge": "36-03",
+      "expected": "06",
+      "observed": "06",
+      "emitted": "36-03",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "01",
+      "edge": "01-01",
+      "expected": "02",
+      "observed": "02",
+      "emitted": "01-01",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "01",
+      "edge": "01-02",
+      "expected": "03",
+      "observed": "03",
+      "emitted": "01-02",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "02",
+      "edge": "02-01",
+      "expected": "03",
+      "observed": "03",
+      "emitted": "02-01",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "02",
+      "edge": "02-02",
+      "expected": "03",
+      "observed": "03",
+      "emitted": "02-02",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "03",
+      "edge": "03-01",
+      "expected": "06",
+      "observed": "06",
+      "emitted": "03-01",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "03",
+      "edge": "03-02",
+      "expected": "04",
+      "observed": "04",
+      "emitted": "03-02",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "03",
+      "edge": "03-03",
+      "expected": "04",
+      "observed": "04",
+      "emitted": "03-03",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "03",
+      "edge": "03-04",
+      "expected": "06",
+      "observed": "06",
+      "emitted": "03-04",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "04",
+      "edge": "04-01",
+      "expected": "06",
+      "observed": "06",
+      "emitted": "04-01",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "04",
+      "edge": "04-02",
+      "expected": "03",
+      "observed": "03",
+      "emitted": "04-02",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "05",
+      "edge": "05-01",
+      "expected": "16",
+      "observed": "16",
+      "emitted": "05-01",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "05",
+      "edge": "05-02",
+      "expected": "03",
+      "observed": "03",
+      "emitted": "05-02",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "05",
+      "edge": "05-03",
+      "expected": "36",
+      "observed": "36",
+      "emitted": "05-03",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "06",
+      "edge": "06-01",
+      "expected": "08",
+      "observed": "08",
+      "emitted": "06-01",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "06",
+      "edge": "06-02",
+      "expected": "07",
+      "observed": "07",
+      "emitted": "06-02",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "06",
+      "edge": "06-03",
+      "expected": "12",
+      "observed": "12",
+      "emitted": "06-03",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "06",
+      "edge": "06-04",
+      "expected": "22",
+      "observed": "22",
+      "emitted": "06-04",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "06",
+      "edge": "06-05",
+      "expected": "24",
+      "observed": "24",
+      "emitted": "06-05",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "06",
+      "edge": "06-06",
+      "expected": "26",
+      "observed": "26",
+      "emitted": "06-06",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "06",
+      "edge": "06-07",
+      "expected": "05",
+      "observed": "05",
+      "emitted": "06-07",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "07",
+      "edge": "07-01",
+      "expected": "09",
+      "observed": "09",
+      "emitted": "07-01",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "07",
+      "edge": "07-02",
+      "expected": "25",
+      "observed": "25",
+      "emitted": "07-02",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "07",
+      "edge": "07-03",
+      "expected": "06",
+      "observed": "06",
+      "emitted": "07-03",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "08",
+      "edge": "08-01",
+      "expected": "09",
+      "observed": "09",
+      "emitted": "08-01",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "08",
+      "edge": "08-02",
+      "expected": "06",
+      "observed": "06",
+      "emitted": "08-02",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "09",
+      "edge": "09-01",
+      "expected": "10",
+      "observed": "10",
+      "emitted": "09-01",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "09",
+      "edge": "09-02",
+      "expected": "12",
+      "observed": "12",
+      "emitted": "09-02",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "09",
+      "edge": "09-03",
+      "expected": "06",
+      "observed": "06",
+      "emitted": "09-03",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "10",
+      "edge": "10-01",
+      "expected": "11",
+      "observed": "11",
+      "emitted": "10-01",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "10",
+      "edge": "10-02",
+      "expected": "09",
+      "observed": "09",
+      "emitted": "10-02",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "10",
+      "edge": "10-03",
+      "expected": "31",
+      "observed": "31",
+      "emitted": "10-03",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "11",
+      "edge": "11-01",
+      "expected": "17",
+      "observed": "17",
+      "emitted": "11-01",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "11",
+      "edge": "11-02",
+      "expected": "13",
+      "observed": "13",
+      "emitted": "11-02",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "11",
+      "edge": "11-03",
+      "expected": "15",
+      "observed": "15",
+      "emitted": "11-03",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "11",
+      "edge": "11-04",
+      "expected": "06",
+      "observed": "06",
+      "emitted": "11-04",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "12",
+      "edge": "12-01",
+      "expected": "13",
+      "observed": "13",
+      "emitted": "12-01",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "12",
+      "edge": "12-02",
+      "expected": "26",
+      "observed": "26",
+      "emitted": "12-02",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "12",
+      "edge": "12-03",
+      "expected": "06",
+      "observed": "06",
+      "emitted": "12-03",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "13",
+      "edge": "13-01",
+      "expected": "14",
+      "observed": "14",
+      "emitted": "13-01",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "13",
+      "edge": "13-02",
+      "expected": "21",
+      "observed": "21",
+      "emitted": "13-02",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "13",
+      "edge": "13-03",
+      "expected": "12",
+      "observed": "12",
+      "emitted": "13-03",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "14",
+      "edge": "14-01",
+      "expected": "15",
+      "observed": "15",
+      "emitted": "14-01",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "14",
+      "edge": "14-02",
+      "expected": "13",
+      "observed": "13",
+      "emitted": "14-02",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "15",
+      "edge": "15-01",
+      "expected": "16",
+      "observed": "16",
+      "emitted": "15-01",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "15",
+      "edge": "15-02",
+      "expected": "17",
+      "observed": "17",
+      "emitted": "15-02",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "15",
+      "edge": "15-03",
+      "expected": "32",
+      "observed": "32",
+      "emitted": "15-03",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "16",
+      "edge": "16-01",
+      "expected": "17",
+      "observed": "17",
+      "emitted": "16-01",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "16",
+      "edge": "16-02",
+      "expected": "19",
+      "observed": "19",
+      "emitted": "16-02",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "16",
+      "edge": "16-03",
+      "expected": "33",
+      "observed": "33",
+      "emitted": "16-03",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "17",
+      "edge": "17-01",
+      "expected": "18",
+      "observed": "18",
+      "emitted": "17-01",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "17",
+      "edge": "17-02",
+      "expected": "24",
+      "observed": "24",
+      "emitted": "17-02",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "17",
+      "edge": "17-03",
+      "expected": "28",
+      "observed": "28",
+      "emitted": "17-03",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "17",
+      "edge": "17-04",
+      "expected": "16",
+      "observed": "16",
+      "emitted": "17-04",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "18",
+      "edge": "18-01",
+      "expected": "19",
+      "observed": "19",
+      "emitted": "18-01",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "18",
+      "edge": "18-02",
+      "expected": "25",
+      "observed": "25",
+      "emitted": "18-02",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "18",
+      "edge": "18-03",
+      "expected": "17",
+      "observed": "17",
+      "emitted": "18-03",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "19",
+      "edge": "19-01",
+      "expected": "15",
+      "observed": "15",
+      "emitted": "19-01",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "19",
+      "edge": "19-02",
+      "expected": "20",
+      "observed": "20",
+      "emitted": "19-02",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "19",
+      "edge": "19-03",
+      "expected": "33",
+      "observed": "33",
+      "emitted": "19-03",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "19",
+      "edge": "19-04",
+      "expected": "29",
+      "observed": "29",
+      "emitted": "19-04",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "20",
+      "edge": "20-01",
+      "expected": "14",
+      "observed": "14",
+      "emitted": "20-01",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "20",
+      "edge": "20-02",
+      "expected": "19",
+      "observed": "19",
+      "emitted": "20-02",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "21",
+      "edge": "21-01",
+      "expected": "15",
+      "observed": "15",
+      "emitted": "21-01",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "21",
+      "edge": "21-02",
+      "expected": "13",
+      "observed": "13",
+      "emitted": "21-02",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "22",
+      "edge": "22-01",
+      "expected": "23",
+      "observed": "23",
+      "emitted": "22-01",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "22",
+      "edge": "22-02",
+      "expected": "06",
+      "observed": "06",
+      "emitted": "22-02",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "23",
+      "edge": "23-01",
+      "expected": "14",
+      "observed": "14",
+      "emitted": "23-01",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "23",
+      "edge": "23-02",
+      "expected": "22",
+      "observed": "22",
+      "emitted": "23-02",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "23",
+      "edge": "23-03",
+      "expected": "06",
+      "observed": "06",
+      "emitted": "23-03",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "24",
+      "edge": "24-01",
+      "expected": "14",
+      "observed": "14",
+      "emitted": "24-01",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "24",
+      "edge": "24-02",
+      "expected": "25",
+      "observed": "25",
+      "emitted": "24-02",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "24",
+      "edge": "24-03",
+      "expected": "06",
+      "observed": "06",
+      "emitted": "24-03",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "25",
+      "edge": "25-01",
+      "expected": "14",
+      "observed": "14",
+      "emitted": "25-01",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "25",
+      "edge": "25-02",
+      "expected": "06",
+      "observed": "06",
+      "emitted": "25-02",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "26",
+      "edge": "26-01",
+      "expected": "13",
+      "observed": "13",
+      "emitted": "26-01",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "26",
+      "edge": "26-02",
+      "expected": "09",
+      "observed": "09",
+      "emitted": "26-02",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "26",
+      "edge": "26-03",
+      "expected": "23",
+      "observed": "23",
+      "emitted": "26-03",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "26",
+      "edge": "26-04",
+      "expected": "24",
+      "observed": "24",
+      "emitted": "26-04",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "26",
+      "edge": "26-05",
+      "expected": "33",
+      "observed": "33",
+      "emitted": "26-05",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "27",
+      "edge": "27-01",
+      "expected": "13",
+      "observed": "13",
+      "emitted": "27-01",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "27",
+      "edge": "27-02",
+      "expected": "06",
+      "observed": "06",
+      "emitted": "27-02",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "28",
+      "edge": "28-01",
+      "expected": "17",
+      "observed": "17",
+      "emitted": "28-01",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "28",
+      "edge": "28-02",
+      "expected": "16",
+      "observed": "16",
+      "emitted": "28-02",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "29",
+      "edge": "29-01",
+      "expected": "27",
+      "observed": "27",
+      "emitted": "29-01",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "29",
+      "edge": "29-02",
+      "expected": "06",
+      "observed": "06",
+      "emitted": "29-02",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "29",
+      "edge": "29-03",
+      "expected": "13",
+      "observed": "13",
+      "emitted": "29-03",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "30",
+      "edge": "30-01",
+      "expected": "05",
+      "observed": "05",
+      "emitted": "30-01",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "30",
+      "edge": "30-02",
+      "expected": "06",
+      "observed": "06",
+      "emitted": "30-02",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "30",
+      "edge": "30-03",
+      "expected": "36",
+      "observed": "36",
+      "emitted": "30-03",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "31",
+      "edge": "31-01",
+      "expected": "10",
+      "observed": "10",
+      "emitted": "31-01",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "31",
+      "edge": "31-02",
+      "expected": "33",
+      "observed": "33",
+      "emitted": "31-02",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "31",
+      "edge": "31-03",
+      "expected": "34",
+      "observed": "34",
+      "emitted": "31-03",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "32",
+      "edge": "32-01",
+      "expected": "28",
+      "observed": "28",
+      "emitted": "32-01",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "32",
+      "edge": "32-02",
+      "expected": "19",
+      "observed": "19",
+      "emitted": "32-02",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "32",
+      "edge": "32-03",
+      "expected": "33",
+      "observed": "33",
+      "emitted": "32-03",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "33",
+      "edge": "33-01",
+      "expected": "16",
+      "observed": "16",
+      "emitted": "33-01",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "33",
+      "edge": "33-02",
+      "expected": "06",
+      "observed": "06",
+      "emitted": "33-02",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "33",
+      "edge": "33-03",
+      "expected": "30",
+      "observed": "30",
+      "emitted": "33-03",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "34",
+      "edge": "34-01",
+      "expected": "15",
+      "observed": "15",
+      "emitted": "34-01",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "34",
+      "edge": "34-02",
+      "expected": "31",
+      "observed": "31",
+      "emitted": "34-02",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "34",
+      "edge": "34-03",
+      "expected": "36",
+      "observed": "36",
+      "emitted": "34-03",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "35",
+      "edge": "35-01",
+      "expected": "17",
+      "observed": "17",
+      "emitted": "35-01",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "35",
+      "edge": "35-02",
+      "expected": "19",
+      "observed": "19",
+      "emitted": "35-02",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "35",
+      "edge": "35-03",
+      "expected": "06",
+      "observed": "06",
+      "emitted": "35-03",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "36",
+      "edge": "36-01",
+      "expected": "33",
+      "observed": "33",
+      "emitted": "36-01",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "36",
+      "edge": "36-02",
+      "expected": "03",
+      "observed": "03",
+      "emitted": "36-02",
+      "destinationLoaded": true,
+      "status": "PASS"
+    },
+    {
+      "device": "mobile",
+      "screen": "36",
+      "edge": "36-03",
+      "expected": "06",
+      "observed": "06",
+      "emitted": "36-03",
+      "destinationLoaded": true,
+      "status": "PASS"
+    }
+  ]
+}
