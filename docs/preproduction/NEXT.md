@@ -1,9 +1,15 @@
 # Next executable work
 
-1. Continue improving the opening Asgard, Wakanda and New York studies against the supplied floating-world references. Prioritize coherent silhouettes, layered terrain, detailed architecture, material variation and clean platform framing. Keep all outputs on HOLD until independent visual review.
-2. Review the Stark award study for source-specific composition and cast/action fidelity. Record deficiencies before advancing other scenes.
-3. Extend source-permitted scenes in the event ledger in bounded batches. Capture actual browser frames, test interactions and update the ledger after each batch. Preserve blocked records and distinct timeline permissions.
-4. Complete the remaining screen transitions and scene-specific sound review. Run independent QA before requesting founder approval.
+## Immediate image-coverage batch
+
+Founder priority: generate and hash source-specific images across the remaining event backlog before expanding camera, sound, or scene-direction work. Latest verified baseline: 881 of 2,139 events have indexed image candidates; 1,258 remain without image candidates. The requested 1,888-event target is 1,007 candidates away. The queue may also include manual-review records, so use the event coverage audit for the remaining-event count. Keep each new candidate private and source-linked. Do not illustrate neutral-slate-only or blocked records until their governing review changes. Keep source fidelity and rights holds explicit. Do not count repeated crops as independent images or shots.
+
+The uncovered set currently contains 1,016 events with `UNRESOLVED_LOCATION`, 168 with `BLOCKING_ONLY`, 47 with `MISSING_NAMED_OR_SPECIAL_SET`, and 27 with an anchor, prop-only, or authored-study status. Those 27 still require individual source and content review. Reaching 1,888 requires additional R15 source/setting decisions; do not override those gates or infer staging.
+
+1. Select uncovered event IDs in bounded, non-overlapping batches from `CINEMATIC_ART_QUEUE.json`. Confirm each event's R15 visible-set policy, source description, chronology, permissions, and existing art map before generation. Skip events whose policy requires a neutral production slate or whose staging is unsupported.
+2. Preserve each generated still with its source ID, exact or explicitly qualified prompt provenance, SHA-256, and a visual screening note in a held-candidate package. Inspect the exact image bytes for flags, symbols, text, logos, and watermarks before setting `flagReview` to PASS. Keep every image on source-fidelity and rights hold until reviewed.
+3. After each accepted batch, update the cinematic art index and rebuild the event map, panels, storyboard, production index, and coverage reports. Verify hashes and source links. Keep cropped framing proposals distinct from unique scene images.
+4. After the event image backlog is addressed, return to bespoke camera movement, sound, screen transitions, spatial evidence, independent review, and the complete S0.8 founder gate. The founder's approval of the panels presented earlier does not approve later images or close the full storyboard gate.
 
 ## Local review
 

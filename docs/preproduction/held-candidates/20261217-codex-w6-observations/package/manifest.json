@@ -1,0 +1,245 @@
+{
+  "scope": "Private candidates only. No source, rights or founder approval.",
+  "records": [
+    {
+      "eventId": "w6-s5",
+      "file": "w6-s5.png",
+      "sha256": "4d068c4d97f3d3d266002a7d4ed5efbdd6f97d01971cbf2cfc3be28306d7d036",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "source": {
+        "id": "w6-s5",
+        "unit": "w6",
+        "title": "The Avengers (2012 film)",
+        "kind": "observation",
+        "order": null,
+        "observation_index": 5,
+        "source_detail": "Natasha breaks Clint’s conditioning",
+        "source_cue": "Carrier",
+        "source_page": 16,
+        "plot_source": "https://en.wikipedia.org/wiki/The_Avengers_(2012_film)#Plot",
+        "location": "Carrier",
+        "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+        "model_status": "BLOCKING_ONLY",
+        "primary_asset": "set_spacecraft",
+        "related_props": [],
+        "other_associated_assets": [],
+        "manifest_asset_associations": [],
+        "preview": "qa/set_spacecraft.png",
+        "visible_set_policy": "Provisional study set_spacecraft; not an exact set. Preview in production mode only.",
+        "opening_frame": "Establish the pre-event context and keep a fixed landmark. Proposed context: Carrier.",
+        "camera_movement": "Move to a safe observation angle; after reveal compare proposed before/after states with matching pose. R5 blocking direction: Wide spatial orientation; measured arc around action marker, no invented choreography for “Natasha breaks Clint’s conditioning”; reveal before/after state only when both assets exist.",
+        "hold_frame": "Hold on result; do not animate unsupported actions. Source focus: Natasha breaks Clint’s conditioning.",
+        "atmosphere": "State change rather than continuous spectacle; no invented action audio.",
+        "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+        "exit_transition": "Companion observation gallery only; Next → w6-s6. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination). Never insert into recap chronology without editorial review.",
+        "build_requirements": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+        "source_links": [],
+        "next": "w6-s6",
+        "previous": "w6-s4",
+        "return": "w6",
+        "camera_blocking": {
+          "style": "Action / change",
+          "duration_seconds": 5.0,
+          "easing": "smoothstep",
+          "lens_fov_deg": 47,
+          "keyframes": [
+            {
+              "time": 0,
+              "azimuth_rad": 0.8,
+              "elevation_rad": 0.4,
+              "distance_radius": 2.3,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 3.25,
+              "azimuth_rad": -0.45,
+              "elevation_rad": 0.23,
+              "distance_radius": 1.45,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 5.0,
+              "azimuth_rad": -0.45,
+              "elevation_rad": 0.23,
+              "distance_radius": 1.45,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+          "reduced_motion": "Cut directly to final keyframe."
+        },
+        "shot_beats": [
+          {
+            "phase": "Establish",
+            "start": 0,
+            "end": 1.25
+          },
+          {
+            "phase": "Approach / focus",
+            "start": 1.25,
+            "end": 3.25
+          },
+          {
+            "phase": "Hold for visitor",
+            "start": 3.25,
+            "end": 5.0
+          }
+        ],
+        "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+        "camera_executable_status": "NOT_CERTIFIED_SEMANTIC_LOCATOR_OR_PATH",
+        "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+        "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+        "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+        "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+      },
+      "existingArtworkSha256": [],
+      "replacementReviewRequired": false,
+      "prompt": "Create one polished stylized 3D digital diorama image for a private Loreverse storyboard candidate, event w6-s5, observation beat “Natasha breaks Clint’s conditioning.” Show a small, neutral, fictional helicarrier-like steel deck environment as an interpretive model study only: one anonymous featureless standing silhouette and one seated/recovering featureless silhouette, held in a quiet aftermath pose with a restrained red-to-cyan light trace fading between them as an abstract cue of interrupted conditioning. Do not depict or imply a specific choreography, facial expression, costume, recognizable actor, exact Marvel set, logo, badge, readable text, flag or national symbol; no weapons, no gore. Float the entire circular cutaway platform centered against pure solid #050811, crisp cyan glow on the left rim and warm gold glow on the right, detailed sculpted steel decking and layered cutaway underside, cinematic studio rim light, sharp focus, visually rich but clean composition. This is a still image reference, not a 3D model or WebGL render.",
+      "visualReview": "Independent read-only audit: style matches; no visible flags, national symbols, logos, readable text, insignia or watermark. Figures are anonymous. Detailed deck, doorway, crates and poses are interpretive; light trace is a metaphor, not verified scene evidence. Eligible only for source-fidelity hold. It does not support the authored focus “Clint response”; focus should be the abstract trace or wider scene.",
+      "limitations": [
+        "Carrier interior geometry and exact staging are interpretive; no certified set or identity.",
+        "Abstract light trace is metaphorical, not source-verified.",
+        "Authored “Clint response” focus is not visible and requires correction before using camera crops.",
+        "Still only; not WebGL evidence, rights clearance or founder approval."
+      ],
+      "checkpoint": "codex-w6-20261217",
+      "status": "CANDIDATE_REVIEW_REQUIRED",
+      "approval": "NONE"
+    },
+    {
+      "eventId": "w6-s6",
+      "file": "w6-s6.png",
+      "sha256": "6685aa102a98af568008d251b8c16d59bb372aeccd903feea601ecb4d47709cc",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "source": {
+        "id": "w6-s6",
+        "unit": "w6",
+        "title": "The Avengers (2012 film)",
+        "kind": "observation",
+        "order": null,
+        "observation_index": 6,
+        "source_detail": "Hulk interrupts Loki’s speech",
+        "source_cue": "Tower",
+        "source_page": 16,
+        "plot_source": "https://en.wikipedia.org/wiki/The_Avengers_(2012_film)#Plot",
+        "location": "Tower",
+        "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+        "model_status": "BLOCKING_ONLY",
+        "primary_asset": "set_street",
+        "related_props": [],
+        "other_associated_assets": [],
+        "manifest_asset_associations": [],
+        "preview": "qa/set_street.png",
+        "visible_set_policy": "Provisional study set_street; not an exact set. Preview in production mode only.",
+        "opening_frame": "Establish the full context with a readable horizon and one quiet focal zone. Proposed context: Tower.",
+        "camera_movement": "Arc gently toward the evidence zone; stop before revealing its annotation. R5 blocking direction: Wide setting or neutral production slate; small parallax arc toward cue marker for “Hulk interrupts Loki’s speech”; pause for evidence, then allow explicit next.",
+        "hold_frame": "Keep a single visible marker and pause; no inferred character movement. Source focus: Hulk interrupts Loki’s speech.",
+        "atmosphere": "Neutral ambience appropriate to a reviewed set; no film score.",
+        "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+        "exit_transition": "Companion observation gallery only; Next → w6-s7. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination). Never insert into recap chronology without editorial review.",
+        "build_requirements": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+        "source_links": [],
+        "next": "w6-s7",
+        "previous": "w6-s5",
+        "return": "w6",
+        "camera_blocking": {
+          "style": "Observation / context",
+          "duration_seconds": 4.5,
+          "easing": "smoothstep",
+          "lens_fov_deg": 47,
+          "keyframes": [
+            {
+              "time": 0,
+              "azimuth_rad": 0.65,
+              "elevation_rad": 0.42,
+              "distance_radius": 2.35,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 2.9250000000000003,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 4.5,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+          "reduced_motion": "Cut directly to final keyframe."
+        },
+        "shot_beats": [
+          {
+            "phase": "Establish",
+            "start": 0,
+            "end": 1.12
+          },
+          {
+            "phase": "Approach / focus",
+            "start": 1.12,
+            "end": 2.93
+          },
+          {
+            "phase": "Hold for visitor",
+            "start": 2.93,
+            "end": 4.5
+          }
+        ],
+        "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+        "camera_executable_status": "NOT_CERTIFIED_SEMANTIC_LOCATOR_OR_PATH",
+        "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+        "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+        "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+        "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+      },
+      "existingArtworkSha256": [],
+      "replacementReviewRequired": false,
+      "prompt": "One cinematic stylized 3D digital diorama storyboard still, event w6-s6 observation: “Hulk interrupts Loki’s speech.” Show a provisional, generic elevated city terrace with a broad open horizon, no identifiable landmark. Two anonymous smooth featureless figures: one poised speaker interrupted by a larger figure entering the composition, frozen before contact, no specific choreography or expressions. Keep them small and non-identifiable; no costumes, actor likeness, weapons, flags, logos, readable text, insignia, watermarks, or gore. Floating circular cutaway platform with detailed sculpted stone and restrained glass/metal forms, crisp cyan luminous left rim and gold luminous right rim, dramatic studio rim lighting, centered and sharp, isolated on pure solid #050811. High-end stylized 3D digital diorama aesthetic. This is an interpretive held image, not a verified Marvel set, model, WebGL render, or approval.",
+      "visualReview": "Independent read-only audit: diorama style passes; no flags, national symbols, logos, readable text, insignia or watermark observed. Terrace, figures, staging and exact character portrayal are interpretive. The image does not support the authored “Loki response” focus. Eligible only for source-fidelity hold; still only, no approval.",
+      "limitations": [
+        "Tower terrace and staging are interpretive; no exact set or identities are verified.",
+        "Facial response is not visible, so “Loki response” camera focus is unsupported.",
+        "Observation stays separate from recap chronology and R10 object binding remains REVIEW_REQUIRED.",
+        "Still only; not WebGL evidence, rights clearance or founder approval."
+      ],
+      "checkpoint": "codex-w6-20261217",
+      "status": "CANDIDATE_REVIEW_REQUIRED",
+      "approval": "NONE"
+    }
+  ]
+}

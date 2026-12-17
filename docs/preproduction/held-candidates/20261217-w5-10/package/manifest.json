@@ -1,0 +1,260 @@
+{
+  "scope": "Private candidate only. No source, rights, or founder approval.",
+  "records": [
+    {
+      "eventId": "w5-10",
+      "file": "w5-10.png",
+      "sha256": "6db26eee93828d6157ae474d3b751abe70dc31b1b9d1ef0884b6d19b7004356c",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "source": {
+        "id": "w5-10",
+        "unit": "w5",
+        "title": "Captain America: The First Avenger",
+        "kind": "recap",
+        "order": 10,
+        "observation_index": null,
+        "source_detail": "Steve ditches the plane",
+        "source_cue": null,
+        "source_page": 15,
+        "plot_source": "https://en.wikipedia.org/wiki/Captain_America:_The_First_Avenger#Plot",
+        "location": "Location not supplied in source beat",
+        "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+        "model_status": "UNRESOLVED_LOCATION",
+        "primary_asset": null,
+        "related_props": [],
+        "other_associated_assets": [],
+        "manifest_asset_associations": [],
+        "preview": null,
+        "visible_set_policy": "Neutral production slate only; no location geometry or camera path asserted.",
+        "opening_frame": "Establish the full context with a readable horizon and one quiet focal zone. Proposed context: Location not supplied in source beat.",
+        "camera_movement": "Arc gently toward the evidence zone; stop before revealing its annotation. R5 blocking direction: Wide setting or neutral production slate; small parallax arc toward cue marker for “Steve ditches the plane”; pause for evidence, then allow explicit next.",
+        "hold_frame": "Keep a single visible marker and pause; no inferred character movement. Source focus: Steve ditches the plane.",
+        "atmosphere": "Neutral ambience appropriate to a reviewed set; no film score.",
+        "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+        "exit_transition": "Next → w5-11. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination).",
+        "build_requirements": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+        "source_links": [
+          {
+            "target": "w5-11",
+            "relationship": "contributes_to",
+            "reason": null,
+            "target_unit": "w5",
+            "target_title": "Captain America: The First Avenger",
+            "gate": "current_title_permission",
+            "transition": "explicit labeled connection; no auto-travel"
+          },
+          {
+            "target": "w22-14",
+            "relationship": "cross_story_editorial",
+            "reason": "A life interrupted by the crash gives Steve a reason to consider returning to Peggy.",
+            "target_unit": "w22",
+            "target_title": "Avengers: Endgame",
+            "gate": "independent_title_permission",
+            "transition": "explicit labeled connection; no auto-travel"
+          }
+        ],
+        "next": "w5-11",
+        "previous": "w5-9",
+        "return": "w5",
+        "camera_blocking": {
+          "style": "Observation / context",
+          "duration_seconds": 4.5,
+          "easing": "smoothstep",
+          "lens_fov_deg": 47,
+          "keyframes": [
+            {
+              "time": 0,
+              "azimuth_rad": 0.65,
+              "elevation_rad": 0.42,
+              "distance_radius": 2.35,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 2.9250000000000003,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 4.5,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+          "reduced_motion": "Cut directly to final keyframe."
+        },
+        "shot_beats": [
+          {
+            "phase": "Establish",
+            "start": 0,
+            "end": 1.12
+          },
+          {
+            "phase": "Approach / focus",
+            "start": 1.12,
+            "end": 2.93
+          },
+          {
+            "phase": "Hold for visitor",
+            "start": 2.93,
+            "end": 4.5
+          }
+        ],
+        "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+        "camera_executable_status": "NO_MODEL_NO_CAMERA_EXECUTION",
+        "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+        "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+        "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+        "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+      },
+      "existingArtworkSha256": [],
+      "replacementReviewRequired": false,
+      "prompt": "Stylized premium 3D digital diorama for the source beat “Steve ditches the plane”: an unmarked 1940s-era aircraft cockpit and short forward fuselage descends into icy water on a floating circular cutaway platform, with cyan-to-gold luminous rim lighting over a pure #050811 background. No flag, national symbol, insignia, logo, readable text, watermark, identifiable actor likeness, or claim of exact film-set recreation. Generated as reference artwork; aircraft, pilot gear, and water/ice staging are interpretive because R15 location is unresolved.",
+      "visualReview": "Independent image inspection: the action reads as a plane ditching and the circular cyan/gold diorama style is present. No flags, national symbols, insignia, logos, watermark, or readable text observed. The frozen water, aircraft details, and pilot gear exceed the source event record and remain interpretive; source fidelity and location are unverified.",
+      "limitations": [
+        "Reference artwork only; the source contract leaves location unresolved.",
+        "No genuine 3D model, WebGL evidence, rights clearance, or founder approval."
+      ],
+      "checkpoint": "20261217-direct-w5-10",
+      "status": "CANDIDATE_REVIEW_REQUIRED",
+      "approval": "NONE"
+    },
+    {
+      "eventId": "w5-s1",
+      "file": "w5-s1.png",
+      "sha256": "3a32359f31a727bdd1957adb4763fa961fb384ab9abea64371d66e9d586640bd",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "source": {
+        "id": "w5-s1",
+        "unit": "w5",
+        "title": "Captain America: The First Avenger",
+        "kind": "observation",
+        "order": null,
+        "observation_index": 1,
+        "source_detail": "Bucky interrupts a beating",
+        "source_cue": "Alley",
+        "source_page": 15,
+        "plot_source": "https://en.wikipedia.org/wiki/Captain_America:_The_First_Avenger#Plot",
+        "location": "Alley",
+        "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+        "model_status": "BLOCKING_ONLY",
+        "primary_asset": "set_street",
+        "related_props": [],
+        "other_associated_assets": [],
+        "manifest_asset_associations": [],
+        "preview": "qa/set_street.png",
+        "visible_set_policy": "Provisional study set_street; not an exact set. Preview in production mode only.",
+        "opening_frame": "Establish the full context with a readable horizon and one quiet focal zone. Proposed context: Alley.",
+        "camera_movement": "Arc gently toward the evidence zone; stop before revealing its annotation. R5 blocking direction: Wide setting or neutral production slate; small parallax arc toward cue marker for “Bucky interrupts a beating”; pause for evidence, then allow explicit next.",
+        "hold_frame": "Keep a single visible marker and pause; no inferred character movement. Source focus: Bucky interrupts a beating.",
+        "atmosphere": "Neutral ambience appropriate to a reviewed set; no film score.",
+        "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+        "exit_transition": "Companion observation gallery only; Next → w5-s2. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination). Never insert into recap chronology without editorial review.",
+        "build_requirements": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+        "source_links": [],
+        "next": "w5-s2",
+        "previous": null,
+        "return": "w5",
+        "camera_blocking": {
+          "style": "Observation / context",
+          "duration_seconds": 4.5,
+          "easing": "smoothstep",
+          "lens_fov_deg": 47,
+          "keyframes": [
+            {
+              "time": 0,
+              "azimuth_rad": 0.65,
+              "elevation_rad": 0.42,
+              "distance_radius": 2.35,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 2.9250000000000003,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 4.5,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+          "reduced_motion": "Cut directly to final keyframe."
+        },
+        "shot_beats": [
+          {
+            "phase": "Establish",
+            "start": 0,
+            "end": 1.12
+          },
+          {
+            "phase": "Approach / focus",
+            "start": 1.12,
+            "end": 2.93
+          },
+          {
+            "phase": "Hold for visitor",
+            "start": 2.93,
+            "end": 4.5
+          }
+        ],
+        "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+        "camera_executable_status": "NOT_CERTIFIED_SEMANTIC_LOCATOR_OR_PATH",
+        "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+        "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+        "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+        "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+      },
+      "existingArtworkSha256": [],
+      "replacementReviewRequired": false,
+      "prompt": "Stylized 3D circular diorama for w5-s1, “Bucky interrupts a beating”: anonymous figures in a generic narrow alley, one intervention blocking an aggressor from a seated person; floating circular cutaway platform, #050811 background, cyan/gold luminous rim. No identifiable actor likeness, flags, national symbols, insignia, logos, watermarks, or readable text. Alley architecture, wardrobe, and props are interpretive; the source cue gives only “Alley.”",
+      "visualReview": "Direct visual inspection: circular cutaway diorama with cyan/gold rim on a dark background; three anonymous figures depict one person intervening between an aggressor and a seated person. No flags, national symbols, insignia, logos, watermark, or readable text observed. Alley, clothing and props remain interpretive; exact set/period staging and identity are unverified.",
+      "limitations": [
+        "Interpretive reference still only; exact staging and wardrobe are not established by the source cue.",
+        "No genuine 3D model, WebGL evidence, rights clearance, or founder approval."
+      ],
+      "checkpoint": "20261217-direct-w5-s1",
+      "status": "CANDIDATE_REVIEW_REQUIRED",
+      "approval": "NONE"
+    }
+  ]
+}

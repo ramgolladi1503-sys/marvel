@@ -1,0 +1,42 @@
+{
+  "scope": "Supplied visual review. Source fidelity and rights remain on hold.",
+  "packageManifest": "docs/preproduction/held-candidates/20261217-codex-w6-observations/package/manifest.json",
+  "packageManifestSha256": "6fbc6c9e96e07988604b8bb974223921ff2bbd01e3c5aa80c382d17005b71984",
+  "reviewSha256": "abdf33bc5c85b36c34a28472fc92ffdc938552127bcd5cdfc72babfdf99d5ec9",
+  "reviewFile": "docs/preproduction/cinematic-qa/visual-reviews/codex-w6-observations.json",
+  "records": [
+    {
+      "eventId": "w6-s5",
+      "sha256": "4d068c4d97f3d3d266002a7d4ed5efbdd6f97d01971cbf2cfc3be28306d7d036",
+      "image": "docs/preproduction/cinematic-art/reviewed-codex-w6-observations/diorama/w6-s5-4d068c4d97.png",
+      "disposition": "HOLD_SOURCE_FIDELITY_REVIEW",
+      "inspection": "Independent read-only audit: style matches; no visible flags, national symbols, logos, readable text, insignia or watermark. Figures are anonymous. Detailed deck, doorway, crates and poses are interpretive; light trace is a metaphor, not verified scene evidence. Eligible only for source-fidelity hold. It does not support the authored focus “Clint response”; focus should be the abstract trace or wider scene.",
+      "approval": "NONE"
+    },
+    {
+      "eventId": "w6-s6",
+      "sha256": "6685aa102a98af568008d251b8c16d59bb372aeccd903feea601ecb4d47709cc",
+      "image": "docs/preproduction/cinematic-art/reviewed-codex-w6-observations/diorama/w6-s6-6685aa102a.png",
+      "disposition": "HOLD_SOURCE_FIDELITY_REVIEW",
+      "inspection": "Independent read-only audit: diorama style passes; no flags, national symbols, logos, readable text, insignia or watermark observed. Terrace, figures, staging and exact character portrayal are interpretive. The image does not support the authored “Loki response” focus. Eligible only for source-fidelity hold; still only, no approval.",
+      "approval": "NONE"
+    }
+  ],
+  "reviewRecords": [
+    {
+      "eventId": "w6-s5",
+      "sha256": "4d068c4d97f3d3d266002a7d4ed5efbdd6f97d01971cbf2cfc3be28306d7d036",
+      "decision": "ELIGIBLE_HOLD",
+      "flagReview": "PASS",
+      "inspection": "Independent read-only audit: style matches; no visible flags, national symbols, logos, readable text, insignia or watermark. Figures are anonymous. Detailed deck, doorway, crates and poses are interpretive; light trace is a metaphor, not verified scene evidence. Eligible only for source-fidelity hold. It does not support the authored focus “Clint response”; focus should be the abstract trace or wider scene."
+    },
+    {
+      "eventId": "w6-s6",
+      "sha256": "6685aa102a98af568008d251b8c16d59bb372aeccd903feea601ecb4d47709cc",
+      "decision": "ELIGIBLE_HOLD",
+      "flagReview": "PASS",
+      "inspection": "Independent read-only audit: diorama style passes; no flags, national symbols, logos, readable text, insignia or watermark observed. Terrace, figures, staging and exact character portrayal are interpretive. The image does not support the authored “Loki response” focus. Eligible only for source-fidelity hold; still only, no approval."
+    }
+  ],
+  "approval": "NONE"
+}

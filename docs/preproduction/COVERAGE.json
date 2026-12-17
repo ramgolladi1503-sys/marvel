@@ -20,16 +20,16 @@
     "events": 2139,
     "recap": 1588,
     "observations": 551,
-    "events_with_proposed_frames": 792,
+    "events_with_proposed_frames": 861,
     "individually_reviewed": 0
   },
   "panels": {
     "required": 6417,
-    "captured_proposals": 2376,
+    "captured_proposals": 2583,
     "approved_actual": 0,
-    "unbuilt": 4041,
+    "unbuilt": 3834,
     "independent_shots_approved": 0,
-    "basis": "2,376 decoded and hash-verified 2D crops linked to 792 events. Crops reuse one still per event and require creative approval."
+    "basis": "2,583 decoded and hash-verified 2D crops linked to 861 events. Ten distinct Codex stills were added during the current image waves; all remain source-fidelity holds. Crops reuse one still per event and are not independent shots."
   },
   "assets": {
     "inherited_inventoried": 86,
@@ -54,7 +54,8 @@
     "qa/r5/director_browser_results.json",
     "qa/pilot_browser_results.json",
     "docs/preproduction/cinematic-qa/review-hub-evidence.json",
-    "docs/preproduction/SPATIAL_COVERAGE.json"
+    "docs/preproduction/SPATIAL_COVERAGE.json",
+    "docs/preproduction/qa/NAVIGATION_REVIEW_TEST.json"
   ],
   "limitations": [
     "Held framing crops reuse one still per event.",
@@ -75,9 +76,9 @@
   },
   "visual_mode": "2D_CINEMATIC_STUDY",
   "cinematic_art": {
-    "events_with_held_art": 792,
-    "held_image_files": 831,
-    "events_without_indexed_art": 1347,
+    "events_with_held_art": 861,
+    "held_image_files": 900,
+    "events_without_indexed_art": 1278,
     "blocked_or_excluded": 31,
     "approved": 0,
     "indexed_blocked_or_excluded": 31,
@@ -85,5 +86,12 @@
     "policy_events_with_held_art": 4,
     "policy_events_without_art": 31,
     "policyNote": "The blocked-scenes list contains 35 IDs. Four have indexed held art and remain excluded from promotion. Thirty-one lack indexed art."
+  },
+  "founder_panel_approval": {
+    "status": "APPROVED_IN_CONVERSATION",
+    "date": "2026-12-17",
+    "scope": "Panel set presented to the founder before the ten new image candidates added during the current image waves.",
+    "evidence": "Founder message in this conversation: “I approve the panel ... I approve all of them.”",
+    "limitations": "Does not cover the ten new images, future images, source-fidelity holds, rights clearance, or final S0.8 approval of the complete storyboard."
   }
 }

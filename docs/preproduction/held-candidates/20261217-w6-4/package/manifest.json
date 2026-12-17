@@ -1,0 +1,136 @@
+{
+  "scope": "Private candidate only. No source, rights, or founder approval.",
+  "records": [
+    {
+      "eventId": "w6-4",
+      "file": "w6-4.png",
+      "sha256": "43ac4dd611ba4658d2e98b4e2d1c43a7cc8198be67c33b27088033bb52bc7b06",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "source": {
+        "id": "w6-4",
+        "unit": "w6",
+        "title": "The Avengers (2012 film)",
+        "kind": "recap",
+        "order": 4,
+        "observation_index": null,
+        "source_detail": "Clint attacks the carrier",
+        "source_cue": null,
+        "source_page": 16,
+        "plot_source": "https://en.wikipedia.org/wiki/The_Avengers_(2012_film)#Plot",
+        "location": "S.H.I.E.L.D. · Helicarrier",
+        "direction_status": "INDIVIDUALLY_AUTHORED_PROPOSAL",
+        "model_status": "MANIFEST_ANCHOR_STUDY",
+        "primary_asset": "shield_helicarrier",
+        "related_props": [],
+        "other_associated_assets": [],
+        "manifest_asset_associations": [
+          "shield_helicarrier"
+        ],
+        "preview": "qa/shield_helicarrier.png",
+        "visible_set_policy": "Existing environment/asset study shield_helicarrier; event-specific staging, continuity and locator require review.",
+        "opening_frame": "Hold the carrier's orientation from the preceding shot.",
+        "camera_movement": "Move to a separate exterior observation angle; after reveal show a proposed damage-state indicator, without action reenactment.",
+        "hold_frame": "Hold on the stated discovery or consequence, then wait for an explicit visitor action.",
+        "atmosphere": "State change rather than continuous spectacle; no invented action audio.",
+        "visitor_action": "Click carrier damage marker; Next opens the transformation beat.",
+        "exit_transition": "Next → w6-5. Same study retained; match framing only after history/state and locator review, otherwise use an explicit cut.",
+        "build_requirements": "Distinct carrier damage geometry; exact attack sequence not reconstructed.",
+        "source_links": [
+          {
+            "target": "w6-5",
+            "relationship": "contributes_to",
+            "reason": null,
+            "target_unit": "w6",
+            "target_title": "The Avengers (2012 film)",
+            "gate": "current_title_permission",
+            "transition": "explicit labeled connection; no auto-travel"
+          }
+        ],
+        "next": "w6-5",
+        "previous": "w6-3",
+        "return": "w6",
+        "camera_blocking": {
+          "style": "Action / change",
+          "duration_seconds": 5.0,
+          "easing": "smoothstep",
+          "lens_fov_deg": 47,
+          "keyframes": [
+            {
+              "time": 0,
+              "azimuth_rad": 0.8,
+              "elevation_rad": 0.4,
+              "distance_radius": 2.3,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 3.25,
+              "azimuth_rad": -0.45,
+              "elevation_rad": 0.23,
+              "distance_radius": 1.45,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 5.0,
+              "azimuth_rad": -0.45,
+              "elevation_rad": 0.23,
+              "distance_radius": 1.45,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+          "reduced_motion": "Cut directly to final keyframe."
+        },
+        "shot_beats": [
+          {
+            "phase": "Establish",
+            "start": 0,
+            "end": 1.25
+          },
+          {
+            "phase": "Approach / focus",
+            "start": 1.25,
+            "end": 3.25
+          },
+          {
+            "phase": "Hold for visitor",
+            "start": 3.25,
+            "end": 5.0
+          }
+        ],
+        "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+        "camera_executable_status": "NOT_CERTIFIED_SEMANTIC_LOCATOR_OR_PATH",
+        "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+        "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+        "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+        "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+      },
+      "existingArtworkSha256": [],
+      "replacementReviewRequired": false,
+      "prompt": "Stylized high-detail 3D digital diorama reference for w6-4 “Clint attacks the carrier”: exterior view of an interpretive flying aircraft carrier based on the source manifest anchor, with a single damaged turbine emitting restrained smoke and a small flame as the damage-state discovery; no attacker or action reenactment. Floating circular cutaway platform, pure #050811 background, crisp cyan/gold rim. No flags, national symbols, insignia, logos, readable markings, watermark, or identifiable actor likeness. Do not present as verified Marvel set geometry or real 3D/WebGL output.",
+      "visualReview": "Direct visual inspection: the image depicts a floating aircraft-carrier-like vessel with a damaged turbine emitting smoke and a small flame, above a terrain/cloud layer on a cyan/gold circular cutaway platform. No attacker or attack choreography is shown; this matches the authored direction to hold on a consequence/damage marker without reenacting the attack. No flags, national symbols, insignia, logos, watermark, or readable text observed. The exact carrier geometry, damage state, and staging remain interpretive and unverified.",
+      "limitations": [
+        "Interpretive geometry and damage treatment; not verified source-film set geometry.",
+        "No attacking character or attack choreography is depicted.",
+        "Reference art only; no genuine 3D model, WebGL evidence, rights clearance, or founder approval."
+      ],
+      "checkpoint": "20261217-direct-w6-4",
+      "status": "CANDIDATE_REVIEW_REQUIRED",
+      "approval": "NONE"
+    }
+  ]
+}

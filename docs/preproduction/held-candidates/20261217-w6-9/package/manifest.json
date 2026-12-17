@@ -1,0 +1,156 @@
+{
+  "scope": "Private candidates only. No source, rights or founder approval.",
+  "records": [
+    {
+      "eventId": "w6-9",
+      "file": "w6-9.png",
+      "sha256": "3bf561b3aae62f8a89997bccc5544ccee832ed578dda0a9b255cae5a16863bf0",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "source": {
+        "id": "w6-9",
+        "unit": "w6",
+        "title": "The Avengers (2012 film)",
+        "kind": "recap",
+        "order": 9,
+        "observation_index": null,
+        "source_detail": "Aliens invade",
+        "source_cue": null,
+        "source_page": 16,
+        "plot_source": "https://en.wikipedia.org/wiki/The_Avengers_(2012_film)#Plot",
+        "location": "Original New York 2012 branch",
+        "direction_status": "INDIVIDUALLY_AUTHORED_PROPOSAL",
+        "model_status": "AUTHORED_STUDY",
+        "primary_asset": "new_york_2012",
+        "related_props": [],
+        "other_associated_assets": [],
+        "manifest_asset_associations": [
+          "new_york_2012"
+        ],
+        "preview": "qa/new_york_2012.png",
+        "visible_set_policy": "Existing environment/asset study new_york_2012; event-specific staging, continuity and locator require review.",
+        "opening_frame": "Maintain tower position and move back to a wider skyline view.",
+        "camera_movement": "Switch to an aftermath/alert visual layer, keeping invasion as a source annotation; no unreviewed action animation.",
+        "hold_frame": "Hold on the stated discovery or consequence, then wait for an explicit visitor action.",
+        "atmosphere": "Neutral ambience appropriate to a reviewed set; no film score.",
+        "visitor_action": "Click city marker for event; offer separately gated links to Homecoming and Ultron.",
+        "exit_transition": "Next → w6-10. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination).",
+        "build_requirements": "City damage state, vehicles and reviewed invasion geometry; no reused alternate timeline state.",
+        "source_links": [
+          {
+            "target": "w6-10",
+            "relationship": "next_in_recap",
+            "reason": null,
+            "target_unit": "w6",
+            "target_title": "The Avengers (2012 film)",
+            "gate": "current_title_permission",
+            "transition": "explicit labeled connection; no auto-travel"
+          },
+          {
+            "target": "w16-1",
+            "relationship": "cross_story_editorial",
+            "reason": "The wreckage left by the invasion creates a salvage business and a dispute over who gets the work.",
+            "target_unit": "w16",
+            "target_title": "Spider-Man: Homecoming",
+            "gate": "independent_title_permission",
+            "transition": "explicit labeled connection; no auto-travel"
+          },
+          {
+            "target": "w11-2",
+            "relationship": "cross_story_editorial",
+            "reason": "The fear of another invasion gives Wanda’s vision a specific vulnerability to exploit.",
+            "target_unit": "w11",
+            "target_title": "Avengers: Age of Ultron",
+            "gate": "independent_title_permission",
+            "transition": "explicit labeled connection; no auto-travel"
+          }
+        ],
+        "next": "w6-10",
+        "previous": "w6-8",
+        "return": "w6",
+        "camera_blocking": {
+          "style": "Observation / context",
+          "duration_seconds": 4.5,
+          "easing": "smoothstep",
+          "lens_fov_deg": 47,
+          "keyframes": [
+            {
+              "time": 0,
+              "azimuth_rad": 0.65,
+              "elevation_rad": 0.42,
+              "distance_radius": 2.35,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 2.9250000000000003,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 4.5,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+          "reduced_motion": "Cut directly to final keyframe."
+        },
+        "shot_beats": [
+          {
+            "phase": "Establish",
+            "start": 0,
+            "end": 1.12
+          },
+          {
+            "phase": "Approach / focus",
+            "start": 1.12,
+            "end": 2.93
+          },
+          {
+            "phase": "Hold for visitor",
+            "start": 2.93,
+            "end": 4.5
+          }
+        ],
+        "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+        "camera_executable_status": "NOT_CERTIFIED_SEMANTIC_LOCATOR_OR_PATH",
+        "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+        "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+        "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+        "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+      },
+      "existingArtworkSha256": [],
+      "replacementReviewRequired": false,
+      "prompt": "Cinematic stylized digital diorama reference for w6-9, “Aliens invade”: wide aftermath/alert view over a city skyline on the explicitly separate Original New York 2012 branch. Floating circular cutaway platform, rocky underside, luminous cyan left and warm gold right rim, pure #050811 background, crisp studio contrast, cinematic smoke and damaged rooftops as interpretive aftermath. No identifiable landmarks asserted, no national imagery, flags, insignia, logos, readable text, watermark, or explicit alien craft. Reference image only; not verified set geometry, WebGL evidence, rights clearance, or production approval.",
+      "visualReview": "Direct inspection of the exact PNG: wide floating circular cutaway city diorama with rocky underside, cyan-left/gold-right luminous rim, dark #050811 surround, skyline, smoke/damaged rooftops and a bright cyan cloud-like sky glow. No visible flags, national symbols, insignia, logos, watermark, or readable text. City skyline/damage and portal-like glow are interpretive; no exact landmark, invasion geometry, vehicle, or event locator is verified. Candidate is suitable only for HOLD_SOURCE_FIDELITY_REVIEW; no production approval or WebGL claim.",
+      "limitations": [
+        "Generic skyline and damage dressing are interpretive, not verified New York or Marvel location geometry.",
+        "Bright cyan cloud-like glow may read as a portal; source imagery and exact invasion geometry remain unverified.",
+        "Preserve Original New York 2012 branch; do not reuse another timeline state.",
+        "R10 object binding remains REVIEW_REQUIRED; title permission and cross-title gates remain explicit.",
+        "Reference still only; no actual WebGL evidence, rights clearance, or founder approval."
+      ],
+      "checkpoint": "20261217-direct-w6-9",
+      "status": "CANDIDATE_REVIEW_REQUIRED",
+      "approval": "NONE"
+    }
+  ]
+}

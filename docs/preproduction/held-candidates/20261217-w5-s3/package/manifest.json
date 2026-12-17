@@ -1,0 +1,124 @@
+{
+  "scope": "Private candidate only. No source, rights, or founder approval.",
+  "records": [
+    {
+      "eventId": "w5-s3",
+      "file": "w5-s3.png",
+      "sha256": "1458bc69097eccfd7c6bafafb9609bc4802a3df2930681354a08173ec686ff0b",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "source": {
+        "id": "w5-s3",
+        "unit": "w5",
+        "title": "Captain America: The First Avenger",
+        "kind": "observation",
+        "order": null,
+        "observation_index": 3,
+        "source_detail": "Steve lowers the flagpole",
+        "source_cue": "Camp",
+        "source_page": 15,
+        "plot_source": "https://en.wikipedia.org/wiki/Captain_America:_The_First_Avenger#Plot",
+        "location": "Camp",
+        "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+        "model_status": "BLOCKING_ONLY",
+        "primary_asset": "set_farm",
+        "related_props": [],
+        "other_associated_assets": [],
+        "manifest_asset_associations": [],
+        "preview": "qa/set_farm.png",
+        "visible_set_policy": "Provisional study set_farm; not an exact set. Preview in production mode only.",
+        "opening_frame": "Establish the full context with a readable horizon and one quiet focal zone. Proposed context: Camp.",
+        "camera_movement": "Arc gently toward the evidence zone; stop before revealing its annotation. R5 blocking direction: Wide setting or neutral production slate; small parallax arc toward cue marker for “Steve lowers the flagpole”; pause for evidence, then allow explicit next.",
+        "hold_frame": "Keep a single visible marker and pause; no inferred character movement. Source focus: Steve lowers the flagpole.",
+        "atmosphere": "Neutral ambience appropriate to a reviewed set; no film score.",
+        "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+        "exit_transition": "Companion observation gallery only; Next → w5-s4. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination). Never insert into recap chronology without editorial review.",
+        "build_requirements": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+        "source_links": [],
+        "next": "w5-s4",
+        "previous": "w5-s2",
+        "return": "w5",
+        "camera_blocking": {
+          "style": "Observation / context",
+          "duration_seconds": 4.5,
+          "easing": "smoothstep",
+          "lens_fov_deg": 47,
+          "keyframes": [
+            {
+              "time": 0,
+              "azimuth_rad": 0.65,
+              "elevation_rad": 0.42,
+              "distance_radius": 2.35,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 2.9250000000000003,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 4.5,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+          "reduced_motion": "Cut directly to final keyframe."
+        },
+        "shot_beats": [
+          {
+            "phase": "Establish",
+            "start": 0,
+            "end": 1.12
+          },
+          {
+            "phase": "Approach / focus",
+            "start": 1.12,
+            "end": 2.93
+          },
+          {
+            "phase": "Hold for visitor",
+            "start": 2.93,
+            "end": 4.5
+          }
+        ],
+        "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+        "camera_executable_status": "NOT_CERTIFIED_SEMANTIC_LOCATOR_OR_PATH",
+        "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+        "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+        "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+        "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+      },
+      "existingArtworkSha256": [],
+      "replacementReviewRequired": false,
+      "prompt": "Stylized high-detail circular 3D diorama for w5-s3, “Steve lowers the flagpole.” Show an anonymous figure hauling a rope as a bare empty pole is lowered over a generic camp platform. No flag, cloth/banner, national symbol, insignia, logo, readable text, watermark, or recognizable actor likeness. Floating circular cutaway platform, solid #050811 background, crisp cyan left and warm gold right rim lighting. Camp architecture and period dressing are interpretive because only the location cue “Camp” is specified. Reference art only, no claim of a verified film set or actual 3D render.",
+      "visualReview": "Direct visual inspection: floating circular camp diorama on a dark background with cyan/gold luminous rim; an anonymous figure pulls a rope to lower a bare pole. No flag, cloth/banner, national symbol, insignia, logo, watermark, or readable text is visible. Camp layout, period details and figure identity are interpretive; the R15 source cue is “Camp.”",
+      "limitations": [
+        "Interpretive reference still; exact camp layout, era dressing and identity are unverified.",
+        "No flag or national imagery is shown to respect the founder restriction.",
+        "No genuine 3D model, WebGL evidence, rights clearance, or founder approval."
+      ],
+      "checkpoint": "20261217-direct-w5-s3",
+      "status": "CANDIDATE_REVIEW_REQUIRED",
+      "approval": "NONE"
+    }
+  ]
+}
