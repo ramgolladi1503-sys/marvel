@@ -1,0 +1,130 @@
+{
+  "unit": "w5",
+  "sourceSha256": "fc720a899f5af9b02560a5c980d8ee314e7e271931b19e1f16c804b65aae6ed0",
+  "events": {
+    "w5-1": [
+      {
+        "target": "w5-2",
+        "unit": "w5",
+        "title": "Captain America: The First Avenger",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w5-2": [
+      {
+        "target": "w5-3",
+        "unit": "w5",
+        "title": "Captain America: The First Avenger",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w5-3": [
+      {
+        "target": "w5-4",
+        "unit": "w5",
+        "title": "Captain America: The First Avenger",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w5-4": [
+      {
+        "target": "w5-5",
+        "unit": "w5",
+        "title": "Captain America: The First Avenger",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w5-5": [
+      {
+        "target": "w5-6",
+        "unit": "w5",
+        "title": "Captain America: The First Avenger",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w5-6": [
+      {
+        "target": "w5-7",
+        "unit": "w5",
+        "title": "Captain America: The First Avenger",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w5-7": [
+      {
+        "target": "w5-8",
+        "unit": "w5",
+        "title": "Captain America: The First Avenger",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      },
+      {
+        "target": "w9-6",
+        "unit": "w9",
+        "title": "Captain America: The Winter Soldier",
+        "relationship": "cross_story_editorial",
+        "gate": "independent_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w5-8": [
+      {
+        "target": "w5-9",
+        "unit": "w5",
+        "title": "Captain America: The First Avenger",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w5-9": [
+      {
+        "target": "w5-10",
+        "unit": "w5",
+        "title": "Captain America: The First Avenger",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w5-10": [
+      {
+        "target": "w5-11",
+        "unit": "w5",
+        "title": "Captain America: The First Avenger",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      },
+      {
+        "target": "w22-14",
+        "unit": "w22",
+        "title": "Avengers: Endgame",
+        "relationship": "cross_story_editorial",
+        "gate": "independent_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w5-11": [],
+    "w5-s1": [],
+    "w5-s2": [],
+    "w5-s3": [],
+    "w5-s4": [],
+    "w5-s5": [],
+    "w5-s6": [],
+    "w5-s7": []
+  }
+}

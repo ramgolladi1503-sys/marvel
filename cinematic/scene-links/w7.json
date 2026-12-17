@@ -1,0 +1,104 @@
+{
+  "unit": "w7",
+  "sourceSha256": "fc720a899f5af9b02560a5c980d8ee314e7e271931b19e1f16c804b65aae6ed0",
+  "events": {
+    "w7-1": [
+      {
+        "target": "w7-2",
+        "unit": "w7",
+        "title": "Iron Man 3",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w7-2": [
+      {
+        "target": "w7-3",
+        "unit": "w7",
+        "title": "Iron Man 3",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w7-3": [
+      {
+        "target": "w7-4",
+        "unit": "w7",
+        "title": "Iron Man 3",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w7-4": [
+      {
+        "target": "w7-5",
+        "unit": "w7",
+        "title": "Iron Man 3",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w7-5": [
+      {
+        "target": "w7-6",
+        "unit": "w7",
+        "title": "Iron Man 3",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w7-6": [
+      {
+        "target": "w7-7",
+        "unit": "w7",
+        "title": "Iron Man 3",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w7-7": [
+      {
+        "target": "w7-8",
+        "unit": "w7",
+        "title": "Iron Man 3",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w7-8": [
+      {
+        "target": "w7-9",
+        "unit": "w7",
+        "title": "Iron Man 3",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w7-9": [
+      {
+        "target": "w7-10",
+        "unit": "w7",
+        "title": "Iron Man 3",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w7-10": [],
+    "w7-s1": [],
+    "w7-s2": [],
+    "w7-s3": [],
+    "w7-s4": [],
+    "w7-s5": [],
+    "w7-s6": [],
+    "w7-s7": []
+  }
+}

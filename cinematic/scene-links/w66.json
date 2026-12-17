@@ -1,0 +1,92 @@
+{
+  "unit": "w66",
+  "sourceSha256": "fc720a899f5af9b02560a5c980d8ee314e7e271931b19e1f16c804b65aae6ed0",
+  "events": {
+    "w66-1": [
+      {
+        "target": "w66-2",
+        "unit": "w66",
+        "title": "The Wolverine (film)",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w66-2": [
+      {
+        "target": "w66-3",
+        "unit": "w66",
+        "title": "The Wolverine (film)",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w66-3": [
+      {
+        "target": "w66-4",
+        "unit": "w66",
+        "title": "The Wolverine (film)",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w66-4": [
+      {
+        "target": "w66-5",
+        "unit": "w66",
+        "title": "The Wolverine (film)",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w66-5": [
+      {
+        "target": "w66-6",
+        "unit": "w66",
+        "title": "The Wolverine (film)",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w66-6": [
+      {
+        "target": "w66-7",
+        "unit": "w66",
+        "title": "The Wolverine (film)",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w66-7": [
+      {
+        "target": "w66-8",
+        "unit": "w66",
+        "title": "The Wolverine (film)",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w66-8": [
+      {
+        "target": "w66-9",
+        "unit": "w66",
+        "title": "The Wolverine (film)",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w66-9": [],
+    "w66-s1": [],
+    "w66-s2": [],
+    "w66-s3": [],
+    "w66-s4": [],
+    "w66-s5": []
+  }
+}

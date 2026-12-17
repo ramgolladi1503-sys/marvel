@@ -1,0 +1,123 @@
+{
+  "unit": "w17",
+  "sourceSha256": "fc720a899f5af9b02560a5c980d8ee314e7e271931b19e1f16c804b65aae6ed0",
+  "events": {
+    "w17-1": [
+      {
+        "target": "w17-2",
+        "unit": "w17",
+        "title": "Thor: Ragnarok",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w17-2": [
+      {
+        "target": "w17-3",
+        "unit": "w17",
+        "title": "Thor: Ragnarok",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w17-3": [
+      {
+        "target": "w17-4",
+        "unit": "w17",
+        "title": "Thor: Ragnarok",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w17-4": [
+      {
+        "target": "w17-5",
+        "unit": "w17",
+        "title": "Thor: Ragnarok",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w17-5": [
+      {
+        "target": "w17-6",
+        "unit": "w17",
+        "title": "Thor: Ragnarok",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w17-6": [
+      {
+        "target": "w17-7",
+        "unit": "w17",
+        "title": "Thor: Ragnarok",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w17-7": [
+      {
+        "target": "w17-8",
+        "unit": "w17",
+        "title": "Thor: Ragnarok",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w17-8": [
+      {
+        "target": "w17-9",
+        "unit": "w17",
+        "title": "Thor: Ragnarok",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w17-9": [
+      {
+        "target": "w17-10",
+        "unit": "w17",
+        "title": "Thor: Ragnarok",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w17-10": [
+      {
+        "target": "w17-11",
+        "unit": "w17",
+        "title": "Thor: Ragnarok",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w17-11": [
+      {
+        "target": "w19-1",
+        "unit": "w19",
+        "title": "Avengers: Infinity War",
+        "relationship": "cross_story_editorial",
+        "gate": "independent_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w17-s1": [],
+    "w17-s2": [],
+    "w17-s3": [],
+    "w17-s4": [],
+    "w17-s5": [],
+    "w17-s6": [],
+    "w17-s7": []
+  }
+}

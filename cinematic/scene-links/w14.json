@@ -1,0 +1,112 @@
+{
+  "unit": "w14",
+  "sourceSha256": "fc720a899f5af9b02560a5c980d8ee314e7e271931b19e1f16c804b65aae6ed0",
+  "events": {
+    "w14-1": [
+      {
+        "target": "w14-2",
+        "unit": "w14",
+        "title": "Doctor Strange (2016 film)",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w14-2": [
+      {
+        "target": "w14-3",
+        "unit": "w14",
+        "title": "Doctor Strange (2016 film)",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w14-3": [
+      {
+        "target": "w14-4",
+        "unit": "w14",
+        "title": "Doctor Strange (2016 film)",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w14-4": [
+      {
+        "target": "w14-5",
+        "unit": "w14",
+        "title": "Doctor Strange (2016 film)",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w14-5": [
+      {
+        "target": "w14-6",
+        "unit": "w14",
+        "title": "Doctor Strange (2016 film)",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w14-6": [
+      {
+        "target": "w14-7",
+        "unit": "w14",
+        "title": "Doctor Strange (2016 film)",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w14-7": [
+      {
+        "target": "w14-8",
+        "unit": "w14",
+        "title": "Doctor Strange (2016 film)",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w14-8": [
+      {
+        "target": "w14-9",
+        "unit": "w14",
+        "title": "Doctor Strange (2016 film)",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      },
+      {
+        "target": "w19-9",
+        "unit": "w19",
+        "title": "Avengers: Infinity War",
+        "relationship": "cross_story_editorial",
+        "gate": "independent_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w14-9": [
+      {
+        "target": "w14-10",
+        "unit": "w14",
+        "title": "Doctor Strange (2016 film)",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w14-10": [],
+    "w14-s1": [],
+    "w14-s2": [],
+    "w14-s3": [],
+    "w14-s4": [],
+    "w14-s5": [],
+    "w14-s6": [],
+    "w14-s7": []
+  }
+}

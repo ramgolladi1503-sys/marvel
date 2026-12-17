@@ -1,0 +1,114 @@
+{
+  "unit": "w10",
+  "sourceSha256": "fc720a899f5af9b02560a5c980d8ee314e7e271931b19e1f16c804b65aae6ed0",
+  "events": {
+    "w10-1": [
+      {
+        "target": "w10-2",
+        "unit": "w10",
+        "title": "Guardians of the Galaxy (film)",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w10-2": [
+      {
+        "target": "w10-3",
+        "unit": "w10",
+        "title": "Guardians of the Galaxy (film)",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w10-3": [
+      {
+        "target": "w10-4",
+        "unit": "w10",
+        "title": "Guardians of the Galaxy (film)",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w10-4": [
+      {
+        "target": "w10-5",
+        "unit": "w10",
+        "title": "Guardians of the Galaxy (film)",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w10-5": [
+      {
+        "target": "w10-6",
+        "unit": "w10",
+        "title": "Guardians of the Galaxy (film)",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w10-6": [
+      {
+        "target": "w10-7",
+        "unit": "w10",
+        "title": "Guardians of the Galaxy (film)",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w10-7": [
+      {
+        "target": "w10-8",
+        "unit": "w10",
+        "title": "Guardians of the Galaxy (film)",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w10-8": [
+      {
+        "target": "w10-9",
+        "unit": "w10",
+        "title": "Guardians of the Galaxy (film)",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w10-9": [
+      {
+        "target": "w10-10",
+        "unit": "w10",
+        "title": "Guardians of the Galaxy (film)",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w10-10": [],
+    "w10-s1": [],
+    "w10-s2": [],
+    "w10-s3": [],
+    "w10-s4": [],
+    "w10-s5": [],
+    "w10-s6": [],
+    "w10-s7": [],
+    "w10-s8": [
+      {
+        "target": "w19-5",
+        "unit": "w19",
+        "title": "Avengers: Infinity War",
+        "relationship": "cross_story_editorial",
+        "gate": "independent_title_permission",
+        "status": "AVAILABLE"
+      }
+    ]
+  }
+}

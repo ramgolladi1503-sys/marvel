@@ -1,0 +1,82 @@
+{
+  "unit": "w76",
+  "sourceSha256": "fc720a899f5af9b02560a5c980d8ee314e7e271931b19e1f16c804b65aae6ed0",
+  "events": {
+    "w76-1": [
+      {
+        "target": "w76-2",
+        "unit": "w76",
+        "title": "The New Mutants (film)",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w76-2": [
+      {
+        "target": "w76-3",
+        "unit": "w76",
+        "title": "The New Mutants (film)",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w76-3": [
+      {
+        "target": "w76-4",
+        "unit": "w76",
+        "title": "The New Mutants (film)",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w76-4": [
+      {
+        "target": "w76-5",
+        "unit": "w76",
+        "title": "The New Mutants (film)",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w76-5": [
+      {
+        "target": "w76-6",
+        "unit": "w76",
+        "title": "The New Mutants (film)",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w76-6": [
+      {
+        "target": "w76-7",
+        "unit": "w76",
+        "title": "The New Mutants (film)",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w76-7": [
+      {
+        "target": "w76-8",
+        "unit": "w76",
+        "title": "The New Mutants (film)",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w76-8": [],
+    "w76-s1": [],
+    "w76-s2": [],
+    "w76-s3": [],
+    "w76-s4": [],
+    "w76-s5": []
+  }
+}

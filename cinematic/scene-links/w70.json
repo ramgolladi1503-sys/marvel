@@ -1,0 +1,82 @@
+{
+  "unit": "w70",
+  "sourceSha256": "fc720a899f5af9b02560a5c980d8ee314e7e271931b19e1f16c804b65aae6ed0",
+  "events": {
+    "w70-1": [
+      {
+        "target": "w70-2",
+        "unit": "w70",
+        "title": "Deadpool (film)",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w70-2": [
+      {
+        "target": "w70-3",
+        "unit": "w70",
+        "title": "Deadpool (film)",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w70-3": [
+      {
+        "target": "w70-4",
+        "unit": "w70",
+        "title": "Deadpool (film)",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w70-4": [
+      {
+        "target": "w70-5",
+        "unit": "w70",
+        "title": "Deadpool (film)",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w70-5": [
+      {
+        "target": "w70-6",
+        "unit": "w70",
+        "title": "Deadpool (film)",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w70-6": [
+      {
+        "target": "w70-7",
+        "unit": "w70",
+        "title": "Deadpool (film)",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w70-7": [
+      {
+        "target": "w70-8",
+        "unit": "w70",
+        "title": "Deadpool (film)",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w70-8": [],
+    "w70-s1": [],
+    "w70-s2": [],
+    "w70-s3": [],
+    "w70-s4": [],
+    "w70-s5": []
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "unit": "w83",
+  "sourceSha256": "fc720a899f5af9b02560a5c980d8ee314e7e271931b19e1f16c804b65aae6ed0",
+  "events": {
+    "w83-1": [
+      {
+        "target": "w83-2",
+        "unit": "w83",
+        "title": "Spider-Man: Across the Spider-Verse",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w83-2": [
+      {
+        "target": "w83-3",
+        "unit": "w83",
+        "title": "Spider-Man: Across the Spider-Verse",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w83-3": [
+      {
+        "target": "w83-4",
+        "unit": "w83",
+        "title": "Spider-Man: Across the Spider-Verse",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w83-4": [
+      {
+        "target": "w83-5",
+        "unit": "w83",
+        "title": "Spider-Man: Across the Spider-Verse",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w83-5": [
+      {
+        "target": "w83-6",
+        "unit": "w83",
+        "title": "Spider-Man: Across the Spider-Verse",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w83-6": [
+      {
+        "target": "w83-7",
+        "unit": "w83",
+        "title": "Spider-Man: Across the Spider-Verse",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w83-7": [
+      {
+        "target": "w83-8",
+        "unit": "w83",
+        "title": "Spider-Man: Across the Spider-Verse",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w83-8": [
+      {
+        "target": "w83-9",
+        "unit": "w83",
+        "title": "Spider-Man: Across the Spider-Verse",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w83-9": [],
+    "w83-s1": [],
+    "w83-s2": [],
+    "w83-s3": [],
+    "w83-s4": [],
+    "w83-s5": []
+  }
+}

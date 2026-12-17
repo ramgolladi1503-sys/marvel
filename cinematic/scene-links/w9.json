@@ -1,0 +1,112 @@
+{
+  "unit": "w9",
+  "sourceSha256": "fc720a899f5af9b02560a5c980d8ee314e7e271931b19e1f16c804b65aae6ed0",
+  "events": {
+    "w9-1": [
+      {
+        "target": "w9-2",
+        "unit": "w9",
+        "title": "Captain America: The Winter Soldier",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w9-2": [
+      {
+        "target": "w9-3",
+        "unit": "w9",
+        "title": "Captain America: The Winter Soldier",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w9-3": [
+      {
+        "target": "w9-4",
+        "unit": "w9",
+        "title": "Captain America: The Winter Soldier",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w9-4": [
+      {
+        "target": "w9-5",
+        "unit": "w9",
+        "title": "Captain America: The Winter Soldier",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w9-5": [
+      {
+        "target": "w9-6",
+        "unit": "w9",
+        "title": "Captain America: The Winter Soldier",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      },
+      {
+        "target": "w13-3",
+        "unit": "w13",
+        "title": "Captain America: Civil War",
+        "relationship": "cross_story_editorial",
+        "gate": "independent_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w9-6": [
+      {
+        "target": "w9-7",
+        "unit": "w9",
+        "title": "Captain America: The Winter Soldier",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w9-7": [
+      {
+        "target": "w9-8",
+        "unit": "w9",
+        "title": "Captain America: The Winter Soldier",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w9-8": [
+      {
+        "target": "w9-9",
+        "unit": "w9",
+        "title": "Captain America: The Winter Soldier",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w9-9": [
+      {
+        "target": "w9-10",
+        "unit": "w9",
+        "title": "Captain America: The Winter Soldier",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w9-10": [],
+    "w9-s1": [],
+    "w9-s2": [],
+    "w9-s3": [],
+    "w9-s4": [],
+    "w9-s5": [],
+    "w9-s6": [],
+    "w9-s7": []
+  }
+}

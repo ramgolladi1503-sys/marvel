@@ -1,0 +1,92 @@
+{
+  "unit": "w64",
+  "sourceSha256": "fc720a899f5af9b02560a5c980d8ee314e7e271931b19e1f16c804b65aae6ed0",
+  "events": {
+    "w64-1": [
+      {
+        "target": "w64-2",
+        "unit": "w64",
+        "title": "X-Men: First Class",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w64-2": [
+      {
+        "target": "w64-3",
+        "unit": "w64",
+        "title": "X-Men: First Class",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w64-3": [
+      {
+        "target": "w64-4",
+        "unit": "w64",
+        "title": "X-Men: First Class",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w64-4": [
+      {
+        "target": "w64-5",
+        "unit": "w64",
+        "title": "X-Men: First Class",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w64-5": [
+      {
+        "target": "w64-6",
+        "unit": "w64",
+        "title": "X-Men: First Class",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w64-6": [
+      {
+        "target": "w64-7",
+        "unit": "w64",
+        "title": "X-Men: First Class",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w64-7": [
+      {
+        "target": "w64-8",
+        "unit": "w64",
+        "title": "X-Men: First Class",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w64-8": [
+      {
+        "target": "w64-9",
+        "unit": "w64",
+        "title": "X-Men: First Class",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w64-9": [],
+    "w64-s1": [],
+    "w64-s2": [],
+    "w64-s3": [],
+    "w64-s4": [],
+    "w64-s5": []
+  }
+}

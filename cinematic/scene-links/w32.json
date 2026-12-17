@@ -1,0 +1,105 @@
+{
+  "unit": "w32",
+  "sourceSha256": "fc720a899f5af9b02560a5c980d8ee314e7e271931b19e1f16c804b65aae6ed0",
+  "events": {
+    "w32-1": [
+      {
+        "target": "w32-2",
+        "unit": "w32",
+        "title": "Guardians of the Galaxy Vol. 3",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w32-2": [
+      {
+        "target": "w32-3",
+        "unit": "w32",
+        "title": "Guardians of the Galaxy Vol. 3",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w32-3": [
+      {
+        "target": "w32-4",
+        "unit": "w32",
+        "title": "Guardians of the Galaxy Vol. 3",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w32-4": [
+      {
+        "target": "w32-5",
+        "unit": "w32",
+        "title": "Guardians of the Galaxy Vol. 3",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w32-5": [
+      {
+        "target": "w32-6",
+        "unit": "w32",
+        "title": "Guardians of the Galaxy Vol. 3",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w32-6": [
+      {
+        "target": "w32-7",
+        "unit": "w32",
+        "title": "Guardians of the Galaxy Vol. 3",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w32-7": [
+      {
+        "target": "w32-8",
+        "unit": "w32",
+        "title": "Guardians of the Galaxy Vol. 3",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w32-8": [
+      {
+        "target": "w32-9",
+        "unit": "w32",
+        "title": "Guardians of the Galaxy Vol. 3",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w32-9": [
+      {
+        "target": "w32-10",
+        "unit": "w32",
+        "title": "Guardians of the Galaxy Vol. 3",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w32-10": [],
+    "w32-s1": [],
+    "w32-s2": [],
+    "w32-s3": [],
+    "w32-s4": [],
+    "w32-s5": [],
+    "w32-s6": [],
+    "w32-s7": [],
+    "w32-s8": []
+  }
+}

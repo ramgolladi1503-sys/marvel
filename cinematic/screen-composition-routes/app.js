@@ -7,7 +7,7 @@ let screen=ids.includes(new URLSearchParams(location.search).get('screen'))?new 
 const params=new URLSearchParams(location.search);
 const detailRoutes=await (await fetch('../screen-composition-discovery/routes.json')).json();
 let stored=null;try{stored=JSON.parse(sessionStorage.getItem('loreverse-study-permitted'))}catch{}
-let route=routes.find(r=>r.id===params.get('route'))||routes[0], requestedEvent=params.get('event'),
+let route=routes.find(r=>r.id===params.get('route'))||routes[0], requestedEvent=params.get('event'), returnScreen=params.get('return'), fromRoute=params.get('fromRoute'), fromEvent=params.get('fromEvent'),
  consent=false, saved=routes.find(r=>r.id===stored?.route)||null, motion='Reduced', sound=false, detail='Low';
 const el=(tag,text,cls)=>{let n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n};
 const btn=(text,fn,primary=false)=>{let n=el('button',text,primary?'primary':'');n.onclick=fn;return n};
@@ -49,12 +49,18 @@ function render(){
   heading('Permission required',route.title);
   panel.append(el('p','Allow this title to continue to its scene study. No scene content is loaded here.','muted'));
   actions([['Allow',()=>{const detail=detailRoutes.find(r=>r.id===route.id);
- if(!detail||requestedEvent&&!detail.observations.includes(requestedEvent)){panel.append(el('output','Source event unavailable.'));return}
+ if(!detail||requestedEvent&&![...detail.observations,...detail.recap].includes(requestedEvent)){panel.append(el('output','Source event unavailable.'));return}
  consent=true;saved=route;
  sessionStorage.setItem('loreverse-study-permitted',JSON.stringify({route:route.id,event:requestedEvent}));
  let permissions={};try{permissions=JSON.parse(sessionStorage.getItem('loreverse-study-titles'))||{}}catch{}
  permissions.allowed=[...new Set([...(permissions.allowed||[]),route.id])];sessionStorage.setItem('loreverse-study-titles',JSON.stringify(permissions));
- location.href=requestedEvent?'../screen-composition-pilot/?event='+encodeURIComponent(requestedEvent):'../screen-composition-discovery/?screen=19&route='+encodeURIComponent(route.id)},true],['Cancel / restore',()=>go('13')]]);
+ location.href=returnScreen==='19'||returnScreen==='20'?
+ '../screen-composition-discovery/?screen='+returnScreen+'&route='+encodeURIComponent(route.id)+'&event='+encodeURIComponent(requestedEvent||''):
+ requestedEvent?'../screen-composition-pilot/?event='+encodeURIComponent(requestedEvent):'../screen-composition-discovery/?screen=19&route='+encodeURIComponent(route.id)},true],['Cancel / restore',()=>{
+ if(fromRoute&&fromEvent){location.href='../screen-composition-discovery/?screen=20&route='+encodeURIComponent(fromRoute)+'&event='+encodeURIComponent(fromEvent);return}
+ if(returnScreen==='19'||returnScreen==='20'){location.href='../screen-composition-discovery/?screen='+returnScreen+'&route='+encodeURIComponent(route.id)+'&event='+encodeURIComponent(requestedEvent||'');return}
+ go('13')
+ }]]);
  }
  if(screen==='34'){
   heading('Still mode','Text-only fallback · no automatic motion or live geometry.');

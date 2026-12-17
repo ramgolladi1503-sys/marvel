@@ -8,3 +8,8 @@ main{display:grid;grid-template-columns:minmax(250px,.7fr) minmax(0,1.3fr);align
 .panel select{max-width:100%;min-width:0;background:#152335;border:1px solid #344355;border-radius:5px;padding:10px;color:#f4f0e6;font:inherit}.panel>button{margin-top:14px}
 .panel select,.panel input{max-width:100%;min-width:0;background:#152335;border:1px solid #344355;border-radius:5px;padding:10px;color:#f4f0e6;font:inherit}
 .rail,.rails{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}.continuity{flex:1;min-width:150px;border-left:2px solid var(--cyan);padding:12px;background:#152335}.continuity:nth-child(2){border-color:var(--gold)}.continuity h3{font:22px Georgia,serif}.panel output{display:block;margin:10px 0}
+
+.spatial-preview{background:#050811;border:1px solid var(--line);border-radius:7px;overflow:hidden;margin:12px 0}
+.preview-frame{display:block;width:100%;height:clamp(300px,42vh,540px);border:0}
+.preview-status,.preview-gate{padding:10px 14px;margin:0;font-size:13px;color:var(--cyan)}
+.connection-list .row{gap:12px;flex-wrap:wrap}

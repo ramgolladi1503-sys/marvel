@@ -1,0 +1,132 @@
+{
+  "unit": "w13",
+  "sourceSha256": "fc720a899f5af9b02560a5c980d8ee314e7e271931b19e1f16c804b65aae6ed0",
+  "events": {
+    "w13-1": [
+      {
+        "target": "w13-2",
+        "unit": "w13",
+        "title": "Captain America: Civil War",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w13-2": [
+      {
+        "target": "w13-3",
+        "unit": "w13",
+        "title": "Captain America: Civil War",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w13-3": [
+      {
+        "target": "w13-4",
+        "unit": "w13",
+        "title": "Captain America: Civil War",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w13-4": [
+      {
+        "target": "w13-5",
+        "unit": "w13",
+        "title": "Captain America: Civil War",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      },
+      {
+        "target": "w18-1",
+        "unit": "w18",
+        "title": "Black Panther (film)",
+        "relationship": "cross_story_editorial",
+        "gate": "independent_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w13-5": [
+      {
+        "target": "w13-6",
+        "unit": "w13",
+        "title": "Captain America: Civil War",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w13-6": [
+      {
+        "target": "w13-7",
+        "unit": "w13",
+        "title": "Captain America: Civil War",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w13-7": [
+      {
+        "target": "w13-8",
+        "unit": "w13",
+        "title": "Captain America: Civil War",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w13-8": [
+      {
+        "target": "w13-9",
+        "unit": "w13",
+        "title": "Captain America: Civil War",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w13-9": [
+      {
+        "target": "w13-10",
+        "unit": "w13",
+        "title": "Captain America: Civil War",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w13-10": [
+      {
+        "target": "w13-11",
+        "unit": "w13",
+        "title": "Captain America: Civil War",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w13-11": [],
+    "w13-s1": [],
+    "w13-s2": [],
+    "w13-s3": [],
+    "w13-s4": [],
+    "w13-s5": [],
+    "w13-s6": [],
+    "w13-s7": [],
+    "w13-s8": [
+      {
+        "target": "w24-3",
+        "unit": "w24",
+        "title": "Black Widow (2021 film)",
+        "relationship": "cross_story_editorial",
+        "gate": "independent_title_permission",
+        "status": "AVAILABLE"
+      }
+    ]
+  }
+}

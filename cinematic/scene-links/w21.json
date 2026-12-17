@@ -1,0 +1,112 @@
+{
+  "unit": "w21",
+  "sourceSha256": "fc720a899f5af9b02560a5c980d8ee314e7e271931b19e1f16c804b65aae6ed0",
+  "events": {
+    "w21-1": [
+      {
+        "target": "w21-2",
+        "unit": "w21",
+        "title": "Captain Marvel (film)",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w21-2": [
+      {
+        "target": "w21-3",
+        "unit": "w21",
+        "title": "Captain Marvel (film)",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w21-3": [
+      {
+        "target": "w21-4",
+        "unit": "w21",
+        "title": "Captain Marvel (film)",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w21-4": [
+      {
+        "target": "w21-5",
+        "unit": "w21",
+        "title": "Captain Marvel (film)",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w21-5": [
+      {
+        "target": "w21-6",
+        "unit": "w21",
+        "title": "Captain Marvel (film)",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w21-6": [
+      {
+        "target": "w21-7",
+        "unit": "w21",
+        "title": "Captain Marvel (film)",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w21-7": [
+      {
+        "target": "w21-8",
+        "unit": "w21",
+        "title": "Captain Marvel (film)",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w21-8": [
+      {
+        "target": "w21-9",
+        "unit": "w21",
+        "title": "Captain Marvel (film)",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      },
+      {
+        "target": "w33-4",
+        "unit": "w33",
+        "title": "The Marvels",
+        "relationship": "cross_story_editorial",
+        "gate": "independent_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w21-9": [
+      {
+        "target": "w21-10",
+        "unit": "w21",
+        "title": "Captain Marvel (film)",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w21-10": [],
+    "w21-s1": [],
+    "w21-s2": [],
+    "w21-s3": [],
+    "w21-s4": [],
+    "w21-s5": [],
+    "w21-s6": [],
+    "w21-s7": []
+  }
+}

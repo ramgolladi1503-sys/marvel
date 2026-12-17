@@ -1,0 +1,112 @@
+{
+  "unit": "w4",
+  "sourceSha256": "fc720a899f5af9b02560a5c980d8ee314e7e271931b19e1f16c804b65aae6ed0",
+  "events": {
+    "w4-1": [
+      {
+        "target": "w4-2",
+        "unit": "w4",
+        "title": "Thor (film)",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w4-2": [
+      {
+        "target": "w4-3",
+        "unit": "w4",
+        "title": "Thor (film)",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w4-3": [
+      {
+        "target": "w4-4",
+        "unit": "w4",
+        "title": "Thor (film)",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      },
+      {
+        "target": "w6-1",
+        "unit": "w6",
+        "title": "The Avengers (2012 film)",
+        "relationship": "cross_story_editorial",
+        "gate": "independent_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w4-4": [
+      {
+        "target": "w4-5",
+        "unit": "w4",
+        "title": "Thor (film)",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w4-5": [
+      {
+        "target": "w4-6",
+        "unit": "w4",
+        "title": "Thor (film)",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w4-6": [
+      {
+        "target": "w4-7",
+        "unit": "w4",
+        "title": "Thor (film)",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w4-7": [
+      {
+        "target": "w4-8",
+        "unit": "w4",
+        "title": "Thor (film)",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w4-8": [
+      {
+        "target": "w4-9",
+        "unit": "w4",
+        "title": "Thor (film)",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w4-9": [
+      {
+        "target": "w4-10",
+        "unit": "w4",
+        "title": "Thor (film)",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w4-10": [],
+    "w4-s1": [],
+    "w4-s2": [],
+    "w4-s3": [],
+    "w4-s4": [],
+    "w4-s5": [],
+    "w4-s6": [],
+    "w4-s7": []
+  }
+}

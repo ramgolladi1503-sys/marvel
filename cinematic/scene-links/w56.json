@@ -1,0 +1,101 @@
+{
+  "unit": "w56",
+  "sourceSha256": "fc720a899f5af9b02560a5c980d8ee314e7e271931b19e1f16c804b65aae6ed0",
+  "events": {
+    "w56-1": [
+      {
+        "target": "w56-2",
+        "unit": "w56",
+        "title": "Spider-Man (2002 film)",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w56-2": [
+      {
+        "target": "w56-3",
+        "unit": "w56",
+        "title": "Spider-Man (2002 film)",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w56-3": [
+      {
+        "target": "w56-4",
+        "unit": "w56",
+        "title": "Spider-Man (2002 film)",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w56-4": [
+      {
+        "target": "w56-5",
+        "unit": "w56",
+        "title": "Spider-Man (2002 film)",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w56-5": [
+      {
+        "target": "w56-6",
+        "unit": "w56",
+        "title": "Spider-Man (2002 film)",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w56-6": [
+      {
+        "target": "w56-7",
+        "unit": "w56",
+        "title": "Spider-Man (2002 film)",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w56-7": [
+      {
+        "target": "w56-8",
+        "unit": "w56",
+        "title": "Spider-Man (2002 film)",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w56-8": [
+      {
+        "target": "w56-9",
+        "unit": "w56",
+        "title": "Spider-Man (2002 film)",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w56-9": [
+      {
+        "target": "w27-s8",
+        "unit": "w27",
+        "title": "Spider-Man: No Way Home",
+        "relationship": "cross_story_editorial",
+        "gate": "independent_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w56-s1": [],
+    "w56-s2": [],
+    "w56-s3": [],
+    "w56-s4": [],
+    "w56-s5": []
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "unit": "w1",
+  "sourceSha256": "fc720a899f5af9b02560a5c980d8ee314e7e271931b19e1f16c804b65aae6ed0",
+  "events": {
+    "w1-1": [
+      {
+        "target": "w1-2",
+        "unit": "w1",
+        "title": "Iron Man (2008 film)",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      },
+      {
+        "target": "w3-1",
+        "unit": "w3",
+        "title": "Iron Man 2",
+        "relationship": "cross_story_editorial",
+        "gate": "independent_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w1-2": [
+      {
+        "target": "w1-3",
+        "unit": "w1",
+        "title": "Iron Man (2008 film)",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w1-3": [
+      {
+        "target": "w1-4",
+        "unit": "w1",
+        "title": "Iron Man (2008 film)",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w1-4": [
+      {
+        "target": "w1-5",
+        "unit": "w1",
+        "title": "Iron Man (2008 film)",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      },
+      {
+        "target": "w3-6",
+        "unit": "w3",
+        "title": "Iron Man 2",
+        "relationship": "cross_story_editorial",
+        "gate": "independent_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w1-5": [
+      {
+        "target": "w1-6",
+        "unit": "w1",
+        "title": "Iron Man (2008 film)",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w1-6": [
+      {
+        "target": "w1-7",
+        "unit": "w1",
+        "title": "Iron Man (2008 film)",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w1-7": [
+      {
+        "target": "w1-8",
+        "unit": "w1",
+        "title": "Iron Man (2008 film)",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w1-8": [
+      {
+        "target": "w1-9",
+        "unit": "w1",
+        "title": "Iron Man (2008 film)",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w1-9": [
+      {
+        "target": "w1-10",
+        "unit": "w1",
+        "title": "Iron Man (2008 film)",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w1-10": [
+      {
+        "target": "w1-11",
+        "unit": "w1",
+        "title": "Iron Man (2008 film)",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w1-11": [],
+    "w1-s1": [],
+    "w1-s2": [],
+    "w1-s3": [],
+    "w1-s4": [],
+    "w1-s5": [],
+    "w1-s6": [],
+    "w1-s7": []
+  }
+}

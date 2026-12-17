@@ -1,0 +1,82 @@
+{
+  "unit": "w58",
+  "sourceSha256": "fc720a899f5af9b02560a5c980d8ee314e7e271931b19e1f16c804b65aae6ed0",
+  "events": {
+    "w58-1": [
+      {
+        "target": "w58-2",
+        "unit": "w58",
+        "title": "Spider-Man 2",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w58-2": [
+      {
+        "target": "w58-3",
+        "unit": "w58",
+        "title": "Spider-Man 2",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w58-3": [
+      {
+        "target": "w58-4",
+        "unit": "w58",
+        "title": "Spider-Man 2",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w58-4": [
+      {
+        "target": "w58-5",
+        "unit": "w58",
+        "title": "Spider-Man 2",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w58-5": [
+      {
+        "target": "w58-6",
+        "unit": "w58",
+        "title": "Spider-Man 2",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w58-6": [
+      {
+        "target": "w58-7",
+        "unit": "w58",
+        "title": "Spider-Man 2",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w58-7": [
+      {
+        "target": "w58-8",
+        "unit": "w58",
+        "title": "Spider-Man 2",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w58-8": [],
+    "w58-s1": [],
+    "w58-s2": [],
+    "w58-s3": [],
+    "w58-s4": [],
+    "w58-s5": []
+  }
+}

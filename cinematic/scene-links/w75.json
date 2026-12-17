@@ -1,0 +1,82 @@
+{
+  "unit": "w75",
+  "sourceSha256": "fc720a899f5af9b02560a5c980d8ee314e7e271931b19e1f16c804b65aae6ed0",
+  "events": {
+    "w75-1": [
+      {
+        "target": "w75-2",
+        "unit": "w75",
+        "title": "Dark Phoenix (film)",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w75-2": [
+      {
+        "target": "w75-3",
+        "unit": "w75",
+        "title": "Dark Phoenix (film)",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w75-3": [
+      {
+        "target": "w75-4",
+        "unit": "w75",
+        "title": "Dark Phoenix (film)",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w75-4": [
+      {
+        "target": "w75-5",
+        "unit": "w75",
+        "title": "Dark Phoenix (film)",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w75-5": [
+      {
+        "target": "w75-6",
+        "unit": "w75",
+        "title": "Dark Phoenix (film)",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w75-6": [
+      {
+        "target": "w75-7",
+        "unit": "w75",
+        "title": "Dark Phoenix (film)",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w75-7": [
+      {
+        "target": "w75-8",
+        "unit": "w75",
+        "title": "Dark Phoenix (film)",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w75-8": [],
+    "w75-s1": [],
+    "w75-s2": [],
+    "w75-s3": [],
+    "w75-s4": [],
+    "w75-s5": []
+  }
+}

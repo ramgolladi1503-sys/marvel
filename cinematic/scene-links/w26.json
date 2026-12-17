@@ -1,0 +1,112 @@
+{
+  "unit": "w26",
+  "sourceSha256": "fc720a899f5af9b02560a5c980d8ee314e7e271931b19e1f16c804b65aae6ed0",
+  "events": {
+    "w26-1": [
+      {
+        "target": "w26-2",
+        "unit": "w26",
+        "title": "Eternals (film)",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w26-2": [
+      {
+        "target": "w26-3",
+        "unit": "w26",
+        "title": "Eternals (film)",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w26-3": [
+      {
+        "target": "w26-4",
+        "unit": "w26",
+        "title": "Eternals (film)",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w26-4": [
+      {
+        "target": "w26-5",
+        "unit": "w26",
+        "title": "Eternals (film)",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w26-5": [
+      {
+        "target": "w26-6",
+        "unit": "w26",
+        "title": "Eternals (film)",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w26-6": [
+      {
+        "target": "w26-7",
+        "unit": "w26",
+        "title": "Eternals (film)",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w26-7": [
+      {
+        "target": "w26-8",
+        "unit": "w26",
+        "title": "Eternals (film)",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w26-8": [
+      {
+        "target": "w26-9",
+        "unit": "w26",
+        "title": "Eternals (film)",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w26-9": [
+      {
+        "target": "w26-10",
+        "unit": "w26",
+        "title": "Eternals (film)",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      },
+      {
+        "target": "w35-s8",
+        "unit": "w35",
+        "title": "Captain America: Brave New World",
+        "relationship": "cross_story_editorial",
+        "gate": "independent_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w26-10": [],
+    "w26-s1": [],
+    "w26-s2": [],
+    "w26-s3": [],
+    "w26-s4": [],
+    "w26-s5": [],
+    "w26-s6": [],
+    "w26-s7": []
+  }
+}

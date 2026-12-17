@@ -1,0 +1,94 @@
+{
+  "unit": "w8",
+  "sourceSha256": "fc720a899f5af9b02560a5c980d8ee314e7e271931b19e1f16c804b65aae6ed0",
+  "events": {
+    "w8-1": [
+      {
+        "target": "w8-2",
+        "unit": "w8",
+        "title": "Thor: The Dark World",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w8-2": [
+      {
+        "target": "w8-3",
+        "unit": "w8",
+        "title": "Thor: The Dark World",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w8-3": [
+      {
+        "target": "w8-4",
+        "unit": "w8",
+        "title": "Thor: The Dark World",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w8-4": [
+      {
+        "target": "w8-5",
+        "unit": "w8",
+        "title": "Thor: The Dark World",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w8-5": [
+      {
+        "target": "w8-6",
+        "unit": "w8",
+        "title": "Thor: The Dark World",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w8-6": [
+      {
+        "target": "w8-7",
+        "unit": "w8",
+        "title": "Thor: The Dark World",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w8-7": [
+      {
+        "target": "w8-8",
+        "unit": "w8",
+        "title": "Thor: The Dark World",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w8-8": [
+      {
+        "target": "w8-9",
+        "unit": "w8",
+        "title": "Thor: The Dark World",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w8-9": [],
+    "w8-s1": [],
+    "w8-s2": [],
+    "w8-s3": [],
+    "w8-s4": [],
+    "w8-s5": [],
+    "w8-s6": [],
+    "w8-s7": []
+  }
+}

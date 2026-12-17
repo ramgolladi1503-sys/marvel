@@ -1,0 +1,112 @@
+{
+  "unit": "w12",
+  "sourceSha256": "fc720a899f5af9b02560a5c980d8ee314e7e271931b19e1f16c804b65aae6ed0",
+  "events": {
+    "w12-1": [
+      {
+        "target": "w12-2",
+        "unit": "w12",
+        "title": "Ant-Man (film)",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w12-2": [
+      {
+        "target": "w12-3",
+        "unit": "w12",
+        "title": "Ant-Man (film)",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w12-3": [
+      {
+        "target": "w12-4",
+        "unit": "w12",
+        "title": "Ant-Man (film)",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w12-4": [
+      {
+        "target": "w12-5",
+        "unit": "w12",
+        "title": "Ant-Man (film)",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w12-5": [
+      {
+        "target": "w12-6",
+        "unit": "w12",
+        "title": "Ant-Man (film)",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w12-6": [
+      {
+        "target": "w12-7",
+        "unit": "w12",
+        "title": "Ant-Man (film)",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w12-7": [
+      {
+        "target": "w12-8",
+        "unit": "w12",
+        "title": "Ant-Man (film)",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w12-8": [
+      {
+        "target": "w12-9",
+        "unit": "w12",
+        "title": "Ant-Man (film)",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w12-9": [
+      {
+        "target": "w12-10",
+        "unit": "w12",
+        "title": "Ant-Man (film)",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      },
+      {
+        "target": "w20-5",
+        "unit": "w20",
+        "title": "Ant-Man and the Wasp",
+        "relationship": "cross_story_editorial",
+        "gate": "independent_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w12-10": [],
+    "w12-s1": [],
+    "w12-s2": [],
+    "w12-s3": [],
+    "w12-s4": [],
+    "w12-s5": [],
+    "w12-s6": [],
+    "w12-s7": []
+  }
+}

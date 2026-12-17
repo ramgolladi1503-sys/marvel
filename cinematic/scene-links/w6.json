@@ -1,0 +1,150 @@
+{
+  "unit": "w6",
+  "sourceSha256": "fc720a899f5af9b02560a5c980d8ee314e7e271931b19e1f16c804b65aae6ed0",
+  "events": {
+    "w6-1": [
+      {
+        "target": "w6-2",
+        "unit": "w6",
+        "title": "The Avengers (2012 film)",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w6-2": [
+      {
+        "target": "w6-3",
+        "unit": "w6",
+        "title": "The Avengers (2012 film)",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w6-3": [
+      {
+        "target": "w6-4",
+        "unit": "w6",
+        "title": "The Avengers (2012 film)",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w6-4": [
+      {
+        "target": "w6-5",
+        "unit": "w6",
+        "title": "The Avengers (2012 film)",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w6-5": [
+      {
+        "target": "w6-6",
+        "unit": "w6",
+        "title": "The Avengers (2012 film)",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w6-6": [
+      {
+        "target": "w6-7",
+        "unit": "w6",
+        "title": "The Avengers (2012 film)",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w6-7": [
+      {
+        "target": "w6-8",
+        "unit": "w6",
+        "title": "The Avengers (2012 film)",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w6-8": [
+      {
+        "target": "w6-9",
+        "unit": "w6",
+        "title": "The Avengers (2012 film)",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w6-9": [
+      {
+        "target": "w6-10",
+        "unit": "w6",
+        "title": "The Avengers (2012 film)",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      },
+      {
+        "target": "w16-1",
+        "unit": "w16",
+        "title": "Spider-Man: Homecoming",
+        "relationship": "cross_story_editorial",
+        "gate": "independent_title_permission",
+        "status": "AVAILABLE"
+      },
+      {
+        "target": "w11-2",
+        "unit": "w11",
+        "title": "Avengers: Age of Ultron",
+        "relationship": "cross_story_editorial",
+        "gate": "independent_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w6-10": [
+      {
+        "target": "w6-11",
+        "unit": "w6",
+        "title": "The Avengers (2012 film)",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w6-11": [
+      {
+        "target": "w6-12",
+        "unit": "w6",
+        "title": "The Avengers (2012 film)",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w6-12": [],
+    "w6-s1": [],
+    "w6-s2": [],
+    "w6-s3": [],
+    "w6-s4": [],
+    "w6-s5": [],
+    "w6-s6": [],
+    "w6-s7": [],
+    "w6-s8": [
+      {
+        "target": "w7-1",
+        "unit": "w7",
+        "title": "Iron Man 3",
+        "relationship": "cross_story_editorial",
+        "gate": "independent_title_permission",
+        "status": "AVAILABLE"
+      }
+    ]
+  }
+}

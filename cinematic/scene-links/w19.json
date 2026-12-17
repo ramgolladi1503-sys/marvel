@@ -1,0 +1,165 @@
+{
+  "unit": "w19",
+  "sourceSha256": "fc720a899f5af9b02560a5c980d8ee314e7e271931b19e1f16c804b65aae6ed0",
+  "events": {
+    "w19-1": [
+      {
+        "target": "w19-2",
+        "unit": "w19",
+        "title": "Avengers: Infinity War",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w19-2": [
+      {
+        "target": "w19-3",
+        "unit": "w19",
+        "title": "Avengers: Infinity War",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w19-3": [
+      {
+        "target": "w19-4",
+        "unit": "w19",
+        "title": "Avengers: Infinity War",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w19-4": [
+      {
+        "target": "w19-5",
+        "unit": "w19",
+        "title": "Avengers: Infinity War",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w19-5": [
+      {
+        "target": "w19-6",
+        "unit": "w19",
+        "title": "Avengers: Infinity War",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w19-6": [
+      {
+        "target": "w19-7",
+        "unit": "w19",
+        "title": "Avengers: Infinity War",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      },
+      {
+        "target": "w32-s8",
+        "unit": "w32",
+        "title": "Guardians of the Galaxy Vol. 3",
+        "relationship": "cross_story_editorial",
+        "gate": "independent_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w19-7": [
+      {
+        "target": "w19-8",
+        "unit": "w19",
+        "title": "Avengers: Infinity War",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w19-8": [
+      {
+        "target": "w19-9",
+        "unit": "w19",
+        "title": "Avengers: Infinity War",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w19-9": [
+      {
+        "target": "w19-10",
+        "unit": "w19",
+        "title": "Avengers: Infinity War",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w19-10": [
+      {
+        "target": "w19-11",
+        "unit": "w19",
+        "title": "Avengers: Infinity War",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      },
+      {
+        "target": "w39.8-4",
+        "unit": "w39.8",
+        "title": "WandaVision \u2022 S1 E08 / Previously On",
+        "relationship": "cross_story_editorial",
+        "gate": "independent_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w19-11": [
+      {
+        "target": "w19-12",
+        "unit": "w19",
+        "title": "Avengers: Infinity War",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w19-12": [
+      {
+        "target": "w20-10",
+        "unit": "w20",
+        "title": "Ant-Man and the Wasp",
+        "relationship": "cross_story_editorial",
+        "gate": "independent_title_permission",
+        "status": "AVAILABLE"
+      },
+      {
+        "target": "w22-4",
+        "unit": "w22",
+        "title": "Avengers: Endgame",
+        "relationship": "cross_story_editorial",
+        "gate": "independent_title_permission",
+        "status": "AVAILABLE"
+      },
+      {
+        "target": "w42.5-1",
+        "unit": "w42.5",
+        "title": "Hawkeye \u2022 S1 E05 / Ronin",
+        "relationship": "cross_story_editorial",
+        "gate": "independent_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w19-s1": [],
+    "w19-s2": [],
+    "w19-s3": [],
+    "w19-s4": [],
+    "w19-s5": [],
+    "w19-s6": [],
+    "w19-s7": []
+  }
+}

@@ -1,0 +1,185 @@
+{
+  "unit": "w22",
+  "sourceSha256": "fc720a899f5af9b02560a5c980d8ee314e7e271931b19e1f16c804b65aae6ed0",
+  "events": {
+    "w22-1": [
+      {
+        "target": "w22-2",
+        "unit": "w22",
+        "title": "Avengers: Endgame",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w22-2": [
+      {
+        "target": "w22-3",
+        "unit": "w22",
+        "title": "Avengers: Endgame",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w22-3": [
+      {
+        "target": "w22-4",
+        "unit": "w22",
+        "title": "Avengers: Endgame",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w22-4": [
+      {
+        "target": "w22-5",
+        "unit": "w22",
+        "title": "Avengers: Endgame",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w22-5": [
+      {
+        "target": "w22-6",
+        "unit": "w22",
+        "title": "Avengers: Endgame",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w22-6": [
+      {
+        "target": "w22-7",
+        "unit": "w22",
+        "title": "Avengers: Endgame",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      },
+      {
+        "target": "w41.1-2",
+        "unit": "w41.1",
+        "title": "Loki \u2022 S1 E01 / Glorious Purpose",
+        "relationship": "cross_story_editorial",
+        "gate": "independent_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w22-7": [
+      {
+        "target": "w22-8",
+        "unit": "w22",
+        "title": "Avengers: Endgame",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w22-8": [
+      {
+        "target": "w22-9",
+        "unit": "w22",
+        "title": "Avengers: Endgame",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      },
+      {
+        "target": "w42.6-4",
+        "unit": "w42.6",
+        "title": "Hawkeye \u2022 S1 E06 / So This Is Christmas?",
+        "relationship": "cross_story_editorial",
+        "gate": "independent_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w22-9": [
+      {
+        "target": "w22-10",
+        "unit": "w22",
+        "title": "Avengers: Endgame",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w22-10": [
+      {
+        "target": "w22-11",
+        "unit": "w22",
+        "title": "Avengers: Endgame",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      },
+      {
+        "target": "w39.4-1",
+        "unit": "w39.4",
+        "title": "WandaVision \u2022 S1 E04 / We Interrupt This Program",
+        "relationship": "cross_story_editorial",
+        "gate": "independent_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w22-11": [
+      {
+        "target": "w22-12",
+        "unit": "w22",
+        "title": "Avengers: Endgame",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w22-12": [
+      {
+        "target": "w22-13",
+        "unit": "w22",
+        "title": "Avengers: Endgame",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w22-13": [
+      {
+        "target": "w22-14",
+        "unit": "w22",
+        "title": "Avengers: Endgame",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      },
+      {
+        "target": "w23-4",
+        "unit": "w23",
+        "title": "Spider-Man: Far From Home",
+        "relationship": "cross_story_editorial",
+        "gate": "independent_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w22-14": [
+      {
+        "target": "w40.1-2",
+        "unit": "w40.1",
+        "title": "The Falcon and the Winter Soldier \u2022 S1 E01 / New World Order",
+        "relationship": "cross_story_editorial",
+        "gate": "independent_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w22-s1": [],
+    "w22-s2": [],
+    "w22-s3": [],
+    "w22-s4": [],
+    "w22-s5": [],
+    "w22-s6": [],
+    "w22-s7": []
+  }
+}

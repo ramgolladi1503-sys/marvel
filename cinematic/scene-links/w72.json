@@ -1,0 +1,111 @@
+{
+  "unit": "w72",
+  "sourceSha256": "fc720a899f5af9b02560a5c980d8ee314e7e271931b19e1f16c804b65aae6ed0",
+  "events": {
+    "w72-1": [
+      {
+        "target": "w72-2",
+        "unit": "w72",
+        "title": "Logan (film)",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w72-2": [
+      {
+        "target": "w72-3",
+        "unit": "w72",
+        "title": "Logan (film)",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w72-3": [
+      {
+        "target": "w72-4",
+        "unit": "w72",
+        "title": "Logan (film)",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w72-4": [
+      {
+        "target": "w72-5",
+        "unit": "w72",
+        "title": "Logan (film)",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w72-5": [
+      {
+        "target": "w72-6",
+        "unit": "w72",
+        "title": "Logan (film)",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w72-6": [
+      {
+        "target": "w72-7",
+        "unit": "w72",
+        "title": "Logan (film)",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w72-7": [
+      {
+        "target": "w72-8",
+        "unit": "w72",
+        "title": "Logan (film)",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w72-8": [
+      {
+        "target": "w72-9",
+        "unit": "w72",
+        "title": "Logan (film)",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w72-9": [
+      {
+        "target": "w72-10",
+        "unit": "w72",
+        "title": "Logan (film)",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w72-10": [
+      {
+        "target": "w34-3",
+        "unit": "w34",
+        "title": "Deadpool & Wolverine",
+        "relationship": "cross_story_editorial",
+        "gate": "independent_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w72-s1": [],
+    "w72-s2": [],
+    "w72-s3": [],
+    "w72-s4": [],
+    "w72-s5": []
+  }
+}

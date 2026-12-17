@@ -1,0 +1,92 @@
+{
+  "unit": "w65",
+  "sourceSha256": "fc720a899f5af9b02560a5c980d8ee314e7e271931b19e1f16c804b65aae6ed0",
+  "events": {
+    "w65-1": [
+      {
+        "target": "w65-2",
+        "unit": "w65",
+        "title": "The Amazing Spider-Man (film)",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w65-2": [
+      {
+        "target": "w65-3",
+        "unit": "w65",
+        "title": "The Amazing Spider-Man (film)",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w65-3": [
+      {
+        "target": "w65-4",
+        "unit": "w65",
+        "title": "The Amazing Spider-Man (film)",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w65-4": [
+      {
+        "target": "w65-5",
+        "unit": "w65",
+        "title": "The Amazing Spider-Man (film)",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w65-5": [
+      {
+        "target": "w65-6",
+        "unit": "w65",
+        "title": "The Amazing Spider-Man (film)",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w65-6": [
+      {
+        "target": "w65-7",
+        "unit": "w65",
+        "title": "The Amazing Spider-Man (film)",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w65-7": [
+      {
+        "target": "w65-8",
+        "unit": "w65",
+        "title": "The Amazing Spider-Man (film)",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w65-8": [
+      {
+        "target": "w65-9",
+        "unit": "w65",
+        "title": "The Amazing Spider-Man (film)",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w65-9": [],
+    "w65-s1": [],
+    "w65-s2": [],
+    "w65-s3": [],
+    "w65-s4": [],
+    "w65-s5": []
+  }
+}

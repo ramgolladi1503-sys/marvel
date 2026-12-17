@@ -26,7 +26,7 @@ try{
    await ev("sessionStorage.removeItem('loreverse-study-permitted'); Array.from(document.querySelectorAll('button')).find(b=>b.textContent==='Next scene').click()");
    let gate=false;for(let i=0;i<100&&!gate;i++){try{gate=await ev("location.pathname.includes('screen-composition-routes') && document.querySelector('#kicker')?.textContent==='SCREEN 14'")}catch{}if(!gate)await new Promise(r=>setTimeout(r,100))}if(!gate)throw Error('Next scene consent gate');
   }
-  if(screen==='20'&&!await ev("document.querySelector('.panel').textContent.includes('No verified connection')"))throw Error('Connections');
+  if(screen==='20'&&!await ev("document.querySelector('.connection-list').textContent.includes('Allow ')"))throw Error('Connections');
   if(screen==='21'&&!await ev("document.querySelector('.panel').textContent.includes('separate from the ordered recap')"))throw Error('Observations');
   if(screen==='25'&&!await ev("document.querySelectorAll('.continuity').length===2"))throw Error('Rails');
   if(screen==='26'&&!await ev("Array.from(document.querySelectorAll('button')).find(b=>b.textContent==='People').click(); document.querySelector('.rows').textContent.includes('No reviewed labels')"))throw Error('Search category');

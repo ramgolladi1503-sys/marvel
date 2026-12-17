@@ -1,0 +1,104 @@
+{
+  "unit": "w33",
+  "sourceSha256": "fc720a899f5af9b02560a5c980d8ee314e7e271931b19e1f16c804b65aae6ed0",
+  "events": {
+    "w33-1": [
+      {
+        "target": "w33-2",
+        "unit": "w33",
+        "title": "The Marvels",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w33-2": [
+      {
+        "target": "w33-3",
+        "unit": "w33",
+        "title": "The Marvels",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w33-3": [
+      {
+        "target": "w33-4",
+        "unit": "w33",
+        "title": "The Marvels",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w33-4": [
+      {
+        "target": "w33-5",
+        "unit": "w33",
+        "title": "The Marvels",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w33-5": [
+      {
+        "target": "w33-6",
+        "unit": "w33",
+        "title": "The Marvels",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w33-6": [
+      {
+        "target": "w33-7",
+        "unit": "w33",
+        "title": "The Marvels",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w33-7": [
+      {
+        "target": "w33-8",
+        "unit": "w33",
+        "title": "The Marvels",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w33-8": [
+      {
+        "target": "w33-9",
+        "unit": "w33",
+        "title": "The Marvels",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w33-9": [
+      {
+        "target": "w33-10",
+        "unit": "w33",
+        "title": "The Marvels",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w33-10": [],
+    "w33-s1": [],
+    "w33-s2": [],
+    "w33-s3": [],
+    "w33-s4": [],
+    "w33-s5": [],
+    "w33-s6": [],
+    "w33-s7": []
+  }
+}

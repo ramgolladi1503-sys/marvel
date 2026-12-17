@@ -1,0 +1,110 @@
+{
+  "unit": "w78",
+  "sourceSha256": "fc720a899f5af9b02560a5c980d8ee314e7e271931b19e1f16c804b65aae6ed0",
+  "events": {
+    "w78-1": [
+      {
+        "target": "w78-2",
+        "unit": "w78",
+        "title": "Spider-Man: Into the Spider-Verse",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w78-2": [
+      {
+        "target": "w78-3",
+        "unit": "w78",
+        "title": "Spider-Man: Into the Spider-Verse",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      },
+      {
+        "target": "w83-3",
+        "unit": "w83",
+        "title": "Spider-Man: Across the Spider-Verse",
+        "relationship": "cross_story_editorial",
+        "gate": "independent_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w78-3": [
+      {
+        "target": "w78-4",
+        "unit": "w78",
+        "title": "Spider-Man: Into the Spider-Verse",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w78-4": [
+      {
+        "target": "w78-5",
+        "unit": "w78",
+        "title": "Spider-Man: Into the Spider-Verse",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w78-5": [
+      {
+        "target": "w78-6",
+        "unit": "w78",
+        "title": "Spider-Man: Into the Spider-Verse",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w78-6": [
+      {
+        "target": "w78-7",
+        "unit": "w78",
+        "title": "Spider-Man: Into the Spider-Verse",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w78-7": [
+      {
+        "target": "w78-8",
+        "unit": "w78",
+        "title": "Spider-Man: Into the Spider-Verse",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w78-8": [
+      {
+        "target": "w78-9",
+        "unit": "w78",
+        "title": "Spider-Man: Into the Spider-Verse",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w78-9": [
+      {
+        "target": "w78-10",
+        "unit": "w78",
+        "title": "Spider-Man: Into the Spider-Verse",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w78-10": [],
+    "w78-s1": [],
+    "w78-s2": [],
+    "w78-s3": [],
+    "w78-s4": [],
+    "w78-s5": []
+  }
+}

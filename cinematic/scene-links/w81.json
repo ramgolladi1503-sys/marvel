@@ -1,0 +1,72 @@
+{
+  "unit": "w81",
+  "sourceSha256": "fc720a899f5af9b02560a5c980d8ee314e7e271931b19e1f16c804b65aae6ed0",
+  "events": {
+    "w81-1": [
+      {
+        "target": "w81-2",
+        "unit": "w81",
+        "title": "The Punisher: One Last Kill",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w81-2": [
+      {
+        "target": "w81-3",
+        "unit": "w81",
+        "title": "The Punisher: One Last Kill",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w81-3": [
+      {
+        "target": "w81-4",
+        "unit": "w81",
+        "title": "The Punisher: One Last Kill",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w81-4": [
+      {
+        "target": "w81-5",
+        "unit": "w81",
+        "title": "The Punisher: One Last Kill",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w81-5": [
+      {
+        "target": "w81-6",
+        "unit": "w81",
+        "title": "The Punisher: One Last Kill",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w81-6": [
+      {
+        "target": "w81-7",
+        "unit": "w81",
+        "title": "The Punisher: One Last Kill",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w81-7": [],
+    "w81-s1": [],
+    "w81-s2": [],
+    "w81-s3": [],
+    "w81-s4": [],
+    "w81-s5": []
+  }
+}

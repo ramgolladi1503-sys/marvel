@@ -1,0 +1,92 @@
+{
+  "unit": "w61",
+  "sourceSha256": "fc720a899f5af9b02560a5c980d8ee314e7e271931b19e1f16c804b65aae6ed0",
+  "events": {
+    "w61-1": [
+      {
+        "target": "w61-2",
+        "unit": "w61",
+        "title": "Spider-Man 3",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w61-2": [
+      {
+        "target": "w61-3",
+        "unit": "w61",
+        "title": "Spider-Man 3",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w61-3": [
+      {
+        "target": "w61-4",
+        "unit": "w61",
+        "title": "Spider-Man 3",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w61-4": [
+      {
+        "target": "w61-5",
+        "unit": "w61",
+        "title": "Spider-Man 3",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w61-5": [
+      {
+        "target": "w61-6",
+        "unit": "w61",
+        "title": "Spider-Man 3",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w61-6": [
+      {
+        "target": "w61-7",
+        "unit": "w61",
+        "title": "Spider-Man 3",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w61-7": [
+      {
+        "target": "w61-8",
+        "unit": "w61",
+        "title": "Spider-Man 3",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w61-8": [
+      {
+        "target": "w61-9",
+        "unit": "w61",
+        "title": "Spider-Man 3",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w61-9": [],
+    "w61-s1": [],
+    "w61-s2": [],
+    "w61-s3": [],
+    "w61-s4": [],
+    "w61-s5": []
+  }
+}

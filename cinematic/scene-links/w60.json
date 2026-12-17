@@ -1,0 +1,92 @@
+{
+  "unit": "w60",
+  "sourceSha256": "fc720a899f5af9b02560a5c980d8ee314e7e271931b19e1f16c804b65aae6ed0",
+  "events": {
+    "w60-1": [
+      {
+        "target": "w60-2",
+        "unit": "w60",
+        "title": "X-Men: The Last Stand",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w60-2": [
+      {
+        "target": "w60-3",
+        "unit": "w60",
+        "title": "X-Men: The Last Stand",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w60-3": [
+      {
+        "target": "w60-4",
+        "unit": "w60",
+        "title": "X-Men: The Last Stand",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w60-4": [
+      {
+        "target": "w60-5",
+        "unit": "w60",
+        "title": "X-Men: The Last Stand",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w60-5": [
+      {
+        "target": "w60-6",
+        "unit": "w60",
+        "title": "X-Men: The Last Stand",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w60-6": [
+      {
+        "target": "w60-7",
+        "unit": "w60",
+        "title": "X-Men: The Last Stand",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w60-7": [
+      {
+        "target": "w60-8",
+        "unit": "w60",
+        "title": "X-Men: The Last Stand",
+        "relationship": "next_in_recap",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w60-8": [
+      {
+        "target": "w60-9",
+        "unit": "w60",
+        "title": "X-Men: The Last Stand",
+        "relationship": "contributes_to",
+        "gate": "current_title_permission",
+        "status": "AVAILABLE"
+      }
+    ],
+    "w60-9": [],
+    "w60-s1": [],
+    "w60-s2": [],
+    "w60-s3": [],
+    "w60-s4": [],
+    "w60-s5": []
+  }
+}
