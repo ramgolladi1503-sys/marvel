@@ -88,7 +88,23 @@ export function scenePreview(eventId,onStatus=()=>{},options={}){
   }
   return win.studyState()!==first||(index===0&&win.studyState()===initial)||(index===1&&win.studyState()!==initial);
  }
- return {host,play,pause:stop,focus,reset,seek,compare,stateLabels:()=>labels,seekFraction:f=>seek(duration*Math.max(0,Math.min(1,f))),isReady:()=>ready,
+ function snapshot(){
+  if(!ready)return null;
+  const win=frame.contentWindow;
+  return {version:1,eventId,time,pose:win.studyPose(),aspect:win.innerWidth/Math.max(1,win.innerHeight)};
+ }
+ function restore(saved){
+  if(!ready||saved?.version!==1||saved.eventId!==eventId)return false;
+  const p=saved.pose;
+  if(!p||![p.az,p.el,p.dist,saved.time,saved.aspect,...(p.target||[])].every(Number.isFinite)
+   ||p.target?.length!==3||p.dist<=0||saved.aspect<=0)return false;
+  stop();time=Math.max(0,Math.min(duration,saved.time));
+  const win=frame.contentWindow,aspect=win.innerWidth/Math.max(1,win.innerHeight);
+  const factor=Math.max(1,1/Math.max(.45,aspect))/Math.max(1,1/Math.max(.45,saved.aspect));
+  win.studyRestore({...p,dist:p.dist*factor});
+  host.dispatchEvent(new CustomEvent('preview-progress',{detail:{time,duration}}));return true;
+ }
+ return {host,play,pause:stop,focus,reset,seek,compare,snapshot,restore,stateLabels:()=>labels,seekFraction:f=>seek(duration*Math.max(0,Math.min(1,f))),isReady:()=>ready,
   evidence:()=>ready?frame.contentWindow.studyEvidence():null,
   dispose(){disposed=true;stop();frame?.remove()}};
 }

@@ -34,3 +34,5 @@ Screen 04 now uses a modal permission picker. Screen 12 filters safe title metad
 Screens 15–17 can open source-matched held spatial studies after title permission. Screen 16 plays and scrubs the authored camera rail. Screen 18 compares the two available source-matched state pairs and holds other events. The [scene preview test](qa/SCENE_PREVIEW_TEST.json) covers permission, camera movement, responsive rendering, a state comparison and the unavailable slate. Object-specific geometry and performances remain unapproved.
 
 Screens 19 and 20 now use the source-ordered rail and declared relationships. Cross-title links require independent permission. The [story connection test](qa/STORY_CONNECTION_TEST.json) verifies cancellation and an unavailable destination. Reproduce the per-title relationship metadata with `python3 cinematic/build_scene_links.py --check`.
+
+Screen 33 restores a saved camera frame within the current study session. Screen 35 uses a permission-gated spatial preview with a collapsible action sheet. The scene preview browser test verifies restoration on desktop and mobile.

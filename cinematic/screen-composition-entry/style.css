@@ -25,3 +25,18 @@ main{display:grid;grid-template-columns:minmax(250px,.7fr) minmax(0,1.3fr);align
 .opening-stage .wordmark{inset:6% 0 auto;display:block;text-align:center;letter-spacing:.18em;font-size:clamp(18px,3vw,42px)}
 
 .stage-controls{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:12px;color:var(--text);font-size:13px}.stage-controls input{vertical-align:middle}
+
+.spatial-preview{background:#050811;border:1px solid #344355;border-radius:7px;overflow:hidden;margin:12px 0}
+.preview-frame{display:block;width:100%;height:clamp(300px,48vh,600px);border:0}
+.preview-status,.preview-gate{padding:10px 14px;margin:0;font-size:13px;color:var(--cyan)}
+.mobile-actions[hidden]{display:none}
+body:has(.mobile-actions) main{display:block}
+body:has(.mobile-actions) .panel{padding:12px}
+body:has(.mobile-actions) .preview-frame{height:clamp(320px,58vh,760px)}
+
+@media(max-width:600px){
+ body:has(.mobile-actions) main{padding:10px}
+ body:has(.mobile-actions) .preview-frame{height:58vh;min-height:300px}
+ body:has(.mobile-actions) .mobile-actions{padding:10px 0}
+ body:has(.mobile-actions) .mobile-actions button{flex:1;min-height:44px}
+}

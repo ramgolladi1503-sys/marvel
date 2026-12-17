@@ -50,10 +50,16 @@ def main():
                         slider.fill('75')
                         after = page.locator('.preview-frame').content_frame.locator('canvas').evaluate('() => window.studyPose()')
                         assert pose != after
+                        page.get_by_role('button', name='Back', exact=True).click()
+                        page.get_by_role('button', name='Restored scene').click()
+                        page.wait_for_function("document.querySelector('.preview-frame')?.contentWindow?.studyReady")
+                        page.get_by_text('Restored camera frame').wait_for()
+                        restored = page.locator('.preview-frame').content_frame.locator('canvas').evaluate('() => window.studyPose()')
+                        assert restored == after, (restored, after)
                         assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
                         assert not errors, errors
                         results.append({'viewport': [width, height], 'event': event, 'evidence': initial,
-                                        'seekMoved': True, 'permissionBeforeGeometry': True})
+                                        'seekMoved': True, 'cameraRestored': True, 'permissionBeforeGeometry': True})
                         page.close()
                     page = browser.new_page(reduced_motion='reduce')
                     page.goto(base + '/screen-composition-scenes/?screen=18&event=w14-s7')

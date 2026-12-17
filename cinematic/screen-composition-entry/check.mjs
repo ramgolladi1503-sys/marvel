@@ -18,6 +18,15 @@ try{
   let ready=false;
   for(let i=0;i<100&&!ready;i++){try{ready=await ev("document.querySelector('#kicker')?.textContent === 'SCREEN "+screen+"'")}catch{} if(!ready)await new Promise(r=>setTimeout(r,100))}
   if(!ready)throw Error('Screen unavailable '+screen);
+  if(screen==='35'){
+   try{await ev("sessionStorage.removeItem('loreverse-study-titles')")}catch{}
+   await send('Page.reload');
+   let gate=false;for(let i=0;i<100&&!gate;i++){try{gate=await ev("!!document.querySelector('.preview-gate button')")}catch{}if(!gate)await new Promise(r=>setTimeout(r,100))}
+   if(!gate)throw Error('Mobile view permission');
+   await ev("document.querySelector('.preview-gate button').click()");
+   let loaded=false;for(let i=0;i<300&&!loaded;i++){try{loaded=await ev("!!document.querySelector('.preview-frame')?.contentWindow?.studyReady")}catch{}if(!loaded)await new Promise(r=>setTimeout(r,100))}
+   if(!loaded)throw Error('Mobile geometry');
+  }
   if(screen==='01'||screen==='02'){await send('Emulation.setEmulatedMedia',{features:[{name:'prefers-reduced-motion',value:'reduce'}]});await new Promise(r=>setTimeout(r,250));}
   if(!await ev('document.documentElement.scrollWidth <= innerWidth'))throw Error('Overflow '+screen);
   const shot=await send('Page.captureScreenshot',{format:'png'}), bytes=Buffer.from(shot.data,'base64');
@@ -32,7 +41,7 @@ try{
   if(screen==='23'&&!await ev("document.querySelectorAll('.entity-rail').length===2"))throw Error('Character strands');
   if(screen==='24'&&!await ev("document.querySelector('select').options.length===2"))throw Error('Artifacts');
   if(screen==='33'&&!await ev("document.querySelector('.slate').textContent.includes('UNAVAILABLE')"))throw Error('Restore');
-  if(screen==='35'&&!await ev("Array.from(document.querySelectorAll('button')).find(b=>b.textContent==='Hide controls').click(); !Array.from(document.querySelectorAll('button')).some(b=>b.textContent==='Inspect')"))throw Error('Sheet');
+  if(screen==='35'&&!await ev("Array.from(document.querySelectorAll('button')).find(b=>b.textContent==='Hide controls').click(); document.querySelector('.mobile-actions').hidden"))throw Error('Sheet');
   rows.push({screen,device,viewport:[width,height],file,sha256:crypto.createHash('sha256').update(bytes).digest('hex')});
  }
  fs.writeFileSync(out+'/manifest.json',JSON.stringify({status:'PRIVATE_HELD_COMPOSITIONS',source:'docs/preproduction/SCREEN_CONTRACTS.json',limitations:['UI studies only','Session-only state','No live scene requests','No founder approval'],captures:rows,checks:['overflow','playback controls','object unavailable','state toggle','evidence','chapter empty state','unbuilt slate']},null,2)+'\n');

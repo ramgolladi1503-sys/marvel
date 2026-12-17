@@ -10,6 +10,10 @@ const btn=(text,fn,primary=false)=>{let n=el('button',text,primary?'primary':'')
 const panel=$('#panel');
 function stop(){playing=false;clearInterval(timer);preview?.pause()}
 function go(id){
+ if(id==='33'&&preview){
+  const snapshot=preview.snapshot();
+  if(snapshot)try{sessionStorage.setItem('loreverse-study-camera',JSON.stringify(snapshot))}catch{}
+ }
  stop();
  if(screens[id]){screen=id;history.replaceState(null,'','?screen='+id+'&event='+encodeURIComponent(eventId));render();return}
  const modules={'19':'discovery','20':'discovery','21':'discovery','25':'discovery','27':'discovery',
@@ -35,6 +39,11 @@ function render(){
   let out=el('output','Progress 0%');panel.append(out);
   const play=btn('Play / pause',()=>{if(playing){stop();return}playing=preview.play()},true);play.disabled=true;
   preview.host.addEventListener('preview-ready',()=>{play.disabled=false;meter.disabled=false;
+   if(new URLSearchParams(location.search).get('resume')==='1'){
+    try{const saved=JSON.parse(sessionStorage.getItem('loreverse-study-camera'));
+     if(preview.restore(saved)){out.textContent='Restored camera frame'}
+    }catch{}
+   }
    if(new URLSearchParams(location.search).get('play')==='1'&&!matchMedia('(prefers-reduced-motion: reduce)').matches)playing=preview.play()});
   preview.host.addEventListener('preview-progress',e=>{meter.value=Math.round(100*e.detail.time/e.detail.duration);out.textContent='Progress '+meter.value+'%'});
   preview.host.addEventListener('preview-ended',()=>{playing=false;meter.value=100;out.textContent='Progress 100%'});

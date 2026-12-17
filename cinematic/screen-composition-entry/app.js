@@ -1,3 +1,4 @@
+import {scenePreview} from '../scene-preview.js';
 import {openingStage} from './stage.js';
 const $=s=>document.querySelector(s);
 const screens=await (await fetch('./source.json')).json(), entities=await (await fetch('./entities.json')).json();
@@ -7,7 +8,7 @@ let person=entities.characters[0], artifact=entities.artifacts[0], query='', she
 const el=(tag,text,cls)=>{let n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n};
 const btn=(text,fn,primary=false)=>{let n=el('button',text,primary?'primary':'');n.onclick=fn;return n};
 const panel=$('#panel');
-let stageView=null, reduced=false, sound=false, ambience=null;
+let stageView=null, mobilePreview=null, reduced=false, sound=false, ambience=null;
 function stopSound(){if(ambience){ambience.pause();ambience=null}}
 function startSound(){
  if(!sound)return;
@@ -20,6 +21,7 @@ function heading(t,sub){panel.append(el('h2',t),el('p',sub,'muted'))}
 function actions(items){let row=el('div',undefined,'actions');for(let [label,fn,primary] of items)row.append(btn(label,fn,primary));panel.append(row)}
 function render(){
  if(stageView){stageView.dispose();stageView=null}
+ if(mobilePreview){mobilePreview.dispose();mobilePreview=null}
  if(screen!=='01'&&screen!=='02'){sound=false;stopSound()}
  $('#tabs').replaceChildren(...ids.map(id=>{let b=btn(id,()=>go(id));b.setAttribute('aria-current',String(id===screen));return b}));
  $('#kicker').textContent='SCREEN '+screen;$('#title').textContent=screens[screen].title;$('#description').textContent=screens[screen].visual;panel.replaceChildren();panel.className='panel';
@@ -58,15 +60,27 @@ function render(){
   actions([['Follow history',()=>go('14')],['Compare timelines',()=>go('25')],['Back',()=>go('06')]]);
  }
  if(screen==='33'){
-  heading('Previous location','No saved camera in this study session.');
-  panel.append(el('div','RESTORE FRAME UNAVAILABLE','slate'));
-  actions([['Restored scene',()=>panel.append(el('output','No valid saved frame to restore.'))],['Atlas',()=>go('06')],['Journal',()=>go('30')]]);
+  let saved=null;try{saved=JSON.parse(sessionStorage.getItem('loreverse-study-camera'))}catch{}
+  const valid=saved?.version===1&&typeof saved.eventId==='string';
+  heading('Previous location',valid?'A camera frame is saved for this session.':'No saved camera in this study session.');
+  if(!valid)panel.append(el('div','RESTORE FRAME UNAVAILABLE','slate'));
+  actions([['Restored scene',()=>{if(valid)location.href='../screen-composition-scenes/?screen=16&resume=1&event='+encodeURIComponent(saved.eventId);
+   else panel.append(el('output','No valid saved frame to restore.'))},true],
+   ['Atlas',()=>{location.href='../screen-composition-atlas/?screen=06'}],
+   ['Journal',()=>{location.href='../screen-composition-types/?screen=30'}]]);
  }
  if(screen==='35'){
-  heading('Focused mobile view','One scene study with a collapsible action sheet.');
-  let fig=el('figure',undefined,'mobile-scene'),im=el('img');im.src='../../../docs/preproduction/cinematic-art/local/diorama/asgard.png';im.alt='Held Asgard illustration';fig.append(im,el('figcaption','HELD STILL · ASGARD'));panel.append(fig);
-  panel.append(btn(sheet?'Hide controls':'Show controls',()=>{sheet=!sheet;render()}));
-  if(sheet)actions([['Inspect',()=>go('17'),true],['Next',()=>go('19')],['Map',()=>go('06')]]);
+  heading('Focused mobile view','One held scene with an action sheet.');
+  const event=new URLSearchParams(location.search).get('event')||'w4-9';
+  mobilePreview=scenePreview(event);panel.append(mobilePreview.host);
+  const sheetNode=el('div',undefined,'mobile-actions'),toggle=btn(sheet?'Hide controls':'Show controls',()=>{
+   sheet=!sheet;sheetNode.hidden=!sheet;toggle.textContent=sheet?'Hide controls':'Show controls';
+   toggle.setAttribute('aria-expanded',String(sheet));
+  });
+  toggle.setAttribute('aria-expanded',String(sheet));panel.append(toggle,sheetNode);sheetNode.hidden=!sheet;
+  function visit(module,screen){location.href='../screen-composition-'+module+'/?screen='+screen+'&route='+encodeURIComponent(event.replace(/-s?\d+$/,''))+'&event='+encodeURIComponent(event)}
+  let row=el('div',undefined,'actions');row.append(btn('Inspect',()=>visit('scenes','17'),true),
+   btn('Next',()=>visit('discovery','19')),btn('Map',()=>visit('atlas','06')));sheetNode.append(row);
  }
 }
 render();
