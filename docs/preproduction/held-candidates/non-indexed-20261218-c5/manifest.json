@@ -1,0 +1,125 @@
+{
+  "scope": "Private candidates only. No source, rights or founder approval.",
+  "records": [
+    {
+      "eventId": "w7-s5",
+      "file": "w7-s5.png",
+      "sha256": "2104f803d56be6c527fbe5357a27515241a389ed6f3d2e885d8902e3ed1a27e0",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "source": {
+        "id": "w7-s5",
+        "unit": "w7",
+        "title": "Iron Man 3",
+        "kind": "observation",
+        "order": null,
+        "observation_index": 5,
+        "source_detail": "Savin takes the president",
+        "source_cue": "Airliner",
+        "source_page": 17,
+        "plot_source": "https://en.wikipedia.org/wiki/Iron_Man_3#Plot",
+        "location": "Airliner",
+        "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+        "model_status": "BLOCKING_ONLY",
+        "primary_asset": "set_spacecraft",
+        "related_props": [],
+        "other_associated_assets": [],
+        "manifest_asset_associations": [],
+        "preview": "qa/set_spacecraft.png",
+        "visible_set_policy": "Provisional study set_spacecraft; not an exact set. Preview in production mode only.",
+        "opening_frame": "Establish the full context with a readable horizon and one quiet focal zone. Proposed context: Airliner.",
+        "camera_movement": "Arc gently toward the evidence zone; stop before revealing its annotation. R5 blocking direction: Wide setting or neutral production slate; small parallax arc toward cue marker for “Savin takes the president”; pause for evidence, then allow explicit next.",
+        "hold_frame": "Keep a single visible marker and pause; no inferred character movement. Source focus: Savin takes the president.",
+        "atmosphere": "Neutral ambience appropriate to a reviewed set; no film score.",
+        "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+        "exit_transition": "Companion observation gallery only; Next → w7-s6. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination). Never insert into recap chronology without editorial review.",
+        "build_requirements": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+        "source_links": [],
+        "next": "w7-s6",
+        "previous": "w7-s4",
+        "return": "w7",
+        "camera_blocking": {
+          "style": "Observation / context",
+          "duration_seconds": 4.5,
+          "easing": "smoothstep",
+          "lens_fov_deg": 47,
+          "keyframes": [
+            {
+              "time": 0,
+              "azimuth_rad": 0.65,
+              "elevation_rad": 0.42,
+              "distance_radius": 2.35,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 2.9250000000000003,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 4.5,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+          "reduced_motion": "Cut directly to final keyframe."
+        },
+        "shot_beats": [
+          {
+            "phase": "Establish",
+            "start": 0,
+            "end": 1.12
+          },
+          {
+            "phase": "Approach / focus",
+            "start": 1.12,
+            "end": 2.93
+          },
+          {
+            "phase": "Hold for visitor",
+            "start": 2.93,
+            "end": 4.5
+          }
+        ],
+        "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+        "camera_executable_status": "NOT_CERTIFIED_SEMANTIC_LOCATOR_OR_PATH",
+        "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+        "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+        "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+        "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+      },
+      "existingArtworkSha256": [],
+      "replacementReviewRequired": false,
+      "prompt": "Use case: stylized-concept. Asset type: private Loreverse visual storyboard context still for source event w7-s5. Primary request: create an original, provisional environment-only scene study of an unmarked modern passenger airliner interior. Show a clear central aisle, rows of seats, a few overhead bins, a cockpit doorway far in the background, and broad windows with indistinct sky. The aircraft is empty and calm; no people, no implied capture, no damage, no aftermath, and no action. This establishes only the R15 source cue “Airliner” and must not look like a verified Marvel set or a specific film frame. Style/medium: cinematic high-detail stylized 3D digital diorama, realistic miniature rendering, not a flat background image. Composition/framing: centered wide composition, floating circular cutaway platform with crisp glowing cyan and warm gold rim edges, smooth geometric sculpting, fine interior materials, sharp focus. Lighting/mood: dramatic cyan and gold studio rim lighting with restrained cabin practical light. Color palette: deep navy, warm neutral cabin materials, subtle cyan/gold accents. Background: pure solid #050811 outside the platform. Constraints: one image, landscape, no flags or national symbols, no logos or insignia, no readable text, no screens with text, no watermark, no weapons, no recognizable characters, no recognizable costumes, no gore. Treat as a held visual proposal only; do not add story clues or identify the aircraft.",
+      "visualReview": "Independent exact-image review: empty generic passenger-airliner cabin only; no flags, national symbols, logos/insignia, readable text, watermark, people, contact, capture, damage, or event action observed. Cockpit lights are abstract and labels are not legible. This is environment context, not a depiction of “Savin takes the president”; cabin and cockpit details remain interpretive. Source-direction, rights, founder approval and event coverage remain unresolved.",
+      "limitations": [
+        "Environment-only airliner context; does not depict the source action",
+        "Aircraft interior is generic and not a verified set",
+        "No characters, capture, damage, chronology or outcome is represented",
+        "Source fidelity, rights and founder approval remain pending"
+      ],
+      "checkpoint": "loreverse-w7-s5-20261218",
+      "status": "CANDIDATE_REVIEW_REQUIRED",
+      "approval": "NONE"
+    }
+  ]
+}
