@@ -1,0 +1,138 @@
+{
+  "scope": "Private candidates only. No source, rights or founder approval.",
+  "records": [
+    {
+      "eventId": "w19-1",
+      "file": "w19-1.png",
+      "sha256": "7139f4ada4af1c6b8b4890524e86516974bf8e99bf44dc710d299c5795ed09d4",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "source": {
+        "id": "w19-1",
+        "unit": "w19",
+        "title": "Avengers: Infinity War",
+        "kind": "recap",
+        "order": 1,
+        "observation_index": null,
+        "source_detail": "Thanos takes the cube",
+        "source_cue": null,
+        "source_page": 29,
+        "plot_source": "https://en.wikipedia.org/wiki/Avengers:_Infinity_War#Plot",
+        "location": "Original-history refugee ship encounter",
+        "direction_status": "INDIVIDUALLY_AUTHORED_PROPOSAL",
+        "model_status": "AUTHORED_STUDY",
+        "primary_asset": "statesman",
+        "related_props": [
+          "tesseract"
+        ],
+        "other_associated_assets": [
+          "sanctuary_ii"
+        ],
+        "manifest_asset_associations": [
+          "statesman",
+          "sanctuary_ii",
+          "tesseract"
+        ],
+        "preview": "qa/statesman.png",
+        "visible_set_policy": "Existing environment/asset study statesman; event-specific staging, continuity and locator require review.",
+        "opening_frame": "Open in dark space beside the Statesman exterior; label it as original-history refugee ship.",
+        "camera_movement": "Approach a ship inspection point, then cut to a neutral interior evidence frame rather than fly through solid hull.",
+        "hold_frame": "Hold on the stated discovery or consequence, then wait for an explicit visitor action.",
+        "atmosphere": "Restrained material illumination; no copied audio.",
+        "visitor_action": "Click cube marker to reveal the transfer; Next holds original history.",
+        "exit_transition": "Next → w19-2. Same study retained; match framing only after history/state and locator review, otherwise use an explicit cut.",
+        "build_requirements": "Reviewed ship interior, cube state and Thanos/Loki rigs.",
+        "source_links": [
+          {
+            "target": "w19-2",
+            "relationship": "next_in_recap",
+            "reason": null,
+            "target_unit": "w19",
+            "target_title": "Avengers: Infinity War",
+            "gate": "current_title_permission",
+            "transition": "explicit labeled connection; no auto-travel"
+          }
+        ],
+        "next": "w19-2",
+        "previous": null,
+        "return": "w19",
+        "camera_blocking": {
+          "style": "Artifact / mechanism",
+          "duration_seconds": 4.0,
+          "easing": "smoothstep",
+          "lens_fov_deg": 47,
+          "keyframes": [
+            {
+              "time": 0,
+              "azimuth_rad": 0.65,
+              "elevation_rad": 0.38,
+              "distance_radius": 2.4,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 2.6,
+              "azimuth_rad": 0.22,
+              "elevation_rad": 0.22,
+              "distance_radius": 1.18,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 4.0,
+              "azimuth_rad": 0.22,
+              "elevation_rad": 0.22,
+              "distance_radius": 1.18,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+          "reduced_motion": "Cut directly to final keyframe."
+        },
+        "shot_beats": [
+          {
+            "phase": "Establish",
+            "start": 0,
+            "end": 1.0
+          },
+          {
+            "phase": "Approach / focus",
+            "start": 1.0,
+            "end": 2.6
+          },
+          {
+            "phase": "Hold for visitor",
+            "start": 2.6,
+            "end": 4.0
+          }
+        ],
+        "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+        "camera_executable_status": "NOT_CERTIFIED_SEMANTIC_LOCATOR_OR_PATH",
+        "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+        "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+        "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+        "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+      },
+      "existingArtworkSha256": [],
+      "replacementReviewRequired": false,
+      "prompt": "Loreverse storyboard candidate for source event w19-1: “Thanos takes the cube,” set on the original-history refugee ship encounter, with the existing Statesman environment only as a broad anchor. Create an interpretive, non-canonical keyframe, not a movie frame. Focus on the unmistakable cube being taken: a large anonymous armored gloved hand reaches to lift a luminous blue cube from a damaged alien vessel pedestal. Keep any other figures as tiny anonymous silhouettes in deep background; show no violence, injury, or corpses. Do not invent film-accurate architecture, insignia, character likeness, costumes, or staging. Circular floating cutaway diorama, complete small spacecraft chamber within the platform, crisp cyan and gold rim edge, sculpted cinematic environment, dramatic cyan/gold rim light, pure solid #050811 background, centered composition, sharp focus, premium digital diorama UI asset aesthetic. No national flags or symbols, no readable text, no logos, watermarks, or franchise marks.",
+      "visualReview": "Independent reviewer: no national flag/symbol, readable text, logo/watermark, gore, or identifiable face/actor likeness. Purple armored hand takes blue cube, matching source beat; hand, pedestal, ship architecture and staging are interpretive/unverified against Statesman preview. ELIGIBLE_HOLD only.",
+      "limitations": null,
+      "checkpoint": "next-art-wave-20261218-batch4",
+      "status": "CANDIDATE_REVIEW_REQUIRED",
+      "approval": "NONE"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "scope": "Supplied visual review. Source fidelity and rights remain on hold.",
+  "packageManifest": "docs/preproduction/held-candidates/20261218-batch3/manifest.json",
+  "packageManifestSha256": "17ffe4b614e2e98c6bb4fde9fbb85a73a457b614da42c0faf558f90048cbb420",
+  "reviewSha256": "8e64b4723c948eabcbb5da7691c272cb8ebf8888cda904ff4142023f1b1b79e1",
+  "reviewFile": "docs/preproduction/cinematic-qa/visual-reviews/20261218-batch3.json",
+  "records": [
+    {
+      "eventId": "w24-s3",
+      "sha256": "e31964d628a4bd44c37447a5a721358391f63da5c4e146b08c5678028c6c7145",
+      "image": "docs/preproduction/cinematic-art/reviewed-20261218-batch3/diorama/w24-s3-e31964d628.png",
+      "disposition": "HOLD_SOURCE_FIDELITY_REVIEW",
+      "inspection": "Independent reviewer found a plausible tense apartment conversation tableau and no visible flags, national symbols, readable text, logos, or watermark. The room, faces, and exact staging are interpretive; no film-set verification.",
+      "approval": "NONE"
+    },
+    {
+      "eventId": "w31-s6",
+      "sha256": "4109f0170afc5398d628a43b059ffe068abc64f9ee7b065be6839dd5112a810c",
+      "image": "docs/preproduction/cinematic-art/reviewed-20261218-batch3/diorama/w31-s6-4109f0170a.png",
+      "disposition": "HOLD_SOURCE_FIDELITY_REVIEW",
+      "inspection": "Independent reviewer found the static turn toward defenders plausibly conveys the source beat and no visible flags, national symbols, readable text, logos, or watermark. Figures, armor, and ruined setting are interpretive, not source-verified.",
+      "approval": "NONE"
+    }
+  ],
+  "reviewRecords": [
+    {
+      "eventId": "w24-s3",
+      "sha256": "e31964d628a4bd44c37447a5a721358391f63da5c4e146b08c5678028c6c7145",
+      "decision": "ELIGIBLE_HOLD",
+      "flagReview": "PASS",
+      "inspection": "Independent reviewer found a plausible tense apartment conversation tableau and no visible flags, national symbols, readable text, logos, or watermark. The room, faces, and exact staging are interpretive; no film-set verification."
+    },
+    {
+      "eventId": "w31-s6",
+      "sha256": "4109f0170afc5398d628a43b059ffe068abc64f9ee7b065be6839dd5112a810c",
+      "decision": "ELIGIBLE_HOLD",
+      "flagReview": "PASS",
+      "inspection": "Independent reviewer found the static turn toward defenders plausibly conveys the source beat and no visible flags, national symbols, readable text, logos, or watermark. Figures, armor, and ruined setting are interpretive, not source-verified."
+    }
+  ],
+  "approval": "NONE"
+}

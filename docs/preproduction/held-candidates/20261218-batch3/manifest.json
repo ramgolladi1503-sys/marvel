@@ -1,0 +1,243 @@
+{
+  "scope": "Private candidates only. No source, rights or founder approval.",
+  "records": [
+    {
+      "eventId": "w24-s3",
+      "file": "w24-s3.png",
+      "sha256": "e31964d628a4bd44c37447a5a721358391f63da5c4e146b08c5678028c6c7145",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "source": {
+        "id": "w24-s3",
+        "unit": "w24",
+        "title": "Black Widow (2021 film)",
+        "kind": "observation",
+        "order": null,
+        "observation_index": 3,
+        "source_detail": "The sisters fight before talking",
+        "source_cue": "Apartment",
+        "source_page": 34,
+        "plot_source": "https://en.wikipedia.org/wiki/Black_Widow_(2021_film)#Plot",
+        "location": "Apartment",
+        "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+        "model_status": "BLOCKING_ONLY",
+        "primary_asset": "set_apartment",
+        "related_props": [],
+        "other_associated_assets": [],
+        "manifest_asset_associations": [],
+        "preview": "qa/set_apartment.png",
+        "visible_set_policy": "Provisional study set_apartment; not an exact set. Preview in production mode only.",
+        "opening_frame": "Establish the full context with a readable horizon and one quiet focal zone. Proposed context: Apartment.",
+        "camera_movement": "Arc gently toward the evidence zone; stop before revealing its annotation. R5 blocking direction: Wide setting or neutral production slate; small parallax arc toward cue marker for “The sisters fight before talking”; pause for evidence, then allow explicit next.",
+        "hold_frame": "Keep a single visible marker and pause; no inferred character movement. Source focus: The sisters fight before talking.",
+        "atmosphere": "Neutral ambience appropriate to a reviewed set; no film score.",
+        "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+        "exit_transition": "Companion observation gallery only; Next → w24-s4. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination). Never insert into recap chronology without editorial review.",
+        "build_requirements": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+        "source_links": [],
+        "next": "w24-s4",
+        "previous": "w24-s2",
+        "return": "w24",
+        "camera_blocking": {
+          "style": "Observation / context",
+          "duration_seconds": 4.5,
+          "easing": "smoothstep",
+          "lens_fov_deg": 47,
+          "keyframes": [
+            {
+              "time": 0,
+              "azimuth_rad": 0.65,
+              "elevation_rad": 0.42,
+              "distance_radius": 2.35,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 2.9250000000000003,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 4.5,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+          "reduced_motion": "Cut directly to final keyframe."
+        },
+        "shot_beats": [
+          {
+            "phase": "Establish",
+            "start": 0,
+            "end": 1.12
+          },
+          {
+            "phase": "Approach / focus",
+            "start": 1.12,
+            "end": 2.93
+          },
+          {
+            "phase": "Hold for visitor",
+            "start": 2.93,
+            "end": 4.5
+          }
+        ],
+        "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+        "camera_executable_status": "NOT_CERTIFIED_SEMANTIC_LOCATOR_OR_PATH",
+        "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+        "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+        "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+        "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+      },
+      "existingArtworkSha256": [],
+      "replacementReviewRequired": false,
+      "prompt": "Exact prompt from this turn: Create one high-quality cinematic visual storyboard still for Loreverse event w24-s3, source beat: two sisters have a fight before talking, setting only specified as an apartment. This is an interpretive, non-canonical design candidate, not a recreation of any identifiable film frame. Show two adult sisters in a tense but non-violent pause across a small living room, separated by a table and emotional distance, one turned away and one trying to reconnect; no dialogue text, no physical contact, no weapons. Stylized 3D digital diorama node, circular floating cutaway platform, complete room and set dressing composed clearly inside the disc, crisp glowing cyan and gold rim edge, smooth sculpted forms, detailed warm apartment interior, dramatic cyan and gold studio rim light. Isolated on a pure solid #050811 dark background, centered composition, sharp focus, premium cinematic 3D UI asset aesthetic. No flags, national symbols, insignia, readable text, logos, watermarks, or recognizable actor likenesses.",
+      "visualReview": "Project-lead initial screen: no visible flag/national imagery/readable text/logo/watermark/graphic detail; independent review pending. Apartment and characters are interpretive.",
+      "limitations": [
+        "Interpretive candidate, not canonical film staging",
+        "Source fidelity and rights remain on hold",
+        "Founder approval pending"
+      ],
+      "checkpoint": "next-art-wave-20261218-batch3",
+      "status": "CANDIDATE_REVIEW_REQUIRED",
+      "approval": "NONE"
+    },
+    {
+      "eventId": "w31-s6",
+      "file": "w31-s6.png",
+      "sha256": "4109f0170afc5398d628a43b059ffe068abc64f9ee7b065be6839dd5112a810c",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "source": {
+        "id": "w31-s6",
+        "unit": "w31",
+        "title": "Ant-Man and the Wasp: Quantumania",
+        "kind": "observation",
+        "order": null,
+        "observation_index": 6,
+        "source_detail": "Darren turns against Kang",
+        "source_cue": "Battle",
+        "source_page": 41,
+        "plot_source": "https://en.wikipedia.org/wiki/Ant-Man_and_the_Wasp:_Quantumania#Plot",
+        "location": "Battle",
+        "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+        "model_status": "BLOCKING_ONLY",
+        "primary_asset": "set_ruins",
+        "related_props": [],
+        "other_associated_assets": [],
+        "manifest_asset_associations": [],
+        "preview": "qa/set_ruins.png",
+        "visible_set_policy": "Provisional study set_ruins; not an exact set. Preview in production mode only.",
+        "opening_frame": "Establish the full context with a readable horizon and one quiet focal zone. Proposed context: Battle.",
+        "camera_movement": "Arc gently toward the evidence zone; stop before revealing its annotation. R5 blocking direction: Wide setting or neutral production slate; small parallax arc toward cue marker for “Darren turns against Kang”; pause for evidence, then allow explicit next.",
+        "hold_frame": "Keep a single visible marker and pause; no inferred character movement. Source focus: Darren turns against Kang.",
+        "atmosphere": "Neutral ambience appropriate to a reviewed set; no film score.",
+        "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+        "exit_transition": "Companion observation gallery only; Next → w31-s7. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination). Never insert into recap chronology without editorial review.",
+        "build_requirements": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+        "source_links": [],
+        "next": "w31-s7",
+        "previous": "w31-s5",
+        "return": "w31",
+        "camera_blocking": {
+          "style": "Observation / context",
+          "duration_seconds": 4.5,
+          "easing": "smoothstep",
+          "lens_fov_deg": 47,
+          "keyframes": [
+            {
+              "time": 0,
+              "azimuth_rad": 0.65,
+              "elevation_rad": 0.42,
+              "distance_radius": 2.35,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 2.9250000000000003,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 4.5,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+          "reduced_motion": "Cut directly to final keyframe."
+        },
+        "shot_beats": [
+          {
+            "phase": "Establish",
+            "start": 0,
+            "end": 1.12
+          },
+          {
+            "phase": "Approach / focus",
+            "start": 1.12,
+            "end": 2.93
+          },
+          {
+            "phase": "Hold for visitor",
+            "start": 2.93,
+            "end": 4.5
+          }
+        ],
+        "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+        "camera_executable_status": "NOT_CERTIFIED_SEMANTIC_LOCATOR_OR_PATH",
+        "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+        "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+        "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+        "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+      },
+      "existingArtworkSha256": [],
+      "replacementReviewRequired": false,
+      "prompt": "Create a single polished visual storyboard candidate for the source beat “Darren turns against Kang.” Wide 16:9 cinematic image. Stylized but detailed 3D digital diorama: floating circular cutaway platform with crisp glowing cyan and gold rim edges, smooth sculpted geometry, dramatic studio rim lighting, pure solid #050811 backdrop. On a provisional, generic battlefield of broken stone structures (do not assert any verified Marvel set), show a static emotional tableau: one anonymous armored figure has turned away from a distant commanding silhouette and faces a small group of defenders. The visual tells the allegiance shift clearly through body orientation and space; no fighting, no impacts, no action choreography. Small figures are readable within the circular world. No recognizable actor likeness, no logos, symbols, insignia, national flags, readable text, watermark, gore, or implied franchise marks. Maintain source fidelity: only depict the source beat’s turn of allegiance; architecture, armor and exact staging are interpretive and must read as an unapproved study, not a movie still.",
+      "visualReview": "Project-lead visual screen pending independent review. Static allegorical turn of allegiance; exact character identities, costume, and ruins remain interpretive.",
+      "limitations": [
+        "Interpretive candidate, not canonical film staging",
+        "Source fidelity and rights remain on hold",
+        "Founder approval pending"
+      ],
+      "checkpoint": "next-art-wave-20261218-batch3",
+      "status": "CANDIDATE_REVIEW_REQUIRED",
+      "approval": "NONE"
+    }
+  ]
+}
