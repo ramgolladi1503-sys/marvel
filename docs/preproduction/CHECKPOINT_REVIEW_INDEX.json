@@ -8,9 +8,9 @@
       "neutralSlate": 1590,
       "provisional": 425
     },
-    "playableHeldStudies": 108,
+    "playableHeldStudies": 111,
     "excludedCheckpointStudies": 8,
-    "provisionalEventsWithoutCheckpointStudy": 317,
+    "provisionalEventsWithoutCheckpointStudy": 314,
     "approvedPanels": 0
   },
   "records": [
@@ -2030,6 +2030,94 @@
         "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
       },
       "durationSeconds": 8.5,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Avengers:_Endgame#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "id": "w22-s4",
+      "title": "Frigga recognizes a visitor from the future",
+      "unit": "w22",
+      "pathId": "w22",
+      "pathTitle": "Avengers: Endgame",
+      "kind": "observation",
+      "location": "Asgard",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18n/w22-s4.png",
+      "sha256": "c59b61c42b19b5b37ff8f706df790e281a2e6005f12fb1f439c0d773c262f346",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18n/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Frigga’s recognition when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Asgard"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Hold both figures in Asgard, settle on Frigga’s response",
+        "reveal": "Frigga recognizes a visitor from the future",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          7.0
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "public-reveal",
+        "file": "cinematic-audio/public-reveal.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "public-reveal-pad.wav",
+          "keys": "public-reveal-keys.wav",
+          "pulse": "public-reveal-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "method": "2D_STILL_CROP",
+        "status": "PROPOSED",
+        "focus": "Frigga recognizes a visitor from the future",
+        "origin": [
+          0.5,
+          0.4
+        ],
+        "limits": {
+          "maxScale": 1.12,
+          "maxOffsetPercent": 0
+        },
+        "frames": [
+          {
+            "at": 0,
+            "scale": 1,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 0.6,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 1,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          }
+        ]
+      },
+      "durationSeconds": 7.0,
       "sourceUrl": "https://en.wikipedia.org/wiki/Avengers:_Endgame#Plot",
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
@@ -6265,6 +6353,94 @@
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
     {
+      "id": "w59-s2",
+      "title": "Debbie returns a ring",
+      "unit": "w59",
+      "pathId": "w59",
+      "pathTitle": "Fantastic Four (2005 film)",
+      "kind": "observation",
+      "location": "Street",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18n/w59-s2.png",
+      "sha256": "56c1e04624336ad49b9fedcbcf31869cfa1139b9aca39e5210e67492f6af8ac6",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18n/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Debbie and the ring when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Street"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Establish the full composition, ease toward debbie and the ring, then hold for the visitor. Crop only if the focal subject is visible.",
+        "reveal": "Debbie returns a ring",
+        "attentionAnchor": "Debbie",
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          8.5
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "reflection",
+        "file": "cinematic-audio/reflection.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "reflection-pad.wav",
+          "keys": "reflection-keys.wav",
+          "pulse": "reflection-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "method": "2D_STILL_CROP",
+        "status": "PROPOSED",
+        "focus": "Debbie",
+        "origin": [
+          0.5,
+          0.44
+        ],
+        "limits": {
+          "maxScale": 1.12,
+          "maxOffsetPercent": 0
+        },
+        "frames": [
+          {
+            "at": 0,
+            "scale": 1,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 0.6,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 1,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          }
+        ]
+      },
+      "durationSeconds": 8.5,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Fantastic_Four_(2005_film)#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
       "id": "w59-s3",
       "title": "Johnny tests his temperature",
       "unit": "w59",
@@ -7127,6 +7303,94 @@
         "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
       },
       "durationSeconds": 7.0,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Deadpool_(film)#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "id": "w70-s3",
+      "title": "Dopinder discusses romance",
+      "unit": "w70",
+      "pathId": "w70",
+      "pathTitle": "Deadpool (film)",
+      "kind": "observation",
+      "location": "Taxi",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18n/w70-s3.png",
+      "sha256": "518ce0e867c1413bc13b78380da982b2becd4df338b6237407a233f0094eee91",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18n/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Dopinder talking about romance when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Taxi"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Establish the full composition, ease toward dopinder talking about romance, then hold for the visitor. Crop only if the focal subject is visible.",
+        "reveal": "Dopinder discusses romance",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          8.5
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "reflection",
+        "file": "cinematic-audio/reflection.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "reflection-pad.wav",
+          "keys": "reflection-keys.wav",
+          "pulse": "reflection-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "method": "2D_STILL_CROP",
+        "status": "PROPOSED",
+        "focus": "Dopinder discusses romance",
+        "origin": [
+          0.5,
+          0.4
+        ],
+        "limits": {
+          "maxScale": 1.12,
+          "maxOffsetPercent": 0
+        },
+        "frames": [
+          {
+            "at": 0,
+            "scale": 1,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 0.6,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 1,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          }
+        ]
+      },
+      "durationSeconds": 8.5,
       "sourceUrl": "https://en.wikipedia.org/wiki/Deadpool_(film)#Plot",
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
