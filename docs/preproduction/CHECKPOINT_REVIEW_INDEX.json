@@ -8,9 +8,9 @@
       "neutralSlate": 1590,
       "provisional": 425
     },
-    "playableHeldStudies": 64,
+    "playableHeldStudies": 67,
     "excludedCheckpointStudies": 8,
-    "provisionalEventsWithoutCheckpointStudy": 361,
+    "provisionalEventsWithoutCheckpointStudy": 358,
     "approvedPanels": 0
   },
   "records": [
@@ -1790,6 +1790,77 @@
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
     {
+      "id": "w31-s1",
+      "title": "Scott reads about his exploits",
+      "unit": "w31",
+      "pathId": "w31",
+      "pathTitle": "Ant-Man and the Wasp: Quantumania",
+      "kind": "observation",
+      "location": "Bookstore",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18b/w31-s1.png",
+      "sha256": "a57ecf5eafe4829bc4d19cfba85546c2615606810e41706dc463154fa12f731a",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18b/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish Scott reading about his exploits.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Bookstore"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Ease toward Scott and the reading material.",
+        "reveal": "Scott reads about his exploits",
+        "attentionAnchor": null,
+        "visitorAction": "Select the book to reveal the observation."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          8.5
+        ],
+        "direction": "Hold his reaction.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "reflection",
+        "file": "cinematic-audio/reflection.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "reflection-pad.wav",
+          "keys": "reflection-keys.wav",
+          "pulse": "reflection-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "focus": "Scott at the bookstore",
+        "direction": "Hold the bookstore, ease toward Scott’s expression",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "durationSeconds": 8.5,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ant-Man_and_the_Wasp:_Quantumania#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
       "id": "w32-s5",
       "title": "Drax understands the children",
       "unit": "w32",
@@ -2500,6 +2571,77 @@
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
     {
+      "id": "w37-s1",
+      "title": "The family processes Sue’s news",
+      "unit": "w37",
+      "pathId": "w37",
+      "pathTitle": "The Fantastic Four: First Steps",
+      "kind": "observation",
+      "location": "Dinner",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18b/w37-s1.png",
+      "sha256": "b0def96acffb7046772dc07d866a1c3fca6c3a0d2aad82930ef1fc61ccf63033",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18b/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish The family processing Sue's news.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Dinner"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Ease toward the family gathered together.",
+        "reveal": "The family processes Sue’s news",
+        "attentionAnchor": null,
+        "visitorAction": "Select the family to reveal the observation."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          8.5
+        ],
+        "direction": "Hold their reactions.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "reflection",
+        "file": "cinematic-audio/reflection.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "reflection-pad.wav",
+          "keys": "reflection-keys.wav",
+          "pulse": "reflection-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "focus": "Sue’s news",
+        "direction": "Frame The family in context, then favor Sue’s news if visible",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "durationSeconds": 8.5,
+      "sourceUrl": "https://en.wikipedia.org/wiki/The_Fantastic_Four:_First_Steps#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
       "id": "w37-s4",
       "title": "Sue gives birth",
       "unit": "w37",
@@ -2852,6 +2994,77 @@
       },
       "durationSeconds": 7.0,
       "sourceUrl": "https://en.wikipedia.org/wiki/The_Falcon_and_the_Winter_Soldier#Episodes",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "id": "w44.3-s1",
+      "title": "The family performs a dance",
+      "unit": "w44.3",
+      "pathId": "w44.3",
+      "pathTitle": "Ms. Marvel • S1 E03 / Destined",
+      "kind": "observation",
+      "location": "Wedding",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18b/w44.3-s1.png",
+      "sha256": "53fbc229f7233bffe7ca198086fa633c15e4274ab36cf2094502b2a18aeeb504",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18b/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame family dancers when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Wedding"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Hold family dancers.",
+        "reveal": "The family performs a dance",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          8.5
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "arrival",
+        "file": "cinematic-audio/arrival.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "arrival-pad.wav",
+          "keys": "arrival-keys.wav",
+          "pulse": "arrival-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "focus": "family dancers",
+        "direction": "Hold family dancers.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "durationSeconds": 8.5,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ms._Marvel_(miniseries)#Episodes",
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
     {
