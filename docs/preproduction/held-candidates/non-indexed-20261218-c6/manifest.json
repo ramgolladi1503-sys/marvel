@@ -1,0 +1,277 @@
+{
+  "scope": "Private candidates only. No source, rights or founder approval.",
+  "records": [
+    {
+      "eventId": "w1-1",
+      "file": "w1-1.png",
+      "sha256": "108930b37ef5052ee18e0fed867aed3625517ed27e431c0f61b1507a5f4cbf4e",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "source": {
+        "id": "w1-1",
+        "unit": "w1",
+        "title": "Iron Man (2008 film)",
+        "kind": "recap",
+        "order": 1,
+        "observation_index": null,
+        "source_detail": "Convoy ambush wounds Tony",
+        "source_cue": null,
+        "source_page": 11,
+        "plot_source": "https://en.wikipedia.org/wiki/Iron_Man_(2008_film)#Plot",
+        "location": "Afghanistan road / convoy; build a location-specific roadside set, not the generic airfield.",
+        "direction_status": "INDIVIDUALLY_AUTHORED_PROPOSAL",
+        "model_status": "BLOCKING_ONLY",
+        "primary_asset": "set_airport",
+        "related_props": [],
+        "other_associated_assets": [
+          "afghanistan_cave"
+        ],
+        "manifest_asset_associations": [
+          "afghanistan_cave"
+        ],
+        "preview": "qa/set_airport.png",
+        "visible_set_policy": "Provisional study set_airport; not an exact set. Preview in production mode only.",
+        "opening_frame": "Begin high over a barren roadside context; descend only far enough to establish distance and aftermath. Keep the visitor outside the event.",
+        "camera_movement": "After explicit reveal, hold a quiet wide frame on damaged equipment and an injury evidence marker; do not stage a combat reenactment.",
+        "hold_frame": "Hold on the stated discovery or consequence, then wait for an explicit visitor action.",
+        "atmosphere": "Neutral ambience appropriate to a reviewed set; no film score.",
+        "visitor_action": "Select the injury marker to understand why the device matters; cut to the cave on Next.",
+        "exit_transition": "Next → w1-2. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination).",
+        "build_requirements": "Roadside set and damaged equipment; airport study is not the location.",
+        "source_links": [
+          {
+            "target": "w1-2",
+            "relationship": "contributes_to",
+            "reason": null,
+            "target_unit": "w1",
+            "target_title": "Iron Man (2008 film)",
+            "gate": "current_title_permission",
+            "transition": "explicit labeled connection; no auto-travel"
+          },
+          {
+            "target": "w3-1",
+            "relationship": "cross_story_editorial",
+            "reason": "The shrapnel keeps Tony dependent on a reactor whose core is poisoning him.",
+            "target_unit": "w3",
+            "target_title": "Iron Man 2",
+            "gate": "independent_title_permission",
+            "transition": "explicit labeled connection; no auto-travel"
+          }
+        ],
+        "next": "w1-2",
+        "previous": null,
+        "return": "w1",
+        "camera_blocking": {
+          "style": "Observation / context",
+          "duration_seconds": 4.5,
+          "easing": "smoothstep",
+          "lens_fov_deg": 47,
+          "keyframes": [
+            {
+              "time": 0,
+              "azimuth_rad": 0.65,
+              "elevation_rad": 0.42,
+              "distance_radius": 2.35,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 2.9250000000000003,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 4.5,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+          "reduced_motion": "Cut directly to final keyframe."
+        },
+        "shot_beats": [
+          {
+            "phase": "Establish",
+            "start": 0,
+            "end": 1.12
+          },
+          {
+            "phase": "Approach / focus",
+            "start": 1.12,
+            "end": 2.93
+          },
+          {
+            "phase": "Hold for visitor",
+            "start": 2.93,
+            "end": 4.5
+          }
+        ],
+        "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+        "camera_executable_status": "NOT_CERTIFIED_SEMANTIC_LOCATOR_OR_PATH",
+        "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+        "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+        "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+        "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+      },
+      "existingArtworkSha256": [
+        "345399b97f0e53873b6e78cf5154de663ef944c74e31bd1567549056c0b96356"
+      ],
+      "replacementReviewRequired": true,
+      "prompt": "Use case: stylized-concept. Asset type: held visual storyboard aftermath frame for Loreverse source event w1-1. Primary request: a stopped three-vehicle convoy on a remote rocky mountain dirt road, dust settled. The lead unmarked utility vehicle has restrained exterior damage: a cracked windshield and dented body panel, no fire. The remaining two vehicles are stopped behind it. No people are present and no active attack is shown. This is a non-graphic aftermath frame for the R15 source beat “Convoy ambush wounds Tony,” which specifies an Afghanistan road/convoy; portray only generic arid mountain terrain, not a recognizable landmark or verified film location. The image is an interpretive visual proposal, not a record of a real event. Style/medium: high-detail stylized 3D digital diorama with realistic miniature terrain and vehicles, not a flat background. Composition: centered wide horizontal cutaway, road and stopped convoy clearly readable, one damaged vehicle visible, floating circular rocky platform with layered soil and crisp glowing cyan and warm gold rim edges, sharp focus. Lighting: dramatic cyan/gold studio rim lighting with subdued late-afternoon sun; quiet, serious aftermath. Background outside the platform: pure solid #050811. Constraints: no people, injury, bodies, weapons, active violence, flags, national symbols, Pakistani imagery, logos, badges, insignia, readable text, watermarks, or recognizable actors. Keep vehicle designs generic and all art held for source-fidelity review.",
+      "visualReview": "Independent review by two reviewers: convoy appears stopped; lead vehicle has a clearly cracked windshield and visible body wear. No people, injuries, weapons, flags, national symbols, readable text, watermark, or legible vehicle logo observed. Broad arid roadside context only; not specifically identifiable as Afghanistan. The image does not depict Tony, his injury, or the ambush; the R15 injury marker is absent.",
+      "limitations": "Source fidelity, exact geography/vehicles, rights and founder approval remain unresolved.",
+      "checkpoint": "loreverse-opening-revisions-20261218",
+      "status": "CANDIDATE_REVIEW_REQUIRED",
+      "approval": "NONE"
+    },
+    {
+      "eventId": "w1-2",
+      "file": "w1-2.png",
+      "sha256": "1ef07897436a52d2bfb9885ad6156a805c37f449019b6b745db50d1008d55f37",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "source": {
+        "id": "w1-2",
+        "unit": "w1",
+        "title": "Iron Man (2008 film)",
+        "kind": "recap",
+        "order": 2,
+        "observation_index": null,
+        "source_detail": "Yinsen fits an electromagnet",
+        "source_cue": null,
+        "source_page": 11,
+        "plot_source": "https://en.wikipedia.org/wiki/Iron_Man_(2008_film)#Plot",
+        "location": "Afghanistan · Captivity cave",
+        "direction_status": "INDIVIDUALLY_AUTHORED_PROPOSAL",
+        "model_status": "MANIFEST_ANCHOR_STUDY",
+        "primary_asset": "afghanistan_cave",
+        "related_props": [
+          "arc_reactor"
+        ],
+        "other_associated_assets": [],
+        "manifest_asset_associations": [
+          "afghanistan_cave",
+          "arc_reactor"
+        ],
+        "preview": "qa/afghanistan_cave.png",
+        "visible_set_policy": "Existing environment/asset study afghanistan_cave; event-specific staging, continuity and locator require review.",
+        "opening_frame": "Open inside a dark cave on a low work surface, with a restrained pool of warm light.",
+        "camera_movement": "Move from the cave entrance toward an electromagnet proxy; stop short of the examination surface. A translucent explanatory overlay connects device to injury without medical gore.",
+        "hold_frame": "Hold on the stated discovery or consequence, then wait for an explicit visitor action.",
+        "atmosphere": "Neutral ambience appropriate to a reviewed set; no film score.",
+        "visitor_action": "Click the electromagnet to reveal Yinsen's intervention; return to the same cave anchor before Next.",
+        "exit_transition": "Next → w1-3. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination).",
+        "build_requirements": "Electromagnet and examination surface; Yinsen and Tony rigs; distinct early device.",
+        "source_links": [
+          {
+            "target": "w1-3",
+            "relationship": "next_in_recap",
+            "reason": null,
+            "target_unit": "w1",
+            "target_title": "Iron Man (2008 film)",
+            "gate": "current_title_permission",
+            "transition": "explicit labeled connection; no auto-travel"
+          }
+        ],
+        "next": "w1-3",
+        "previous": "w1-1",
+        "return": "w1",
+        "camera_blocking": {
+          "style": "Observation / context",
+          "duration_seconds": 4.5,
+          "easing": "smoothstep",
+          "lens_fov_deg": 47,
+          "keyframes": [
+            {
+              "time": 0,
+              "azimuth_rad": 0.65,
+              "elevation_rad": 0.42,
+              "distance_radius": 2.35,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 2.9250000000000003,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 4.5,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+          "reduced_motion": "Cut directly to final keyframe."
+        },
+        "shot_beats": [
+          {
+            "phase": "Establish",
+            "start": 0,
+            "end": 1.12
+          },
+          {
+            "phase": "Approach / focus",
+            "start": 1.12,
+            "end": 2.93
+          },
+          {
+            "phase": "Hold for visitor",
+            "start": 2.93,
+            "end": 4.5
+          }
+        ],
+        "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+        "camera_executable_status": "NOT_CERTIFIED_SEMANTIC_LOCATOR_OR_PATH",
+        "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+        "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+        "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+        "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+      },
+      "existingArtworkSha256": [
+        "e8866ea416926bef52dd4acd9c029db2feb5625773d5405e1d542517bc77fc91"
+      ],
+      "replacementReviewRequired": true,
+      "prompt": "Use case: stylized-concept. Asset type: held visual revision candidate for Loreverse source event w1-2. Primary request: inside a provisional rocky captivity cave, show two anonymous adult figures in a quiet medical-work tableau: one seated and fully clothed on a low examination surface while the other carefully positions a small unmarked electromagnet device against the outside of a covered chest area. Include only simple unmarked leads and a small power unit on a nearby work surface; no medical gore, no exposed injury, no blood, and no dramatic treatment. The R15 source beat is “Yinsen fits an electromagnet” in an Afghanistan captivity cave; use no actor likenesses, exact costume designs, or unverified cave details. Style/medium: cinematic high-detail stylized 3D digital diorama, realistic miniature sculpting and materials, not a flat background. Composition: centered medium-wide horizontal view, both anonymous figures and the small device clearly legible, floating circular cave cutaway with crisp cyan and warm gold glowing rim edges, sharp focus. Lighting: warm cave lantern-like practical light balanced with dramatic cyan and gold studio rim lighting. Background outside platform: pure solid #050811. Constraints: no flags or national symbols, no Pakistani imagery, no logos, insignia, readable text, watermark, recognizable characters or actors, weapons, blood, exposed wounds, gore, or medical horror. Keep all props generic and the study held for source-fidelity review.",
+      "visualReview": "Independent review: an older figure places a round wired device on the seated figure’s chest; this suggests fitting a device, but its electromagnet function is not self-evident. No flags, national symbols, logos, readable text, watermark, blood, wound, or gore observed. The cave is a broad contextual match only. Faces may evoke performers; no identities are asserted.",
+      "limitations": "Exact device, cave layout, character identity/likeness, medical accuracy, rights and founder approval remain unresolved.",
+      "checkpoint": "loreverse-opening-revisions-20261218",
+      "status": "CANDIDATE_REVIEW_REQUIRED",
+      "approval": "NONE"
+    }
+  ]
+}
