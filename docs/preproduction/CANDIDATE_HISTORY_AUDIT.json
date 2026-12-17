@@ -2,9 +2,9 @@
   "status": "INVENTORY_ONLY",
   "generatedAt": "2026-12-18",
   "scope": "Preserved manifests under indexed held candidates and next-art-wave checkpoint folders",
-  "manifestsScanned": 454,
-  "sourceEventsWithSavedCandidates": 142,
-  "sourceEventsWithOneSavedImage": 137,
+  "manifestsScanned": 455,
+  "sourceEventsWithSavedCandidates": 145,
+  "sourceEventsWithOneSavedImage": 140,
   "sourceEventsWithMultipleDistinctSavedImages": 5,
   "sourceEventsWithFiveOrMoreDistinctSavedImages": 0,
   "sourceEvents": {
@@ -232,6 +232,18 @@
           "manifest": "/Users/madhuram/projects/Loreverse-checkpoints/next-art-wave-20261217-10a/manifest.json",
           "image": "w22-14.png",
           "sha256": "2ae24db0e4b2b83e7cbda49020b3b67c25d392a1b8df018eab93e7cd517d9c8c",
+          "disposition": "NONE"
+        }
+      ]
+    },
+    "w22-s1": {
+      "savedManifestEntries": 1,
+      "uniqueHashedImages": 1,
+      "entries": [
+        {
+          "manifest": "docs/preproduction/held-candidates/non-indexed-20261218-c4/manifest.json",
+          "image": "docs/preproduction/held-candidates/non-indexed-20261218-c4/w22-s1.png",
+          "sha256": "21e7254bce632083cecfed120a824d0b6a4516326a3095ae85f0c86ad43b08f1",
           "disposition": "NONE"
         }
       ]
@@ -890,6 +902,18 @@
         }
       ]
     },
+    "w46-s4": {
+      "savedManifestEntries": 1,
+      "uniqueHashedImages": 1,
+      "entries": [
+        {
+          "manifest": "docs/preproduction/held-candidates/non-indexed-20261218-c4/manifest.json",
+          "image": "docs/preproduction/held-candidates/non-indexed-20261218-c4/w46-s4.png",
+          "sha256": "63b6b7128426e5cce2b0f09a73d49fdd05051104a46c9d714956589b7eceabf9",
+          "disposition": "NONE"
+        }
+      ]
+    },
     "w48.3-s1": {
       "savedManifestEntries": 1,
       "uniqueHashedImages": 1,
@@ -1408,6 +1432,18 @@
           "manifest": "docs/preproduction/held-candidates/20261217-codex-w6-observations/package/manifest.json",
           "image": "w6-s6.png",
           "sha256": "6685aa102a98af568008d251b8c16d59bb372aeccd903feea601ecb4d47709cc",
+          "disposition": "NONE"
+        }
+      ]
+    },
+    "w61-s3": {
+      "savedManifestEntries": 1,
+      "uniqueHashedImages": 1,
+      "entries": [
+        {
+          "manifest": "docs/preproduction/held-candidates/non-indexed-20261218-c4/manifest.json",
+          "image": "docs/preproduction/held-candidates/non-indexed-20261218-c4/w61-s3.png",
+          "sha256": "78897ee88374d9bd37637818c492f96eaf7a866ce215c222a1b64ba604c99636",
           "disposition": "NONE"
         }
       ]

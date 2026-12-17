@@ -34,6 +34,23 @@ class ArtQueueTest(unittest.TestCase):
             self.assertEqual(job['status'], 'MANUAL_REVIEW')
             self.assertEqual(job['blockReason'], 'IMAGE_GENERATION_SAFETY_REJECTED_NO_RETRY')
 
+    def test_manual_visual_brief_requires_editorial_review(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / 'cinematic').mkdir()
+            (root / 'cinematic/blocked-scenes.json').write_text('{}')
+            event = {'id': 'a', 'unit': 'w', 'title': 'title', 'sourcePage': 1,
+                     'sourceUrl': 'source', 'detail': 'sensitive beat', 'location': 'place'}
+            (root / 'CINEMATIC_INDEX.json').write_text(json.dumps({'events': {'a': event}}))
+            (root / 'CINEMATIC_ART_MAP.json').write_text('{"events":{}}')
+            (root / 'cinematic/visual_briefs_batch_001.json').write_text(json.dumps(
+                {'events': [{'eventId': 'a', 'status': 'MANUAL_REVIEW',
+                             'soundOrReviewReason': 'Manual editorial review required.'}]}))
+            job = build(root, root)['jobs'][0]
+            self.assertEqual(job['status'], 'MANUAL_REVIEW')
+            self.assertEqual(job['blockReason'],
+                             'VISUAL_BRIEF_MANUAL_REVIEW: Manual editorial review required.')
+
     def test_id_mismatch_fails_closed(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)

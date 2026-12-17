@@ -1,0 +1,347 @@
+{
+  "scope": "Non-indexed generated drafts. These images do not add art coverage; no founder approval, rights clearance, source-fidelity approval, or WebGL evidence.",
+  "records": [
+    {
+      "eventId": "w22-s1",
+      "file": "docs/preproduction/held-candidates/non-indexed-20261218-c4/w22-s1.png",
+      "sha256": "21e7254bce632083cecfed120a824d0b6a4516326a3095ae85f0c86ad43b08f1",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "source": {
+        "id": "w22-s1",
+        "unit": "w22",
+        "title": "Avengers: Endgame",
+        "kind": "observation",
+        "order": null,
+        "observation_index": 1,
+        "source_detail": "Clint loses his family",
+        "source_cue": "Farm",
+        "source_page": 32,
+        "plot_source": "https://en.wikipedia.org/wiki/Avengers:_Endgame#Plot",
+        "location": "Farm",
+        "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+        "model_status": "BLOCKING_ONLY",
+        "primary_asset": "set_farm",
+        "related_props": [],
+        "other_associated_assets": [],
+        "manifest_asset_associations": [],
+        "preview": "qa/set_farm.png",
+        "visible_set_policy": "Provisional study set_farm; not an exact set. Preview in production mode only.",
+        "opening_frame": "Establish an uncluttered, respectful wide frame. Proposed context: Farm.",
+        "camera_movement": "Slow down and settle; avoid spectacle and unsupported reenactment. R5 blocking direction: Stable wide with environmental context; slow push or fixed eye-level hold for “Clint loses his family”; hold silence; separate later consequence from source event.",
+        "hold_frame": "Use a static consequence annotation after reveal, then leave room for a quiet pause. Source focus: Clint loses his family.",
+        "atmosphere": "Reduce motion and ambient sound; no gore or strobing.",
+        "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+        "exit_transition": "Companion observation gallery only; Next → w22-s2. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination). Never insert into recap chronology without editorial review.",
+        "build_requirements": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+        "source_links": [],
+        "next": "w22-s2",
+        "previous": null,
+        "return": "w22",
+        "camera_blocking": {
+          "style": "Loss / consequence",
+          "duration_seconds": 6.0,
+          "easing": "smoothstep",
+          "lens_fov_deg": 47,
+          "keyframes": [
+            {
+              "time": 0,
+              "azimuth_rad": 0.35,
+              "elevation_rad": 0.18,
+              "distance_radius": 2.2,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 3.9000000000000004,
+              "azimuth_rad": 0.22,
+              "elevation_rad": 0.12,
+              "distance_radius": 1.42,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 6.0,
+              "azimuth_rad": 0.22,
+              "elevation_rad": 0.12,
+              "distance_radius": 1.42,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+          "reduced_motion": "Cut directly to final keyframe."
+        },
+        "shot_beats": [
+          {
+            "phase": "Establish",
+            "start": 0,
+            "end": 1.5
+          },
+          {
+            "phase": "Approach / focus",
+            "start": 1.5,
+            "end": 3.9
+          },
+          {
+            "phase": "Hold for visitor",
+            "start": 3.9,
+            "end": 6.0
+          }
+        ],
+        "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+        "camera_executable_status": "NOT_CERTIFIED_SEMANTIC_LOCATOR_OR_PATH",
+        "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+        "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+        "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+        "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+      },
+      "promptProvenance": "VERBATIM_FROM_GENERATION_PROVENANCE",
+      "prompt": "Use case: stylized-concept. Asset type: held source-linked visual storyboard candidate for Loreverse event w22-s1. Primary request: Show the moment an anonymous adult father realizes his family is suddenly absent in a quiet rural farm setting. Keep the storytelling restrained and non-graphic: he stands alone by an open farmhouse doorway, one hand reaching toward an empty family place at a simple outdoor table; no other people or harm are shown. Setting is only a provisional generic farm study, not verified architecture or a named location. Style/medium: cinematic stylized 3D digital diorama, realistic miniature materials, smooth geometric sculpting, subtle subsurface scattering. Composition: centered horizontal cutaway on a floating circular platform, figure small enough to read within the farm environment, clear silhouette and quiet negative space. Lighting: dramatic cyan and gold studio rim lighting, crisp glowing cyan/gold platform rim, restrained late-evening mood. Background: pure solid #050811 outside the platform. Constraints: one image, sharp focus, no recognizable actor likeness, injuries, bodies, weapons, flags or national symbols, readable text, logos or watermark; do not assert a specific timeline or canonical farm design. Candidate remains held pending source-fidelity and rights review; not WebGL evidence.",
+      "status": "PENDING_MANUAL_EDITORIAL_REVIEW",
+      "visualReview": "Independent visual review: the anonymous man, farm doorway and empty table broadly communicate family loss without graphic reenactment. No flag, national symbol, readable text, logo or watermark observed. The visual brief is explicitly MANUAL_REVIEW; do not index until editorial review clears it. The farm, person, wardrobe, table and staging remain interpretive.",
+      "approval": "NONE",
+      "coverageCredit": false,
+      "checkpoint": "/Users/madhuram/projects/checkpoints/loreverse-w22-s1-20261218"
+    },
+    {
+      "eventId": "w61-s3",
+      "file": "docs/preproduction/held-candidates/non-indexed-20261218-c4/w61-s3.png",
+      "sha256": "78897ee88374d9bd37637818c492f96eaf7a866ce215c222a1b64ba604c99636",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "source": {
+        "id": "w61-s3",
+        "unit": "w61",
+        "title": "Spider-Man 3",
+        "kind": "observation",
+        "order": null,
+        "observation_index": 3,
+        "source_detail": "Peter humiliates MJ",
+        "source_cue": "Club",
+        "source_page": 146,
+        "plot_source": "https://en.wikipedia.org/wiki/Spider-Man_3#Plot",
+        "location": "Club",
+        "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+        "model_status": "BLOCKING_ONLY",
+        "primary_asset": "set_diner",
+        "related_props": [],
+        "other_associated_assets": [],
+        "manifest_asset_associations": [],
+        "preview": "qa/set_diner.png",
+        "visible_set_policy": "Provisional study set_diner; not an exact set. Preview in production mode only.",
+        "opening_frame": "Establish the full context with a readable horizon and one quiet focal zone. Proposed context: Club.",
+        "camera_movement": "Arc gently toward the evidence zone; stop before revealing its annotation. R5 blocking direction: Wide setting or neutral production slate; small parallax arc toward cue marker for “Peter humiliates MJ”; pause for evidence, then allow explicit next.",
+        "hold_frame": "Keep a single visible marker and pause; no inferred character movement. Source focus: Peter humiliates MJ.",
+        "atmosphere": "Neutral ambience appropriate to a reviewed set; no film score.",
+        "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+        "exit_transition": "Companion observation gallery only; Next → w61-s4. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination). Never insert into recap chronology without editorial review.",
+        "build_requirements": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+        "source_links": [],
+        "next": "w61-s4",
+        "previous": "w61-s2",
+        "return": "w61",
+        "camera_blocking": {
+          "style": "Observation / context",
+          "duration_seconds": 4.5,
+          "easing": "smoothstep",
+          "lens_fov_deg": 47,
+          "keyframes": [
+            {
+              "time": 0,
+              "azimuth_rad": 0.65,
+              "elevation_rad": 0.42,
+              "distance_radius": 2.35,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 2.9250000000000003,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 4.5,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+          "reduced_motion": "Cut directly to final keyframe."
+        },
+        "shot_beats": [
+          {
+            "phase": "Establish",
+            "start": 0,
+            "end": 1.12
+          },
+          {
+            "phase": "Approach / focus",
+            "start": 1.12,
+            "end": 2.93
+          },
+          {
+            "phase": "Hold for visitor",
+            "start": 2.93,
+            "end": 4.5
+          }
+        ],
+        "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+        "camera_executable_status": "NOT_CERTIFIED_SEMANTIC_LOCATOR_OR_PATH",
+        "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+        "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+        "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+        "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+      },
+      "promptProvenance": "VERBATIM_FROM_GENERATION_PROVENANCE",
+      "prompt": "Use case: stylized-concept. Asset type: held storyboard image candidate for Loreverse source event w61-s3. Primary request: In a small interpretive social club, an anonymous adult man draws attention with an exaggerated self-satisfied dance gesture while an anonymous adult woman beside him looks embarrassed and turns slightly away; background patrons remain soft silhouettes. Keep the moment restrained and empathetic, not mocking. Do not depict recognizable actors or claim an exact canonical venue. Style/medium: polished stylized 3D digital diorama, cinematic miniature, smooth sculpted forms and realistic materials. Composition: centered floating circular cutaway platform, full round platform visible, landscape framing, clear separation of the two adult figures. Lighting: cyan and warm gold studio rim light, crisp glowing cyan/gold rim around platform. Background: pure solid #050811 outside the diorama. Constraints: no readable signs or text, no logos, watermark, flags, national symbols, weapons, violence, sexualization, or age ambiguity. One image only. This is an interpretive candidate, not approved or WebGL evidence.",
+      "status": "EXCLUDED_SOURCE_FIDELITY",
+      "visualReview": "Independent visual review excluded this version: it stages a theatrical dance in a detailed lounge with patrons, expressions and performance not established by the R15 beat. No flag, national symbol, readable text, logo or watermark observed. The visual brief is explicitly MANUAL_REVIEW.",
+      "approval": "NONE",
+      "coverageCredit": false,
+      "checkpoint": "/Users/madhuram/projects/checkpoints/loreverse-w61-s3-20261218"
+    },
+    {
+      "eventId": "w46-s4",
+      "file": "docs/preproduction/held-candidates/non-indexed-20261218-c4/w46-s4.png",
+      "sha256": "63b6b7128426e5cce2b0f09a73d49fdd05051104a46c9d714956589b7eceabf9",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "source": {
+        "id": "w46-s4",
+        "unit": "w46",
+        "title": "Werewolf by Night (TV special)",
+        "kind": "observation",
+        "order": null,
+        "observation_index": 4,
+        "source_detail": "Jack memorizes Elsa’s scent",
+        "source_cue": "Cage",
+        "source_page": 97,
+        "plot_source": "https://en.wikipedia.org/wiki/Werewolf_by_Night_(TV_special)#Plot",
+        "location": "Cage",
+        "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+        "model_status": "BLOCKING_ONLY",
+        "primary_asset": "set_cell",
+        "related_props": [],
+        "other_associated_assets": [],
+        "manifest_asset_associations": [],
+        "preview": "qa/set_cell.png",
+        "visible_set_policy": "Provisional study set_cell; not an exact set. Preview in production mode only.",
+        "opening_frame": "Establish the full context with a readable horizon and one quiet focal zone. Proposed context: Cage.",
+        "camera_movement": "Arc gently toward the evidence zone; stop before revealing its annotation. R5 blocking direction: Wide setting or neutral production slate; small parallax arc toward cue marker for “Jack memorizes Elsa’s scent”; pause for evidence, then allow explicit next.",
+        "hold_frame": "Keep a single visible marker and pause; no inferred character movement. Source focus: Jack memorizes Elsa’s scent.",
+        "atmosphere": "Neutral ambience appropriate to a reviewed set; no film score.",
+        "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+        "exit_transition": "Companion observation gallery only; Next → w46-s5. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination). Never insert into recap chronology without editorial review.",
+        "build_requirements": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+        "source_links": [],
+        "next": "w46-s5",
+        "previous": "w46-s3",
+        "return": "w46",
+        "camera_blocking": {
+          "style": "Observation / context",
+          "duration_seconds": 4.5,
+          "easing": "smoothstep",
+          "lens_fov_deg": 47,
+          "keyframes": [
+            {
+              "time": 0,
+              "azimuth_rad": 0.65,
+              "elevation_rad": 0.42,
+              "distance_radius": 2.35,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 2.9250000000000003,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 4.5,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+          "reduced_motion": "Cut directly to final keyframe."
+        },
+        "shot_beats": [
+          {
+            "phase": "Establish",
+            "start": 0,
+            "end": 1.12
+          },
+          {
+            "phase": "Approach / focus",
+            "start": 1.12,
+            "end": 2.93
+          },
+          {
+            "phase": "Hold for visitor",
+            "start": 2.93,
+            "end": 4.5
+          }
+        ],
+        "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+        "camera_executable_status": "NOT_CERTIFIED_SEMANTIC_LOCATOR_OR_PATH",
+        "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+        "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+        "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+        "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+      },
+      "promptProvenance": "VERBATIM_FROM_GENERATION_PROVENANCE",
+      "prompt": "Use case: stylized-concept. Asset type: held visual storyboard reference for Loreverse event w46-s4. Primary request: depict a restrained moment of recognition between two anonymous adult figures in a simple, interpretive holding-cell room, based only on the source cue “Jack memorizes Elsa’s scent.” Both figures are fully clothed, remain at a respectful distance, and do not touch, sniff, threaten, or pose romantically. Use subtle attentive body language only; do not invent an object, exact character likeness, or additional action. Scene/backdrop: generic provisional cell interior, not a verified canonical set. Style/medium: polished cinematic 3D digital diorama, smooth sculpted miniature forms and realistic materials. Composition: centered floating circular cutaway platform, complete platform visible. Crisp cyan and gold glowing rim edges, dramatic cyan/gold studio rim lighting, sharp focus. Solid pure #050811 background outside the diorama. No flags, national symbols, readable text, logos, watermark, weapons, restraints, or injury. One image only; source-fidelity candidate, not approved artwork or WebGL evidence.",
+      "status": "EXCLUDED_SOURCE_FIDELITY",
+      "visualReview": "Independent visual review excluded this version as a source-beat depiction: two figures facing each other do not make “Jack memorizes Elsa’s scent” legible. The cell is only provisional and the visual brief is explicitly MANUAL_REVIEW. No flag, national symbol, readable text, logo or watermark observed.",
+      "approval": "NONE",
+      "coverageCredit": false,
+      "checkpoint": "/Users/madhuram/projects/checkpoints/loreverse-w46-s4-20261218"
+    }
+  ]
+}

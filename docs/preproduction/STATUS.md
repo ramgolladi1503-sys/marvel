@@ -103,3 +103,7 @@ Two source-linked candidates were added as held references: `w20-s6` (exhausted 
 ## Workspace storage
 
 See [the storage report](WORKSPACE_STORAGE.md): 1,615 exact duplicates were removed from the generated-image cache, 625 unique PNGs were preserved, and `df` showed about 0.82 GiB reclaimed.
+
+### Manual-review image drafts · 2026-12-18 · c4
+
+Three generated drafts were preserved in the [non-indexed archive manifest](held-candidates/non-indexed-20261218-c4/manifest.json) and did not change event coverage. The archived images are [`w22-s1`](held-candidates/non-indexed-20261218-c4/w22-s1.png), [`w61-s3`](held-candidates/non-indexed-20261218-c4/w61-s3.png), and [`w46-s4`](held-candidates/non-indexed-20261218-c4/w46-s4.png). `w22-s1` visually fits the broad family-loss consequence but its source visual brief requires manual editorial review. `w61-s3` was excluded because the lounge/dance staging goes beyond the brief. `w46-s4` was excluded because the image does not make the scent-memory beat legible. All three R15 visual briefs were `MANUAL_REVIEW`; the source queue now preserves that status instead of presenting them as ready for generation. The six queue regression tests pass. Current image coverage remains 1,180/2,139 events; none of these drafts is indexed or approved.

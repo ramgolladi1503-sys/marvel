@@ -15,12 +15,12 @@ STYLE = ('Horizontal circular floating cutaway diorama, realistic cinematic mini
          'No weapons or violent action. Require human source and flag review.')
 
 
-def authored_ids(root):
-    """Keep source-bound briefs addressable when their art enters the map."""
+def authored_briefs(root):
+    """Keep briefs addressable and preserve their editorial review holds."""
     directory = root / 'cinematic'
     paths = [directory / 'next_visual_briefs.json']
     paths.extend(sorted(directory.glob('visual_briefs_batch_*.json')))
-    ids = set()
+    briefs = {}
     for path in paths:
         if not path.exists():
             continue
@@ -29,10 +29,15 @@ def authored_ids(root):
             raise ValueError(f'Invalid brief document: {path.name}')
         for row in document['events']:
             eid = row.get('eventId') if isinstance(row, dict) else None
-            if not isinstance(eid, str) or not eid or eid in ids:
+            if not isinstance(eid, str) or not eid or eid in briefs:
                 raise ValueError(f'Invalid or duplicate brief ID: {path.name}')
-            ids.add(eid)
-    return ids
+            status = row.get('status')
+            reason = row.get('soundOrReviewReason')
+            briefs[eid] = {
+                'status': status if isinstance(status, str) else None,
+                'reason': reason if isinstance(reason, str) else None,
+            }
+    return briefs
 
 
 def build(base=BASE, root=ROOT):
@@ -44,23 +49,31 @@ def build(base=BASE, root=ROOT):
     rejected = set(json.loads(rejection_file.read_text())['eventIds']) if rejection_file.exists() else set()
     if rejected - events.keys():
         raise ValueError('Generation rejection ID absent from source index')
-    authored = authored_ids(root)
-    if authored - events.keys():
+    authored = authored_briefs(root)
+    authored_ids = set(authored)
+    if authored_ids - events.keys():
         raise ValueError('Brief ID absent from source index')
     jobs = []
     for eid, event in events.items():
         if event['id'] != eid:
             raise ValueError('Source ID mismatch')
         has_candidate = bool(art.get(eid))
-        if has_candidate and eid not in authored:
+        brief = authored.get(eid, {})
+        brief_manual = brief.get('status') == 'MANUAL_REVIEW'
+        if has_candidate and eid not in authored_ids:
             continue
-        status = ('MANUAL_REVIEW' if eid in blocked or eid in rejected else
+        status = ('MANUAL_REVIEW' if eid in blocked or eid in rejected or brief_manual else
                   'CANDIDATE_HELD' if has_candidate else 'DIRECTION_REQUIRED')
+        brief_reason = ('VISUAL_BRIEF_MANUAL_REVIEW: ' + brief['reason']
+                        if brief_manual and brief.get('reason') else
+                        'VISUAL_BRIEF_MANUAL_REVIEW' if brief_manual else None)
         jobs.append({'eventId': eid, 'unit': event['unit'], 'title': event['title'],
                      'sourcePage': event['sourcePage'], 'sourceUrl': event['sourceUrl'],
                      'detail': event['detail'], 'location': event['location'],
                      'status': status,
-                     'blockReason': blocked.get(eid) or ('IMAGE_GENERATION_SAFETY_REJECTED_NO_RETRY' if eid in rejected else None)})
+                     'blockReason': (blocked.get(eid) or
+                         ('IMAGE_GENERATION_SAFETY_REJECTED_NO_RETRY' if eid in rejected else None) or
+                         brief_reason)})
     priority = {eid: index for index, eid in enumerate(PRIORITY)}
     jobs.sort(key=lambda job: priority.get(job['eventId'], len(priority)))
     return {'version': 1, 'sourceSha256': hashlib.sha256(raw).hexdigest(),
