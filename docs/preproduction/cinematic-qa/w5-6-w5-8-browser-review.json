@@ -1,0 +1,44 @@
+{
+  "scope": "Local browser rendering, consent and responsive still display; not source or founder approval.",
+  "checks": {
+    "titlePermissionPrecedesSceneDisplay": true,
+    "sourceStillLoadedAfterConsent": true,
+    "desktopViewport1440x900": true,
+    "mobileViewport390x844": true,
+    "noHorizontalOverflow": true,
+    "noPageErrors": true
+  },
+  "events": {
+    "w5-6": {
+      "event": "w5-6",
+      "viewport": [
+        1440,
+        900
+      ],
+      "title": "w5-6 \u00b7 recap",
+      "sourceStill": {
+        "width": 1440,
+        "height": 810
+      },
+      "horizontalOverflow": false,
+      "spatialEvidence": "No linked geometric study or event-specific WebGL evidence.",
+      "pageErrors": []
+    },
+    "w5-8": {
+      "event": "w5-8",
+      "viewport": [
+        390,
+        844
+      ],
+      "title": "w5-8 \u00b7 recap",
+      "sourceStill": {
+        "width": 1440,
+        "height": 810
+      },
+      "horizontalOverflow": false,
+      "spatialEvidence": "No linked geometric study or event-specific WebGL evidence.",
+      "pageErrors": []
+    }
+  },
+  "browser": "Chrome via Playwright; local loopback server"
+}

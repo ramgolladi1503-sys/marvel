@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "scope": "Local browser review of the held w5-1 reference image only; no 3D or approval claim.",
+  "checks": {
+    "titlePermissionPrecedesMedia": true,
+    "heldArtAndCropsShown": true,
+    "mobileNoOverflow": true,
+    "noPageErrors": true
+  },
+  "desktopViewport": [
+    1440,
+    900
+  ],
+  "mobileViewport": [
+    390,
+    844
+  ],
+  "browser": "159.0.8154.59",
+  "imageNaturalSize": [
+    1536,
+    1024
+  ],
+  "sources": {
+    "cinematic/production-review.html": "42216467f98c4b282aa90bd72316fd8f4e72c852b214a4df98a2c5bfcaefc7f8",
+    "cinematic/production-review.js": "1d614b9b7ed7fdeb97a8b9f95d2c918fbc047c03e1e2048768ab4f736c7c6565",
+    "docs/preproduction/production-review/catalog.json": "9c68961069d2f5bc54ed59a32ba0cd4684dc84b10245b660f30df2fc3313a6d2",
+    "docs/preproduction/production-review/paths/w5.json": "88146ba2b10702da30e737999ec095ca8a97dc644b9768fc7fa43042d3d90c71",
+    "docs/preproduction/cinematic-art/generated-20261217/diorama/w5-1.png": "445bd6e4e70ade4ac28c1c47b96afc6082f82827ce684e8249db770685628dcc",
+    "docs/preproduction/cinematic-qa/w5-1-review-desktop.png": "64ee01e7ffa5255e952c30cad4eec457b204f93bca060625d569d0d20d20a789",
+    "docs/preproduction/cinematic-qa/w5-1-review-mobile.png": "d867e32e60da7b3a3ea9efa08bc666f993edc43ceebaeb18bb5729df21172e8a"
+  }
+}

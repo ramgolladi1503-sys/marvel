@@ -1,0 +1,36 @@
+{
+  "eventId": "w5-5",
+  "sourceTitle": "Captain America: The First Avenger",
+  "sourceBeat": "Steve discovers Bucky is captive",
+  "sourceAuthority": "data/R15_scene_contracts.json and data/R10_interactions.json; source page 15 / source locator recorded in R15",
+  "sourceLocation": "Location not supplied in source beat",
+  "modelStatus": "UNRESOLVED_LOCATION",
+  "visualPolicy": "Interpretive reference art only. The source does not establish the location, architecture, wardrobe, identity likeness, or exact performance. No verified location or camera path is asserted.",
+  "staging": "Two non-identifiable adult silhouettes: an observer at a threshold and a seated captive silhouette behind restrained generic bars; emotional discovery is conveyed through distance and posture.",
+  "origin": "AI-generated",
+  "tool": "OpenAI built-in image_gen",
+  "createdDate": "2026-12-17",
+  "prompt": "Create ONE high-quality cinematic visual reference still for a private storyboard, event w5-5: “Steve discovers Bucky is captive.” This source beat does NOT specify a location, and no canonical place, costume, identity, or exact blocking is verified. Show an original, non-identifiable adult observer silhouette paused at a simple threshold, looking toward a second non-identifiable adult silhouette behind a few restrained generic vertical bars. Keep both figures understated, facial features unreadable, costumes plain and unmarked. Convey recognition and concern through distance, posture, and lighting; no violence, injury, weapons, flags, national symbols, insignia, logos, readable text, or landmarks. Present as a polished realistic stylized 3D digital diorama: floating circular cutaway platform, nuanced sculpted stone and architectural surfaces, cleanly modeled bars and doorway, crisp luminous cyan-and-gold platform rim, dramatic cyan and warm gold studio rim lighting, fine material detail, sharp focus, centered composition, entire platform visible. Isolated on a pure solid #050811 background. This is an interpretive visual proposal only, not a verified film frame, not a verified location, and not a WebGL capture.",
+  "image": "w5-5-discovery-diorama.png",
+  "sha256": "129e995204cdc9e228db2e5ecc501fa9b86d5e2da735bfa894f794bbebd6b854",
+  "dimensionsPx": [
+    1536,
+    1024
+  ],
+  "colorMode": "RGB",
+  "status": "HOLD_SOURCE_FIDELITY_REVIEW",
+  "productionApproval": "NONE",
+  "limitations": [
+    "Static generated reference image only; not a genuine 3D model, GLB, browser render, or WebGL evidence.",
+    "Location and continuity remain unresolved in authoritative source contract.",
+    "Character identity, likeness, wardrobe, and performance are not verified.",
+    "R15 requires event-specific geometry and review before spatial camera choreography."
+  ],
+  "review": {
+    "flagReview": "PASS",
+    "inspection": "Visual inspection: circular cutaway platform, cyan/gold rim, solid #050811 surround; no visible flags, national symbols, insignia, readable text, or watermark. The image depicts an observer at a threshold facing a captive silhouette behind generic bars. Architecture, identities, wardrobe, and blocking are interpretive because R15 supplies no location, model, camera, or timecode. Keep source fidelity, rights, and founder approval on hold; this is reference artwork only, not WebGL evidence.",
+    "sourceFidelity": "UNVERIFIED",
+    "founderApproval": "PENDING",
+    "productionUse": "PROHIBITED_UNTIL_APPROVED"
+  }
+}

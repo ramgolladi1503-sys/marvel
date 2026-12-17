@@ -1,0 +1,133 @@
+{
+  "scope": "Private candidate only. Source fidelity, rights and founder approval remain open.",
+  "records": [
+    {
+      "eventId": "w5-8",
+      "file": "w5-8.png",
+      "sha256": "08371bc6fc1eb07f75d132d5b2fc30e16949f7aabe277bea728fee62aeeb00b1",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "source": {
+        "id": "w5-8",
+        "unit": "w5",
+        "title": "Captain America: The First Avenger",
+        "kind": "recap",
+        "order": 8,
+        "observation_index": null,
+        "source_detail": "Schmidt handles the cube",
+        "source_cue": null,
+        "source_page": 15,
+        "plot_source": "https://en.wikipedia.org/wiki/Captain_America:_The_First_Avenger#Plot",
+        "location": "Location not supplied in source beat",
+        "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+        "model_status": "UNRESOLVED_LOCATION",
+        "primary_asset": null,
+        "related_props": [],
+        "other_associated_assets": [],
+        "manifest_asset_associations": [],
+        "preview": null,
+        "visible_set_policy": "Neutral production slate only; no location geometry or camera path asserted.",
+        "opening_frame": "Begin wide or with a separate neutral artifact display. Proposed context: Location not supplied in source beat.",
+        "camera_movement": "Approach the artifact proxy; retain clear silhouette and avoid implying physical placement. R5 blocking direction: Wide context or isolated prop; push toward object; maintain clear silhouette for “Schmidt handles the cube”; open artifact details and source link.",
+        "hold_frame": "Hold for inspection, source and state comparison if verified. Source focus: Schmidt handles the cube.",
+        "atmosphere": "Restrained material illumination; no copied audio.",
+        "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+        "exit_transition": "Next → w5-9. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination).",
+        "build_requirements": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+        "source_links": [
+          {
+            "target": "w5-9",
+            "relationship": "contributes_to",
+            "reason": null,
+            "target_unit": "w5",
+            "target_title": "Captain America: The First Avenger",
+            "gate": "current_title_permission",
+            "transition": "explicit labeled connection; no auto-travel"
+          }
+        ],
+        "next": "w5-9",
+        "previous": "w5-7",
+        "return": "w5",
+        "camera_blocking": {
+          "style": "Artifact / mechanism",
+          "duration_seconds": 4.0,
+          "easing": "smoothstep",
+          "lens_fov_deg": 47,
+          "keyframes": [
+            {
+              "time": 0,
+              "azimuth_rad": 0.65,
+              "elevation_rad": 0.38,
+              "distance_radius": 2.4,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 2.6,
+              "azimuth_rad": 0.22,
+              "elevation_rad": 0.22,
+              "distance_radius": 1.18,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 4.0,
+              "azimuth_rad": 0.22,
+              "elevation_rad": 0.22,
+              "distance_radius": 1.18,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+          "reduced_motion": "Cut directly to final keyframe."
+        },
+        "shot_beats": [
+          {
+            "phase": "Establish",
+            "start": 0,
+            "end": 1.0
+          },
+          {
+            "phase": "Approach / focus",
+            "start": 1.0,
+            "end": 2.6
+          },
+          {
+            "phase": "Hold for visitor",
+            "start": 2.6,
+            "end": 4.0
+          }
+        ],
+        "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+        "camera_executable_status": "NO_MODEL_NO_CAMERA_EXECUTION",
+        "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+        "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+        "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+        "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+      },
+      "existingArtworkSha256": [],
+      "replacementReviewRequired": false,
+      "prompt": "Create one cinematic visual reference still for Loreverse source event w5-8, ‘Schmidt handles the cube.’ Scene: an anonymous adult figure in a generic shadowed chamber carefully holding a luminous blue geometric cube artifact at chest height; emphasize the artifact and deliberate contact, not a specific actor or exact film frame. Stylized-realistic 3D digital diorama, substantial floating circular cutaway platform with detailed sculpted stone-and-metal chamber floor and a few environmental details, crisp cyan and warm gold glowing rim edges, dramatic cyan/gold studio rim lighting, rich material detail, sharp focus. Isolated centered composition on pure solid #050811 dark background. No flags, national symbols, logos, insignia, recognizable face, readable text, watermark, explosion, or exact identifiable movie location. Platform fully visible.",
+      "visualReview": "Visible: dark anonymous figure holding a glowing blue cube in a generic chamber; circular floating platform with cyan/gold luminous edge on #050811 background. No visible flags, national symbols, logos, insignia, readable text, or watermark. Chamber, costume, exact face, artifact design, and staging are interpretive; the source beat does not specify exact location or shot details.",
+      "limitations": [
+        "Source location, exact appearance and handling choreography are not specified.",
+        "Not source-verified, not WebGL, no production approval."
+      ],
+      "checkpoint": "worker-wave-next/w5-8",
+      "status": "CANDIDATE_REVIEW_REQUIRED",
+      "approval": "NONE"
+    }
+  ]
+}

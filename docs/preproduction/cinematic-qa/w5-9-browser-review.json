@@ -1,0 +1,47 @@
+{
+  "scope": "Local browser rendering, consent and responsive still display; not source or founder approval.",
+  "event": "w5-9",
+  "checks": {
+    "noSceneMediaBeforeConsent": true,
+    "titlePermissionBeforeDisplay": true,
+    "sourceStillLoadedAfterConsent": true,
+    "noHorizontalOverflow": true,
+    "noPageErrors": true
+  },
+  "viewports": {
+    "desktop": {
+      "viewport": [
+        1440,
+        900
+      ],
+      "image": "blob:http://127.0.0.1:61356/dda1913d-3568-4eee-9e60-910a6cb1b395",
+      "sourceStill": {
+        "width": 1440,
+        "height": 810
+      },
+      "horizontalOverflow": false
+    },
+    "mobile": {
+      "viewport": [
+        390,
+        844
+      ],
+      "sourceStill": {
+        "width": 1440,
+        "height": 810
+      },
+      "horizontalOverflow": false
+    }
+  },
+  "limitations": [
+    "No genuine 3D scene, draw-call, camera-motion or spatial exploration evidence."
+  ],
+  "pageErrors": [],
+  "browser": "Chrome via Playwright; local loopback server",
+  "status": "PASS",
+  "sources": {
+    "imageSha256": "d75f956503d25e552ff3120b2d28a4365e4a888798915fb5c7fcc8212455a00f",
+    "productionReviewHtmlSha256": "42216467f98c4b282aa90bd72316fd8f4e72c852b214a4df98a2c5bfcaefc7f8",
+    "catalogSha256": "b43a6f0559977c2a496a6b0dbb3faf5c1e6f5fea363a316b85f7fc87b67af88f"
+  }
+}

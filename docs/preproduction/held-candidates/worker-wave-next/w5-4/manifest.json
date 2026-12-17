@@ -1,0 +1,51 @@
+{
+  "eventId": "w5-4",
+  "title": "Captain America: The First Avenger",
+  "sourceBeat": "HYDRA kills Erskine",
+  "sourceAuthority": {
+    "file": "data/R15_scene_contracts.json",
+    "sourcePage": 15,
+    "location": "Location not supplied in source beat",
+    "modelStatus": "UNRESOLVED_LOCATION",
+    "cameraStatus": "NO_MODEL",
+    "primaryAsset": null,
+    "visibleSetPolicy": "Neutral production slate only; no location geometry or camera path asserted.",
+    "status": "RULE_GENERATED_BLOCKING_DRAFT"
+  },
+  "candidate": {
+    "file": "w5-4-erskine-aftermath-diorama.png",
+    "sha256": "14af0e759de10665275840e3043e4105b74ed3b0f24f5beb0373f03faa0a311b",
+    "dimensions": [
+      1254,
+      1254
+    ],
+    "format": "PNG",
+    "origin": "AI-generated",
+    "tool": "built-in image_gen",
+    "generatedDate": "2026-12-17",
+    "status": "HOLD_SOURCE_FIDELITY_REVIEW",
+    "intendedUse": "Private visual reference candidate only; not a verified film frame, production asset, 3D model, or WebGL evidence.",
+    "verifiedSourceElements": [
+      "A fatal event involving Erskine is the indexed source beat.",
+      "The event belongs to the Captain America: The First Avenger path."
+    ],
+    "interpretiveElements": [
+      "The laboratory-like interior, body positioning, clothing, age and props are not established by the supplied source record.",
+      "The image portrays aftermath rather than depicting the fatal act.",
+      "No film timecode or exact staging was verified."
+    ],
+    "constraints": [
+      "Floating circular cutaway platform with cyan and gold rim lighting on solid #050811.",
+      "No flags, national symbols, Nazi or HYDRA insignia, logos, readable text, weapon impact, blood or gore.",
+      "Faces are generated and are not identity-verified."
+    ],
+    "prompt": "One private visual reference candidate for Loreverse event w5-4, source beat ‘HYDRA kills Erskine.’ Create a restrained, solemn stylized-realistic 3D digital diorama on a floating circular cutaway platform with crisp cyan and warm gold rim lighting, cinematic soft studio light, richly detailed but respectful materials, solid pure #050811 background, centered full platform, sharp focus. Convey a tragic aftermath without showing violence: an older scientist lies still beneath a plain dark blanket on a simple laboratory cot, a younger adult in plain unmarked early-1940s clothing kneels nearby in shock, a tipped glass vial and an overturned chair suggest the moment has passed; a shadowed doorway suggests an unseen assailant without depicting them. No weapon, impact, blood, gore, Nazi symbols, HYDRA insignia, flags, logos, readable text, recognizable actor face, or explicit reenactment. The source does not specify the location or camera, so use a neutral interpretive interior with no identifiable landmark. This is proposed reference art only, not a verified film frame, not a 3D model, and not WebGL evidence."
+  },
+  "review": {
+    "flagReview": "PASS",
+    "inspection": "Visual inspection: circular cutaway platform, cyan/gold rim, solid #050811 surround; no visible flag, national symbol, Nazi/HYDRA insignia, readable text, weapon impact, blood, gore, or watermark. The image depicts a restrained aftermath. Its laboratory-like interior, faces, clothing, and blocking are interpretive because R15 supplies no location, model, camera, or timecode. Keep source fidelity, rights, and founder approval on hold; this is reference artwork only, not WebGL evidence.",
+    "sourceFidelity": "UNVERIFIED",
+    "founderApproval": "PENDING",
+    "productionUse": "PROHIBITED_UNTIL_APPROVED"
+  }
+}

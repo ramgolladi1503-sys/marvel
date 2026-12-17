@@ -141,6 +141,8 @@ def direct(eid, prev, nxt, offset):
         proposal = individual[eid]
         scene['opening']['direction'] = 'Establish the source setting. Frame ' + proposal['camera']['focus'] + ' when supported by the image.'
         scene['progression']['direction'] = proposal['camera']['direction']
+        scene['progression']['attentionAnchor'] = proposal.get(
+            'attentionAnchor', scene['progression']['attentionAnchor'])
         scene['cameraProposal'] = proposal['camera']
         scene['soundProposal'] = proposal['sound']
         scene['directionBasis'] = 'INDIVIDUAL_PROPOSAL_REVIEW_REQUIRED'

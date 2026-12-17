@@ -1,0 +1,50 @@
+{
+  "eventId": "w5-1",
+  "title": "Captain America: The First Avenger",
+  "sourceBeat": "Steve shields recruits from a grenade",
+  "sourceAuthority": {
+    "file": "data/R15_scene_contracts.json",
+    "sourcePage": 15,
+    "location": "Location not supplied in source beat",
+    "modelStatus": "UNRESOLVED_LOCATION",
+    "cameraStatus": "NO_MODEL",
+    "primaryAsset": null,
+    "status": "RULE_GENERATED_BLOCKING_DRAFT"
+  },
+  "candidate": {
+    "file": "w5-1-grenade-training-diorama.png",
+    "sha256": "445bd6e4e70ade4ac28c1c47b96afc6082f82827ce684e8249db770685628dcc",
+    "dimensions": [
+      1536,
+      1024
+    ],
+    "format": "PNG",
+    "origin": "AI-generated",
+    "tool": "built-in image_gen",
+    "generatedDate": "2026-12-17",
+    "status": "HOLD_SOURCE_FIDELITY_REVIEW",
+    "intendedUse": "Private visual reference candidate only; not a verified film frame, production asset, 3D model, or WebGL evidence.",
+    "verifiedSourceElements": [
+      "A protective adult figure shields recruits from a grenade.",
+      "The event belongs to the Captain America: The First Avenger story path."
+    ],
+    "interpretiveElements": [
+      "Training ground architecture and equipment.",
+      "Exact clothing, faces, recruit count, blocking, and grenade design.",
+      "The event source record does not provide an exact location or film timecode."
+    ],
+    "constraints": [
+      "Circular floating cutaway diorama with cyan and gold rim lighting on solid #050811.",
+      "No flags, national symbols, readable text, logos, insignia, or recognizable face claims.",
+      "No explosion, injury, or gore."
+    ],
+    "prompt": "Create ONE cinematic visual reference still for the private Loreverse storyboard, event w5-1: ‘Steve shields recruits from a grenade.’ Stylized realistic 3D digital diorama, clearly a designed miniature scene on a floating circular cutaway platform, crisp cyan and warm gold luminous rim, carefully sculpted period military training ground details, dramatic studio rim lighting, cinematic composition, detailed materials, sharp focus, isolated on a pure solid #050811 background. Stage a tense training-ground safety demonstration: an adult athletic figure in plain unmarked early-1940s-inspired fatigues braces protectively over several adult recruit silhouettes as a small inert training grenade rests in a shallow sand pit; no explosion, injury, gore, insignia, uniform patches, recognizable face, shield, flags, national symbols, logos, words, labels, or readable text. Keep the platform fully visible and centered. The source record does not specify exact location, appearance, or exact choreography, so use an intentionally generic interpretive training ground and non-identifiable silhouettes. This is proposed reference art only, not a verified movie frame, not a 3D model, not WebGL output."
+  },
+  "review": {
+    "flagReview": "PASS",
+    "sourceFidelity": "UNVERIFIED",
+    "founderApproval": "PENDING",
+    "productionUse": "PROHIBITED_UNTIL_APPROVED",
+    "inspection": "Visual inspection: circular cutaway platform, cyan/gold rim, solid #050811 surround, and no visible flags, national symbols, logos, insignia, readable text, or watermark. The image depicts an adult protective figure shielding recruits from an inert grenade. The training-ground layout, clothing, faces, exact blocking, and prop design are interpretive because R15 supplies no location, model, camera, or timecode. Keep source fidelity, rights, and founder approval on hold; this is reference artwork only, not WebGL evidence."
+  }
+}

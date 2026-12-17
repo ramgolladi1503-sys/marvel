@@ -1,0 +1,142 @@
+{
+  "scope": "Private candidate only. Source fidelity, rights and founder approval remain open.",
+  "records": [
+    {
+      "eventId": "w5-7",
+      "file": "w5-7.png",
+      "sha256": "33c520076f74ef5941c9d2f0dc71fb1f7b75ac453a22ee0b885bce6689f4a73d",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "source": {
+        "id": "w5-7",
+        "unit": "w5",
+        "title": "Captain America: The First Avenger",
+        "kind": "recap",
+        "order": 7,
+        "observation_index": null,
+        "source_detail": "Bucky falls from a train",
+        "source_cue": null,
+        "source_page": 15,
+        "plot_source": "https://en.wikipedia.org/wiki/Captain_America:_The_First_Avenger#Plot",
+        "location": "Location not supplied in source beat",
+        "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+        "model_status": "UNRESOLVED_LOCATION",
+        "primary_asset": null,
+        "related_props": [],
+        "other_associated_assets": [],
+        "manifest_asset_associations": [],
+        "preview": null,
+        "visible_set_policy": "Neutral production slate only; no location geometry or camera path asserted.",
+        "opening_frame": "Establish an uncluttered, respectful wide frame. Proposed context: Location not supplied in source beat.",
+        "camera_movement": "Slow down and settle; avoid spectacle and unsupported reenactment. R5 blocking direction: Stable wide with environmental context; slow push or fixed eye-level hold for “Bucky falls from a train”; hold silence; separate later consequence from source event.",
+        "hold_frame": "Use a static consequence annotation after reveal, then leave room for a quiet pause. Source focus: Bucky falls from a train.",
+        "atmosphere": "Reduce motion and ambient sound; no gore or strobing.",
+        "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+        "exit_transition": "Next → w5-8. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination).",
+        "build_requirements": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+        "source_links": [
+          {
+            "target": "w5-8",
+            "relationship": "next_in_recap",
+            "reason": null,
+            "target_unit": "w5",
+            "target_title": "Captain America: The First Avenger",
+            "gate": "current_title_permission",
+            "transition": "explicit labeled connection; no auto-travel"
+          },
+          {
+            "target": "w9-6",
+            "relationship": "cross_story_editorial",
+            "reason": "The fall leaves Bucky available for capture and conditioning. Steve’s first sight of his face reopens the loss.",
+            "target_unit": "w9",
+            "target_title": "Captain America: The Winter Soldier",
+            "gate": "independent_title_permission",
+            "transition": "explicit labeled connection; no auto-travel"
+          }
+        ],
+        "next": "w5-8",
+        "previous": "w5-6",
+        "return": "w5",
+        "camera_blocking": {
+          "style": "Loss / consequence",
+          "duration_seconds": 6.0,
+          "easing": "smoothstep",
+          "lens_fov_deg": 47,
+          "keyframes": [
+            {
+              "time": 0,
+              "azimuth_rad": 0.35,
+              "elevation_rad": 0.18,
+              "distance_radius": 2.2,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 3.9000000000000004,
+              "azimuth_rad": 0.22,
+              "elevation_rad": 0.12,
+              "distance_radius": 1.42,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 6.0,
+              "azimuth_rad": 0.22,
+              "elevation_rad": 0.12,
+              "distance_radius": 1.42,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+          "reduced_motion": "Cut directly to final keyframe."
+        },
+        "shot_beats": [
+          {
+            "phase": "Establish",
+            "start": 0,
+            "end": 1.5
+          },
+          {
+            "phase": "Approach / focus",
+            "start": 1.5,
+            "end": 3.9
+          },
+          {
+            "phase": "Hold for visitor",
+            "start": 3.9,
+            "end": 6.0
+          }
+        ],
+        "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+        "camera_executable_status": "NO_MODEL_NO_CAMERA_EXECUTION",
+        "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+        "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+        "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+        "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+      },
+      "existingArtworkSha256": [],
+      "replacementReviewRequired": false,
+      "prompt": "Create one private cinematic visual reference still for Loreverse source event w5-7, ‘Bucky falls from a train.’ Stylized realistic 3D digital diorama, a substantial floating circular cutaway platform with a period-inspired railcar roof and open side edge, a non-identifiable adult figure losing footing near the edge as the train passes through a snowy mountain cut; depict the moment as a distant silhouette, no visible injury, impact, blood or gore. Use a dramatic diagonal train composition and windswept snow to suggest peril, not a recognizable movie frame or actor. Crisp cyan and warm gold glowing rim edges around the platform, dramatic studio rim lighting, detailed sculpted metal, snow and rock, sharp focus, centered, isolated on a pure solid #050811 background with full platform visible. No flags, national symbols, logos, insignia, readable text, watermark, or exact identifiable location. The source does not specify the setting details, so keep the railway environment interpretive and generic.",
+      "visualReview": "Visual inspection: a stylized train runs through snowy mountain terrain on a cyan/gold-rimmed circular cutaway platform; a small non-identifiable silhouette hangs/falls beside the car. No visible blood, gore, flags, national symbols, logos, insignia, readable text, or watermark. Exact location, train design, wardrobe, identity and blocking are interpretive because the source beat supplies none of these details.",
+      "limitations": [
+        "Source location and exact train model/choreography are unspecified.",
+        "Non-graphic interpretation; not source verified, WebGL, or production approved."
+      ],
+      "checkpoint": "worker-wave-next/w5-7",
+      "status": "CANDIDATE_REVIEW_REQUIRED",
+      "approval": "NONE"
+    }
+  ]
+}
