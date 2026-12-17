@@ -1,17 +1,23 @@
 # Workspace storage report
 
-Updated 2026-12-18. The local Data volume had approximately 15 GiB free at the start of this cleanup.
+Updated 2026-12-18 after cleanup. All cache files removed below had an exact SHA-256 match to an image tracked in the pushed Loreverse Git commit.
 
-## Verified inventory
+## Before cleanup
 
 - Loreverse working checkout: about 14 GiB.
-- Loreverse persistent checkpoints: about 183 MiB.
+- Loreverse persistent checkpoints: about 183 MiB before this candidate wave.
 - Codex generated-image cache: 2,240 PNGs, 5,554,375,762 bytes (about 5.17 GiB).
-- Exact SHA-256 duplicates of images already tracked in Git: 1,615 files, 4,009,173,407 bytes (about 3.73 GiB). Each source-cache path maps to a committed Git path in [the cleanup manifest](cleanup/generated-image-cache-dedup-20261218.json).
-- Unique generated PNGs without a tracked Git match: 625 files, 1,545,202,355 bytes (about 1.44 GiB). These are preserved because they may contain unreviewed work.
+- The hash audit found 1,615 exact copies of images already tracked in the repository, totaling 4,009,173,407 logical bytes. Every source-cache path and matching Git path is listed in the [cleanup manifest](cleanup/generated-image-cache-dedup-20261218.json).
+- The remaining 625 generated PNGs had no Git-tracked match. Their 1,545,202,355 bytes (about 1.44 GiB) were preserved.
 
-## Cleanup boundary
+## Cleanup result
 
-The duplicate-cache removal is pending the cleanup manifest being committed and pushed. After that, only files whose SHA-256 matches a Git-tracked project image will be removed from the generated-image cache. The project checkout, checkpoint copies, unique generated images, source data, and session history remain untouched. Conda dry-runs found no unused packages, tarballs, or index caches. The Codex temp directory contains staging lock files, so it was not cleared. Library caches were left intact because active application use was not established.
+The 1,615 verified duplicate files were removed from `~/.codex/generated_images` after commit `0a1acc63a4d43dfc4bda62840de3a378caf0a7d1` and its cleanup manifest were pushed to the project branch. The generated-image folder now contains 625 PNGs (1,545,202,355 bytes; about 1.44 GiB). A hash check confirms every preserved file matches the pre-cleanup manifest.
 
-This is a local storage maintenance report, not a production readiness signal.
+`df` reported about 12.3 GiB available before deletion and 13.1 GiB afterward, an increase of about 0.82 GiB. The filesystem-level gain is smaller than the sum of file sizes; logical bytes do not equal reclaimed APFS blocks.
+
+## Protected data and cache checks
+
+The project checkout, pushed image files, unique generated images, source data, and session history were not removed. Conda dry-runs found no unused packages, tarballs, or index caches. The Codex temp directory contained staging lock files and was left intact. Library caches were also left intact because active application use was not established.
+
+This storage report is not a production readiness signal.
