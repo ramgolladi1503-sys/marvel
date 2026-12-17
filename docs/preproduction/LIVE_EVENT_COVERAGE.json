@@ -3504,7 +3504,16 @@
     "requiredSlots": 3,
     "approvedSlots": 0,
     "storedLegacyEvidence": null,
-    "spatialStudies": [],
+    "spatialStudies": [
+      {
+        "study": "outreach-w18-11",
+        "viewer": "studies/outreach-w18-11/view.html",
+        "captureManifest": "studies/outreach-w18-11/captures/outreach-w18-11/manifest.json",
+        "model": "studies/outreach-w18-11/webgl.glb",
+        "camera": "studies/outreach-w18-11/camera.json",
+        "status": "HOLD"
+      }
+    ],
     "review": "cinematic/production-review.html?event=w18-11",
     "status": "HOLD"
   },

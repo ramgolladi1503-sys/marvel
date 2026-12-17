@@ -44,3 +44,5 @@ Run `studies/test_scene_routes.py` with Playwright to verify the declared New Yo
 7. Review the Compound return and proposal framing. Add source-reviewed performance and dialogue staging before approval. The next source link from w22-4 to w22-5 still needs its own geometry.
 
 8. Extend the source-matched scene preview to additional reviewed events and object bindings. Rebuild `python3 cinematic/build_scene_preview_map.py` after changing the spatial index. Screen 18 currently supports only the Asgard crossing and Hong Kong street state pairs.
+
+For w18-11, review the source for any specified ceremony and participants before developing performance staging. The civic study is interpretive and remains held.

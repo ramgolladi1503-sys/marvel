@@ -1,11 +1,11 @@
 {
   "scope": "Additional private studies. Hashes bind local files at indexing time. Stored browser evidence is not rerun by this index.",
-  "studyRevisions": 30,
-  "uniqueEvents": 19,
+  "studyRevisions": 31,
+  "uniqueEvents": 20,
   "approved": 0,
   "sharedFiles": {
     "interaction.js": "d00a00186e35d4ef5c53c7cce0d53a64789c1adf56287a6f0a04014ba7e3e01b",
-    "interaction_contracts.json": "3bab6d2f4c1691047011921d652c666bc3dbe23b6439802f961245c4837ce8e8",
+    "interaction_contracts.json": "edfc29d9f1158dc431a3823ee828eae55b65706a2d6a80eddfc53eeb4a3b420f",
     "camera_contracts.json": "1435de01e7d2d9c03db2975fb6bf66781cfdcfbd805576a3ae49dd152f7bbb1c",
     "revisions.json": "b668e82b11867d0317d12efc13969ad387993939578d27681414ebeb57b03c9e"
   },
@@ -2427,6 +2427,92 @@
         "textures/Walnut.png": {
           "sha256": "46358a15028c4e84e6a22d685315273dc160fe3a445becfbcd9ad07ff7856746",
           "bytes": 265796
+        }
+      },
+      "interactionAvailable": true
+    },
+    {
+      "id": "outreach-w18-11",
+      "eventId": "w18-11",
+      "status": "HOLD",
+      "limitations": [
+        "The source does not specify the outreach site architecture.",
+        "This civic pavilion is an interpretive proposal. No opening ceremony or character performance is depicted."
+      ],
+      "webglGeometry": {
+        "primitives": 9,
+        "triangles": 100336,
+        "embeddedImages": 0,
+        "normalMappedMaterials": 0
+      },
+      "files": {
+        "source.json": {
+          "sha256": "e95010b38cf4f48478bc6990cb2bbbea843db7235e127068d90f3c0ed708cf2b",
+          "bytes": 6791
+        },
+        "build.py": {
+          "sha256": "c447e6c0928dbf243841a2c7c8244e09b40e1afd1cfc1c5ef8508da86fb4390e",
+          "bytes": 6138
+        },
+        "webgl.glb": {
+          "sha256": "945a1eda1fa9e9feb2a5af82dde02a83dee1ff54222bd26db5b14b1ca6c9a582",
+          "bytes": 2778952
+        },
+        "webgl.json": {
+          "sha256": "a94d99977da49a59a596f9be0bce84f9276bf5d7af99111d5eae20572151d976",
+          "bytes": 260
+        },
+        "preview.png": {
+          "sha256": "e15bf1c42afe61e3a90a6af936107f21b2cdad8da955a8c8edf9bb54aeb28d54",
+          "bytes": 1396833
+        },
+        "webgl-screenshot.png": {
+          "sha256": "98126a87e47cc931d934c886ad6316b05c30cbf8da0cb105282ef96f632bc2d8",
+          "bytes": 368441
+        },
+        "webgl-evidence.json": {
+          "sha256": "f60889f7c0434a360ba284d8c3a365799792be4413725da07e5140d6600386f5",
+          "bytes": 480
+        },
+        "view.html": {
+          "sha256": "86efc34171e7af2077892df2729b5a3ad6226f66136fe2ed11028a5028e588c7",
+          "bytes": 1005
+        },
+        "view.js": {
+          "sha256": "4fdd9756de20e473f9fe55db7da8871aa2cbd44bce729f4a041431af23450648",
+          "bytes": 3997
+        },
+        "capture.py": {
+          "sha256": "e77382e6b8d8abd6610c8014552b8b708dec62c4de53acfac253fb7ce5f40858",
+          "bytes": 2407
+        },
+        "outreach.blend": {
+          "sha256": "d6b77446c9ab858a5e84fb6897d4bf4a3e8df00ddc922e57ce78be47f2cd21c2",
+          "bytes": 588554
+        },
+        "export.py": {
+          "sha256": "cb3060dbfc9a8463a89b96652cbee9ea64cdba6484b315d66f0ad673db79938f",
+          "bytes": 990
+        },
+        "camera.json": {
+          "sha256": "b7d434317cb61565c6641b5c940a74cb59175af7f46934c621811469657a16af",
+          "bytes": 482
+        },
+        "captures/outreach-w18-11/manifest.json": {
+          "sha256": "42cd7896b699c8528fbdc4cd0aa21274177f80359f08d7d1fd599c7e1601da39",
+          "bytes": 2525
+        },
+        "captures/outreach-w18-11/01.png": {
+          "sha256": "98126a87e47cc931d934c886ad6316b05c30cbf8da0cb105282ef96f632bc2d8",
+          "bytes": 368441
+        },
+        "captures/outreach-w18-11/02.png": {
+          "sha256": "32171433f0f43c51128ed5e6a6a3586793983f32b690d1f90567b4618c98e991",
+          "bytes": 497131
+        },
+        "captures/outreach-w18-11/03.png": {
+          "sha256": "f3ad2f4aeb4752cf213f7c4781603999be252ec7af4cedc1547a513cb76026a4",
+          "bytes": 662636
         }
       },
       "interactionAvailable": true

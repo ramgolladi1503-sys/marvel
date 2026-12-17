@@ -10,7 +10,7 @@ The [private production review](../../cinematic/production-review.html) links so
 |---|---|---|
 | S0.1 | PARTIAL | Five archives, three source files and 86 inherited GLBs match the source lock. Source fidelity, rights and visual review remain open. |
 | S0.2 | PARTIAL | 36 held desktop and mobile compositions and 107 tested review-shell routes. Screens 01–03 include a WebGL opening stage and entry choices. Screens 06–11 use available held world geometry, camera approach and responsive controls. Remaining cinematic transitions and screen approval remain open. |
-| S0.3 | HOLD | 2,139 events and 6,417 panel slots indexed. 37 events have stored WebGL evidence. None approved. |
+| S0.3 | HOLD | 2,139 events and 6,417 panel slots indexed. 38 events have stored WebGL evidence. None approved. |
 | S0.4 | HOLD | The 86 inherited models have structural identity checks. Source-specific visual improvement and full model review remain open. New editable studies are provisional. |
 | S0.5 | PARTIAL | Opening overview and scoped scene cameras support interaction. Complete scene-specific choreography and transitions remain open. |
 | S0.6 | PARTIAL | Private review tools and linked event records exist. Full approved visual and sound programme remains open. |
@@ -36,3 +36,5 @@ Screens 15–17 can open source-matched held spatial studies after title permiss
 Screens 19 and 20 now use the source-ordered rail and declared relationships. Cross-title links require independent permission. The [story connection test](qa/STORY_CONNECTION_TEST.json) verifies cancellation and an unavailable destination. Reproduce the per-title relationship metadata with `python3 cinematic/build_scene_links.py --check`.
 
 Screen 33 restores a saved camera frame within the current study session. Screen 35 uses a permission-gated spatial preview with a collapsible action sheet. The scene preview browser test verifies restoration on desktop and mobile.
+
+The held outreach study w18-11 adds an editable civic pavilion and a source-gated inspection point. Its browser capture and camera restoration passed. The location and ceremony remain interpretive and unapproved.
