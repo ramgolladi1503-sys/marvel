@@ -6,12 +6,13 @@
   "sourceSha256": "e7ac2a6fb94f7d0e50802cbba588c8b4ebd3c77c1a30294a9805b72573410c38",
   "modules": {
     "screen-composition-atlas": {
-      "manifestSha256": "d6d8a491d132c152e8a4ec43af24750023689ba188e6c3658990bd0fcb0a0940",
+      "manifestSha256": "7d5a79da7c9af507603182c85f9f18d08cdf7431014f8a9d3e99b59e1f08fdb1",
       "files": {
-        "app.js": "c87b06c6466e3268148db2def1259f1ef4c97606b5c89f155e20b4abf48dbd89",
-        "index.html": "bd3354a56fe263fe1b748a7aaa61a79dfd5e627d10d40e293e0759c365b0da1a",
+        "app.js": "dc689e9b573cf2a78e3603770cad78e4c073ce9232017ebb2f4ef47be167a1d3",
+        "atlas-stage.js": "571f85de6d18824803e24971fef9fcaa9b3a9e28b963ef4dc161281a5e28dd37",
+        "index.html": "5b3612b19ff8987c89a0ae05639146b18f10ab1387358631bed286f9a4eca965",
         "source.json": "f62d9d0ed5f3454ad3b2516eb853648c8008379932222b4c69d37f2e2f244cd3",
-        "style.css": "115e3c8424dd394ca5206c0f8f98156b7f40d8a3256fd29a1f591f5ee5257154"
+        "style.css": "64205194a1eae94aa45c546a654313721b91d3f16cac3654d4d48e67152a0b6e"
       }
     },
     "screen-composition-discovery": {
@@ -201,7 +202,7 @@
       "captures": {
         "desktop": {
           "file": "docs/preproduction/screen-composition-atlas/06-desktop.png",
-          "sha256": "7bd7b41b3e636ec4cb23fa7dcc752d4f566d5c4f643deaa32138e050cdafdbcf",
+          "sha256": "d9411615245cf9550738311771a6df7bf04fde3a38b842925408b4038184d050",
           "viewport": [
             1440,
             900
@@ -209,7 +210,7 @@
         },
         "mobile": {
           "file": "docs/preproduction/screen-composition-atlas/06-mobile.png",
-          "sha256": "f7db76be3825f6786f2505a976cc47d7f2751a145a5451317f366761331b3e57",
+          "sha256": "f548d224cdc886d23022b2c4ba16bd287d760dfdc3ec23dd0121648fc9d5ac19",
           "viewport": [
             390,
             844
@@ -225,7 +226,7 @@
       "captures": {
         "desktop": {
           "file": "docs/preproduction/screen-composition-atlas/07-desktop.png",
-          "sha256": "9cdede5c08bab298e5fff8b68ff53f0311f5bbed9797f7e8db6d3887a5499545",
+          "sha256": "410f1feb39bb68d73a447bebdddb3b31efd94207ea6e3ee9cd14f8ce2b6a54cd",
           "viewport": [
             1440,
             900
@@ -233,7 +234,7 @@
         },
         "mobile": {
           "file": "docs/preproduction/screen-composition-atlas/07-mobile.png",
-          "sha256": "15e996c1a595a7fd82e2394602a13f771332347dbeca588eb77aadf45c71b4d7",
+          "sha256": "87c61385c91fcf84752bb5be340d84f8866c98c3d79dbb04d071dc06a97b567f",
           "viewport": [
             390,
             844
@@ -249,7 +250,7 @@
       "captures": {
         "desktop": {
           "file": "docs/preproduction/screen-composition-atlas/08-desktop.png",
-          "sha256": "697b9b74772ad56218e6bcf79cbd8611978f7b7fae5827f31e37c7d66ea76b9c",
+          "sha256": "397468ed18cb93b483782d4ef1df3e250c42ffc3c1e6679068e8cf1ba82d1368",
           "viewport": [
             1440,
             900
@@ -257,7 +258,7 @@
         },
         "mobile": {
           "file": "docs/preproduction/screen-composition-atlas/08-mobile.png",
-          "sha256": "98026bd0535ca05d8ed9960fe9593a1320f955b2ced6f5144ee1577578c5e87c",
+          "sha256": "8950b08a9c7cb623b3702503e51abc2bbb3fa2455fe32c55d72a8886f7cea3e9",
           "viewport": [
             390,
             844
@@ -273,7 +274,7 @@
       "captures": {
         "desktop": {
           "file": "docs/preproduction/screen-composition-atlas/09-desktop.png",
-          "sha256": "41e5b8f11c3b2e242b599d81d00c6151f7f707c49aed0e2d5238f9b8246a1697",
+          "sha256": "c0899fca5c12dd9535a221a8874f2ef93a22925103345429889316f0a84f515f",
           "viewport": [
             1440,
             900
@@ -281,7 +282,7 @@
         },
         "mobile": {
           "file": "docs/preproduction/screen-composition-atlas/09-mobile.png",
-          "sha256": "70bc94a3be937666f0978c6b251e1689499501087e828ed13e8e40790cf5c8a7",
+          "sha256": "43e1b395ecb00c8aa83a386015d2e21338dfee1e3639c302f85e57c7e4cef393",
           "viewport": [
             390,
             844
@@ -297,7 +298,7 @@
       "captures": {
         "desktop": {
           "file": "docs/preproduction/screen-composition-atlas/10-desktop.png",
-          "sha256": "c2dcf51bfb06cb669ecab8ec0704fa7f3137d77c5a0a8b5e9742dc8a86b67edc",
+          "sha256": "c659b60632f5f0ec01c69a4661084ac343a5e64f2cdba91bd167cd16de71d730",
           "viewport": [
             1440,
             900
@@ -305,7 +306,7 @@
         },
         "mobile": {
           "file": "docs/preproduction/screen-composition-atlas/10-mobile.png",
-          "sha256": "1dd43dc64800d1f2a33495c4c3261dc004beda65da4341c96dca4e3905e6e0cc",
+          "sha256": "596e7f7af91fa4fe2eaa06d8a3507c6fd17c01f9d4f40c12135891ade6af580c",
           "viewport": [
             390,
             844
@@ -321,7 +322,7 @@
       "captures": {
         "desktop": {
           "file": "docs/preproduction/screen-composition-atlas/11-desktop.png",
-          "sha256": "c7235bc51791d6521b786a519e15f92ba20f75cfd1a8246c16856725731fd9c1",
+          "sha256": "3f3bb481a895ae24330a3ca5155db228569478c6fb1a4dc8b264851206a3fe2d",
           "viewport": [
             1440,
             900
@@ -329,7 +330,7 @@
         },
         "mobile": {
           "file": "docs/preproduction/screen-composition-atlas/11-mobile.png",
-          "sha256": "b495780f0532403d97889003ef2b765743ec1bc9313aa4da46d33574befb4d4d",
+          "sha256": "78cedde21305d13d2720c0d7c60727f9541a3367b592351be538651533a74e66",
           "viewport": [
             390,
             844

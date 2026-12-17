@@ -2,9 +2,9 @@
   "status": "PRIVATE_HELD_COMPOSITIONS",
   "source": "docs/preproduction/SCREEN_CONTRACTS.json",
   "limitations": [
-    "UI studies only",
+    "Provisional spatial studies and UI",
     "Session-only state",
-    "No live scene requests",
+    "Only held geometry is loaded; no story details",
     "No founder approval"
   ],
   "captures": [
@@ -16,7 +16,27 @@
         900
       ],
       "file": "06-desktop.png",
-      "sha256": "7bd7b41b3e636ec4cb23fa7dcc752d4f566d5c4f643deaa32138e050cdafdbcf"
+      "webglEvidence": {
+        "drawCalls": 74,
+        "triangles": 789796,
+        "visiblePixels": 55087,
+        "glError": 0,
+        "items": 3,
+        "selected": -1,
+        "pose": {
+          "eye": [
+            0,
+            10.376417233560092,
+            23.5827664399093
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "sha256": "d9411615245cf9550738311771a6df7bf04fde3a38b842925408b4038184d050"
     },
     {
       "screen": "06",
@@ -26,7 +46,27 @@
         844
       ],
       "file": "06-mobile.png",
-      "sha256": "f7db76be3825f6786f2505a976cc47d7f2751a145a5451317f366761331b3e57"
+      "webglEvidence": {
+        "drawCalls": 49,
+        "triangles": 272636,
+        "visiblePixels": 8440,
+        "glError": 0,
+        "items": 3,
+        "selected": 0,
+        "pose": {
+          "eye": [
+            0,
+            7.5,
+            17
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "sha256": "f548d224cdc886d23022b2c4ba16bd287d760dfdc3ec23dd0121648fc9d5ac19"
     },
     {
       "screen": "07",
@@ -36,7 +76,27 @@
         900
       ],
       "file": "07-desktop.png",
-      "sha256": "9cdede5c08bab298e5fff8b68ff53f0311f5bbed9797f7e8db6d3887a5499545"
+      "webglEvidence": {
+        "drawCalls": 49,
+        "triangles": 272636,
+        "visiblePixels": 22766,
+        "glError": 0,
+        "items": 1,
+        "selected": -1,
+        "pose": {
+          "eye": [
+            0,
+            8.8,
+            20
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "sha256": "410f1feb39bb68d73a447bebdddb3b31efd94207ea6e3ee9cd14f8ce2b6a54cd"
     },
     {
       "screen": "07",
@@ -46,7 +106,27 @@
         844
       ],
       "file": "07-mobile.png",
-      "sha256": "15e996c1a595a7fd82e2394602a13f771332347dbeca588eb77aadf45c71b4d7"
+      "webglEvidence": {
+        "drawCalls": 49,
+        "triangles": 272636,
+        "visiblePixels": 8440,
+        "glError": 0,
+        "items": 1,
+        "selected": 0,
+        "pose": {
+          "eye": [
+            0,
+            7.5,
+            17
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "sha256": "87c61385c91fcf84752bb5be340d84f8866c98c3d79dbb04d071dc06a97b567f"
     },
     {
       "screen": "08",
@@ -56,7 +136,27 @@
         900
       ],
       "file": "08-desktop.png",
-      "sha256": "697b9b74772ad56218e6bcf79cbd8611978f7b7fae5827f31e37c7d66ea76b9c"
+      "webglEvidence": {
+        "drawCalls": 25,
+        "triangles": 517160,
+        "visiblePixels": 51804,
+        "glError": 0,
+        "items": 2,
+        "selected": -1,
+        "pose": {
+          "eye": [
+            0,
+            8.8,
+            20
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "sha256": "397468ed18cb93b483782d4ef1df3e250c42ffc3c1e6679068e8cf1ba82d1368"
     },
     {
       "screen": "08",
@@ -66,7 +166,27 @@
         844
       ],
       "file": "08-mobile.png",
-      "sha256": "98026bd0535ca05d8ed9960fe9593a1320f955b2ced6f5144ee1577578c5e87c"
+      "webglEvidence": {
+        "drawCalls": 9,
+        "triangles": 269282,
+        "visiblePixels": 10144,
+        "glError": 0,
+        "items": 2,
+        "selected": 0,
+        "pose": {
+          "eye": [
+            0,
+            7.5,
+            17
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "sha256": "8950b08a9c7cb623b3702503e51abc2bbb3fa2455fe32c55d72a8886f7cea3e9"
     },
     {
       "screen": "09",
@@ -76,7 +196,27 @@
         900
       ],
       "file": "09-desktop.png",
-      "sha256": "41e5b8f11c3b2e242b599d81d00c6151f7f707c49aed0e2d5238f9b8246a1697"
+      "webglEvidence": {
+        "drawCalls": 9,
+        "triangles": 269282,
+        "visiblePixels": 18708,
+        "glError": 0,
+        "items": 1,
+        "selected": -1,
+        "pose": {
+          "target": [
+            0,
+            0,
+            0
+          ],
+          "eye": [
+            11.08270021299559,
+            10.32,
+            21.28787814670282
+          ]
+        }
+      },
+      "sha256": "c0899fca5c12dd9535a221a8874f2ef93a22925103345429889316f0a84f515f"
     },
     {
       "screen": "09",
@@ -86,7 +226,27 @@
         844
       ],
       "file": "09-mobile.png",
-      "sha256": "70bc94a3be937666f0978c6b251e1689499501087e828ed13e8e40790cf5c8a7"
+      "webglEvidence": {
+        "drawCalls": 9,
+        "triangles": 269282,
+        "visiblePixels": 7056,
+        "glError": 0,
+        "items": 1,
+        "selected": 0,
+        "pose": {
+          "target": [
+            0,
+            0,
+            0
+          ],
+          "eye": [
+            11.08270021299559,
+            10.32,
+            21.28787814670282
+          ]
+        }
+      },
+      "sha256": "43e1b395ecb00c8aa83a386015d2e21338dfee1e3639c302f85e57c7e4cef393"
     },
     {
       "screen": "10",
@@ -96,7 +256,27 @@
         900
       ],
       "file": "10-desktop.png",
-      "sha256": "c2dcf51bfb06cb669ecab8ec0704fa7f3137d77c5a0a8b5e9742dc8a86b67edc"
+      "webglEvidence": {
+        "drawCalls": 9,
+        "triangles": 269282,
+        "visiblePixels": 18708,
+        "glError": 0,
+        "items": 1,
+        "selected": -1,
+        "pose": {
+          "target": [
+            0,
+            0,
+            0
+          ],
+          "eye": [
+            11.08270021299559,
+            10.32,
+            21.28787814670282
+          ]
+        }
+      },
+      "sha256": "c659b60632f5f0ec01c69a4661084ac343a5e64f2cdba91bd167cd16de71d730"
     },
     {
       "screen": "10",
@@ -106,7 +286,27 @@
         844
       ],
       "file": "10-mobile.png",
-      "sha256": "1dd43dc64800d1f2a33495c4c3261dc004beda65da4341c96dca4e3905e6e0cc"
+      "webglEvidence": {
+        "drawCalls": 9,
+        "triangles": 269282,
+        "visiblePixels": 7056,
+        "glError": 0,
+        "items": 1,
+        "selected": 0,
+        "pose": {
+          "target": [
+            0,
+            0,
+            0
+          ],
+          "eye": [
+            11.08270021299559,
+            10.32,
+            21.28787814670282
+          ]
+        }
+      },
+      "sha256": "596e7f7af91fa4fe2eaa06d8a3507c6fd17c01f9d4f40c12135891ade6af580c"
     },
     {
       "screen": "11",
@@ -116,7 +316,27 @@
         900
       ],
       "file": "11-desktop.png",
-      "sha256": "c7235bc51791d6521b786a519e15f92ba20f75cfd1a8246c16856725731fd9c1"
+      "webglEvidence": {
+        "drawCalls": 9,
+        "triangles": 269282,
+        "visiblePixels": 44640,
+        "glError": 0,
+        "items": 1,
+        "selected": -1,
+        "pose": {
+          "target": [
+            0,
+            1.0499999999999998,
+            0
+          ],
+          "eye": [
+            1.5973346663492505,
+            6.88,
+            15.920066644448413
+          ]
+        }
+      },
+      "sha256": "3f3bb481a895ae24330a3ca5155db228569478c6fb1a4dc8b264851206a3fe2d"
     },
     {
       "screen": "11",
@@ -126,7 +346,27 @@
         844
       ],
       "file": "11-mobile.png",
-      "sha256": "b495780f0532403d97889003ef2b765743ec1bc9313aa4da46d33574befb4d4d"
+      "webglEvidence": {
+        "drawCalls": 9,
+        "triangles": 269282,
+        "visiblePixels": 16807,
+        "glError": 0,
+        "items": 1,
+        "selected": 0,
+        "pose": {
+          "target": [
+            0,
+            1.0499999999999998,
+            0
+          ],
+          "eye": [
+            1.5973346663492505,
+            6.88,
+            15.920066644448413
+          ]
+        }
+      },
+      "sha256": "78cedde21305d13d2720c0d7c60727f9541a3367b592351be538651533a74e66"
     }
   ],
   "checks": [
