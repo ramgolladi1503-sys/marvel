@@ -56,3 +56,5 @@ Review the valley-to-throne cut and its score with the source Bible. Reproduce w
 Run the shared browser test with `cinematic/sequences/test_browser.py w6-8` or `w18-1` using the QA Python interpreter. Rebuild each sequence manifest with its local `build.py` after changing source geometry.
 
 Reproduce the Asgard matched-state sequence with `python3 cinematic/sequences/w4-9/build.py --check` and the QA interpreter running `cinematic/sequences/test_browser.py w4-9`.
+
+For w18-s2, verify the waterfall layout and encounter blocking against the source before promotion.

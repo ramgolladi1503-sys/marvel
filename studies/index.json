@@ -1,11 +1,11 @@
 {
   "scope": "Additional private studies. Hashes bind local files at indexing time. Stored browser evidence is not rerun by this index.",
-  "studyRevisions": 33,
-  "uniqueEvents": 20,
+  "studyRevisions": 34,
+  "uniqueEvents": 21,
   "approved": 0,
   "sharedFiles": {
     "interaction.js": "d00a00186e35d4ef5c53c7cce0d53a64789c1adf56287a6f0a04014ba7e3e01b",
-    "interaction_contracts.json": "2c9b8a9c813c92ee30a5fabc732774f03a43b4e6c6c082535e4f796cb5ae59f6",
+    "interaction_contracts.json": "6bfcf1154781ae279e139c0b22cd62992123eb9f0870b582a9dd33bd32051be0",
     "camera_contracts.json": "1435de01e7d2d9c03db2975fb6bf66781cfdcfbd805576a3ae49dd152f7bbb1c",
     "revisions.json": "6fba1b72ce6790134c5b47396b5ab6da779ed58bbe5ac3a4744c4c1d9012cc15"
   },
@@ -3188,6 +3188,93 @@
       },
       "supersededBy": "throne-w18-1",
       "interactionAvailable": false
+    },
+    {
+      "id": "waterfall-w18-s2",
+      "eventId": "w18-s2",
+      "status": "HOLD",
+      "limitations": [
+        "Interpretive waterfall setting based on the source location",
+        "Exact site, continuity and character performances remain unverified",
+        "Water and foliage are provisional; visual approval pending"
+      ],
+      "webglGeometry": {
+        "primitives": 13,
+        "triangles": 86908,
+        "embeddedImages": 2,
+        "normalMappedMaterials": 0
+      },
+      "files": {
+        "source.json": {
+          "sha256": "ea370a816b293683edd2a3bccc775eab7e06c6d72927ef7cb7ee878728326779",
+          "bytes": 7013
+        },
+        "build.py": {
+          "sha256": "564c24e29b0a5956bead20af153ceca9c459555cad4f5c6f24b2e4c5990f8349",
+          "bytes": 8673
+        },
+        "webgl.glb": {
+          "sha256": "ef5309336a9bfada913d690a0d76bc269ca07ade2c082c5d4315a1f47d2daa9f",
+          "bytes": 3924192
+        },
+        "webgl.json": {
+          "sha256": "14ab4bdd8a7ce8198fc1b88bc11d099883e09847d17c929fa2c0fb064f5f3ee6",
+          "bytes": 260
+        },
+        "preview.png": {
+          "sha256": "817fa3526f1af897cc86cd6ca3726fef7f4b0a0dff931c58c04b899402c12097",
+          "bytes": 1785255
+        },
+        "webgl-screenshot.png": {
+          "sha256": "5090074a03a81fadd5007f72e4de1f8007228ced0025e9cbc07298edf6784586",
+          "bytes": 409226
+        },
+        "webgl-evidence.json": {
+          "sha256": "b819e5c3f2e860b954200c88c831dc1e1de3d32e43de42ce64ff77c48e3f59fb",
+          "bytes": 481
+        },
+        "view.html": {
+          "sha256": "cac1704ccfc048c0d314a2a4944504641758df0d69fd2fe37e706bbcddedac8f",
+          "bytes": 1007
+        },
+        "view.js": {
+          "sha256": "0986e82e585802f96d57f5b2b5a73088ef49d394a24b608c02797fdc3bf40975",
+          "bytes": 3998
+        },
+        "capture.py": {
+          "sha256": "b2b6f1ae7833cbc9bf1af181a7e80958b59ae0e9fee89089eb1388274bacf6e8",
+          "bytes": 2408
+        },
+        "waterfall.blend": {
+          "sha256": "91e841a29edd8d5fd5aacba74910b5ea5e34c0e9a5046580fee7ea0fc9e0b94e",
+          "bytes": 2116497
+        },
+        "export.py": {
+          "sha256": "1c37201e04eb05d9c6c037b240f4cd5b4908da0b72c3eb8fc51a4e8c41657c9a",
+          "bytes": 991
+        },
+        "camera.json": {
+          "sha256": "d2e4d5c65dadd9d9b7eab5f34625a7fe6083ceb3d3c4807461beff9ffc858518",
+          "bytes": 482
+        },
+        "captures/waterfall-w18-s2/manifest.json": {
+          "sha256": "d8785260c64950674dcb8a843dd847b992a290b543d618442b1aa7a3f90d4b81",
+          "bytes": 2510
+        },
+        "captures/waterfall-w18-s2/01.png": {
+          "sha256": "5090074a03a81fadd5007f72e4de1f8007228ced0025e9cbc07298edf6784586",
+          "bytes": 409226
+        },
+        "captures/waterfall-w18-s2/02.png": {
+          "sha256": "5523e5bbb74980805c5c026a4278f104693923acb5b58881a006259a442371a0",
+          "bytes": 560464
+        },
+        "captures/waterfall-w18-s2/03.png": {
+          "sha256": "54e9e404d03bed9249a7baa229d4d5fa90d14c7dc67e86ddc7e0056f55e759c8",
+          "bytes": 674817
+        }
+      },
+      "interactionAvailable": true
     },
     {
       "id": "westview-calendar-w39.1-1",

@@ -11,7 +11,7 @@ from playwright.sync_api import sync_playwright
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / 'docs/preproduction/qa/SPATIAL_BOOK_SMOKE.json'
-EVENTS = ('w18-11', 'w22-3', 'w22-4', 'w14-s7', 'w14-s6', 'w6-9', 'w14-s4', 'w39.1-4', 'w14-3', 'w39.1-s1', 'w1-s1', 'w14-s2', 'w39.1-1', 'w14-s3', 'w61-s1', 'w52.8-s1', 'w18-1', 'w6-8', 'w22-s4', 'w4-9')
+EVENTS = ('w18-s2', 'w18-11', 'w22-3', 'w22-4', 'w14-s7', 'w14-s6', 'w6-9', 'w14-s4', 'w39.1-4', 'w14-3', 'w39.1-s1', 'w1-s1', 'w14-s2', 'w39.1-1', 'w14-s3', 'w61-s1', 'w52.8-s1', 'w18-1', 'w6-8', 'w22-s4', 'w4-9')
 
 
 class Handler(SimpleHTTPRequestHandler):

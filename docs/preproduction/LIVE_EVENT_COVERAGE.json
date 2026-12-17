@@ -3535,7 +3535,16 @@
     "requiredSlots": 3,
     "approvedSlots": 0,
     "storedLegacyEvidence": null,
-    "spatialStudies": [],
+    "spatialStudies": [
+      {
+        "study": "waterfall-w18-s2",
+        "viewer": "studies/waterfall-w18-s2/view.html",
+        "captureManifest": "studies/waterfall-w18-s2/captures/waterfall-w18-s2/manifest.json",
+        "model": "studies/waterfall-w18-s2/webgl.glb",
+        "camera": "studies/waterfall-w18-s2/camera.json",
+        "status": "HOLD"
+      }
+    ],
     "review": "cinematic/production-review.html?event=w18-s2",
     "status": "HOLD"
   },
