@@ -2,7 +2,7 @@
 
 ## Immediate image-coverage batch
 
-Founder priority: generate and hash source-specific images across the remaining event backlog before expanding camera, sound, or scene-direction work. Latest verified baseline: 1,031 of 2,139 events have indexed image candidates; 1,108 remain without image candidates. The requested 1,888-event target is 857 candidates away. The queue may also include manual-review records, so use the event coverage audit for the remaining-event count. Keep each new candidate private and source-linked. Do not illustrate neutral-slate-only or blocked records until their governing review changes. Keep source fidelity and rights holds explicit. Do not count repeated crops as independent images or shots.
+Founder priority: generate and hash source-specific images across the remaining event backlog before expanding camera, sound, or scene-direction work. Latest verified baseline: 1,021 of 2,139 events have indexed image candidates; 1,118 remain without image candidates. The requested 1,888-event target is 867 candidates away. The queue may also include manual-review records, so use the event coverage audit for the remaining-event count. Keep each new candidate private and source-linked. Do not illustrate neutral-slate-only or blocked records until their governing review changes. Keep source fidelity and rights holds explicit. Do not count repeated crops as independent images or shots.
 
 The uncovered set currently contains 1,016 events with `UNRESOLVED_LOCATION`, 168 with `BLOCKING_ONLY`, 47 with `MISSING_NAMED_OR_SPECIAL_SET`, and 27 with an anchor, prop-only, or authored-study status. Those 27 still require individual source and content review. Reaching 1,888 requires additional R15 source/setting decisions; do not override those gates or infer staging.
 
@@ -82,3 +82,9 @@ Review the Sanctum cloak display and casino layout against their source beats be
 ## Importing reviewed scene candidates
 
 After visually screening final images, run `python3 cinematic/import_reviewed_scenes.py --reviewed EVENT_ID` for a dry run. Add `--apply` to write held provenance, then run the existing seal, index, panel, storyboard and review rebuild commands. The importer does not grant source or founder approval.
+
+## Generation blocker
+
+The artwork workers reported repeated image-generation safety rejections and stopped without retrying blocked requests. No configured local image model was found in the checked locations. The remaining candidates require source-specific, flag-free artwork and visual review. Do not count excluded files or repeated crops.
+
+Next executable task: supply a separately saved, source-faithful image for an eligible excluded event, then run the importer with `--reviewed EVENT --revision EVENT=DIRECTORY` in dry-run mode. Add `--apply` only after visual screening. The directory must be a direct child of `docs/preproduction/held-candidates`. Rebuild the index, panels and coverage using the steps above. Preserve all original files.
