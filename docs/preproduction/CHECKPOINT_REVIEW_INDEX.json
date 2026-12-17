@@ -8,9 +8,9 @@
       "neutralSlate": 1590,
       "provisional": 425
     },
-    "playableHeldStudies": 165,
+    "playableHeldStudies": 177,
     "excludedCheckpointStudies": 8,
-    "provisionalEventsWithoutCheckpointStudy": 260,
+    "provisionalEventsWithoutCheckpointStudy": 248,
     "approvedPanels": 0
   },
   "records": [
@@ -8658,6 +8658,100 @@
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
     {
+      "visualReview": {
+        "sha256": "3c9193e6dc624c41d47e925e28a288efde9c8c2f8fef30f5ec69e9c5ee874c6a",
+        "status": "PROVISIONAL_COMPOSITION_REVIEW",
+        "observation": "Glowing patterns appear around the square. The exact runes remain unverified.",
+        "productionApproved": false
+      },
+      "id": "w39.9-s1",
+      "title": "Wanda reveals runes on the boundary",
+      "unit": "w39.9",
+      "pathId": "w39.9",
+      "pathTitle": "WandaVision • S1 E09 / The Series Finale",
+      "kind": "observation",
+      "location": "Square",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18y/w39.9-s1.png",
+      "sha256": "3c9193e6dc624c41d47e925e28a288efde9c8c2f8fef30f5ec69e9c5ee874c6a",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18y/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame runes on the boundary when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Square"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Frame Wanda in context, then favor runes on the boundary if visible",
+        "reveal": "Wanda reveals runes on the boundary",
+        "attentionAnchor": "Wanda",
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          7.0
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "wonder",
+        "file": "cinematic-audio/wonder.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "wonder-pad.wav",
+          "keys": "wonder-keys.wav",
+          "pulse": "wonder-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "method": "2D_STILL_CROP",
+        "status": "PROPOSED",
+        "focus": "Wanda",
+        "origin": [
+          0.5,
+          0.42
+        ],
+        "limits": {
+          "maxScale": 1.12,
+          "maxOffsetPercent": 0
+        },
+        "frames": [
+          {
+            "at": 0,
+            "scale": 1,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 0.6,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 1,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          }
+        ]
+      },
+      "durationSeconds": 7.0,
+      "sourceUrl": "https://en.wikipedia.org/wiki/WandaVision#Episodes",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
       "visualReview": null,
       "id": "w40.3-s1",
       "title": "A phone call breaks Sam’s cover",
@@ -8887,6 +8981,100 @@
         ]
       },
       "durationSeconds": 8.5,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Loki_season_1#Episodes",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "visualReview": {
+        "sha256": "5d186ebcf1741efdc0ea9b3c8cc5368b235faea68cd747b9b710ada2cf7ba720",
+        "status": "PROVISIONAL_COMPOSITION_REVIEW",
+        "observation": "A seated host faces a visitor and branching paths. The exact choice requires the source reveal.",
+        "productionApproved": false
+      },
+      "id": "w41.6-s1",
+      "title": "The founder offers a choice of futures",
+      "unit": "w41.6",
+      "pathId": "w41.6",
+      "pathTitle": "Loki • S1 E06 / For All Time. Always.",
+      "kind": "observation",
+      "location": "Citadel",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18y/w41.6-s1.png",
+      "sha256": "5d186ebcf1741efdc0ea9b3c8cc5368b235faea68cd747b9b710ada2cf7ba720",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18y/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame founder and pair to listeners when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Citadel"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Hold founder and pair, easing toward listeners.",
+        "reveal": "The founder offers a choice of futures",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          7.0
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "discovery",
+        "file": "cinematic-audio/discovery.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "discovery-pad.wav",
+          "keys": "discovery-keys.wav",
+          "pulse": "discovery-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "method": "2D_STILL_CROP",
+        "status": "PROPOSED",
+        "focus": "The founder offers a choice of futures",
+        "origin": [
+          0.5,
+          0.42
+        ],
+        "limits": {
+          "maxScale": 1.12,
+          "maxOffsetPercent": 0
+        },
+        "frames": [
+          {
+            "at": 0,
+            "scale": 1,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 0.6,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 1,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          }
+        ]
+      },
+      "durationSeconds": 7.0,
       "sourceUrl": "https://en.wikipedia.org/wiki/Loki_season_1#Episodes",
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
@@ -9148,6 +9336,194 @@
       },
       "durationSeconds": 8.5,
       "sourceUrl": "https://en.wikipedia.org/wiki/Hawkeye_(miniseries)#Episodes",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "visualReview": {
+        "sha256": "ecfadb51d6f2be92efb6f5670ced5460b5dfa4ddd1b384547faee6a00012c5e7",
+        "status": "PROVISIONAL_COMPOSITION_REVIEW",
+        "observation": "An owl carries a miniature van over a rink. Character identity is unverified.",
+        "productionApproved": false
+      },
+      "id": "w42.6-s1",
+      "title": "An owl carries away the shrunken van",
+      "unit": "w42.6",
+      "pathId": "w42.6",
+      "pathTitle": "Hawkeye • S1 E06 / So This Is Christmas?",
+      "kind": "observation",
+      "location": "Rink",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18y/w42.6-s1.png",
+      "sha256": "ecfadb51d6f2be92efb6f5670ced5460b5dfa4ddd1b384547faee6a00012c5e7",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18y/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame owl context to van when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Rink"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Hold owl context, easing toward van.",
+        "reveal": "An owl carries away the shrunken van",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          7.0
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "transition",
+        "file": "cinematic-audio/transition.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "transition-pad.wav",
+          "keys": "transition-keys.wav",
+          "pulse": "transition-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "method": "2D_STILL_CROP",
+        "status": "PROPOSED",
+        "focus": "An owl carries away the shrunken van",
+        "origin": [
+          0.5,
+          0.42
+        ],
+        "limits": {
+          "maxScale": 1.12,
+          "maxOffsetPercent": 0
+        },
+        "frames": [
+          {
+            "at": 0,
+            "scale": 1,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 0.6,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 1,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          }
+        ]
+      },
+      "durationSeconds": 7.0,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Hawkeye_(miniseries)#Episodes",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "visualReview": {
+        "sha256": "648f850b87a682e9bf942ec034c8525f4b7c810b93fa4585350886ff10b4f48b",
+        "status": "PROVISIONAL_COMPOSITION_REVIEW",
+        "observation": "A man examines sand and footprints beside his bed. Identity remains unverified.",
+        "productionApproved": false
+      },
+      "id": "w43.1-s1",
+      "title": "Steven checks the sand",
+      "unit": "w43.1",
+      "pathId": "w43.1",
+      "pathTitle": "Moon Knight • S1 E01 / The Goldfish Problem",
+      "kind": "observation",
+      "location": "Flat",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18y/w43.1-s1.png",
+      "sha256": "648f850b87a682e9bf942ec034c8525f4b7c810b93fa4585350886ff10b4f48b",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18y/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame sand context to Steven when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Flat"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Hold sand context, easing toward Steven.",
+        "reveal": "Steven checks the sand",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          7.0
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "mystery",
+        "file": "cinematic-audio/mystery.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "mystery-pad.wav",
+          "keys": "mystery-keys.wav",
+          "pulse": "mystery-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "method": "2D_STILL_CROP",
+        "status": "PROPOSED",
+        "focus": "Steven checks the sand",
+        "origin": [
+          0.5,
+          0.42
+        ],
+        "limits": {
+          "maxScale": 1.12,
+          "maxOffsetPercent": 0
+        },
+        "frames": [
+          {
+            "at": 0,
+            "scale": 1,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 0.6,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 1,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          }
+        ]
+      },
+      "durationSeconds": 7.0,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Moon_Knight_(miniseries)#Episodes",
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
     {
@@ -9584,6 +9960,194 @@
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
     {
+      "visualReview": {
+        "sha256": "95dc06d8723a2b340cf15f3d8ff28c1d2f89d615e91741654f5f585aec232f47",
+        "status": "PROVISIONAL_COMPOSITION_REVIEW",
+        "observation": "A woman follows a glowing trail through a station. Identity remains unverified.",
+        "productionApproved": false
+      },
+      "id": "w44.5-s1",
+      "title": "Sana follows a trail of light",
+      "unit": "w44.5",
+      "pathId": "w44.5",
+      "pathTitle": "Ms. Marvel • S1 E05 / Time and Again",
+      "kind": "observation",
+      "location": "Station",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18y/w44.5-s1.png",
+      "sha256": "95dc06d8723a2b340cf15f3d8ff28c1d2f89d615e91741654f5f585aec232f47",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18y/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Sana and light when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Station"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Hold Sana and light.",
+        "reveal": "Sana follows a trail of light",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          7.0
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "wonder",
+        "file": "cinematic-audio/wonder.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "wonder-pad.wav",
+          "keys": "wonder-keys.wav",
+          "pulse": "wonder-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "method": "2D_STILL_CROP",
+        "status": "PROPOSED",
+        "focus": "Sana follows a trail of light",
+        "origin": [
+          0.5,
+          0.42
+        ],
+        "limits": {
+          "maxScale": 1.12,
+          "maxOffsetPercent": 0
+        },
+        "frames": [
+          {
+            "at": 0,
+            "scale": 1,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 0.6,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 1,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          }
+        ]
+      },
+      "durationSeconds": 7.0,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ms._Marvel_(miniseries)#Episodes",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "visualReview": {
+        "sha256": "8022f53bf4e53e1d212fe0f60bddf0593963460fc5915578ead39f088a8d8025",
+        "status": "PROVISIONAL_COMPOSITION_REVIEW",
+        "observation": "A woman balances on one foot on a beach rock. Identity remains unverified.",
+        "productionApproved": false
+      },
+      "id": "w45.1-s1",
+      "title": "Jen balances on a rock",
+      "unit": "w45.1",
+      "pathId": "w45.1",
+      "pathTitle": "She-Hulk: Attorney at Law • S1 E01 / A Normal Amount of Rage",
+      "kind": "observation",
+      "location": "Beach",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18y/w45.1-s1.png",
+      "sha256": "8022f53bf4e53e1d212fe0f60bddf0593963460fc5915578ead39f088a8d8025",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18y/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Jen rock context to face when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Beach"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Hold Jen rock context, easing toward face.",
+        "reveal": "Jen balances on a rock",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          7.0
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "wonder",
+        "file": "cinematic-audio/wonder.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "wonder-pad.wav",
+          "keys": "wonder-keys.wav",
+          "pulse": "wonder-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "method": "2D_STILL_CROP",
+        "status": "PROPOSED",
+        "focus": "Jen balances on a rock",
+        "origin": [
+          0.5,
+          0.42
+        ],
+        "limits": {
+          "maxScale": 1.12,
+          "maxOffsetPercent": 0
+        },
+        "frames": [
+          {
+            "at": 0,
+            "scale": 1,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 0.6,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 1,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          }
+        ]
+      },
+      "durationSeconds": 7.0,
+      "sourceUrl": "https://en.wikipedia.org/wiki/She-Hulk:_Attorney_at_Law#Episodes",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
       "visualReview": null,
       "id": "w45.6-s1",
       "title": "Jen dances",
@@ -9966,6 +10530,100 @@
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
     {
+      "visualReview": {
+        "sha256": "93d4c58630d8921cf249f01dce2d7422b28e20b0b6a16633e54d2f96123cc7b4",
+        "status": "PROVISIONAL_COMPOSITION_REVIEW",
+        "observation": "A woman looks around a decorated garden. The exact location remains interpretive.",
+        "productionApproved": false
+      },
+      "id": "w47-s3",
+      "title": "Mantis admires decorations",
+      "unit": "w47",
+      "pathId": "w47",
+      "pathTitle": "The Guardians of the Galaxy Holiday Special",
+      "kind": "observation",
+      "location": "Garden",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18y/w47-s3.png",
+      "sha256": "93d4c58630d8921cf249f01dce2d7422b28e20b0b6a16633e54d2f96123cc7b4",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18y/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Mantis decorations when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Garden"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Hold a wide view of Mantis decorations.",
+        "reveal": "Mantis admires decorations",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          7.0
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "wonder",
+        "file": "cinematic-audio/wonder.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "wonder-pad.wav",
+          "keys": "wonder-keys.wav",
+          "pulse": "wonder-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "method": "2D_STILL_CROP",
+        "status": "PROPOSED",
+        "focus": "Mantis admires decorations",
+        "origin": [
+          0.5,
+          0.42
+        ],
+        "limits": {
+          "maxScale": 1.12,
+          "maxOffsetPercent": 0
+        },
+        "frames": [
+          {
+            "at": 0,
+            "scale": 1,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 0.6,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 1,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          }
+        ]
+      },
+      "durationSeconds": 7.0,
+      "sourceUrl": "https://en.wikipedia.org/wiki/The_Guardians_of_the_Galaxy_Holiday_Special#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
       "visualReview": null,
       "id": "w47-s5",
       "title": "Kevin learns Peter’s history",
@@ -10199,6 +10857,194 @@
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
     {
+      "visualReview": {
+        "sha256": "b87533caa1840ed0b153dbd0b3352663857c16fb8ed89acc7c9624a2a56c933b",
+        "status": "PROVISIONAL_COMPOSITION_REVIEW",
+        "observation": "A server brings food to customers. Character identity remains unverified.",
+        "productionApproved": false
+      },
+      "id": "w49.2-s1",
+      "title": "Sylvie serves customers",
+      "unit": "w49.2",
+      "pathId": "w49.2",
+      "pathTitle": "Loki • S2 E02 / Breaking Brad",
+      "kind": "observation",
+      "location": "Restaurant",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18y/w49.2-s1.png",
+      "sha256": "b87533caa1840ed0b153dbd0b3352663857c16fb8ed89acc7c9624a2a56c933b",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18y/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Sylvie customers when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Restaurant"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Hold a wide view of Sylvie customers.",
+        "reveal": "Sylvie serves customers",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          8.5
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "arrival",
+        "file": "cinematic-audio/arrival.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "arrival-pad.wav",
+          "keys": "arrival-keys.wav",
+          "pulse": "arrival-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "method": "2D_STILL_CROP",
+        "status": "PROPOSED",
+        "focus": "Sylvie serves customers",
+        "origin": [
+          0.5,
+          0.42
+        ],
+        "limits": {
+          "maxScale": 1.12,
+          "maxOffsetPercent": 0
+        },
+        "frames": [
+          {
+            "at": 0,
+            "scale": 1,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 0.6,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 1,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          }
+        ]
+      },
+      "durationSeconds": 8.5,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Loki_season_2#Episodes",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "visualReview": {
+        "sha256": "f5537b4754b1b1107098475a021e9c6198a99cd315b18d7bfe02e6fb2786fca9",
+        "status": "PROVISIONAL_COMPOSITION_REVIEW",
+        "observation": "A presenter shows visitors an intricate model. The model design is interpretive.",
+        "productionApproved": false
+      },
+      "id": "w49.3-s1",
+      "title": "Victor demonstrates a model",
+      "unit": "w49.3",
+      "pathId": "w49.3",
+      "pathTitle": "Loki • S2 E03 / 1893",
+      "kind": "observation",
+      "location": "Fair",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18y/w49.3-s1.png",
+      "sha256": "f5537b4754b1b1107098475a021e9c6198a99cd315b18d7bfe02e6fb2786fca9",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18y/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Victor audience when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Fair"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Hold a wide view of Victor audience.",
+        "reveal": "Victor demonstrates a model",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          7.0
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "discovery",
+        "file": "cinematic-audio/discovery.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "discovery-pad.wav",
+          "keys": "discovery-keys.wav",
+          "pulse": "discovery-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "method": "2D_STILL_CROP",
+        "status": "PROPOSED",
+        "focus": "Victor demonstrates a model",
+        "origin": [
+          0.5,
+          0.42
+        ],
+        "limits": {
+          "maxScale": 1.12,
+          "maxOffsetPercent": 0
+        },
+        "frames": [
+          {
+            "at": 0,
+            "scale": 1,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 0.6,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 1,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          }
+        ]
+      },
+      "durationSeconds": 7.0,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Loki_season_2#Episodes",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
       "visualReview": null,
       "id": "w51.5-s1",
       "title": "A report discusses the mayoralty",
@@ -10285,6 +11131,194 @@
       },
       "durationSeconds": 7.0,
       "sourceUrl": "https://en.wikipedia.org/wiki/Echo_(miniseries)#Episodes",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "visualReview": {
+        "sha256": "4190c8829fcc76d86703a235d357b7c61fb2bbed1fdcf11eeaed3b73c8074408",
+        "status": "PROVISIONAL_COMPOSITION_REVIEW",
+        "observation": "A woman writes on paper in a shop. The list contents require the source reveal.",
+        "productionApproved": false
+      },
+      "id": "w52.2-s1",
+      "title": "Lilia writes a list",
+      "unit": "w52.2",
+      "pathId": "w52.2",
+      "pathTitle": "Agatha All Along • S1 E02 / Circle Sewn with Fate Unlock Thy Hidden Gate",
+      "kind": "observation",
+      "location": "Shop",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18y/w52.2-s1.png",
+      "sha256": "4190c8829fcc76d86703a235d357b7c61fb2bbed1fdcf11eeaed3b73c8074408",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18y/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Lilia list context when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Shop"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Hold Lilia list context in context.",
+        "reveal": "Lilia writes a list",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          7.0
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "discovery",
+        "file": "cinematic-audio/discovery.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "discovery-pad.wav",
+          "keys": "discovery-keys.wav",
+          "pulse": "discovery-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "method": "2D_STILL_CROP",
+        "status": "PROPOSED",
+        "focus": "Lilia writes a list",
+        "origin": [
+          0.5,
+          0.42
+        ],
+        "limits": {
+          "maxScale": 1.12,
+          "maxOffsetPercent": 0
+        },
+        "frames": [
+          {
+            "at": 0,
+            "scale": 1,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 0.6,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 1,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          }
+        ]
+      },
+      "durationSeconds": 7.0,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Agatha_All_Along_(miniseries)#Episodes",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "visualReview": {
+        "sha256": "ea4ff832a9854b0aea2a588e67256c4a9d0add0cf5671fee588d87e8d741c094",
+        "status": "PROVISIONAL_COMPOSITION_REVIEW",
+        "observation": "A woman plants soil in a greenhouse. Character identity remains unverified.",
+        "productionApproved": false
+      },
+      "id": "w52.8-s1",
+      "title": "Agatha plants a seed",
+      "unit": "w52.8",
+      "pathId": "w52.8",
+      "pathTitle": "Agatha All Along • S1 E08 / Follow Me My Friend To Glory at the End",
+      "kind": "observation",
+      "location": "Greenhouse",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18y/w52.8-s1.png",
+      "sha256": "ea4ff832a9854b0aea2a588e67256c4a9d0add0cf5671fee588d87e8d741c094",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18y/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Agatha seed memory when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Greenhouse"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Hold Agatha seed memory in context.",
+        "reveal": "Agatha plants a seed",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          7.0
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "wonder",
+        "file": "cinematic-audio/wonder.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "wonder-pad.wav",
+          "keys": "wonder-keys.wav",
+          "pulse": "wonder-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "method": "2D_STILL_CROP",
+        "status": "PROPOSED",
+        "focus": "Agatha plants a seed",
+        "origin": [
+          0.5,
+          0.42
+        ],
+        "limits": {
+          "maxScale": 1.12,
+          "maxOffsetPercent": 0
+        },
+        "frames": [
+          {
+            "at": 0,
+            "scale": 1,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 0.6,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 1,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          }
+        ]
+      },
+      "durationSeconds": 7.0,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Agatha_All_Along_(miniseries)#Episodes",
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
     {
@@ -11199,6 +12233,100 @@
         "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
       },
       "durationSeconds": 7.0,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Fantastic_Four_(2005_film)#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "visualReview": {
+        "sha256": "70321a65347b66381e27c1ca8684f7dff9cfb6d0855b3fdef7992df822d8eb72",
+        "status": "PROVISIONAL_COMPOSITION_REVIEW",
+        "observation": "A man offers a ring to a woman on a boat. Character identity remains unverified.",
+        "productionApproved": false
+      },
+      "id": "w59-s5",
+      "title": "Reed proposes",
+      "unit": "w59",
+      "pathId": "w59",
+      "pathTitle": "Fantastic Four (2005 film)",
+      "kind": "observation",
+      "location": "Boat",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18y/w59-s5.png",
+      "sha256": "70321a65347b66381e27c1ca8684f7dff9cfb6d0855b3fdef7992df822d8eb72",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18y/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Reed and Sue when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Boat"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Establish the full composition, ease toward reed and sue, then hold for the visitor. Crop only if the focal subject is visible.",
+        "reveal": "Reed proposes",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          8.5
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "arrival",
+        "file": "cinematic-audio/arrival.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "arrival-pad.wav",
+          "keys": "arrival-keys.wav",
+          "pulse": "arrival-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "method": "2D_STILL_CROP",
+        "status": "PROPOSED",
+        "focus": "Reed proposes",
+        "origin": [
+          0.5,
+          0.42
+        ],
+        "limits": {
+          "maxScale": 1.12,
+          "maxOffsetPercent": 0
+        },
+        "frames": [
+          {
+            "at": 0,
+            "scale": 1,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 0.6,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 1,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          }
+        ]
+      },
+      "durationSeconds": 8.5,
       "sourceUrl": "https://en.wikipedia.org/wiki/Fantastic_Four_(2005_film)#Plot",
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
