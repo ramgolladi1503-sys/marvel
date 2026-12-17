@@ -8,9 +8,9 @@
       "neutralSlate": 1590,
       "provisional": 425
     },
-    "playableHeldStudies": 158,
+    "playableHeldStudies": 165,
     "excludedCheckpointStudies": 8,
-    "provisionalEventsWithoutCheckpointStudy": 267,
+    "provisionalEventsWithoutCheckpointStudy": 260,
     "approvedPanels": 0
   },
   "records": [
@@ -7207,6 +7207,100 @@
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
     {
+      "visualReview": {
+        "sha256": "e1f73169684688e6899bfdd640dc67c0fc52c1fdd1cdc2f87304a177388d54a8",
+        "status": "PROVISIONAL_COMPOSITION_REVIEW",
+        "observation": "A patient talks with a visitor in a hospital. The choice requires the source reveal.",
+        "productionApproved": false
+      },
+      "id": "w35-s6",
+      "title": "Sam doubts his choice",
+      "unit": "w35",
+      "pathId": "w35",
+      "pathTitle": "Captain America: Brave New World",
+      "kind": "observation",
+      "location": "Hospital",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18x/w35-s6.png",
+      "sha256": "e1f73169684688e6899bfdd640dc67c0fc52c1fdd1cdc2f87304a177388d54a8",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18x/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish Sam alone with his doubts.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Hospital"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Move toward Sam's expression.",
+        "reveal": "Sam doubts his choice",
+        "attentionAnchor": null,
+        "visitorAction": "Select Sam to reveal the observation."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          8.5
+        ],
+        "direction": "Hold the uncertainty before advancing.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "reflection",
+        "file": "cinematic-audio/reflection.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "reflection-pad.wav",
+          "keys": "reflection-keys.wav",
+          "pulse": "reflection-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "method": "2D_STILL_CROP",
+        "status": "PROPOSED",
+        "focus": "Sam doubts his choice",
+        "origin": [
+          0.5,
+          0.42
+        ],
+        "limits": {
+          "maxScale": 1.12,
+          "maxOffsetPercent": 0
+        },
+        "frames": [
+          {
+            "at": 0,
+            "scale": 1,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 0.6,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 1,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          }
+        ]
+      },
+      "durationSeconds": 8.5,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Captain_America:_Brave_New_World#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
       "visualReview": null,
       "id": "w35-s8",
       "title": "Leaders debate control of adamantium",
@@ -7276,6 +7370,100 @@
       },
       "durationSeconds": 7.0,
       "sourceUrl": "https://en.wikipedia.org/wiki/Captain_America:_Brave_New_World#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "visualReview": {
+        "sha256": "bc2f6e33eee6417144e599cf2efb9d6840373e293714e31e9c02962cd5267fe3",
+        "status": "PROVISIONAL_COMPOSITION_REVIEW",
+        "observation": "A woman addresses a seated hearing committee. Character identity remains unverified.",
+        "productionApproved": false
+      },
+      "id": "w36-s2",
+      "title": "Val defends her conduct",
+      "unit": "w36",
+      "pathId": "w36",
+      "pathTitle": "Thunderbolts*",
+      "kind": "observation",
+      "location": "Hearing",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18x/w36-s2.png",
+      "sha256": "bc2f6e33eee6417144e599cf2efb9d6840373e293714e31e9c02962cd5267fe3",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18x/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish Val defending her conduct.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Hearing"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Ease toward Val's expression.",
+        "reveal": "Val defends her conduct",
+        "attentionAnchor": null,
+        "visitorAction": "Select Val to reveal the observation."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          7.0
+        ],
+        "direction": "Hold the listener's response.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "mystery",
+        "file": "cinematic-audio/mystery.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "mystery-pad.wav",
+          "keys": "mystery-keys.wav",
+          "pulse": "mystery-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "method": "2D_STILL_CROP",
+        "status": "PROPOSED",
+        "focus": "Val defends her conduct",
+        "origin": [
+          0.5,
+          0.42
+        ],
+        "limits": {
+          "maxScale": 1.12,
+          "maxOffsetPercent": 0
+        },
+        "frames": [
+          {
+            "at": 0,
+            "scale": 1,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 0.6,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 1,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          }
+        ]
+      },
+      "durationSeconds": 7.0,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Thunderbolts*#Plot",
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
     {
@@ -7434,6 +7622,100 @@
           1.06
         ],
         "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "durationSeconds": 8.5,
+      "sourceUrl": "https://en.wikipedia.org/wiki/The_Fantastic_Four:_First_Steps#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "visualReview": {
+        "sha256": "f0217f775ab563dd0720109872276c3c9d30ece6e96c4694d9d41656b3b3b40e",
+        "status": "PROVISIONAL_COMPOSITION_REVIEW",
+        "observation": "A presenter stands before a spacecraft display. The specific flight requires the source reveal.",
+        "productionApproved": false
+      },
+      "id": "w37-s2",
+      "title": "A broadcast recounts the flight",
+      "unit": "w37",
+      "pathId": "w37",
+      "pathTitle": "The Fantastic Four: First Steps",
+      "kind": "observation",
+      "location": "Studio",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18x/w37-s2.png",
+      "sha256": "f0217f775ab563dd0720109872276c3c9d30ece6e96c4694d9d41656b3b3b40e",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18x/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish A broadcast recounting the flight.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Studio"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Move toward the broadcast display.",
+        "reveal": "A broadcast recounts the flight",
+        "attentionAnchor": null,
+        "visitorAction": "Select the display to reveal the observation."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          8.5
+        ],
+        "direction": "Hold the viewers and display together.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "arrival",
+        "file": "cinematic-audio/arrival.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "arrival-pad.wav",
+          "keys": "arrival-keys.wav",
+          "pulse": "arrival-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "method": "2D_STILL_CROP",
+        "status": "PROPOSED",
+        "focus": "A broadcast recounts the flight",
+        "origin": [
+          0.5,
+          0.42
+        ],
+        "limits": {
+          "maxScale": 1.12,
+          "maxOffsetPercent": 0
+        },
+        "frames": [
+          {
+            "at": 0,
+            "scale": 1,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 0.6,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 1,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          }
+        ]
       },
       "durationSeconds": 8.5,
       "sourceUrl": "https://en.wikipedia.org/wiki/The_Fantastic_Four:_First_Steps#Plot",
@@ -8099,6 +8381,100 @@
       "status": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
     {
+      "visualReview": {
+        "sha256": "010a786464f488d91f98028ae1ce84fcf31a23fef0211149c552544a05e7d895",
+        "status": "PROVISIONAL_COMPOSITION_REVIEW",
+        "observation": "A woman looks into a hospital room as a nurse points. Character identity remains unverified.",
+        "productionApproved": false
+      },
+      "id": "w39.4-s1",
+      "title": "Monica searches for Maria",
+      "unit": "w39.4",
+      "pathId": "w39.4",
+      "pathTitle": "WandaVision • S1 E04 / We Interrupt This Program",
+      "kind": "observation",
+      "location": "Hospital",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18x/w39.4-s1.png",
+      "sha256": "010a786464f488d91f98028ae1ce84fcf31a23fef0211149c552544a05e7d895",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18x/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Frame Monica in the hospital corridor.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Hospital"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Ease toward her searching expression.",
+        "reveal": "Monica searches for Maria",
+        "attentionAnchor": null,
+        "visitorAction": "Select Monica to reveal the observation."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          8.5
+        ],
+        "direction": "Hold the corridor as a separate observation.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "reflection",
+        "file": "cinematic-audio/reflection.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "reflection-pad.wav",
+          "keys": "reflection-keys.wav",
+          "pulse": "reflection-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "method": "2D_STILL_CROP",
+        "status": "PROPOSED",
+        "focus": "Monica searches for Maria",
+        "origin": [
+          0.5,
+          0.42
+        ],
+        "limits": {
+          "maxScale": 1.12,
+          "maxOffsetPercent": 0
+        },
+        "frames": [
+          {
+            "at": 0,
+            "scale": 1,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 0.6,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 1,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          }
+        ]
+      },
+      "durationSeconds": 8.5,
+      "sourceUrl": "https://en.wikipedia.org/wiki/WandaVision#Episodes",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
       "visualReview": null,
       "id": "w39.7-s1",
       "title": "Wanda finds an unfamiliar book",
@@ -8588,6 +8964,100 @@
     },
     {
       "visualReview": {
+        "sha256": "eae1c3c8631b28f233539838f30def8e591ac6dc0d3592867eb219b350591dee",
+        "status": "PROVISIONAL_COMPOSITION_REVIEW",
+        "observation": "A woman considers a dog on a sidewalk. The chosen name requires the source reveal.",
+        "productionApproved": false
+      },
+      "id": "w42.2-s1",
+      "title": "Kate names the dog",
+      "unit": "w42.2",
+      "pathId": "w42.2",
+      "pathTitle": "Hawkeye • S1 E02 / Hide and Seek",
+      "kind": "observation",
+      "location": "Street",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18x/w42.2-s1.png",
+      "sha256": "eae1c3c8631b28f233539838f30def8e591ac6dc0d3592867eb219b350591dee",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18x/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame dog and Kate when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Street"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Hold dog and Kate.",
+        "reveal": "Kate names the dog",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          8.5
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "arrival",
+        "file": "cinematic-audio/arrival.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "arrival-pad.wav",
+          "keys": "arrival-keys.wav",
+          "pulse": "arrival-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "method": "2D_STILL_CROP",
+        "status": "PROPOSED",
+        "focus": "Kate names the dog",
+        "origin": [
+          0.5,
+          0.42
+        ],
+        "limits": {
+          "maxScale": 1.12,
+          "maxOffsetPercent": 0
+        },
+        "frames": [
+          {
+            "at": 0,
+            "scale": 1,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 0.6,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 1,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          }
+        ]
+      },
+      "durationSeconds": 8.5,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Hawkeye_(miniseries)#Episodes",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "visualReview": {
         "sha256": "d757644446a35653a4832d95be0124bcbe0e8206b5a1d1b609d2a12eca0033fb",
         "status": "PROVISIONAL_COMPOSITION_REVIEW",
         "observation": "A coin is held above a listener’s open hand. Character identity remains unverified.",
@@ -8739,6 +9209,100 @@
         "origin": [
           0.62,
           0.56
+        ],
+        "limits": {
+          "maxScale": 1.12,
+          "maxOffsetPercent": 0
+        },
+        "frames": [
+          {
+            "at": 0,
+            "scale": 1,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 0.6,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 1,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          }
+        ]
+      },
+      "durationSeconds": 8.5,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Moon_Knight_(miniseries)#Episodes",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "visualReview": {
+        "sha256": "657ee2fa4fd2ac3862be69a348aadb3809b21dea251d4c28f4185d2f669a06b5",
+        "status": "PROVISIONAL_COMPOSITION_REVIEW",
+        "observation": "A man watches a television with a stylized memory vignette. The film identity remains unverified.",
+        "productionApproved": false
+      },
+      "id": "w43.5-s1",
+      "title": "Marc remembers a childhood adventure film",
+      "unit": "w43.5",
+      "pathId": "w43.5",
+      "pathTitle": "Moon Knight • S1 E05 / Asylum",
+      "kind": "observation",
+      "location": "Room",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18x/w43.5-s1.png",
+      "sha256": "657ee2fa4fd2ac3862be69a348aadb3809b21dea251d4c28f4185d2f669a06b5",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18x/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame film memory to Marc when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Room"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Hold film memory, easing toward Marc.",
+        "reveal": "Marc remembers a childhood adventure film",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          8.5
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "reflection",
+        "file": "cinematic-audio/reflection.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "reflection-pad.wav",
+          "keys": "reflection-keys.wav",
+          "pulse": "reflection-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "method": "2D_STILL_CROP",
+        "status": "PROPOSED",
+        "focus": "Marc remembers a childhood adventure film",
+        "origin": [
+          0.5,
+          0.42
         ],
         "limits": {
           "maxScale": 1.12,
@@ -9158,6 +9722,100 @@
           1.06
         ],
         "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "durationSeconds": 7.0,
+      "sourceUrl": "https://en.wikipedia.org/wiki/She-Hulk:_Attorney_at_Law#Episodes",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "visualReview": {
+        "sha256": "b53b39740de7d380547bc2113808721d0b6982042e2b1de5718307982e2140af",
+        "status": "PROVISIONAL_COMPOSITION_REVIEW",
+        "observation": "A woman enters a room of writers around a table. Character identity remains unverified.",
+        "productionApproved": false
+      },
+      "id": "w45.9-s1",
+      "title": "Jen enters the writers’ room",
+      "unit": "w45.9",
+      "pathId": "w45.9",
+      "pathTitle": "She-Hulk: Attorney at Law • S1 E09 / Whose Show Is This?",
+      "kind": "observation",
+      "location": "Studio",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18x/w45.9-s1.png",
+      "sha256": "b53b39740de7d380547bc2113808721d0b6982042e2b1de5718307982e2140af",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18x/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Jen and writers when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Studio"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Hold Jen and writers.",
+        "reveal": "Jen enters the writers’ room",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          7.0
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "wonder",
+        "file": "cinematic-audio/wonder.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "wonder-pad.wav",
+          "keys": "wonder-keys.wav",
+          "pulse": "wonder-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "method": "2D_STILL_CROP",
+        "status": "PROPOSED",
+        "focus": "Jen enters the writers’ room",
+        "origin": [
+          0.5,
+          0.42
+        ],
+        "limits": {
+          "maxScale": 1.12,
+          "maxOffsetPercent": 0
+        },
+        "frames": [
+          {
+            "at": 0,
+            "scale": 1,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 0.6,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 1,
+            "scale": 1.08,
+            "xPercent": 0,
+            "yPercent": 0
+          }
+        ]
       },
       "durationSeconds": 7.0,
       "sourceUrl": "https://en.wikipedia.org/wiki/She-Hulk:_Attorney_at_Law#Episodes",

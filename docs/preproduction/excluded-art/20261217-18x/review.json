@@ -1,0 +1,104 @@
+{
+  "status": "EXCLUDED_FROM_PLAYBACK",
+  "records": [
+    {
+      "id": "w32-s1",
+      "filename": "w32-s1.png",
+      "sha256": "f25519b5a633c1c9bc990b0d858d27504c13192f056b8a746551356f49ac7737",
+      "size_bytes": 2403693,
+      "dimensions_px": [
+        1536,
+        1024
+      ],
+      "status": "EXCLUDED_VISUAL_MISMATCH",
+      "prompt": "Friends choose names; cinematic floating diorama.",
+      "source_mapping": {
+        "R15": {
+          "id": "w32-s1",
+          "unit": "w32",
+          "title": "Guardians of the Galaxy Vol. 3",
+          "kind": "observation",
+          "order": null,
+          "observation_index": 1,
+          "source_detail": "Four friends choose names",
+          "source_cue": "Cage",
+          "source_page": 42,
+          "location": "Cage"
+        }
+      },
+      "review": {
+        "flags": "PENDING_FULL_RESOLUTION_REVIEW",
+        "location": "INTERPRETIVE_UNVERIFIED",
+        "identity": "UNVERIFIED",
+        "productionApproved": false
+      },
+      "exclusionReason": "The scene is set in a domestic room rather than the specified cage."
+    },
+    {
+      "id": "w38-s1",
+      "filename": "w38-s1.png",
+      "sha256": "65afa0a52708de4c95cb9ebd31cdb57897db94437cf24ac8486f7ca2e1c8ed41",
+      "size_bytes": 3105012,
+      "dimensions_px": [
+        1536,
+        1024
+      ],
+      "status": "EXCLUDED_VISUAL_MISMATCH",
+      "prompt": "A man monitors old friends; cinematic floating diorama.",
+      "source_mapping": {
+        "R15": {
+          "id": "w38-s1",
+          "unit": "w38",
+          "title": "Spider-Man: Brand New Day",
+          "kind": "observation",
+          "order": null,
+          "observation_index": 1,
+          "source_detail": "Peter monitors old friends",
+          "source_cue": "Apartment",
+          "source_page": 48,
+          "location": "Apartment"
+        }
+      },
+      "review": {
+        "flags": "PENDING_FULL_RESOLUTION_REVIEW",
+        "location": "INTERPRETIVE_UNVERIFIED",
+        "identity": "UNVERIFIED",
+        "productionApproved": false
+      },
+      "exclusionReason": "A public crowd is depicted instead of monitoring friends in an apartment."
+    },
+    {
+      "id": "w39.1-s1",
+      "filename": "w39.1-s1.png",
+      "sha256": "0b8a6504efab9a263814871aa13b004cb1f467ae3bf9f6ba7197d4659c4b99b3",
+      "size_bytes": 2268658,
+      "dimensions_px": [
+        1672,
+        941
+      ],
+      "status": "EXCLUDED_VISUAL_MISMATCH",
+      "prompt": "An office worker completes paperwork quickly; cinematic floating diorama.",
+      "source_mapping": {
+        "R15": {
+          "id": "w39.1-s1",
+          "unit": "w39.1",
+          "title": "WandaVision \u2022 S1 E01 / Filmed Before a Live Studio Audience",
+          "kind": "observation",
+          "order": null,
+          "observation_index": 1,
+          "source_detail": "Vision outpaces the other workers",
+          "source_cue": "Office",
+          "source_page": 49,
+          "location": "Office"
+        }
+      },
+      "review": {
+        "flags": "PENDING_FULL_RESOLUTION_REVIEW",
+        "location": "INTERPRETIVE_UNVERIFIED",
+        "identity": "UNVERIFIED",
+        "productionApproved": false
+      },
+      "exclusionReason": "The worker appears idle and the speed difference is not established."
+    }
+  ]
+}
