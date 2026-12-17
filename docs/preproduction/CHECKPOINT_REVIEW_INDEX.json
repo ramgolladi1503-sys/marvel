@@ -8,12 +8,83 @@
       "neutralSlate": 1590,
       "provisional": 425
     },
-    "playableHeldStudies": 63,
+    "playableHeldStudies": 64,
     "excludedCheckpointStudies": 8,
-    "provisionalEventsWithoutCheckpointStudy": 362,
+    "provisionalEventsWithoutCheckpointStudy": 361,
     "approvedPanels": 0
   },
   "records": [
+    {
+      "id": "w4-s3",
+      "title": "Thor smashes a cup",
+      "unit": "w4",
+      "pathId": "w4",
+      "pathTitle": "Thor (film)",
+      "kind": "observation",
+      "location": "Diner",
+      "image": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18a/w4-s3.png",
+      "sha256": "6c2a5e5476167703f868a1d468b7ac6b0ab5054caddd5caf05ebd894658ee1c4",
+      "manifest": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-18a/manifest.json",
+      "opening": {
+        "time": [
+          0,
+          2.0
+        ],
+        "direction": "Establish the source setting. Frame Thor and Jane reaction when supported by the image.",
+        "sourceStoryboardStatus": "RULE_GENERATED_BLOCKING_DRAFT",
+        "setting": "Diner"
+      },
+      "progression": {
+        "time": [
+          2.0,
+          5.0
+        ],
+        "direction": "Hold a wide view of Thor and Jane reaction.",
+        "reveal": "Thor smashes a cup",
+        "attentionAnchor": null,
+        "visitorAction": "Select the scene to reveal the beat."
+      },
+      "ending": {
+        "time": [
+          5.0,
+          7.0
+        ],
+        "direction": "Hold the consequence, then wait for the visitor.",
+        "transition": "Fade score; return to the story index."
+      },
+      "sound": {
+        "track": "transition",
+        "file": "cinematic-audio/transition.wav",
+        "entrySeconds": 0,
+        "fadeInSeconds": 0.6,
+        "fadeOutSeconds": 0.8,
+        "stems": {
+          "pad": "transition-pad.wav",
+          "keys": "transition-keys.wav",
+          "pulse": "transition-pulse.wav"
+        },
+        "default": "OFF"
+      },
+      "cameraProposal": {
+        "focus": "Thor and Jane reaction",
+        "direction": "Hold a wide view of Thor and Jane reaction.",
+        "mode": "IMAGE_CROP_PROPOSAL",
+        "normalizedTiming": [
+          0,
+          0.6,
+          1
+        ],
+        "scale": [
+          1,
+          1.06,
+          1.06
+        ],
+        "fallback": "Hold full image if focus is absent. Reduced motion holds the full image."
+      },
+      "durationSeconds": 7.0,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Thor_(film)#Plot",
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
     {
       "id": "w5-s3",
       "title": "Steve lowers the flagpole",

@@ -1,0 +1,71 @@
+{
+  "status": "HOLD_NOT_IN_REVIEW_PLAYBACK",
+  "records": [
+    {
+      "id": "w6-s3",
+      "filename": "w6-s3.png",
+      "sha256": "9b35436e85c192135d927b69fa16d4fd3ed27b5ea975ac476790ddfe49881c84",
+      "size_bytes": 2949689,
+      "dimensions_px": [
+        1672,
+        941
+      ],
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW",
+      "prompt": "Interpretive Stuttgart civic square, floating circular cutaway, cyan and gold rim, realistic architectural materials, no flags, no symbols. Generated as a setting study; source performance is not depicted.",
+      "source_mapping": {
+        "R15": {
+          "id": "w6-s3",
+          "unit": "w6",
+          "title": "The Avengers (2012 film)",
+          "kind": "observation",
+          "order": null,
+          "observation_index": 3,
+          "source_detail": "An older man refuses to kneel",
+          "source_cue": "Stuttgart",
+          "source_page": 16,
+          "location": "Stuttgart"
+        }
+      },
+      "review": {
+        "flags": "PENDING_FULL_RESOLUTION_REVIEW",
+        "location": "INTERPRETIVE_UNVERIFIED",
+        "performance": "MISSING",
+        "productionApproved": false
+      },
+      "reason": "Source contract permits neutral slate only; setting image withheld."
+    },
+    {
+      "id": "w18-s1",
+      "filename": "w18-s1.png",
+      "sha256": "8cd12e3c512744846e2d1560b735c97e6723b898b6dcbd17343b396ea4c1876b",
+      "size_bytes": 2950322,
+      "dimensions_px": [
+        1672,
+        941
+      ],
+      "status": "HOLD_SOURCE_FIDELITY_REVIEW",
+      "prompt": "Interpretive museum gallery with empty display cases; no flags or identifiable artifacts.",
+      "source_mapping": {
+        "R15": {
+          "id": "w18-s1",
+          "unit": "w18",
+          "title": "Black Panther (film)",
+          "kind": "observation",
+          "order": null,
+          "observation_index": 1,
+          "source_detail": "Erik identifies a stolen object",
+          "source_cue": "Museum",
+          "source_page": 28,
+          "location": "Museum"
+        }
+      },
+      "review": {
+        "flags": "PENDING_FULL_RESOLUTION_REVIEW",
+        "location": "INTERPRETIVE_UNVERIFIED",
+        "performance": "MISSING",
+        "productionApproved": false
+      },
+      "reason": "Alternate for an existing scene image; independent comparison required."
+    }
+  ]
+}
