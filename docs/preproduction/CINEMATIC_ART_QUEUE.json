@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "sourceSha256": "bcd2285c457a13b9e3cba4b806ad828170bc94cbd64090d04324d9b919552b5a",
+  "sourceSha256": "eae6d1eba32947c595a4b613e3ef7dd011580935521fcd9bea3f09520d80ef31",
   "style": "Horizontal circular floating cutaway diorama, realistic cinematic miniature, crisp cyan and gold rim lighting, centered composition, solid #050811 background. No flags, national symbols, logos or text. Preserve the source setting and era. No weapons or violent action. Require human source and flag review.",
   "note": "Source descriptions are context only. Author a safe, specific visual concept before generation. No job is approved.",
   "jobs": [
@@ -1519,7 +1519,7 @@
       "sourceUrl": "https://en.wikipedia.org/wiki/Thor:_Ragnarok#Plot",
       "detail": "Hela dismisses a replica",
       "location": "Vault",
-      "status": "DIRECTION_REQUIRED",
+      "status": "CANDIDATE_HELD",
       "blockReason": null
     },
     {
@@ -1673,8 +1673,8 @@
       "sourceUrl": "https://en.wikipedia.org/wiki/Black_Panther_(film)#Plot",
       "detail": "Klaue recognizes Ross",
       "location": "Casino",
-      "status": "CANDIDATE_HELD",
-      "blockReason": null
+      "status": "MANUAL_REVIEW",
+      "blockReason": "IMAGE_GENERATION_SAFETY_REJECTED_NO_RETRY"
     },
     {
       "eventId": "w18-s4",
