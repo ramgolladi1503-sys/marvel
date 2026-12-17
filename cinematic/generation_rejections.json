@@ -2,6 +2,7 @@
   "version": 1,
   "note": "Worker-reported image-generation safety rejections. Do not retry or rephrase these requests. This is separate from source policy exclusions.",
   "eventIds": [
+    "w10-8",
     "w21-2",
     "w21-s2",
     "w25-s1",
