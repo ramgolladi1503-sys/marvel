@@ -1,13 +1,13 @@
 {
   "scope": "Additional private studies. Hashes bind local files at indexing time. Stored browser evidence is not rerun by this index.",
-  "studyRevisions": 32,
+  "studyRevisions": 33,
   "uniqueEvents": 20,
   "approved": 0,
   "sharedFiles": {
     "interaction.js": "d00a00186e35d4ef5c53c7cce0d53a64789c1adf56287a6f0a04014ba7e3e01b",
-    "interaction_contracts.json": "634ce6d4b19714c5e99ca21bfa70e9d22f266c5311f79ac0c7fbc221a1a4f23b",
+    "interaction_contracts.json": "2c9b8a9c813c92ee30a5fabc732774f03a43b4e6c6c082535e4f796cb5ae59f6",
     "camera_contracts.json": "1435de01e7d2d9c03db2975fb6bf66781cfdcfbd805576a3ae49dd152f7bbb1c",
-    "revisions.json": "88ab5a7c0e2771bdad7e7bfb6af32047bb0f7ebd7354b8c83e3ad1f4b7944eeb"
+    "revisions.json": "6fba1b72ce6790134c5b47396b5ab6da779ed58bbe5ac3a4744c4c1d9012cc15"
   },
   "studies": [
     {
@@ -2746,6 +2746,94 @@
       "interactionAvailable": true
     },
     {
+      "id": "throne-w18-1",
+      "eventId": "w18-1",
+      "status": "HOLD",
+      "limitations": [
+        "Valley and architecture are authored interpretations of inherited terrain",
+        "Grove and terrain are stylized; platform framing and landscape revised",
+        "No coronation actors or ritual action",
+        "Visual approval pending"
+      ],
+      "webglGeometry": {
+        "primitives": 7,
+        "triangles": 25472,
+        "embeddedImages": 0,
+        "normalMappedMaterials": 0
+      },
+      "files": {
+        "source.json": {
+          "sha256": "4b7b3f57e4b92c6eeebd02bb4aaa5d8f2b664fdce633dd0151421fe97845970b",
+          "bytes": 10060
+        },
+        "build.py": {
+          "sha256": "a054d1f2ea431f3d54afea00700a7e3b494637f416ab0c679e4d2b44990e6dfc",
+          "bytes": 5843
+        },
+        "webgl.glb": {
+          "sha256": "a884c026d5482140fec39736224290c718258e5d1f45b1641be6c4f601df8db7",
+          "bytes": 702692
+        },
+        "webgl.json": {
+          "sha256": "9e12db3621ba497789f938ed1929bda01966b3c9017b78cf1cbfcf831eb65038",
+          "bytes": 259
+        },
+        "preview.png": {
+          "sha256": "a7f7215f575c092b0d73e14c5be1563ad2cabc862b8c6852592cbb9fc1873aa2",
+          "bytes": 1805958
+        },
+        "webgl-screenshot.png": {
+          "sha256": "abba303581cc81f6ed189fb9fb4c964d1feceb8bba2df001b6d77ad308b881e5",
+          "bytes": 214763
+        },
+        "webgl-evidence.json": {
+          "sha256": "6b65c36f0723217206b8e92f270b09fcef5f673781cb60253ea5271723c6772d",
+          "bytes": 481
+        },
+        "view.html": {
+          "sha256": "08d7b90ceceddba969f14035e3554f49927843e82434ea1f6650426d8089ec09",
+          "bytes": 991
+        },
+        "view.js": {
+          "sha256": "3aba3d6bdc0d23f3bd5cd63b940c58f83bd17052601162d00ae5b34de3f45d69",
+          "bytes": 3994
+        },
+        "capture.py": {
+          "sha256": "19597caab7dc179ea2fcffb83e1d7774acf40269b9aa436e78a2e28d4814be6e",
+          "bytes": 2404
+        },
+        "throne.blend": {
+          "sha256": "f377d5d1c0bb37ddc335ab9af959f995e6f20b55e61000a379e1bd0eb368e054",
+          "bytes": 242568
+        },
+        "export.py": {
+          "sha256": "8506efaa935c67479e1a487ad3374995dd203b413e1c4ce919282ac25e09e9ec",
+          "bytes": 987
+        },
+        "camera.json": {
+          "sha256": "d6bdf2583bddda9d4b2df70b03cc87718c6aed8a58bf0093e33a1a09d92e606c",
+          "bytes": 480
+        },
+        "captures/throne-w18-1/manifest.json": {
+          "sha256": "53869d2e3c38a427700ec08e4b5149ba2ac4eea618a70195925d8c64361f9ea3",
+          "bytes": 2500
+        },
+        "captures/throne-w18-1/01.png": {
+          "sha256": "abba303581cc81f6ed189fb9fb4c964d1feceb8bba2df001b6d77ad308b881e5",
+          "bytes": 214763
+        },
+        "captures/throne-w18-1/02.png": {
+          "sha256": "47475c0da6b5fabd1a8a0a63b9c07388f51b8a7a9d893901c6632049b3660805",
+          "bytes": 294762
+        },
+        "captures/throne-w18-1/03.png": {
+          "sha256": "73c8aef15fbf3abbe435677df2dd8fe09ad6d9c805571b5ed2ab1e794a288bfa",
+          "bytes": 318438
+        }
+      },
+      "interactionAvailable": true
+    },
+    {
       "id": "wakanda-w18-1",
       "eventId": "w18-1",
       "status": "HOLD",
@@ -3098,6 +3186,7 @@
           "bytes": 468737
         }
       },
+      "supersededBy": "throne-w18-1",
       "interactionAvailable": false
     },
     {

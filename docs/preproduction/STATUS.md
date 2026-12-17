@@ -40,3 +40,5 @@ Screen 33 restores a saved camera frame within the current study session. Screen
 The held outreach study w18-11 now uses a low-rise Oakland community exterior with masonry, glazing, courtyard planting and an entrance inspection point. The source specifies Oakland outreach. The building design and performances remain unverified.
 
 The held Wakanda opening revision r4 adds 8,968 rooted meadow tufts to the editable scene and GLB. Browser rendering and camera checks passed. The throne scene and reference-quality finish remain unverified.
+
+The w18-1 throne hall now provides an additional editable ceremonial setting and browser evidence. The preceding valley revision remains preserved. The hall is interpretive, with character performance and the exterior-to-interior transition still held.

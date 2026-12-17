@@ -261,6 +261,21 @@
       "next": "w61-s2",
       "links": []
     },
+    "throne-w18-1": {
+      "eventId": "w18-1",
+      "sourceSha256": "4b7b3f57e4b92c6eeebd02bb4aaa5d8f2b664fdce633dd0151421fe97845970b",
+      "next": "w18-2",
+      "links": [
+        {
+          "target": "w18-2",
+          "title": "Black Panther (film)",
+          "gate": "current_title_permission",
+          "relationship": "next_in_recap",
+          "study": null,
+          "status": "UNAVAILABLE"
+        }
+      ]
+    },
     "wakanda-w18-1": {
       "eventId": "w18-1",
       "sourceSha256": "6692b0d0c06338cd15f4f8d5ada0a48dfa5b77f979578392365e6308687fcd62",

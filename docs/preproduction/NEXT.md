@@ -48,3 +48,5 @@ Run `studies/test_scene_routes.py` with Playwright to verify the declared New Yo
 For w18-11, verify the Oakland outreach location and source-specified participants before developing performance staging. The community exterior is interpretive and remains held.
 
 Review r4 against the opening reference. The added meadow geometry improves surface detail, while the throne setting and character staging still require source review.
+
+For w18-1, connect the valley and throne studies with a reviewed transition and source-specific character staging. Validate the hall design against the shooting Bible before promotion.
