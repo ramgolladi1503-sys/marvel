@@ -1,0 +1,57 @@
+{
+  "status": "PASS_WITH_LIMITATIONS",
+  "pdf": "docs/preproduction/MASTER_STORYBOARD.pdf",
+  "buildCommand": "python3 cinematic/build_master_storyboard_pdf.py",
+  "renderTool": "Google Chrome headless --print-to-pdf",
+  "pypdfVersion": "6.16.2",
+  "fileBytes": 79483609,
+  "sha256": "56930ef9061ad365f069d507a6e66f402456d8173156ecead8b12e470c4accb9",
+  "pageCount": 4300,
+  "sourceSnapshot": {
+    "masterStoryboardSha256": "2e65a79fd4739139e6ff708ba43286136854eb64d887bcfb565c7fe01c04503c",
+    "paths": 205,
+    "events": 2139
+  },
+  "textChecks": {
+    "coverTitle": true,
+    "coverEventCount": true,
+    "sampleEventId": true,
+    "sampleEventPermissionLabel": true,
+    "sampleEventNotApproved": true,
+    "sampleNeutralSlateEvent": true,
+    "neutralSlateLabel": true,
+    "neutralSlatePage": 73,
+    "screen36Found": true,
+    "screen36OutgoingEdgeIds": {
+      "36-01": true,
+      "36-02": true,
+      "36-03": true
+    },
+    "screen36EdgesComplete": true,
+    "allDeclaredTransitions": 107,
+    "all36ScreenAppendixLabelsPresent": true,
+    "all107TransitionIdsPresent": true,
+    "screenAppendixPagesScanned": 160,
+    "transitionIdsMissing": []
+  },
+  "imageChecks": {
+    "uniqueRenderedThumbnailInputs": 1254,
+    "masterNeutralSlateTreatmentCount": 901,
+    "characterReferenceEventsPresent": 0,
+    "sampleEmbeddedImagePage": 3,
+    "sampleEmbeddedImageFormat": "JPEG",
+    "sampleEmbeddedImageSize": [
+      360,
+      203
+    ],
+    "finalScreenPageEmbeddedImages": 2,
+    "note": "Chrome headless rendered PDF; pypdf extracted an embedded image and Pillow decoded it. Builder reported 1,254 unique rendered thumbnail inputs."
+  },
+  "limitations": [
+    "No approval is represented; source details remain permission-gated.",
+    "901 neutral slate treatments are explicitly labeled not event artwork and review required.",
+    "PDF thumbnail resolution is at most 360x220; full assets remain linked in source records.",
+    "No character reference/state blocks were present in the current master JSON snapshot; builder supports future characterReferences/characterState/characters and assetStateNotes/assetStates fields.",
+    "The complete image-object census and full-document text extraction were not run."
+  ]
+}

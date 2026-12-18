@@ -1,0 +1,331 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-18T07:01:37+05:30",
+  "status": "PASS",
+  "preproductionComplete": false,
+  "acceptance": "FOUNDER_REVIEW_REQUIRED",
+  "currentCheckpoint": {
+    "branch": "preprod/visual-wave-09-20261217",
+    "commit": "aaf9994f60e675c08095d689dd2bc50908f083db"
+  },
+  "counts": {
+    "paths": 205,
+    "events": 2139,
+    "panelSlots": 6417,
+    "eventsWithHeldImageCandidates": 1182,
+    "imageCandidateRecords": 1227,
+    "eventsWithoutIndexedImage": 957,
+    "neutralSlatesNotCountedAsArt": 901,
+    "eventsWithoutImageOrSlate": 56,
+    "manualEditorialReview": 46,
+    "generationBlocked": 8,
+    "safetyNoRetry": 2,
+    "eventsWithNeutralTreatmentLink": 901,
+    "approvedImages": 0,
+    "approvedPanels": 0,
+    "cameraCueEntries": 2139,
+    "cameraProposedReviewRequired": 493,
+    "cameraSourceClarificationRequired": 1646,
+    "soundCueEntries": 2139,
+    "screens": 36,
+    "transitions": 107,
+    "artQueue": {
+      "MANUAL_REVIEW": 1494,
+      "CANDIDATE_HELD": 197
+    },
+    "eligibleImageJobs": 0,
+    "directionRequiredJobs": 0,
+    "candidateHeldQueueRows": 197
+  },
+  "sourceHashes": {
+    "sourceAtlas": "0fd87e363cf4fa979a91b217783dd84f76c14e4e3deab9a96b0dddecbc072f45",
+    "sceneContracts": "fc720a899f5af9b02560a5c980d8ee314e7e271931b19e1f16c804b65aae6ed0",
+    "cinematicIndex": "9e46882eda104f370ef53537d7124dab36a8d71f0292586f1895a931092e2501",
+    "cinematicStoryboard": "22dcaa6ba7eb2b2d4fadfaa25572afd67715b1314baf6c8bf4b4fcef81fc1955",
+    "cinematicDirector": "7cbfb5aca85883080647e5a784d07f8bc2c113a0f9459df1db7eeaa221d64f48",
+    "neutralSlates": "8f83ea0f1cbe5ec5f1ae80286b8899619661b9a860fd2ca7ab6bc20fa902623c",
+    "artQueue": "a95e999f37f28adeaf99a86097f0a52db150cd8c562ab6c96b0d36149e1ff0cd",
+    "screenManifest": "a63c6860888d6d87961df273444c040645c5546eef97e2eccefc42537b78af46",
+    "screenStudies": "bf90e2c72d77806bacec9c09ec93b0487f7eba149083251d5724f2496f4e6d75",
+    "transitions": "98313afe2c5f5f6d68ee11f9da519464df147716ecbc89f4d9ea7d93c033f0d4"
+  },
+  "artifactHashes": {
+    "masterStoryboardJson": {
+      "path": "docs/preproduction/MASTER_STORYBOARD.json",
+      "sha256": "2e65a79fd4739139e6ff708ba43286136854eb64d887bcfb565c7fe01c04503c",
+      "bytes": 16785251
+    },
+    "masterStoryboardMarkdown": {
+      "path": "docs/preproduction/MASTER_STORYBOARD.md",
+      "sha256": "d0607229167a46f277e0b8684b383420e926378a5a86057f2f42765f7671934a",
+      "bytes": 6844715
+    },
+    "masterStoryboardHtml": {
+      "path": "docs/preproduction/MASTER_STORYBOARD.html",
+      "sha256": "8650dfc50493ead3be81e6c827255e74c9eee3606d2e6d136d8359940a943717",
+      "bytes": 16056
+    },
+    "masterStoryboardPdf": {
+      "path": "docs/preproduction/MASTER_STORYBOARD.pdf",
+      "sha256": "56930ef9061ad365f069d507a6e66f402456d8173156ecead8b12e470c4accb9",
+      "bytes": 79483609
+    },
+    "imageManifest": {
+      "path": "docs/preproduction/IMAGE_MANIFEST.csv",
+      "sha256": "ce5602b554019b02f0515e2ecd40936d9e6c80b2d818ae52511128256582faf0",
+      "bytes": 2516754
+    },
+    "cameraCues": {
+      "path": "docs/preproduction/CAMERA_CUES.json",
+      "sha256": "94102b9230aaaa88392328c89b6a1ecf63536dc3865dd4241043fe76775cf8fd",
+      "bytes": 2970797
+    },
+    "soundCues": {
+      "path": "docs/preproduction/SOUND_CUES.json",
+      "sha256": "1e17561604571babc16fb4701cfe7da03c30e131017f0fcec4dce02755ea86c3",
+      "bytes": 5907443
+    },
+    "storyGraph": {
+      "path": "docs/preproduction/STORY_GRAPH.json",
+      "sha256": "6d887f330237be7b0e960ad5f5b69aebfb205386b8b1bb9c024c58075750ef39",
+      "bytes": 516859
+    },
+    "htmlBrowserEvidence": {
+      "path": "docs/preproduction/MASTER_STORYBOARD_HTML_QA.json",
+      "sha256": "c3d3432049393442a65320300835ab2dd3ff407a8ca3094d8f460fea97e13362",
+      "bytes": 2665
+    },
+    "pdfBuildEvidence": {
+      "path": "docs/preproduction/MASTER_STORYBOARD_PDF_QA.json",
+      "sha256": "430cb9a86ddb935194845b231dc9db0391541bd8d103a275c45af69a60bc595f",
+      "bytes": 2081
+    }
+  },
+  "checks": {
+    "canonical_event_count": {
+      "status": "PASS",
+      "evidence": {
+        "sourceAtlasEvents": 2139,
+        "expected": 2139
+      }
+    },
+    "contracts_cover_all_events": {
+      "status": "PASS",
+      "evidence": {
+        "contractRecords": 2139,
+        "missing": [],
+        "extra": []
+      }
+    },
+    "cinematic_index_covers_all_events": {
+      "status": "PASS",
+      "evidence": {
+        "indexedEvents": 2139,
+        "missing": [],
+        "extra": []
+      }
+    },
+    "master_json_covers_all_events": {
+      "status": "PASS",
+      "evidence": {
+        "masterEvents": 2139,
+        "missing": [],
+        "extra": []
+      }
+    },
+    "event_scene_contract_fields": {
+      "status": "PASS",
+      "evidence": {
+        "fieldErrorCounts": {}
+      }
+    },
+    "camera_cues_cover_all_events": {
+      "status": "PASS",
+      "evidence": {
+        "cameraEntries": 2139,
+        "missing": [],
+        "extra": []
+      }
+    },
+    "camera_cues_have_required_fields": {
+      "status": "PASS",
+      "evidence": {
+        "invalidFields": 0,
+        "sample": []
+      }
+    },
+    "sound_cues_cover_all_events": {
+      "status": "PASS",
+      "evidence": {
+        "soundEntries": 2139,
+        "missing": [],
+        "extra": []
+      }
+    },
+    "sound_cues_have_required_fields": {
+      "status": "PASS",
+      "evidence": {
+        "invalidFields": 0,
+        "sample": []
+      }
+    },
+    "story_graph_path_coverage": {
+      "status": "PASS",
+      "evidence": {
+        "paths": 205,
+        "expected": 205
+      }
+    },
+    "story_graph_event_coverage": {
+      "status": "PASS",
+      "evidence": {
+        "uniqueGraphEvents": 2139,
+        "missing": []
+      }
+    },
+    "story_graph_timeline_integrity": {
+      "status": "PASS",
+      "evidence": {
+        "errors": 0,
+        "sample": []
+      }
+    },
+    "image_manifest_all_events": {
+      "status": "PASS",
+      "evidence": {
+        "rows": 3085,
+        "uniqueEvents": 2139,
+        "missing": []
+      }
+    },
+    "image_manifest_assets_and_hashes": {
+      "status": "PASS",
+      "evidence": {
+        "candidateRows": 1227,
+        "neutralSlateRows": 901,
+        "missingImageRows": 957,
+        "imageHashesChecked": 1227,
+        "slateHashesChecked": 901,
+        "errors": 0,
+        "sample": []
+      }
+    },
+    "all_event_image_approvals_remain_unapproved": {
+      "status": "PASS",
+      "evidence": {
+        "eventImagesApproved": 0,
+        "panelsApproved": 0
+      }
+    },
+    "screen_appendix_coverage": {
+      "status": "PASS",
+      "evidence": {
+        "manifestScreens": 36,
+        "studyScreens": 36
+      }
+    },
+    "transition_appendix_coverage": {
+      "status": "PASS",
+      "evidence": {
+        "transitions": 107,
+        "uniqueIds": 107
+      }
+    },
+    "html_browser_review": {
+      "status": "PASS",
+      "evidence": {
+        "htmlExists": true,
+        "evidenceExists": true,
+        "evidenceStatus": "PASS",
+        "evidence": {
+          "storySelection205": true,
+          "candidateImageLoaded": true,
+          "permissionGatedDefault": true,
+          "eventNext": true,
+          "eventPrevious": true,
+          "permissionReveal": true,
+          "cameraSoundVisible": true,
+          "branchNavigation": true,
+          "neutralSlateSeparate": true,
+          "screenAppendix": true,
+          "mobileLayout": true
+        }
+      }
+    },
+    "pdf_render_and_content": {
+      "status": "PASS",
+      "evidence": {
+        "pdfExists": true,
+        "pageCount": 4300,
+        "evidenceStatus": "PASS_WITH_LIMITATIONS",
+        "evidence": {
+          "status": "PASS_WITH_LIMITATIONS",
+          "pdf": "docs/preproduction/MASTER_STORYBOARD.pdf",
+          "buildCommand": "python3 cinematic/build_master_storyboard_pdf.py",
+          "renderTool": "Google Chrome headless --print-to-pdf",
+          "pypdfVersion": "6.16.2",
+          "fileBytes": 79483609,
+          "sha256": "56930ef9061ad365f069d507a6e66f402456d8173156ecead8b12e470c4accb9",
+          "pageCount": 4300,
+          "sourceSnapshot": {
+            "masterStoryboardSha256": "2e65a79fd4739139e6ff708ba43286136854eb64d887bcfb565c7fe01c04503c",
+            "paths": 205,
+            "events": 2139
+          },
+          "textChecks": {
+            "coverTitle": true,
+            "coverEventCount": true,
+            "sampleEventId": true,
+            "sampleEventPermissionLabel": true,
+            "sampleEventNotApproved": true,
+            "sampleNeutralSlateEvent": true,
+            "neutralSlateLabel": true,
+            "neutralSlatePage": 73,
+            "screen36Found": true,
+            "screen36OutgoingEdgeIds": {
+              "36-01": true,
+              "36-02": true,
+              "36-03": true
+            },
+            "screen36EdgesComplete": true,
+            "allDeclaredTransitions": 107
+          },
+          "imageChecks": {
+            "uniqueRenderedThumbnailInputs": 1254,
+            "masterNeutralSlateTreatmentCount": 901,
+            "characterReferenceEventsPresent": 0,
+            "sampleEmbeddedImagePage": 3,
+            "sampleEmbeddedImageFormat": "JPEG",
+            "sampleEmbeddedImageSize": [
+              360,
+              203
+            ],
+            "finalScreenPageEmbeddedImages": 2,
+            "note": "Chrome headless rendered PDF; pypdf extracted an embedded image and Pillow decoded it. Builder reported 1,254 unique rendered thumbnail inputs."
+          },
+          "limitations": [
+            "No approval is represented; source details remain permission-gated.",
+            "901 neutral slate treatments are explicitly labeled not event artwork and review required.",
+            "PDF thumbnail resolution is at most 360x220; full assets remain linked in source records.",
+            "No character reference/state blocks were present in the current master JSON snapshot; builder supports future characterReferences/characterState/characters and assetStateNotes/assetStates fields.",
+            "The complete image-object census and full-document text extraction were not run."
+          ]
+        },
+        "minimumPages": 2381
+      }
+    }
+  },
+  "errors": [],
+  "openGates": [
+    "All existing images are unapproved or held; founder visual acceptance is pending.",
+    "957 events have no indexed scene image; 901 have a neutral slate pending review and 56 need editorial resolution or remain blocked.",
+    "Camera direction is proposed/clarification-required; semantic visual locators and production timing are not certified.",
+    "Sound cues are specifications/studies only; 37 event score studies and 13 held environment studies remain unapproved.",
+    "Rights, likeness clearance, canonical visual fidelity and release readiness remain unresolved."
+  ],
+  "limits": [
+    "The source pointers are Bible page and plot URL references, not film timecodes.",
+    "Three panel records can reuse one image and do not count as independent shots.",
+    "This package does not build the final website, WebGL scenes or finished audio."
+  ]
+}

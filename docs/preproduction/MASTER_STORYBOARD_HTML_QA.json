@@ -1,0 +1,75 @@
+{
+  "status": "PASS",
+  "browser": {
+    "name": "Google Chrome",
+    "version": "159.0.8154.112",
+    "headless": true
+  },
+  "viewports": {
+    "desktop": {
+      "width": 1440,
+      "height": 900
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "documentScrollWidth": 390
+    }
+  },
+  "checks": {
+    "storySelection205": true,
+    "candidateImageLoaded": true,
+    "permissionGatedDefault": true,
+    "eventNext": true,
+    "eventPrevious": true,
+    "permissionReveal": true,
+    "cameraSoundVisible": true,
+    "branchNavigation": true,
+    "neutralSlateSeparate": true,
+    "screenAppendix": true,
+    "mobileLayout": true
+  },
+  "observed": {
+    "storyOptions": 205,
+    "initialEventsInStory": 18,
+    "imageNaturalWidth": 1672,
+    "previousEventState": "W1 \u00b7 RECAP \u00b7 1",
+    "nextEventState": "W1 \u00b7 RECAP \u00b7 2",
+    "branchNavigationState": "W3 \u00b7 RECAP \u00b7 1",
+    "screenStates": 36,
+    "declaredTransitions": 107,
+    "transitionsFromScreen01": 2,
+    "neutralSlateNaturalWidth": 1600,
+    "neutralSlateLabel": "NEUTRAL PRODUCTION SLATE \u00b7 NEUTRAL_SLATE_ONLY_REVIEW_REQUIRED \u00b7 excluded from scene-art coverage",
+    "imageMediaResponses": [
+      {
+        "status": 200,
+        "url": "http://127.0.0.1:59654/docs/preproduction/cinematic-art/stark/diorama/w1-1.png"
+      },
+      {
+        "status": 200,
+        "url": "http://127.0.0.1:59654/docs/preproduction/cinematic-art/stark/diorama/w1-2-horizontal.png"
+      },
+      {
+        "status": 200,
+        "url": "http://127.0.0.1:59654/docs/preproduction/cinematic-art/stark/diorama/w3-1.png"
+      },
+      {
+        "status": 200,
+        "url": "http://127.0.0.1:59654/docs/preproduction/neutral-slates/w3-9.svg"
+      }
+    ]
+  },
+  "errors": {
+    "page": [],
+    "console": [],
+    "http": []
+  },
+  "sourceSha256": {
+    "docs/preproduction/MASTER_STORYBOARD.html": "8650dfc50493ead3be81e6c827255e74c9eee3606d2e6d136d8359940a943717",
+    "docs/preproduction/MASTER_STORYBOARD.json": "2e65a79fd4739139e6ff708ba43286136854eb64d887bcfb565c7fe01c04503c",
+    "docs/preproduction/SCREEN_STUDIES.json": "bf90e2c72d77806bacec9c09ec93b0487f7eba149083251d5724f2496f4e6d75",
+    "docs/preproduction/TRANSITIONS.json": "98313afe2c5f5f6d68ee11f9da519464df147716ecbc89f4d9ea7d93c033f0d4"
+  },
+  "scope": "Chrome browser verification of local data binding, story/event navigation, image and neutral-slate presentation, permission reveal, camera/sound fields, screen/transition appendix, and responsive width. Does not certify story accuracy, rights, image approval, audio quality, WebGL motion, production readiness, or founder approval."
+}
