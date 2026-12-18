@@ -1,8 +1,8 @@
 # Loreverse pre-production status
 
-**Status: PASS structural validation; founder review and source/rights gates remain open. This is a private illustrated storyboard package, not the final website.**
+**Status: FAIL structural validation; founder review and source/rights gates remain open. This is a private illustrated storyboard package, not the final website.**
 
-Checkpoint: `preprod/visual-wave-09-20261217` at `612a5486d065fa0d0c3b3e6dfec022882191ee99`. Generated 2026-12-18T07:46:51+05:30.
+Checkpoint: `preprod/visual-wave-09-20261217` at `78b66eea6a7884318359d6cdf2bc6f28c3443137`. Generated 2026-12-18T08:09:05+05:30.
 
 ## Coverage
 
@@ -11,12 +11,12 @@ Checkpoint: `preprod/visual-wave-09-20261217` at `612a5486d065fa0d0c3b3e6dfec022
 | Story paths | 205 |
 | Source event contracts | 2139 |
 | Required storyboard panel slots | 6417 |
-| Events with held image candidates | 1182 |
-| Image candidate records, including alternatives | 1227 |
-| Events without indexed scene images | 957 |
+| Events with held image candidates | 1180 |
+| Image candidate records, including alternatives | 1224 |
+| Events without indexed scene images | 959 |
 | Separate neutral production slates; not scene art | 901 |
-| Events with neither scene image nor slate | 56 |
-| Manual editorial/source clarification | 45 |
+| Events with neither scene image nor slate | 58 |
+| Manual editorial/source clarification | 47 |
 | Explicitly blocked | 8 |
 | Safety no-retry | 3 |
 | Camera cue records | 2139 |
@@ -26,7 +26,7 @@ Checkpoint: `preprod/visual-wave-09-20261217` at `612a5486d065fa0d0c3b3e6dfec022
 | Website screen states / transitions | 36 / 107 |
 | Approved images / panels | 0 / 0 |
 
-The current image queue has 0 generation-ready jobs and 0 direction-required jobs. 197 queue rows are already held candidates; they are not counted as new event coverage. Unresolved source, safety and R15 slate-only restrictions were not bypassed. No additional image was counted as coverage in this batch; the w46-s4 revision was excluded after independent review and remains archived outside the index.
+The current image queue has 1 generation-ready jobs and 0 direction-required jobs. 198 queue rows are already held candidates; they are not counted as new event coverage. Unresolved source, safety and R15 slate-only restrictions were not bypassed. No additional image was counted as coverage in this batch; the w46-s4 revision was excluded after independent review and remains archived outside the index.
 
 ## Deliverables
 

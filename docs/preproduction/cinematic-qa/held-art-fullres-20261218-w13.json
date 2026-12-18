@@ -1,0 +1,141 @@
+{
+  "schemaVersion": 1,
+  "status": "PARTIAL_REVIEW",
+  "date": "2026-12-18",
+  "reviewMethod": "Original full-resolution files opened and visually inspected individually; manifest/source hashes and dimensions independently verified.",
+  "scope": {
+    "requestedEvents": [
+      "w13-1",
+      "w13-2",
+      "w13-3",
+      "w13-4",
+      "w13-5",
+      "w13-6",
+      "w13-7",
+      "w13-8"
+    ],
+    "inspectedEvents": 7,
+    "pendingEvents": [
+      "w13-6"
+    ]
+  },
+  "findings": [
+    {
+      "eventId": "w13-1",
+      "sourceDetail": "Lagos blast kills civilians",
+      "sourceDetailSha256": "768eb1b5cfde26802180183b6a00c1c0326407d721e407e02e86a3410fff9987",
+      "path": "docs/preproduction/cinematic-art/stark/diorama/w13-1-horizontal.png",
+      "imageSha256": "52f9cf86a4a42a6ada0f10de5b0bd11a110d150690332fe2238fd61c5849b38b",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "fullResolutionPixelInspection": true,
+      "visualFinding": "A man and woman walk beside a Lagos market/road scene with street vendors and vehicles. The cyan/gold circular cutaway treatment is present. No visible flag, national emblem, logo, or readable text. It does not depict the source beat’s civilian deaths or blast; event-defining action is absent.",
+      "recommendation": "EXCLUDE",
+      "approval": "NONE"
+    },
+    {
+      "eventId": "w13-2",
+      "sourceDetail": "Governments demand oversight",
+      "sourceDetailSha256": "78d1b055d18e94f4e4e20bcdd2a5792fd30bb9a949c65493aa9f660e0204803f",
+      "path": "docs/preproduction/cinematic-art/worlds/diorama/oversight-diplomacy.png",
+      "imageSha256": "71560734c07d56fe33a01bfe92f63c9048b4f7b8008a448851e34ded69c7b0a4",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "fullResolutionPixelInspection": true,
+      "visualFinding": "A woman speaks to suited officials around a boardroom table, with city windows behind them. Circular cyan/gold platform is present. No visible flag, national emblem, logo, or readable text. The oversight meeting concept is source-aligned at a broad level; exact participants, venue, and likeness remain unverified.",
+      "recommendation": "HOLD",
+      "approval": "NONE"
+    },
+    {
+      "eventId": "w13-3",
+      "sourceDetail": "Steve refuses to sign",
+      "sourceDetailSha256": "cce987c59ad497215cb7b0ad2b0432e800cd4284905520970e79a88be2583511",
+      "path": "docs/preproduction/cinematic-art/stark/diorama/w13-3-horizontal.png",
+      "imageSha256": "a036c436484565e3a4a805d56cc4f7f2f8590c070002ab7d1d8c312ce88deae0",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "fullResolutionPixelInspection": true,
+      "visualFinding": "A blond man stands thoughtfully beside an empty conference table with papers. Circular cyan/gold platform is present. No visible flag, national emblem, logo, or readable text. Refusal/signing is not legible: no clear refusal gesture or document action.",
+      "recommendation": "HOLD",
+      "approval": "NONE"
+    },
+    {
+      "eventId": "w13-4",
+      "sourceDetail": "Zemo frames Bucky",
+      "sourceDetailSha256": "517b9de4d5d5bc42e4766f45bcf3ba5d222e081bf6cfc71edc2b1911f1c70754",
+      "path": "docs/preproduction/cinematic-art/stark/diorama/w13-4-horizontal.png",
+      "imageSha256": "e5f083159924c22cafb6afabb3d3907f9908a336e6ae1501c485b77bf71392d6",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "fullResolutionPixelInspection": true,
+      "visualFinding": "Two men sit across a table in a domestic apartment. A circular platform edge is present but lighting/ground style is subdued relative to the locked cyan/gold diorama target. No visible flag, national emblem, logo, or readable text. It does not show Bucky being framed or evidence being planted.",
+      "recommendation": "EXCLUDE",
+      "approval": "NONE"
+    },
+    {
+      "eventId": "w13-5",
+      "sourceDetail": "T’Challa pursues Bucky",
+      "sourceDetailSha256": "cbf4dfa79022bd1029cb18effa481c00a259d1ace8718344dd41338fe76f52ac",
+      "path": "docs/preproduction/cinematic-art/stark/diorama/w13-5-horizontal.png",
+      "imageSha256": "e87610ddf62655e3c8e51782ccbc89cada07f1842d6e9c90ae24e5d566301c71",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "fullResolutionPixelInspection": true,
+      "visualFinding": "A suited man stands on a high balcony overlooking a European city at night. Circular cyan/gold platform is present. No visible flag, national emblem, logo, or readable text. It depicts a passive overlook rather than T’Challa pursuing Bucky.",
+      "recommendation": "EXCLUDE",
+      "approval": "NONE"
+    },
+    {
+      "eventId": "w13-7",
+      "sourceDetail": "Steve intervenes",
+      "sourceDetailSha256": "6d6cc8320222c0dd0dcb084d2f7e2eaad179e3006cfdefad2837950899a280b9",
+      "path": "docs/preproduction/cinematic-art/stark/diorama/w13-7-horizontal.png",
+      "imageSha256": "b5239dcf80b061332da6945a8cf3af8e037bb656aa62650c7eb9e1bee2406607",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "fullResolutionPixelInspection": true,
+      "visualFinding": "Three people converse in a bright institutional hallway. Circular cyan/gold platform is present. No visible flag, national emblem, logo, or readable text. It does not show Steve intervening in a source-specific conflict or action.",
+      "recommendation": "EXCLUDE",
+      "approval": "NONE"
+    },
+    {
+      "eventId": "w13-8",
+      "sourceDetail": "Teams clash at Leipzig",
+      "sourceDetailSha256": "9782210dad7a2dc29fc44c2a5c3ff7d120066917e8d9bea825e0c73676f8901d",
+      "path": "docs/preproduction/cinematic-art/stark/diorama/w13-8-horizontal.png",
+      "imageSha256": "7c333c6d4b65e9f9857cf79d7f52dc0029f6e553e527703b7fcdc5a01f123910",
+      "dimensions": [
+        1774,
+        887
+      ],
+      "fullResolutionPixelInspection": true,
+      "visualFinding": "An empty airport runway and terminal with aircraft. Circular cyan/gold cutaway platform is present. No visible flag, national emblem, logo, or readable text. The teams and clash in the source beat are absent.",
+      "recommendation": "EXCLUDE",
+      "approval": "NONE"
+    }
+  ],
+  "pending": [
+    {
+      "eventId": "w13-6",
+      "sourceDetail": "Zemo triggers conditioning",
+      "path": "docs/preproduction/cinematic-art/stark/diorama/w13-6-horizontal.png",
+      "reason": "Pixel review not completed; no visual conclusion."
+    }
+  ],
+  "limitations": [
+    "This report is not founder approval, rights clearance, source fidelity approval, or an index change.",
+    "Recommended EXCLUDE rows remain unchanged in the canonical image map/manifest until parent review."
+  ]
+}

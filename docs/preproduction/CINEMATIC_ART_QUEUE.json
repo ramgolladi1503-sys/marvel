@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "sourceSha256": "9e46882eda104f370ef53537d7124dab36a8d71f0292586f1895a931092e2501",
+  "sourceSha256": "68647acaa1a66736bc1ad24a36728701322991c08185c0586d1c46687888e6f0",
   "style": "Horizontal circular floating cutaway diorama, realistic cinematic miniature, crisp cyan and gold rim lighting, centered composition, solid #050811 background. No flags, national symbols, logos or text. Preserve the source setting and era. No weapons or violent action. Require human source and flag review.",
   "note": "Source descriptions are context only. Author a safe, specific visual concept before generation. No job is approved.",
   "jobs": [
@@ -11,6 +11,39 @@
       "sourcePage": 52,
       "sourceUrl": "https://en.wikipedia.org/wiki/WandaVision#Episodes",
       "detail": "Agents identify residents",
+      "location": "Location not supplied in source beat",
+      "status": "MANUAL_REVIEW",
+      "blockReason": "R15_NEUTRAL_SLATE_ONLY: Neutral production slate only; no location geometry or camera path asserted."
+    },
+    {
+      "eventId": "w1-1",
+      "unit": "w1",
+      "title": "Iron Man (2008 film)",
+      "sourcePage": 11,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Iron_Man_(2008_film)#Plot",
+      "detail": "Convoy ambush wounds Tony",
+      "location": "Afghanistan road / convoy; build a location-specific roadside set, not the generic airfield.",
+      "status": "ART_REQUIRED",
+      "blockReason": null
+    },
+    {
+      "eventId": "w1-2",
+      "unit": "w1",
+      "title": "Iron Man (2008 film)",
+      "sourcePage": 11,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Iron_Man_(2008_film)#Plot",
+      "detail": "Yinsen fits an electromagnet",
+      "location": "Afghanistan · Captivity cave",
+      "status": "CANDIDATE_HELD",
+      "blockReason": null
+    },
+    {
+      "eventId": "w1-3",
+      "unit": "w1",
+      "title": "Iron Man (2008 film)",
+      "sourcePage": 11,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Iron_Man_(2008_film)#Plot",
+      "detail": "Raza demands a missile",
       "location": "Location not supplied in source beat",
       "status": "MANUAL_REVIEW",
       "blockReason": "R15_NEUTRAL_SLATE_ONLY: Neutral production slate only; no location geometry or camera path asserted."

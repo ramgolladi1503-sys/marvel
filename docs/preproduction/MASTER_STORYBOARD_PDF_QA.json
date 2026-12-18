@@ -4,11 +4,11 @@
   "buildCommand": "python3 cinematic/build_master_storyboard_pdf.py",
   "renderTool": "Google Chrome headless --print-to-pdf",
   "pypdfVersion": "6.16.2",
-  "fileBytes": 79983675,
-  "sha256": "42bed2d61ba3c4b7c6c7e59e170e3f2594c41c1183892634f2d59b5c113aa648",
-  "pageCount": 4382,
+  "fileBytes": 79954955,
+  "sha256": "4178d6368f25e852d1a3cc533255f5aa691db85f389eaa764679e84dac5231e2",
+  "pageCount": 4381,
   "sourceSnapshot": {
-    "masterStoryboardSha256": "64a467b12360781b9ed67a922b843c38e15c21dcc0f2d3d859cec0250170d291",
+    "masterStoryboardSha256": "c3c579e5db73c8a6257c7e1786eabb483b387068ce05f6a68f65bc1f8b152daf",
     "paths": 205,
     "events": 2139
   },
@@ -35,7 +35,7 @@
     "transitionIdsMissing": [],
     "safetyRejectedEventPresent": true,
     "safetyRejectedEventLabel": true,
-    "safetyRejectedEventPage": 602
+    "safetyRejectedEventPage": 601
   },
   "imageChecks": {
     "uniqueRenderedThumbnailInputs": 1254,
@@ -57,6 +57,6 @@
     "No character reference/state blocks were present in the current master JSON snapshot; builder supports future characterReferences/characterState/characters and assetStateNotes/assetStates fields.",
     "The complete image-object census and full-document text extraction were not run.",
     "Refreshed PDF regenerated after recording the w19-2 output-stage safety rejection; direct text search was applied to the revised event page.",
-    "The regenerated PDF explicitly prints imageCoverageException; w19-2 shows SAFETY_NO_RETRY on page 602. All 36 screen labels and 107 transition IDs were verified in normalized text across the final 260 pages."
+    "This regenerated PDF incorporates the three opening-trio fidelity exclusions. It prints w19-2 SAFETY_NO_RETRY on page 601; all 36 screen labels and 107 transition IDs are verified in normalized text."
   ]
 }

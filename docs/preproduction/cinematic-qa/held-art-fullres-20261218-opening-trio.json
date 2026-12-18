@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "inspectionMethod": "Individual full-resolution pixel inspection; SHA-256 and dimensions verified against local image files and IMAGE_MANIFEST.csv.",
+  "date": "2026-12-18",
+  "status": "REVIEW_RECOMMENDATIONS_ONLY",
+  "limitations": [
+    "No production or founder approval is granted.",
+    "No manifest, index, source contract, or image status was changed."
+  ],
+  "findings": [
+    {
+      "eventId": "w1-1",
+      "sourceDetail": "Convoy ambush wounds Tony",
+      "sourceDetailSha256": "8bd7091eac47ccee9b82bc8bac894cb7b30fd39502a7e87868107a50381a1ae7",
+      "image": "docs/preproduction/cinematic-art/stark/diorama/w1-1.png",
+      "imageSha256": "345399b97f0e53873b6e78cf5154de663ef944c74e31bd1567549056c0b96356",
+      "manifestSha256": "345399b97f0e53873b6e78cf5154de663ef944c74e31bd1567549056c0b96356",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "currentStatus": "HOLD_SOURCE_FIDELITY_REVIEW",
+      "review": "A circular floating diorama shows a single SUV on a rocky mountain road at sunset. No convoy, ambush, or visible injury is depicted. No flag, national symbol, logo, or readable text is visible. The image matches the requested cyan/gold rim-lit miniature style but omits the essential source action “Convoy ambush wounds Tony.”",
+      "recommendation": "EXCLUDE",
+      "approval": "NONE"
+    },
+    {
+      "eventId": "w1-2",
+      "sourceDetail": "Yinsen fits an electromagnet",
+      "sourceDetailSha256": "e59244e4b38a221289802dbd186af11b9b1d1aa4823f84ecbae45700e4e8f404",
+      "image": "docs/preproduction/cinematic-art/stark/diorama/w1-2-horizontal.png",
+      "imageSha256": "e8866ea416926bef52dd4acd9c029db2feb5625773d5405e1d542517bc77fc91",
+      "manifestSha256": "e8866ea416926bef52dd4acd9c029db2feb5625773d5405e1d542517bc77fc91",
+      "dimensions": [
+        1597,
+        985
+      ],
+      "currentStatus": "HOLD_SOURCE_FIDELITY_REVIEW",
+      "review": "A floating circular cave diorama shows two men seated facing each other across a small table with a lantern and cups. No electromagnet or fitting action is visible. No flag, national symbol, logo, or readable text is visible. The image matches the rim-lit diorama style but does not depict “Yinsen fits an electromagnet.”",
+      "recommendation": "EXCLUDE",
+      "approval": "NONE"
+    },
+    {
+      "eventId": "w1-3",
+      "sourceDetail": "Raza demands a missile",
+      "sourceDetailSha256": "3018d8c97c6fb132a03a8091a88b7f704c9cb6ae3dd7f3ecf9600c3217b08b2c",
+      "image": "docs/preproduction/cinematic-art/stark/diorama/w1-3-horizontal.png",
+      "imageSha256": "e2934bc8b49ce8aea9b05c74059f95a4f65b74dda917dd239c565b567410dc79",
+      "manifestSha256": "e2934bc8b49ce8aea9b05c74059f95a4f65b74dda917dd239c565b567410dc79",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "currentStatus": "HOLD_SOURCE_FIDELITY_REVIEW",
+      "review": "A circular floating stone-room diorama shows one man standing over a seated man. No missile is visible. No flag, national symbol, logo, or readable text is visible. The image has the cyan/gold rim-lit style, but its location and staging are not source-supported and it omits “Raza demands a missile”; R15 requires a neutral slate for this event.",
+      "recommendation": "EXCLUDE",
+      "approval": "NONE"
+    }
+  ]
+}

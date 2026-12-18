@@ -240,8 +240,10 @@ def validate():
     image_hash_checks = 0
     slate_hash_checks = 0
     candidate_rows = 0
+    excluded_rows = 0
     slate_rows = 0
     missing_rows = 0
+    fidelity_exclusions = {row.get("image"): row for row in read_json("cinematic/fidelity_exclusions.json")}
     for row in manifest_rows:
         eid = row.get("eventId", "")
         rows_by_event[eid].append(row)
@@ -260,6 +262,23 @@ def validate():
                     manifest_errors.append("image-hash:" + eid)
             if row.get("approvalStatus") != "NOT_APPROVED":
                 manifest_errors.append("image-approved-without-evidence:" + eid)
+        elif asset_type == "EXCLUDED_FIDELITY":
+            excluded_rows += 1
+            p = (ROOT / row.get("assetPath", "")).resolve()
+            exclusion = fidelity_exclusions.get(row.get("assetPath"))
+            if not p.is_relative_to(ROOT) or not p.is_file():
+                manifest_errors.append("missing-excluded-image:" + eid)
+            else:
+                image_hash_checks += 1
+                if sha_file(p) != row.get("assetSha256"):
+                    manifest_errors.append("excluded-image-hash:" + eid)
+            if (not exclusion or exclusion.get("eventId") != eid or
+                    exclusion.get("sha256") != row.get("assetSha256")):
+                manifest_errors.append("excluded-image-record-mismatch:" + eid)
+            if row.get("approvalStatus") != "NOT_APPROVED":
+                manifest_errors.append("excluded-image-approved:" + eid)
+            if row.get("countsAsImage") != "false" or row.get("countsAsEventCoverage") != "false":
+                manifest_errors.append("excluded-image-counted-as-coverage:" + eid)
         elif asset_type == "NEUTRAL_SLATE":
             slate_rows += 1
             p = (ROOT / row.get("assetPath", "")).resolve()
@@ -278,7 +297,8 @@ def validate():
     record("image_manifest_all_events", set(rows_by_event) == canonical_ids,
            {"rows": len(manifest_rows), "uniqueEvents": len(rows_by_event), "missing": sorted(canonical_ids - set(rows_by_event))[:15]})
     record("image_manifest_assets_and_hashes", not manifest_errors,
-           {"candidateRows": candidate_rows, "neutralSlateRows": slate_rows,
+           {"candidateRows": candidate_rows, "excludedFidelityRows": excluded_rows,
+            "neutralSlateRows": slate_rows,
             "missingImageRows": missing_rows, "imageHashesChecked": image_hash_checks,
             "slateHashesChecked": slate_hash_checks, "errors": len(manifest_errors),
             "sample": manifest_errors[:20]})
@@ -351,7 +371,7 @@ def validate():
     no_retry = 0
     queue_by_id = {j.get("eventId"): j for j in loaded["artQueue"].get("jobs", [])}
     for eid in missing_no_slate:
-        reason = queue_by_id.get(eid, {}).get("blockReason", "")
+        reason = queue_by_id.get(eid, {}).get("blockReason") or ""
         if "SAFETY_REJECTED_NO_RETRY" in reason:
             no_retry += 1
         elif eid in read_json("cinematic/blocked-scenes.json"):
