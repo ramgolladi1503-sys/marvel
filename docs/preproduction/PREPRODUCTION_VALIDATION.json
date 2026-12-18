@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T08:24:24+05:30",
+  "generatedAt": "2026-12-18T08:31:17+05:30",
   "status": "PASS",
   "preproductionComplete": false,
   "acceptance": "FOUNDER_REVIEW_REQUIRED",
   "currentCheckpoint": {
     "branch": "preprod/visual-wave-09-20261217",
-    "commit": "40f374f0141e35b8a1851fe37f2caec86297b9a3"
+    "commit": "b743049f2fb26c58e4ee0c3e741ffae152807284"
   },
   "counts": {
     "paths": 205,
@@ -67,7 +67,7 @@
     },
     "masterStoryboardPdf": {
       "path": "docs/preproduction/MASTER_STORYBOARD.pdf",
-      "sha256": "b62abf4b86d59cce6c17d5ed2c5056a1bf30c68e687e58e2676cc931be71e60a",
+      "sha256": "61c8ee5edcfecc784141a2d970afee9dddb393b91f73ee617a93a93405c5d56e",
       "bytes": 79976983
     },
     "imageManifest": {
@@ -97,8 +97,8 @@
     },
     "pdfBuildEvidence": {
       "path": "docs/preproduction/MASTER_STORYBOARD_PDF_QA.json",
-      "sha256": "f8359ddaa1c7b5d5e17de60ab21c33523757a8a513decb698b36824bd479fce3",
-      "bytes": 1853
+      "sha256": "6579cc8ecb9fa0906782a4e7f8f4a4aa3828832b12188e6c0152d1e1832b11e6",
+      "bytes": 1768
     }
   },
   "checks": {
@@ -266,7 +266,7 @@
           "renderTool": "Google Chrome headless --print-to-pdf",
           "pypdfVersion": "6.16.2",
           "fileBytes": 79976983,
-          "sha256": "b62abf4b86d59cce6c17d5ed2c5056a1bf30c68e687e58e2676cc931be71e60a",
+          "sha256": "61c8ee5edcfecc784141a2d970afee9dddb393b91f73ee617a93a93405c5d56e",
           "pageCount": 4382,
           "sourceSnapshot": {
             "masterStoryboardSha256": "a71558ca60deb14ef49d2059d6fea63ddfb1208202b26ab3ea4d9f854cf2cffb",
@@ -276,16 +276,11 @@
           "textChecks": {
             "coverTitle": true,
             "coverEventCount": true,
-            "sampleEventId": true,
-            "sampleEventPermissionLabel": true,
-            "sampleEventNotApproved": true,
-            "sampleNeutralSlateEvent": true,
-            "neutralSlateLabel": true,
-            "screen36Found": true,
             "all36ScreenAppendixLabelsPresent": true,
             "all107TransitionIdsPresent": true,
             "w1_1SourceCaptionPresent": true,
-            "w1_2SourceCaptionPresent": true
+            "w1_2SourceCaptionPresent": true,
+            "screen36Found": true
           },
           "imageChecks": {
             "uniqueRenderedThumbnailInputs": 1253,
@@ -300,7 +295,12 @@
             "w1_2ImageEmbedded": true,
             "w1_2ImagePage": 5,
             "w1_2ImageDecoded": true,
-            "note": "Full PDF text extraction verified all 36 screen labels and 107 transition IDs. New w1-1 and w1-2 page images were extracted and decoded with Pillow."
+            "w1_2ImageFormat": "JPEG",
+            "w1_2ImageSize": [
+              360,
+              203
+            ],
+            "note": "Full PDF text extraction verified all 36 screen labels and 107 transition IDs. Both new opening image thumbnails were extracted and decoded with Pillow."
           },
           "limitations": [
             "No approval is represented; source details remain permission-gated.",

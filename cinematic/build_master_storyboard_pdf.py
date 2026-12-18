@@ -5,7 +5,7 @@ Requires Pillow, PyPDF2/pypdf for validation, and Google Chrome's headless PDF p
 All image art is thumbnailed in memory, deduplicated by source path, and embedded as JPEG data.
 """
 from __future__ import annotations
-import argparse, base64, html, json, os, shutil, subprocess, tempfile
+import argparse, base64, html, json, os, signal, subprocess, tempfile
 from pathlib import Path
 from PIL import Image
 
@@ -156,10 +156,32 @@ def main():
     if not a.chrome.exists():raise SystemExit(f'Chrome executable missing: {a.chrome}')
     a.output.parent.mkdir(parents=True,exist_ok=True)
     with tempfile.TemporaryDirectory(prefix='loreverse-master-storyboard-') as td:
-        html_file=Path(td)/'book.html'; profile=Path(td)/'profile'; html_file.write_text(html_doc)
-        cmd=[str(a.chrome),'--headless=new','--disable-gpu','--no-sandbox','--no-pdf-header-footer',f'--user-data-dir={profile}',f'--print-to-pdf={a.output.resolve()}',html_file.resolve().as_uri()]
-        run=subprocess.run(cmd,stdout=subprocess.PIPE,stderr=subprocess.PIPE,text=True,timeout=900)
-        if run.returncode or not a.output.is_file():raise SystemExit(f'Chrome PDF failed rc={run.returncode}: {run.stderr[-3000:]}')
+        html_file=Path(td)/'book.html'; profile=Path(td)/'profile'; render_pdf=Path(td)/'render.pdf'; log_path=Path(td)/'chrome.log'
+        html_file.write_text(html_doc)
+        cmd=[str(a.chrome),'--headless=new','--disable-gpu','--no-sandbox','--no-pdf-header-footer',
+             '--disable-extensions','--disable-background-networking','--disable-component-update',
+             '--disable-sync','--no-first-run',f'--user-data-dir={profile}',
+             f'--print-to-pdf={render_pdf}',html_file.resolve().as_uri()]
+        with log_path.open('wb') as log:
+            proc=subprocess.Popen(cmd,stdin=subprocess.DEVNULL,stdout=subprocess.DEVNULL,stderr=log,
+                                  close_fds=True,start_new_session=True)
+            try:
+                returncode=proc.wait(timeout=900)
+            except subprocess.TimeoutExpired:
+                try:
+                    os.killpg(proc.pid,signal.SIGTERM)
+                    proc.wait(timeout=5)
+                except subprocess.TimeoutExpired:
+                    os.killpg(proc.pid,signal.SIGKILL)
+                    proc.wait()
+                except ProcessLookupError:
+                    proc.wait()
+                detail=log_path.read_bytes()[-3000:].decode('utf-8',errors='replace')
+                raise SystemExit(f'Chrome PDF timed out after 900s; temporary output discarded: {detail}')
+        if returncode or not render_pdf.is_file() or render_pdf.stat().st_size == 0:
+            detail=log_path.read_bytes()[-3000:].decode('utf-8',errors='replace')
+            raise SystemExit(f'Chrome PDF failed rc={returncode}; temporary output discarded: {detail}')
+        render_pdf.replace(a.output)
     print(json.dumps({'pdf':str(a.output.resolve()),'events':len(doc['events']),'paths':len(doc['paths']),'thumbnailImages':sum(v is not None for v in cache.values()),'uniqueThumbnailPaths':len(cache),'htmlBytes':len(html_doc.encode()),'pdfBytes':a.output.stat().st_size},indent=2))
 
 if __name__=='__main__':main()

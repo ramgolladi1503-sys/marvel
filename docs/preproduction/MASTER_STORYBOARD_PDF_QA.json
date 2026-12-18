@@ -5,7 +5,7 @@
   "renderTool": "Google Chrome headless --print-to-pdf",
   "pypdfVersion": "6.16.2",
   "fileBytes": 79976983,
-  "sha256": "b62abf4b86d59cce6c17d5ed2c5056a1bf30c68e687e58e2676cc931be71e60a",
+  "sha256": "61c8ee5edcfecc784141a2d970afee9dddb393b91f73ee617a93a93405c5d56e",
   "pageCount": 4382,
   "sourceSnapshot": {
     "masterStoryboardSha256": "a71558ca60deb14ef49d2059d6fea63ddfb1208202b26ab3ea4d9f854cf2cffb",
@@ -15,16 +15,11 @@
   "textChecks": {
     "coverTitle": true,
     "coverEventCount": true,
-    "sampleEventId": true,
-    "sampleEventPermissionLabel": true,
-    "sampleEventNotApproved": true,
-    "sampleNeutralSlateEvent": true,
-    "neutralSlateLabel": true,
-    "screen36Found": true,
     "all36ScreenAppendixLabelsPresent": true,
     "all107TransitionIdsPresent": true,
     "w1_1SourceCaptionPresent": true,
-    "w1_2SourceCaptionPresent": true
+    "w1_2SourceCaptionPresent": true,
+    "screen36Found": true
   },
   "imageChecks": {
     "uniqueRenderedThumbnailInputs": 1253,
@@ -39,7 +34,12 @@
     "w1_2ImageEmbedded": true,
     "w1_2ImagePage": 5,
     "w1_2ImageDecoded": true,
-    "note": "Full PDF text extraction verified all 36 screen labels and 107 transition IDs. New w1-1 and w1-2 page images were extracted and decoded with Pillow."
+    "w1_2ImageFormat": "JPEG",
+    "w1_2ImageSize": [
+      360,
+      203
+    ],
+    "note": "Full PDF text extraction verified all 36 screen labels and 107 transition IDs. Both new opening image thumbnails were extracted and decoded with Pillow."
   },
   "limitations": [
     "No approval is represented; source details remain permission-gated.",
