@@ -344,6 +344,12 @@ def validate():
         asset_type = row.get("assetType")
         if asset_type == "IMAGE_CANDIDATE":
             candidate_rows += 1
+            source_policy = str(contracts.get(eid, {}).get("source", {}).get("visible_set_policy") or "").strip().lower()
+            policy_allows_scene_art = not source_policy.startswith("neutral production slate only")
+            expected_flag = "true" if policy_allows_scene_art else "false"
+            if (row.get("countsAsImage") != expected_flag or
+                    row.get("countsAsEventCoverage") != expected_flag):
+                manifest_errors.append("candidate-policy-coverage-flag:" + eid)
             p = (ROOT / row.get("assetPath", "")).resolve()
             if not p.is_relative_to(ROOT) or not p.is_file():
                 manifest_errors.append("missing-image:" + eid)
@@ -393,6 +399,21 @@ def validate():
             "missingImageRows": missing_rows, "imageHashesChecked": image_hash_checks,
             "slateHashesChecked": slate_hash_checks, "errors": len(manifest_errors),
             "sample": manifest_errors[:20]})
+    master_candidate_pairs = {
+        (eid, candidate.get("path"), candidate.get("sha256"))
+        for eid, event in master_events.items()
+        for candidate in event.get("assets", {}).get("imageCandidates", [])
+    }
+    manifest_candidate_pairs = {
+        (row.get("eventId"), row.get("assetPath"), row.get("assetSha256"))
+        for row in manifest_rows if row.get("assetType") == "IMAGE_CANDIDATE"
+    }
+    missing_candidate_rows = master_candidate_pairs - manifest_candidate_pairs
+    record("image_manifest_covers_master_candidates", not missing_candidate_rows,
+           {"masterCandidateLinks": len(master_candidate_pairs),
+            "manifestCandidateLinks": len(manifest_candidate_pairs),
+            "missingLinks": len(missing_candidate_rows),
+            "sample": sorted(missing_candidate_rows)[:15]})
     record("all_event_image_approvals_remain_unapproved", approved_images == 0 and approved_panels == 0,
            {"eventImagesApproved": approved_images, "panelsApproved": approved_panels})
 

@@ -1,0 +1,115 @@
+{
+  "records": [
+    {
+      "eventId": "w61-s3",
+      "file": "w61-s3.png",
+      "sha256": "e2cd401286e3cb870c189679d9efad8cb2c39d3f50715832fa209733273a394f",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "source": {
+        "id": "w61-s3",
+        "unit": "w61",
+        "title": "Spider-Man 3",
+        "kind": "observation",
+        "order": null,
+        "observation_index": 3,
+        "source_detail": "Peter humiliates MJ",
+        "source_cue": "Club",
+        "source_page": 146,
+        "plot_source": "https://en.wikipedia.org/wiki/Spider-Man_3#Plot",
+        "location": "Club",
+        "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+        "model_status": "BLOCKING_ONLY",
+        "primary_asset": "set_diner",
+        "related_props": [],
+        "other_associated_assets": [],
+        "manifest_asset_associations": [],
+        "preview": "qa/set_diner.png",
+        "visible_set_policy": "Provisional study set_diner; not an exact set. Preview in production mode only.",
+        "opening_frame": "Establish the full context with a readable horizon and one quiet focal zone. Proposed context: Club.",
+        "camera_movement": "Arc gently toward the evidence zone; stop before revealing its annotation. R5 blocking direction: Wide setting or neutral production slate; small parallax arc toward cue marker for “Peter humiliates MJ”; pause for evidence, then allow explicit next.",
+        "hold_frame": "Keep a single visible marker and pause; no inferred character movement. Source focus: Peter humiliates MJ.",
+        "atmosphere": "Neutral ambience appropriate to a reviewed set; no film score.",
+        "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+        "exit_transition": "Companion observation gallery only; Next → w61-s4. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination). Never insert into recap chronology without editorial review.",
+        "build_requirements": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+        "source_links": [],
+        "next": "w61-s4",
+        "previous": "w61-s2",
+        "return": "w61",
+        "camera_blocking": {
+          "style": "Observation / context",
+          "duration_seconds": 4.5,
+          "easing": "smoothstep",
+          "lens_fov_deg": 47,
+          "keyframes": [
+            {
+              "time": 0,
+              "azimuth_rad": 0.65,
+              "elevation_rad": 0.42,
+              "distance_radius": 2.35,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 2.9250000000000003,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 4.5,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+          "reduced_motion": "Cut directly to final keyframe."
+        },
+        "shot_beats": [
+          {
+            "phase": "Establish",
+            "start": 0,
+            "end": 1.12
+          },
+          {
+            "phase": "Approach / focus",
+            "start": 1.12,
+            "end": 2.93
+          },
+          {
+            "phase": "Hold for visitor",
+            "start": 2.93,
+            "end": 4.5
+          }
+        ],
+        "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+        "camera_executable_status": "NOT_CERTIFIED_SEMANTIC_LOCATOR_OR_PATH",
+        "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+        "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+        "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+        "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+      },
+      "prompt": "Create one source-linked storyboard illustration for event w61-s3, source beat ‘Peter humiliates MJ,’ with source location Club. Depict an interpretive, nonviolent moment in a generic nightlife club: an anonymous young adult man in the center makes an awkward showy gesture toward a small group; an anonymous young adult woman stands apart, visibly uncomfortable, while nearby patrons glance over. Communicate social embarrassment through posture and spacing only. Do not show aggression, physical contact, threats, injury, readable signs, dialogue, logos, flags, national symbols, watermark, or recognizable Spider-Man / actor likenesses. The exact club, era, identities, and precise action are unspecified; keep the environment generic and provisional. Horizontal cinematic 3D digital diorama, floating circular cutaway platform with a contained club interior, crisp cyan and gold glowing rim edges, smooth sculpted miniature geometry, tactile materials, subtle subsurface scattering, dramatic cyan and warm gold studio rim lighting. Centered on a pure solid #050811 dark background, sharp focus, premium cinematic 3D UI asset aesthetic, high detail. No labels or typography.",
+      "existingArtworkSha256": [],
+      "status": "CANDIDATE_REVIEW_REQUIRED",
+      "approval": "NONE"
+    }
+  ]
+}

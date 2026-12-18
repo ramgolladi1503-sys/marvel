@@ -15,7 +15,7 @@
     "events": 2139,
     "proposedReviewRequired": 493,
     "sourceClarificationRequired": 1646,
-    "eventsWith2DImageCropProposal": 501
+    "eventsWith2DImageCropProposal": 502
   },
   "policy": "Authored R15 cues are preserved as proposals. Image-space movement is not WebGL or 3D camera evidence. Neutral-slate-only records remain static. No event is approved.",
   "events": [
@@ -69370,12 +69370,12 @@
       "sourcePage": 146,
       "sourceUrl": "https://en.wikipedia.org/wiki/Spider-Man_3#Plot",
       "sourceDetailSha256": "9488ab7f2052a9c38d5d424a2453cf69e0a31813dcd38f1dd9ef0fdf173be8a8",
-      "openingFrame": "Establish the full context with a readable horizon and one quiet focal zone. Proposed context: Club.",
-      "primarySubjectOrFocus": "Source event focus: Peter humiliates MJ; exact visual locator unverified.",
-      "imageSpaceMovement": "Arc gently toward the evidence zone; stop before revealing its annotation. R5 blocking direction: Wide setting or neutral production slate; small parallax arc toward cue marker for “Peter humiliates MJ”; pause for evidence, then allow explicit next.",
-      "movementType": "STATIC_SOURCE_CARD",
+      "openingFrame": "Begin with the complete diorama and circular platform visible.",
+      "primarySubjectOrFocus": "MJ’s reaction",
+      "imageSpaceMovement": "Apply the bounded normalized 2D crop keyframes in imageCameraProposal. Do not use spatial orbit, parallax, or inferred depth.",
+      "movementType": "2D_IMAGE_CROP_PROPOSAL",
       "durationSeconds": 4.5,
-      "endingComposition": "Keep a single visible marker and pause; no inferred character movement. Source focus: Peter humiliates MJ.",
+      "endingComposition": "Hold the final proposed crop; use the complete uncropped diorama when motion is reduced or the focus is uncertain.",
       "transitionOut": "Companion observation gallery only; Next → w61-s4. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination). Never insert into recap chronology without editorial review.",
       "status": "SOURCE_CLARIFICATION_REQUIRED",
       "sourceDirectionStatus": "RULE_GENERATED_BLOCKING_DRAFT",
@@ -69399,7 +69399,42 @@
           "start": 2.93,
           "end": 4.5
         }
-      ]
+      ],
+      "imageCameraProposal": {
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "panelId": "w61-s3/1",
+        "image": "docs/preproduction/cinematic-art/reviewed-w61-s3-20261218/diorama/w61-s3-e2cd401286.png",
+        "imageSha256": "e2cd401286e3cb870c189679d9efad8cb2c39d3f50715832fa209733273a394f",
+        "sourcePanelStatus": "HOLD_SOURCE_FIDELITY_REVIEW",
+        "method": "IMAGE_CROP_PROPOSAL",
+        "focus": "MJ’s reaction",
+        "durationSeconds": 4.5,
+        "keyframes": [
+          {
+            "at": 0,
+            "scale": 1,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 0.6,
+            "scale": 1.06,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 1,
+            "scale": 1.06,
+            "xPercent": 0,
+            "yPercent": 0
+          }
+        ],
+        "limits": {
+          "maxScale": 1.08,
+          "maxOffsetPercent": 5
+        },
+        "reducedMotion": "Show the complete, uncropped diorama as a still."
+      }
     },
     {
       "eventId": "w61-s4",

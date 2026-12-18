@@ -743,12 +743,26 @@
       "eventId": "w61-s3",
       "sourcePage": 146,
       "sourceDetailSha256": "9488ab7f2052a9c38d5d424a2453cf69e0a31813dcd38f1dd9ef0fdf173be8a8",
-      "status": "MANUAL_REVIEW",
-      "beat": null,
-      "composition": null,
-      "camera": null,
-      "interaction": null,
-      "soundOrReviewReason": "Sensitive, action-dependent or ambiguous source beat. Manual editorial review required."
+      "status": "DIRECTION_PROPOSAL",
+      "beat": "An anonymous performer makes a showy, awkward gesture in a club; a woman stands apart, embarrassed by the attention.",
+      "composition": "Provisional generic club interior. Use spacing, expression and patrons glancing over to convey public embarrassment; no aggression, physical contact, threats or readable dialogue. Identities and exact staging remain unspecified.",
+      "camera": "Hold the complete diorama as a still. A bounded 2D crop toward the separated woman may be proposed only after visitor action; no orbit or parallax.",
+      "interaction": "Visitor selects the scene marker to reveal the verbatim source beat; preserve the declared next link w61-s4.",
+      "soundOrReviewReason": "Manual concept review resolved only for this nonviolent held illustration. Actor likeness, exact club, era, choreography, rights and founder approval remain unresolved.",
+      "manualReviewResolution": {
+        "previousStatus": "MANUAL_REVIEW",
+        "previousReason": "Sensitive, action-dependent or ambiguous source beat. Manual editorial review required.",
+        "reviewer": "Codex primary visual inspection",
+        "reviewDate": "2026-12-18",
+        "decision": "PROVISIONAL_NONVIOLENT_CONCEPT_FOR_HELD_CANDIDATE",
+        "unresolved": [
+          "potential recognizable screen likeness",
+          "exact club and era",
+          "exact event staging",
+          "rights",
+          "founder approval"
+        ]
+      }
     },
     {
       "eventId": "w61-s4",
