@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T08:09:05+05:30",
-  "status": "FAIL",
+  "generatedAt": "2026-12-18T08:17:35+05:30",
+  "status": "PASS",
   "preproductionComplete": false,
   "acceptance": "FOUNDER_REVIEW_REQUIRED",
   "currentCheckpoint": {
     "branch": "preprod/visual-wave-09-20261217",
-    "commit": "78b66eea6a7884318359d6cdf2bc6f28c3443137"
+    "commit": "4649c5d161667c99e4999cfe1a9ec74b4bdf9219"
   },
   "counts": {
     "paths": 205,
@@ -68,8 +68,8 @@
     },
     "masterStoryboardPdf": {
       "path": "docs/preproduction/MASTER_STORYBOARD.pdf",
-      "sha256": "4178d6368f25e852d1a3cc533255f5aa691db85f389eaa764679e84dac5231e2",
-      "bytes": 79954955
+      "sha256": "ce6eb384846c56d5cb4562ed2f300ec11874fd2864a705a7f765dfd3f07a923c",
+      "bytes": 79965774
     },
     "imageManifest": {
       "path": "docs/preproduction/IMAGE_MANIFEST.csv",
@@ -98,8 +98,8 @@
     },
     "pdfBuildEvidence": {
       "path": "docs/preproduction/MASTER_STORYBOARD_PDF_QA.json",
-      "sha256": "24ded790fe4763890f2f57c41b6448f99f20a40369c38efe762dd7daaeca1fd7",
-      "bytes": 2707
+      "sha256": "fad8394b8793169353f75598e0199b1af869afbcd690715bf701bc639da3a079",
+      "bytes": 1901
     }
   },
   "checks": {
@@ -255,10 +255,10 @@
       }
     },
     "pdf_render_and_content": {
-      "status": "FAIL",
+      "status": "PASS",
       "evidence": {
         "pdfExists": true,
-        "pageCount": 4381,
+        "pageCount": 4382,
         "evidenceStatus": "PASS_WITH_LIMITATIONS",
         "evidence": {
           "status": "PASS_WITH_LIMITATIONS",
@@ -266,11 +266,11 @@
           "buildCommand": "python3 cinematic/build_master_storyboard_pdf.py",
           "renderTool": "Google Chrome headless --print-to-pdf",
           "pypdfVersion": "6.16.2",
-          "fileBytes": 79954955,
-          "sha256": "4178d6368f25e852d1a3cc533255f5aa691db85f389eaa764679e84dac5231e2",
-          "pageCount": 4381,
+          "fileBytes": 79965774,
+          "sha256": "ce6eb384846c56d5cb4562ed2f300ec11874fd2864a705a7f765dfd3f07a923c",
+          "pageCount": 4382,
           "sourceSnapshot": {
-            "masterStoryboardSha256": "c3c579e5db73c8a6257c7e1786eabb483b387068ce05f6a68f65bc1f8b152daf",
+            "masterStoryboardSha256": "39b0b68ba7f184b77efac199ce5edff1dd6c961b4f6ade3c67ac8ea1edc9a3b2",
             "paths": 205,
             "events": 2139
           },
@@ -282,53 +282,39 @@
             "sampleEventNotApproved": true,
             "sampleNeutralSlateEvent": true,
             "neutralSlateLabel": true,
-            "neutralSlatePage": 73,
             "screen36Found": true,
-            "screen36OutgoingEdgeIds": {
-              "36-01": true,
-              "36-02": true,
-              "36-03": true
-            },
-            "screen36EdgesComplete": true,
-            "allDeclaredTransitions": 107,
             "all36ScreenAppendixLabelsPresent": true,
             "all107TransitionIdsPresent": true,
-            "screenAppendixPagesScanned": 260,
-            "transitionIdsMissing": [],
             "safetyRejectedEventPresent": true,
             "safetyRejectedEventLabel": true,
-            "safetyRejectedEventPage": 601
+            "w1-2SourceCaptionPresent": true,
+            "w1-2SourceImageOnPage5": true
           },
           "imageChecks": {
-            "uniqueRenderedThumbnailInputs": 1254,
-            "masterNeutralSlateTreatmentCount": 901,
-            "characterReferenceEventsPresent": 0,
-            "sampleEmbeddedImagePage": 3,
-            "sampleEmbeddedImageFormat": "JPEG",
-            "sampleEmbeddedImageSize": [
+            "uniqueRenderedThumbnailInputs": 1252,
+            "newW1_2ImageEmbedded": true,
+            "newW1_2ImagePage": 5,
+            "newW1_2ImageDecoded": true,
+            "newW1_2ImageFormat": "JPEG",
+            "newW1_2ImageSize": [
               360,
               203
             ],
-            "finalScreenPageEmbeddedImages": 2,
-            "note": "Chrome headless rendered PDF; pypdf extracted an embedded image and Pillow decoded it. Builder reported 1,254 unique rendered thumbnail inputs."
+            "note": "PDF rebuilt with Google Chrome headless; pypdf extracted the w1-2 page image and Pillow decoded it."
           },
           "limitations": [
             "No approval is represented; source details remain permission-gated.",
-            "901 neutral slate treatments are explicitly labeled not event artwork and review required.",
+            "901 neutral slate treatments are labeled not event artwork and review required.",
             "PDF thumbnail resolution is at most 360x220; full assets remain linked in source records.",
-            "No character reference/state blocks were present in the current master JSON snapshot; builder supports future characterReferences/characterState/characters and assetStateNotes/assetStates fields.",
-            "The complete image-object census and full-document text extraction were not run.",
-            "Refreshed PDF regenerated after recording the w19-2 output-stage safety rejection; direct text search was applied to the revised event page.",
-            "This regenerated PDF incorporates the three opening-trio fidelity exclusions. It prints w19-2 SAFETY_NO_RETRY on page 601; all 36 screen labels and 107 transition IDs are verified in normalized text."
+            "Full document text extraction verified all 36 screen labels and 107 transition IDs.",
+            "Camera, sound, rights, likeness clearance, canonical visual fidelity, and release readiness remain unresolved."
           ]
         },
         "minimumPages": 2381
       }
     }
   },
-  "errors": [
-    "pdf_render_and_content"
-  ],
+  "errors": [],
   "openGates": [
     "All existing images are unapproved or held; founder visual acceptance is pending.",
     "957 events have no indexed scene image; 901 have a neutral slate pending review and 56 need editorial resolution or remain blocked.",
