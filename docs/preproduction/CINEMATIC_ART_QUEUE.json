@@ -1333,7 +1333,7 @@
       "detail": "Vision discusses mortality with Ultron",
       "location": "Woods",
       "status": "MANUAL_REVIEW",
-      "blockReason": "A mismatched output was rejected and the subsequent generation was blocked."
+      "blockReason": "IMAGE_GENERATION_SAFETY_REJECTED_NO_RETRY; prior mismatched output was rejected. Do not retry."
     },
     {
       "eventId": "w16-1",
