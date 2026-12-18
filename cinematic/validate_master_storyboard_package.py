@@ -543,13 +543,7 @@ def validate():
         "artifactHashes": artifact_hashes,
         "checks": checks,
         "errors": errors,
-        "openGates": [
-            "All existing images are unapproved or held; founder visual acceptance is pending.",
-            "957 events have no indexed scene image; 901 have a neutral slate pending review and 56 need editorial resolution or remain blocked.",
-            "Camera direction is proposed/clarification-required; semantic visual locators and production timing are not certified.",
-            "Sound cues are specifications/studies only; 37 event score studies and 13 held environment studies remain unapproved.",
-            "Rights, likeness clearance, canonical visual fidelity and release readiness remain unresolved.",
-        ],
+        "openGates": open_gates(counts),
         "limits": [
             "The source pointers are Bible page and plot URL references, not film timecodes.",
             "Three panel records can reuse one image and do not count as independent shots.",
@@ -557,6 +551,23 @@ def validate():
         ],
     }
     return report, master, counts, source_hashes, artifact_hashes
+
+
+def open_gates(counts: dict) -> list[str]:
+    return [
+        "All existing images are unapproved or held; founder visual acceptance is pending.",
+        (f"{counts['eventsWithoutIndexedImage']} events have no permitted indexed scene image; "
+         f"{counts['neutralSlatesNotCountedAsArt']} linked neutral slates remain separate from scene art."),
+        (f"{counts['eventsWithoutImageOrSlate']} events have neither scene image nor slate "
+         f"({counts['manualEditorialReview']} manual clarification, "
+         f"{counts['generationBlocked']} blocked, {counts['safetyNoRetry']} safety no-retry)."),
+        (f"Image queue: {counts['eligibleImageJobs']} eligible generation jobs and "
+         f"{counts['directionRequiredJobs']} direction-required jobs; "
+         f"{counts['candidateHeldQueueRows']} queue rows already have held candidates."),
+        "Camera direction is proposed/clarification-required; semantic visual locators and production timing are not certified.",
+        "Sound cues are specifications/studies only; unapproved audio studies remain outside release.",
+        "Rights, likeness clearance, canonical visual fidelity and release readiness remain unresolved.",
+    ]
 
 
 def status_markdown(report: dict) -> str:
@@ -607,7 +618,8 @@ The current image queue has {c['eligibleImageJobs']} generation-ready jobs and {
 
 - Founder review of the complete story, image/status exceptions, camera and sound direction.
 - Resolve source fidelity, rights and likeness clearance for all held candidates.
-- Review/accept the 901 neutral treatments; editorially resolve 46 unbuilt scenes and retain the 8 blocked plus 2 no-retry cases as explicit exceptions unless their source status changes.
+- Review/accept the {c['neutralSlatesNotCountedAsArt']} neutral treatments; editorially resolve {c['manualEditorialReview']} scenes and retain the {c['generationBlocked']} blocked plus {c['safetyNoRetry']} no-retry cases as explicit exceptions unless their source status changes.
+- The current art queue has {c['eligibleImageJobs']} eligible image-generation jobs and {c['directionRequiredJobs']} direction-required jobs; held candidates and unresolved source gates are not counted as completed approval.
 - Certify camera cues against available images and confirm all transition/continuity choices.
 - Confirm the private HTML/PDF review package is usable and accept the final storyboard before post-production assembly.
 
