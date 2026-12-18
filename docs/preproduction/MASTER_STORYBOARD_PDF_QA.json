@@ -5,10 +5,10 @@
   "renderTool": "Google Chrome headless --print-to-pdf",
   "pypdfVersion": "6.16.2",
   "fileBytes": 79483609,
-  "sha256": "56930ef9061ad365f069d507a6e66f402456d8173156ecead8b12e470c4accb9",
+  "sha256": "0887080a339eda2ff2b2cf0c8bb33dba51f3fef4d6d5e58221d6405b64a25a8a",
   "pageCount": 4300,
   "sourceSnapshot": {
-    "masterStoryboardSha256": "2e65a79fd4739139e6ff708ba43286136854eb64d887bcfb565c7fe01c04503c",
+    "masterStoryboardSha256": "64a467b12360781b9ed67a922b843c38e15c21dcc0f2d3d859cec0250170d291",
     "paths": 205,
     "events": 2139
   },
@@ -32,7 +32,10 @@
     "all36ScreenAppendixLabelsPresent": true,
     "all107TransitionIdsPresent": true,
     "screenAppendixPagesScanned": 160,
-    "transitionIdsMissing": []
+    "transitionIdsMissing": [],
+    "safetyRejectedEventPresent": true,
+    "safetyRejectedEventLabel": false,
+    "safetyRejectedEventPage": 601
   },
   "imageChecks": {
     "uniqueRenderedThumbnailInputs": 1254,
@@ -52,6 +55,8 @@
     "901 neutral slate treatments are explicitly labeled not event artwork and review required.",
     "PDF thumbnail resolution is at most 360x220; full assets remain linked in source records.",
     "No character reference/state blocks were present in the current master JSON snapshot; builder supports future characterReferences/characterState/characters and assetStateNotes/assetStates fields.",
-    "The complete image-object census and full-document text extraction were not run."
+    "The complete image-object census and full-document text extraction were not run.",
+    "Refreshed PDF regenerated after recording the w19-2 output-stage safety rejection; direct text search was applied to the revised event page.",
+    "The w19-2 event detail page is present, but the rendered PDF labels it ART_UNBUILT and does not expose the specific SAFETY_NO_RETRY exception. The JSON, HTML data, art queue and rejection QA record carry that distinction; the PDF presentation needs a later builder update."
   ]
 }
