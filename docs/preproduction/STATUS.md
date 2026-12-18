@@ -29,7 +29,7 @@ The source lock check passed for five archives, three narrative sources and 86 m
 
 ### Current image checkpoint · 2026-12-18
 
-The latest hash-verified index contains held image candidates for 1,182/2,139 events (55.3%). This is 62.6% of the 1,888-event image target, with 706 more distinct event candidates needed to reach it. The index contains 1,225 image records across those events; 43 are alternatives and do not add event coverage. The 6,417 required storyboard slots have 3,546 proposed framing associations and 2,871 without a frame. All 1,182 events remain on source-fidelity hold; approved panels: 0; production release: false. The image and framing integrity validators pass for this checkpoint, and the canonical browser navigation review passes all 107 declared routes. These results do not close rights, source-fidelity, founder, WebGL, or complete pre-production gates.
+The latest hash-verified index contains held image candidates for 1,182/2,139 events (55.3%). This is 62.6% of the 1,888-event image target, with 706 more distinct event candidates needed to reach it. The index contains 1,227 image records across those events; 45 are alternatives and do not add event coverage. The 6,417 required storyboard slots have 3,546 proposed framing associations and 2,871 without a frame. All 1,182 events remain on source-fidelity hold; approved panels: 0; production release: false. The image and framing integrity validators pass for this checkpoint, and the canonical browser navigation review passes all 107 declared routes. These results do not close rights, source-fidelity, founder, WebGL, or complete pre-production gates.
 
 ### Additional image candidates · 2026-12-18
 
@@ -41,6 +41,8 @@ Event `w9-s7` (“Bucky reads his own history”) now also has a second held dio
 
 Event `w5-s4` (“Steve performs for bond buyers”) now has a second held candidate: an anonymous performer on a provisional stage before a seated audience. Independent review found no flags, national symbols, insignia, text, logos, or watermark. Performer identity/likeness, exact venue, historical details and audience purpose remain unverified. It adds no event coverage or approval. See the [candidate package](held-candidates/20261218-scene-w5-s4/manifest.json) and [independent review](cinematic-qa/visual-reviews/w5_s4_20261218.json).
 
+Two additional alternatives are now indexed as held candidates: `w4-s2` depicts a forearm changing skin color in a provisional stone chamber, and `w27-s7` depicts a folded paper being put into a jacket pocket in a generic café. Independent reviews found the visible actions legible but noted interpretive scale, setting and staging; identities, likenesses, exact locations and rights remain unverified. Both packages preserve source linkage, image hashes and reviews. Neither adds event coverage or approval. A `w8-s7` draft was excluded because its throne-departure gesture did not establish refusal and its costume/likeness were invented; the image is preserved outside the index. The initial and revised `w27-s7` drafts are preserved in the non-indexed history archive.
+
 An earlier `w7-7` candidate and a `w26-3` candidate were removed from scene-art coverage after contract audit confirmed R15 neutral-slate-only policies. Their image files remain preserved and hash-recorded as excluded; the events now use neutral slates. `w31-1` remains neutral-slate-only and has no indexed scene art. These policy corrections leave 1,182 events with held image candidates and 901 neutral slates.
 
 ### Neutral slate delivery · 2026-12-18
@@ -51,7 +53,7 @@ The current spatial studies do not meet the supplied reference quality. Geometry
 
 A held diorama candidate for `w41.4-s1` (“Sif repeats a confrontation”) is now source-linked in the art map. Its repeated reflections are an editorial metaphor; independent review found no flags, symbols, logos, text, watermarks, weapons or violence. The exact Time cell, identities, likenesses, staging and continuity remain unverified. The image stays on source-fidelity and rights hold, receives no founder approval, and is not a verified location reconstruction. Three 2D framing crops were rendered from this one still; they are not independent shots. See the [candidate manifest](held-candidates/20261218-scene-w41.4-s1/manifest.json).
 
-The [candidate history audit](CANDIDATE_HISTORY_AUDIT.json) currently covers 153 scene IDs with saved candidate records in preserved manifests; 148 have one distinct saved image and 5 have multiple. This inventory includes excluded/non-indexed drafts and does not equal event-art coverage. This counts saved manifests, not provider attempts, so unrecorded or failed generations cannot be inferred. Recent held scenes also reuse the same still across establish, approach and hold slots, which does not constitute three distinct shots. All candidates remain unapproved. Two separate requests were safety-rejected and recorded in `cinematic-qa/generation-rejections-20261218.json`; neither produced an image or counts toward coverage, and those requests were not retried. Other unsuitable drafts are recorded separately as excluded, not counted.
+The [candidate history audit](CANDIDATE_HISTORY_AUDIT.json) currently covers 156 scene IDs with saved candidate records in preserved manifests; 150 have one distinct saved image and 6 have multiple. This inventory includes excluded/non-indexed drafts and does not equal event-art coverage. This counts saved manifests, not provider attempts, so unrecorded or failed generations cannot be inferred. Recent held scenes also reuse the same still across establish, approach and hold slots, which does not constitute three distinct shots. All candidates remain unapproved. Two separate requests were safety-rejected and recorded in `cinematic-qa/generation-rejections-20261218.json`; neither produced an image or counts toward coverage, and those requests were not retried. Other unsuitable drafts are recorded separately as excluded, not counted.
 
 The unsupported Thor-expression cue for artifact-only event `w4-8` has been removed from the camera direction and all three generated storyboard cues. The candidate remains held and the other issues listed in the [scene direction audit](cinematic-qa/scene-direction-audit-20261217.md) remain open.
 
@@ -112,11 +114,11 @@ Ten distinct Codex-generated stills are source-linked to `w10-1`, `w10-9`, `w17-
 
 ## Current image checkpoint
 
-The cinematic index contains 1,182 of 2,139 events with held artwork, 1,225 held image files and 3,546 proposed framing crops. The remaining 957 events have no indexed scene candidate. There are 2,871 panel slots without crops and zero approved independent shots. The 1,888-event image target is 706 candidates away. New scene candidates remain subject to source-fidelity and rights review.
+The cinematic index contains 1,182 of 2,139 events with held artwork, 1,227 held image files and 3,546 proposed framing crops. The remaining 957 events have no indexed scene candidate. There are 2,871 panel slots without crops and zero approved independent shots. The 1,888-event image target is 706 candidates away. New scene candidates remain subject to source-fidelity and rights review.
 
 ## Current image batch
 
-1,182 of 2,139 events have indexed held candidates, including 1,225 image files and 3,546 reused-still framing crops. The 1,888-event target needs 706 more distinct event candidates. Independent shots, source fidelity, rights and final founder approval remain open.
+1,182 of 2,139 events have indexed held candidates, including 1,227 image files and 3,546 reused-still framing crops. The 1,888-event target needs 706 more distinct event candidates. Independent shots, source fidelity, rights and final founder approval remain open.
 
 Source review excluded mismatched images recorded in [the fidelity exclusions](../../cinematic/fidelity_exclusions.json). Original files remain preserved. Excluded images do not count toward coverage.
 
