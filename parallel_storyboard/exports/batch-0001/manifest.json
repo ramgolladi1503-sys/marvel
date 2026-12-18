@@ -1,0 +1,20 @@
+{
+  "schema_version": "0.1",
+  "batch_id": "batch-0001",
+  "status": "READY_FOR_IMPORT",
+  "event_ids": [
+    "w1-1",
+    "w1-2"
+  ],
+  "scene_count": 2,
+  "source_branch": "preprod/visual-wave-09-20261217",
+  "validation": {
+    "event_ids": "MATCHED_SOURCE_ATLAS",
+    "chronology": "MATCHED_W1_STORY_SEQUENCE",
+    "w1_1_next": "CONFIRMED_R15",
+    "w1_2_next": "ATLAS_ORDER_ONLY",
+    "images": "UNRESOLVED",
+    "founder_approved": false
+  },
+  "import_policy": "ADDITIVE_PROPOSALS_ONLY"
+}
