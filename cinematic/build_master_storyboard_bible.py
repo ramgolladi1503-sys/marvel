@@ -26,6 +26,23 @@ def relpath(value):
     return p.as_posix()
 
 
+def build_path_sequences(storyboard_paths):
+    """Derive ordered neighbors without crossing story or timeline rails."""
+    result = defaultdict(list)
+    for path_id, path in storyboard_paths.items():
+        for rail in ('recap', 'observations'):
+            event_ids = path.get(rail, [])
+            for position, eid in enumerate(event_ids):
+                result[eid].append({
+                    'pathId': path_id,
+                    'rail': rail,
+                    'position': position,
+                    'previousEventId': event_ids[position - 1] if position else None,
+                    'nextEventId': event_ids[position + 1] if position + 1 < len(event_ids) else None
+                })
+    return result
+
+
 def build():
     index = read('docs/preproduction/CINEMATIC_INDEX.json')
     contracts = read('data/R15_scene_contracts.json')
@@ -52,6 +69,7 @@ def build():
     memberships = defaultdict(list)
     director_events = {}
     storyboard_panels = defaultdict(list)
+    path_sequences = build_path_sequences(storyboard_paths)
     for path_id, path in storyboard_paths.items():
         for eid in path.get('recap', []) + path.get('observations', []):
             memberships[eid].append(path_id)
@@ -109,6 +127,11 @@ def build():
         path_ids = memberships.get(eid, [])
         if not path_ids:
             missing_membership.append(eid)
+        sequences = path_sequences.get(eid, [])
+        primary_sequence = next((sequence for sequence in sequences
+                                 if director_ref and sequence['pathId'] == director_ref[0]
+                                 and sequence['rail'] == director_ref[1]),
+                                sequences[0] if sequences else None)
         camera = event.get('sourceCamera') or contract_doc.get('camera_blocking')
         audio = event.get('sourceAudio') or {}
         visitor_script = {
@@ -176,15 +199,20 @@ def build():
                 'soundLink': audio,
                 'visitorInteraction': event.get('interaction') or source.get('visitor_action'),
                 'transition': source.get('exit_transition'),
-                'nextEvent': source.get('next') or event.get('next'),
-                'previousEvent': source.get('previous')
+                'nextEvent': ((primary_sequence or {}).get('nextEventId')
+                              or source.get('next') or event.get('next')),
+                'previousEvent': ((primary_sequence or {}).get('previousEventId')
+                                  or source.get('previous')),
+                'sourceNextEvent': source.get('next') or event.get('next'),
+                'sourcePreviousEvent': source.get('previous')
             },
             'continuity': {
                 'sourceTimeline': source.get('unit') or event.get('unit'),
                 'kind': source.get('kind') or event.get('kind'),
-                'previousInPath': (director_ref[2].get('previousInRail') if director_ref else None),
-                'nextInPath': (director_ref[2].get('nextInRail') if director_ref else source.get('next')),
-                'branchLinks': related,
+                'pathSequences': sequences,
+                'previousInPath': (primary_sequence or {}).get('previousEventId'),
+                'nextInPath': (primary_sequence or {}).get('nextEventId'),
+                'branchLinks': related if isinstance(related, list) else [],
                 'characterAndAssetState': {
                     'statePolicy': source.get('state_policy'),
                     'characterReferences': character_mentions,

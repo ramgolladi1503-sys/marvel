@@ -3,11 +3,11 @@
   "pdf": "docs/preproduction/MASTER_STORYBOARD.pdf",
   "buildCommand": "python3 cinematic/build_master_storyboard_pdf.py",
   "renderTool": "Google Chrome headless --print-to-pdf",
-  "fileBytes": 79812632,
-  "sha256": "d702ceba15fe39cd88a5811b09b4da3ec6aa42399d594fbf111744c99a8ef941",
+  "fileBytes": 79872632,
+  "sha256": "5ea9937a559deee59dd0c28452edbc5052a3f4068e830db2ab747a0e61cf2e7d",
   "pageCount": 4382,
   "sourceSnapshot": {
-    "masterStoryboardSha256": "6d6a16c70f80ff69bfcb9043226c5737cb606b529243e34637a5c81ebacfd2cf",
+    "masterStoryboardSha256": "7560206fa3aa442fb787e58cd5198b402cf1248f06d564627eb214bf345183b2",
     "paths": 205,
     "events": 2139
   },
@@ -23,45 +23,76 @@
     "w1-1": {
       "page": 3,
       "embeddedAndDecoded": true,
-      "format": "JPEG",
-      "size": [
-        360,
-        203
+      "decoded": [
+        {
+          "format": "JPEG",
+          "size": [
+            360,
+            203
+          ]
+        }
       ]
     },
     "w1-2": {
       "page": 5,
       "embeddedAndDecoded": true,
-      "format": "JPEG",
-      "size": [
-        360,
-        203
+      "decoded": [
+        {
+          "format": "JPEG",
+          "size": [
+            360,
+            203
+          ]
+        }
       ]
     },
     "w1-4": {
       "page": 8,
       "embeddedAndDecoded": true,
-      "format": "JPEG",
-      "size": [
-        360,
-        203
+      "decoded": [
+        {
+          "format": "JPEG",
+          "size": [
+            360,
+            203
+          ]
+        }
       ]
     },
     "w1-s5": {
       "page": 21,
       "embeddedAndDecoded": true,
-      "format": "JPEG",
-      "size": [
-        360,
-        203
+      "decoded": [
+        {
+          "format": "JPEG",
+          "size": [
+            360,
+            203
+          ]
+        }
       ]
     },
-    "note": "Full PDF text extraction checked all 36 screen labels and all 107 declared transition IDs. Event-page thumbnails for w1-1, w1-2, the corrected w1-4 candidate and the clean w1-s5 grille candidate were extracted and decoded with Pillow."
+    "note": "Representative thumbnails embedded in the PDF were extracted and decoded with Pillow.",
+    "w22-s1": {
+      "page": 714,
+      "textLinked": true,
+      "imageDecoded": true,
+      "images": [
+        {
+          "format": "JPEG",
+          "size": [
+            330,
+            220
+          ]
+        }
+      ]
+    }
   },
   "limitations": [
     "No art or screen approval is represented; source detail remains permission-gated.",
     "Neutral slate graphics are not event artwork and do not fill panel slots.",
     "PDF thumbnail resolution is at most 360x220; full assets remain linked in source records.",
     "Camera, sound, rights, likeness clearance, canonical visual fidelity, and release readiness remain unresolved."
-  ]
+  ],
+  "refreshNote": "Regenerated after linking the new w22-s1 held candidate. Event-page thumbnail and 36-page transition appendix were checked in the current PDF; transition identifiers were normalized for line wrapping."
 }

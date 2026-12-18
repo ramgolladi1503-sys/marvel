@@ -234,6 +234,29 @@ def validate():
     record("story_graph_timeline_integrity", not graph_errors,
            {"errors": len(graph_errors), "sample": graph_errors[:20]})
 
+    expected_sequences = defaultdict(list)
+    for path in master["paths"]:
+        for rail, field in (("recap", "recapEventIds"),
+                            ("observations", "observationEventIds")):
+            event_ids = path.get(field, [])
+            for position, eid in enumerate(event_ids):
+                expected_sequences[eid].append({
+                    "pathId": path["pathId"],
+                    "rail": rail,
+                    "position": position,
+                    "previousEventId": event_ids[position - 1] if position else None,
+                    "nextEventId": event_ids[position + 1] if position + 1 < len(event_ids) else None,
+                })
+    sequence_errors = []
+    for eid in canonical_ids:
+        actual = master_events[eid].get("continuity", {}).get("pathSequences")
+        expected = expected_sequences.get(eid, [])
+        if actual != expected:
+            sequence_errors.append(eid)
+    record("event_path_sequences_match_declared_rails", not sequence_errors,
+           {"checkedEvents": len(canonical_ids), "mismatches": len(sequence_errors),
+            "sample": sequence_errors[:20]})
+
     manifest_rows = list(csv.DictReader((ROOT / ARTIFACTS["imageManifest"]).open(newline="", encoding="utf-8")))
     rows_by_event = defaultdict(list)
     manifest_errors = []
