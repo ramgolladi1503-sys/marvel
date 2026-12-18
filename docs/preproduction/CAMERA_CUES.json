@@ -15,7 +15,7 @@
     "events": 2139,
     "proposedReviewRequired": 493,
     "sourceClarificationRequired": 1646,
-    "eventsWith2DImageCropProposal": 505
+    "eventsWith2DImageCropProposal": 506
   },
   "policy": "Authored R15 cues are preserved as proposals. Image-space movement is not WebGL or 3D camera evidence. Neutral-slate-only records remain static. No event is approved.",
   "events": [
@@ -78834,12 +78834,12 @@
       "sourcePage": 159,
       "sourceUrl": "https://en.wikipedia.org/wiki/Venom_(2018_film)#Plot",
       "sourceDetailSha256": "4391fe0049e29c9d8e69e8925e938c12156e4d3d9d7ac6e1f994be566e40abb3",
-      "openingFrame": "Establish the full context with a readable horizon and one quiet focal zone. Proposed context: Restaurant.",
-      "primarySubjectOrFocus": "Source event focus: Eddie climbs into a tank; exact visual locator unverified.",
-      "imageSpaceMovement": "Arc gently toward the evidence zone; stop before revealing its annotation. R5 blocking direction: Wide setting or neutral production slate; small parallax arc toward cue marker for “Eddie climbs into a tank”; pause for evidence, then allow explicit next.",
-      "movementType": "STATIC_SOURCE_CARD",
+      "openingFrame": "Begin with the complete diorama and circular platform visible.",
+      "primarySubjectOrFocus": "Eddie beside the tank",
+      "imageSpaceMovement": "Apply the bounded normalized 2D crop keyframes in imageCameraProposal. Do not use spatial orbit, parallax, or inferred depth.",
+      "movementType": "2D_IMAGE_CROP_PROPOSAL",
       "durationSeconds": 4.5,
-      "endingComposition": "Keep a single visible marker and pause; no inferred character movement. Source focus: Eddie climbs into a tank.",
+      "endingComposition": "Hold the final proposed crop; use the complete uncropped diorama when motion is reduced or the focus is uncertain.",
       "transitionOut": "Companion observation gallery only; Next → w74-s3. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination). Never insert into recap chronology without editorial review.",
       "status": "SOURCE_CLARIFICATION_REQUIRED",
       "sourceDirectionStatus": "RULE_GENERATED_BLOCKING_DRAFT",
@@ -78863,7 +78863,42 @@
           "start": 2.93,
           "end": 4.5
         }
-      ]
+      ],
+      "imageCameraProposal": {
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "panelId": "w74-s2/1",
+        "image": "docs/preproduction/cinematic-art/reviewed-agent-art-w74-s2-20261218/diorama/w74-s2-ce660975d6.png",
+        "imageSha256": "ce660975d690c2e6d40bde0f3688500f24c1304729dc7e7a83c8dd2aa306ca95",
+        "sourcePanelStatus": "HOLD_SOURCE_FIDELITY_REVIEW",
+        "method": "IMAGE_CROP_PROPOSAL",
+        "focus": "Eddie beside the tank",
+        "durationSeconds": 4.5,
+        "keyframes": [
+          {
+            "at": 0,
+            "scale": 1,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 0.6,
+            "scale": 1.06,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 1,
+            "scale": 1.06,
+            "xPercent": 0,
+            "yPercent": 0
+          }
+        ],
+        "limits": {
+          "maxScale": 1.08,
+          "maxOffsetPercent": 5
+        },
+        "reducedMotion": "Show the complete, uncropped diorama as a still."
+      }
     },
     {
       "eventId": "w74-s3",

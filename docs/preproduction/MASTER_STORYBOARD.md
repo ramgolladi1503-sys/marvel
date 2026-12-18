@@ -3,7 +3,7 @@
 **Private pre-production proposal. Images and panels are not approved.**
 
 Coverage: 2139 indexed events across 205 paths.
-Events with image candidates: 1179; with storyboard panels: 2139; approved: 0.
+Events with image candidates: 1180; with storyboard panels: 2139; approved: 0.
 
 Each event row preserves source text, timeline placement, character/asset references, held image candidates, camera/sound direction, visitor interaction, transition and unresolved gates. Narrative reveal uses only the verbatim source event detail after title permission.
 
@@ -20287,13 +20287,13 @@ All scene details below come from the linked source contracts. Source event text
 
 - **Source beat/context:** Eddie climbs into a tank Location as supplied: Restaurant
 - **Source locator:** [https://en.wikipedia.org/wiki/Venom_(2018_film)#Plot](https://en.wikipedia.org/wiki/Venom_(2018_film)#Plot) · page 159 · unit `w74`. No film timecode is asserted.
-- **Image:** No indexed image candidate; see source policy and unresolved dependencies. Coverage exception: `MANUAL_CLARIFICATION_REQUIRED`. No neutral slate linked.
+- **Image:** HOLD_SOURCE_FIDELITY_REVIEW — `docs/preproduction/cinematic-art/reviewed-agent-art-w74-s2-20261218/diorama/w74-s2-ce660975d6.png` (file present) Coverage exception: `NONE`. No neutral slate linked.
 - **Camera:** start `{"time":0,"azimuth_rad":0.65,"elevation_rad":0.42,"distance_radius":2.35,"target_normalized":[0,0,0]}`; move Arc gently toward the evidence zone; stop before revealing its annotation. R5 blocking direction: Wide setting or neutral production slate; small parallax arc toward cue marker for “Eddie climbs into a tank”; pause for evidence, then allow explicit next.; end `{"time":4.5,"azimuth_rad":0.25,"elevation_rad":0.24,"distance_radius":1.65,"target_normalized":[0,0,0]}`; duration 4.5 s; contract `data/R15_scene_contracts.json#w74-s2`
 - **Sound:** Neutral ambience appropriate to a reviewed set; no film score. Asset/cue: `{'direction': 'Neutral ambience appropriate to a reviewed set; no film score.', 'audio_asset': None, 'default': 'silent', 'rights': 'original or cleared only', 'mix': 'voice optional; no autoplay'}` (sound remains off by default unless linked cue specifies otherwise).
 - **Visitor action / transition:** Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event. Transition: Companion observation gallery only; Next → w74-s3. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination). Never insert into recap chronology without editorial review.. Previous `w74-s1`; next `w74-s3`.
 - **Branches:** none explicitly linked.
 - **Continuity:** Keep this source unit distinct; no inferred cross-continuity merge. Character/asset state: `{"statePolicy":"No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.","characterReferences":[{"characterId":"P0527","matchedNameOrAlias":"Eddie","presence":"TEXT_REFERENCE_ONLY","variants":[],"variantOrState":"UNVERIFIED","actorLikenessClearance":"UNRESOLVED"}],"presenceConclusion":"TEXT_REFERENCE_ONLY; not proof of depicted presence","primaryAssetId":"set_diner","relatedProps":[],"associatedAssets":[],"identityAndStateCertification":"NOT_ESTABLISHED_BY_THIS_BIBLE"}`.
-- **Readiness:** `ART_UNBUILT`; image exception `MANUAL_CLARIFICATION_REQUIRED`; image approval `NOT_APPROVED`; release `NOT_READY`. Unresolved: Provisional study set_diner; not an exact set. Preview in production mode only.; Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.; Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.; Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata..
+- **Readiness:** `ART_SOURCE_HOLD`; image exception `None`; image approval `NOT_APPROVED`; release `NOT_READY`. Unresolved: Provisional study set_diner; not an exact set. Preview in production mode only.; Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.; Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.; Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata..
 
 ### `w74-s3` · Venom (2018 film) · observation, observation 3
 
