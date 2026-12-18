@@ -95,12 +95,26 @@
       "eventId": "w4-8",
       "sourcePage": 14,
       "sourceDetailSha256": "0e412e38a6728537823543331c88433644f91cd96e51c9e46b3ebe45c8f17fb2",
-      "status": "MANUAL_REVIEW",
-      "beat": null,
-      "composition": null,
-      "camera": null,
-      "interaction": null,
-      "soundOrReviewReason": "Manual review required for sensitive action, object handling or unclear source staging."
+      "status": "DIRECTION_PROPOSAL",
+      "beat": "Isolated artifact study: Mjolnir is presented as the returning artifact, with no scene location or character asserted.",
+      "composition": "Show one unmarked hammer suspended above a small circular display plinth. No character, hand, architecture, landscape, portal, or other prop. Keep the plinth as a display base rather than a story setting.",
+      "camera": "Keep the illustration as a still; any camera motion remains subject to the separate R15 proposal and later review.",
+      "interaction": "Use the existing R15 hammer inspection and next link to w4-9; do not add or alter story choices.",
+      "soundOrReviewReason": "The existing held-image audit confirms the requested isolated Mjolnir insert; exact prop design, animation, rights, and founder approval remain unresolved.",
+      "manualReviewResolution": {
+        "previousStatus": "MANUAL_REVIEW",
+        "previousReason": "Manual review required for sensitive action, object handling or unclear source staging.",
+        "reviewer": "Codex source-contract reconciliation using existing exact-image hold audit",
+        "reviewDate": "2026-12-18",
+        "decision": "R15_ARTIFACT_ONLY_TREATMENT_CONFIRMED",
+        "evidence": "data/R15_scene_contracts.json:w4-8 source.visible_set_policy and source.opening_frame; docs/preproduction/cinematic-qa/held-candidate-audit-20261217-wavek.json",
+        "unresolved": [
+          "exact prop design and screen state",
+          "canonical visual fidelity",
+          "rights review",
+          "founder approval"
+        ]
+      }
     },
     {
       "eventId": "w4-9",
@@ -150,12 +164,25 @@
       "eventId": "w4-s3",
       "sourcePage": 14,
       "sourceDetailSha256": "fb84d25b7d751f3afdece27fb5dc54e98fa9f620df059507987c44d1dbbd044a",
-      "status": "MANUAL_REVIEW",
-      "beat": null,
-      "composition": null,
-      "camera": null,
-      "interaction": null,
-      "soundOrReviewReason": "Manual review required for sensitive action, object handling or unclear source staging."
+      "status": "DIRECTION_PROPOSAL",
+      "beat": "A diner cup lies broken on a table after Thor smashes it.",
+      "composition": "Use the broken cup and fragments at a provisional diner table to express the source beat. The diner is a generic study, not a verified film set. Do not add a new action, dialogue, or exact actor likeness.",
+      "camera": "Still framing for the existing held image; use separate R15 camera proposal only after review.",
+      "interaction": "Keep the existing R15 visitor action and sequence links unchanged.",
+      "soundOrReviewReason": "The image review found the broken cup and diner cue legible; exact likeness, wardrobe, set design, rights, and founder approval remain open.",
+      "manualReviewResolution": {
+        "previousStatus": "MANUAL_REVIEW",
+        "previousReason": "Manual review required for sensitive action, object handling or unclear source staging.",
+        "reviewer": "Codex source-contract reconciliation using existing exact-image audit",
+        "reviewDate": "2026-12-18",
+        "decision": "EXISTING_SOURCE_ALIGNED_IMAGE_RETAINED_ON_HOLD",
+        "evidence": "docs/preproduction/cinematic-qa/held-candidate-audit-20261217-waveh.json",
+        "unresolved": [
+          "exact character likeness and staging",
+          "rights review",
+          "founder approval"
+        ]
+      }
     },
     {
       "eventId": "w4-s4",
@@ -172,12 +199,25 @@
       "eventId": "w4-s5",
       "sourcePage": 14,
       "sourceDetailSha256": "56b02cedd51429bab04280bd72c2a2660d1afb21c65ed03c209b0297eec9c145",
-      "status": "MANUAL_REVIEW",
-      "beat": null,
-      "composition": null,
-      "camera": null,
-      "interaction": null,
-      "soundOrReviewReason": "Manual review required for sensitive action, object handling or unclear source staging."
+      "status": "DIRECTION_PROPOSAL",
+      "beat": "An adult strains to lift a grounded hammer in a rocky crater; it does not move.",
+      "composition": "Use a generic rocky crater study, one adult and one grounded hammer. Keep the failed lift as the single readable action. The crater is provisional and the image does not establish an exact set or likeness.",
+      "camera": "Still framing for the existing held image; use separate R15 camera proposal only after review.",
+      "interaction": "Keep the existing R15 visitor action and sequence links unchanged.",
+      "soundOrReviewReason": "The existing review found the failed lift and crater cue legible; exact likeness, costume, hammer design, rights, and founder approval remain unresolved.",
+      "manualReviewResolution": {
+        "previousStatus": "MANUAL_REVIEW",
+        "previousReason": "Manual review required for sensitive action, object handling or unclear source staging.",
+        "reviewer": "Codex source-contract reconciliation using existing exact-image audit",
+        "reviewDate": "2026-12-18",
+        "decision": "EXISTING_SOURCE_ALIGNED_IMAGE_RETAINED_ON_HOLD",
+        "evidence": "docs/preproduction/cinematic-qa/held-candidate-audit-20261217-wavej.json",
+        "unresolved": [
+          "exact character likeness and staging",
+          "rights review",
+          "founder approval"
+        ]
+      }
     },
     {
       "eventId": "w4-s6",
@@ -381,23 +421,50 @@
       "eventId": "w5-s6",
       "sourcePage": 15,
       "sourceDetailSha256": "f852102bb7d977dfdd3416cb03f9f08147e205504b261878343f25ed7b1bbc1f",
-      "status": "MANUAL_REVIEW",
-      "beat": null,
-      "composition": null,
-      "camera": null,
-      "interaction": null,
-      "soundOrReviewReason": "Manual review required for sensitive action, object handling or unclear source staging."
+      "status": "DIRECTION_PROPOSAL",
+      "beat": "Peggy tests a plain shield at a workshop bench.",
+      "composition": "Show a woman examining a plain round metal shield on a provisional workshop bench. No star, flag, insignia, logo, or exact canonical workshop is asserted. Exact shield design and identities remain open.",
+      "camera": "Still framing for the existing held image; use separate R15 camera proposal only after review.",
+      "interaction": "Keep the existing R15 visitor action and sequence links unchanged.",
+      "soundOrReviewReason": "The existing review found the shield test legible and no emblem or text; exact costume, staging, set, rights, and founder approval remain unresolved.",
+      "manualReviewResolution": {
+        "previousStatus": "MANUAL_REVIEW",
+        "previousReason": "Manual review required for sensitive action, object handling or unclear source staging.",
+        "reviewer": "Codex source-contract reconciliation using existing exact-image audit",
+        "reviewDate": "2026-12-18",
+        "decision": "EXISTING_SOURCE_ALIGNED_IMAGE_RETAINED_ON_HOLD",
+        "evidence": "docs/preproduction/cinematic-qa/held-candidate-audit-20261217-wavei.json",
+        "unresolved": [
+          "exact character likeness and staging",
+          "rights review",
+          "founder approval"
+        ]
+      }
     },
     {
       "eventId": "w6-1",
       "sourcePage": 16,
       "sourceDetailSha256": "d60e4bfab8def435e369070a02b994e1cecec7552e0dd01608e1e6401ef44f93",
-      "status": "MANUAL_REVIEW",
-      "beat": null,
-      "composition": null,
-      "camera": null,
-      "interaction": null,
-      "soundOrReviewReason": "Manual review required for sensitive action, object handling or unclear source staging."
+      "status": "DIRECTION_PROPOSAL",
+      "beat": "Isolated artifact study: the cube is taken by one generic hand; no named character or setting is depicted.",
+      "composition": "Show one translucent blue cube and a single generic black-gloved hand above an isolated dark display plinth. No room, architecture, other people, costume, or implied location. This follows R15’s explicit artifact-only policy and opening-frame instruction.",
+      "camera": "Keep the illustration as a still; any camera motion remains subject to the separate R15 proposal and later review.",
+      "interaction": "Use the existing R15 artifact inspection and next link to w6-2; do not add or alter story choices.",
+      "soundOrReviewReason": "The existing held-image audit confirms artifact-only framing; hand identity, cube design, exact theft staging, rights, and founder approval remain unresolved.",
+      "manualReviewResolution": {
+        "previousStatus": "MANUAL_REVIEW",
+        "previousReason": "Manual review required for sensitive action, object handling or unclear source staging.",
+        "reviewer": "Codex source-contract reconciliation using existing exact-image hold audit",
+        "reviewDate": "2026-12-18",
+        "decision": "R15_ARTIFACT_ONLY_TREATMENT_CONFIRMED",
+        "evidence": "data/R15_scene_contracts.json:w6-1 source.visible_set_policy and source.opening_frame; docs/preproduction/cinematic-qa/held-candidate-audit-20261217-wavet.json",
+        "unresolved": [
+          "exact prop design and screen state",
+          "canonical visual fidelity",
+          "rights review",
+          "founder approval"
+        ]
+      }
     },
     {
       "eventId": "w6-2",
