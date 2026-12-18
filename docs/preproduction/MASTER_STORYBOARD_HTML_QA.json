@@ -1,5 +1,5 @@
 {
-  "status": "PASS",
+  "status": "STALE",
   "browser": {
     "name": "Google Chrome",
     "version": "159.0.8154.112",
@@ -65,13 +65,16 @@
   "errors": {
     "page": [],
     "console": [],
-    "http": []
+    "http": [],
+    "evidence": [
+      "HTML and/or storyboard source hashes changed after the recorded browser run; current mobile toolbar layout has not been reverified."
+    ]
   },
   "sourceSha256": {
-    "docs/preproduction/MASTER_STORYBOARD.html": "8650dfc50493ead3be81e6c827255e74c9eee3606d2e6d136d8359940a943717",
-    "docs/preproduction/MASTER_STORYBOARD.json": "64a467b12360781b9ed67a922b843c38e15c21dcc0f2d3d859cec0250170d291",
+    "docs/preproduction/MASTER_STORYBOARD.html": "e718a95138e778fe24f03910fdc3b354b6dd61566fdb899ee3ee419dd6bff533",
+    "docs/preproduction/MASTER_STORYBOARD.json": "6d6a16c70f80ff69bfcb9043226c5737cb606b529243e34637a5c81ebacfd2cf",
     "docs/preproduction/SCREEN_STUDIES.json": "bf90e2c72d77806bacec9c09ec93b0487f7eba149083251d5724f2496f4e6d75",
     "docs/preproduction/TRANSITIONS.json": "98313afe2c5f5f6d68ee11f9da519464df147716ecbc89f4d9ea7d93c033f0d4"
   },
-  "scope": "Chrome browser verification of local data binding, story/event navigation, image and neutral-slate presentation, permission reveal, camera/sound fields, screen/transition appendix, and responsive width. Does not certify story accuracy, rights, image approval, audio quality, WebGL motion, production readiness, or founder approval. Refreshed against the current source hashes; live browser accessibility tree observed after regeneration with the 205-choice story selector, 36-screen appendix, 107 declared transitions, and review-only status. The new w19-2 rejection is recorded in the source package; dynamic selection to that event was not re-exercised in this browser check."
+  "scope": "Historical browser observations retained for reference. The evidence is stale against the current HTML/storyboard sources; do not treat this report as current browser QA or as package acceptance."
 }

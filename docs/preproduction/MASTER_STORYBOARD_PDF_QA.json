@@ -3,44 +3,60 @@
   "pdf": "docs/preproduction/MASTER_STORYBOARD.pdf",
   "buildCommand": "python3 cinematic/build_master_storyboard_pdf.py",
   "renderTool": "Google Chrome headless --print-to-pdf",
-  "pypdfVersion": "6.16.2",
-  "fileBytes": 79877911,
-  "sha256": "d458b3912e8eee23d3898a2a3ac61817044fe624282bd20c548bf4c7815480c1",
+  "fileBytes": 79812632,
+  "sha256": "d702ceba15fe39cd88a5811b09b4da3ec6aa42399d594fbf111744c99a8ef941",
   "pageCount": 4382,
   "sourceSnapshot": {
-    "masterStoryboardSha256": "6892f4bf734ed69bb4009ba36ab80c419e34c7c8541d3be5d0aea6bc33809fb3",
+    "masterStoryboardSha256": "6d6a16c70f80ff69bfcb9043226c5737cb606b529243e34637a5c81ebacfd2cf",
     "paths": 205,
     "events": 2139
   },
   "textChecks": {
     "coverTitle": true,
-    "all36ScreenAppendixLabelsPresent": true,
+    "all36ScreenLabelsPresent": true,
     "all107TransitionIdsPresent": true,
-    "screen36Found": true,
-    "w1_1SourceCaptionPresent": true,
-    "w1_2SourceCaptionPresent": true,
-    "allEightSlateOnlyPolicyLabelsPresent": true
+    "screen36Found": true
   },
   "imageChecks": {
-    "uniqueRenderedThumbnailInputs": 1245,
-    "neutralSlateTreatmentsInSourceManifest": 910,
-    "w1_1ImageEmbedded": true,
-    "w1_1ImagePage": 3,
-    "w1_1ImageDecoded": true,
-    "w1_1ImageFormat": "JPEG",
-    "w1_1ImageSize": [
-      360,
-      203
-    ],
-    "w1_2ImageEmbedded": true,
-    "w1_2ImagePage": 5,
-    "w1_2ImageDecoded": true,
-    "w1_2ImageFormat": "JPEG",
-    "w1_2ImageSize": [
-      360,
-      203
-    ],
-    "note": "Full PDF text extraction verified all 36 screen labels, all 107 transition IDs, and eight newly excluded events with their slate-only source policies. The w1-1 and w1-2 thumbnails were extracted and decoded with Pillow."
+    "uniqueRenderedThumbnailInputs": 1240,
+    "neutralSlateTreatmentsInSourceManifest": 915,
+    "w1-1": {
+      "page": 3,
+      "embeddedAndDecoded": true,
+      "format": "JPEG",
+      "size": [
+        360,
+        203
+      ]
+    },
+    "w1-2": {
+      "page": 5,
+      "embeddedAndDecoded": true,
+      "format": "JPEG",
+      "size": [
+        360,
+        203
+      ]
+    },
+    "w1-4": {
+      "page": 8,
+      "embeddedAndDecoded": true,
+      "format": "JPEG",
+      "size": [
+        360,
+        203
+      ]
+    },
+    "w1-s5": {
+      "page": 21,
+      "embeddedAndDecoded": true,
+      "format": "JPEG",
+      "size": [
+        360,
+        203
+      ]
+    },
+    "note": "Full PDF text extraction checked all 36 screen labels and all 107 declared transition IDs. Event-page thumbnails for w1-1, w1-2, the corrected w1-4 candidate and the clean w1-s5 grille candidate were extracted and decoded with Pillow."
   },
   "limitations": [
     "No art or screen approval is represented; source detail remains permission-gated.",

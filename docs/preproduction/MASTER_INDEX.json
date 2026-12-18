@@ -7,12 +7,12 @@
     "paths": 205,
     "events": 2139,
     "panelSlots": 6417,
-    "eventsWithHeldImageCandidates": 1162,
+    "eventsWithHeldImageCandidates": 1168,
     "imageCandidateRecords": 1205,
-    "eventsWithoutIndexedImage": 977,
+    "eventsWithoutIndexedImage": 971,
     "neutralSlatesNotCountedAsArt": 901,
-    "eventsWithoutImageOrSlate": 62,
-    "manualEditorialReview": 51,
+    "eventsWithoutImageOrSlate": 56,
+    "manualEditorialReview": 45,
     "generationBlocked": 8,
     "safetyNoRetry": 3,
     "eventsWithNeutralTreatmentLink": 915,
@@ -26,21 +26,20 @@
     "transitions": 107,
     "artQueue": {
       "MANUAL_REVIEW": 1500,
-      "CANDIDATE_HELD": 199,
-      "ART_REQUIRED": 6
+      "CANDIDATE_HELD": 205
     },
-    "eligibleImageJobs": 6,
+    "eligibleImageJobs": 0,
     "directionRequiredJobs": 0,
-    "candidateHeldQueueRows": 199
+    "candidateHeldQueueRows": 205
   },
   "sourceHashes": {
     "sourceAtlas": "0fd87e363cf4fa979a91b217783dd84f76c14e4e3deab9a96b0dddecbc072f45",
     "sceneContracts": "fc720a899f5af9b02560a5c980d8ee314e7e271931b19e1f16c804b65aae6ed0",
-    "cinematicIndex": "a4710623bfe59d14ba8af4f450599c3601f45c685f53749a154a5baae2754ee1",
-    "cinematicStoryboard": "a1f8ab548c6c06c6e3d7e9bfe04bbda13af9be23a715d94ced0bf84c1065d1ff",
+    "cinematicIndex": "9b2e81bf07ef7364500321dbc06727ec761172c746dbf1d3413703c8cbf0acdc",
+    "cinematicStoryboard": "4ead7a80c1c7971ab863bbcce5ffbde8ad2d433bc16bff9bc144e6667ff0da25",
     "cinematicDirector": "7cbfb5aca85883080647e5a784d07f8bc2c113a0f9459df1db7eeaa221d64f48",
-    "neutralSlates": "dafc4483edee905fd1abb8d191f6b59266e3aaa992d1b35ccfef137fa5593262",
-    "artQueue": "73e78e3df26884d9c722e5ce93397f849e41a350b87028c52a5cb991e241ed60",
+    "neutralSlates": "ad35c1d7d7cf13f8307a4512b6eb92750b2693c22d8dcc33a5de739326758d92",
+    "artQueue": "94c7ed83903f64d3f0507a0fc960064bdbf7abf46d7c142b07e3865828d3c75b",
     "screenManifest": "a63c6860888d6d87961df273444c040645c5546eef97e2eccefc42537b78af46",
     "screenStudies": "bf90e2c72d77806bacec9c09ec93b0487f7eba149083251d5724f2496f4e6d75",
     "transitions": "98313afe2c5f5f6d68ee11f9da519464df147716ecbc89f4d9ea7d93c033f0d4"
@@ -48,23 +47,23 @@
   "artifacts": {
     "masterStoryboardMarkdown": {
       "path": "docs/preproduction/MASTER_STORYBOARD.md",
-      "sha256": "4dc8eba084245286db4a9b4a5b717ae69f5e2a81bed5d4cc08d05e8e94ca8681",
-      "bytes": 6846782
+      "sha256": "43e1ca0e33b35a44801536ba166c1fcd9495427f105f9e5abe5f252bf27471c5",
+      "bytes": 6847132
     },
     "masterStoryboardJson": {
       "path": "docs/preproduction/MASTER_STORYBOARD.json",
-      "sha256": "f4a11ccccd1e541b8d35a4f693879471f56aeb5dc945e5dc6ea3ba7a9cb030d0",
-      "bytes": 16751701
+      "sha256": "6d6a16c70f80ff69bfcb9043226c5737cb606b529243e34637a5c81ebacfd2cf",
+      "bytes": 16764371
     },
     "masterStoryboardPdf": {
       "path": "docs/preproduction/MASTER_STORYBOARD.pdf",
-      "sha256": "d458b3912e8eee23d3898a2a3ac61817044fe624282bd20c548bf4c7815480c1",
-      "bytes": 79877911
+      "sha256": "d702ceba15fe39cd88a5811b09b4da3ec6aa42399d594fbf111744c99a8ef941",
+      "bytes": 79812632
     },
     "masterStoryboardHtml": {
       "path": "docs/preproduction/MASTER_STORYBOARD.html",
-      "sha256": "8650dfc50493ead3be81e6c827255e74c9eee3606d2e6d136d8359940a943717",
-      "bytes": 16056
+      "sha256": "e718a95138e778fe24f03910fdc3b354b6dd61566fdb899ee3ee419dd6bff533",
+      "bytes": 16243
     },
     "imageManifest": {
       "path": "docs/preproduction/IMAGE_MANIFEST.csv",
@@ -88,13 +87,13 @@
     },
     "status": {
       "path": "docs/preproduction/PREPRODUCTION_STATUS.md",
-      "sha256": "ef77c2a849c5c574e9dee3a34414b7234c0e4bcd18167b7ea623f1b4f2880396",
+      "sha256": "7a9990459ab9d2e8bc646711c0456fbd5a336de19433e5ab390f07f3f7b39128",
       "bytes": 2796
     },
     "validation": {
       "path": "docs/preproduction/PREPRODUCTION_VALIDATION.json",
-      "sha256": "9d437f83580a1e36a125149f01a51b16bd93cceb35128e5c111db7f4ed39eb9b",
-      "bytes": 11037
+      "sha256": "81ac4a894611468cf6ec6861fbf5b746f69d9fc3c7c399f34a785c073dfc30ca",
+      "bytes": 11239
     }
   },
   "policy": "Source- and rights-held artwork remains unapproved. This index does not claim production completion."

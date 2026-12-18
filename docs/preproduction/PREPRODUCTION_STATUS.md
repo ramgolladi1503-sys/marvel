@@ -2,7 +2,7 @@
 
 **Status: FAIL structural validation; founder review and source/rights gates remain open. This is a private illustrated storyboard package, not the final website.**
 
-Checkpoint: `preprod/visual-wave-09-20261217` at `f5b8d0451f66d0f6bbeebf6aadb642306b52575b`. Generated 2026-12-18T08:53:27+05:30.
+Checkpoint: `preprod/visual-wave-09-20261217` at `763373ffb1517a0a3a858ba4f680060215c78837`. Generated 2026-12-18T09:28:32+05:30.
 
 ## Coverage
 
@@ -11,12 +11,12 @@ Checkpoint: `preprod/visual-wave-09-20261217` at `f5b8d0451f66d0f6bbeebf6aadb642
 | Story paths | 205 |
 | Source event contracts | 2139 |
 | Required storyboard panel slots | 6417 |
-| Events with held image candidates | 1162 |
+| Events with held image candidates | 1168 |
 | Image candidate records, including alternatives | 1205 |
-| Events without indexed scene images | 977 |
+| Events without indexed scene images | 971 |
 | Separate neutral production slates; not scene art | 901 |
-| Events with neither scene image nor slate | 62 |
-| Manual editorial/source clarification | 51 |
+| Events with neither scene image nor slate | 56 |
+| Manual editorial/source clarification | 45 |
 | Explicitly blocked | 8 |
 | Safety no-retry | 3 |
 | Camera cue records | 2139 |
@@ -26,7 +26,7 @@ Checkpoint: `preprod/visual-wave-09-20261217` at `f5b8d0451f66d0f6bbeebf6aadb642
 | Website screen states / transitions | 36 / 107 |
 | Approved images / panels | 0 / 0 |
 
-The current image queue has 6 generation-ready jobs and 0 direction-required jobs. 199 queue rows are already held candidates; they are not counted as new event coverage. Unresolved source, safety and R15 slate-only restrictions were not bypassed. No additional image was counted as coverage in this batch; the w46-s4 revision was excluded after independent review and remains archived outside the index.
+The current image queue has 0 generation-ready jobs and 0 direction-required jobs. 205 queue rows are already held candidates; they are not counted as new event coverage. Unresolved source, safety and R15 slate-only restrictions were not bypassed. No additional image was counted as coverage in this batch; the w46-s4 revision was excluded after independent review and remains archived outside the index.
 
 ## Deliverables
 
