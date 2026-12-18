@@ -1,0 +1,75 @@
+[
+  {
+    "event_id": "w1-1",
+    "source": {
+      "path": "cinematic/visual_briefs_batch_20261218_opening.json",
+      "page": 11,
+      "detail_sha256": "8bd7091eac47ccee9b82bc8bac894cb7b30fd39502a7e87868107a50381a1ae7",
+      "status": "DIRECTION_PROPOSAL"
+    },
+    "context": "Aftermath of an ambush on an Afghanistan roadside; the source-linked brief describes Tony receiving aid near a halted convoy. Exact roadside staging remains provisional.",
+    "narration": "The convoy has stopped. In the aftermath, attention turns to Tony and the help he receives.",
+    "image": {
+      "status": "UNRESOLVED",
+      "asset_id": null,
+      "notes": "Do not imply candidate approval; source brief provides only a proposed diorama composition."
+    },
+    "camera": {
+      "medium": "2D_IMAGE",
+      "opening": "Wide static diorama framing showing halted convoy and aid gesture",
+      "motion": "HOLD",
+      "duration_seconds": 5,
+      "ending": "Maintain wide frame; optional crop only after image review"
+    },
+    "sound": {
+      "ambience": "Restrained roadside ambience",
+      "effects": [],
+      "music": "None specified",
+      "dialogue": "No invented dialogue"
+    },
+    "transition_in": "CUT",
+    "transition_out": "CUT",
+    "interaction": "Optional injury marker reveals source beat subject to title permission",
+    "previous_event_id": null,
+    "next_event_id": "w1-2",
+    "link_status": "PROPOSED_SEQUENCE_REQUIRES_GRAPH_CHECK",
+    "readiness": "DRAFT_SOURCE_LINKED"
+  },
+  {
+    "event_id": "w1-2",
+    "source": {
+      "path": "cinematic/visual_briefs_batch_20261218_opening.json",
+      "page": 11,
+      "detail_sha256": "e59244e4b38a221289802dbd186af11b9b1d1aa4823f84ecbae45700e4e8f404",
+      "secondary_path": "data/R11_pilot_shots.json",
+      "status": "DIRECTION_PROPOSAL"
+    },
+    "context": "In the captivity cave, Yinsen fits an electromagnet. The established pilot describes the device as the focus, but exact architecture and character likeness are not certified.",
+    "narration": "In captivity, Yinsen fits an electromagnet. The small device becomes the centre of the moment.",
+    "image": {
+      "status": "UNRESOLVED",
+      "asset_id": null,
+      "notes": "Proposed circular diorama only; no claim of reviewed or approved image."
+    },
+    "camera": {
+      "medium": "2D_IMAGE",
+      "opening": "Quiet medium-wide framing with device and careful placement visible",
+      "motion": "HOLD_OR_SUBTLE_CROP_AFTER_REVIEW",
+      "duration_seconds": 5,
+      "ending": "End on the electromagnet without simulating spatial travel"
+    },
+    "sound": {
+      "ambience": "Soft cave room tone",
+      "effects": [],
+      "music": "None specified",
+      "dialogue": "No invented dialogue"
+    },
+    "transition_in": "CUT",
+    "transition_out": "CUT",
+    "interaction": "Electromagnet hotspot reveals the source beat after permission",
+    "previous_event_id": "w1-1",
+    "next_event_id": null,
+    "link_status": "PROPOSED_SEQUENCE_REQUIRES_GRAPH_CHECK",
+    "readiness": "DRAFT_SOURCE_LINKED"
+  }
+]
