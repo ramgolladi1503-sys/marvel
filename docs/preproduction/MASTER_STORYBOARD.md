@@ -3,7 +3,7 @@
 **Private pre-production proposal. Images and panels are not approved.**
 
 Coverage: 2139 indexed events across 205 paths.
-Events with image candidates: 1178; with storyboard panels: 2139; approved: 0.
+Events with image candidates: 1179; with storyboard panels: 2139; approved: 0.
 
 Each event row preserves source text, timeline placement, character/asset references, held image candidates, camera/sound direction, visitor interaction, transition and unresolved gates. Narrative reveal uses only the verbatim source event detail after title permission.
 
@@ -4795,13 +4795,13 @@ All scene details below come from the linked source contracts. Source event text
 
 - **Source beat/context:** The missing return Location as supplied: Sanctuary II · Thanos warship
 - **Source locator:** [https://en.wikipedia.org/wiki/Avengers:_Endgame#Plot](https://en.wikipedia.org/wiki/Avengers:_Endgame#Plot) · page 32 · unit `w22`. No film timecode is asserted.
-- **Image:** No indexed image candidate; see source policy and unresolved dependencies. Coverage exception: `MANUAL_CLARIFICATION_REQUIRED`. No neutral slate linked.
+- **Image:** HOLD_SOURCE_FIDELITY_REVIEW — `docs/preproduction/cinematic-art/reviewed-agent-art-w22-11-20261218/diorama/w22-11-45c2a478da.png` (file present) Coverage exception: `NONE`. No neutral slate linked.
 - **Camera:** start `{"time":0,"azimuth_rad":0.65,"elevation_rad":0.42,"distance_radius":2.35,"target_normalized":[0,0,0]}`; move Orbit a limited angle and display the original cue only; no inferred missing participant or chronology.; end `{"time":4.5,"azimuth_rad":0.25,"elevation_rad":0.24,"distance_radius":1.65,"target_normalized":[0,0,0]}`; duration 4.5 s; contract `data/R15_scene_contracts.json#w22-11`
 - **Sound:** Neutral ambience appropriate to a reviewed set; no film score. Asset/cue: `{'direction': 'Neutral ambience appropriate to a reviewed set; no film score.', 'audio_asset': None, 'default': 'silent', 'rights': 'original or cleared only', 'mix': 'voice optional; no autoplay'}` (sound remains off by default unless linked cue specifies otherwise).
 - **Visitor action / transition:** Click cue; Next switches to Earth battlefield with an explicit location cut. Transition: Next → w22-12. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination).. Previous `w22-10`; next `w22-12`.
 - **Branches:** w22-12 (next_in_recap; gate current_title_permission).
 - **Continuity:** Keep this source unit distinct; no inferred cross-continuity merge. Character/asset state: `{"statePolicy":"No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.","characterReferences":[],"presenceConclusion":"NO_EVENT_LEVEL_CHARACTER_PRESENCE_ESTABLISHED","primaryAssetId":"sanctuary_ii","relatedProps":[],"associatedAssets":[],"identityAndStateCertification":"NOT_ESTABLISHED_BY_THIS_BIBLE"}`.
-- **Readiness:** `ART_UNBUILT`; image exception `MANUAL_CLARIFICATION_REQUIRED`; image approval `NOT_APPROVED`; release `NOT_READY`. Unresolved: Existing environment/asset study sanctuary_ii; event-specific staging, continuity and locator require review.; Review cue against primary source before authoring ship interior or event.; Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.; Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata..
+- **Readiness:** `ART_SOURCE_HOLD`; image exception `None`; image approval `NOT_APPROVED`; release `NOT_READY`. Unresolved: Existing environment/asset study sanctuary_ii; event-specific staging, continuity and locator require review.; Review cue against primary source before authoring ship interior or event.; Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.; Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata..
 
 ### `w22-12` · Avengers: Endgame · recap, recap order 12
 

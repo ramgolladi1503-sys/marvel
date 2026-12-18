@@ -15,7 +15,7 @@
     "events": 2139,
     "proposedReviewRequired": 493,
     "sourceClarificationRequired": 1646,
-    "eventsWith2DImageCropProposal": 504
+    "eventsWith2DImageCropProposal": 505
   },
   "policy": "Authored R15 cues are preserved as proposals. Image-space movement is not WebGL or 3D camera evidence. Neutral-slate-only records remain static. No event is approved.",
   "events": [
@@ -14672,12 +14672,12 @@
       "sourcePage": 32,
       "sourceUrl": "https://en.wikipedia.org/wiki/Avengers:_Endgame#Plot",
       "sourceDetailSha256": "3d5d6ff628a85eb487b5d578aee3ee9761e1850785e1e2a56774cb3f45fa982c",
-      "openingFrame": "Open on Sanctuary II exterior study, but acknowledge the source beat is ambiguous.",
-      "primarySubjectOrFocus": "Source event focus: The missing return; exact visual locator unverified.",
-      "imageSpaceMovement": "Orbit a limited angle and display the original cue only; no inferred missing participant or chronology.",
-      "movementType": "STATIC_SOURCE_CARD",
+      "openingFrame": "Begin with the complete diorama and circular platform visible.",
+      "primarySubjectOrFocus": "the group’s response",
+      "imageSpaceMovement": "Apply the bounded normalized 2D crop keyframes in imageCameraProposal. Do not use spatial orbit, parallax, or inferred depth.",
+      "movementType": "2D_IMAGE_CROP_PROPOSAL",
       "durationSeconds": 4.5,
-      "endingComposition": "Hold on the stated discovery or consequence, then wait for an explicit visitor action.",
+      "endingComposition": "Hold the final proposed crop; use the complete uncropped diorama when motion is reduced or the focus is uncertain.",
       "transitionOut": "Next → w22-12. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination).",
       "status": "SOURCE_CLARIFICATION_REQUIRED",
       "sourceDirectionStatus": "INDIVIDUALLY_AUTHORED_PROPOSAL",
@@ -14701,7 +14701,42 @@
           "start": 2.93,
           "end": 4.5
         }
-      ]
+      ],
+      "imageCameraProposal": {
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "panelId": "w22-11/1",
+        "image": "docs/preproduction/cinematic-art/reviewed-agent-art-w22-11-20261218/diorama/w22-11-45c2a478da.png",
+        "imageSha256": "45c2a478dab6c30c63fb3d8db074dc21403812ea37ec4f99035235071c4c8b45",
+        "sourcePanelStatus": "HOLD_SOURCE_FIDELITY_REVIEW",
+        "method": "IMAGE_CROP_PROPOSAL",
+        "focus": "the group’s response",
+        "durationSeconds": 4.5,
+        "keyframes": [
+          {
+            "at": 0,
+            "scale": 1,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 0.6,
+            "scale": 1.06,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 1,
+            "scale": 1.06,
+            "xPercent": 0,
+            "yPercent": 0
+          }
+        ],
+        "limits": {
+          "maxScale": 1.08,
+          "maxOffsetPercent": 5
+        },
+        "reducedMotion": "Show the complete, uncropped diorama as a still."
+      }
     },
     {
       "eventId": "w22-12",

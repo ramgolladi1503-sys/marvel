@@ -7,23 +7,23 @@
     "paths": 205,
     "events": 2139,
     "panelSlots": 6417,
-    "eventsWithHeldImageCandidates": 1178,
-    "eventsWithEffectiveSceneImageCandidates": 504,
+    "eventsWithHeldImageCandidates": 1179,
+    "eventsWithEffectiveSceneImageCandidates": 505,
     "eventsWithAuditOnlyCandidatesUnderSlatePolicy": 674,
-    "panelAssociationsForEffectiveSceneImages": 1512,
+    "panelAssociationsForEffectiveSceneImages": 1515,
     "panelAssociationsForAuditOnlySlatePolicyCandidates": 2022,
-    "imageCandidateRecords": 1225,
-    "eventsWithoutIndexedImage": 1635,
+    "imageCandidateRecords": 1226,
+    "eventsWithoutIndexedImage": 1634,
     "neutralSlatesNotCountedAsArt": 1590,
-    "eventsWithoutImageOrSlate": 45,
-    "manualEditorialReview": 34,
+    "eventsWithoutImageOrSlate": 44,
+    "manualEditorialReview": 33,
     "generationBlocked": 8,
     "safetyNoRetry": 3,
     "eventsWithNeutralTreatmentLink": 1590,
     "approvedImages": 0,
     "approvedPanels": 0,
     "cameraCueEntries": 2139,
-    "eventsWith2DImageCropProposal": 504,
+    "eventsWith2DImageCropProposal": 505,
     "cameraProposedReviewRequired": 493,
     "cameraSourceClarificationRequired": 1646,
     "soundCueEntries": 2139,
@@ -40,11 +40,11 @@
   "sourceHashes": {
     "sourceAtlas": "0fd87e363cf4fa979a91b217783dd84f76c14e4e3deab9a96b0dddecbc072f45",
     "sceneContracts": "fc720a899f5af9b02560a5c980d8ee314e7e271931b19e1f16c804b65aae6ed0",
-    "cinematicIndex": "c20aed07d88d576f2b1444525b7e8a396950c852c61c59a01f344f7eb60b0b59",
-    "cinematicStoryboard": "2c229598274a7cb1ec9c095fac4c5dd2ea4d821fbaa24c7d301e47d8065c4359",
+    "cinematicIndex": "a8f04454783b3a02eab2182ad4e8c4a2e1485b878d2d87e1cd34010f38dc37ab",
+    "cinematicStoryboard": "84e9383969782bf50cba494ca29a65344efa9b6116ca5336206f7ffb7089d577",
     "cinematicDirector": "dbfa8da702b3d662d7ec7c1070e2ab72c39f76c9c72d06591446ad1f9af10d0c",
     "neutralSlates": "1ae2582e84390503810c7c38e3b5bfd1f9c634b59319f609713f5c2ebecb4ea7",
-    "artQueue": "bae8e99223bea2c584ebd8e80eea0465dae74ef47781cf0af83a982d42ace867",
+    "artQueue": "f5769f8cdc30742b195c4b337d08bef6c83b46593244e00ff332df4e8362f895",
     "screenManifest": "a63c6860888d6d87961df273444c040645c5546eef97e2eccefc42537b78af46",
     "screenStudies": "bf90e2c72d77806bacec9c09ec93b0487f7eba149083251d5724f2496f4e6d75",
     "transitions": "98313afe2c5f5f6d68ee11f9da519464df147716ecbc89f4d9ea7d93c033f0d4"
@@ -52,18 +52,18 @@
   "artifacts": {
     "masterStoryboardMarkdown": {
       "path": "docs/preproduction/MASTER_STORYBOARD.md",
-      "sha256": "ffca367e791bdb4b86a5b9e21872cb2250eaaac305f0aa75ead31c8b6ad4d086",
-      "bytes": 6366422
+      "sha256": "fe323f091f5af33c17966726d6e7d0f0ed6edc8a8bb17989c66d1d8697a3c8d4",
+      "bytes": 6366448
     },
     "masterStoryboardJson": {
       "path": "docs/preproduction/MASTER_STORYBOARD.json",
-      "sha256": "3a90e3afa484cad40c8ca2d10b4fc8bb6b51826977c6f165ec664d7b0e5fe845",
-      "bytes": 15872028
+      "sha256": "e62e398212ae61825fad291104682403dbe95940c145f4f279d366181e3634c0",
+      "bytes": 15873339
     },
     "masterStoryboardPdf": {
       "path": "docs/preproduction/MASTER_STORYBOARD.pdf",
-      "sha256": "03edbfc7370cc8885afdcb43943af307eac0630f76428fc36b0890287baed4e7",
-      "bytes": 72142275
+      "sha256": "41e4f3e196d028c7467750f829aaebde0ccddd9639e86bcb6af425a025a115f7",
+      "bytes": 72148213
     },
     "masterStoryboardHtml": {
       "path": "docs/preproduction/MASTER_STORYBOARD.html",
@@ -72,13 +72,13 @@
     },
     "imageManifest": {
       "path": "docs/preproduction/IMAGE_MANIFEST.csv",
-      "sha256": "f0d1c0894398ad592265bab7296f3062c0054922ee611124b7f3e39f78aed7dd",
-      "bytes": 2040760
+      "sha256": "f8b0c70bd3c0ffa8ad2523d447230b805898bfc7e430903fff78bcac8aa100b0",
+      "bytes": 2040957
     },
     "cameraCues": {
       "path": "docs/preproduction/CAMERA_CUES.json",
-      "sha256": "434a06b90d1db6788ce8c7021b81e01be986c1ffde97ef965f22ff11f4fb1e33",
-      "bytes": 4030516
+      "sha256": "1a76090ae7d4e338eadf36e83366701d19036cb78e59e58d4260d2596d601842",
+      "bytes": 4031579
     },
     "soundCues": {
       "path": "docs/preproduction/SOUND_CUES.json",
@@ -92,12 +92,12 @@
     },
     "status": {
       "path": "docs/preproduction/PREPRODUCTION_STATUS.md",
-      "sha256": "4d2f5f9e20ad36f3cc20ad94af1d33da48123faffdf9536ffebfc607aab68acb",
+      "sha256": "c7a20f69166d76232e284239b5130cccd0ab29dab491c63f997c9c72cfb6f114",
       "bytes": 3332
     },
     "validation": {
       "path": "docs/preproduction/PREPRODUCTION_VALIDATION.json",
-      "sha256": "5c101f30c9ef4892954ff8e54ca91a6c1cb89ddaa875b847d49b7c97152fa96c",
+      "sha256": "27ca19f774c18160720175f7b9f9f2c84681d4fdacc3dc722d27d245a96c1470",
       "bytes": 11171
     }
   },
