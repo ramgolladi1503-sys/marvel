@@ -2,7 +2,7 @@
 
 **Status: PASS structural validation; founder review and source/rights gates remain open. This is a private illustrated storyboard package, not the final website.**
 
-Checkpoint: `preprod/visual-wave-09-20261217` at `03b62a4cb6ff346bde8fa3645eba34ed0fbfff28`. Generated 2026-12-18T14:11:56+05:30.
+Checkpoint: `preprod/visual-wave-09-20261217` at `47845bdf077e27db506435cc77fe71471401042b`. Generated 2026-12-18T14:34:43+05:30.
 
 ## Coverage
 
@@ -11,27 +11,27 @@ Checkpoint: `preprod/visual-wave-09-20261217` at `03b62a4cb6ff346bde8fa3645eba34
 | Story paths | 205 |
 | Source event contracts | 2139 |
 | Required storyboard panel slots | 6417 |
-| Events with held candidate links, including audit-only | 1175 |
-| Events with effective scene image candidates under R15 policy | 501 |
+| Events with held candidate links, including audit-only | 1176 |
+| Events with effective scene image candidates under R15 policy | 502 |
 | Events with audit-only candidates under slate-only policy | 674 |
-| Panel associations for effective scene-image candidates | 1503 |
+| Panel associations for effective scene-image candidates | 1506 |
 | Panel associations for audit-only slate-policy candidates | 2022 |
-| Image candidate records, including alternatives | 1207 |
-| Events without a permitted indexed scene image | 1638 |
+| Image candidate records, including alternatives | 1224 |
+| Events without a permitted indexed scene image | 1637 |
 | Separate neutral production slates; not scene art | 1590 |
-| Events with neither scene image nor slate | 48 |
-| Manual editorial/source clarification | 37 |
+| Events with neither scene image nor slate | 47 |
+| Manual editorial/source clarification | 36 |
 | Explicitly blocked | 8 |
 | Safety no-retry | 3 |
 | Camera cue records | 2139 |
-| Events with bounded 2D crop proposals linked to held panel hashes | 501 |
+| Events with bounded 2D crop proposals linked to held panel hashes | 502 |
 | Camera proposals requiring review | 493 |
 | Camera cues requiring source clarification | 1646 |
 | Sound cue records | 2139 |
 | Website screen states / transitions | 36 / 107 |
 | Approved images / panels | 0 / 0 |
 
-The current image queue has 0 generation-ready jobs and 0 direction-required jobs. 206 queue rows are already held candidates; they are not counted as new event coverage. Unresolved source, safety and R15 slate-only restrictions were not bypassed. The 2D crop proposals remain unapproved and apply only to the exact held panel image hashes; they do not imply camera or image acceptance.
+The current image queue has 0 generation-ready jobs and 0 direction-required jobs. 207 queue rows are already held candidates; they are not counted as new event coverage. Unresolved source, safety and R15 slate-only restrictions were not bypassed. The 2D crop proposals remain unapproved and apply only to the exact held panel image hashes; they do not imply camera or image acceptance.
 
 ## Deliverables
 
