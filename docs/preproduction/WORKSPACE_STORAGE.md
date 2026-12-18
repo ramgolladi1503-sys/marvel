@@ -21,3 +21,11 @@ The 1,615 verified duplicate files were removed from `~/.codex/generated_images`
 The project checkout, pushed image files, unique generated images, source data, and session history were not removed. Conda dry-runs found no unused packages, tarballs, or index caches. The Codex temp directory contained staging lock files and was left intact. Library caches were also left intact because active application use was not established.
 
 This storage report is not a production readiness signal.
+
+## Follow-up cleanup — 2026-12-18
+
+After the storyboard package was committed and verified on GitHub at `25cdc63297af113c6da8fa71d5d96c616a8e7a11`, a fresh SHA-256 comparison found 19 additional generated PNGs that were byte-identical to PNGs in that pushed commit. Their source paths, hashes, committed matches, and byte counts are recorded in [the wave 2 cleanup manifest](cleanup/generated-image-cache-dedup-20261218-wave2.json). Those 19 exact duplicates (43,293,462 logical bytes) were removed. Verification confirmed all 19 committed matches still have the recorded hashes and all 19 cache paths are absent.
+
+The cache now contains 628 PNGs totaling 1,552,382,955 logical bytes (about 1.45 GiB). The earlier scan counted 629 unmatched PNGs before deletion; one file-count discrepancy appeared while the active generation cache was changing. No additional files were removed. Current `df -h` reports about 4.4 GiB available, up from about 4.2 GiB before cleanup. The reclaimed APFS space may differ from logical file sizes.
+
+The storyboard package checkpoint is pushed. This follow-up report and cleanup manifest are pending their own Git checkpoint.
