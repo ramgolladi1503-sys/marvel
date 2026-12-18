@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T09:34:10+05:30",
-  "status": "FAIL",
+  "generatedAt": "2026-12-18T09:36:56+05:30",
+  "status": "PASS",
   "preproductionComplete": false,
   "acceptance": "FOUNDER_REVIEW_REQUIRED",
   "currentCheckpoint": {
     "branch": "preprod/visual-wave-09-20261217",
-    "commit": "da06cd4b50d598b6333fa08aef52c0dd13fd4bcb"
+    "commit": "4b01407a5fc66e8e3a57d7603a9ecd60a34f2230"
   },
   "counts": {
     "paths": 205,
@@ -92,8 +92,8 @@
     },
     "htmlBrowserEvidence": {
       "path": "docs/preproduction/MASTER_STORYBOARD_HTML_QA.json",
-      "sha256": "8bbd271a10b2f0a18b501d6c980d1b58e11d53455e8a0c28e4623c39459b70d3",
-      "bytes": 2825
+      "sha256": "6cdbf5af121aba45454d945c1fbd31399cfa3e6259aa783a41927e8dfcba6080",
+      "bytes": 2591
     },
     "pdfBuildEvidence": {
       "path": "docs/preproduction/MASTER_STORYBOARD_PDF_QA.json",
@@ -233,11 +233,11 @@
       }
     },
     "html_browser_review": {
-      "status": "FAIL",
+      "status": "PASS",
       "evidence": {
         "htmlExists": true,
         "evidenceExists": true,
-        "evidenceStatus": "STALE",
+        "evidenceStatus": "PASS",
         "evidence": {
           "storySelection205": true,
           "candidateImageLoaded": true,
@@ -249,7 +249,9 @@
           "branchNavigation": true,
           "neutralSlateSeparate": true,
           "screenAppendix": true,
-          "mobileLayout": true
+          "transitionAppendix107": true,
+          "mobileLayout": true,
+          "noMobileHorizontalOverflow": true
         }
       }
     },
@@ -330,9 +332,7 @@
       }
     }
   },
-  "errors": [
-    "html_browser_review"
-  ],
+  "errors": [],
   "openGates": [
     "All existing images are unapproved or held; founder visual acceptance is pending.",
     "957 events have no indexed scene image; 901 have a neutral slate pending review and 56 need editorial resolution or remain blocked.",

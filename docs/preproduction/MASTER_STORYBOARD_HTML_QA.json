@@ -1,14 +1,15 @@
 {
-  "status": "STALE",
+  "status": "PASS",
   "browser": {
-    "name": "Google Chrome",
-    "version": "159.0.8154.112",
-    "headless": true
+    "name": "ChatGPT in-app browser (Chromium-based)",
+    "headless": false,
+    "version": "not exposed by browser automation session"
   },
   "viewports": {
     "desktop": {
       "width": 1440,
-      "height": 900
+      "height": 900,
+      "documentScrollWidth": 1440
     },
     "mobile": {
       "width": 390,
@@ -27,48 +28,26 @@
     "branchNavigation": true,
     "neutralSlateSeparate": true,
     "screenAppendix": true,
-    "mobileLayout": true
+    "transitionAppendix107": true,
+    "mobileLayout": true,
+    "noMobileHorizontalOverflow": true
   },
   "observed": {
     "storyOptions": 205,
-    "initialEventsInStory": 18,
-    "imageNaturalWidth": 1672,
-    "previousEventState": "W1 · RECAP · 1",
-    "nextEventState": "W1 · RECAP · 2",
-    "branchNavigationState": "W3 · RECAP · 1",
     "screenStates": 36,
     "declaredTransitions": 107,
-    "transitionsFromScreen01": 2,
+    "initialSourceDetailLocked": true,
+    "permissionRevealText": "Convoy ambush wounds Tony",
+    "nextEventState": "W1 · RECAP · 2",
+    "previousEventState": "W1 · RECAP · 1",
+    "branchNavigationState": "W3 · RECAP · 1",
+    "screenSelectionState": "Screen 36",
+    "candidateImageNaturalWidth": 1672,
+    "neutralSlateEvent": "w1-3",
     "neutralSlateNaturalWidth": 1600,
     "neutralSlateLabel": "NEUTRAL PRODUCTION SLATE · NEUTRAL_SLATE_ONLY_REVIEW_REQUIRED · excluded from scene-art coverage",
-    "imageMediaResponses": [
-      {
-        "status": 200,
-        "url": "http://127.0.0.1:59654/docs/preproduction/cinematic-art/stark/diorama/w1-1.png"
-      },
-      {
-        "status": 200,
-        "url": "http://127.0.0.1:59654/docs/preproduction/cinematic-art/stark/diorama/w1-2-horizontal.png"
-      },
-      {
-        "status": 200,
-        "url": "http://127.0.0.1:59654/docs/preproduction/cinematic-art/stark/diorama/w3-1.png"
-      },
-      {
-        "status": 200,
-        "url": "http://127.0.0.1:59654/docs/preproduction/neutral-slates/w3-9.svg"
-      }
-    ],
     "liveReviewLabel": "REVIEW ONLY · NOTHING APPROVED",
-    "safetyNoRetryEvent": "w19-2 · source detail remains permission-gated; no generated image output"
-  },
-  "errors": {
-    "page": [],
-    "console": [],
-    "http": [],
-    "evidence": [
-      "HTML and/or storyboard source hashes changed after the recorded browser run; current mobile toolbar layout has not been reverified."
-    ]
+    "mobileToolbarButtonsFullWidth": true
   },
   "sourceSha256": {
     "docs/preproduction/MASTER_STORYBOARD.html": "e718a95138e778fe24f03910fdc3b354b6dd61566fdb899ee3ee419dd6bff533",
@@ -76,5 +55,8 @@
     "docs/preproduction/SCREEN_STUDIES.json": "bf90e2c72d77806bacec9c09ec93b0487f7eba149083251d5724f2496f4e6d75",
     "docs/preproduction/TRANSITIONS.json": "98313afe2c5f5f6d68ee11f9da519464df147716ecbc89f4d9ea7d93c033f0d4"
   },
-  "scope": "Historical browser observations retained for reference. The evidence is stale against the current HTML/storyboard sources; do not treat this report as current browser QA or as package acceptance."
+  "errors": {
+    "pageConsoleAndNetworkErrors": "not instrumented in this run; interaction and image decode checks completed"
+  },
+  "scope": "Fresh local browser check against the current HTML/storyboard source hashes. Verified story selection, permission lock/reveal, next/previous, cross-story branch, screen 36 selection, 107-transition appendix, candidate and neutral-slate rendering, camera/sound panels, review-only status, and mobile overflow. Does not certify story accuracy, rights, image approval, audio quality, camera executability, or founder acceptance."
 }
