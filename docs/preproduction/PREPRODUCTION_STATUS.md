@@ -2,7 +2,7 @@
 
 **Status: PASS structural validation; founder review and source/rights gates remain open. This is a private illustrated storyboard package, not the final website.**
 
-Checkpoint: `preprod/visual-wave-09-20261217` at `ac3e413cd6ef78bbbff5ac7506728048ee53bcb2`. Generated 2026-12-18T11:18:51+05:30.
+Checkpoint: `preprod/visual-wave-09-20261217` at `74377603758bd28ebe7aa47d2d0cdd200c687d6b`. Generated 2026-12-18T11:26:03+05:30.
 
 ## Coverage
 
@@ -11,12 +11,12 @@ Checkpoint: `preprod/visual-wave-09-20261217` at `ac3e413cd6ef78bbbff5ac75067280
 | Story paths | 205 |
 | Source event contracts | 2139 |
 | Required storyboard panel slots | 6417 |
-| Events with held image candidates | 1169 |
-| Image candidate records, including alternatives | 1206 |
-| Events without indexed scene images | 970 |
+| Events with held image candidates | 1170 |
+| Image candidate records, including alternatives | 1207 |
+| Events without indexed scene images | 969 |
 | Separate neutral production slates; not scene art | 901 |
-| Events with neither scene image nor slate | 55 |
-| Manual editorial/source clarification | 44 |
+| Events with neither scene image nor slate | 54 |
+| Manual editorial/source clarification | 43 |
 | Explicitly blocked | 8 |
 | Safety no-retry | 3 |
 | Camera cue records | 2139 |

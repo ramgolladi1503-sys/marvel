@@ -3,11 +3,11 @@
   "pdf": "docs/preproduction/MASTER_STORYBOARD.pdf",
   "buildCommand": "python3 cinematic/build_master_storyboard_pdf.py",
   "renderTool": "Google Chrome headless --print-to-pdf",
-  "fileBytes": 79872632,
-  "sha256": "5ea9937a559deee59dd0c28452edbc5052a3f4068e830db2ab747a0e61cf2e7d",
+  "fileBytes": 79878135,
+  "sha256": "7364ec34a46450025b3fa9fd824f714e78e05854b118dc9255d930649f655722",
   "pageCount": 4382,
   "sourceSnapshot": {
-    "masterStoryboardSha256": "7560206fa3aa442fb787e58cd5198b402cf1248f06d564627eb214bf345183b2",
+    "masterStoryboardSha256": "e9e39abaafe8ac3543a286416c092d45ba5af785c2f7e7de0edf4b79d09acbdf",
     "paths": 205,
     "events": 2139
   },
@@ -86,6 +86,20 @@
           ]
         }
       ]
+    },
+    "w9-s6": {
+      "page": 278,
+      "textLinked": true,
+      "imageDecoded": true,
+      "images": [
+        {
+          "format": "JPEG",
+          "size": [
+            330,
+            220
+          ]
+        }
+      ]
     }
   },
   "limitations": [
@@ -94,5 +108,5 @@
     "PDF thumbnail resolution is at most 360x220; full assets remain linked in source records.",
     "Camera, sound, rights, likeness clearance, canonical visual fidelity, and release readiness remain unresolved."
   ],
-  "refreshNote": "Regenerated after linking the new w22-s1 held candidate. Event-page thumbnail and 36-page transition appendix were checked in the current PDF; transition identifiers were normalized for line wrapping."
+  "refreshNote": "Regenerated after linking the new w9-s6 held candidate. Event-page thumbnail and 36-page transition appendix were checked in the current PDF; transition identifiers normalized for line wrapping."
 }

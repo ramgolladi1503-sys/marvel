@@ -1,0 +1,115 @@
+{
+  "records": [
+    {
+      "eventId": "w9-s6",
+      "file": "w9-s6.png",
+      "sha256": "ba449bcc431920142026c7ddc0dbd263125770951e3fed6de860d1221b2afa4a",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "prompt": "Quiet, non-graphic circular diorama for source beat “Technicians erase Bucky’s memories” in a supplied Vault setting. Two indistinct technicians at an unmarked control station; one adult male silhouette behind glass, head lowered. Suggest a procedure only through stillness and cool light. No recognizable likeness, restraints, injury, weapons, violence, readable text, logos, flags, banners or national symbols. Generic interpretive vault, not verified film set. Candidate only; source fidelity and rights remain unapproved.",
+      "source": {
+        "id": "w9-s6",
+        "unit": "w9",
+        "title": "Captain America: The Winter Soldier",
+        "kind": "observation",
+        "order": null,
+        "observation_index": 6,
+        "source_detail": "Technicians erase Bucky’s memories",
+        "source_cue": "Vault",
+        "source_page": 19,
+        "plot_source": "https://en.wikipedia.org/wiki/Captain_America:_The_Winter_Soldier#Plot",
+        "location": "Vault",
+        "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+        "model_status": "BLOCKING_ONLY",
+        "primary_asset": "set_cavern",
+        "related_props": [],
+        "other_associated_assets": [],
+        "manifest_asset_associations": [],
+        "preview": "qa/set_cavern.png",
+        "visible_set_policy": "Provisional study set_cavern; not an exact set. Preview in production mode only.",
+        "opening_frame": "Establish the full context with a readable horizon and one quiet focal zone. Proposed context: Vault.",
+        "camera_movement": "Arc gently toward the evidence zone; stop before revealing its annotation. R5 blocking direction: Wide setting or neutral production slate; small parallax arc toward cue marker for “Technicians erase Bucky’s memories”; pause for evidence, then allow explicit next.",
+        "hold_frame": "Keep a single visible marker and pause; no inferred character movement. Source focus: Technicians erase Bucky’s memories.",
+        "atmosphere": "Neutral ambience appropriate to a reviewed set; no film score.",
+        "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+        "exit_transition": "Companion observation gallery only; Next → w9-s7. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination). Never insert into recap chronology without editorial review.",
+        "build_requirements": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+        "source_links": [],
+        "next": "w9-s7",
+        "previous": "w9-s5",
+        "return": "w9",
+        "camera_blocking": {
+          "style": "Observation / context",
+          "duration_seconds": 4.5,
+          "easing": "smoothstep",
+          "lens_fov_deg": 47,
+          "keyframes": [
+            {
+              "time": 0,
+              "azimuth_rad": 0.65,
+              "elevation_rad": 0.42,
+              "distance_radius": 2.35,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 2.9250000000000003,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 4.5,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+          "reduced_motion": "Cut directly to final keyframe."
+        },
+        "shot_beats": [
+          {
+            "phase": "Establish",
+            "start": 0,
+            "end": 1.12
+          },
+          {
+            "phase": "Approach / focus",
+            "start": 1.12,
+            "end": 2.93
+          },
+          {
+            "phase": "Hold for visitor",
+            "start": 2.93,
+            "end": 4.5
+          }
+        ],
+        "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+        "camera_executable_status": "NOT_CERTIFIED_SEMANTIC_LOCATOR_OR_PATH",
+        "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+        "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+        "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+        "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+      },
+      "status": "CANDIDATE_REVIEW_REQUIRED",
+      "approval": "NONE",
+      "existingArtworkSha256": []
+    }
+  ]
+}
