@@ -8,14 +8,18 @@
     "events": 2139,
     "panelSlots": 6417,
     "eventsWithHeldImageCandidates": 1174,
+    "eventsWithEffectiveSceneImageCandidates": 500,
+    "eventsWithAuditOnlyCandidatesUnderSlatePolicy": 674,
+    "panelAssociationsForEffectiveSceneImages": 1500,
+    "panelAssociationsForAuditOnlySlatePolicyCandidates": 2022,
     "imageCandidateRecords": 1207,
-    "eventsWithoutIndexedImage": 965,
-    "neutralSlatesNotCountedAsArt": 901,
-    "eventsWithoutImageOrSlate": 50,
-    "manualEditorialReview": 39,
+    "eventsWithoutIndexedImage": 1639,
+    "neutralSlatesNotCountedAsArt": 1590,
+    "eventsWithoutImageOrSlate": 49,
+    "manualEditorialReview": 38,
     "generationBlocked": 8,
     "safetyNoRetry": 3,
-    "eventsWithNeutralTreatmentLink": 915,
+    "eventsWithNeutralTreatmentLink": 1590,
     "approvedImages": 0,
     "approvedPanels": 0,
     "cameraCueEntries": 2139,
@@ -39,7 +43,7 @@
     "cinematicIndex": "bfe052aadefe3848fa00b519b7c6cabc5c47149699397309bf6b3c3fe79f009a",
     "cinematicStoryboard": "ef0d8b258cb12bf5068d4c9de81a045b84f71eb078f9327a410a89cfbde22dd0",
     "cinematicDirector": "dbfa8da702b3d662d7ec7c1070e2ab72c39f76c9c72d06591446ad1f9af10d0c",
-    "neutralSlates": "ad35c1d7d7cf13f8307a4512b6eb92750b2693c22d8dcc33a5de739326758d92",
+    "neutralSlates": "46ac38d729b05d49ee9a302d1797488c6326aa391d717b9cfe979dfc604603ae",
     "artQueue": "1dc0aedaeaebaae348df6b676cb5b30eefddafab9ee99763e72f9fc21e26af83",
     "screenManifest": "a63c6860888d6d87961df273444c040645c5546eef97e2eccefc42537b78af46",
     "screenStudies": "bf90e2c72d77806bacec9c09ec93b0487f7eba149083251d5724f2496f4e6d75",
@@ -48,18 +52,18 @@
   "artifacts": {
     "masterStoryboardMarkdown": {
       "path": "docs/preproduction/MASTER_STORYBOARD.md",
-      "sha256": "6d1da34e021eeb90b627c575747a6a9d4ce05b857daa719a3f872b129d058dd7",
-      "bytes": 6848632
+      "sha256": "83f3c55d60a044672b5374482eb8c8d87ff15d11f37e46f70a593587328ea35d",
+      "bytes": 6366321
     },
     "masterStoryboardJson": {
       "path": "docs/preproduction/MASTER_STORYBOARD.json",
-      "sha256": "710a966b9d6820998e70fb1a10636dc18fe772f6dd21cddc9f68bbccf79fe02e",
-      "bytes": 17147061
+      "sha256": "f18fe1fe261b78b58ac2a1e60db983893943b0ed07060116493b33d2166c6b0c",
+      "bytes": 15862357
     },
     "masterStoryboardPdf": {
       "path": "docs/preproduction/MASTER_STORYBOARD.pdf",
-      "sha256": "4dd66aa6f29d310618622977072bc9df497c74aa5f8f1ef2aca932f8ec259023",
-      "bytes": 79917000
+      "sha256": "86f1486445649a201b4f8e6360e0f5bd101b5b1919d059d3d55390eee71d48d0",
+      "bytes": 72107260
     },
     "masterStoryboardHtml": {
       "path": "docs/preproduction/MASTER_STORYBOARD.html",
@@ -88,13 +92,13 @@
     },
     "status": {
       "path": "docs/preproduction/PREPRODUCTION_STATUS.md",
-      "sha256": "a67bf29258dce120d3984401a61f2a4cd83734fea84656e30b25cafe3e2931dc",
-      "bytes": 2854
+      "sha256": "2b7a383234dcbefd124e0bd9a58efc4599188a94ef64a0a3c80808a544273de0",
+      "bytes": 3164
     },
     "validation": {
       "path": "docs/preproduction/PREPRODUCTION_VALIDATION.json",
-      "sha256": "3697e7f281a6b4567d7f0ef2afd374a28167225e0cc97f9585810b1ec6b32187",
-      "bytes": 16653
+      "sha256": "aecfd0b73426b7ba641ee24f81d79c540346475de912c31fbc748183b2530aea",
+      "bytes": 10752
     }
   },
   "policy": "Source- and rights-held artwork remains unapproved. This index does not claim production completion."

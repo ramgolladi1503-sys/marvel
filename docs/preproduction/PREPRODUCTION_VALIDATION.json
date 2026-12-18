@@ -1,26 +1,30 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T13:20:22+05:30",
+  "generatedAt": "2026-12-18T13:51:08+05:30",
   "status": "PASS",
   "preproductionComplete": false,
   "acceptance": "FOUNDER_REVIEW_REQUIRED",
   "currentCheckpoint": {
     "branch": "preprod/visual-wave-09-20261217",
-    "commit": "31dd77efb6e1a9da584782c1fec3afa9ead870c4"
+    "commit": "a8260042a0f3f578f16ee127a5662c0a1de399c3"
   },
   "counts": {
     "paths": 205,
     "events": 2139,
     "panelSlots": 6417,
     "eventsWithHeldImageCandidates": 1174,
+    "eventsWithEffectiveSceneImageCandidates": 500,
+    "eventsWithAuditOnlyCandidatesUnderSlatePolicy": 674,
+    "panelAssociationsForEffectiveSceneImages": 1500,
+    "panelAssociationsForAuditOnlySlatePolicyCandidates": 2022,
     "imageCandidateRecords": 1207,
-    "eventsWithoutIndexedImage": 965,
-    "neutralSlatesNotCountedAsArt": 901,
-    "eventsWithoutImageOrSlate": 50,
-    "manualEditorialReview": 39,
+    "eventsWithoutIndexedImage": 1639,
+    "neutralSlatesNotCountedAsArt": 1590,
+    "eventsWithoutImageOrSlate": 49,
+    "manualEditorialReview": 38,
     "generationBlocked": 8,
     "safetyNoRetry": 3,
-    "eventsWithNeutralTreatmentLink": 915,
+    "eventsWithNeutralTreatmentLink": 1590,
     "approvedImages": 0,
     "approvedPanels": 0,
     "cameraCueEntries": 2139,
@@ -44,7 +48,7 @@
     "cinematicIndex": "bfe052aadefe3848fa00b519b7c6cabc5c47149699397309bf6b3c3fe79f009a",
     "cinematicStoryboard": "ef0d8b258cb12bf5068d4c9de81a045b84f71eb078f9327a410a89cfbde22dd0",
     "cinematicDirector": "dbfa8da702b3d662d7ec7c1070e2ab72c39f76c9c72d06591446ad1f9af10d0c",
-    "neutralSlates": "ad35c1d7d7cf13f8307a4512b6eb92750b2693c22d8dcc33a5de739326758d92",
+    "neutralSlates": "46ac38d729b05d49ee9a302d1797488c6326aa391d717b9cfe979dfc604603ae",
     "artQueue": "1dc0aedaeaebaae348df6b676cb5b30eefddafab9ee99763e72f9fc21e26af83",
     "screenManifest": "a63c6860888d6d87961df273444c040645c5546eef97e2eccefc42537b78af46",
     "screenStudies": "bf90e2c72d77806bacec9c09ec93b0487f7eba149083251d5724f2496f4e6d75",
@@ -53,13 +57,13 @@
   "artifactHashes": {
     "masterStoryboardJson": {
       "path": "docs/preproduction/MASTER_STORYBOARD.json",
-      "sha256": "710a966b9d6820998e70fb1a10636dc18fe772f6dd21cddc9f68bbccf79fe02e",
-      "bytes": 17147061
+      "sha256": "f18fe1fe261b78b58ac2a1e60db983893943b0ed07060116493b33d2166c6b0c",
+      "bytes": 15862357
     },
     "masterStoryboardMarkdown": {
       "path": "docs/preproduction/MASTER_STORYBOARD.md",
-      "sha256": "6d1da34e021eeb90b627c575747a6a9d4ce05b857daa719a3f872b129d058dd7",
-      "bytes": 6848632
+      "sha256": "83f3c55d60a044672b5374482eb8c8d87ff15d11f37e46f70a593587328ea35d",
+      "bytes": 6366321
     },
     "masterStoryboardHtml": {
       "path": "docs/preproduction/MASTER_STORYBOARD.html",
@@ -68,8 +72,8 @@
     },
     "masterStoryboardPdf": {
       "path": "docs/preproduction/MASTER_STORYBOARD.pdf",
-      "sha256": "4dd66aa6f29d310618622977072bc9df497c74aa5f8f1ef2aca932f8ec259023",
-      "bytes": 79917000
+      "sha256": "86f1486445649a201b4f8e6360e0f5bd101b5b1919d059d3d55390eee71d48d0",
+      "bytes": 72107260
     },
     "imageManifest": {
       "path": "docs/preproduction/IMAGE_MANIFEST.csv",
@@ -98,8 +102,8 @@
     },
     "pdfBuildEvidence": {
       "path": "docs/preproduction/MASTER_STORYBOARD_PDF_QA.json",
-      "sha256": "be4ad2d978eaf5203cbad82e0cbe5a152056b5496ae35d0c250ce5a75d4d7030",
-      "bytes": 5538
+      "sha256": "152a43aea5c2ebb4bc4c99e7c157f77f1e960dd636d7b7818aaf8d96dca3e06c",
+      "bytes": 917
     }
   },
   "checks": {
@@ -138,6 +142,14 @@
       "status": "PASS",
       "evidence": {
         "fieldErrorCounts": {}
+      }
+    },
+    "all_r15_slate_only_events_have_neutral_slate": {
+      "status": "PASS",
+      "evidence": {
+        "sourcePolicyEvents": 1590,
+        "slatesPresent": 1590,
+        "missing": []
       }
     },
     "camera_cues_cover_all_events": {
@@ -277,248 +289,34 @@
       "status": "PASS",
       "evidence": {
         "pdfExists": true,
-        "pageCount": 4382,
+        "pageCount": 3064,
         "evidenceStatus": "PASS_WITH_LIMITATIONS",
         "evidence": {
           "status": "PASS_WITH_LIMITATIONS",
           "pdf": "docs/preproduction/MASTER_STORYBOARD.pdf",
           "buildCommand": "python3 cinematic/build_master_storyboard_pdf.py",
           "renderTool": "Google Chrome headless --print-to-pdf",
-          "fileBytes": 79917000,
-          "sha256": "4dd66aa6f29d310618622977072bc9df497c74aa5f8f1ef2aca932f8ec259023",
-          "pageCount": 4382,
+          "fileBytes": 72107260,
+          "sha256": "86f1486445649a201b4f8e6360e0f5bd101b5b1919d059d3d55390eee71d48d0",
+          "pageCount": 3064,
           "sourceSnapshot": {
-            "masterStoryboardSha256": "710a966b9d6820998e70fb1a10636dc18fe772f6dd21cddc9f68bbccf79fe02e",
+            "masterStoryboardSha256": "f18fe1fe261b78b58ac2a1e60db983893943b0ed07060116493b33d2166c6b0c",
             "paths": 205,
-            "events": 2139,
-            "cameraCuesSha256": "e1d1c66b0aedf5ab830693dba18b9a3f3542ff8142f3c79098fd92937169eea2"
+            "events": 2139
           },
           "textChecks": {
             "coverTitle": true,
-            "all36ScreenLabelsPresent": true,
-            "all107TransitionIdsPresent": true,
-            "screen36Found": true,
-            "transitionIdsVerified": 107
+            "firstEventPresent": true,
+            "screen36Found": true
           },
           "imageChecks": {
-            "uniqueRenderedThumbnailInputs": 1246,
-            "neutralSlateTreatmentsInSourceManifest": 915,
-            "w1-1": {
-              "page": 3,
-              "embeddedAndDecoded": true,
-              "decoded": [
-                {
-                  "format": "JPEG",
-                  "size": [
-                    360,
-                    203
-                  ]
-                }
-              ]
-            },
-            "w1-2": {
-              "page": 5,
-              "embeddedAndDecoded": true,
-              "decoded": [
-                {
-                  "format": "JPEG",
-                  "size": [
-                    360,
-                    203
-                  ]
-                }
-              ]
-            },
-            "w1-4": {
-              "page": 8,
-              "embeddedAndDecoded": true,
-              "decoded": [
-                {
-                  "format": "JPEG",
-                  "size": [
-                    360,
-                    203
-                  ]
-                }
-              ]
-            },
-            "w1-s5": {
-              "page": 21,
-              "embeddedAndDecoded": true,
-              "decoded": [
-                {
-                  "format": "JPEG",
-                  "size": [
-                    360,
-                    203
-                  ]
-                }
-              ]
-            },
-            "note": "Representative thumbnails embedded in the PDF were extracted and decoded with Pillow.",
-            "w22-s1": {
-              "page": 714,
-              "textLinked": true,
-              "imageDecoded": true,
-              "images": [
-                {
-                  "format": "JPEG",
-                  "size": [
-                    330,
-                    220
-                  ]
-                }
-              ]
-            },
-            "w9-s6": {
-              "page": 278,
-              "textLinked": true,
-              "imageDecoded": true,
-              "images": [
-                {
-                  "format": "JPEG",
-                  "size": [
-                    330,
-                    220
-                  ]
-                }
-              ]
-            },
-            "w33-s3": {
-              "page": 1120,
-              "textLinked": true,
-              "imageDecoded": true,
-              "images": [
-                {
-                  "format": "JPEG",
-                  "size": [
-                    360,
-                    203
-                  ]
-                }
-              ]
-            },
-            "w19-12": {
-              "page": 612,
-              "textLinked": true,
-              "imageDecoded": true,
-              "images": [
-                {
-                  "format": "JPEG",
-                  "size": [
-                    360,
-                    203
-                  ]
-                }
-              ]
-            },
-            "w19-s6": {
-              "page": 623,
-              "textLinked": true,
-              "imageDecoded": true,
-              "images": [
-                {
-                  "format": "JPEG",
-                  "size": [
-                    360,
-                    203
-                  ]
-                }
-              ]
-            },
-            "w39.6-6": {
-              "page": 1412,
-              "textLinked": true,
-              "imageDecoded": true,
-              "images": [
-                {
-                  "format": "JPEG",
-                  "size": [
-                    360,
-                    203
-                  ]
-                }
-              ]
-            },
-            "w40.1-s1": {
-              "page": 1480,
-              "textLinked": true,
-              "imageDecoded": true,
-              "images": [
-                {
-                  "format": "JPEG",
-                  "size": [
-                    360,
-                    203
-                  ]
-                }
-              ]
-            },
-            "w7-s5": {
-              "page": 209,
-              "textLinked": true,
-              "imageDecoded": true,
-              "images": [
-                {
-                  "format": "JPEG",
-                  "size": [
-                    360,
-                    203
-                  ]
-                }
-              ]
-            },
-            "w33-s5": {
-              "page": 1124,
-              "textLinked": true,
-              "imageDecoded": true,
-              "images": [
-                {
-                  "format": "JPEG",
-                  "size": [
-                    360,
-                    203
-                  ]
-                }
-              ]
-            }
+            "uniqueRenderedThumbnailInputs": 572,
+            "neutralSlateTreatmentsInSourceManifest": 1590,
+            "slateOnlyEventsRenderedAsSlate": 1590
           },
           "limitations": [
-            "No art or screen approval is represented; source detail remains permission-gated.",
-            "Neutral slate graphics are not event artwork and do not fill panel slots.",
-            "PDF thumbnail resolution is at most 360x220; full assets remain linked in source records.",
-            "Camera, sound, rights, likeness clearance, canonical visual fidelity, and release readiness remain unresolved."
-          ],
-          "refreshNote": "Reconciled evidence against the current storyboard SHA and current PDF file SHA. The existing PDF timestamp follows the current master JSON timestamp. Confirmed 4,382 pages and decoded held-candidate thumbnails for w7-s5 (p.209) and w33-s5 (p.1124); both remain NOT_APPROVED.",
-          "currentFileVerification": {
-            "verifiedAtLocal": "2026-12-18T13:20:14+05:30",
-            "pdfFileMtimeLocal": "2026-12-18T13:05:37+05:30",
-            "masterFileMtimeLocal": "2026-12-18T13:03:52+05:30",
-            "pageCount": 4382,
-            "sampledHeldCandidatePages": {
-              "w7-s5": {
-                "page": 209,
-                "sourceTextPresent": true,
-                "approvalLabelPresent": true,
-                "embeddedImageDecoded": true,
-                "imageSize": [
-                  360,
-                  203
-                ]
-              },
-              "w33-s5": {
-                "page": 1124,
-                "sourceTextPresent": true,
-                "approvalLabelPresent": true,
-                "embeddedImageDecoded": true,
-                "imageSize": [
-                  360,
-                  203
-                ]
-              }
-            },
-            "verificationMethod": "Read existing PDF pages with pypdf; decode embedded thumbnails with Pillow. No PDF rerender performed during this verification."
-          }
+            "Held candidates remain unapproved; PDF rendering does not establish source fidelity, rights, or founder approval."
+          ]
         },
         "minimumPages": 2381
       }
