@@ -3,11 +3,11 @@
   "pdf": "docs/preproduction/MASTER_STORYBOARD.pdf",
   "buildCommand": "python3 cinematic/build_master_storyboard_pdf.py",
   "renderTool": "Google Chrome headless --print-to-pdf",
-  "fileBytes": 79893740,
-  "sha256": "e2ec34f40ce1c64249949135e4c46c1183c9f864a5d328f1578027c00d09a35e",
+  "fileBytes": 79902608,
+  "sha256": "49b42519cf251dfa2d2549189bb346fb9ee319dcce856945421e0e1492fb805b",
   "pageCount": 4382,
   "sourceSnapshot": {
-    "masterStoryboardSha256": "304b814e39c8b3df3d50a02b24ff8b8764f212e8001caaed3ed8478c87853734",
+    "masterStoryboardSha256": "2d383133963c7a13614c01e4f55d281381f28d89777be540f9f54f1355a7ae08",
     "paths": 205,
     "events": 2139
   },
@@ -16,11 +16,10 @@
     "all36ScreenLabelsPresent": true,
     "all107TransitionIdsPresent": true,
     "screen36Found": true,
-    "transitionIdsVerified": 107,
-    "w33s3HeldPagePresent": true
+    "transitionIdsVerified": 107
   },
   "imageChecks": {
-    "uniqueRenderedThumbnailInputs": 1243,
+    "uniqueRenderedThumbnailInputs": 1244,
     "neutralSlateTreatmentsInSourceManifest": 915,
     "w1-1": {
       "page": 3,
@@ -116,6 +115,62 @@
           ]
         }
       ]
+    },
+    "w19-12": {
+      "page": 612,
+      "textLinked": true,
+      "imageDecoded": true,
+      "images": [
+        {
+          "format": "JPEG",
+          "size": [
+            360,
+            203
+          ]
+        }
+      ]
+    },
+    "w19-s6": {
+      "page": 623,
+      "textLinked": true,
+      "imageDecoded": true,
+      "images": [
+        {
+          "format": "JPEG",
+          "size": [
+            360,
+            203
+          ]
+        }
+      ]
+    },
+    "w39.6-6": {
+      "page": 1412,
+      "textLinked": true,
+      "imageDecoded": true,
+      "images": [
+        {
+          "format": "JPEG",
+          "size": [
+            360,
+            203
+          ]
+        }
+      ]
+    },
+    "w40.1-s1": {
+      "page": 1480,
+      "textLinked": true,
+      "imageDecoded": true,
+      "images": [
+        {
+          "format": "JPEG",
+          "size": [
+            360,
+            203
+          ]
+        }
+      ]
     }
   },
   "limitations": [
@@ -124,5 +179,5 @@
     "PDF thumbnail resolution is at most 360x220; full assets remain linked in source records.",
     "Camera, sound, rights, likeness clearance, canonical visual fidelity, and release readiness remain unresolved."
   ],
-  "refreshNote": "Refreshed against current master storyboard hash. Current w33-s3 event page 1120 verified as ART_SOURCE_HOLD and NOT_READY; 4,382-page output, all 36 screen labels, and all 107 transition identifiers rechecked."
+  "refreshNote": "Regenerated after importing the w19-s6 and w19-12 held candidates and enforcing R15 slate-only camera policy. Current master SHA verified; 4,382 pages, all 36 screen labels and 107 transition IDs checked. Four event pages including both new scenes were located by exact page heading; embedded thumbnails extracted and decoded. All assets remain held and unapproved."
 }

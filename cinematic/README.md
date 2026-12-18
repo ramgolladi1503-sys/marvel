@@ -21,6 +21,13 @@ The generated index, coverage, storyboard and browser evidence live in `docs/pre
 
 ## Review
 
+The held-candidate importer rejects scene images whenever the R15 contract
+sets `visible_set_policy` to “Neutral production slate only”. Those events keep
+their static slate and cannot receive an image-crop camera proposal. Candidate
+images remain unapproved until their exact bytes, source mapping, flag review,
+and source-fidelity caveats have been recorded. Run the importer regression
+tests with `PYTHONPATH=cinematic python3 -m unittest test_import_reviewed_candidates test_build_image_camera_cues -v`.
+
 ### Held checkpoint playback
 
 Open `http://127.0.0.1:8765/cinematic/checkpoint-review.html` after starting

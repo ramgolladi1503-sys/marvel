@@ -58,6 +58,31 @@ class ImageCameraCueTests(unittest.TestCase):
         self.assertEqual(count, 0)
         self.assertEqual(result["events"][0], cue)
 
+    def test_neutral_slate_policy_removes_stale_scene_crop(self):
+        camera = {"events": [{
+            "eventId": "event-slate", "durationSeconds": 4.0,
+            "movementType": "2D_IMAGE_CROP_PROPOSAL",
+            "imageSpaceMovement": "Apply image crop proposal.",
+            "imageCameraProposal": {"status": "PROPOSED_REVIEW_REQUIRED"},
+        }]}
+        master = {"events": [{
+            "eventId": "event-slate",
+            "assets": {
+                "neutralVisualTreatment": {"countsAsEventArtwork": False},
+                "imageCandidates": [{"path": "scene.png", "sha256": self.sha}],
+                "storyboardPanels": [{
+                    "panelId": "event-slate/1", "image": "scene.png",
+                    "imageSha256": self.sha,
+                }],
+            },
+        }]}
+        result, count = build(camera, master, self.root)
+        cue = result["events"][0]
+        self.assertEqual(count, 1)
+        self.assertNotIn("imageCameraProposal", cue)
+        self.assertEqual(cue["movementType"], "STATIC_SLATE")
+        self.assertIn("no location", cue["imageSpaceMovement"])
+
     def test_rejects_hash_mismatch(self):
         camera = {"events": [{"eventId": "event-a", "durationSeconds": 4.5}]}
         master = {"events": [{"eventId": "event-a", "assets": {

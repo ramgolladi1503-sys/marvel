@@ -51,7 +51,7 @@
   },
   "sourceSha256": {
     "docs/preproduction/MASTER_STORYBOARD.html": "e718a95138e778fe24f03910fdc3b354b6dd61566fdb899ee3ee419dd6bff533",
-    "docs/preproduction/MASTER_STORYBOARD.json": "304b814e39c8b3df3d50a02b24ff8b8764f212e8001caaed3ed8478c87853734",
+    "docs/preproduction/MASTER_STORYBOARD.json": "2d383133963c7a13614c01e4f55d281381f28d89777be540f9f54f1355a7ae08",
     "docs/preproduction/SCREEN_STUDIES.json": "bf90e2c72d77806bacec9c09ec93b0487f7eba149083251d5724f2496f4e6d75",
     "docs/preproduction/TRANSITIONS.json": "98313afe2c5f5f6d68ee11f9da519464df147716ecbc89f4d9ea7d93c033f0d4"
   },
@@ -60,25 +60,38 @@
   },
   "scope": "Fresh local browser check against the current HTML/storyboard source hashes. Verified story selection, permission lock/reveal, next/previous, cross-story branch, screen 36 selection, 107-transition appendix, candidate and neutral-slate rendering, camera/sound panels, review-only status, and mobile overflow. Does not certify story accuracy, rights, image approval, audio quality, camera executability, or founder acceptance.",
   "incrementalRefresh": {
-    "currentMasterJsonSha256": "304b814e39c8b3df3d50a02b24ff8b8764f212e8001caaed3ed8478c87853734",
+    "currentMasterJsonSha256": "2d383133963c7a13614c01e4f55d281381f28d89777be540f9f54f1355a7ae08",
     "servedFromRepositoryRoot": true,
     "storyChoicesObserved": 205,
-    "heldCandidateImageLoaded": "w33-s3",
+    "screenStatesObserved": 36,
+    "declaredTransitionsObserved": 107,
+    "heldCandidateImagesLoaded": [
+      "w19-s6",
+      "w19-12"
+    ],
     "htmlCodeChanged": false,
     "viewerLoadedCurrentMasterJson": true,
-    "candidateAssetDirectlyLoaded": "docs/preproduction/cinematic-art/reviewed-khans-home-intruders-20261218/diorama/w33-s3-922c3386a0.png",
-    "candidateAssetDimensions": [
-      1536,
-      1024
+    "candidateAssetsDirectlyLoaded": [
+      "docs/preproduction/cinematic-art/reviewed-parallel-visual-wave-v2-20261218/diorama/w19-s6-81e011c3c9.png",
+      "docs/preproduction/cinematic-art/reviewed-parallel-visual-wave-v2-20261218/diorama/w19-12-996e2baede.png"
     ],
-    "imageNaturalWidth": 1536,
-    "imageNaturalHeight": 1024,
-    "imageComplete": true,
-    "candidateStatus": "HOLD_SOURCE_FIDELITY_REVIEW",
-    "sourceAuditStatus": "MANUAL_CLARIFICATION_REQUIRED",
+    "candidateAssetDimensions": {
+      "w19-s6": [
+        1254,
+        1254
+      ],
+      "w19-12": [
+        1536,
+        1024
+      ]
+    },
+    "candidateStatuses": "HOLD_SOURCE_FIDELITY_REVIEW",
     "approval": "NOT_APPROVED",
+    "mobileViewportWidth": 400,
+    "mobileDocumentScrollWidth": 400,
+    "mobileHorizontalOverflow": false,
     "browserConsoleErrors": 0,
     "networkErrors": "not instrumented",
-    "note": "Incremental local browser check loaded current w33-s3 held candidate and master data. Prior complete interaction, 205 story choices, 36 screen states, 107 transitions and mobile checks remain from earlier full browser run. No source-fidelity or founder approval is implied."
+    "note": "Incremental local Chromium check refreshed current master JSON, opened the w19-s6 and w19-12 event selections, decoded both held images at native dimensions, confirmed NOT_APPROVED labels, and checked a 400px mobile viewport with no horizontal overflow. Browser console error list was empty. Earlier full story selection and appendix interaction checks remain applicable; no title-source detail was revealed."
   }
 }

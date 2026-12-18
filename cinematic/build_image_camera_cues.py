@@ -77,6 +77,8 @@ def build(camera: dict, master: dict, root: Path = ROOT) -> tuple[dict, int]:
         raise ValueError("Camera cues and master storyboard must contain event arrays")
     cue_by_id = {cue.get("eventId"): cue for cue in cues}
     master_by_id = {event.get("eventId"): event for event in events}
+    contract_path = root / "data/R15_scene_contracts.json"
+    contracts = json.loads(contract_path.read_text(encoding="utf-8")) if contract_path.is_file() else {}
     if None in cue_by_id or len(cue_by_id) != len(cues):
         raise ValueError("Camera cue event IDs must be present and unique")
     if None in master_by_id or len(master_by_id) != len(events):
@@ -88,6 +90,26 @@ def build(camera: dict, master: dict, root: Path = ROOT) -> tuple[dict, int]:
     for event_id, event in master_by_id.items():
         cue = cue_by_id[event_id]
         assets = event.get("assets", {})
+        source_policy = contracts.get(event_id, {}).get("source", {}).get("visible_set_policy", "")
+        slate_only = source_policy.strip().lower().startswith("neutral production slate only")
+        if assets.get("neutralVisualTreatment") or slate_only:
+            # R15 slate-only events may retain historical image candidates for
+            # audit, but they must not receive scene crops or camera direction.
+            slate_values = {
+                "openingFrame": "Static neutral production slate; show only the source event ID and source detail.",
+                "primarySubjectOrFocus": "Source event label and detail only.",
+                "imageSpaceMovement": "None. Keep the slate static; no location, action staging, camera path, pan, zoom, or parallax.",
+                "movementType": "STATIC_SLATE",
+                "endingComposition": "Hold the neutral slate unchanged until visitor action.",
+            }
+            stale = bool(cue.get("imageCameraProposal")) or any(
+                cue.get(key) != value for key, value in slate_values.items()
+            )
+            cue.pop("imageCameraProposal", None)
+            cue.update(slate_values)
+            if stale:
+                changed += 1
+            continue
         candidates = assets.get("imageCandidates") or []
         if not candidates:
             if cue.get("imageCameraProposal"):

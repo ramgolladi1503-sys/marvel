@@ -203,6 +203,15 @@ def validate():
         candidates = event.get("assets", {}).get("imageCandidates", [])
         cue = camera_events.get(eid, {})
         proposal = cue.get("imageCameraProposal")
+        source_policy = contracts.get(eid, {}).get("source", {}).get("visible_set_policy", "")
+        slate_only = (source_policy.strip().lower().startswith("neutral production slate only") or
+                      bool(event.get("assets", {}).get("neutralVisualTreatment")))
+        if slate_only:
+            if proposal:
+                camera_proposal_errors.append(eid + ":proposal-on-neutral-slate")
+            if cue.get("movementType") != "STATIC_SLATE":
+                camera_proposal_errors.append(eid + ":neutral-slate-movement")
+            continue
         if candidates:
             panel = next((p for p in event.get("assets", {}).get("storyboardPanels", [])
                           if p.get("image") and p.get("imageSha256")), None)

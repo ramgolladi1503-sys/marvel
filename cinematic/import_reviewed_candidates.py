@@ -96,6 +96,9 @@ def run(args):
             raise ValueError('Invalid review ID: ' + eid)
         seen.add(eid)
         row = candidates[eid]
+        source_policy = source[eid]['source'].get('visible_set_policy', '')
+        if source_policy.strip().lower().startswith('neutral production slate only'):
+            raise ValueError('R15 restricts this event to a neutral production slate: ' + eid)
         if finding['sha256'] != row['sha256']:
             raise ValueError('Review hash mismatch: ' + eid)
         if finding['decision'] == 'EXCLUDE':

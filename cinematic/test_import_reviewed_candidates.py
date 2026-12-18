@@ -103,5 +103,17 @@ class ImportTests(unittest.TestCase):
             self.invoke('--write')
         self.assertFalse(self.art.exists())
 
+    def test_neutral_slate_only_source_rejects_scene_art(self):
+        self.write(self.root / 'data/R15_scene_contracts.json', {
+            'w1-1': {'source': {
+                'source_page': 1,
+                'source_detail': 'A quiet arrival',
+                'visible_set_policy': 'Neutral production slate only; no location geometry.'
+            }}
+        })
+        with self.assertRaisesRegex(ValueError, 'neutral production slate'):
+            self.invoke('--write')
+        self.assertFalse(self.art.exists())
+
 if __name__ == '__main__':
     unittest.main()

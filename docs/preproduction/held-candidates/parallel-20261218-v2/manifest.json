@@ -1,0 +1,263 @@
+{
+  "schemaVersion": 1,
+  "batchId": "parallel-20261218-v2",
+  "records": [
+    {
+      "eventId": "w19-s6",
+      "file": "w19-s6.png",
+      "sha256": "81e011c3c94bec1a132a601c378257e2f37421fc4f241d9b48bd24bae3ba5e3d",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "prompt": "Interpretive source-linked diorama candidate; circular cutaway platform, cyan/gold rim and studio edge lighting, pure #050811 background. No flags, national symbols, logos or readable text. Two anonymous lab figures examine a pale synthetic head and abstract energy form. Exact likeness, lab, artifact and staging remain interpretive.",
+      "source": {
+        "id": "w19-s6",
+        "unit": "w19",
+        "title": "Avengers: Infinity War",
+        "kind": "observation",
+        "order": null,
+        "observation_index": 6,
+        "source_detail": "Shuri tries to separate Vision from the Stone",
+        "source_cue": "Wakanda",
+        "source_page": 29,
+        "plot_source": "https://en.wikipedia.org/wiki/Avengers:_Infinity_War#Plot",
+        "location": "Wakanda",
+        "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+        "model_status": "MANIFEST_ANCHOR_STUDY",
+        "primary_asset": "wakanda_battlefield",
+        "related_props": [],
+        "other_associated_assets": [],
+        "manifest_asset_associations": [
+          "wakanda_battlefield"
+        ],
+        "preview": "qa/wakanda_battlefield.png",
+        "visible_set_policy": "Existing environment/asset study wakanda_battlefield; event-specific staging, continuity and locator require review.",
+        "opening_frame": "Begin wide or with a separate neutral artifact display. Proposed context: Wakanda.",
+        "camera_movement": "Approach the artifact proxy; retain clear silhouette and avoid implying physical placement. R5 blocking direction: Wide context or isolated prop; push toward object; maintain clear silhouette for “Shuri tries to separate Vision from the Stone”; open artifact details and source link.",
+        "hold_frame": "Hold for inspection, source and state comparison if verified. Source focus: Shuri tries to separate Vision from the Stone.",
+        "atmosphere": "Restrained material illumination; no copied audio.",
+        "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+        "exit_transition": "Companion observation gallery only; Next → w19-s7. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination). Never insert into recap chronology without editorial review.",
+        "build_requirements": "Review anchor, verify scale and sightlines; add event-specific acting, props, animation and before/after geometry as applicable.",
+        "source_links": [],
+        "next": "w19-s7",
+        "previous": "w19-s5",
+        "return": "w19",
+        "camera_blocking": {
+          "style": "Artifact / mechanism",
+          "duration_seconds": 4.0,
+          "easing": "smoothstep",
+          "lens_fov_deg": 47,
+          "keyframes": [
+            {
+              "time": 0,
+              "azimuth_rad": 0.65,
+              "elevation_rad": 0.38,
+              "distance_radius": 2.4,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 2.6,
+              "azimuth_rad": 0.22,
+              "elevation_rad": 0.22,
+              "distance_radius": 1.18,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 4.0,
+              "azimuth_rad": 0.22,
+              "elevation_rad": 0.22,
+              "distance_radius": 1.18,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+          "reduced_motion": "Cut directly to final keyframe."
+        },
+        "shot_beats": [
+          {
+            "phase": "Establish",
+            "start": 0,
+            "end": 1.0
+          },
+          {
+            "phase": "Approach / focus",
+            "start": 1.0,
+            "end": 2.6
+          },
+          {
+            "phase": "Hold for visitor",
+            "start": 2.6,
+            "end": 4.0
+          }
+        ],
+        "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+        "camera_executable_status": "NOT_CERTIFIED_SEMANTIC_LOCATOR_OR_PATH",
+        "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+        "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+        "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+        "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+      },
+      "status": "CANDIDATE_REVIEW_REQUIRED",
+      "approval": "NONE",
+      "existingArtworkSha256": []
+    },
+    {
+      "eventId": "w19-12",
+      "file": "w19-12.png",
+      "sha256": "996e2baedef2f2c57118f37e3274789e1a0b1a078d86829a53579fc77e76c47b",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "prompt": "Interpretive source-linked diorama candidate; circular cutaway platform, cyan/gold rim and studio edge lighting, pure #050811 background. No flags, national symbols, logos or readable text. A distant anonymous armored figure raises a six-light glove-like artifact as distant silhouettes fade. Exact identity, artifact likeness, battlefield, chronology and staging remain interpretive.",
+      "source": {
+        "id": "w19-12",
+        "unit": "w19",
+        "title": "Avengers: Infinity War",
+        "kind": "recap",
+        "order": 12,
+        "observation_index": null,
+        "source_detail": "Thanos snaps",
+        "source_cue": null,
+        "source_page": 29,
+        "plot_source": "https://en.wikipedia.org/wiki/Avengers:_Infinity_War#Plot",
+        "location": "Wakanda · Infinity War battlefield",
+        "direction_status": "INDIVIDUALLY_AUTHORED_PROPOSAL",
+        "model_status": "MANIFEST_ANCHOR_STUDY",
+        "primary_asset": "wakanda_battlefield",
+        "related_props": [
+          "infinity_gauntlet"
+        ],
+        "other_associated_assets": [],
+        "manifest_asset_associations": [
+          "infinity_gauntlet",
+          "wakanda_battlefield"
+        ],
+        "preview": "qa/wakanda_battlefield.png",
+        "visible_set_policy": "Existing environment/asset study wakanda_battlefield; event-specific staging, continuity and locator require review.",
+        "opening_frame": "Start wide on Wakanda battlefield, then hold still.",
+        "camera_movement": "After explicit reveal, reduce ambient sound and show a separate evidence-linked consequence panel, not randomized character disappearances.",
+        "hold_frame": "Hold on the stated discovery or consequence, then wait for an explicit visitor action.",
+        "atmosphere": "Reduce motion and ambient sound; no gore or strobing.",
+        "visitor_action": "Click Snap to inspect recorded downstream connections to Ant-Man, Endgame and Hawkeye; every target is gated.",
+        "exit_transition": "End of this sequence. Offer return to chapter, companion gallery or independently allowed cross-story connection.",
+        "build_requirements": "Character version and survivor mapping, verified state-specific geometry; no inferred disappearance list.",
+        "source_links": [
+          {
+            "target": "w20-10",
+            "relationship": "cross_story_editorial",
+            "reason": "The vanished rescue crew cannot bring Scott out.",
+            "target_unit": "w20",
+            "target_title": "Ant-Man and the Wasp",
+            "gate": "independent_title_permission",
+            "transition": "explicit labeled connection; no auto-travel"
+          },
+          {
+            "target": "w22-4",
+            "relationship": "cross_story_editorial",
+            "reason": "Scott’s unusual experience of elapsed time gives the survivors an idea.",
+            "target_unit": "w22",
+            "target_title": "Avengers: Endgame",
+            "gate": "independent_title_permission",
+            "transition": "explicit labeled connection; no auto-travel"
+          },
+          {
+            "target": "w42.5-1",
+            "relationship": "cross_story_editorial",
+            "reason": "Yelena experiences years as an instant. Natasha had time to die without saying goodbye.",
+            "target_unit": "w42.5",
+            "target_title": "Hawkeye • S1 E05 / Ronin",
+            "gate": "independent_title_permission",
+            "transition": "explicit labeled connection; no auto-travel"
+          }
+        ],
+        "next": null,
+        "previous": "w19-11",
+        "return": "w19",
+        "camera_blocking": {
+          "style": "Loss / consequence",
+          "duration_seconds": 6.0,
+          "easing": "smoothstep",
+          "lens_fov_deg": 47,
+          "keyframes": [
+            {
+              "time": 0,
+              "azimuth_rad": 0.35,
+              "elevation_rad": 0.18,
+              "distance_radius": 2.2,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 3.9000000000000004,
+              "azimuth_rad": 0.22,
+              "elevation_rad": 0.12,
+              "distance_radius": 1.42,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 6.0,
+              "azimuth_rad": 0.22,
+              "elevation_rad": 0.12,
+              "distance_radius": 1.42,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+          "reduced_motion": "Cut directly to final keyframe."
+        },
+        "shot_beats": [
+          {
+            "phase": "Establish",
+            "start": 0,
+            "end": 1.5
+          },
+          {
+            "phase": "Approach / focus",
+            "start": 1.5,
+            "end": 3.9
+          },
+          {
+            "phase": "Hold for visitor",
+            "start": 3.9,
+            "end": 6.0
+          }
+        ],
+        "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+        "camera_executable_status": "NOT_CERTIFIED_SEMANTIC_LOCATOR_OR_PATH",
+        "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+        "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+        "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+        "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+      },
+      "status": "CANDIDATE_REVIEW_REQUIRED",
+      "approval": "NONE",
+      "existingArtworkSha256": []
+    }
+  ]
+}
