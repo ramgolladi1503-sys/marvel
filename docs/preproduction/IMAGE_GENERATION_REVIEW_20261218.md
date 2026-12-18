@@ -10,6 +10,7 @@ Private production review only. Generated images are proposal assets and remain 
 | `w19-12` | Thanos snaps | `cinematic-art/reviewed-parallel-visual-wave-v2-20261218/diorama/w19-12-996e2baede.png` | Held symbolic concept; identity, gauntlet, chronology, and precise staging are unverified. |
 | `w39.6-6` | Wanda expands the Hex | `cinematic-art/reviewed-parallel-visual-wave-20261218/diorama/w39.6-6-4e9a100cc0.png` | Held alternative; an earlier art candidate already exists. Exact boundary staging remains unverified. |
 | `w40.1-s1` | Sam discusses the shield with Rhodey | `cinematic-art/reviewed-parallel-w40-1-s1-20261218/diorama/w40.1-s1-5ff8f43016.png` | Held alternative; prior art retained. Likeness, shield design, gallery, and staging remain unverified. |
+| `w25-s2` | A passenger records the fight | `cinematic-art/reviewed-w25-s2-20261218/diorama/w25-s2-1fb6937a84.png` | New held concept; generic bus and non-graphic distant disturbance. Exact bus, era, identities, and choreography remain unresolved. |
 
 Every active asset above was visually inspected for visible flags or national symbols; none were observed. This is not a rights clearance or a canonical-fidelity approval.
 
@@ -26,7 +27,7 @@ The importer now rejects new event-scene artwork when the R15 `visible_set_polic
 
 ## Coverage snapshot
 
-The refreshed package covers 205 paths, 2,139 source events, 6,417 panel slots, 36 screen states, and 107 declared transitions. The committed index grew from 1,172 candidate event IDs at `31dd77e` to 1,174 at `872f625`; the two newly indexed events are `w33-s5` and `w7-s5`. Current counts are 1,221 held image records, 500 effective scene-image events, 674 audit-only candidate links under slate-only R15 policy, 1,590 neutral slates, and 49 events without either permitted scene art or slate (38 manual editorial/source clarification, 8 blocked, 3 safety no-retry). Hash verification reports 3,522 raw proposed panel associations; after excluding slate-policy candidates, 1,500 associations remain linked to effective scene-image candidates. No image or panel is approved.
+The refreshed package covers 205 paths, 2,139 source events, 6,417 panel slots, 36 screen states, and 107 declared transitions. The committed index grew from 1,172 candidate event IDs at `31dd77e` to 1,174 at `872f625`; `w25-s2` adds one held candidate after that checkpoint. Current coverage is 1,175 candidate event IDs, 501 effective scene-image events, 674 audit-only candidate links under slate-only R15 policy, 1,590 neutral slates, and 48 events without either permitted scene art or slate (37 manual editorial/source clarification, 8 blocked, 3 safety no-retry). Hash verification reports 3,525 raw proposed panel associations; 1,503 are linked to effective scene-image candidates. No image or panel is approved.
 
 Earlier 1,182/1,183 figures are stale: neither matches the committed checkpoint index nor the current hash-verified index. `CINEMATIC_COVERAGE.json` and `PREPRODUCTION_VALIDATION.json` are the current machine-readable reports. These counts do not establish rights, canonical likeness, camera executability, or founder acceptance.
 

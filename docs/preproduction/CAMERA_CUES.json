@@ -15,7 +15,7 @@
     "events": 2139,
     "proposedReviewRequired": 493,
     "sourceClarificationRequired": 1646,
-    "eventsWith2DImageCropProposal": 500
+    "eventsWith2DImageCropProposal": 501
   },
   "policy": "Authored R15 cues are preserved as proposals. Image-space movement is not WebGL or 3D camera evidence. Neutral-slate-only records remain static. No event is approved.",
   "events": [
@@ -17578,12 +17578,12 @@
       "sourcePage": 35,
       "sourceUrl": "https://en.wikipedia.org/wiki/Shang-Chi_and_the_Legend_of_the_Ten_Rings#Plot",
       "sourceDetailSha256": "28ac31f624ab7c3e40af76eb548f86bcd53af99c377317102b2c403c8cefecc8",
-      "openingFrame": "Establish the full context with a readable horizon and one quiet focal zone. Proposed context: Bus.",
-      "primarySubjectOrFocus": "Source event focus: A passenger records the fight; exact visual locator unverified.",
-      "imageSpaceMovement": "Arc gently toward the evidence zone; stop before revealing its annotation. R5 blocking direction: Wide setting or neutral production slate; small parallax arc toward cue marker for “A passenger records the fight”; pause for evidence, then allow explicit next.",
-      "movementType": "STATIC_SOURCE_CARD",
+      "openingFrame": "Begin with the complete diorama and circular platform visible.",
+      "primarySubjectOrFocus": "the passenger",
+      "imageSpaceMovement": "Apply the bounded normalized 2D crop keyframes in imageCameraProposal. Do not use spatial orbit, parallax, or inferred depth.",
+      "movementType": "2D_IMAGE_CROP_PROPOSAL",
       "durationSeconds": 4.5,
-      "endingComposition": "Keep a single visible marker and pause; no inferred character movement. Source focus: A passenger records the fight.",
+      "endingComposition": "Hold the final proposed crop; use the complete uncropped diorama when motion is reduced or the focus is uncertain.",
       "transitionOut": "Companion observation gallery only; Next → w25-s3. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination). Never insert into recap chronology without editorial review.",
       "status": "SOURCE_CLARIFICATION_REQUIRED",
       "sourceDirectionStatus": "RULE_GENERATED_BLOCKING_DRAFT",
@@ -17607,7 +17607,42 @@
           "start": 2.93,
           "end": 4.5
         }
-      ]
+      ],
+      "imageCameraProposal": {
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "panelId": "w25-s2/1",
+        "image": "docs/preproduction/cinematic-art/reviewed-w25-s2-20261218/diorama/w25-s2-1fb6937a84.png",
+        "imageSha256": "1fb6937a840d1d7200a25b0fab02ef3e21a11415d23caf110292a4cd7c4c9795",
+        "sourcePanelStatus": "HOLD_SOURCE_FIDELITY_REVIEW",
+        "method": "IMAGE_CROP_PROPOSAL",
+        "focus": "the passenger",
+        "durationSeconds": 4.5,
+        "keyframes": [
+          {
+            "at": 0,
+            "scale": 1,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 0.6,
+            "scale": 1.06,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 1,
+            "scale": 1.06,
+            "xPercent": 0,
+            "yPercent": 0
+          }
+        ],
+        "limits": {
+          "maxScale": 1.08,
+          "maxOffsetPercent": 5
+        },
+        "reducedMotion": "Show the complete, uncropped diorama as a still."
+      }
     },
     {
       "eventId": "w25-s3",

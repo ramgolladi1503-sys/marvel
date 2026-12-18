@@ -534,12 +534,26 @@
       "eventId": "w25-s2",
       "sourcePage": 35,
       "sourceDetailSha256": "28ac31f624ab7c3e40af76eb548f86bcd53af99c377317102b2c403c8cefecc8",
-      "status": "MANUAL_REVIEW",
-      "beat": null,
-      "composition": null,
-      "camera": null,
-      "interaction": null,
-      "soundOrReviewReason": "Sensitive or insufficiently specified source beat. Manual editorial and visual review required."
+      "status": "DIRECTION_PROPOSAL",
+      "beat": "An anonymous passenger records a distant, non-graphic bus-aisle disturbance.",
+      "composition": "Provisional generic bus interior. Keep the recorder in the foreground; two anonymous figures remain separated and indistinct in the distant aisle. Show no contact, injury, blood, weapon, or identifiable likeness.",
+      "camera": "Hold the complete circular diorama as a still. A bounded 2D crop toward the phone may be proposed after visitor action; no orbit, parallax, or inferred depth.",
+      "interaction": "Visitor selects the scene marker to reveal the verbatim source beat; keep the declared next link w25-s3.",
+      "soundOrReviewReason": "Manual concept review resolved only for this non-graphic held illustration. Source fidelity, exact bus and era, participants, choreography, rights, and founder approval remain unresolved.",
+      "manualReviewResolution": {
+        "previousStatus": "MANUAL_REVIEW",
+        "previousReason": "Sensitive or insufficiently specified source beat. Manual editorial and visual review required.",
+        "reviewer": "Codex primary visual inspection",
+        "reviewDate": "2026-12-18",
+        "decision": "PROVISIONAL_NON_GRAPHIC_CONCEPT_FOR_HELD_CANDIDATE",
+        "unresolved": [
+          "exact bus design and era",
+          "participant identities and likeness",
+          "fight choreography",
+          "rights",
+          "founder approval"
+        ]
+      }
     },
     {
       "eventId": "w25-s3",

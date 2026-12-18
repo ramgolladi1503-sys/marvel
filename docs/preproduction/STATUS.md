@@ -4,7 +4,7 @@
 
 ### Current image coverage reconciliation · 2026-12-18
 
-The canonical index at checkpoint `31dd77e` contained candidates for 1,172 event IDs. Commit `872f625` added two new source-linked event candidates (`w33-s5`, `w7-s5`), bringing the hash-verified index to 1,174 events and 1,221 image records. The earlier 1,182/1,183 figures do not match either committed index and are superseded. The 1,174 links include 674 audit-only candidates whose R15 policy requires a neutral slate. Effective scene-image coverage is therefore **500 events**, with **1,590** policy-required neutral slates and **49** events still lacking either an eligible scene image or a slate (38 manual editorial/source clarification, 8 blocked, 3 safety no-retry). All approvals remain zero.
+The canonical index at checkpoint `31dd77e` contained candidates for 1,172 event IDs. Commit `872f625` added two source-linked candidates (`w33-s5`, `w7-s5`); the current held package adds `w25-s2`. The hash-verified index now has 1,175 candidate event IDs. Earlier 1,182/1,183 figures do not match the committed indexes and are superseded. Of the 1,175 links, 674 are audit-only under R15 slate-only policy. Effective scene-image coverage is **501 events** with **1,503** panel associations; **1,590** events use required neutral slates. **48** events still lack either treatment (37 manual editorial/source clarification, 8 blocked, 3 safety no-retry). All approvals remain zero.
 
 The [private production review](../../cinematic/production-review.html) links source records, held artwork, spatial evidence and camera contracts. The [opening overview](../../previs/opening-overview/index.html) combines three genuine spatial studies. The [live coverage report](LIVE_COVERAGE.json) and [event ledger](LIVE_EVENT_COVERAGE.json) distinguish stored evidence from approval.
 
@@ -14,7 +14,7 @@ The [private production review](../../cinematic/production-review.html) links so
 |---|---|---|
 | S0.1 | PARTIAL | Five archives, three source files and 86 inherited GLBs match the source lock. Source fidelity, rights and visual review remain open. |
 | S0.2 | PARTIAL | 36 held desktop and mobile compositions and 107 tested review-shell routes. Screens 01–03 include a WebGL opening stage and entry choices. Screens 06–11 use available held world geometry, camera approach and responsive controls. Remaining cinematic transitions and screen approval remain open. |
-| S0.3 | HOLD | 2,139 events and 6,417 panel slots indexed. 1,174 held candidate links include 674 audit-only slate-policy records; effective scene-image coverage is 500 events. There are 1,590 neutral slates and 49 events without either treatment. Zero images or panels are approved. |
+| S0.3 | HOLD | 2,139 events and 6,417 panel slots indexed. 1,175 held candidate links include 674 audit-only slate-policy records; effective scene-image coverage is 501 events. There are 1,590 neutral slates and 48 events without either treatment. Zero images or panels are approved. |
 | S0.4 | HOLD | The 86 inherited models have structural identity checks. Source-specific visual improvement and full model review remain open. New editable studies are provisional. |
 | S0.5 | PARTIAL | Opening overview and scoped scene cameras support interaction. Complete scene-specific choreography and transitions remain open. |
 | S0.6 | PARTIAL | Private review tools and linked event records exist. Full approved visual and sound programme remains open. |
