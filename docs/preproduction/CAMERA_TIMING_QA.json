@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "status": "PASS_PROPOSED_ONLY",
+  "scope": "Structured proposed camera pacing metadata only. This does not approve movement, source fidelity, image framing, or production timing.",
+  "counts": {
+    "events": 2139,
+    "eventsWithTimingBeats": 2139,
+    "newlyAllocatedTimingBeats": 1590,
+    "eventsWithExistingTimingBeats": 549,
+    "validContiguousSequences": 2139
+  },
+  "phaseRule": {
+    "phases": [
+      "Establish",
+      "Approach / focus",
+      "Hold for visitor"
+    ],
+    "durationFractions": [
+      0.25,
+      0.4,
+      0.35
+    ],
+    "basis": "Existing cue duration; all existing beats preserved."
+  },
+  "sourceSha256": "420bc0128628d832775d35c536360047e63daa87d1b9d6e62d8d130b40539a0b",
+  "reviewStatusesPreserved": true,
+  "founderApproval": "NOT_APPROVED"
+}
