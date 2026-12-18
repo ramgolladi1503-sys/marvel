@@ -2,7 +2,7 @@
 
 **Status: PASS structural validation; founder review and source/rights gates remain open. This is a private illustrated storyboard package, not the final website.**
 
-Checkpoint: `preprod/visual-wave-09-20261217` at `6d5885fa74d0fa9a880ecc1c6a907ed5968112a5`. Generated 2026-12-18T17:58:22+05:30.
+Checkpoint: `preprod/visual-wave-09-20261217` at `3c312b56320465c22a20ae2f4d75fa50ea5fdab9`. Generated 2026-12-18T18:12:30+05:30.
 
 ## Coverage
 
@@ -16,7 +16,7 @@ Checkpoint: `preprod/visual-wave-09-20261217` at `6d5885fa74d0fa9a880ecc1c6a907e
 | Events with audit-only candidates under slate-only policy | 674 |
 | Panel associations for effective scene-image candidates | 1527 |
 | Panel associations for audit-only slate-policy candidates | 2022 |
-| Image candidate records, including alternatives | 1230 |
+| Image candidate records, including alternatives | 1231 |
 | Events without a permitted indexed scene image | 1630 |
 | Separate neutral production slates; not scene art | 1590 |
 | Events with neither scene image nor slate | 40 |
