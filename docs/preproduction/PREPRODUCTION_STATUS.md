@@ -2,7 +2,7 @@
 
 **Status: PASS structural validation; founder review and source/rights gates remain open. This is a private illustrated storyboard package, not the final website.**
 
-Checkpoint: `preprod/visual-wave-09-20261217` at `f7a0c2ff134bdbccaa3034c248c7ac168e5680b8`. Generated 2026-12-18T15:59:26+05:30.
+Checkpoint: `preprod/visual-wave-09-20261217` at `ce9749dc9f6a30e4f9108379c549040711b2f10d`. Generated 2026-12-18T16:01:03+05:30.
 
 ## Coverage
 
