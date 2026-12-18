@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "reviewer": "/root/opening_hold_review_a",
+  "reviewType": "individual full-resolution image inspection with current R15 visible-set policy checked before comparison",
+  "generatedAt": "2026-12-18",
+  "records": [
+    {
+      "eventId": "w37-s1",
+      "sourceDetail": "The family processes Sue\u2019s news",
+      "sourceLocation": "Dinner",
+      "visibleSetPolicy": "Provisional study set_diner; not an exact set. Preview in production mode only.",
+      "image": "docs/preproduction/cinematic-art/generated-20261215/diorama/w37-s1.png",
+      "sha256": "8465b01d31f912468e4c6976ccfc0b4e8c47d1613f535750a01c53dafa34c6d4",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "observed": "R15 policy: provisional study set_diner; not an exact set. Preview in production mode only. Image shows five family members seated around a dining table; one woman gestures while others listen. Dinner setting and family response are broadly represented. No flags/national symbols, logos or readable text observed.",
+      "recommendation": "KEEP_HELD",
+      "rationale": "Source beat is plausibly conveyed, but exact staging, identities, and set remain provisional.",
+      "flagReview": "PASS_NO_FLAG_OR_NATIONAL_SYMBOL_OBSERVED",
+      "approval": "NONE"
+    },
+    {
+      "eventId": "w72-s4",
+      "sourceDetail": "Charles enjoys a family meal",
+      "sourceLocation": "Farm",
+      "visibleSetPolicy": "Provisional study set_farm; not an exact set. Preview in production mode only.",
+      "image": "docs/preproduction/cinematic-art/generated-20261215/diorama/w72-s4.png",
+      "sha256": "f19419de65121ac249da32b58535fa4ec21f3f18d13c7312591f549d4c88a941",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "observed": "R15 policy: provisional study set_farm; not an exact set. Preview in production mode only. Image shows an older adult and family seated at a farmhouse-style meal, smiling and eating. Farmhouse interior is suggested. No flags/national symbols or readable text observed; crockery pattern is decorative.",
+      "recommendation": "KEEP_HELD",
+      "rationale": "Family meal is represented; exact family members and location continuity are unverified.",
+      "flagReview": "PASS_NO_FLAG_OR_NATIONAL_SYMBOL_OBSERVED",
+      "approval": "NONE"
+    },
+    {
+      "eventId": "w53.5-1",
+      "sourceDetail": "Matt visits a bank",
+      "sourceLocation": "Location not supplied in source beat",
+      "visibleSetPolicy": "Neutral production slate only; no location geometry or camera path asserted.",
+      "image": "docs/preproduction/cinematic-art/generated-20261215/diorama/w53.5-1.png",
+      "sha256": "3e8a71e70fa148767458de33451453f81116e07701dbd9c3dc69c7ae66c22fba",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "observed": "R15 policy explicitly states \u201cNeutral production slate only; no location geometry or camera path asserted.\u201d Image depicts detailed marble bank lobby, counters, plants, and a suited visitor walking into the lobby. No flags/national symbols or readable text observed.",
+      "recommendation": "EXCLUDE",
+      "rationale": "R15 visible-set policy forbids scene artwork for this event. Candidate must not be used as event art regardless of whether it resembles a bank.",
+      "flagReview": "PASS_NO_FLAG_OR_NATIONAL_SYMBOL_OBSERVED",
+      "approval": "NONE"
+    },
+    {
+      "eventId": "w70-s3",
+      "sourceDetail": "Dopinder discusses romance",
+      "sourceLocation": "Taxi",
+      "visibleSetPolicy": "Provisional study set_train; not an exact set. Preview in production mode only.",
+      "image": "docs/preproduction/cinematic-art/generated-20261215/diorama/w70-s3.png",
+      "sha256": "6e69c41c99ad33f6844902b28ae70969eb2d9e3d183425feb5c2ce3f6bb4b01c",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "observed": "R15 policy: provisional study set_train; not an exact set. Preview in production mode only. Image shows two adults conversing inside a yellow taxi; one gestures while the other reclines/listens. Taxi interior is clear, but no external train or train-carriage context is visible. No flags/national symbols, logos or readable text observed.",
+      "recommendation": "KEEP_HELD",
+      "rationale": "\u201cDiscusses romance\u201d conversation is plausible, but taxi interior conflicts with the R15 provisional set_train anchor; source location says Taxi. Preserve as held pending reconciliation of conflicting source fields.",
+      "flagReview": "PASS_NO_FLAG_OR_NATIONAL_SYMBOL_OBSERVED",
+      "approval": "NONE"
+    },
+    {
+      "eventId": "w64-s2",
+      "sourceDetail": "Charles meets Moira",
+      "sourceLocation": "Pub",
+      "visibleSetPolicy": "Provisional study set_diner; not an exact set. Preview in production mode only.",
+      "image": "docs/preproduction/cinematic-art/generated-20261215/diorama/w64-s2.png",
+      "sha256": "8e2b14928138a1ec9ef1d0cd3ea397640eaf2b8b6076261fab95317bfadd2d38",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "observed": "R15 policy: provisional study set_diner; not an exact set. Preview in production mode only. Image depicts two adults seated and talking across a table in a pub-like room, with drinks and bar fittings. No flags/national symbols or readable text observed; no obvious logos.",
+      "recommendation": "KEEP_HELD",
+      "rationale": "Meeting in a pub-like setting is broadly represented; exact character identities and period/location fidelity are unverified.",
+      "flagReview": "PASS_NO_FLAG_OR_NATIONAL_SYMBOL_OBSERVED",
+      "approval": "NONE"
+    }
+  ],
+  "limitations": [
+    "All candidates remain unapproved.",
+    "Policy-forbidden w53.5-1 is explicitly excluded; this report does not alter production manifests or index.",
+    "No likeness, canonical accuracy, or rights clearance is established."
+  ]
+}

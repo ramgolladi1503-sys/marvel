@@ -1,0 +1,91 @@
+{
+  "reportId": "held-art-fullres-20261218-opening-hold-b",
+  "reviewScope": "Five exact source-linked held candidates, inspected individually at full resolution. Hashes verified against current CINEMATIC_ART_MAP.json. Recommendations are review evidence only; no manifest, index, seal, provenance, or approval state changed.",
+  "records": [
+    {
+      "eventId": "w16-8",
+      "sourceDetail": "Peter leaves the dance",
+      "sourcePage": 26,
+      "location": "Location not supplied in source beat",
+      "visibleSetPolicy": "Neutral production slate only; no location geometry or camera path asserted.",
+      "imagePath": "docs/preproduction/cinematic-art/generated-20261215/diorama/w16-8.png",
+      "sha256": "9f0f88ed5a67b353a524a4b2aa933d9fec2532dfd0c203fb6945cfb0efe77953",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "observation": "Circular diorama shows a suited young man exiting a decorated dance venue while couples dance inside. No visible flag, national symbol, logo, or readable text. The beat is broadly recognizable, but R15 explicitly requires a neutral production slate and forbids asserting location geometry.",
+      "sourceFidelityRecommendation": "EXCLUDE: R15 visible_set_policy is neutral production slate only; this specific event artwork violates the governing set policy despite broad beat correspondence.",
+      "flagSymbolReview": "PASS: no flags or national symbols observed; logos/readable text absent or not observed at full resolution.",
+      "approval": "NONE"
+    },
+    {
+      "eventId": "w16-s1",
+      "sourceDetail": "Peter leaves academic practice",
+      "sourcePage": 26,
+      "location": "School",
+      "visibleSetPolicy": "Provisional study set_school; not an exact set. Preview in production mode only.",
+      "imagePath": "docs/preproduction/cinematic-art/generated-20261215/diorama/w16-s1.png",
+      "sha256": "f45a6f81207bc4eac10715209d8b1102638299727a0a1f0032fe5e2818021f2c",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "observation": "Circular school diorama shows a backpacked young man at an open classroom door, stepping away from a room with desks and a chalkboard. No visible flag, national symbol, logo, or readable text. This broadly depicts leaving academic practice at school; exact school and identity are unverified.",
+      "sourceFidelityRecommendation": "KEEP_HELD: broadly source-correspondent, provisional school setting only; no source-fidelity approval.",
+      "flagSymbolReview": "PASS: no flags or national symbols observed; logos/readable text absent or not observed at full resolution.",
+      "approval": "NONE"
+    },
+    {
+      "eventId": "w19-s3",
+      "sourceDetail": "Thor meets the Guardians",
+      "sourcePage": 29,
+      "location": "Spacecraft",
+      "visibleSetPolicy": "Provisional study set_spacecraft; not an exact set. Preview in production mode only.",
+      "imagePath": "docs/preproduction/cinematic-art/generated-20261215/diorama/w19-s3.png",
+      "sha256": "ffee98a71471c7057424c4fc11fc69ae103b0bbff45add9186b66401bf908359",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "observation": "Circular spacecraft interior shows a standing young man greeting or speaking with a seated group, including a visibly blue-skinned figure. No visible flag, national symbol, logo, or readable text observed. The group meeting on a spacecraft broadly corresponds; individual identities, likenesses, exact ship, and staging are unverified.",
+      "sourceFidelityRecommendation": "KEEP_HELD: broad source correspondence only; identity and canonical setting remain unverified.",
+      "flagSymbolReview": "PASS: no flags or national symbols observed; logos/readable text absent or not observed at full resolution.",
+      "approval": "NONE"
+    },
+    {
+      "eventId": "w20-s4",
+      "sourceDetail": "Janet speaks through Scott",
+      "sourcePage": 30,
+      "location": "Lab",
+      "visibleSetPolicy": "Provisional study set_lab; not an exact set. Preview in production mode only.",
+      "imagePath": "docs/preproduction/cinematic-art/generated-20261215/diorama/w20-s4.png",
+      "sha256": "0559388eb707eedb294aa1a96e1faa76d261d3aecd4b94da8a138392dd06b8b5",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "observation": "Circular futuristic lab/lounge shows a seated man with a large luminous woman-shaped projection directly behind him. No visible flag, national symbol, logo, or readable text observed. This plausibly communicates Janet appearing or speaking through Scott, but exact mechanism, lab, identities, and staging are not verified.",
+      "sourceFidelityRecommendation": "KEEP_HELD: plausible visual metaphor for source beat; event-specific mechanism and identities require review.",
+      "flagSymbolReview": "PASS: no flags or national symbols observed; logos/readable text absent or not observed at full resolution.",
+      "approval": "NONE"
+    },
+    {
+      "eventId": "w24-s2",
+      "sourceDetail": "Natasha repeats a film’s dialogue",
+      "sourcePage": 34,
+      "location": "Safe house",
+      "visibleSetPolicy": "Provisional study set_apartment; not an exact set. Preview in production mode only.",
+      "imagePath": "docs/preproduction/cinematic-art/generated-20261215/diorama/w24-s2.png",
+      "sha256": "301492062c330115578a296fc030dafc9af02db980f4377b8ccbd1f67a0fb671",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "observation": "Diorama shows two adult women conversing on a couch; one gestures upward while the other listens. A framed wall image depicts an indistinct silhouetted couple; no readable text, flag, or national symbol observed. This could communicate dialogue but does not establish that Natasha repeats a film line; the inset is unsupported and may imply a specific movie.",
+      "sourceFidelityRecommendation": "KEEP_HELD: source action is not established clearly; unsupported framed image needs editorial decision.",
+      "flagSymbolReview": "PASS: no flags or national symbols observed; logos/readable text absent or not observed at full resolution.",
+      "approval": "NONE"
+    }
+  ]
+}

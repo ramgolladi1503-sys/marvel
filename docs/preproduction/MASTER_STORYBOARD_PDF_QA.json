@@ -4,25 +4,26 @@
   "buildCommand": "python3 cinematic/build_master_storyboard_pdf.py",
   "renderTool": "Google Chrome headless --print-to-pdf",
   "pypdfVersion": "6.16.2",
-  "fileBytes": 79976983,
-  "sha256": "61c8ee5edcfecc784141a2d970afee9dddb393b91f73ee617a93a93405c5d56e",
+  "fileBytes": 79877911,
+  "sha256": "d458b3912e8eee23d3898a2a3ac61817044fe624282bd20c548bf4c7815480c1",
   "pageCount": 4382,
   "sourceSnapshot": {
-    "masterStoryboardSha256": "a71558ca60deb14ef49d2059d6fea63ddfb1208202b26ab3ea4d9f854cf2cffb",
+    "masterStoryboardSha256": "6892f4bf734ed69bb4009ba36ab80c419e34c7c8541d3be5d0aea6bc33809fb3",
     "paths": 205,
     "events": 2139
   },
   "textChecks": {
     "coverTitle": true,
-    "coverEventCount": true,
     "all36ScreenAppendixLabelsPresent": true,
     "all107TransitionIdsPresent": true,
+    "screen36Found": true,
     "w1_1SourceCaptionPresent": true,
     "w1_2SourceCaptionPresent": true,
-    "screen36Found": true
+    "allEightSlateOnlyPolicyLabelsPresent": true
   },
   "imageChecks": {
-    "uniqueRenderedThumbnailInputs": 1253,
+    "uniqueRenderedThumbnailInputs": 1245,
+    "neutralSlateTreatmentsInSourceManifest": 910,
     "w1_1ImageEmbedded": true,
     "w1_1ImagePage": 3,
     "w1_1ImageDecoded": true,
@@ -39,11 +40,11 @@
       360,
       203
     ],
-    "note": "Full PDF text extraction verified all 36 screen labels and 107 transition IDs. Both new opening image thumbnails were extracted and decoded with Pillow."
+    "note": "Full PDF text extraction verified all 36 screen labels, all 107 transition IDs, and eight newly excluded events with their slate-only source policies. The w1-1 and w1-2 thumbnails were extracted and decoded with Pillow."
   },
   "limitations": [
-    "No approval is represented; source details remain permission-gated.",
-    "901 neutral slate treatments are labeled not event artwork and review required.",
+    "No art or screen approval is represented; source detail remains permission-gated.",
+    "Neutral slate graphics are not event artwork and do not fill panel slots.",
     "PDF thumbnail resolution is at most 360x220; full assets remain linked in source records.",
     "Camera, sound, rights, likeness clearance, canonical visual fidelity, and release readiness remain unresolved."
   ]

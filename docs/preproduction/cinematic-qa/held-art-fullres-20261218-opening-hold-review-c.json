@@ -1,0 +1,58 @@
+{
+  "reviewId": "held-art-fullres-20261218-opening-hold-review-c",
+  "reviewScope": [
+    "w24-s6",
+    "w25-s7"
+  ],
+  "inspectionMethod": "Individual full-resolution image inspection; local SHA-256 and dimensions checked against the current cinematic art map. Source details checked against R15 scene contracts.",
+  "records": [
+    {
+      "eventId": "w24-s6",
+      "source": {
+        "detail": "Yelena defends her childhood",
+        "location": "Dinner",
+        "page": 34,
+        "visibleSetPolicy": "Provisional study set_diner; not an exact set. Preview in production mode only."
+      },
+      "image": {
+        "path": "docs/preproduction/cinematic-art/generated-20261215/diorama/w24-s6.png",
+        "sha256": "334bdddb63cada7b490be2807964869086d4cdd46e2b4920cb2a8a26dbba0d10",
+        "dimensions": [
+          1536,
+          1024
+        ]
+      },
+      "visualObservation": "Floating circular dinner-room diorama. Four adults sit around a family-style table; a blonde adult woman gestures while speaking. No visible weapons or violence. No national flags or obvious national symbols, readable text, or logos observed. Broadly depicts a family dinner conversation, but the key claim “defends her childhood” is not visually specific or evidenced; identity and source fidelity remain unverified.",
+      "flagAndSymbolReview": "PASS: no flag/national symbol observed at full resolution; no readable text/logo observed.",
+      "sourceFidelityRecommendation": "KEEP_HELD_FOR_SOURCE_FIDELITY_REVIEW",
+      "approval": "NONE"
+    },
+    {
+      "eventId": "w25-s7",
+      "source": {
+        "detail": "Wong arrives by portal",
+        "location": "Restaurant",
+        "page": 35,
+        "visibleSetPolicy": "Provisional study set_diner; not an exact set. Preview in production mode only."
+      },
+      "image": {
+        "path": "docs/preproduction/cinematic-art/generated-20261215/diorama/w25-s7.png",
+        "sha256": "d968b32aa483c614c06459e77577cb65ad048dd1260743d6bda06a1de99a03c4",
+        "dimensions": [
+          1672,
+          941
+        ]
+      },
+      "visualObservation": "Floating circular restaurant diorama with a large glowing circular portal at the left and a robed adult arriving through it; seated diners turn toward the portal. No visible flags or national symbols, readable text, or logos observed. Broadly depicts a portal arrival in a restaurant, but the depicted person’s identity as Wong and exact source staging remain unverified.",
+      "flagAndSymbolReview": "PASS: no flag/national symbol observed at full resolution; no readable text/logo observed.",
+      "sourceFidelityRecommendation": "KEEP_HELD_FOR_SOURCE_FIDELITY_REVIEW",
+      "approval": "NONE"
+    }
+  ],
+  "notReviewed": [
+    "w26-s4",
+    "w27-9",
+    "w28-s3"
+  ],
+  "limitations": "No likeness/canonical identity verification. Visual fit does not establish scene accuracy or approval."
+}

@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "reviewer": "/root/opening_hold_review_a",
+  "reviewType": "individual full-resolution inspection; source policy verified before visual comparison",
+  "generatedAt": "2026-12-18",
+  "records": [
+    {
+      "eventId": "w45.8-5",
+      "sourceDetail": "Jen unmasks Matt",
+      "sourceLocation": "Location not supplied in source beat",
+      "visibleSetPolicy": "Neutral production slate only; no location geometry or camera path asserted.",
+      "image": "docs/preproduction/cinematic-art/generated-20261215/diorama/w45.8-5.png",
+      "sha256": "c50acfef4e3175718265555fa323af7b373bac6690119423ba1ecbee42f9f6ad",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "observed": "R15 visible-set policy is \u201cNeutral production slate only; no location geometry or camera path asserted.\u201d Image is a detailed domestic sitting room with two adults in conversation; no visible unmasking action. No flags/national symbols, logos or readable text observed.",
+      "recommendation": "EXCLUDE",
+      "rationale": "Specific event artwork is forbidden by R15 policy; the depicted conversation also omits the unmasking action.",
+      "flagReview": "PASS_NO_FLAG_OR_NATIONAL_SYMBOL_OBSERVED",
+      "approval": "NONE"
+    },
+    {
+      "eventId": "w54.4-3",
+      "sourceDetail": "Joe reveals his family connection",
+      "sourceLocation": "Location not supplied in source beat",
+      "visibleSetPolicy": "Neutral production slate only; no location geometry or camera path asserted.",
+      "image": "docs/preproduction/cinematic-art/generated-20261215/diorama/w54.4-3.png",
+      "sha256": "d13379b4a791e9dd42d1ea17953015e056624b0a2e50938fa4c2f1ca68c849dd",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "observed": "R15 visible-set policy is \u201cNeutral production slate only; no location geometry or camera path asserted.\u201d Image depicts two adults talking in a domestic living room; no visible family-reveal evidence or related action. No flags/national symbols, logos or readable text observed.",
+      "recommendation": "EXCLUDE",
+      "rationale": "Specific event artwork is forbidden by R15 policy; the depicted domestic conversation does not establish the source reveal.",
+      "flagReview": "PASS_NO_FLAG_OR_NATIONAL_SYMBOL_OBSERVED",
+      "approval": "NONE"
+    },
+    {
+      "eventId": "w32-s4",
+      "sourceDetail": "A family lends the team a car",
+      "sourceLocation": "City",
+      "visibleSetPolicy": "Provisional study set_street; not an exact set. Preview in production mode only.",
+      "image": "docs/preproduction/cinematic-art/generated-20261215/diorama/w32-s4.png",
+      "sha256": "5053526595fcdf15c0bb598ff05e36b615b1b3090248b9ce6e4caef6ac70ca4c",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "observed": "R15 policy permits only a provisional set_street, not an exact set. Image shows a family group beside a city-street car while an adult hands a key to another person; watchers include children. No flags/national symbols, logos or readable text observed.",
+      "recommendation": "KEEP_HELD",
+      "rationale": "Car-key handoff and family group broadly match the source beat, though identities and exact source staging remain unverified.",
+      "flagReview": "PASS_NO_FLAG_OR_NATIONAL_SYMBOL_OBSERVED",
+      "approval": "NONE"
+    },
+    {
+      "eventId": "w51.5-s1",
+      "sourceDetail": "A report discusses the mayoralty",
+      "sourceLocation": "Aircraft",
+      "visibleSetPolicy": "Provisional study set_spacecraft; not an exact set. Preview in production mode only.",
+      "image": "docs/preproduction/cinematic-art/generated-20261215/diorama/w51.5-s1.png",
+      "sha256": "d0c2c1df1ecbb08c7d7e7780b8d266ddeb958bbf1c859d49ecddc10c710ad2cd",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "observed": "R15 policy names provisional set_spacecraft while source location says Aircraft. Image shows a passenger aircraft cabin; seated adult watches a news anchor on a seatback screen. The screen image implies a report but the mayoralty content is not legible. No flags/national symbols or recognizable logos observed.",
+      "recommendation": "KEEP_HELD",
+      "rationale": "Aircraft setting broadly follows source location; the visual policy\u2019s spacecraft anchor conflicts and report subject cannot be read. Preserve hold for editorial reconciliation.",
+      "flagReview": "PASS_NO_FLAG_OR_NATIONAL_SYMBOL_OBSERVED",
+      "approval": "NONE"
+    },
+    {
+      "eventId": "w61-s2",
+      "sourceDetail": "Peter celebrates public praise",
+      "sourceLocation": "Street",
+      "visibleSetPolicy": "Provisional study set_street; not an exact set. Preview in production mode only.",
+      "image": "docs/preproduction/cinematic-art/generated-20261215/diorama/w61-s2.png",
+      "sha256": "06837c34f33e774d9a8a6de4edf92ec2e3bf845b7c77779c9ac00a63834ed677",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "observed": "R15 policy permits a provisional set_street, not exact set. Image shows an adult man on a neighborhood sidewalk smiling with hand to chest while nearby bystanders applaud. Public praise is communicated by the group reaction. No flags/national symbols, readable text or logos observed.",
+      "recommendation": "KEEP_HELD",
+      "rationale": "Public praise is broadly conveyed; source identities, location specificity, and exact continuity remain unverified.",
+      "flagReview": "PASS_NO_FLAG_OR_NATIONAL_SYMBOL_OBSERVED",
+      "approval": "NONE"
+    }
+  ],
+  "limitations": [
+    "w32-s4 was already inspected in the prior report; this is a second independent visual check of the same file.",
+    "Policy-forbidden w45.8-5 and w54.4-3 are recommended excluded, but no production status is changed here.",
+    "No likeness, rights clearance, canon verification, or founder approval is established."
+  ]
+}

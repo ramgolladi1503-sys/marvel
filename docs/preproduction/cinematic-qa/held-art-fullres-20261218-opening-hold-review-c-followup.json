@@ -1,0 +1,70 @@
+{
+  "reviewId": "held-art-fullres-20261218-opening-hold-review-c-followup",
+  "inspectionMethod": "Individual full-resolution inspection; image hashes and dimensions verified against current CINEMATIC_ART_MAP; source event and visible-set policy checked against R15_scene_contracts.",
+  "records": [
+    {
+      "eventId": "w26-s4",
+      "source": {
+        "detail": "Phastos introduces his family",
+        "location": "School",
+        "page": 36,
+        "visibleSetPolicy": "Provisional study set_school; not an exact set. Preview in production mode only."
+      },
+      "image": {
+        "path": "docs/preproduction/cinematic-art/generated-20261215/diorama/w26-s4.png",
+        "sha256": "a56124bf1336e998662e385fd6d4ac077d9422c1599d5e615a79676a66b781d8",
+        "dimensions": [
+          1536,
+          1024
+        ]
+      },
+      "visualObservation": "Outdoor paved courtyard outside a modern-looking building. Four people: a central adult man shakes hands with an adult woman; another adult man stands beside a child wearing a backpack. The grouping reads as a family introduction, but identities, exact relationships, and source-specific details are unverified. No flag or national symbol, readable text, or logo observed.",
+      "flagAndSymbolReview": "PASS: full-resolution visual inspection found no flag, national symbol, readable text, or logo.",
+      "sourceFidelityRecommendation": "KEEP_HELD_FOR_SOURCE_FIDELITY_REVIEW",
+      "approval": "NONE"
+    },
+    {
+      "eventId": "w27-9",
+      "source": {
+        "detail": "Ned finds two Peters",
+        "location": "Location not supplied in source beat",
+        "page": 37,
+        "visibleSetPolicy": "Neutral production slate only; no location geometry or camera path asserted."
+      },
+      "image": {
+        "path": "docs/preproduction/cinematic-art/generated-20261215/diorama/w27-9.png",
+        "sha256": "ed9531e245fd428e06b662f7b0fe13fcdcc3915725b4fdb5403b687d7100a926",
+        "dimensions": [
+          1672,
+          941
+        ]
+      },
+      "visualObservation": "Interior domestic living room/kitchen with a surprised young woman facing two similar-looking adult men standing together. The composition suggests two similar people have been found, but no source-specified location is provided and identities are unverified. No flag or national symbol, readable text, or logo observed. R15 policy requires a neutral production slate only and forbids asserting location geometry.",
+      "flagAndSymbolReview": "PASS: full-resolution visual inspection found no flag, national symbol, readable text, or logo.",
+      "sourceFidelityRecommendation": "EXCLUDE_R15_NEUTRAL_SLATE_ONLY",
+      "approval": "NONE"
+    },
+    {
+      "eventId": "w28-s3",
+      "source": {
+        "detail": "America explains dreams",
+        "location": "Street",
+        "page": 38,
+        "visibleSetPolicy": "Provisional study set_street; not an exact set. Preview in production mode only."
+      },
+      "image": {
+        "path": "docs/preproduction/cinematic-art/generated-20261215/diorama/w28-s3.png",
+        "sha256": "b05bd95a97e50fac6c254ab924e8c696dd52bde059ec42e85a1c738678d2fc30",
+        "dimensions": [
+          1536,
+          1024
+        ]
+      },
+      "visualObservation": "Nighttime city street diorama with two adults seated on a sidewalk bench; one woman gestures while explaining something and the man listens. This broadly conveys a conversation in a street setting, but does not visually establish the dream explanation or verified identities. No flag or national symbol, readable text, or logo observed.",
+      "flagAndSymbolReview": "PASS: full-resolution visual inspection found no flag, national symbol, readable text, or logo.",
+      "sourceFidelityRecommendation": "KEEP_HELD_FOR_SOURCE_FIDELITY_REVIEW",
+      "approval": "NONE"
+    }
+  ],
+  "limitations": "This is an advisory visual review. No likeness/canonical identity is verified and no status, seal, or approval was changed."
+}

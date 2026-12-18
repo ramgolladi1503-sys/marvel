@@ -1,0 +1,91 @@
+{
+  "reportId": "held-art-fullres-20261218-wave-late-b",
+  "reviewScope": "Five assigned held candidates individually inspected at full resolution. Hashes match CINEMATIC_ART_MAP. Recommendations only; no asset statuses or approval changed.",
+  "records": [
+    {
+      "eventId": "w38-6",
+      "sourceDetail": "Peter shares a memory of May",
+      "sourcePage": 48,
+      "location": "Location not supplied in source beat",
+      "visibleSetPolicy": "Neutral production slate only; no location geometry or camera path asserted.",
+      "imagePath": "docs/preproduction/cinematic-art/generated-20261215/diorama/w38-6.png",
+      "sha256": "5499cfff91fc760e69a06ed01a490d95707bbddd4cdd4f0b04946abb893d0e48",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "observation": "Two men sit together on a couch; one holds a framed portrait of an older woman while the other rests a hand on his shoulder. No flag, national symbol, logo, or readable text observed. It broadly conveys sharing a memory, but the source supplies no location and explicitly permits a neutral slate only.",
+      "sourceFidelityRecommendation": "EXCLUDE: violates neutral-production-slate-only visible-set policy.",
+      "flagSymbolReview": "PASS: no flag or national symbol observed; no logo or readable text observed (decorative pseudo-glyphs noted where present).",
+      "approval": "NONE"
+    },
+    {
+      "eventId": "w40.2-5",
+      "sourceDetail": "Bucky introduces Isaiah",
+      "sourcePage": 59,
+      "location": "Location not supplied in source beat",
+      "visibleSetPolicy": "Neutral production slate only; no location geometry or camera path asserted.",
+      "imagePath": "docs/preproduction/cinematic-art/generated-20261215/diorama/w40.2-5.png",
+      "sha256": "634155e8fb095a1fe5a7b61e7a379d5bc88e75a43c9f2e2c052979b7417261be",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "observation": "Two adult men stand in a domestic living room and shake hands. No flag, national symbol, logo, or readable text observed. It could communicate an introduction, but the specific home setting is unsupported and R15 permits a neutral slate only.",
+      "sourceFidelityRecommendation": "EXCLUDE: violates neutral-production-slate-only visible-set policy.",
+      "flagSymbolReview": "PASS: no flag or national symbol observed; no logo or readable text observed (decorative pseudo-glyphs noted where present).",
+      "approval": "NONE"
+    },
+    {
+      "eventId": "w40.6-s1",
+      "sourceDetail": "Isaiah reads the new inscription",
+      "sourcePage": 63,
+      "location": "Museum",
+      "visibleSetPolicy": "Provisional study set_gallery; not an exact set. Preview in production mode only.",
+      "imagePath": "docs/preproduction/cinematic-art/generated-20261215/diorama/w40.6-s1.png",
+      "sha256": "550cd1f2889a10e608e7ae2a5f2bd654f49048b77c066517c8ff6e7edaf4fe6d",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "observation": "An older man stands in a gallery looking toward a large inscribed stone display. No flags or national symbols observed; the stone has decorative glyph-like marks, not legible text. The gallery and reading posture broadly fit the source beat; exact artifact, inscription, identity, and location are unverified.",
+      "sourceFidelityRecommendation": "KEEP_HELD: broadly source-correspondent provisional gallery; pseudo-inscription detail and source fidelity need review.",
+      "flagSymbolReview": "PASS: no flag or national symbol observed; no logo or readable text observed (decorative pseudo-glyphs noted where present).",
+      "approval": "NONE"
+    },
+    {
+      "eventId": "w41.5-s1",
+      "sourceDetail": "Loki meets an alligator",
+      "sourcePage": 68,
+      "location": "Shelter",
+      "visibleSetPolicy": "Neutral production slate only; no location geometry or camera path asserted.",
+      "imagePath": "docs/preproduction/cinematic-art/generated-20261215/diorama/w41.5-s1.png",
+      "sha256": "df00e13a2020b813d985a4f91cc046a7b028b5cafa871ce4f919fb78049ff616",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "observation": "A woman crouches beside an alligator under a rough shelter beside water. No flag, national symbol, logo, or readable text observed. It depicts an alligator encounter but not a clearly supported shelter/location; R15 visible-set policy requires a neutral slate only.",
+      "sourceFidelityRecommendation": "EXCLUDE: violates neutral-production-slate-only visible-set policy.",
+      "flagSymbolReview": "PASS: no flag or national symbol observed; no logo or readable text observed (decorative pseudo-glyphs noted where present).",
+      "approval": "NONE"
+    },
+    {
+      "eventId": "w45.4-s1",
+      "sourceDetail": "Madisynn spoils a show",
+      "sourcePage": 91,
+      "location": "Home",
+      "visibleSetPolicy": "Provisional study set_apartment; not an exact set. Preview in production mode only.",
+      "imagePath": "docs/preproduction/cinematic-art/generated-20261215/diorama/w45.4-s1.png",
+      "sha256": "e5ba30e4d17bd10feb39b7cdbf4bb683f0e6ecf6304602487f1bacacd4d1cb7a",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "observation": "Two women sit on a couch; one gestures animatedly while the other reacts, beside a television showing only an abstract color gradient. No flag, national symbol, logo, or readable text observed. It conveys conversation but does not show a program or establish the spoiler action; apartment is provisional only.",
+      "sourceFidelityRecommendation": "KEEP_HELD: event action is not established; television content is absent and character/location details remain unverified.",
+      "flagSymbolReview": "PASS: no flag or national symbol observed; no logo or readable text observed (decorative pseudo-glyphs noted where present).",
+      "approval": "NONE"
+    }
+  ]
+}

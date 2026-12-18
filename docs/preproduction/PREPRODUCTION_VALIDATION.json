@@ -1,26 +1,26 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T08:31:17+05:30",
+  "generatedAt": "2026-12-18T08:46:40+05:30",
   "status": "PASS",
   "preproductionComplete": false,
   "acceptance": "FOUNDER_REVIEW_REQUIRED",
   "currentCheckpoint": {
     "branch": "preprod/visual-wave-09-20261217",
-    "commit": "b743049f2fb26c58e4ee0c3e741ffae152807284"
+    "commit": "4752f00884d371cdb77906f7c89167d60b3f27b7"
   },
   "counts": {
     "paths": 205,
     "events": 2139,
     "panelSlots": 6417,
-    "eventsWithHeldImageCandidates": 1181,
-    "imageCandidateRecords": 1225,
-    "eventsWithoutIndexedImage": 958,
+    "eventsWithHeldImageCandidates": 1173,
+    "imageCandidateRecords": 1217,
+    "eventsWithoutIndexedImage": 966,
     "neutralSlatesNotCountedAsArt": 901,
-    "eventsWithoutImageOrSlate": 57,
-    "manualEditorialReview": 46,
+    "eventsWithoutImageOrSlate": 56,
+    "manualEditorialReview": 45,
     "generationBlocked": 8,
     "safetyNoRetry": 3,
-    "eventsWithNeutralTreatmentLink": 901,
+    "eventsWithNeutralTreatmentLink": 910,
     "approvedImages": 0,
     "approvedPanels": 0,
     "cameraCueEntries": 2139,
@@ -40,11 +40,11 @@
   "sourceHashes": {
     "sourceAtlas": "0fd87e363cf4fa979a91b217783dd84f76c14e4e3deab9a96b0dddecbc072f45",
     "sceneContracts": "fc720a899f5af9b02560a5c980d8ee314e7e271931b19e1f16c804b65aae6ed0",
-    "cinematicIndex": "9ee32bf1bd2dc50fbda4bb76e1cd3fc155175c47bf86559793f81d4bee4fc68d",
-    "cinematicStoryboard": "b4f23f749e8a6eb782175401798310ab0ec66a6801ca1be2b7fe7ca3096e78b4",
+    "cinematicIndex": "d4d294ddee997dfb55e920bc04963da0b2f1d82791dea97879f6508f977ee959",
+    "cinematicStoryboard": "6d3226074284353f54983a917e827822b68ac17dc26ea00742838f3fc9fff590",
     "cinematicDirector": "7cbfb5aca85883080647e5a784d07f8bc2c113a0f9459df1db7eeaa221d64f48",
-    "neutralSlates": "8f83ea0f1cbe5ec5f1ae80286b8899619661b9a860fd2ca7ab6bc20fa902623c",
-    "artQueue": "252cdc4ddcd79a95818a98b737ab3536c0878823992a343b32d6900d351f041d",
+    "neutralSlates": "0e7c48d88e5224a6c6daa4e9382a10b7304de6c73169f8c65421f2ba1fafec08",
+    "artQueue": "38f463a37b4b8f4a79c50099e4c7502a746a9850b9faa707d998fe930f7a6aef",
     "screenManifest": "a63c6860888d6d87961df273444c040645c5546eef97e2eccefc42537b78af46",
     "screenStudies": "bf90e2c72d77806bacec9c09ec93b0487f7eba149083251d5724f2496f4e6d75",
     "transitions": "98313afe2c5f5f6d68ee11f9da519464df147716ecbc89f4d9ea7d93c033f0d4"
@@ -52,13 +52,13 @@
   "artifactHashes": {
     "masterStoryboardJson": {
       "path": "docs/preproduction/MASTER_STORYBOARD.json",
-      "sha256": "a71558ca60deb14ef49d2059d6fea63ddfb1208202b26ab3ea4d9f854cf2cffb",
-      "bytes": 16783321
+      "sha256": "6892f4bf734ed69bb4009ba36ab80c419e34c7c8541d3be5d0aea6bc33809fb3",
+      "bytes": 16772347
     },
     "masterStoryboardMarkdown": {
       "path": "docs/preproduction/MASTER_STORYBOARD.md",
-      "sha256": "96e0bbaaa41cedc432add8add83d519857488c0160ae645afdf18513ce8a4d97",
-      "bytes": 6844759
+      "sha256": "029cb0bfa43a01c8fc13aa33c288c50acc622eb011fa956412a758b175c6b568",
+      "bytes": 6846116
     },
     "masterStoryboardHtml": {
       "path": "docs/preproduction/MASTER_STORYBOARD.html",
@@ -67,13 +67,13 @@
     },
     "masterStoryboardPdf": {
       "path": "docs/preproduction/MASTER_STORYBOARD.pdf",
-      "sha256": "61c8ee5edcfecc784141a2d970afee9dddb393b91f73ee617a93a93405c5d56e",
-      "bytes": 79976983
+      "sha256": "d458b3912e8eee23d3898a2a3ac61817044fe624282bd20c548bf4c7815480c1",
+      "bytes": 79877911
     },
     "imageManifest": {
       "path": "docs/preproduction/IMAGE_MANIFEST.csv",
-      "sha256": "3234f2cc4b52a84773b2e8d08232aecee109cf7050f1cce06124df99374e6a74",
-      "bytes": 2008481
+      "sha256": "2ac9f221d73992f51a1c498ad5697d80dc78568a242ecbfcb77b4717238d39dd",
+      "bytes": 2008593
     },
     "cameraCues": {
       "path": "docs/preproduction/CAMERA_CUES.json",
@@ -97,8 +97,8 @@
     },
     "pdfBuildEvidence": {
       "path": "docs/preproduction/MASTER_STORYBOARD_PDF_QA.json",
-      "sha256": "6579cc8ecb9fa0906782a4e7f8f4a4aa3828832b12188e6c0152d1e1832b11e6",
-      "bytes": 1768
+      "sha256": "c451ab3d9addaafa83ab45e648c857015e76a3a693d87d38f7673a65365a8d79",
+      "bytes": 1915
     }
   },
   "checks": {
@@ -201,8 +201,8 @@
     "image_manifest_assets_and_hashes": {
       "status": "PASS",
       "evidence": {
-        "candidateRows": 1225,
-        "excludedFidelityRows": 3,
+        "candidateRows": 1217,
+        "excludedFidelityRows": 11,
         "neutralSlateRows": 901,
         "missingImageRows": 957,
         "imageHashesChecked": 1228,
@@ -265,25 +265,26 @@
           "buildCommand": "python3 cinematic/build_master_storyboard_pdf.py",
           "renderTool": "Google Chrome headless --print-to-pdf",
           "pypdfVersion": "6.16.2",
-          "fileBytes": 79976983,
-          "sha256": "61c8ee5edcfecc784141a2d970afee9dddb393b91f73ee617a93a93405c5d56e",
+          "fileBytes": 79877911,
+          "sha256": "d458b3912e8eee23d3898a2a3ac61817044fe624282bd20c548bf4c7815480c1",
           "pageCount": 4382,
           "sourceSnapshot": {
-            "masterStoryboardSha256": "a71558ca60deb14ef49d2059d6fea63ddfb1208202b26ab3ea4d9f854cf2cffb",
+            "masterStoryboardSha256": "6892f4bf734ed69bb4009ba36ab80c419e34c7c8541d3be5d0aea6bc33809fb3",
             "paths": 205,
             "events": 2139
           },
           "textChecks": {
             "coverTitle": true,
-            "coverEventCount": true,
             "all36ScreenAppendixLabelsPresent": true,
             "all107TransitionIdsPresent": true,
+            "screen36Found": true,
             "w1_1SourceCaptionPresent": true,
             "w1_2SourceCaptionPresent": true,
-            "screen36Found": true
+            "allEightSlateOnlyPolicyLabelsPresent": true
           },
           "imageChecks": {
-            "uniqueRenderedThumbnailInputs": 1253,
+            "uniqueRenderedThumbnailInputs": 1245,
+            "neutralSlateTreatmentsInSourceManifest": 910,
             "w1_1ImageEmbedded": true,
             "w1_1ImagePage": 3,
             "w1_1ImageDecoded": true,
@@ -300,11 +301,11 @@
               360,
               203
             ],
-            "note": "Full PDF text extraction verified all 36 screen labels and 107 transition IDs. Both new opening image thumbnails were extracted and decoded with Pillow."
+            "note": "Full PDF text extraction verified all 36 screen labels, all 107 transition IDs, and eight newly excluded events with their slate-only source policies. The w1-1 and w1-2 thumbnails were extracted and decoded with Pillow."
           },
           "limitations": [
-            "No approval is represented; source details remain permission-gated.",
-            "901 neutral slate treatments are labeled not event artwork and review required.",
+            "No art or screen approval is represented; source detail remains permission-gated.",
+            "Neutral slate graphics are not event artwork and do not fill panel slots.",
             "PDF thumbnail resolution is at most 360x220; full assets remain linked in source records.",
             "Camera, sound, rights, likeness clearance, canonical visual fidelity, and release readiness remain unresolved."
           ]
