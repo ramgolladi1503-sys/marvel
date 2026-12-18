@@ -3,11 +3,11 @@
   "pdf": "docs/preproduction/MASTER_STORYBOARD.pdf",
   "buildCommand": "python3 cinematic/build_master_storyboard_pdf.py",
   "renderTool": "Google Chrome headless --print-to-pdf",
-  "fileBytes": 79878135,
-  "sha256": "7364ec34a46450025b3fa9fd824f714e78e05854b118dc9255d930649f655722",
+  "fileBytes": 79893740,
+  "sha256": "e2ec34f40ce1c64249949135e4c46c1183c9f864a5d328f1578027c00d09a35e",
   "pageCount": 4382,
   "sourceSnapshot": {
-    "masterStoryboardSha256": "e9e39abaafe8ac3543a286416c092d45ba5af785c2f7e7de0edf4b79d09acbdf",
+    "masterStoryboardSha256": "304b814e39c8b3df3d50a02b24ff8b8764f212e8001caaed3ed8478c87853734",
     "paths": 205,
     "events": 2139
   },
@@ -15,10 +15,12 @@
     "coverTitle": true,
     "all36ScreenLabelsPresent": true,
     "all107TransitionIdsPresent": true,
-    "screen36Found": true
+    "screen36Found": true,
+    "transitionIdsVerified": 107,
+    "w33s3HeldPagePresent": true
   },
   "imageChecks": {
-    "uniqueRenderedThumbnailInputs": 1240,
+    "uniqueRenderedThumbnailInputs": 1243,
     "neutralSlateTreatmentsInSourceManifest": 915,
     "w1-1": {
       "page": 3,
@@ -100,6 +102,20 @@
           ]
         }
       ]
+    },
+    "w33-s3": {
+      "page": 1120,
+      "textLinked": true,
+      "imageDecoded": true,
+      "images": [
+        {
+          "format": "JPEG",
+          "size": [
+            360,
+            203
+          ]
+        }
+      ]
     }
   },
   "limitations": [
@@ -108,5 +124,5 @@
     "PDF thumbnail resolution is at most 360x220; full assets remain linked in source records.",
     "Camera, sound, rights, likeness clearance, canonical visual fidelity, and release readiness remain unresolved."
   ],
-  "refreshNote": "Regenerated after linking the new w9-s6 held candidate. Event-page thumbnail and 36-page transition appendix were checked in the current PDF; transition identifiers normalized for line wrapping."
+  "refreshNote": "Refreshed against current master storyboard hash. Current w33-s3 event page 1120 verified as ART_SOURCE_HOLD and NOT_READY; 4,382-page output, all 36 screen labels, and all 107 transition identifiers rechecked."
 }

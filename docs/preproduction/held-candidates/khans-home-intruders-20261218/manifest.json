@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "batchId": "khans-home-intruders-20261218",
+  "records": [
+    {
+      "eventId": "w33-s3",
+      "file": "w33-s3.png",
+      "sha256": "922c3386a039866e30b334b06dafbd3f192099e4c3425063a742fca8ebcda5b5",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "prompt": "Use case: stylized-concept. Asset type: held storyboard scene illustration for Loreverse event w33-s3. Primary request: a source-grounded symbolic treatment of the beat “The Khans confront intruders” at “Home”; interpretive concept art only, not canonical staging. Scene/backdrop: a small, generic family-home entry hall at dusk, represented as a miniature cutaway on a floating circular diorama platform. Subject: an indistinct family group facing shadowy intruders across an open doorway; anonymous, non-identifiable silhouettes only, no exact count emphasis, no weapons, no injury, no action impact. Composition: wide centered composition, the doorway is the focal point, layered cutaway floor and walls, complete round platform visible. Style/medium: polished stylized 3D digital diorama render, smooth geometric sculpting, miniature architectural detail, tactile surfaces, subsurface scattering, crisp glowing cyan and gold rim on the circular platform, dramatic cyan/gold studio edge lighting. Background: pure solid #050811, isolated, sharp focus, high-detail cinematic UI asset aesthetic. Constraints: do not depict a verified Marvel set or recognizable actors/characters; no flags, banners, national symbols, logos, insignia, readable text, watermark, violence, blood, or film-frame imitation. Keep the image an interpretive symbolic study pending source and founder review.",
+      "source": {
+        "id": "w33-s3",
+        "unit": "w33",
+        "title": "The Marvels",
+        "kind": "observation",
+        "order": null,
+        "observation_index": 3,
+        "source_detail": "The Khans confront intruders",
+        "source_cue": "Home",
+        "source_page": 43,
+        "plot_source": "https://en.wikipedia.org/wiki/The_Marvels#Plot",
+        "location": "Home",
+        "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+        "model_status": "BLOCKING_ONLY",
+        "primary_asset": "set_apartment",
+        "related_props": [],
+        "other_associated_assets": [],
+        "manifest_asset_associations": [],
+        "preview": "qa/set_apartment.png",
+        "visible_set_policy": "Provisional study set_apartment; not an exact set. Preview in production mode only.",
+        "opening_frame": "Establish the full context with a readable horizon and one quiet focal zone. Proposed context: Home.",
+        "camera_movement": "Arc gently toward the evidence zone; stop before revealing its annotation. R5 blocking direction: Wide setting or neutral production slate; small parallax arc toward cue marker for “The Khans confront intruders”; pause for evidence, then allow explicit next.",
+        "hold_frame": "Keep a single visible marker and pause; no inferred character movement. Source focus: The Khans confront intruders.",
+        "atmosphere": "Neutral ambience appropriate to a reviewed set; no film score.",
+        "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+        "exit_transition": "Companion observation gallery only; Next → w33-s4. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination). Never insert into recap chronology without editorial review.",
+        "build_requirements": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+        "source_links": [],
+        "next": "w33-s4",
+        "previous": "w33-s2",
+        "return": "w33",
+        "camera_blocking": {
+          "style": "Observation / context",
+          "duration_seconds": 4.5,
+          "easing": "smoothstep",
+          "lens_fov_deg": 47,
+          "keyframes": [
+            {
+              "time": 0,
+              "azimuth_rad": 0.65,
+              "elevation_rad": 0.42,
+              "distance_radius": 2.35,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 2.9250000000000003,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 4.5,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+          "reduced_motion": "Cut directly to final keyframe."
+        },
+        "shot_beats": [
+          {
+            "phase": "Establish",
+            "start": 0,
+            "end": 1.12
+          },
+          {
+            "phase": "Approach / focus",
+            "start": 1.12,
+            "end": 2.93
+          },
+          {
+            "phase": "Hold for visitor",
+            "start": 2.93,
+            "end": 4.5
+          }
+        ],
+        "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+        "camera_executable_status": "NOT_CERTIFIED_SEMANTIC_LOCATOR_OR_PATH",
+        "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+        "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+        "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+        "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+      },
+      "status": "CANDIDATE_REVIEW_REQUIRED",
+      "approval": "NONE",
+      "existingArtworkSha256": []
+    }
+  ]
+}

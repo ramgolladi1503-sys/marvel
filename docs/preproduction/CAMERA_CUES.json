@@ -15,7 +15,7 @@
     "events": 2139,
     "proposedReviewRequired": 493,
     "sourceClarificationRequired": 1646,
-    "eventsWith2DImageCropProposal": 1170
+    "eventsWith2DImageCropProposal": 1171
   },
   "policy": "Authored R15 cues are preserved as proposals. Image-space movement is not WebGL or 3D camera evidence. Neutral-slate-only records remain static. No event is approved.",
   "events": [
@@ -30651,12 +30651,12 @@
       "sourcePage": 43,
       "sourceUrl": "https://en.wikipedia.org/wiki/The_Marvels#Plot",
       "sourceDetailSha256": "afb3d7a6483d4a0ec8c90711228328e2ad459aedd42d1a2591da182e74b0068a",
-      "openingFrame": "Establish the full context with a readable horizon and one quiet focal zone. Proposed context: Home.",
-      "primarySubjectOrFocus": "Source event focus: The Khans confront intruders; exact visual locator unverified.",
-      "imageSpaceMovement": "Arc gently toward the evidence zone; stop before revealing its annotation. R5 blocking direction: Wide setting or neutral production slate; small parallax arc toward cue marker for “The Khans confront intruders”; pause for evidence, then allow explicit next.",
-      "movementType": "STATIC_SOURCE_CARD",
+      "openingFrame": "Begin with the complete diorama and circular platform visible.",
+      "primarySubjectOrFocus": "the Khan family",
+      "imageSpaceMovement": "Apply the bounded normalized 2D crop keyframes in imageCameraProposal. Do not use spatial orbit, parallax, or inferred depth.",
+      "movementType": "2D_IMAGE_CROP_PROPOSAL",
       "durationSeconds": 4.5,
-      "endingComposition": "Keep a single visible marker and pause; no inferred character movement. Source focus: The Khans confront intruders.",
+      "endingComposition": "Hold the final proposed crop; use the complete uncropped diorama when motion is reduced or the focus is uncertain.",
       "transitionOut": "Companion observation gallery only; Next → w33-s4. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination). Never insert into recap chronology without editorial review.",
       "status": "SOURCE_CLARIFICATION_REQUIRED",
       "sourceDirectionStatus": "RULE_GENERATED_BLOCKING_DRAFT",
@@ -30680,7 +30680,42 @@
           "start": 2.93,
           "end": 4.5
         }
-      ]
+      ],
+      "imageCameraProposal": {
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "panelId": "w33-s3/1",
+        "image": "docs/preproduction/cinematic-art/reviewed-khans-home-intruders-20261218/diorama/w33-s3-922c3386a0.png",
+        "imageSha256": "922c3386a039866e30b334b06dafbd3f192099e4c3425063a742fca8ebcda5b5",
+        "sourcePanelStatus": "HOLD_SOURCE_FIDELITY_REVIEW",
+        "method": "IMAGE_CROP_PROPOSAL",
+        "focus": "the Khan family",
+        "durationSeconds": 4.5,
+        "keyframes": [
+          {
+            "at": 0,
+            "scale": 1,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 0.6,
+            "scale": 1.06,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 1,
+            "scale": 1.06,
+            "xPercent": 0,
+            "yPercent": 0
+          }
+        ],
+        "limits": {
+          "maxScale": 1.08,
+          "maxOffsetPercent": 5
+        },
+        "reducedMotion": "Show the complete, uncropped diorama as a still."
+      }
     },
     {
       "eventId": "w33-s4",

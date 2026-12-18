@@ -479,7 +479,20 @@
       "file": "docs/preproduction/cinematic-qa/held-candidate-audit-w9-s6-memory-erasure-20261218.json",
       "field": "disposition",
       "value": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    {
+      "file": "docs/preproduction/cinematic-qa/held-candidate-audit-khans-home-intruders-20261218.json",
+      "field": "disposition",
+      "value": "HOLD_SOURCE_FIDELITY_REVIEW"
     }
   ],
-  "policy": "An audited image remains held until a new evidence-backed review explicitly resolves its finding. Holds apply to exact event and SHA-256 pairs."
+  "policy": "An audited image remains held until a new evidence-backed review explicitly resolves its finding. Holds apply to exact event and SHA-256 pairs.",
+  "eventExceptions": [
+    {
+      "eventId": "w33-s3",
+      "status": "MANUAL_CLARIFICATION_REQUIRED",
+      "sourcePage": 43,
+      "reason": "The source beat identifies Home and a confrontation but does not verify the exact set, character appearances, household/intruder count, or physical staging. The generated silhouettes are interpretive and remain held for source and founder review."
+    }
+  ]
 }

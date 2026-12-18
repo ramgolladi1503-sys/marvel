@@ -43,6 +43,24 @@ def build_path_sequences(storyboard_paths):
     return result
 
 
+def image_coverage_exception(event_id, artwork, slate, blocked_scenes, art_queue,
+                             event_exceptions=None):
+    """Preserve editorial/source holds even when an image candidate exists."""
+    if not artwork and slate:
+        return 'NEUTRAL_SLATE_ONLY'
+    if event_id in blocked_scenes:
+        return 'BLOCKED'
+    queue_row = art_queue.get(event_id, {})
+    reason = queue_row.get('blockReason') or ''
+    if 'IMAGE_GENERATION_SAFETY_REJECTED_NO_RETRY' in reason:
+        return 'SAFETY_NO_RETRY'
+    if (event_exceptions or {}).get(event_id) == 'MANUAL_CLARIFICATION_REQUIRED':
+        return 'MANUAL_CLARIFICATION_REQUIRED'
+    if artwork:
+        return None
+    return 'MANUAL_CLARIFICATION_REQUIRED'
+
+
 def build():
     index = read('docs/preproduction/CINEMATIC_INDEX.json')
     contracts = read('data/R15_scene_contracts.json')
@@ -61,6 +79,12 @@ def build():
     transitions = read('docs/preproduction/TRANSITIONS.json')
     neutral_slates = {row['eventId']: row for row in read('docs/preproduction/NEUTRAL_SLATES.json')['slates']}
     art_queue = {row['eventId']: row for row in read('docs/preproduction/CINEMATIC_ART_QUEUE.json')['jobs']}
+    source_audit_policy = read('cinematic/source_audit_policy.json')
+    event_exceptions = {
+        row['eventId']: row['status']
+        for row in source_audit_policy.get('eventExceptions', [])
+        if row.get('eventId') and row.get('status')
+    }
     blocked_scenes = read('cinematic/blocked-scenes.json')
     paths = {p['id']: p for p in director['paths']}
     storyboard_paths = {p['id']: p for p in storyboard['paths']}
@@ -93,16 +117,8 @@ def build():
         direction = contract_doc.get('direction', {})
         idx_art = event.get('art', [])
         slate = neutral_slates.get(eid)
-        if idx_art:
-            image_exception = None
-        elif slate:
-            image_exception = 'NEUTRAL_SLATE_ONLY'
-        elif eid in blocked_scenes:
-            image_exception = 'BLOCKED'
-        elif 'IMAGE_GENERATION_SAFETY_REJECTED_NO_RETRY' in (art_queue.get(eid, {}).get('blockReason') or ''):
-            image_exception = 'SAFETY_NO_RETRY'
-        else:
-            image_exception = 'MANUAL_CLARIFICATION_REQUIRED'
+        image_exception = image_coverage_exception(
+            eid, idx_art, slate, blocked_scenes, art_queue, event_exceptions)
         art = [{
             'imageId': f"{eid}:{i+1}", 'path': relpath(a.get('image')),
             'sha256': a.get('sha256'), 'status': a.get('status', 'UNSPECIFIED'),
