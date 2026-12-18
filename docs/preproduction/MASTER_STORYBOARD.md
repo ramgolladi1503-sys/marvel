@@ -3,7 +3,7 @@
 **Private pre-production proposal. Images and panels are not approved.**
 
 Coverage: 2139 indexed events across 205 paths.
-Events with image candidates: 1180; with storyboard panels: 2139; approved: 0.
+Events with image candidates: 1181; with storyboard panels: 2139; approved: 0.
 
 Each event row preserves source text, timeline placement, character/asset references, held image candidates, camera/sound direction, visitor interaction, transition and unresolved gates. Narrative reveal uses only the verbatim source event detail after title permission.
 
@@ -8191,13 +8191,13 @@ All scene details below come from the linked source contracts. Source event text
 
 - **Source beat/context:** Sue gives birth Location as supplied: Spacecraft
 - **Source locator:** [https://en.wikipedia.org/wiki/The_Fantastic_Four:_First_Steps#Plot](https://en.wikipedia.org/wiki/The_Fantastic_Four:_First_Steps#Plot) · page 47 · unit `w37`. No film timecode is asserted.
-- **Image:** No indexed image candidate; see source policy and unresolved dependencies. Coverage exception: `MANUAL_CLARIFICATION_REQUIRED`. No neutral slate linked.
+- **Image:** HOLD_SOURCE_FIDELITY_REVIEW — `docs/preproduction/cinematic-art/reviewed-agent-art-w37-s4-20261218/diorama/w37-s4-d43ed6848e.png` (file present) Coverage exception: `NONE`. No neutral slate linked.
 - **Camera:** start `{"time":0,"azimuth_rad":0.48,"elevation_rad":0.22,"distance_radius":2.1,"target_normalized":[0,0,0]}`; move Slide laterally toward the marker; avoid lip-sync or unverified character placement. R5 blocking direction: Eye-level establishing frame; slow lateral slide toward decision marker for “Sue gives birth”; hold on consequence card; no new fact without permission.; end `{"time":5.5,"azimuth_rad":0.1,"elevation_rad":0.12,"distance_radius":1.32,"target_normalized":[0,0,0]}`; duration 5.5 s; contract `data/R15_scene_contracts.json#w37-s4`
 - **Sound:** Low ambience; no invented dialogue. Asset/cue: `{'direction': 'Low ambience; no invented dialogue.', 'audio_asset': None, 'default': 'silent', 'rights': 'original or cleared only', 'mix': 'voice optional; no autoplay'}` (sound remains off by default unless linked cue specifies otherwise).
 - **Visitor action / transition:** Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event. Transition: Companion observation gallery only; Next → w37-s5. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination). Never insert into recap chronology without editorial review.. Previous `w37-s3`; next `w37-s5`.
 - **Branches:** none explicitly linked.
 - **Continuity:** Keep this source unit distinct; no inferred cross-continuity merge. Character/asset state: `{"statePolicy":"No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.","characterReferences":[],"presenceConclusion":"NO_EVENT_LEVEL_CHARACTER_PRESENCE_ESTABLISHED","primaryAssetId":"set_spacecraft","relatedProps":[],"associatedAssets":[],"identityAndStateCertification":"NOT_ESTABLISHED_BY_THIS_BIBLE"}`.
-- **Readiness:** `ART_UNBUILT`; image exception `MANUAL_CLARIFICATION_REQUIRED`; image approval `NOT_APPROVED`; release `NOT_READY`. Unresolved: Provisional study set_spacecraft; not an exact set. Preview in production mode only.; Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.; Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.; Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata..
+- **Readiness:** `ART_SOURCE_HOLD`; image exception `None`; image approval `NOT_APPROVED`; release `NOT_READY`. Unresolved: Provisional study set_spacecraft; not an exact set. Preview in production mode only.; Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.; Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.; Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata..
 
 ### `w37-s5` · The Fantastic Four: First Steps · observation, observation 5
 

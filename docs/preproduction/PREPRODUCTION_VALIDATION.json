@@ -1,34 +1,34 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T16:01:03+05:30",
+  "generatedAt": "2026-12-18T16:08:40+05:30",
   "status": "PASS",
   "preproductionComplete": false,
   "acceptance": "FOUNDER_REVIEW_REQUIRED",
   "currentCheckpoint": {
     "branch": "preprod/visual-wave-09-20261217",
-    "commit": "ce9749dc9f6a30e4f9108379c549040711b2f10d"
+    "commit": "f68533ad87133fd3e9ff0c4eca8aa308bdaa9015"
   },
   "counts": {
     "paths": 205,
     "events": 2139,
     "panelSlots": 6417,
-    "eventsWithHeldImageCandidates": 1180,
-    "eventsWithEffectiveSceneImageCandidates": 506,
+    "eventsWithHeldImageCandidates": 1181,
+    "eventsWithEffectiveSceneImageCandidates": 507,
     "eventsWithAuditOnlyCandidatesUnderSlatePolicy": 674,
-    "panelAssociationsForEffectiveSceneImages": 1518,
+    "panelAssociationsForEffectiveSceneImages": 1521,
     "panelAssociationsForAuditOnlySlatePolicyCandidates": 2022,
-    "imageCandidateRecords": 1227,
-    "eventsWithoutIndexedImage": 1633,
+    "imageCandidateRecords": 1228,
+    "eventsWithoutIndexedImage": 1632,
     "neutralSlatesNotCountedAsArt": 1590,
-    "eventsWithoutImageOrSlate": 43,
-    "manualEditorialReview": 32,
+    "eventsWithoutImageOrSlate": 42,
+    "manualEditorialReview": 31,
     "generationBlocked": 8,
     "safetyNoRetry": 3,
     "eventsWithNeutralTreatmentLink": 1590,
     "approvedImages": 0,
     "approvedPanels": 0,
     "cameraCueEntries": 2139,
-    "eventsWith2DImageCropProposal": 506,
+    "eventsWith2DImageCropProposal": 507,
     "cameraProposedReviewRequired": 493,
     "cameraSourceClarificationRequired": 1646,
     "soundCueEntries": 2139,
@@ -45,11 +45,11 @@
   "sourceHashes": {
     "sourceAtlas": "0fd87e363cf4fa979a91b217783dd84f76c14e4e3deab9a96b0dddecbc072f45",
     "sceneContracts": "fc720a899f5af9b02560a5c980d8ee314e7e271931b19e1f16c804b65aae6ed0",
-    "cinematicIndex": "f708a6204ec404c42433e1a95b074546047a4bfaba62fefd86b7ed4a48841c4a",
-    "cinematicStoryboard": "f7c6e65e6d351e57926ca99c88070b03d56e9e623c22464ae184cb3cbe5f6170",
+    "cinematicIndex": "18eb2cc2d595483fb19eb3b132c253be009c1f9c0f0ac14b358c43470a2324db",
+    "cinematicStoryboard": "b8d9d7acb16ba5baec18467148d6e7df2376758809083c9d686484d4589ac0ae",
     "cinematicDirector": "dbfa8da702b3d662d7ec7c1070e2ab72c39f76c9c72d06591446ad1f9af10d0c",
     "neutralSlates": "1ae2582e84390503810c7c38e3b5bfd1f9c634b59319f609713f5c2ebecb4ea7",
-    "artQueue": "3294453f6ce811242bddf18b0cdee620e3ecbbe026aac518c060a28f522508cc",
+    "artQueue": "91e272302192c5ac97e9137503a5a569f07d2a9f237ae0a91a2b31985b123957",
     "screenManifest": "a63c6860888d6d87961df273444c040645c5546eef97e2eccefc42537b78af46",
     "screenStudies": "bf90e2c72d77806bacec9c09ec93b0487f7eba149083251d5724f2496f4e6d75",
     "transitions": "98313afe2c5f5f6d68ee11f9da519464df147716ecbc89f4d9ea7d93c033f0d4"
@@ -57,13 +57,13 @@
   "artifactHashes": {
     "masterStoryboardJson": {
       "path": "docs/preproduction/MASTER_STORYBOARD.json",
-      "sha256": "d6de38355c2a32887434d0e03b51172cd5516084957d72096b3ef215e2c0b26f",
-      "bytes": 15874642
+      "sha256": "5881e0db760561a689851e40623029708d62663707d6842b4c74d306bbb05c08",
+      "bytes": 15875943
     },
     "masterStoryboardMarkdown": {
       "path": "docs/preproduction/MASTER_STORYBOARD.md",
-      "sha256": "9647459e9c56ad7353a245e579234dbdaa652f950e5fa0e7ada2e9f7896f721d",
-      "bytes": 6366474
+      "sha256": "cd29a57cc071f48fa1e6be4682baec6a86f4b7eb912cdb187517877dbbd4de41",
+      "bytes": 6366500
     },
     "masterStoryboardHtml": {
       "path": "docs/preproduction/MASTER_STORYBOARD.html",
@@ -72,18 +72,18 @@
     },
     "masterStoryboardPdf": {
       "path": "docs/preproduction/MASTER_STORYBOARD.pdf",
-      "sha256": "5717be0d741dedbfa818c2898c5273ae0943b558a422814f3f2c89ba7eb05643",
-      "bytes": 72156551
+      "sha256": "a79ee310f685b898bd57c30dfa6521de3f52734453fa8ece43a1d15da6392cf1",
+      "bytes": 72164545
     },
     "imageManifest": {
       "path": "docs/preproduction/IMAGE_MANIFEST.csv",
-      "sha256": "5dd8bf4b9cc61a84b623275beb20d9114198208ca415e03c6f3394bd3d70493f",
-      "bytes": 2041154
+      "sha256": "ea8537c887af30778f3bf678936c0543f7eca954d789eae5d79262bdf0f4e845",
+      "bytes": 2041351
     },
     "cameraCues": {
       "path": "docs/preproduction/CAMERA_CUES.json",
-      "sha256": "21f260d4d6347740303adcfd754d63610867b281597f40a197c82f1481d31c4c",
-      "bytes": 4032430
+      "sha256": "ecce1f0163d839d83c8202b5505499060da6b876a1848dc7720929b52d4125d0",
+      "bytes": 4033280
     },
     "soundCues": {
       "path": "docs/preproduction/SOUND_CUES.json",
@@ -102,7 +102,7 @@
     },
     "pdfBuildEvidence": {
       "path": "docs/preproduction/MASTER_STORYBOARD_PDF_QA.json",
-      "sha256": "ca341a5555cf79819ecca7070a0f113e35e88b5f2124d91b1ed31f3f37721d47",
+      "sha256": "d8f42b482c5935ffc733c7b0329ba2c92a0fcef0bf25ff3aa98e5dd435e1e176",
       "bytes": 917
     }
   },
@@ -170,8 +170,8 @@
     "camera_image_proposals_match_held_panels": {
       "status": "PASS",
       "evidence": {
-        "proposals": 506,
-        "expectedImageEvents": 1180,
+        "proposals": 507,
+        "expectedImageEvents": 1181,
         "errors": 0,
         "sample": []
       }
@@ -231,11 +231,11 @@
     "image_manifest_assets_and_hashes": {
       "status": "PASS",
       "evidence": {
-        "candidateRows": 1227,
+        "candidateRows": 1228,
         "excludedFidelityRows": 25,
         "neutralSlateRows": 901,
-        "missingImageRows": 944,
-        "imageHashesChecked": 1252,
+        "missingImageRows": 943,
+        "imageHashesChecked": 1253,
         "slateHashesChecked": 901,
         "errors": 0,
         "sample": []
@@ -244,8 +244,8 @@
     "image_manifest_covers_master_candidates": {
       "status": "PASS",
       "evidence": {
-        "masterCandidateLinks": 1227,
-        "manifestCandidateLinks": 1227,
+        "masterCandidateLinks": 1228,
+        "manifestCandidateLinks": 1228,
         "missingLinks": 0,
         "sample": []
       }
@@ -305,11 +305,11 @@
           "pdf": "docs/preproduction/MASTER_STORYBOARD.pdf",
           "buildCommand": "python3 cinematic/build_master_storyboard_pdf.py",
           "renderTool": "Google Chrome headless --print-to-pdf",
-          "fileBytes": 72156551,
-          "sha256": "5717be0d741dedbfa818c2898c5273ae0943b558a422814f3f2c89ba7eb05643",
+          "fileBytes": 72164545,
+          "sha256": "a79ee310f685b898bd57c30dfa6521de3f52734453fa8ece43a1d15da6392cf1",
           "pageCount": 3064,
           "sourceSnapshot": {
-            "masterStoryboardSha256": "d6de38355c2a32887434d0e03b51172cd5516084957d72096b3ef215e2c0b26f",
+            "masterStoryboardSha256": "5881e0db760561a689851e40623029708d62663707d6842b4c74d306bbb05c08",
             "paths": 205,
             "events": 2139
           },
@@ -319,7 +319,7 @@
             "screen36Found": true
           },
           "imageChecks": {
-            "uniqueRenderedThumbnailInputs": 578,
+            "uniqueRenderedThumbnailInputs": 579,
             "neutralSlateTreatmentsInSourceManifest": 1590,
             "slateOnlyEventsRenderedAsSlate": 1590
           },
@@ -334,8 +334,8 @@
   "errors": [],
   "openGates": [
     "All existing images are unapproved or held; founder visual acceptance is pending.",
-    "1633 events have no permitted indexed scene image; 1590 linked neutral slates remain separate from scene art.",
-    "43 events have neither scene image nor slate (32 manual clarification, 8 blocked, 3 safety no-retry).",
+    "1632 events have no permitted indexed scene image; 1590 linked neutral slates remain separate from scene art.",
+    "42 events have neither scene image nor slate (31 manual clarification, 8 blocked, 3 safety no-retry).",
     "Image queue: 0 eligible generation jobs and 0 direction-required jobs; 213 queue rows already have held candidates.",
     "Camera direction is proposed/clarification-required; semantic visual locators and production timing are not certified.",
     "Sound cues are specifications/studies only; unapproved audio studies remain outside release.",
