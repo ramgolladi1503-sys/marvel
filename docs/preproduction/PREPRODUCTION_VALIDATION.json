@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T07:34:46+05:30",
+  "generatedAt": "2026-12-18T07:46:51+05:30",
   "status": "PASS",
   "preproductionComplete": false,
   "acceptance": "FOUNDER_REVIEW_REQUIRED",
   "currentCheckpoint": {
     "branch": "preprod/visual-wave-09-20261217",
-    "commit": "e771f0acdd3ae2f3db1f44c4b413d4882068b88d"
+    "commit": "612a5486d065fa0d0c3b3e6dfec022882191ee99"
   },
   "counts": {
     "paths": 205,
@@ -67,8 +67,8 @@
     },
     "masterStoryboardPdf": {
       "path": "docs/preproduction/MASTER_STORYBOARD.pdf",
-      "sha256": "0887080a339eda2ff2b2cf0c8bb33dba51f3fef4d6d5e58221d6405b64a25a8a",
-      "bytes": 79483609
+      "sha256": "42bed2d61ba3c4b7c6c7e59e170e3f2594c41c1183892634f2d59b5c113aa648",
+      "bytes": 79983675
     },
     "imageManifest": {
       "path": "docs/preproduction/IMAGE_MANIFEST.csv",
@@ -97,8 +97,8 @@
     },
     "pdfBuildEvidence": {
       "path": "docs/preproduction/MASTER_STORYBOARD_PDF_QA.json",
-      "sha256": "d59929a41f39c519f5f12792a3cb60e42fdc8818b0d8d40cd11bdc0fb44ff3d3",
-      "bytes": 2781
+      "sha256": "6c12cd7c17ad8f88f2772c2fffe460ae0e32ca300f3d0a14a0055d743b1e1111",
+      "bytes": 2715
     }
   },
   "checks": {
@@ -256,7 +256,7 @@
       "status": "PASS",
       "evidence": {
         "pdfExists": true,
-        "pageCount": 4300,
+        "pageCount": 4382,
         "evidenceStatus": "PASS_WITH_LIMITATIONS",
         "evidence": {
           "status": "PASS_WITH_LIMITATIONS",
@@ -264,9 +264,9 @@
           "buildCommand": "python3 cinematic/build_master_storyboard_pdf.py",
           "renderTool": "Google Chrome headless --print-to-pdf",
           "pypdfVersion": "6.16.2",
-          "fileBytes": 79483609,
-          "sha256": "0887080a339eda2ff2b2cf0c8bb33dba51f3fef4d6d5e58221d6405b64a25a8a",
-          "pageCount": 4300,
+          "fileBytes": 79983675,
+          "sha256": "42bed2d61ba3c4b7c6c7e59e170e3f2594c41c1183892634f2d59b5c113aa648",
+          "pageCount": 4382,
           "sourceSnapshot": {
             "masterStoryboardSha256": "64a467b12360781b9ed67a922b843c38e15c21dcc0f2d3d859cec0250170d291",
             "paths": 205,
@@ -291,11 +291,11 @@
             "allDeclaredTransitions": 107,
             "all36ScreenAppendixLabelsPresent": true,
             "all107TransitionIdsPresent": true,
-            "screenAppendixPagesScanned": 160,
+            "screenAppendixPagesScanned": 260,
             "transitionIdsMissing": [],
             "safetyRejectedEventPresent": true,
-            "safetyRejectedEventLabel": false,
-            "safetyRejectedEventPage": 601
+            "safetyRejectedEventLabel": true,
+            "safetyRejectedEventPage": 602
           },
           "imageChecks": {
             "uniqueRenderedThumbnailInputs": 1254,
@@ -317,7 +317,7 @@
             "No character reference/state blocks were present in the current master JSON snapshot; builder supports future characterReferences/characterState/characters and assetStateNotes/assetStates fields.",
             "The complete image-object census and full-document text extraction were not run.",
             "Refreshed PDF regenerated after recording the w19-2 output-stage safety rejection; direct text search was applied to the revised event page.",
-            "The w19-2 event detail page is present, but the rendered PDF labels it ART_UNBUILT and does not expose the specific SAFETY_NO_RETRY exception. The JSON, HTML data, art queue and rejection QA record carry that distinction; the PDF presentation needs a later builder update."
+            "The regenerated PDF explicitly prints imageCoverageException; w19-2 shows SAFETY_NO_RETRY on page 602. All 36 screen labels and 107 transition IDs were verified in normalized text across the final 260 pages."
           ]
         },
         "minimumPages": 2381

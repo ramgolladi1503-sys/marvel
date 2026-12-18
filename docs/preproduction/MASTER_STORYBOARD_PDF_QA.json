@@ -4,9 +4,9 @@
   "buildCommand": "python3 cinematic/build_master_storyboard_pdf.py",
   "renderTool": "Google Chrome headless --print-to-pdf",
   "pypdfVersion": "6.16.2",
-  "fileBytes": 79483609,
-  "sha256": "0887080a339eda2ff2b2cf0c8bb33dba51f3fef4d6d5e58221d6405b64a25a8a",
-  "pageCount": 4300,
+  "fileBytes": 79983675,
+  "sha256": "42bed2d61ba3c4b7c6c7e59e170e3f2594c41c1183892634f2d59b5c113aa648",
+  "pageCount": 4382,
   "sourceSnapshot": {
     "masterStoryboardSha256": "64a467b12360781b9ed67a922b843c38e15c21dcc0f2d3d859cec0250170d291",
     "paths": 205,
@@ -31,11 +31,11 @@
     "allDeclaredTransitions": 107,
     "all36ScreenAppendixLabelsPresent": true,
     "all107TransitionIdsPresent": true,
-    "screenAppendixPagesScanned": 160,
+    "screenAppendixPagesScanned": 260,
     "transitionIdsMissing": [],
     "safetyRejectedEventPresent": true,
-    "safetyRejectedEventLabel": false,
-    "safetyRejectedEventPage": 601
+    "safetyRejectedEventLabel": true,
+    "safetyRejectedEventPage": 602
   },
   "imageChecks": {
     "uniqueRenderedThumbnailInputs": 1254,
@@ -57,6 +57,6 @@
     "No character reference/state blocks were present in the current master JSON snapshot; builder supports future characterReferences/characterState/characters and assetStateNotes/assetStates fields.",
     "The complete image-object census and full-document text extraction were not run.",
     "Refreshed PDF regenerated after recording the w19-2 output-stage safety rejection; direct text search was applied to the revised event page.",
-    "The w19-2 event detail page is present, but the rendered PDF labels it ART_UNBUILT and does not expose the specific SAFETY_NO_RETRY exception. The JSON, HTML data, art queue and rejection QA record carry that distinction; the PDF presentation needs a later builder update."
+    "The regenerated PDF explicitly prints imageCoverageException; w19-2 shows SAFETY_NO_RETRY on page 602. All 36 screen labels and 107 transition IDs were verified in normalized text across the final 260 pages."
   ]
 }
