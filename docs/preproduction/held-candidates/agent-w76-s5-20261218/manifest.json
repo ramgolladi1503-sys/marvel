@@ -1,0 +1,126 @@
+{
+  "scope": "Generated source-linked image candidate. Pending independent visual review; source fidelity and likeness remain held; no approval.",
+  "records": [
+    {
+      "eventId": "w76-s5",
+      "file": "w76-s5.png",
+      "sha256": "82ddc45a12d258ed17f279a895cbbb90018ad45a68016330c687290470343c8f",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "source": {
+        "id": "w76-s5",
+        "unit": "w76",
+        "title": "The New Mutants (film)",
+        "kind": "observation",
+        "order": null,
+        "observation_index": 5,
+        "source_detail": "Rahne confronts a nightmare",
+        "source_cue": "Chapel",
+        "source_page": 161,
+        "plot_source": "https://en.wikipedia.org/wiki/The_New_Mutants_(film)#Plot",
+        "location": "Chapel",
+        "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+        "model_status": "BLOCKING_ONLY",
+        "primary_asset": "set_temple",
+        "related_props": [],
+        "other_associated_assets": [],
+        "manifest_asset_associations": [],
+        "preview": "qa/set_temple.png",
+        "visible_set_policy": "Provisional study set_temple; not an exact set. Preview in production mode only.",
+        "opening_frame": "Establish the full context with a readable horizon and one quiet focal zone. Proposed context: Chapel.",
+        "camera_movement": "Arc gently toward the evidence zone; stop before revealing its annotation. R5 blocking direction: Wide setting or neutral production slate; small parallax arc toward cue marker for “Rahne confronts a nightmare”; pause for evidence, then allow explicit next.",
+        "hold_frame": "Keep a single visible marker and pause; no inferred character movement. Source focus: Rahne confronts a nightmare.",
+        "atmosphere": "Neutral ambience appropriate to a reviewed set; no film score.",
+        "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+        "exit_transition": "Companion observation gallery only; End of this sequence. Offer return to chapter, companion gallery or independently allowed cross-story connection. Never insert into recap chronology without editorial review.",
+        "build_requirements": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+        "source_links": [],
+        "next": null,
+        "previous": "w76-s4",
+        "return": "w76",
+        "camera_blocking": {
+          "style": "Observation / context",
+          "duration_seconds": 4.5,
+          "easing": "smoothstep",
+          "lens_fov_deg": 47,
+          "keyframes": [
+            {
+              "time": 0,
+              "azimuth_rad": 0.65,
+              "elevation_rad": 0.42,
+              "distance_radius": 2.35,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 2.9250000000000003,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 4.5,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+          "reduced_motion": "Cut directly to final keyframe."
+        },
+        "shot_beats": [
+          {
+            "phase": "Establish",
+            "start": 0,
+            "end": 1.12
+          },
+          {
+            "phase": "Approach / focus",
+            "start": 1.12,
+            "end": 2.93
+          },
+          {
+            "phase": "Hold for visitor",
+            "start": 2.93,
+            "end": 4.5
+          }
+        ],
+        "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+        "camera_executable_status": "NOT_CERTIFIED_SEMANTIC_LOCATOR_OR_PATH",
+        "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+        "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+        "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+        "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+      },
+      "sourceDetailSha256": "5e36b1262702758b99c1d0303c44b68ad1e88913306358d19ad13887222351a6",
+      "existingArtworkSha256": [],
+      "prompt": "Create one interpretive diorama storyboard image for The New Mutants event w76-s5, “Rahne confronts a nightmare.” The source only identifies Rahne, a chapel, and a nightmare; do not invent an exact film frame or specific creature. Show one young adult woman standing alone in a quiet, simple chapel, facing an elongated abstract shadow cast by moonlight through high windows. The shadow remains ambiguous and non-threatening: no visible monster, attack, injury, or other person. The woman appears steady and thoughtful, not terrified. Use a generic chapel interior without identifiable denominational symbols or exact architecture; the setting is provisional. Match the supplied style reference: stylized cinematic 3D digital diorama node, floating circular cutaway platform, crisp glowing cyan and gold rim edges, sculpted miniature setting, dramatic studio rim lighting, centered full platform and sharp focus, isolated on pure solid #050811 dark background. No flags, national symbols, weapons, blood, injury, violence, logos, text or watermark.",
+      "visualReference": "docs/preproduction/cinematic-art/reviewed-agent-art-w75-s3-20261218/diorama/w75-s3-ca5cf2cd51.png",
+      "origin": "Built-in image_gen; original preserved under Codex generated_images.",
+      "limitations": [
+        "R15 identifies Rahne confronting a nightmare at a chapel; the shadow and calm composition are an abstract interpretation.",
+        "Exact chapel architecture, nightmare form, character appearance and staging are not established; not a verified film frame.",
+        "No likeness or usage-rights clearance is claimed; candidate is held and unapproved."
+      ],
+      "status": "CANDIDATE_REVIEW_REQUIRED",
+      "reviewStatus": "PENDING_INDEPENDENT_VISUAL_REVIEW",
+      "indexStatus": "NOT_INDEXED",
+      "approval": "NONE"
+    }
+  ]
+}
