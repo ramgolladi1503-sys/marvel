@@ -1,0 +1,1183 @@
+{
+  "schemaVersion": 1,
+  "batch": "C",
+  "generatedAt": "2026-12-18",
+  "repository": "/Users/madhuram/projects/Loreverse-working",
+  "scope": {
+    "queueStatus": "CANDIDATE_HELD",
+    "sortedEventIdRange": [
+      133,
+      197
+    ],
+    "assignedEvents": 65,
+    "imagesAudited": 61,
+    "excludedExistingSourceAudit": true
+  },
+  "status": "ADVISORY_HOLD_ALL",
+  "limitations": [
+    "Contact-sheet scale only; no full-resolution image-by-image flag inspection.",
+    "Text sources provide event descriptions, not frame-level visual evidence.",
+    "No recommendation changes approval, source-audit, or index state."
+  ],
+  "findings": [
+    {
+      "eventId": "w61-s2",
+      "sourceDetail": "Peter celebrates public praise",
+      "sourcePage": 146,
+      "sourceDetailSha256": "ac09bec4e076bd50737cdeb1eeac4edad2983da0b669e1ac1f6cf56efe068218",
+      "image": "docs/preproduction/cinematic-art/generated-20261215/diorama/w61-s2.png",
+      "imageSha256": "06837c34f33e774d9a8a6de4edf92ec2e3bf845b7c77779c9ac00a63834ed677",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "recommendation": "HOLD",
+      "visualAudit": {
+        "inspection": "Contact-sheet thumbnail only; full-resolution inspection not performed.",
+        "observed": "Stylized circular diorama composition. No obvious Pakistani flag or national symbol was visible at contact-sheet scale; this is not a full-image flag-clearance result.",
+        "sourceFidelity": "Cannot verify exact source staging or character likeness from the short R15 event detail.",
+        "reason": "Keep source-fidelity and full-resolution flag/likeness review open."
+      }
+    },
+    {
+      "eventId": "w63-s3",
+      "sourceDetail": "A couple shelters Logan",
+      "sourcePage": 148,
+      "sourceDetailSha256": "2dd0d036eb990f678488f9f51298f67ceb91cd3f8fe37010e7bbd59d4e8e0329",
+      "image": "docs/preproduction/cinematic-art/generated-20261215/diorama/w63-s3.png",
+      "imageSha256": "7c4961d7290eed12e6ec84e16958f3859c2ecad6cd8a9738bb511a40224d2622",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "recommendation": "HOLD",
+      "visualAudit": {
+        "inspection": "Contact-sheet thumbnail only; full-resolution inspection not performed.",
+        "observed": "Stylized circular diorama composition. No obvious Pakistani flag or national symbol was visible at contact-sheet scale; this is not a full-image flag-clearance result.",
+        "sourceFidelity": "Cannot verify exact source staging or character likeness from the short R15 event detail.",
+        "reason": "Keep source-fidelity and full-resolution flag/likeness review open."
+      }
+    },
+    {
+      "eventId": "w64-s2",
+      "sourceDetail": "Charles meets Moira",
+      "sourcePage": 149,
+      "sourceDetailSha256": "81f3e07caaecde157ff4e014f32f4e07282fdab1f6fcda8b01778f6805268567",
+      "image": "docs/preproduction/cinematic-art/generated-20261215/diorama/w64-s2.png",
+      "imageSha256": "8e2b14928138a1ec9ef1d0cd3ea397640eaf2b8b6076261fab95317bfadd2d38",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "recommendation": "HOLD",
+      "visualAudit": {
+        "inspection": "Contact-sheet thumbnail only; full-resolution inspection not performed.",
+        "observed": "Stylized circular diorama composition. No obvious Pakistani flag or national symbol was visible at contact-sheet scale; this is not a full-image flag-clearance result.",
+        "sourceFidelity": "Cannot verify exact source staging or character likeness from the short R15 event detail.",
+        "reason": "Keep source-fidelity and full-resolution flag/likeness review open."
+      }
+    },
+    {
+      "eventId": "w64-s3",
+      "sourceDetail": "Recruits invent names",
+      "sourcePage": 149,
+      "sourceDetailSha256": "424a3958bc257369343788c3cebad42b73c4fd89f8507c35de54d1c011b684a0",
+      "image": "docs/preproduction/cinematic-art/generated-20261215/diorama/w64-s3.png",
+      "imageSha256": "12c77b50eb424f65cf8e8e940b8a989492ad83db44b87630815c22880c20da41",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "recommendation": "HOLD",
+      "visualAudit": {
+        "inspection": "Contact-sheet thumbnail only; full-resolution inspection not performed.",
+        "observed": "Stylized circular diorama composition. No obvious Pakistani flag or national symbol was visible at contact-sheet scale; this is not a full-image flag-clearance result.",
+        "sourceFidelity": "Cannot verify exact source staging or character likeness from the short R15 event detail.",
+        "reason": "Keep source-fidelity and full-resolution flag/likeness review open."
+      }
+    },
+    {
+      "eventId": "w64-s5",
+      "sourceDetail": "Raven leaves Charles",
+      "sourcePage": 149,
+      "sourceDetailSha256": "518a6743cf5dad84f856f078a85f8feb31df24abe7d6b2d7caff77145a4da7ef",
+      "image": "docs/preproduction/cinematic-art/generated-20261215/diorama/w64-s5.png",
+      "imageSha256": "2cc8eb4c4d008dcfe7aac6fc84fe07c945445e6ceebd0b460c557d9122c24dd5",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "recommendation": "HOLD",
+      "visualAudit": {
+        "inspection": "Contact-sheet thumbnail only; full-resolution inspection not performed.",
+        "observed": "Stylized circular diorama composition. No obvious Pakistani flag or national symbol was visible at contact-sheet scale; this is not a full-image flag-clearance result.",
+        "sourceFidelity": "Cannot verify exact source staging or character likeness from the short R15 event detail.",
+        "reason": "Keep source-fidelity and full-resolution flag/likeness review open."
+      }
+    },
+    {
+      "eventId": "w65-s1",
+      "sourceDetail": "Peter discovers adhesive hands",
+      "sourcePage": 150,
+      "sourceDetailSha256": "dbf883082d77a475c9dd1bba2b2cd91a3c9c625761876cee202205b86b66d213",
+      "image": "docs/preproduction/cinematic-art/generated-20261215/diorama/w65-s1.png",
+      "imageSha256": "93b5d2c6c13594940885d850bff7b11f9f5a10a9f6cb2dc6b3a2228184b9d470",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "recommendation": "HOLD",
+      "visualAudit": {
+        "inspection": "Contact-sheet thumbnail only; full-resolution inspection not performed.",
+        "observed": "Stylized circular diorama composition. No obvious Pakistani flag or national symbol was visible at contact-sheet scale; this is not a full-image flag-clearance result.",
+        "sourceFidelity": "Cannot verify exact source staging or character likeness from the short R15 event detail.",
+        "reason": "Keep source-fidelity and full-resolution flag/likeness review open."
+      }
+    },
+    {
+      "eventId": "w65-s3",
+      "sourceDetail": "Captain Stacy questions vigilantism",
+      "sourcePage": 150,
+      "sourceDetailSha256": "5c4667f497e255a00ccca8920195319e7586db582f050c712fa57b17b7cab84e",
+      "image": "docs/preproduction/cinematic-art/generated-20261215/diorama/w65-s3.png",
+      "imageSha256": "3fd39a937b678148ece71377e224c02c5f1b87885608ed9693529c1bd2c43f71",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "recommendation": "HOLD",
+      "visualAudit": {
+        "inspection": "Contact-sheet thumbnail only; full-resolution inspection not performed.",
+        "observed": "Stylized circular diorama composition. No obvious Pakistani flag or national symbol was visible at contact-sheet scale; this is not a full-image flag-clearance result.",
+        "sourceFidelity": "Cannot verify exact source staging or character likeness from the short R15 event detail.",
+        "reason": "Keep source-fidelity and full-resolution flag/likeness review open."
+      }
+    },
+    {
+      "eventId": "w65-s5",
+      "sourceDetail": "Crane operators align a route",
+      "sourcePage": 150,
+      "sourceDetailSha256": "b0c0d18671232f46774d00fd4ea3ca64d60519fb11bfcf786f75536b4d4e9405",
+      "image": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w65-s5.png",
+      "imageSha256": "137ae7a764772d36fde4efb46c9483bdafb3736bfcd5c08d43bede98ca7aa1fd",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "recommendation": "HOLD",
+      "visualAudit": {
+        "inspection": "Contact-sheet thumbnail only; full-resolution inspection not performed.",
+        "observed": "Stylized circular diorama composition. No obvious Pakistani flag or national symbol was visible at contact-sheet scale; this is not a full-image flag-clearance result.",
+        "sourceFidelity": "Cannot verify exact source staging or character likeness from the short R15 event detail.",
+        "reason": "Keep source-fidelity and full-resolution flag/likeness review open."
+      }
+    },
+    {
+      "eventId": "w66-s4",
+      "sourceDetail": "Mariko recalls the well",
+      "sourcePage": 151,
+      "sourceDetailSha256": "83fd372360cdd92158c1e004aac2611978175caf0d58de8b7db7ef9e081bfd2c",
+      "image": "docs/preproduction/cinematic-art/generated-20261215/diorama/w66-s4.png",
+      "imageSha256": "2dfa2fab9a54ca723b8ad9752bfcd479bb5928e9fa2894b320c0333f880d895d",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "recommendation": "HOLD",
+      "visualAudit": {
+        "inspection": "Contact-sheet thumbnail only; full-resolution inspection not performed.",
+        "observed": "Stylized circular diorama composition. No obvious Pakistani flag or national symbol was visible at contact-sheet scale; this is not a full-image flag-clearance result.",
+        "sourceFidelity": "Cannot verify exact source staging or character likeness from the short R15 event detail.",
+        "reason": "Keep source-fidelity and full-resolution flag/likeness review open."
+      }
+    },
+    {
+      "eventId": "w66-s5",
+      "sourceDetail": "Logan meets two old allies",
+      "sourcePage": 151,
+      "sourceDetailSha256": "dca89861dd7088b61fa64932d6727b5669bc42d2ca9061b25f954d69f3c59edd",
+      "image": "docs/preproduction/cinematic-art/generated-20261215/diorama/w66-s5.png",
+      "imageSha256": "c5a74b18bca64e5abf7ebe588921b5dc73b43a0ff105b90f3c8f9a190769ff4c",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "recommendation": "HOLD",
+      "visualAudit": {
+        "inspection": "Contact-sheet thumbnail only; full-resolution inspection not performed.",
+        "observed": "Stylized circular diorama composition. No obvious Pakistani flag or national symbol was visible at contact-sheet scale; this is not a full-image flag-clearance result.",
+        "sourceFidelity": "Cannot verify exact source staging or character likeness from the short R15 event detail.",
+        "reason": "Keep source-fidelity and full-resolution flag/likeness review open."
+      }
+    },
+    {
+      "eventId": "w67-s1",
+      "sourceDetail": "Richard tries to transmit data",
+      "sourcePage": 152,
+      "sourceDetailSha256": "98a8f54eea1103b612a27c0c4fb1ba22d3efefc40998490786f06c56c32edcae",
+      "image": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w67-s1.png",
+      "imageSha256": "5bc4a6253e84e460da6cf4c3d5b236bec00c5279f6eb356c07eed36073707975",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "recommendation": "HOLD",
+      "visualAudit": {
+        "inspection": "Contact-sheet thumbnail only; full-resolution inspection not performed.",
+        "observed": "Stylized circular diorama composition. No obvious Pakistani flag or national symbol was visible at contact-sheet scale; this is not a full-image flag-clearance result.",
+        "sourceFidelity": "Cannot verify exact source staging or character likeness from the short R15 event detail.",
+        "reason": "Keep source-fidelity and full-resolution flag/likeness review open."
+      }
+    },
+    {
+      "eventId": "w67-s2",
+      "sourceDetail": "Gwen delivers a speech",
+      "sourcePage": 152,
+      "sourceDetailSha256": "4aa5715b83a6c1d223a6c6924efab6d6faccd0b96b86381073b6596a10f17f1b",
+      "image": "docs/preproduction/cinematic-art/generated-20261215/diorama/w67-s2.png",
+      "imageSha256": "76b98de92456bb7da3a3aba064e234da7dc1be15a088068fa00622a60ec76510",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "recommendation": "HOLD",
+      "visualAudit": {
+        "inspection": "Contact-sheet thumbnail only; full-resolution inspection not performed.",
+        "observed": "Stylized circular diorama composition. No obvious Pakistani flag or national symbol was visible at contact-sheet scale; this is not a full-image flag-clearance result.",
+        "sourceFidelity": "Cannot verify exact source staging or character likeness from the short R15 event detail.",
+        "reason": "Keep source-fidelity and full-resolution flag/likeness review open."
+      }
+    },
+    {
+      "eventId": "w67-s3",
+      "sourceDetail": "Max sees his image replaced",
+      "sourcePage": 152,
+      "sourceDetailSha256": "5ab76da6548913a226d76ffc97b6f7dc72d0520116295ea98fbaa936af5d2dd4",
+      "image": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w67-s3.png",
+      "imageSha256": "5df0a0b122c368727e8cb3a9d82d82176ea83a4d87ddd80f5b55338a43b3ade8",
+      "dimensions": [
+        1312,
+        1199
+      ],
+      "recommendation": "HOLD",
+      "visualAudit": {
+        "inspection": "Contact-sheet thumbnail only; full-resolution inspection not performed.",
+        "observed": "Stylized circular diorama composition. No obvious Pakistani flag or national symbol was visible at contact-sheet scale; this is not a full-image flag-clearance result.",
+        "sourceFidelity": "Cannot verify exact source staging or character likeness from the short R15 event detail.",
+        "reason": "Keep source-fidelity and full-resolution flag/likeness review open."
+      }
+    },
+    {
+      "eventId": "w67-s4",
+      "sourceDetail": "Peter uncovers a hidden lab",
+      "sourcePage": 152,
+      "sourceDetailSha256": "165499a587b995edd6773c94ebd2a99ecc545f2f7ee620b673eecc7fb528c5b3",
+      "image": "docs/preproduction/cinematic-art/generated-20261215/diorama/w67-s4.png",
+      "imageSha256": "1278af8a8e3d72ed638f48b3b5863c4d06ddb8ae083601d730f2c9ecf64fa6eb",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "recommendation": "HOLD",
+      "visualAudit": {
+        "inspection": "Contact-sheet thumbnail only; full-resolution inspection not performed.",
+        "observed": "Stylized circular diorama composition. No obvious Pakistani flag or national symbol was visible at contact-sheet scale; this is not a full-image flag-clearance result.",
+        "sourceFidelity": "Cannot verify exact source staging or character likeness from the short R15 event detail.",
+        "reason": "Keep source-fidelity and full-resolution flag/likeness review open."
+      }
+    },
+    {
+      "eventId": "w68-s1",
+      "sourceDetail": "Kitty demonstrates a mental escape",
+      "sourcePage": 153,
+      "sourceDetailSha256": "11a9946cf49b3e6a95f41671e5892e67b32ca9adaee9a0f092cc6952ba123915",
+      "image": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w68-s1.png",
+      "imageSha256": "1df848ea74e49466caee8fe8d0dd2db4d7a57d33ad5836c4ae236b908fed0b84",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "recommendation": "HOLD",
+      "visualAudit": {
+        "inspection": "Contact-sheet thumbnail only; full-resolution inspection not performed.",
+        "observed": "Stylized circular diorama composition. No obvious Pakistani flag or national symbol was visible at contact-sheet scale; this is not a full-image flag-clearance result.",
+        "sourceFidelity": "Cannot verify exact source staging or character likeness from the short R15 event detail.",
+        "reason": "Keep source-fidelity and full-resolution flag/likeness review open."
+      }
+    },
+    {
+      "eventId": "w68-s5",
+      "sourceDetail": "Raven impersonates Stryker",
+      "sourcePage": 153,
+      "sourceDetailSha256": "17392ea9ea2f7133de011c4e720a755c2cb21fb82182bef8da3c45d5384f234f",
+      "image": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w68-s5.png",
+      "imageSha256": "ebc48fe0ef9aa33f0dfb5c55783df4849aa40a8c8a0b6f662934d1fd1964c733",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "recommendation": "HOLD",
+      "visualAudit": {
+        "inspection": "Contact-sheet thumbnail only; full-resolution inspection not performed.",
+        "observed": "Stylized circular diorama composition. No obvious Pakistani flag or national symbol was visible at contact-sheet scale; this is not a full-image flag-clearance result.",
+        "sourceFidelity": "Cannot verify exact source staging or character likeness from the short R15 event detail.",
+        "reason": "Keep source-fidelity and full-resolution flag/likeness review open."
+      }
+    },
+    {
+      "eventId": "w69-s2",
+      "sourceDetail": "Franklin notices Reed’s work",
+      "sourcePage": 154,
+      "sourceDetailSha256": "daf07d0744fb9e89f117240fb1e681758f57c62992d8cecf5109020895cc618d",
+      "image": "docs/preproduction/cinematic-art/generated-20261215/diorama/w69-s2.png",
+      "imageSha256": "6324def77bbf33230df003c9d0828ad8456d65f6cd6a4714a5bc810db5bcabaa",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "recommendation": "HOLD",
+      "visualAudit": {
+        "inspection": "Contact-sheet thumbnail only; full-resolution inspection not performed.",
+        "observed": "Stylized circular diorama composition. No obvious Pakistani flag or national symbol was visible at contact-sheet scale; this is not a full-image flag-clearance result.",
+        "sourceFidelity": "Cannot verify exact source staging or character likeness from the short R15 event detail.",
+        "reason": "Keep source-fidelity and full-resolution flag/likeness review open."
+      }
+    },
+    {
+      "eventId": "w69-s3",
+      "sourceDetail": "Sue monitors the transport",
+      "sourcePage": 154,
+      "sourceDetailSha256": "e70961363d80fb2d2c3af945966a7715c09a276fdd592ac516f69e9dd203bde0",
+      "image": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w69-s3.png",
+      "imageSha256": "a70ed6ad1f34bf1aead5eb0bd528eac7eac1757cbf50fe69d9ae6a44602f9796",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "recommendation": "HOLD",
+      "visualAudit": {
+        "inspection": "Contact-sheet thumbnail only; full-resolution inspection not performed.",
+        "observed": "Stylized circular diorama composition. No obvious Pakistani flag or national symbol was visible at contact-sheet scale; this is not a full-image flag-clearance result.",
+        "sourceFidelity": "Cannot verify exact source staging or character likeness from the short R15 event detail.",
+        "reason": "Keep source-fidelity and full-resolution flag/likeness review open."
+      }
+    },
+    {
+      "eventId": "w69-s5",
+      "sourceDetail": "The group discusses a name",
+      "sourcePage": 154,
+      "sourceDetailSha256": "29d6c59f8241f0d3348f2b3249d0405fdebb745b6a74c9f3eadf7017e8fc43d4",
+      "image": "docs/preproduction/cinematic-art/generated-20261215/diorama/w69-s5.png",
+      "imageSha256": "5895054760e930f8bf1a8d13d75e0a5ea8dfee13da774fb4e868408c7bed587b",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "recommendation": "HOLD",
+      "visualAudit": {
+        "inspection": "Contact-sheet thumbnail only; full-resolution inspection not performed.",
+        "observed": "Stylized circular diorama composition. No obvious Pakistani flag or national symbol was visible at contact-sheet scale; this is not a full-image flag-clearance result.",
+        "sourceFidelity": "Cannot verify exact source staging or character likeness from the short R15 event detail.",
+        "reason": "Keep source-fidelity and full-resolution flag/likeness review open."
+      }
+    },
+    {
+      "eventId": "w70-s1",
+      "sourceDetail": "Wade meets Vanessa",
+      "sourcePage": 155,
+      "sourceDetailSha256": "e37b9cfc8a7083014d2731ad0db58c347b938ae7f0a1d6dbd0e78389c73e0d63",
+      "image": "docs/preproduction/cinematic-art/generated-20261215/diorama/w70-s1.png",
+      "imageSha256": "b1d5d4c9f071db5bf1ab38bc11c080b0f7bd3b551e05b3bde2e25a873b18ede5",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "recommendation": "HOLD",
+      "visualAudit": {
+        "inspection": "Contact-sheet thumbnail only; full-resolution inspection not performed.",
+        "observed": "Stylized circular diorama composition. No obvious Pakistani flag or national symbol was visible at contact-sheet scale; this is not a full-image flag-clearance result.",
+        "sourceFidelity": "Cannot verify exact source staging or character likeness from the short R15 event detail.",
+        "reason": "Keep source-fidelity and full-resolution flag/likeness review open."
+      }
+    },
+    {
+      "eventId": "w70-s3",
+      "sourceDetail": "Dopinder discusses romance",
+      "sourcePage": 155,
+      "sourceDetailSha256": "4e4c170cd52cb352133fc492ae830221ed1688bde711e8215fce391c881ae9e2",
+      "image": "docs/preproduction/cinematic-art/generated-20261215/diorama/w70-s3.png",
+      "imageSha256": "6e69c41c99ad33f6844902b28ae70969eb2d9e3d183425feb5c2ce3f6bb4b01c",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "recommendation": "HOLD",
+      "visualAudit": {
+        "inspection": "Contact-sheet thumbnail only; full-resolution inspection not performed.",
+        "observed": "Stylized circular diorama composition. No obvious Pakistani flag or national symbol was visible at contact-sheet scale; this is not a full-image flag-clearance result.",
+        "sourceFidelity": "Cannot verify exact source staging or character likeness from the short R15 event detail.",
+        "reason": "Keep source-fidelity and full-resolution flag/likeness review open."
+      }
+    },
+    {
+      "eventId": "w70-s5",
+      "sourceDetail": "Vanessa sees Wade’s face",
+      "sourcePage": 155,
+      "sourceDetailSha256": "74add6762bdba6f7c5bfae4dbf314e9b4682da5c6621aefd59a6a38dc1d14948",
+      "image": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w70-s5.png",
+      "imageSha256": "2753567813393a6886b0433d3c5cf9cbe7e142af5a471e33e9b1455f5d0eb140",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "recommendation": "HOLD",
+      "visualAudit": {
+        "inspection": "Contact-sheet thumbnail only; full-resolution inspection not performed.",
+        "observed": "Stylized circular diorama composition. No obvious Pakistani flag or national symbol was visible at contact-sheet scale; this is not a full-image flag-clearance result.",
+        "sourceFidelity": "Cannot verify exact source staging or character likeness from the short R15 event detail.",
+        "reason": "Keep source-fidelity and full-resolution flag/likeness review open."
+      }
+    },
+    {
+      "eventId": "w71-s2",
+      "sourceDetail": "Scott receives glasses",
+      "sourcePage": 156,
+      "sourceDetailSha256": "875e5234da528834337bf0aa95f96f39e0fb2e9944f166aa8ba82a692b66a90f",
+      "image": "docs/preproduction/cinematic-art/generated-20261215/diorama/w71-s2.png",
+      "imageSha256": "bbb3a44843e47b58b02762c8e220c9e87d8a26938b8562f77e406954e8029e82",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "recommendation": "HOLD",
+      "visualAudit": {
+        "inspection": "Contact-sheet thumbnail only; full-resolution inspection not performed.",
+        "observed": "Stylized circular diorama composition. No obvious Pakistani flag or national symbol was visible at contact-sheet scale; this is not a full-image flag-clearance result.",
+        "sourceFidelity": "Cannot verify exact source staging or character likeness from the short R15 event detail.",
+        "reason": "Keep source-fidelity and full-resolution flag/likeness review open."
+      }
+    },
+    {
+      "eventId": "w72-s1",
+      "sourceDetail": "Logan drives passengers",
+      "sourcePage": 157,
+      "sourceDetailSha256": "44a753ab6992c00ac5bc59058b75f4013910089418422231dbcf4b2e88457db2",
+      "image": "docs/preproduction/cinematic-art/generated-20261215/diorama/w72-s1.png",
+      "imageSha256": "a7235ad63159d091417e5da4004743c41d596101012a637fe7cd21f448f4a3b1",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "recommendation": "HOLD",
+      "visualAudit": {
+        "inspection": "Contact-sheet thumbnail only; full-resolution inspection not performed.",
+        "observed": "Stylized circular diorama composition. No obvious Pakistani flag or national symbol was visible at contact-sheet scale; this is not a full-image flag-clearance result.",
+        "sourceFidelity": "Cannot verify exact source staging or character likeness from the short R15 event detail.",
+        "reason": "Keep source-fidelity and full-resolution flag/likeness review open."
+      }
+    },
+    {
+      "eventId": "w72-s4",
+      "sourceDetail": "Charles enjoys a family meal",
+      "sourcePage": 157,
+      "sourceDetailSha256": "dd395dc1f7549683187686ba763479745077c2ae9b5cef54392b0568660b8bf9",
+      "image": "docs/preproduction/cinematic-art/generated-20261215/diorama/w72-s4.png",
+      "imageSha256": "f19419de65121ac249da32b58535fa4ec21f3f18d13c7312591f549d4c88a941",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "recommendation": "HOLD",
+      "visualAudit": {
+        "inspection": "Contact-sheet thumbnail only; full-resolution inspection not performed.",
+        "observed": "Stylized circular diorama composition. No obvious Pakistani flag or national symbol was visible at contact-sheet scale; this is not a full-image flag-clearance result.",
+        "sourceFidelity": "Cannot verify exact source staging or character likeness from the short R15 event detail.",
+        "reason": "Keep source-fidelity and full-resolution flag/likeness review open."
+      }
+    },
+    {
+      "eventId": "w73-s3",
+      "sourceDetail": "Domino describes luck",
+      "sourcePage": 158,
+      "sourceDetailSha256": "15b9fc8a5972b8d8a36580b7319318fafbb331852ff93e5848fbf19c98e77b7c",
+      "image": "docs/preproduction/cinematic-art/generated-20261215/diorama/w73-s3.png",
+      "imageSha256": "b713e4b116ce35ffc93bfeed16294134d619eda6dfaf3c198bd256a06f58a07d",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "recommendation": "HOLD",
+      "visualAudit": {
+        "inspection": "Contact-sheet thumbnail only; full-resolution inspection not performed.",
+        "observed": "Stylized circular diorama composition. No obvious Pakistani flag or national symbol was visible at contact-sheet scale; this is not a full-image flag-clearance result.",
+        "sourceFidelity": "Cannot verify exact source staging or character likeness from the short R15 event detail.",
+        "reason": "Keep source-fidelity and full-resolution flag/likeness review open."
+      }
+    },
+    {
+      "eventId": "w75-s5",
+      "sourceDetail": "Erik offers Charles a game",
+      "sourcePage": 160,
+      "sourceDetailSha256": "5cd5bdb8e31e55492f285dca7e596dcd0cdbb9440c329453c9a24beef0b46ba1",
+      "image": "docs/preproduction/cinematic-art/generated-20261215/diorama/w75-s5.png",
+      "imageSha256": "51d4a98d5fc5ec6579f183764054dd3e6e2dc03c8efa19e4a39128b58a1dbdf8",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "recommendation": "HOLD",
+      "visualAudit": {
+        "inspection": "Contact-sheet thumbnail only; full-resolution inspection not performed.",
+        "observed": "Stylized circular diorama composition. No obvious Pakistani flag or national symbol was visible at contact-sheet scale; this is not a full-image flag-clearance result.",
+        "sourceFidelity": "Cannot verify exact source staging or character likeness from the short R15 event detail.",
+        "reason": "Keep source-fidelity and full-resolution flag/likeness review open."
+      }
+    },
+    {
+      "eventId": "w77-s2",
+      "sourceDetail": "Venom sketches a clue",
+      "sourcePage": 162,
+      "sourceDetailSha256": "72d0e81b33e6bc7bbd305cee478b4e9d84038fd2253e7507504ed2b282083464",
+      "image": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w77-s2.png",
+      "imageSha256": "b1ef2c8fdeac00cc9c3e6a96366ed59141e60a0731416657436637d5d3b382ec",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "recommendation": "HOLD",
+      "visualAudit": {
+        "inspection": "Contact-sheet thumbnail only; full-resolution inspection not performed.",
+        "observed": "Stylized circular diorama composition. No obvious Pakistani flag or national symbol was visible at contact-sheet scale; this is not a full-image flag-clearance result.",
+        "sourceFidelity": "Cannot verify exact source staging or character likeness from the short R15 event detail.",
+        "reason": "Keep source-fidelity and full-resolution flag/likeness review open."
+      }
+    },
+    {
+      "eventId": "w78-s3",
+      "sourceDetail": "Olivia reveals her identity",
+      "sourcePage": 163,
+      "sourceDetailSha256": "0e7e83c68186c29b11188c785d9e1bb816e08eaa93d8f8848cf36770f2d727d8",
+      "image": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w78-s3.png",
+      "imageSha256": "7ef5ea0cb60e06f35046d1dfd11a1ab52bc9967a2781e48c765022d697357d65",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "recommendation": "HOLD",
+      "visualAudit": {
+        "inspection": "Contact-sheet thumbnail only; full-resolution inspection not performed.",
+        "observed": "Stylized circular diorama composition. No obvious Pakistani flag or national symbol was visible at contact-sheet scale; this is not a full-image flag-clearance result.",
+        "sourceFidelity": "Cannot verify exact source staging or character likeness from the short R15 event detail.",
+        "reason": "Keep source-fidelity and full-resolution flag/likeness review open."
+      }
+    },
+    {
+      "eventId": "w79.1-s1",
+      "sourceDetail": "Simon remembers watching his hero",
+      "sourcePage": 164,
+      "sourceDetailSha256": "fd98362612c630093e025d8180bb6a45a8fd8ad48815eaee8db2c5a51720eb07",
+      "image": "docs/preproduction/cinematic-art/generated-20261215/diorama/w79.1-s1.png",
+      "imageSha256": "400362658bf044bc3ab9d1927265beed9a2616c045ea461c4a1b36dc613c5342",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "recommendation": "HOLD",
+      "visualAudit": {
+        "inspection": "Contact-sheet thumbnail only; full-resolution inspection not performed.",
+        "observed": "Stylized circular diorama composition. No obvious Pakistani flag or national symbol was visible at contact-sheet scale; this is not a full-image flag-clearance result.",
+        "sourceFidelity": "Cannot verify exact source staging or character likeness from the short R15 event detail.",
+        "reason": "Keep source-fidelity and full-resolution flag/likeness review open."
+      }
+    },
+    {
+      "eventId": "w79.8-s1",
+      "sourceDetail": "Trevor greets an unexpected visitor",
+      "sourcePage": 171,
+      "sourceDetailSha256": "a78eef7f2242a07dc10ee233424a4107257c6cf64a18742c5bfd29dd0d23745d",
+      "image": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w79.8-s1.png",
+      "imageSha256": "b5703504b0520323be5919f7531aff74747e0860e257ec59fd76c67322a3d729",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "recommendation": "HOLD",
+      "visualAudit": {
+        "inspection": "Contact-sheet thumbnail only; full-resolution inspection not performed.",
+        "observed": "Stylized circular diorama composition. No obvious Pakistani flag or national symbol was visible at contact-sheet scale; this is not a full-image flag-clearance result.",
+        "sourceFidelity": "Cannot verify exact source staging or character likeness from the short R15 event detail.",
+        "reason": "Keep source-fidelity and full-resolution flag/likeness review open."
+      }
+    },
+    {
+      "eventId": "w8-s2",
+      "sourceDetail": "A dropped object loops through space",
+      "sourcePage": 18,
+      "sourceDetailSha256": "175ca18fa4141cf1de7b43d7f7acfe53b49a829792fb9824e8b5bc20aa366433",
+      "image": "docs/preproduction/cinematic-art/generated-20261215/diorama/w8-s2.png",
+      "imageSha256": "dee60e99ca6081566409f1a16db486102b0e68f82b9d71959d80ab8a6c6c9776",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "recommendation": "HOLD",
+      "visualAudit": {
+        "inspection": "Contact-sheet thumbnail only; full-resolution inspection not performed.",
+        "observed": "Stylized circular diorama composition. No obvious Pakistani flag or national symbol was visible at contact-sheet scale; this is not a full-image flag-clearance result.",
+        "sourceFidelity": "Cannot verify exact source staging or character likeness from the short R15 event detail.",
+        "reason": "Keep source-fidelity and full-resolution flag/likeness review open."
+      }
+    },
+    {
+      "eventId": "w8-s3",
+      "sourceDetail": "Frigga hides Jane with an illusion",
+      "sourcePage": 18,
+      "sourceDetailSha256": "dc29d1763abd866091f3f6a8a68e0d26f5d7a597aaa2d24f0a9c29935a62a770",
+      "image": "docs/preproduction/cinematic-art/generated-20261215/diorama/w8-s3.png",
+      "imageSha256": "3e5bc6969c6ad45485c9c4c7af9c40296fdc084d32a55af746a4e2d2d8b26805",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "recommendation": "HOLD",
+      "visualAudit": {
+        "inspection": "Contact-sheet thumbnail only; full-resolution inspection not performed.",
+        "observed": "Stylized circular diorama composition. No obvious Pakistani flag or national symbol was visible at contact-sheet scale; this is not a full-image flag-clearance result.",
+        "sourceFidelity": "Cannot verify exact source staging or character likeness from the short R15 event detail.",
+        "reason": "Keep source-fidelity and full-resolution flag/likeness review open."
+      }
+    },
+    {
+      "eventId": "w8-s4",
+      "sourceDetail": "Loki conceals the damage around him",
+      "sourcePage": 18,
+      "sourceDetailSha256": "9eecc94416806bc75079ce86652c339ea3c568708fbfa08168f93f47e059459c",
+      "image": "docs/preproduction/cinematic-art/generated-20261215/diorama/w8-s4.png",
+      "imageSha256": "20c4e679f2a4205c5a4212354c579625e23892b31679b4112c500b50fd731ffa",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "recommendation": "HOLD",
+      "visualAudit": {
+        "inspection": "Contact-sheet thumbnail only; full-resolution inspection not performed.",
+        "observed": "Stylized circular diorama composition. No obvious Pakistani flag or national symbol was visible at contact-sheet scale; this is not a full-image flag-clearance result.",
+        "sourceFidelity": "Cannot verify exact source staging or character likeness from the short R15 event detail.",
+        "reason": "Keep source-fidelity and full-resolution flag/likeness review open."
+      }
+    },
+    {
+      "eventId": "w8-s7",
+      "sourceDetail": "Thor declines kingship",
+      "sourcePage": 18,
+      "sourceDetailSha256": "275a9b9cafe09cc6a20e72d2b97cf92da70c064ced0f2b65189737236d059b02",
+      "image": "docs/preproduction/cinematic-art/generated-20261215/diorama/w8-s7.png",
+      "imageSha256": "6b9de4cdb0a7883653754c4fcf99ce6da6518c9acf069530cd5f946c077a3f42",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "recommendation": "HOLD",
+      "visualAudit": {
+        "inspection": "Contact-sheet thumbnail only; full-resolution inspection not performed.",
+        "observed": "Stylized circular diorama composition. No obvious Pakistani flag or national symbol was visible at contact-sheet scale; this is not a full-image flag-clearance result.",
+        "sourceFidelity": "Cannot verify exact source staging or character likeness from the short R15 event detail.",
+        "reason": "Keep source-fidelity and full-resolution flag/likeness review open."
+      }
+    },
+    {
+      "eventId": "w80.1-s1",
+      "sourceDetail": "Matt follows a shipment",
+      "sourcePage": 172,
+      "sourceDetailSha256": "e90319387df6239011859472839708e9ef4a933568da967b9b6159b95dbe4a0e",
+      "image": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w80.1-s1.png",
+      "imageSha256": "3047dfaba0eeeda34d8bc9516daa423d7cccc2adf98acb9f09f4148a5dd37f23",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "recommendation": "HOLD",
+      "visualAudit": {
+        "inspection": "Contact-sheet thumbnail only; full-resolution inspection not performed.",
+        "observed": "Stylized circular diorama composition. No obvious Pakistani flag or national symbol was visible at contact-sheet scale; this is not a full-image flag-clearance result.",
+        "sourceFidelity": "Cannot verify exact source staging or character likeness from the short R15 event detail.",
+        "reason": "Keep source-fidelity and full-resolution flag/likeness review open."
+      }
+    },
+    {
+      "eventId": "w80.2-s1",
+      "sourceDetail": "Dex returns to protect a patient",
+      "sourcePage": 173,
+      "sourceDetailSha256": "771e2b5f5c6e8147dff19108d9ec1621f3048d0ee0b3703f47201060280837df",
+      "image": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w80.2-s1.png",
+      "imageSha256": "bf4b8fc5a2b47bde5eb7466fed6bc3147e90e2e9449f4b9e487b803166cf9eb9",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "recommendation": "HOLD",
+      "visualAudit": {
+        "inspection": "Contact-sheet thumbnail only; full-resolution inspection not performed.",
+        "observed": "Stylized circular diorama composition. No obvious Pakistani flag or national symbol was visible at contact-sheet scale; this is not a full-image flag-clearance result.",
+        "sourceFidelity": "Cannot verify exact source staging or character likeness from the short R15 event detail.",
+        "reason": "Keep source-fidelity and full-resolution flag/likeness review open."
+      }
+    },
+    {
+      "eventId": "w80.7-s1",
+      "sourceDetail": "Blake refuses to disclose an address",
+      "sourcePage": 178,
+      "sourceDetailSha256": "36114d47e8b2181f3a15a43edc953ad33f2dc766afe4e787e4c2c3af2dcc9f8f",
+      "image": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w80.7-s1.png",
+      "imageSha256": "193b6677ece62aaccc0de2dfb3f5c69b7e73810745fab7b441d10d001eddb538",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "recommendation": "HOLD",
+      "visualAudit": {
+        "inspection": "Contact-sheet thumbnail only; full-resolution inspection not performed.",
+        "observed": "Stylized circular diorama composition. No obvious Pakistani flag or national symbol was visible at contact-sheet scale; this is not a full-image flag-clearance result.",
+        "sourceFidelity": "Cannot verify exact source staging or character likeness from the short R15 event detail.",
+        "reason": "Keep source-fidelity and full-resolution flag/likeness review open."
+      }
+    },
+    {
+      "eventId": "w81-s1",
+      "sourceDetail": "Frank encounters the local family",
+      "sourcePage": 180,
+      "sourceDetailSha256": "4c62504a76ff5bb6e27ae2851fbcf2f5debf0d4573c9623d558aba2f68d8bd7d",
+      "image": "docs/preproduction/cinematic-art/generated-20261215/diorama/w81-s1.png",
+      "imageSha256": "03333cf116f46072a017aec12fe57ddf0f84a08ac08ca309447343b29c96ca5c",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "recommendation": "HOLD",
+      "visualAudit": {
+        "inspection": "Contact-sheet thumbnail only; full-resolution inspection not performed.",
+        "observed": "Stylized circular diorama composition. No obvious Pakistani flag or national symbol was visible at contact-sheet scale; this is not a full-image flag-clearance result.",
+        "sourceFidelity": "Cannot verify exact source staging or character likeness from the short R15 event detail.",
+        "reason": "Keep source-fidelity and full-resolution flag/likeness review open."
+      }
+    },
+    {
+      "eventId": "w81-s2",
+      "sourceDetail": "Neighbours offer ordinary company",
+      "sourcePage": 180,
+      "sourceDetailSha256": "9ed380be9960203fffbcdc0db8ada2667d5fd15c26d00c3861fd4cc025b1ca39",
+      "image": "docs/preproduction/cinematic-art/generated-20261215/diorama/w81-s2.png",
+      "imageSha256": "17da0a49f3cfd64e3c58ab6c5aa20629a489a7922f0818e542aaa86d919981d8",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "recommendation": "HOLD",
+      "visualAudit": {
+        "inspection": "Contact-sheet thumbnail only; full-resolution inspection not performed.",
+        "observed": "Stylized circular diorama composition. No obvious Pakistani flag or national symbol was visible at contact-sheet scale; this is not a full-image flag-clearance result.",
+        "sourceFidelity": "Cannot verify exact source staging or character likeness from the short R15 event detail.",
+        "reason": "Keep source-fidelity and full-resolution flag/likeness review open."
+      }
+    },
+    {
+      "eventId": "w81-s4",
+      "sourceDetail": "Charli approaches Frank",
+      "sourcePage": 180,
+      "sourceDetailSha256": "c91b84cbf7730d9032c8c5aed336e445e03e9813c49873fbe741fb3652a3ad96",
+      "image": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w81-s4.png",
+      "imageSha256": "66a4bbe986b87c12c5fb20c2119dbb27b890fb2a37e8925ca40e3d078a580acb",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "recommendation": "HOLD",
+      "visualAudit": {
+        "inspection": "Contact-sheet thumbnail only; full-resolution inspection not performed.",
+        "observed": "Stylized circular diorama composition. No obvious Pakistani flag or national symbol was visible at contact-sheet scale; this is not a full-image flag-clearance result.",
+        "sourceFidelity": "Cannot verify exact source staging or character likeness from the short R15 event detail.",
+        "reason": "Keep source-fidelity and full-resolution flag/likeness review open."
+      }
+    },
+    {
+      "eventId": "w82.1-s1",
+      "sourceDetail": "Vision works among ordinary customers",
+      "sourcePage": 181,
+      "sourceDetailSha256": "eed9bd865e8d512be262554aae76ad815f1395665125d4b9e82e5f7ba8bf53f7",
+      "image": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w82.1-s1.png",
+      "imageSha256": "a8d1d9349c75c61ecd8ec7ccfadb94ac4e20a0b0f55113bb9090e302b9621b59",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "recommendation": "HOLD",
+      "visualAudit": {
+        "inspection": "Contact-sheet thumbnail only; full-resolution inspection not performed.",
+        "observed": "Stylized circular diorama composition. No obvious Pakistani flag or national symbol was visible at contact-sheet scale; this is not a full-image flag-clearance result.",
+        "sourceFidelity": "Cannot verify exact source staging or character likeness from the short R15 event detail.",
+        "reason": "Keep source-fidelity and full-resolution flag/likeness review open."
+      }
+    },
+    {
+      "eventId": "w82.3-s1",
+      "sourceDetail": "The programs remember JARVIS",
+      "sourcePage": 183,
+      "sourceDetailSha256": "c1d2358504fd9091164f25852fd02193de8e3ec74912befc9a1855d288d782dc",
+      "image": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w82.3-s1.png",
+      "imageSha256": "8df09d2c97e3ed9e6dd6d3596b6cdc573308ca918898ad99c1ad72a1163a84a9",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "recommendation": "HOLD",
+      "visualAudit": {
+        "inspection": "Contact-sheet thumbnail only; full-resolution inspection not performed.",
+        "observed": "Stylized circular diorama composition. No obvious Pakistani flag or national symbol was visible at contact-sheet scale; this is not a full-image flag-clearance result.",
+        "sourceFidelity": "Cannot verify exact source staging or character likeness from the short R15 event detail.",
+        "reason": "Keep source-fidelity and full-resolution flag/likeness review open."
+      }
+    },
+    {
+      "eventId": "w82.4-s1",
+      "sourceDetail": "Vision tells Tommy about JIM",
+      "sourcePage": 184,
+      "sourceDetailSha256": "1a8a6be74522ac51b938d372611f4f6fec1c793a617783551744bd29aab678c1",
+      "image": "docs/preproduction/cinematic-art/generated-20261215/diorama/w82.4-s1.png",
+      "imageSha256": "cd0f1a559c6b9451b0bc80dc43593161449e441ad608885113b8e7b0a51fa371",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "recommendation": "HOLD",
+      "visualAudit": {
+        "inspection": "Contact-sheet thumbnail only; full-resolution inspection not performed.",
+        "observed": "Stylized circular diorama composition. No obvious Pakistani flag or national symbol was visible at contact-sheet scale; this is not a full-image flag-clearance result.",
+        "sourceFidelity": "Cannot verify exact source staging or character likeness from the short R15 event detail.",
+        "reason": "Keep source-fidelity and full-resolution flag/likeness review open."
+      }
+    },
+    {
+      "eventId": "w83-s2",
+      "sourceDetail": "Miles’s parents attend a meeting",
+      "sourcePage": 189,
+      "sourceDetailSha256": "81e76a57471677066da5f6658eb380c7184734fb0172f4d72430a67c1c68e48c",
+      "image": "docs/preproduction/cinematic-art/generated-20261215/diorama/w83-s2.png",
+      "imageSha256": "dadc73de10c4994a88bfe0fa7e2f3d0275e0dc5521eeac53b2b796ca5f05e626",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "recommendation": "HOLD",
+      "visualAudit": {
+        "inspection": "Contact-sheet thumbnail only; full-resolution inspection not performed.",
+        "observed": "Stylized circular diorama composition. No obvious Pakistani flag or national symbol was visible at contact-sheet scale; this is not a full-image flag-clearance result.",
+        "sourceFidelity": "Cannot verify exact source staging or character likeness from the short R15 event detail.",
+        "reason": "Keep source-fidelity and full-resolution flag/likeness review open."
+      }
+    },
+    {
+      "eventId": "w83-s3",
+      "sourceDetail": "Miles reunites with Gwen",
+      "sourcePage": 189,
+      "sourceDetailSha256": "1b0f42a5b1b3aa475d8edcd0e494918d7a15e4bada71ac799632ad80c3f04022",
+      "image": "docs/preproduction/cinematic-art/generated-20261215/diorama/w83-s3.png",
+      "imageSha256": "b8d5ba8d9805793b5386f55967a402e1684962b6a81c79984c0ebb502943a63a",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "recommendation": "HOLD",
+      "visualAudit": {
+        "inspection": "Contact-sheet thumbnail only; full-resolution inspection not performed.",
+        "observed": "Stylized circular diorama composition. No obvious Pakistani flag or national symbol was visible at contact-sheet scale; this is not a full-image flag-clearance result.",
+        "sourceFidelity": "Cannot verify exact source staging or character likeness from the short R15 event detail.",
+        "reason": "Keep source-fidelity and full-resolution flag/likeness review open."
+      }
+    },
+    {
+      "eventId": "w83-s4",
+      "sourceDetail": "Miles encounters other Spider-people",
+      "sourcePage": 189,
+      "sourceDetailSha256": "4a7c678ea630db4bc9010cbf44167abcec2cc2f10685470c25584e31490126db",
+      "image": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w83-s4.png",
+      "imageSha256": "fdf7085432259ca22b532c35580866d7c9684d887b8fce7f1a0e132780bb2e13",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "recommendation": "HOLD",
+      "visualAudit": {
+        "inspection": "Contact-sheet thumbnail only; full-resolution inspection not performed.",
+        "observed": "Stylized circular diorama composition. No obvious Pakistani flag or national symbol was visible at contact-sheet scale; this is not a full-image flag-clearance result.",
+        "sourceFidelity": "Cannot verify exact source staging or character likeness from the short R15 event detail.",
+        "reason": "Keep source-fidelity and full-resolution flag/likeness review open."
+      }
+    },
+    {
+      "eventId": "w83-s5",
+      "sourceDetail": "Gwen reconciles with her father",
+      "sourcePage": 189,
+      "sourceDetailSha256": "3e32537ab1e1b68938acea0614baa6ad07ac33cdc362846e27030fa2fdb66d66",
+      "image": "docs/preproduction/cinematic-art/generated-20261215/diorama/w83-s5.png",
+      "imageSha256": "22cac98ed6e7e665587d548357d6ce6ed6b51f6d283b0310fdae8f7080d6fc4e",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "recommendation": "HOLD",
+      "visualAudit": {
+        "inspection": "Contact-sheet thumbnail only; full-resolution inspection not performed.",
+        "observed": "Stylized circular diorama composition. No obvious Pakistani flag or national symbol was visible at contact-sheet scale; this is not a full-image flag-clearance result.",
+        "sourceFidelity": "Cannot verify exact source staging or character likeness from the short R15 event detail.",
+        "reason": "Keep source-fidelity and full-resolution flag/likeness review open."
+      }
+    },
+    {
+      "eventId": "w9-s7",
+      "sourceDetail": "Bucky reads his own history",
+      "sourcePage": 19,
+      "sourceDetailSha256": "e98cdea06d2ab374ebb0094db3899365f78fe6f86f572afeb971a43d04bbb15f",
+      "image": "docs/preproduction/cinematic-art/generated-20261215/diorama/w9-s7.png",
+      "imageSha256": "f02cda8546b632a5354aba48c7c736093a32ef55a15f833084651e7777db408d",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "recommendation": "HOLD",
+      "visualAudit": {
+        "inspection": "Contact-sheet thumbnail only; full-resolution inspection not performed.",
+        "observed": "Stylized circular diorama composition. No obvious Pakistani flag or national symbol was visible at contact-sheet scale; this is not a full-image flag-clearance result.",
+        "sourceFidelity": "Cannot verify exact source staging or character likeness from the short R15 event detail.",
+        "reason": "Keep source-fidelity and full-resolution flag/likeness review open."
+      }
+    },
+    {
+      "eventId": "what1.4-s1",
+      "sourceDetail": "Stephen meets O’Bengh",
+      "sourcePage": 193,
+      "sourceDetailSha256": "a9f167a437fa55a770a6902e6d302c37823cc7d1170d69c6da547a90bb71d613",
+      "image": "docs/preproduction/cinematic-art/generated-20261215/diorama/what1.4-s1.png",
+      "imageSha256": "23a32e008fa4e16cfc0b67876aa2f39530cddc960be8f3dabd29181981e07107",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "recommendation": "HOLD",
+      "visualAudit": {
+        "inspection": "Contact-sheet thumbnail only; full-resolution inspection not performed.",
+        "observed": "Stylized circular diorama composition. No obvious Pakistani flag or national symbol was visible at contact-sheet scale; this is not a full-image flag-clearance result.",
+        "sourceFidelity": "Cannot verify exact source staging or character likeness from the short R15 event detail.",
+        "reason": "Keep source-fidelity and full-resolution flag/likeness review open."
+      }
+    },
+    {
+      "eventId": "what1.6-s1",
+      "sourceDetail": "Tony challenges Erik",
+      "sourcePage": 195,
+      "sourceDetailSha256": "d3886860ca3c1a09e7bc2a5a71fdc3053925913d880a74948f02736d8eca618f",
+      "image": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/what1.6-s1.png",
+      "imageSha256": "9d99faa103a2f8483920e6458e007addc816ed68de59a0fa32013044ace01b1f",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "recommendation": "HOLD",
+      "visualAudit": {
+        "inspection": "Contact-sheet thumbnail only; full-resolution inspection not performed.",
+        "observed": "Stylized circular diorama composition. No obvious Pakistani flag or national symbol was visible at contact-sheet scale; this is not a full-image flag-clearance result.",
+        "sourceFidelity": "Cannot verify exact source staging or character likeness from the short R15 event detail.",
+        "reason": "Keep source-fidelity and full-resolution flag/likeness review open."
+      }
+    },
+    {
+      "eventId": "what1.8-s1",
+      "sourceDetail": "Clint and Natasha locate a file",
+      "sourcePage": 197,
+      "sourceDetailSha256": "91d27ea2da9295ddb929b9e1fec498a50cf699cc49bdcb30cfed608d949ad23f",
+      "image": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/what1.8-s1.png",
+      "imageSha256": "3045acf28a91a1816814fc8c219a1648d4c868c7ef5b0502626ae7be9e5afd24",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "recommendation": "HOLD",
+      "visualAudit": {
+        "inspection": "Contact-sheet thumbnail only; full-resolution inspection not performed.",
+        "observed": "Stylized circular diorama composition. No obvious Pakistani flag or national symbol was visible at contact-sheet scale; this is not a full-image flag-clearance result.",
+        "sourceFidelity": "Cannot verify exact source staging or character likeness from the short R15 event detail.",
+        "reason": "Keep source-fidelity and full-resolution flag/likeness review open."
+      }
+    },
+    {
+      "eventId": "what1.9-s1",
+      "sourceDetail": "The Watcher briefs the team",
+      "sourcePage": 198,
+      "sourceDetailSha256": "ef288a7927361cf2f62952c45053c07f460dd895696c7a383df257103e2128d6",
+      "image": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/what1.9-s1.png",
+      "imageSha256": "30682a965962e8e9d0e485ba4eb896c2ce4001d3fae42dd508327c2a31c651d5",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "recommendation": "HOLD",
+      "visualAudit": {
+        "inspection": "Contact-sheet thumbnail only; full-resolution inspection not performed.",
+        "observed": "Stylized circular diorama composition. No obvious Pakistani flag or national symbol was visible at contact-sheet scale; this is not a full-image flag-clearance result.",
+        "sourceFidelity": "Cannot verify exact source staging or character likeness from the short R15 event detail.",
+        "reason": "Keep source-fidelity and full-resolution flag/likeness review open."
+      }
+    },
+    {
+      "eventId": "what2.5-s1",
+      "sourceDetail": "Peggy recognizes her old partner",
+      "sourcePage": 203,
+      "sourceDetailSha256": "62192763e7f67eda9da3f6fc71b500a04e5ee4835b3a9a62b2c90cfa4079efc2",
+      "image": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/what2.5-s1.png",
+      "imageSha256": "d5a44e210ea92e58a4aed1e8bdc15e3643ce0ff99242e72e0db0d6b46fbf9a34",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "recommendation": "HOLD",
+      "visualAudit": {
+        "inspection": "Contact-sheet thumbnail only; full-resolution inspection not performed.",
+        "observed": "Stylized circular diorama composition. No obvious Pakistani flag or national symbol was visible at contact-sheet scale; this is not a full-image flag-clearance result.",
+        "sourceFidelity": "Cannot verify exact source staging or character likeness from the short R15 event detail.",
+        "reason": "Keep source-fidelity and full-resolution flag/likeness review open."
+      }
+    },
+    {
+      "eventId": "what2.7-s1",
+      "sourceDetail": "Hela practises restraint",
+      "sourcePage": 205,
+      "sourceDetailSha256": "830194ab137d57b2248cd6f6429949b1d762a96003409c1564bf161544bfe729",
+      "image": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/what2.7-s1.png",
+      "imageSha256": "03312948485a67df9ff4f4aca7ec6fb28db853f0cda46ea3ea2f07017cc6ad83",
+      "dimensions": [
+        1312,
+        1199
+      ],
+      "recommendation": "HOLD",
+      "visualAudit": {
+        "inspection": "Contact-sheet thumbnail only; full-resolution inspection not performed.",
+        "observed": "Stylized circular diorama composition. No obvious Pakistani flag or national symbol was visible at contact-sheet scale; this is not a full-image flag-clearance result.",
+        "sourceFidelity": "Cannot verify exact source staging or character likeness from the short R15 event detail.",
+        "reason": "Keep source-fidelity and full-resolution flag/likeness review open."
+      }
+    },
+    {
+      "eventId": "what2.8-s1",
+      "sourceDetail": "A storm interrupts festivities",
+      "sourcePage": 206,
+      "sourceDetailSha256": "477577ef18351a48161aa459c82af34fbe76ff00cce718e4ce6a49bbbfe94389",
+      "image": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/what2.8-s1.png",
+      "imageSha256": "ba87dcf55c49cb4e38b3bf6a55dff673e0b88813a9947d78d6c6fa5786ef54e2",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "recommendation": "HOLD",
+      "visualAudit": {
+        "inspection": "Contact-sheet thumbnail only; full-resolution inspection not performed.",
+        "observed": "Stylized circular diorama composition. No obvious Pakistani flag or national symbol was visible at contact-sheet scale; this is not a full-image flag-clearance result.",
+        "sourceFidelity": "Cannot verify exact source staging or character likeness from the short R15 event detail.",
+        "reason": "Keep source-fidelity and full-resolution flag/likeness review open."
+      }
+    },
+    {
+      "eventId": "what3.1-s1",
+      "sourceDetail": "Sam seeks out Bruce",
+      "sourcePage": 208,
+      "sourceDetailSha256": "f6b75b7e7a8156599189f77b4ac12ae50fbd466b7fa14df0f113c39c09947b5a",
+      "image": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/what3.1-s1.png",
+      "imageSha256": "addb9ad8973a1ed5a7e1baa83f4ceb94ec8faef8a0157741f051782f8a43ec78",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "recommendation": "HOLD",
+      "visualAudit": {
+        "inspection": "Contact-sheet thumbnail only; full-resolution inspection not performed.",
+        "observed": "Stylized circular diorama composition. No obvious Pakistani flag or national symbol was visible at contact-sheet scale; this is not a full-image flag-clearance result.",
+        "sourceFidelity": "Cannot verify exact source staging or character likeness from the short R15 event detail.",
+        "reason": "Keep source-fidelity and full-resolution flag/likeness review open."
+      }
+    },
+    {
+      "eventId": "what3.3-s1",
+      "sourceDetail": "Alexei travels with Bucky",
+      "sourcePage": 210,
+      "sourceDetailSha256": "4b5c66ca7f547b14a098439c769575ce7a15858e5a57d74d49f7194b71d80afa",
+      "image": "docs/preproduction/cinematic-art/generated-20261215/diorama/what3.3-s1.png",
+      "imageSha256": "bd00e7cc71baa186e1e3e17972f6b4b63ec4194f90c4d058270279780586d5de",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "recommendation": "HOLD",
+      "visualAudit": {
+        "inspection": "Contact-sheet thumbnail only; full-resolution inspection not performed.",
+        "observed": "Stylized circular diorama composition. No obvious Pakistani flag or national symbol was visible at contact-sheet scale; this is not a full-image flag-clearance result.",
+        "sourceFidelity": "Cannot verify exact source staging or character likeness from the short R15 event detail.",
+        "reason": "Keep source-fidelity and full-resolution flag/likeness review open."
+      }
+    },
+    {
+      "eventId": "what3.5-s1",
+      "sourceDetail": "Riri hears encouragement",
+      "sourcePage": 212,
+      "sourceDetailSha256": "b0ad500835e7f4e46ee53514d0de07862ce7a8ea2df3dbb8b069b953c7be42c3",
+      "image": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/what3.5-s1.png",
+      "imageSha256": "743cd9d71f948bf5ec36543728947956d7eae7579be0d461ce13377879db3993",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "recommendation": "HOLD",
+      "visualAudit": {
+        "inspection": "Contact-sheet thumbnail only; full-resolution inspection not performed.",
+        "observed": "Stylized circular diorama composition. No obvious Pakistani flag or national symbol was visible at contact-sheet scale; this is not a full-image flag-clearance result.",
+        "sourceFidelity": "Cannot verify exact source staging or character likeness from the short R15 event detail.",
+        "reason": "Keep source-fidelity and full-resolution flag/likeness review open."
+      }
+    },
+    {
+      "eventId": "what3.6-s1",
+      "sourceDetail": "Kate follows Shang-Chi’s lead",
+      "sourcePage": 213,
+      "sourceDetailSha256": "d204b18736329b3bab9bb1362efe2d8395a9b55d1c126dc33a7ce8a3268d2c1b",
+      "image": "docs/preproduction/cinematic-art/generated-20261215/diorama/what3.6-s1.png",
+      "imageSha256": "05bc11b00fdfa17a098adc4f2e5785c5890f77448e8f31c0825d36c47bb6fb5c",
+      "dimensions": [
+        1774,
+        887
+      ],
+      "recommendation": "HOLD",
+      "visualAudit": {
+        "inspection": "Contact-sheet thumbnail only; full-resolution inspection not performed.",
+        "observed": "Stylized circular diorama composition. No obvious Pakistani flag or national symbol was visible at contact-sheet scale; this is not a full-image flag-clearance result.",
+        "sourceFidelity": "Cannot verify exact source staging or character likeness from the short R15 event detail.",
+        "reason": "Keep source-fidelity and full-resolution flag/likeness review open."
+      }
+    },
+    {
+      "eventId": "what3.8-s1",
+      "sourceDetail": "The Watcher answers his peers",
+      "sourcePage": 215,
+      "sourceDetailSha256": "44c69fc861dcabf24e8e4cc525ce5a90d32796bf788555ff7689a12e8318e258",
+      "image": "docs/preproduction/cinematic-art/generated-20261215/diorama/what3.8-s1.png",
+      "imageSha256": "842ad3652ed157ca5e81e79b2ba43df9075f3693f1e257584e2a0130beba78fd",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "recommendation": "HOLD",
+      "visualAudit": {
+        "inspection": "Contact-sheet thumbnail only; full-resolution inspection not performed.",
+        "observed": "Stylized circular diorama composition. No obvious Pakistani flag or national symbol was visible at contact-sheet scale; this is not a full-image flag-clearance result.",
+        "sourceFidelity": "Cannot verify exact source staging or character likeness from the short R15 event detail.",
+        "reason": "Keep source-fidelity and full-resolution flag/likeness review open."
+      }
+    }
+  ]
+}
