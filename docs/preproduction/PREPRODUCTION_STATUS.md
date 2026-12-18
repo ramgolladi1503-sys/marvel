@@ -2,7 +2,7 @@
 
 **Status: PASS structural validation; founder review and source/rights gates remain open. This is a private illustrated storyboard package, not the final website.**
 
-Checkpoint: `preprod/visual-wave-09-20261217` at `e8e966b0f2b22f4b99f975a7ddefa97f58f67c1d`. Generated 2026-12-18T17:48:39+05:30.
+Checkpoint: `preprod/visual-wave-09-20261217` at `51c6f9d6587ec95f27aecf5b2e837070406b2c11`. Generated 2026-12-18T17:54:13+05:30.
 
 ## Coverage
 
@@ -11,20 +11,20 @@ Checkpoint: `preprod/visual-wave-09-20261217` at `e8e966b0f2b22f4b99f975a7ddefa9
 | Story paths | 205 |
 | Source event contracts | 2139 |
 | Required storyboard panel slots | 6417 |
-| Events with held candidate links, including audit-only | 1182 |
-| Events with effective scene image candidates under R15 policy | 508 |
+| Events with held candidate links, including audit-only | 1183 |
+| Events with effective scene image candidates under R15 policy | 509 |
 | Events with audit-only candidates under slate-only policy | 674 |
-| Panel associations for effective scene-image candidates | 1524 |
+| Panel associations for effective scene-image candidates | 1527 |
 | Panel associations for audit-only slate-policy candidates | 2022 |
-| Image candidate records, including alternatives | 1229 |
-| Events without a permitted indexed scene image | 1631 |
+| Image candidate records, including alternatives | 1230 |
+| Events without a permitted indexed scene image | 1630 |
 | Separate neutral production slates; not scene art | 1590 |
-| Events with neither scene image nor slate | 41 |
-| Manual editorial/source clarification | 29 |
+| Events with neither scene image nor slate | 40 |
+| Manual editorial/source clarification | 28 |
 | Explicitly blocked | 7 |
 | Safety no-retry | 5 |
 | Camera cue records | 2139 |
-| Events with bounded 2D crop proposals linked to held panel hashes | 508 |
+| Events with bounded 2D crop proposals linked to held panel hashes | 509 |
 | Camera proposals requiring review | 493 |
 | Camera cues requiring source clarification | 1646 |
 | Sound cue records | 2139 |
@@ -44,7 +44,7 @@ The current image queue has 0 generation-ready jobs and 0 direction-required job
 
 - Founder review of the complete story, image/status exceptions, camera and sound direction.
 - Resolve source fidelity, rights and likeness clearance for all held candidates.
-- Review/accept the 1590 neutral treatments; editorially resolve 29 scenes and retain the 7 blocked plus 5 no-retry cases as explicit exceptions unless their source status changes.
+- Review/accept the 1590 neutral treatments; editorially resolve 28 scenes and retain the 7 blocked plus 5 no-retry cases as explicit exceptions unless their source status changes.
 - The current art queue has 0 eligible image-generation jobs and 0 direction-required jobs; held candidates and unresolved source gates are not counted as completed approval.
 - Certify camera cues against available images and confirm all transition/continuity choices.
 - Confirm the private HTML/PDF review package is usable and accept the final storyboard before post-production assembly.
