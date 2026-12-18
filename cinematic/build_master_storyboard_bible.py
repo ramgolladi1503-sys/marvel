@@ -46,7 +46,7 @@ def build_path_sequences(storyboard_paths):
 def image_coverage_exception(event_id, artwork, slate, blocked_scenes, art_queue,
                              event_exceptions=None):
     """Preserve editorial/source holds even when an image candidate exists."""
-    if not artwork and slate:
+    if slate:
         return 'NEUTRAL_SLATE_ONLY'
     if event_id in blocked_scenes:
         return 'BLOCKED'
@@ -148,7 +148,11 @@ def build():
                                  if director_ref and sequence['pathId'] == director_ref[0]
                                  and sequence['rail'] == director_ref[1]),
                                 sequences[0] if sequences else None)
-        camera = event.get('sourceCamera') or contract_doc.get('camera_blocking')
+        slate_only = source.get('visible_set_policy', '').strip().lower().startswith(
+            'neutral production slate only')
+        camera = ({'status': 'STATIC_SLATE_ONLY', 'asset': None,
+                   'collision_certified': False, 'semantic_locator': None}
+                  if slate_only else (event.get('sourceCamera') or contract_doc.get('camera_blocking')))
         audio = event.get('sourceAudio') or {}
         visitor_script = {
             'text': source.get('source_detail') or event.get('detail'),
@@ -206,9 +210,12 @@ def build():
                 'modelStatus': source.get('model_status')
             },
             'direction': {
-                'visualDirection': source.get('opening_frame'),
-                'cameraMovement': source.get('camera_movement'),
-                'holdFrame': source.get('hold_frame'),
+                'visualDirection': ('Show only the neutral production slate and source event label.'
+                                    if slate_only else source.get('opening_frame')),
+                'cameraMovement': ('Static slate; no scene camera path, pan, zoom, or parallax.'
+                                   if slate_only else source.get('camera_movement')),
+                'holdFrame': ('Hold the neutral slate unchanged until visitor action.'
+                              if slate_only else source.get('hold_frame')),
                 'cameraContract': camera,
                 'cameraContractLink': 'data/R15_scene_contracts.json#' + eid,
                 'soundDirection': source.get('atmosphere') or audio.get('direction'),
@@ -289,6 +296,10 @@ def build():
             'eventsMissingPathMembership': missing_membership,
             'eventsMissingDirectorEntry': missing_director,
             'eventsWithImageCandidate': sum(bool(r['assets']['imageCandidates']) for r in records),
+            'eventsWithEffectiveSceneImageCandidate': sum(
+                bool(r['assets']['imageCandidates']) and
+                not str(r['assets'].get('visibleSetPolicy') or '').strip().lower().startswith(
+                    'neutral production slate only') for r in records),
             'eventsWithNeutralSlateOnly': sum(bool(r['assets']['neutralVisualTreatment']) for r in records),
             'eventsNeedingManualClarification': sum(r['assets']['imageCoverageException'] == 'MANUAL_CLARIFICATION_REQUIRED' for r in records),
             'eventsBlocked': sum(r['assets']['imageCoverageException'] == 'BLOCKED' for r in records),

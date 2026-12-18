@@ -110,6 +110,10 @@ def validate():
 
     field_errors = defaultdict(list)
     image_candidate_events = 0
+    effective_image_candidate_events = 0
+    slate_policy_candidate_events = 0
+    effective_image_panel_associations = 0
+    slate_policy_panel_associations = 0
     neutral_treatment_events = 0
     missing_scene_images = 0
     approved_images = 0
@@ -151,18 +155,34 @@ def validate():
             approved_images += 1
         assets = master_row.get("assets", {})
         candidates = assets.get("imageCandidates", [])
+        slate_policy = str(src.get("visible_set_policy") or "").strip().lower().startswith(
+            "neutral production slate only")
         if candidates:
             image_candidate_events += 1
+            if slate_policy:
+                slate_policy_candidate_events += 1
+            else:
+                effective_image_candidate_events += 1
         neutral = assets.get("neutralVisualTreatment")
+        if slate_policy and not neutral:
+            field_errors["neutralPolicyMissingSlate"].append(eid)
+        if slate_policy and master_row.get("direction", {}).get("cameraMovement") != (
+                "Static slate; no scene camera path, pan, zoom, or parallax."):
+            field_errors["neutralPolicyCameraNotStatic"].append(eid)
         if neutral:
             neutral_treatment_events += 1
             if neutral.get("countsAsEventArtwork") is not False:
                 field_errors["neutralSlateNotArtwork"].append(eid)
             if neutral.get("approval") != "NOT_APPROVED":
                 field_errors["neutralSlateApproval"].append(eid)
-        if not candidates:
+        if not candidates or slate_policy:
             missing_scene_images += 1
         panels = assets.get("storyboardPanels", [])
+        image_panel_count = sum(bool(panel.get("image")) for panel in panels)
+        if slate_policy:
+            slate_policy_panel_associations += image_panel_count
+        else:
+            effective_image_panel_associations += image_panel_count
         if len(panels) != 3:
             field_errors["threePanelSlots"].append(eid)
         if any(p.get("status") == "APPROVED" for p in panels):
@@ -172,6 +192,17 @@ def validate():
         record("event_field_" + key, not bad, {"affectedCount": len(bad), "sample": bad[:12]})
     record("event_scene_contract_fields", not field_errors,
            {"fieldErrorCounts": {k: len(v) for k, v in field_errors.items()}})
+    slate_only_ids = {
+        eid for eid, contract in contracts.items()
+        if str(contract.get("source", {}).get("visible_set_policy") or "").strip().lower().startswith(
+            "neutral production slate only")
+    }
+    slate_manifest_ids = {row.get("eventId") for row in loaded["neutralSlates"].get("slates", [])}
+    record("all_r15_slate_only_events_have_neutral_slate",
+           slate_only_ids <= slate_manifest_ids,
+           {"sourcePolicyEvents": len(slate_only_ids),
+            "slatesPresent": len(slate_only_ids & slate_manifest_ids),
+            "missing": sorted(slate_only_ids - slate_manifest_ids)[:20]})
 
     camera_ids = set(camera_events)
     camera_errors = []
@@ -444,9 +475,13 @@ def validate():
         "events": len(master_events),
         "panelSlots": master.get("scope", {}).get("requiredPanelSlots"),
         "eventsWithHeldImageCandidates": image_candidate_events,
+        "eventsWithEffectiveSceneImageCandidates": effective_image_candidate_events,
+        "eventsWithAuditOnlyCandidatesUnderSlatePolicy": slate_policy_candidate_events,
+        "panelAssociationsForEffectiveSceneImages": effective_image_panel_associations,
+        "panelAssociationsForAuditOnlySlatePolicyCandidates": slate_policy_panel_associations,
         "imageCandidateRecords": candidate_rows,
         "eventsWithoutIndexedImage": missing_scene_images,
-        "neutralSlatesNotCountedAsArt": slate_rows,
+        "neutralSlatesNotCountedAsArt": neutral_treatment_events,
         "eventsWithoutImageOrSlate": len(missing_no_slate),
         "manualEditorialReview": manual_review,
         "generationBlocked": blocked_review,
@@ -518,9 +553,13 @@ Checkpoint: `{report['currentCheckpoint']['branch']}` at `{report['currentCheckp
 | Story paths | {c['paths']} |
 | Source event contracts | {c['events']} |
 | Required storyboard panel slots | {c['panelSlots']} |
-| Events with held image candidates | {c['eventsWithHeldImageCandidates']} |
+| Events with held candidate links, including audit-only | {c['eventsWithHeldImageCandidates']} |
+| Events with effective scene image candidates under R15 policy | {c['eventsWithEffectiveSceneImageCandidates']} |
+| Events with audit-only candidates under slate-only policy | {c['eventsWithAuditOnlyCandidatesUnderSlatePolicy']} |
+| Panel associations for effective scene-image candidates | {c['panelAssociationsForEffectiveSceneImages']} |
+| Panel associations for audit-only slate-policy candidates | {c['panelAssociationsForAuditOnlySlatePolicyCandidates']} |
 | Image candidate records, including alternatives | {c['imageCandidateRecords']} |
-| Events without indexed scene images | {c['eventsWithoutIndexedImage']} |
+| Events without a permitted indexed scene image | {c['eventsWithoutIndexedImage']} |
 | Separate neutral production slates; not scene art | {c['neutralSlatesNotCountedAsArt']} |
 | Events with neither scene image nor slate | {c['eventsWithoutImageOrSlate']} |
 | Manual editorial/source clarification | {c['manualEditorialReview']} |

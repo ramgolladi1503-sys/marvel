@@ -68,14 +68,8 @@ def build(root=ROOT):
     root = Path(root)
     contracts = read_json(root / "data/R15_scene_contracts.json")
     index = read_json(root / "docs/preproduction/CINEMATIC_INDEX.json")["events"]
-    art = read_json(root / "docs/preproduction/CINEMATIC_ART_MAP.json")
-    covered = {
-        row.get("eventId")
-        for row in art.get("images", [])
-        if row.get("eventId") and row.get("status") not in {
-            "ARCHIVED_SUPERSEDED", "EXCLUDED_FIDELITY", "BLOCKED"
-        }
-    }
+    # Candidate links can be retained for private audit even where R15 forbids
+    # event-specific scene art. They never suppress the required neutral slate.
     output = []
     for event_id, event in index.items():
         safe_id(event_id)
@@ -84,8 +78,6 @@ def build(root=ROOT):
         source = contracts[event_id].get("source", {})
         policy = source.get("visible_set_policy", "")
         if not policy.startswith(NEUTRAL_POLICY):
-            continue
-        if event_id in covered:
             continue
         rel = f"docs/preproduction/neutral-slates/{event_id}.svg"
         output.append({

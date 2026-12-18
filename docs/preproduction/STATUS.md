@@ -1,6 +1,10 @@
 # Loreverse pre-production status
 
-**HOLD. Complete pre-production approval remains pending. The founder approved the panel set presented before the latest image batch; new image candidates remain on source-fidelity hold, and the complete storyboard is not ready for production.
+**HOLD. No image or panel has founder approval. All active candidates remain held, and the complete storyboard is not ready for production.**
+
+### Current image coverage reconciliation · 2026-12-18
+
+The canonical index at checkpoint `31dd77e` contained candidates for 1,172 event IDs. Commit `872f625` added two new source-linked event candidates (`w33-s5`, `w7-s5`), bringing the hash-verified index to 1,174 events and 1,221 image records. The earlier 1,182/1,183 figures do not match either committed index and are superseded. The 1,174 links include 674 audit-only candidates whose R15 policy requires a neutral slate. Effective scene-image coverage is therefore **500 events**, with **1,590** policy-required neutral slates and **49** events still lacking either an eligible scene image or a slate (38 manual editorial/source clarification, 8 blocked, 3 safety no-retry). All approvals remain zero.
 
 The [private production review](../../cinematic/production-review.html) links source records, held artwork, spatial evidence and camera contracts. The [opening overview](../../previs/opening-overview/index.html) combines three genuine spatial studies. The [live coverage report](LIVE_COVERAGE.json) and [event ledger](LIVE_EVENT_COVERAGE.json) distinguish stored evidence from approval.
 
@@ -10,12 +14,12 @@ The [private production review](../../cinematic/production-review.html) links so
 |---|---|---|
 | S0.1 | PARTIAL | Five archives, three source files and 86 inherited GLBs match the source lock. Source fidelity, rights and visual review remain open. |
 | S0.2 | PARTIAL | 36 held desktop and mobile compositions and 107 tested review-shell routes. Screens 01–03 include a WebGL opening stage and entry choices. Screens 06–11 use available held world geometry, camera approach and responsive controls. Remaining cinematic transitions and screen approval remain open. |
-| S0.3 | HOLD | 2,139 events and 6,417 panel slots indexed. Current image audit: 1,182 events with held image candidates, 957 without, 3,546 proposed framing associations and zero approved panels. 48 events have stored WebGL evidence. None approved. |
+| S0.3 | HOLD | 2,139 events and 6,417 panel slots indexed. 1,174 held candidate links include 674 audit-only slate-policy records; effective scene-image coverage is 500 events. There are 1,590 neutral slates and 49 events without either treatment. Zero images or panels are approved. |
 | S0.4 | HOLD | The 86 inherited models have structural identity checks. Source-specific visual improvement and full model review remain open. New editable studies are provisional. |
 | S0.5 | PARTIAL | Opening overview and scoped scene cameras support interaction. Complete scene-specific choreography and transitions remain open. |
 | S0.6 | PARTIAL | Private review tools and linked event records exist. Full approved visual and sound programme remains open. |
 | S0.7 | HOLD | Scoped Chrome/WebGL, routing, hash and interaction checks passed. Independent visual review, rights and device performance remain open. |
-| S0.8 | HOLD | Founder approved the earlier panel set in conversation. Full S0.8 remains open until the complete storyboard, image fidelity, rights and technical gates are ready. |
+| S0.8 | HOLD | No founder approval is recorded for any image or panel. Full S0.8 remains open until the complete storyboard, image fidelity, rights and technical gates are ready. |
 
 ## Evidence limits
 
@@ -27,9 +31,9 @@ Ran `python3 prepare_inputs.py` from `handoff/`. SHA-256 verification passed for
 
 The source lock check passed for five archives, three narrative sources and 86 matching inherited models. Study indexes passed for 44 revisions and 30 events; the production index passed for 205 paths, 2,139 events, 6,417 panels, 36 screens and 107 transitions. Live coverage validated all indexed records with zero approvals. All 36 desktop/mobile compositions, 107 navigation destinations, 21 stored event-frame records (63 slots), and three spatial studies (nine frames) passed their structural checks. These checks do not establish source fidelity, rights, image approval, visual quality or production readiness.
 
-### Current image checkpoint · 2026-12-18
+### Historical image checkpoint · superseded 2026-12-18
 
-The latest hash-verified index contains held image candidates for 1,182/2,139 events (55.3%). This is 62.6% of the 1,888-event image target, with 706 more distinct event candidates needed to reach it. The index contains 1,227 image records across those events; 45 are alternatives and do not add event coverage. The 6,417 required storyboard slots have 3,546 proposed framing associations and 2,871 without a frame. All 1,182 events remain on source-fidelity hold; approved panels: 0; production release: false. The image and framing integrity validators pass for this checkpoint, and the canonical browser navigation review passes all 107 declared routes. These results do not close rights, source-fidelity, founder, WebGL, or complete pre-production gates.
+The archived checkpoint reported 1,182 events and 1,227 image records. Its event count does not match the committed index at `31dd77e` (1,172) or `872f625` (1,174); do not use it as the current image-coverage figure. The committed-index comparison and current neutral-policy reconciliation above supersede it. Its zero-approval and non-release caveats remain applicable.
 
 ### Additional image candidates · 2026-12-18
 

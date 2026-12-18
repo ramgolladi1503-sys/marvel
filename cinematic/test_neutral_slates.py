@@ -27,13 +27,13 @@ class NeutralSlateTests(unittest.TestCase):
         (root / "docs/preproduction/CINEMATIC_INDEX.json").write_text(json.dumps(index))
         (root / "docs/preproduction/CINEMATIC_ART_MAP.json").write_text(json.dumps(art))
 
-    def test_only_uncovered_neutral_policy_becomes_slate(self):
+    def test_neutral_policy_always_gets_slate_even_with_audit_candidate(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
             self.fixture(root)
             result = build(root)
-            self.assertEqual([row["eventId"] for row in result["slates"]], ["slate"])
-            row = result["slates"][0]
+            self.assertEqual({row["eventId"] for row in result["slates"]}, {"covered", "slate"})
+            row = next(row for row in result["slates"] if row["eventId"] == "slate")
             self.assertFalse(row["countsForEventArtCoverage"])
             svg = render_svg(row["eventId"], row)
             import hashlib
@@ -47,7 +47,7 @@ class NeutralSlateTests(unittest.TestCase):
             root = Path(directory)
             self.fixture(root)
             result = write(root)
-            self.assertEqual(result["count"], 1)
+            self.assertEqual(result["count"], 2)
             self.assertTrue((root / "docs/preproduction/neutral-slates/slate.svg").is_file())
             self.assertTrue((root / "docs/preproduction/NEUTRAL_SLATES.json").is_file())
             write(root, check=True)

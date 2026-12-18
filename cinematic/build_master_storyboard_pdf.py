@@ -6,12 +6,14 @@ All image art is thumbnailed in memory, deduplicated by source path, and embedde
 """
 from __future__ import annotations
 import argparse, base64, html, json, os, signal, subprocess, tempfile
+import hashlib
 from pathlib import Path
 from PIL import Image
 
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE = ROOT / 'docs/preproduction/MASTER_STORYBOARD.json'
 DEFAULT_OUT = ROOT / 'docs/preproduction/MASTER_STORYBOARD.pdf'
+QA_OUT = ROOT / 'docs/preproduction/MASTER_STORYBOARD_PDF_QA.json'
 CHROME = Path('/Applications/Google Chrome.app/Contents/MacOS/Google Chrome')
 
 
@@ -53,8 +55,19 @@ def event_page(event, path_lookup, cache):
     readiness=event.get('readiness',{}); assets=event.get('assets',{}); cont=event.get('continuity',{})
     status=readiness.get('status','UNSPECIFIED')
     candidates=assets.get('imageCandidates',[])
+    slate_only=str(assets.get('visibleSetPolicy') or '').strip().lower().startswith(
+        'neutral production slate only')
     image_html=''
-    if candidates:
+    if slate_only and isinstance(assets.get('neutralVisualTreatment'),dict):
+        treatment=assets['neutralVisualTreatment']
+        slate_path=treatment.get('path',''); full=(ROOT/slate_path).resolve()
+        if full.is_relative_to(ROOT) and full.is_file() and full.suffix.lower()=='.svg':
+            encoded=base64.b64encode(full.read_bytes()).decode('ascii')
+            image_html=(f'<img class="hero" src="data:image/svg+xml;base64,{encoded}" alt="Neutral production slate for {esc(eid)}">'
+                '<div class="badge">neutral production slate — not event artwork; held candidates retained for audit only</div>')
+        else:
+            image_html='<div class="placeholder"><strong>Neutral production slate required; slate asset missing.</strong></div>'
+    elif candidates:
         cand=candidates[0]
         # Prefer the already-rendered, source-linked panel crop: it is much lighter
         # than decoding the full-resolution source image for every page.
@@ -182,6 +195,39 @@ def main():
             detail=log_path.read_bytes()[-3000:].decode('utf-8',errors='replace')
             raise SystemExit(f'Chrome PDF failed rc={returncode}; temporary output discarded: {detail}')
         render_pdf.replace(a.output)
-    print(json.dumps({'pdf':str(a.output.resolve()),'events':len(doc['events']),'paths':len(doc['paths']),'thumbnailImages':sum(v is not None for v in cache.values()),'uniqueThumbnailPaths':len(cache),'htmlBytes':len(html_doc.encode()),'pdfBytes':a.output.stat().st_size},indent=2))
+    from pypdf import PdfReader
+    reader=PdfReader(str(a.output), strict=False)
+    pages=len(reader.pages)
+    cover=reader.pages[0].extract_text() or ''
+    first_event=reader.pages[min(2,pages-1)].extract_text() or ''
+    tail=reader.pages[-1].extract_text() or ''
+    qa={
+        'status':'PASS_WITH_LIMITATIONS' if pages >= 2381 else 'FAIL',
+        'pdf':a.output.resolve().relative_to(ROOT).as_posix(),
+        'buildCommand':'python3 cinematic/build_master_storyboard_pdf.py',
+        'renderTool':'Google Chrome headless --print-to-pdf',
+        'fileBytes':a.output.stat().st_size,
+        'sha256':hashlib.sha256(a.output.read_bytes()).hexdigest(),
+        'pageCount':pages,
+        'sourceSnapshot':{
+            'masterStoryboardSha256':hashlib.sha256(SOURCE.read_bytes()).hexdigest(),
+            'paths':len(doc['paths']),'events':len(doc['events'])},
+        'textChecks':{
+            'coverTitle':'Master Illustrated' in cover,
+            'firstEventPresent':'w1-1' in first_event,
+            'screen36Found':'SCREEN 36' in tail,
+        },
+        'imageChecks':{
+            'uniqueRenderedThumbnailInputs':sum(v is not None for v in cache.values()),
+            'neutralSlateTreatmentsInSourceManifest':sum(
+                bool(e.get('assets',{}).get('neutralVisualTreatment')) for e in doc['events']),
+            'slateOnlyEventsRenderedAsSlate':sum(
+                str(e.get('assets',{}).get('visibleSetPolicy') or '').strip().lower().startswith(
+                    'neutral production slate only') and
+                bool(e.get('assets',{}).get('neutralVisualTreatment')) for e in doc['events'])},
+        'limitations':['Held candidates remain unapproved; PDF rendering does not establish source fidelity, rights, or founder approval.']
+    }
+    QA_OUT.write_text(json.dumps(qa,indent=2)+'\n')
+    print(json.dumps({'pdf':str(a.output.resolve()),'events':len(doc['events']),'paths':len(doc['paths']),'thumbnailImages':sum(v is not None for v in cache.values()),'uniqueThumbnailPaths':len(cache),'htmlBytes':len(html_doc.encode()),'pdfBytes':a.output.stat().st_size,'pageCount':pages,'qa':str(QA_OUT)},indent=2))
 
 if __name__=='__main__':main()

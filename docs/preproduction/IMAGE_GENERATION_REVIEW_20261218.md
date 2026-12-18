@@ -26,6 +26,8 @@ The importer now rejects new event-scene artwork when the R15 `visible_set_polic
 
 ## Coverage snapshot
 
-The refreshed master package continues to cover 205 paths, 2,139 source events, 6,417 panel slots, 36 screen states, and 107 declared transitions. Current image-event coverage is 1,172 held candidate events; 967 events lack an indexed scene image. Proposed panel associations are 3,516 of 6,417. None are approved. These counts do not establish rights, canonical likeness, camera executability, or founder acceptance.
+The refreshed package covers 205 paths, 2,139 source events, 6,417 panel slots, 36 screen states, and 107 declared transitions. The committed index grew from 1,172 candidate event IDs at `31dd77e` to 1,174 at `872f625`; the two newly indexed events are `w33-s5` and `w7-s5`. Current counts are 1,221 held image records, 500 effective scene-image events, 674 audit-only candidate links under slate-only R15 policy, 1,590 neutral slates, and 49 events without either permitted scene art or slate (38 manual editorial/source clarification, 8 blocked, 3 safety no-retry). Hash verification reports 3,522 raw proposed panel associations; after excluding slate-policy candidates, 1,500 associations remain linked to effective scene-image candidates. No image or panel is approved.
+
+Earlier 1,182/1,183 figures are stale: neither matches the committed checkpoint index nor the current hash-verified index. `CINEMATIC_COVERAGE.json` and `PREPRODUCTION_VALIDATION.json` are the current machine-readable reports. These counts do not establish rights, canonical likeness, camera executability, or founder acceptance.
 
 See `PREPRODUCTION_VALIDATION.json`, `CINEMATIC_COVERAGE.json`, and the per-batch `cinematic-qa/held-candidate-audit-*.json` records for machine-readable evidence.
