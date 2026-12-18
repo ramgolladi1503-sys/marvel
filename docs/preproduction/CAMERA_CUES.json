@@ -15,7 +15,7 @@
     "events": 2139,
     "proposedReviewRequired": 493,
     "sourceClarificationRequired": 1646,
-    "eventsWith2DImageCropProposal": 498
+    "eventsWith2DImageCropProposal": 500
   },
   "policy": "Authored R15 cues are preserved as proposals. Image-space movement is not WebGL or 3D camera evidence. Neutral-slate-only records remain static. No event is approved.",
   "events": [
@@ -25916,12 +25916,12 @@
       "sourcePage": 43,
       "sourceUrl": "https://en.wikipedia.org/wiki/The_Marvels#Plot",
       "sourceDetailSha256": "caf8f4e3214c2a59e93bfb7dacfdc7f96e0d90b7a0e684c36311a020f3a50027",
-      "openingFrame": "Establish the full context with a readable horizon and one quiet focal zone. Proposed context: Station.",
-      "primarySubjectOrFocus": "Source event focus: Kittens swallow personnel; exact visual locator unverified.",
-      "imageSpaceMovement": "Arc gently toward the evidence zone; stop before revealing its annotation. R5 blocking direction: Wide setting or neutral production slate; small parallax arc toward cue marker for “Kittens swallow personnel”; pause for evidence, then allow explicit next.",
-      "movementType": "STATIC_SOURCE_CARD",
+      "openingFrame": "Begin with the complete diorama and circular platform visible.",
+      "primarySubjectOrFocus": "foreground kitten swallowing anonymous crew",
+      "imageSpaceMovement": "Apply the bounded normalized 2D crop keyframes in imageCameraProposal. Do not use spatial orbit, parallax, or inferred depth.",
+      "movementType": "2D_IMAGE_CROP_PROPOSAL",
       "durationSeconds": 4.5,
-      "endingComposition": "Keep a single visible marker and pause; no inferred character movement. Source focus: Kittens swallow personnel.",
+      "endingComposition": "Hold the final proposed crop; use the complete uncropped diorama when motion is reduced or the focus is uncertain.",
       "transitionOut": "Companion observation gallery only; Next → w33-s6. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination). Never insert into recap chronology without editorial review.",
       "status": "SOURCE_CLARIFICATION_REQUIRED",
       "sourceDirectionStatus": "RULE_GENERATED_BLOCKING_DRAFT",
@@ -25945,7 +25945,42 @@
           "start": 2.93,
           "end": 4.5
         }
-      ]
+      ],
+      "imageCameraProposal": {
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "panelId": "w33-s5/1",
+        "image": "docs/preproduction/cinematic-art/reviewed-review-import-20261218-wave4/diorama/w33-s5-578dc3f312.png",
+        "imageSha256": "578dc3f31206325f18a6611d05af77d82e3e6e03f6bcb20a0dce556f38d22c17",
+        "sourcePanelStatus": "HOLD_SOURCE_FIDELITY_REVIEW",
+        "method": "IMAGE_CROP_PROPOSAL",
+        "focus": "foreground kitten swallowing anonymous crew",
+        "durationSeconds": 4.5,
+        "keyframes": [
+          {
+            "at": 0,
+            "scale": 1,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 0.6,
+            "scale": 1.06,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 1,
+            "scale": 1.06,
+            "xPercent": 0,
+            "yPercent": 0
+          }
+        ],
+        "limits": {
+          "maxScale": 1.08,
+          "maxOffsetPercent": 5
+        },
+        "reducedMotion": "Show the complete, uncropped diorama as a still."
+      }
     },
     {
       "eventId": "w33-s6",
@@ -75357,12 +75392,12 @@
       "sourcePage": 17,
       "sourceUrl": "https://en.wikipedia.org/wiki/Iron_Man_3#Plot",
       "sourceDetailSha256": "c8fb912ab848cc55dd6f36818a73036287ff0987fb8324d7ebb04d2242dfbedc",
-      "openingFrame": "Establish the full context with a readable horizon and one quiet focal zone. Proposed context: Airliner.",
-      "primarySubjectOrFocus": "Source event focus: Savin takes the president; exact visual locator unverified.",
-      "imageSpaceMovement": "Arc gently toward the evidence zone; stop before revealing its annotation. R5 blocking direction: Wide setting or neutral production slate; small parallax arc toward cue marker for “Savin takes the president”; pause for evidence, then allow explicit next.",
-      "movementType": "STATIC_SOURCE_CARD",
+      "openingFrame": "Begin with the complete diorama and circular platform visible.",
+      "primarySubjectOrFocus": "anonymous dignitary held by escort in aircraft aisle",
+      "imageSpaceMovement": "Apply the bounded normalized 2D crop keyframes in imageCameraProposal. Do not use spatial orbit, parallax, or inferred depth.",
+      "movementType": "2D_IMAGE_CROP_PROPOSAL",
       "durationSeconds": 4.5,
-      "endingComposition": "Keep a single visible marker and pause; no inferred character movement. Source focus: Savin takes the president.",
+      "endingComposition": "Hold the final proposed crop; use the complete uncropped diorama when motion is reduced or the focus is uncertain.",
       "transitionOut": "Companion observation gallery only; Next → w7-s6. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination). Never insert into recap chronology without editorial review.",
       "status": "SOURCE_CLARIFICATION_REQUIRED",
       "sourceDirectionStatus": "RULE_GENERATED_BLOCKING_DRAFT",
@@ -75386,7 +75421,42 @@
           "start": 2.93,
           "end": 4.5
         }
-      ]
+      ],
+      "imageCameraProposal": {
+        "status": "PROPOSED_REVIEW_REQUIRED",
+        "panelId": "w7-s5/1",
+        "image": "docs/preproduction/cinematic-art/reviewed-review-import-20261218-wave4/diorama/w7-s5-ae12220b5d.png",
+        "imageSha256": "ae12220b5df00157534e8cf222674553463fb3b699908c4ad947725afde33a7a",
+        "sourcePanelStatus": "HOLD_SOURCE_FIDELITY_REVIEW",
+        "method": "IMAGE_CROP_PROPOSAL",
+        "focus": "anonymous dignitary held by escort in aircraft aisle",
+        "durationSeconds": 4.5,
+        "keyframes": [
+          {
+            "at": 0,
+            "scale": 1,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 0.6,
+            "scale": 1.06,
+            "xPercent": 0,
+            "yPercent": 0
+          },
+          {
+            "at": 1,
+            "scale": 1.06,
+            "xPercent": 0,
+            "yPercent": 0
+          }
+        ],
+        "limits": {
+          "maxScale": 1.08,
+          "maxOffsetPercent": 5
+        },
+        "reducedMotion": "Show the complete, uncropped diorama as a still."
+      }
     },
     {
       "eventId": "w7-s6",

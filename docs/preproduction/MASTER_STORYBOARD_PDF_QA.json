@@ -3,13 +3,14 @@
   "pdf": "docs/preproduction/MASTER_STORYBOARD.pdf",
   "buildCommand": "python3 cinematic/build_master_storyboard_pdf.py",
   "renderTool": "Google Chrome headless --print-to-pdf",
-  "fileBytes": 79902608,
-  "sha256": "49b42519cf251dfa2d2549189bb346fb9ee319dcce856945421e0e1492fb805b",
+  "fileBytes": 79917000,
+  "sha256": "4dd66aa6f29d310618622977072bc9df497c74aa5f8f1ef2aca932f8ec259023",
   "pageCount": 4382,
   "sourceSnapshot": {
-    "masterStoryboardSha256": "2d383133963c7a13614c01e4f55d281381f28d89777be540f9f54f1355a7ae08",
+    "masterStoryboardSha256": "710a966b9d6820998e70fb1a10636dc18fe772f6dd21cddc9f68bbccf79fe02e",
     "paths": 205,
-    "events": 2139
+    "events": 2139,
+    "cameraCuesSha256": "e1d1c66b0aedf5ab830693dba18b9a3f3542ff8142f3c79098fd92937169eea2"
   },
   "textChecks": {
     "coverTitle": true,
@@ -19,7 +20,7 @@
     "transitionIdsVerified": 107
   },
   "imageChecks": {
-    "uniqueRenderedThumbnailInputs": 1244,
+    "uniqueRenderedThumbnailInputs": 1246,
     "neutralSlateTreatmentsInSourceManifest": 915,
     "w1-1": {
       "page": 3,
@@ -171,6 +172,34 @@
           ]
         }
       ]
+    },
+    "w7-s5": {
+      "page": 209,
+      "textLinked": true,
+      "imageDecoded": true,
+      "images": [
+        {
+          "format": "JPEG",
+          "size": [
+            360,
+            203
+          ]
+        }
+      ]
+    },
+    "w33-s5": {
+      "page": 1124,
+      "textLinked": true,
+      "imageDecoded": true,
+      "images": [
+        {
+          "format": "JPEG",
+          "size": [
+            360,
+            203
+          ]
+        }
+      ]
     }
   },
   "limitations": [
@@ -179,5 +208,34 @@
     "PDF thumbnail resolution is at most 360x220; full assets remain linked in source records.",
     "Camera, sound, rights, likeness clearance, canonical visual fidelity, and release readiness remain unresolved."
   ],
-  "refreshNote": "Regenerated after importing the w19-s6 and w19-12 held candidates and enforcing R15 slate-only camera policy. Current master SHA verified; 4,382 pages, all 36 screen labels and 107 transition IDs checked. Four event pages including both new scenes were located by exact page heading; embedded thumbnails extracted and decoded. All assets remain held and unapproved."
+  "refreshNote": "Reconciled evidence against the current storyboard SHA and current PDF file SHA. The existing PDF timestamp follows the current master JSON timestamp. Confirmed 4,382 pages and decoded held-candidate thumbnails for w7-s5 (p.209) and w33-s5 (p.1124); both remain NOT_APPROVED.",
+  "currentFileVerification": {
+    "verifiedAtLocal": "2026-12-18T13:20:14+05:30",
+    "pdfFileMtimeLocal": "2026-12-18T13:05:37+05:30",
+    "masterFileMtimeLocal": "2026-12-18T13:03:52+05:30",
+    "pageCount": 4382,
+    "sampledHeldCandidatePages": {
+      "w7-s5": {
+        "page": 209,
+        "sourceTextPresent": true,
+        "approvalLabelPresent": true,
+        "embeddedImageDecoded": true,
+        "imageSize": [
+          360,
+          203
+        ]
+      },
+      "w33-s5": {
+        "page": 1124,
+        "sourceTextPresent": true,
+        "approvalLabelPresent": true,
+        "embeddedImageDecoded": true,
+        "imageSize": [
+          360,
+          203
+        ]
+      }
+    },
+    "verificationMethod": "Read existing PDF pages with pypdf; decode embedded thumbnails with Pillow. No PDF rerender performed during this verification."
+  }
 }

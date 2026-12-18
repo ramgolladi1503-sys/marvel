@@ -1,0 +1,227 @@
+{
+  "batchId": "review-import-20261218-wave4",
+  "records": [
+    {
+      "eventId": "w7-s5",
+      "file": "w7-s5.png",
+      "sha256": "ae12220b5df00157534e8cf222674553463fb3b699908c4ad947725afde33a7a",
+      "dimensions": [
+        1586,
+        992
+      ],
+      "source": {
+        "id": "w7-s5",
+        "unit": "w7",
+        "title": "Iron Man 3",
+        "kind": "observation",
+        "order": null,
+        "observation_index": 5,
+        "source_detail": "Savin takes the president",
+        "source_cue": "Airliner",
+        "source_page": 17,
+        "plot_source": "https://en.wikipedia.org/wiki/Iron_Man_3#Plot",
+        "location": "Airliner",
+        "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+        "model_status": "BLOCKING_ONLY",
+        "primary_asset": "set_spacecraft",
+        "related_props": [],
+        "other_associated_assets": [],
+        "manifest_asset_associations": [],
+        "preview": "qa/set_spacecraft.png",
+        "visible_set_policy": "Provisional study set_spacecraft; not an exact set. Preview in production mode only.",
+        "opening_frame": "Establish the full context with a readable horizon and one quiet focal zone. Proposed context: Airliner.",
+        "camera_movement": "Arc gently toward the evidence zone; stop before revealing its annotation. R5 blocking direction: Wide setting or neutral production slate; small parallax arc toward cue marker for “Savin takes the president”; pause for evidence, then allow explicit next.",
+        "hold_frame": "Keep a single visible marker and pause; no inferred character movement. Source focus: Savin takes the president.",
+        "atmosphere": "Neutral ambience appropriate to a reviewed set; no film score.",
+        "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+        "exit_transition": "Companion observation gallery only; Next → w7-s6. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination). Never insert into recap chronology without editorial review.",
+        "build_requirements": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+        "source_links": [],
+        "next": "w7-s6",
+        "previous": "w7-s4",
+        "return": "w7",
+        "camera_blocking": {
+          "style": "Observation / context",
+          "duration_seconds": 4.5,
+          "easing": "smoothstep",
+          "lens_fov_deg": 47,
+          "keyframes": [
+            {
+              "time": 0,
+              "azimuth_rad": 0.65,
+              "elevation_rad": 0.42,
+              "distance_radius": 2.35,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 2.9250000000000003,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 4.5,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+          "reduced_motion": "Cut directly to final keyframe."
+        },
+        "shot_beats": [
+          {
+            "phase": "Establish",
+            "start": 0,
+            "end": 1.12
+          },
+          {
+            "phase": "Approach / focus",
+            "start": 1.12,
+            "end": 2.93
+          },
+          {
+            "phase": "Hold for visitor",
+            "start": 2.93,
+            "end": 4.5
+          }
+        ],
+        "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+        "camera_executable_status": "NOT_CERTIFIED_SEMANTIC_LOCATOR_OR_PATH",
+        "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+        "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+        "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+        "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+      },
+      "status": "CANDIDATE_REVIEW_REQUIRED",
+      "approval": "NONE",
+      "existingArtworkSha256": [],
+      "prompt": "Original provider prompt not retained; see worker-authored concept in the preserved source package."
+    },
+    {
+      "eventId": "w33-s5",
+      "file": "w33-s5.png",
+      "sha256": "578dc3f31206325f18a6611d05af77d82e3e6e03f6bcb20a0dce556f38d22c17",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "source": {
+        "id": "w33-s5",
+        "unit": "w33",
+        "title": "The Marvels",
+        "kind": "observation",
+        "order": null,
+        "observation_index": 5,
+        "source_detail": "Kittens swallow personnel",
+        "source_cue": "Station",
+        "source_page": 43,
+        "plot_source": "https://en.wikipedia.org/wiki/The_Marvels#Plot",
+        "location": "Station",
+        "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+        "model_status": "BLOCKING_ONLY",
+        "primary_asset": "set_train",
+        "related_props": [],
+        "other_associated_assets": [],
+        "manifest_asset_associations": [],
+        "preview": "qa/set_train.png",
+        "visible_set_policy": "Provisional study set_train; not an exact set. Preview in production mode only.",
+        "opening_frame": "Establish the full context with a readable horizon and one quiet focal zone. Proposed context: Station.",
+        "camera_movement": "Arc gently toward the evidence zone; stop before revealing its annotation. R5 blocking direction: Wide setting or neutral production slate; small parallax arc toward cue marker for “Kittens swallow personnel”; pause for evidence, then allow explicit next.",
+        "hold_frame": "Keep a single visible marker and pause; no inferred character movement. Source focus: Kittens swallow personnel.",
+        "atmosphere": "Neutral ambience appropriate to a reviewed set; no film score.",
+        "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+        "exit_transition": "Companion observation gallery only; Next → w33-s6. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination). Never insert into recap chronology without editorial review.",
+        "build_requirements": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+        "source_links": [],
+        "next": "w33-s6",
+        "previous": "w33-s4",
+        "return": "w33",
+        "camera_blocking": {
+          "style": "Observation / context",
+          "duration_seconds": 4.5,
+          "easing": "smoothstep",
+          "lens_fov_deg": 47,
+          "keyframes": [
+            {
+              "time": 0,
+              "azimuth_rad": 0.65,
+              "elevation_rad": 0.42,
+              "distance_radius": 2.35,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 2.9250000000000003,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 4.5,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+          "reduced_motion": "Cut directly to final keyframe."
+        },
+        "shot_beats": [
+          {
+            "phase": "Establish",
+            "start": 0,
+            "end": 1.12
+          },
+          {
+            "phase": "Approach / focus",
+            "start": 1.12,
+            "end": 2.93
+          },
+          {
+            "phase": "Hold for visitor",
+            "start": 2.93,
+            "end": 4.5
+          }
+        ],
+        "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+        "camera_executable_status": "NOT_CERTIFIED_SEMANTIC_LOCATOR_OR_PATH",
+        "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+        "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+        "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+        "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+      },
+      "status": "CANDIDATE_REVIEW_REQUIRED",
+      "approval": "NONE",
+      "existingArtworkSha256": [],
+      "prompt": "Original provider prompt not retained; see worker-authored concept in the preserved source package."
+    }
+  ]
+}

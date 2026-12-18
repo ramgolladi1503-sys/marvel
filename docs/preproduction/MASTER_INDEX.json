@@ -7,19 +7,19 @@
     "paths": 205,
     "events": 2139,
     "panelSlots": 6417,
-    "eventsWithHeldImageCandidates": 1172,
+    "eventsWithHeldImageCandidates": 1174,
     "imageCandidateRecords": 1207,
-    "eventsWithoutIndexedImage": 967,
+    "eventsWithoutIndexedImage": 965,
     "neutralSlatesNotCountedAsArt": 901,
-    "eventsWithoutImageOrSlate": 52,
-    "manualEditorialReview": 41,
+    "eventsWithoutImageOrSlate": 50,
+    "manualEditorialReview": 39,
     "generationBlocked": 8,
     "safetyNoRetry": 3,
     "eventsWithNeutralTreatmentLink": 915,
     "approvedImages": 0,
     "approvedPanels": 0,
     "cameraCueEntries": 2139,
-    "eventsWith2DImageCropProposal": 498,
+    "eventsWith2DImageCropProposal": 500,
     "cameraProposedReviewRequired": 493,
     "cameraSourceClarificationRequired": 1646,
     "soundCueEntries": 2139,
@@ -36,11 +36,11 @@
   "sourceHashes": {
     "sourceAtlas": "0fd87e363cf4fa979a91b217783dd84f76c14e4e3deab9a96b0dddecbc072f45",
     "sceneContracts": "fc720a899f5af9b02560a5c980d8ee314e7e271931b19e1f16c804b65aae6ed0",
-    "cinematicIndex": "4f8f566606e5c2339b412ca0406aff0b36bd23403e1579e1b1fe5712785aa1d8",
-    "cinematicStoryboard": "8ff3f07cfc5f653f0bde017f9cb99ec63b7737e8d65e2abb13e7ff903e046c5f",
-    "cinematicDirector": "7cbfb5aca85883080647e5a784d07f8bc2c113a0f9459df1db7eeaa221d64f48",
+    "cinematicIndex": "bfe052aadefe3848fa00b519b7c6cabc5c47149699397309bf6b3c3fe79f009a",
+    "cinematicStoryboard": "ef0d8b258cb12bf5068d4c9de81a045b84f71eb078f9327a410a89cfbde22dd0",
+    "cinematicDirector": "dbfa8da702b3d662d7ec7c1070e2ab72c39f76c9c72d06591446ad1f9af10d0c",
     "neutralSlates": "ad35c1d7d7cf13f8307a4512b6eb92750b2693c22d8dcc33a5de739326758d92",
-    "artQueue": "19c60b515b826b40ba10d01c937ec6f91edb838c5b61cae6ea347ffe8cdbbb5c",
+    "artQueue": "1dc0aedaeaebaae348df6b676cb5b30eefddafab9ee99763e72f9fc21e26af83",
     "screenManifest": "a63c6860888d6d87961df273444c040645c5546eef97e2eccefc42537b78af46",
     "screenStudies": "bf90e2c72d77806bacec9c09ec93b0487f7eba149083251d5724f2496f4e6d75",
     "transitions": "98313afe2c5f5f6d68ee11f9da519464df147716ecbc89f4d9ea7d93c033f0d4"
@@ -48,18 +48,18 @@
   "artifacts": {
     "masterStoryboardMarkdown": {
       "path": "docs/preproduction/MASTER_STORYBOARD.md",
-      "sha256": "49d4ed9a2c421b644c4d28effb8d32a89c2ccba7c29c5277814398d4a356a517",
-      "bytes": 6848575
+      "sha256": "6d1da34e021eeb90b627c575747a6a9d4ce05b857daa719a3f872b129d058dd7",
+      "bytes": 6848632
     },
     "masterStoryboardJson": {
       "path": "docs/preproduction/MASTER_STORYBOARD.json",
-      "sha256": "2d383133963c7a13614c01e4f55d281381f28d89777be540f9f54f1355a7ae08",
-      "bytes": 17143839
+      "sha256": "710a966b9d6820998e70fb1a10636dc18fe772f6dd21cddc9f68bbccf79fe02e",
+      "bytes": 17147061
     },
     "masterStoryboardPdf": {
       "path": "docs/preproduction/MASTER_STORYBOARD.pdf",
-      "sha256": "49b42519cf251dfa2d2549189bb346fb9ee319dcce856945421e0e1492fb805b",
-      "bytes": 79902608
+      "sha256": "4dd66aa6f29d310618622977072bc9df497c74aa5f8f1ef2aca932f8ec259023",
+      "bytes": 79917000
     },
     "masterStoryboardHtml": {
       "path": "docs/preproduction/MASTER_STORYBOARD.html",
@@ -73,8 +73,8 @@
     },
     "cameraCues": {
       "path": "docs/preproduction/CAMERA_CUES.json",
-      "sha256": "c2154608ffc2edcae3b6fc84d4014f8634e82e54f29fd236e2f72f6c08b6eb29",
-      "bytes": 4025352
+      "sha256": "e1d1c66b0aedf5ab830693dba18b9a3f3542ff8142f3c79098fd92937169eea2",
+      "bytes": 4027163
     },
     "soundCues": {
       "path": "docs/preproduction/SOUND_CUES.json",
@@ -88,13 +88,13 @@
     },
     "status": {
       "path": "docs/preproduction/PREPRODUCTION_STATUS.md",
-      "sha256": "14e0676905820d408cbdba01a0694b5613970b1fc3f00e5436c23536824e7087",
+      "sha256": "a67bf29258dce120d3984401a61f2a4cd83734fea84656e30b25cafe3e2931dc",
       "bytes": 2854
     },
     "validation": {
       "path": "docs/preproduction/PREPRODUCTION_VALIDATION.json",
-      "sha256": "cfd4d683b2edda950f949a0355b12d468768ebdc37bf6b8670a5bc756fed5036",
-      "bytes": 14856
+      "sha256": "3697e7f281a6b4567d7f0ef2afd374a28167225e0cc97f9585810b1ec6b32187",
+      "bytes": 16653
     }
   },
   "policy": "Source- and rights-held artwork remains unapproved. This index does not claim production completion."

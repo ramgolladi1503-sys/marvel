@@ -2,7 +2,7 @@
 
 **Status: PASS structural validation; founder review and source/rights gates remain open. This is a private illustrated storyboard package, not the final website.**
 
-Checkpoint: `preprod/visual-wave-09-20261217` at `87cb4fef94f3ebec881169cbcd5a52ee092ea998`. Generated 2026-12-18T12:39:11+05:30.
+Checkpoint: `preprod/visual-wave-09-20261217` at `31dd77efb6e1a9da584782c1fec3afa9ead870c4`. Generated 2026-12-18T13:20:22+05:30.
 
 ## Coverage
 
@@ -11,16 +11,16 @@ Checkpoint: `preprod/visual-wave-09-20261217` at `87cb4fef94f3ebec881169cbcd5a52
 | Story paths | 205 |
 | Source event contracts | 2139 |
 | Required storyboard panel slots | 6417 |
-| Events with held image candidates | 1172 |
+| Events with held image candidates | 1174 |
 | Image candidate records, including alternatives | 1207 |
-| Events without indexed scene images | 967 |
+| Events without indexed scene images | 965 |
 | Separate neutral production slates; not scene art | 901 |
-| Events with neither scene image nor slate | 52 |
-| Manual editorial/source clarification | 41 |
+| Events with neither scene image nor slate | 50 |
+| Manual editorial/source clarification | 39 |
 | Explicitly blocked | 8 |
 | Safety no-retry | 3 |
 | Camera cue records | 2139 |
-| Events with bounded 2D crop proposals linked to held panel hashes | 498 |
+| Events with bounded 2D crop proposals linked to held panel hashes | 500 |
 | Camera proposals requiring review | 493 |
 | Camera cues requiring source clarification | 1646 |
 | Sound cue records | 2139 |
