@@ -1,0 +1,122 @@
+{
+  "scope": "Private candidates only. No source, rights or founder approval.",
+  "records": [
+    {
+      "eventId": "w5-s4",
+      "file": "w5-s4.png",
+      "sha256": "aa9618d980dee3085f2a3d5ce91b890b7c9f559d95323a9adc97940b7c57fc5e",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "source": {
+        "id": "w5-s4",
+        "unit": "w5",
+        "title": "Captain America: The First Avenger",
+        "kind": "observation",
+        "order": null,
+        "observation_index": 4,
+        "source_detail": "Steve performs for bond buyers",
+        "source_cue": "Stage",
+        "source_page": 15,
+        "plot_source": "https://en.wikipedia.org/wiki/Captain_America:_The_First_Avenger#Plot",
+        "location": "Stage",
+        "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+        "model_status": "BLOCKING_ONLY",
+        "primary_asset": "set_venue",
+        "related_props": [],
+        "other_associated_assets": [],
+        "manifest_asset_associations": [],
+        "preview": "qa/set_venue.png",
+        "visible_set_policy": "Provisional study set_venue; not an exact set. Preview in production mode only.",
+        "opening_frame": "Establish the full context with a readable horizon and one quiet focal zone. Proposed context: Stage.",
+        "camera_movement": "Arc gently toward the evidence zone; stop before revealing its annotation. R5 blocking direction: Wide setting or neutral production slate; small parallax arc toward cue marker for “Steve performs for bond buyers”; pause for evidence, then allow explicit next.",
+        "hold_frame": "Keep a single visible marker and pause; no inferred character movement. Source focus: Steve performs for bond buyers.",
+        "atmosphere": "Neutral ambience appropriate to a reviewed set; no film score.",
+        "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+        "exit_transition": "Companion observation gallery only; Next → w5-s5. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination). Never insert into recap chronology without editorial review.",
+        "build_requirements": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+        "source_links": [],
+        "next": "w5-s5",
+        "previous": "w5-s3",
+        "return": "w5",
+        "camera_blocking": {
+          "style": "Observation / context",
+          "duration_seconds": 4.5,
+          "easing": "smoothstep",
+          "lens_fov_deg": 47,
+          "keyframes": [
+            {
+              "time": 0,
+              "azimuth_rad": 0.65,
+              "elevation_rad": 0.42,
+              "distance_radius": 2.35,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 2.9250000000000003,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 4.5,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+          "reduced_motion": "Cut directly to final keyframe."
+        },
+        "shot_beats": [
+          {
+            "phase": "Establish",
+            "start": 0,
+            "end": 1.12
+          },
+          {
+            "phase": "Approach / focus",
+            "start": 1.12,
+            "end": 2.93
+          },
+          {
+            "phase": "Hold for visitor",
+            "start": 2.93,
+            "end": 4.5
+          }
+        ],
+        "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+        "camera_executable_status": "NOT_CERTIFIED_SEMANTIC_LOCATOR_OR_PATH",
+        "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+        "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+        "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+        "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+      },
+      "existingArtworkSha256": [
+        "d9efe5168658d07f4311cde449d68c6dff52281242cd67bf8305d0a7d792d761"
+      ],
+      "replacementReviewRequired": true,
+      "prompt": "One polished cinematic stylized 3D digital diorama storyboard still for private pre-production. Depict the source beat only: one anonymous, non-identifiable adult male-presenting performer on a simple provisional indoor stage, performing to a small seated audience of anonymous adults. Make the performance readable through an open expressive but non-specific stance and the simple stage/audience layout. The performer wears plain unmarked period-neutral clothing, with no recognizable costume, shield, or character likeness. Generic provisional venue, not an exact or verified location. No patriotic staging, flags of any country, national symbols, insignia, readable text, logos, weapons, watermark, or recognizable historical props. Horizontal wide elevated three-quarter view; floating circular cutaway platform with finely detailed miniature venue, crisp cyan and warm gold glowing rim edges, dramatic cyan/gold studio rim light, isolated on pure solid #050811 background, sharp focus, centered. Single image, no variants. Exact stage, wardrobe, identity and performance remain interpretive.",
+      "visualReview": null,
+      "limitations": "Exact stage, venue, wardrobe, performer identity/likeness and performance details remain interpretive; no canonical location or identity is asserted.",
+      "checkpoint": "loreverse-w5-s4-20261218",
+      "status": "CANDIDATE_REVIEW_REQUIRED",
+      "approval": "NONE"
+    }
+  ]
+}
