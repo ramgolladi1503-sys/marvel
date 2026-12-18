@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T11:26:03+05:30",
+  "generatedAt": "2026-12-18T11:42:02+05:30",
   "status": "PASS",
   "preproductionComplete": false,
   "acceptance": "FOUNDER_REVIEW_REQUIRED",
   "currentCheckpoint": {
     "branch": "preprod/visual-wave-09-20261217",
-    "commit": "74377603758bd28ebe7aa47d2d0cdd200c687d6b"
+    "commit": "05dfa23361626a2c8b53f1c0eaaf51ce98c14a2f"
   },
   "counts": {
     "paths": 205,
@@ -24,6 +24,7 @@
     "approvedImages": 0,
     "approvedPanels": 0,
     "cameraCueEntries": 2139,
+    "eventsWith2DImageCropProposal": 1170,
     "cameraProposedReviewRequired": 493,
     "cameraSourceClarificationRequired": 1646,
     "soundCueEntries": 2139,
@@ -77,8 +78,8 @@
     },
     "cameraCues": {
       "path": "docs/preproduction/CAMERA_CUES.json",
-      "sha256": "420bc0128628d832775d35c536360047e63daa87d1b9d6e62d8d130b40539a0b",
-      "bytes": 3610521
+      "sha256": "37fadfec54650170e85c39554146267e7567584abfcf45224a32cd2b1f07d979",
+      "bytes": 4770739
     },
     "soundCues": {
       "path": "docs/preproduction/SOUND_CUES.json",
@@ -151,6 +152,15 @@
       "status": "PASS",
       "evidence": {
         "invalidFields": 0,
+        "sample": []
+      }
+    },
+    "camera_image_proposals_match_held_panels": {
+      "status": "PASS",
+      "evidence": {
+        "proposals": 1170,
+        "expectedImageEvents": 1170,
+        "errors": 0,
         "sample": []
       }
     },

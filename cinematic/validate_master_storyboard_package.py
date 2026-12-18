@@ -197,6 +197,34 @@ def validate():
     record("camera_cues_have_required_fields", not camera_errors,
            {"invalidFields": len(camera_errors), "sample": camera_errors[:20]})
 
+    camera_proposal_errors = []
+    image_camera_proposals = 0
+    for eid, event in master_events.items():
+        candidates = event.get("assets", {}).get("imageCandidates", [])
+        cue = camera_events.get(eid, {})
+        proposal = cue.get("imageCameraProposal")
+        if candidates:
+            panel = next((p for p in event.get("assets", {}).get("storyboardPanels", [])
+                          if p.get("image") and p.get("imageSha256")), None)
+            if not proposal:
+                camera_proposal_errors.append(eid + ":missing-proposal")
+            elif (panel is None or proposal.get("image") != panel.get("image") or
+                  proposal.get("imageSha256") != panel.get("imageSha256")):
+                camera_proposal_errors.append(eid + ":panel-mismatch")
+            elif cue.get("movementType") != "2D_IMAGE_CROP_PROPOSAL":
+                camera_proposal_errors.append(eid + ":movement-type")
+            elif proposal.get("status") != "PROPOSED_REVIEW_REQUIRED":
+                camera_proposal_errors.append(eid + ":proposal-status")
+            elif event.get("readiness", {}).get("imageApproval") != "NOT_APPROVED":
+                camera_proposal_errors.append(eid + ":approval-state")
+            else:
+                image_camera_proposals += 1
+        elif proposal:
+            camera_proposal_errors.append(eid + ":proposal-without-image")
+    record("camera_image_proposals_match_held_panels", not camera_proposal_errors,
+           {"proposals": image_camera_proposals, "expectedImageEvents": image_candidate_events,
+            "errors": len(camera_proposal_errors), "sample": camera_proposal_errors[:20]})
+
     sound_errors = []
     for eid, cue in sound_events.items():
         for key in ("ambience", "sfx", "narration", "music", "timing", "transition", "reuse"):
@@ -418,6 +446,7 @@ def validate():
         "approvedImages": approved_images,
         "approvedPanels": approved_panels,
         "cameraCueEntries": len(camera_events),
+        "eventsWith2DImageCropProposal": image_camera_proposals,
         "cameraProposedReviewRequired": camera.get("counts", {}).get("proposedReviewRequired"),
         "cameraSourceClarificationRequired": camera.get("counts", {}).get("sourceClarificationRequired"),
         "soundCueEntries": len(sound_events),
@@ -489,13 +518,14 @@ Checkpoint: `{report['currentCheckpoint']['branch']}` at `{report['currentCheckp
 | Explicitly blocked | {c['generationBlocked']} |
 | Safety no-retry | {c['safetyNoRetry']} |
 | Camera cue records | {c['cameraCueEntries']} |
+| Events with bounded 2D crop proposals linked to held panel hashes | {c['eventsWith2DImageCropProposal']} |
 | Camera proposals requiring review | {c['cameraProposedReviewRequired']} |
 | Camera cues requiring source clarification | {c['cameraSourceClarificationRequired']} |
 | Sound cue records | {c['soundCueEntries']} |
 | Website screen states / transitions | {c['screens']} / {c['transitions']} |
 | Approved images / panels | {c['approvedImages']} / {c['approvedPanels']} |
 
-The current image queue has {c['eligibleImageJobs']} generation-ready jobs and {c['directionRequiredJobs']} direction-required jobs. {c['candidateHeldQueueRows']} queue rows are already held candidates; they are not counted as new event coverage. Unresolved source, safety and R15 slate-only restrictions were not bypassed. No additional image was counted as coverage in this batch; the w46-s4 revision was excluded after independent review and remains archived outside the index.
+The current image queue has {c['eligibleImageJobs']} generation-ready jobs and {c['directionRequiredJobs']} direction-required jobs. {c['candidateHeldQueueRows']} queue rows are already held candidates; they are not counted as new event coverage. Unresolved source, safety and R15 slate-only restrictions were not bypassed. The 2D crop proposals remain unapproved and apply only to the exact held panel image hashes; they do not imply camera or image acceptance.
 
 ## Deliverables
 

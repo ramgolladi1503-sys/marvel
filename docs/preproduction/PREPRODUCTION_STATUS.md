@@ -2,7 +2,7 @@
 
 **Status: PASS structural validation; founder review and source/rights gates remain open. This is a private illustrated storyboard package, not the final website.**
 
-Checkpoint: `preprod/visual-wave-09-20261217` at `74377603758bd28ebe7aa47d2d0cdd200c687d6b`. Generated 2026-12-18T11:26:03+05:30.
+Checkpoint: `preprod/visual-wave-09-20261217` at `05dfa23361626a2c8b53f1c0eaaf51ce98c14a2f`. Generated 2026-12-18T11:42:02+05:30.
 
 ## Coverage
 
@@ -20,13 +20,14 @@ Checkpoint: `preprod/visual-wave-09-20261217` at `74377603758bd28ebe7aa47d2d0cdd
 | Explicitly blocked | 8 |
 | Safety no-retry | 3 |
 | Camera cue records | 2139 |
+| Events with bounded 2D crop proposals linked to held panel hashes | 1170 |
 | Camera proposals requiring review | 493 |
 | Camera cues requiring source clarification | 1646 |
 | Sound cue records | 2139 |
 | Website screen states / transitions | 36 / 107 |
 | Approved images / panels | 0 / 0 |
 
-The current image queue has 0 generation-ready jobs and 0 direction-required jobs. 205 queue rows are already held candidates; they are not counted as new event coverage. Unresolved source, safety and R15 slate-only restrictions were not bypassed. No additional image was counted as coverage in this batch; the w46-s4 revision was excluded after independent review and remains archived outside the index.
+The current image queue has 0 generation-ready jobs and 0 direction-required jobs. 205 queue rows are already held candidates; they are not counted as new event coverage. Unresolved source, safety and R15 slate-only restrictions were not bypassed. The 2D crop proposals remain unapproved and apply only to the exact held panel image hashes; they do not imply camera or image acceptance.
 
 ## Deliverables
 
