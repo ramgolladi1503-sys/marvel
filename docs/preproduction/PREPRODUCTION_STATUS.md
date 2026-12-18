@@ -2,7 +2,7 @@
 
 **Status: PASS structural validation; founder review and source/rights gates remain open. This is a private illustrated storyboard package, not the final website.**
 
-Checkpoint: `preprod/visual-wave-09-20261217` at `618ca9ed220fa57048e6b6ddad002d52b9a812d4`. Generated 2026-12-18T14:54:29+05:30.
+Checkpoint: `preprod/visual-wave-09-20261217` at `9599ffdf74fd63abef072f3ef1c2a2eb01b19242`. Generated 2026-12-18T15:04:13+05:30.
 
 ## Coverage
 
@@ -31,7 +31,7 @@ Checkpoint: `preprod/visual-wave-09-20261217` at `618ca9ed220fa57048e6b6ddad002d
 | Website screen states / transitions | 36 / 107 |
 | Approved images / panels | 0 / 0 |
 
-The current image queue has 0 generation-ready jobs and 0 direction-required jobs. 208 queue rows are already held candidates; they are not counted as new event coverage. Unresolved source, safety and R15 slate-only restrictions were not bypassed. The 2D crop proposals remain unapproved and apply only to the exact held panel image hashes; they do not imply camera or image acceptance.
+The current image queue has 0 generation-ready jobs and 0 direction-required jobs. 213 queue rows are already held candidates; they are not counted as new event coverage. Unresolved source, safety and R15 slate-only restrictions were not bypassed. The 2D crop proposals remain unapproved and apply only to the exact held panel image hashes; they do not imply camera or image acceptance.
 
 ## Deliverables
 

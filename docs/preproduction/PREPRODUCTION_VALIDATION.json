@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T14:54:29+05:30",
+  "generatedAt": "2026-12-18T15:04:13+05:30",
   "status": "PASS",
   "preproductionComplete": false,
   "acceptance": "FOUNDER_REVIEW_REQUIRED",
   "currentCheckpoint": {
     "branch": "preprod/visual-wave-09-20261217",
-    "commit": "618ca9ed220fa57048e6b6ddad002d52b9a812d4"
+    "commit": "9599ffdf74fd63abef072f3ef1c2a2eb01b19242"
   },
   "counts": {
     "paths": 205,
@@ -35,12 +35,12 @@
     "screens": 36,
     "transitions": 107,
     "artQueue": {
-      "MANUAL_REVIEW": 1497,
-      "CANDIDATE_HELD": 208
+      "MANUAL_REVIEW": 1492,
+      "CANDIDATE_HELD": 213
     },
     "eligibleImageJobs": 0,
     "directionRequiredJobs": 0,
-    "candidateHeldQueueRows": 208
+    "candidateHeldQueueRows": 213
   },
   "sourceHashes": {
     "sourceAtlas": "0fd87e363cf4fa979a91b217783dd84f76c14e4e3deab9a96b0dddecbc072f45",
@@ -49,7 +49,7 @@
     "cinematicStoryboard": "c7380f9ea05797d7510beb93edd0953a3a077e7a2bb6bd02a77f8c3bfa3b538a",
     "cinematicDirector": "dbfa8da702b3d662d7ec7c1070e2ab72c39f76c9c72d06591446ad1f9af10d0c",
     "neutralSlates": "1ae2582e84390503810c7c38e3b5bfd1f9c634b59319f609713f5c2ebecb4ea7",
-    "artQueue": "c62277d865b6141c7e7391cae137137a117ee337ac844b26b54b78301e8809a1",
+    "artQueue": "67f1934240c7e34503e9ee8daf565403f8c1d7c610bb1301c3527883546bf617",
     "screenManifest": "a63c6860888d6d87961df273444c040645c5546eef97e2eccefc42537b78af46",
     "screenStudies": "bf90e2c72d77806bacec9c09ec93b0487f7eba149083251d5724f2496f4e6d75",
     "transitions": "98313afe2c5f5f6d68ee11f9da519464df147716ecbc89f4d9ea7d93c033f0d4"
@@ -72,7 +72,7 @@
     },
     "masterStoryboardPdf": {
       "path": "docs/preproduction/MASTER_STORYBOARD.pdf",
-      "sha256": "c69a71abf6308bb71c7d698033dce62c8fbb3d5fa0bcf7a0e92c69be0892f493",
+      "sha256": "0143cf3e099b1435922f6fd886d9c748ec0699f433b06cab845098b394ee0c48",
       "bytes": 72123338
     },
     "imageManifest": {
@@ -102,7 +102,7 @@
     },
     "pdfBuildEvidence": {
       "path": "docs/preproduction/MASTER_STORYBOARD_PDF_QA.json",
-      "sha256": "e561aa09dd37da3cb508faae7cc29026178de7b7078d8bb2861857056aa7c234",
+      "sha256": "2def8052848ec20f930b67ec1a6b28db1f3c831048aabab3c0a9097e3da87440",
       "bytes": 917
     }
   },
@@ -306,7 +306,7 @@
           "buildCommand": "python3 cinematic/build_master_storyboard_pdf.py",
           "renderTool": "Google Chrome headless --print-to-pdf",
           "fileBytes": 72123338,
-          "sha256": "c69a71abf6308bb71c7d698033dce62c8fbb3d5fa0bcf7a0e92c69be0892f493",
+          "sha256": "0143cf3e099b1435922f6fd886d9c748ec0699f433b06cab845098b394ee0c48",
           "pageCount": 3064,
           "sourceSnapshot": {
             "masterStoryboardSha256": "502a55a812a2d9d0fb2ad10a64bc4260a22503817d3b0aefbba7374aa14417d2",
