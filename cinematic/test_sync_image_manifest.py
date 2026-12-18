@@ -64,6 +64,48 @@ class ImageManifestSyncTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "file/hash invalid"):
                 render(csv_text([]), master, {"a": {"source": {"id": "a"}}}, {}, root=root)
 
+    def test_exact_fidelity_exclusion_is_retained_but_not_counted(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            old, new = root / "old.png", root / "new.png"
+            old.write_bytes(b"superseded image")
+            new.write_bytes(b"replacement image")
+            old_sha = hashlib.sha256(old.read_bytes()).hexdigest()
+            new_sha = hashlib.sha256(new.read_bytes()).hexdigest()
+            prior = {field: "" for field in FIELDS}
+            prior.update({"rowType": "ASSET", "eventId": "a", "assetType": "IMAGE_CANDIDATE",
+                          "assetPath": "old.png", "assetSha256": old_sha,
+                          "assetStatus": "HOLD_SOURCE_FIDELITY_REVIEW",
+                          "approvalStatus": "NOT_APPROVED", "countsAsImage": "true",
+                          "countsAsEventCoverage": "true"})
+            master = {"events": [{"eventId": "a", "pathIds": ["p"], "source": {"sourceEventText": "Beat"},
+                "assets": {"imageCandidates": [{"path": "new.png", "sha256": new_sha,
+                    "status": "HOLD_SOURCE_FIDELITY_REVIEW"}], "storyboardPanels": []}}]}
+            contracts = {"a": {"source": {"id": "a", "visible_set_policy": "Provisional study"}}}
+            exclusions = [{"eventId": "a", "image": "old.png", "sha256": old_sha}]
+            text, counts = render(csv_text([prior]), master, contracts, {}, exclusions, root=root)
+            rows = list(csv.DictReader(io.StringIO(text, newline="")))
+            archived = next(row for row in rows if row["assetPath"] == "old.png")
+            replacement = next(row for row in rows if row["assetPath"] == "new.png")
+            self.assertEqual(archived["assetType"], "EXCLUDED_FIDELITY")
+            self.assertEqual(archived["countsAsEventCoverage"], "false")
+            self.assertEqual(archived["approvalStatus"], "NOT_APPROVED")
+            self.assertEqual(replacement["assetType"], "IMAGE_CANDIDATE")
+            self.assertEqual(counts["excludedCandidatesRetained"], 1)
+
+    def test_fidelity_exclusion_identity_mismatch_fails_closed(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            image = root / "old.png"
+            image.write_bytes(b"old")
+            digest = hashlib.sha256(image.read_bytes()).hexdigest()
+            prior = {field: "" for field in FIELDS}
+            prior.update({"rowType": "ASSET", "eventId": "a", "assetType": "IMAGE_CANDIDATE",
+                          "assetPath": "old.png", "assetSha256": digest})
+            exclusion = [{"eventId": "other", "image": "old.png", "sha256": digest}]
+            with self.assertRaisesRegex(ValueError, "Fidelity exclusion identity mismatch"):
+                render(csv_text([prior]), {"events": []}, {}, {}, exclusion, root=root)
+
 
 if __name__ == "__main__":
     unittest.main()

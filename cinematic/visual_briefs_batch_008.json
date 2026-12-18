@@ -39,12 +39,35 @@
       "eventId": "w4-5",
       "sourcePage": 14,
       "sourceDetailSha256": "ccd8f1169c5f022ab7c6393643702c440053c84bf9f1c57b6bd5ee2e3a2b2617",
-      "status": "MANUAL_REVIEW",
-      "beat": null,
-      "composition": null,
-      "camera": null,
-      "interaction": null,
-      "soundOrReviewReason": "Source location needs verification after sampled semantic QA. Editorial review required."
+      "status": "DIRECTION_PROPOSAL",
+      "beat": "A symbolic identity study: Loki confronts the truth of his biological origin.",
+      "composition": "Do not place the event in Jotunheim. R15 explicitly treats that anchor as contextual and asks for a neutral identity study. On a sparse, abstract circular stage, show a dark-haired adult figure and an older regal figure separated by a thin reflective frost-glass plane. A cool-blue lineage reflection appears behind the younger figure, distinct from him and from the elder; no literal vault, casket, architecture, text, insignia, weapons, or film-specific blocking. Symbolic, not a canonical frame.",
+      "camera": "Still, wide three-quarter view with the full floating platform visible. No orbit, parallax, or implied travel.",
+      "interaction": "Keep the existing R15 Identity reveal and w4-6 next link; this visual brief does not change story navigation.",
+      "soundOrReviewReason": "Source-location ambiguity resolved for a symbolic treatment only. The R15 Jotunheim asset remains contextual, not the event set. The screenplay text supports the parentage reveal in a Vault sequence, but this image intentionally asserts no exact location or final-film shot. Exact likeness, rights, and founder approval remain unresolved.",
+      "manualReviewResolution": {
+        "previousStatus": "MANUAL_REVIEW",
+        "previousReason": "Source location needs verification after sampled semantic QA. Editorial review required.",
+        "reviewer": "Codex visual pre-production source review",
+        "reviewDate": "2026-12-18",
+        "decision": "SYMBOLIC_IDENTITY_STUDY_ALLOWED",
+        "evidence": [
+          {
+            "url": "https://thescriptsavant.com/movies/Thor.pdf#page=61",
+            "finding": "The screenplay text places the parentage-reveal exchange in a Vault sequence; this is used only to reject a literal Jotunheim staging, not to claim a final-film frame."
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Thor_(film)#Plot",
+            "finding": "Plot summary identifies Loki as Laufey’s biological son adopted by Odin."
+          }
+        ],
+        "unresolved": [
+          "exact final-film staging",
+          "canonical character likeness",
+          "rights review",
+          "founder approval"
+        ]
+      }
     },
     {
       "eventId": "w4-6",

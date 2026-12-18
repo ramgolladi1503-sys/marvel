@@ -35,6 +35,11 @@ for manifest in sorted((OUT / 'cinematic-art').rglob('provenance.json')):
             raise ValueError('Artwork path escapes project')
         relative = str(path.relative_to(ROOT))
         actual = cache.digest(path) if path.is_file() and relative not in blocked_paths else None
+        if relative in exclusions:
+            exclusion = exclusions[relative]
+            if actual != exclusion['sha256'] or entry.get('eventId') != exclusion['eventId']:
+                raise ValueError('Fidelity exclusion identity changed: ' + relative)
+            continue
         reason = None
         if relative in blocked_paths:
             reason = 'BLOCKED_PATH'
@@ -48,11 +53,6 @@ for manifest in sorted((OUT / 'cinematic-art').rglob('provenance.json')):
             reason = 'FLAG_REVIEW_PENDING'
         if reason:
             issues.append({'file': relative, 'issue': reason})
-            continue
-        if relative in exclusions:
-            exclusion = exclusions[relative]
-            if actual != exclusion['sha256'] or entry.get('eventId') != exclusion['eventId']:
-                raise ValueError('Fidelity exclusion identity changed: ' + relative)
             continue
         image_digest, size = cache.image(path)
         if image_digest != actual:

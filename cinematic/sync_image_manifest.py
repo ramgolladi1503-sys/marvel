@@ -13,6 +13,7 @@ ROOT = Path(__file__).resolve().parents[1]
 MANIFEST = ROOT / "docs/preproduction/IMAGE_MANIFEST.csv"
 MASTER = ROOT / "docs/preproduction/MASTER_STORYBOARD.json"
 CONTRACTS = ROOT / "data/R15_scene_contracts.json"
+EXCLUSIONS = ROOT / "cinematic/fidelity_exclusions.json"
 SOURCE_HASH_PATHS = (
     "data/R15_scene_contracts.json",
     "docs/preproduction/CINEMATIC_INDEX.json",
@@ -25,7 +26,7 @@ def sha(data: bytes) -> str:
 
 
 def render(manifest_text: str, master: dict, contracts: dict, source_hashes: dict,
-           root: Path = ROOT) -> tuple[str, dict]:
+           exclusions: list[dict] | None = None, root: Path = ROOT) -> tuple[str, dict]:
     reader = csv.DictReader(io.StringIO(manifest_text, newline=""))
     fields = reader.fieldnames
     if not fields:
@@ -41,10 +42,12 @@ def render(manifest_text: str, master: dict, contracts: dict, source_hashes: dic
             candidates[key] = (event, asset)
 
     candidate_events = {eid for eid, _, _ in candidates}
+    excluded_by_path = {row["image"]: row for row in (exclusions or [])}
     kept = []
     existing = set()
     changed_policy = 0
     removed_stale_missing = 0
+    excluded_candidates = 0
     for row in rows:
         eid = row.get("eventId")
         if (row.get("rowType") == "EVENT" and row.get("assetType") == "MISSING_IMAGE"
@@ -53,6 +56,20 @@ def render(manifest_text: str, master: dict, contracts: dict, source_hashes: dic
             continue
         if row.get("assetType") == "IMAGE_CANDIDATE":
             key = (eid, row.get("assetPath"), row.get("assetSha256"))
+            exclusion = excluded_by_path.get(row.get("assetPath"))
+            if exclusion:
+                if (exclusion.get("eventId") != eid or
+                        exclusion.get("sha256") != row.get("assetSha256")):
+                    raise ValueError(f"Fidelity exclusion identity mismatch: {eid}")
+                row["assetType"] = "EXCLUDED_FIDELITY"
+                row["assetStatus"] = "EXCLUDED_FIDELITY"
+                row["reviewStatus"] = "VISUAL_FIDELITY_EXCLUDED"
+                row["approvalStatus"] = "NOT_APPROVED"
+                row["countsAsImage"] = "false"
+                row["countsAsEventCoverage"] = "false"
+                excluded_candidates += 1
+                kept.append(row)
+                continue
             existing.add(key)
             source = contracts.get(eid, {}).get("source", {})
             slate_only = str(source.get("visible_set_policy") or "").strip().lower().startswith(
@@ -103,7 +120,8 @@ def render(manifest_text: str, master: dict, contracts: dict, source_hashes: dic
     writer.writerows(kept)
     return output.getvalue(), {"candidateLinks": len(candidates), "added": added,
                                "removedStaleMissingRows": removed_stale_missing,
-                               "policyRowsCorrected": changed_policy}
+                               "policyRowsCorrected": changed_policy,
+                               "excludedCandidatesRetained": excluded_candidates}
 
 
 def main() -> None:
@@ -115,8 +133,9 @@ def main() -> None:
     original = MANIFEST.read_text(encoding="utf-8")
     master = json.loads(MASTER.read_text(encoding="utf-8"))
     contracts = json.loads(CONTRACTS.read_text(encoding="utf-8"))
+    exclusions = json.loads(EXCLUSIONS.read_text(encoding="utf-8"))
     source_hashes = {name: sha((ROOT / name).read_bytes()) for name in SOURCE_HASH_PATHS}
-    output, counts = render(original, master, contracts, source_hashes)
+    output, counts = render(original, master, contracts, source_hashes, exclusions)
     if args.check:
         if output != original:
             raise SystemExit("Image manifest is stale; review incremental changes, then run --write")
