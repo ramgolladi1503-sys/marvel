@@ -3,7 +3,7 @@
 **Private pre-production proposal. Images and panels are not approved.**
 
 Coverage: 2139 indexed events across 205 paths.
-Events with image candidates: 1180; with storyboard panels: 2139; approved: 0.
+Events with image candidates: 1181; with storyboard panels: 2139; approved: 0.
 
 Each event row preserves source text, timeline placement, character/asset references, held image candidates, camera/sound direction, visitor interaction, transition and unresolved gates. Narrative reveal uses only the verbatim source event detail after title permission.
 
@@ -223,13 +223,13 @@ All scene details below come from the linked source contracts. Source event text
 
 - **Source beat/context:** Convoy ambush wounds Tony Location as supplied: Afghanistan road / convoy; build a location-specific roadside set, not the generic airfield.
 - **Source locator:** [https://en.wikipedia.org/wiki/Iron_Man_(2008_film)#Plot](https://en.wikipedia.org/wiki/Iron_Man_(2008_film)#Plot) · page 11 · unit `w1`. No film timecode is asserted.
-- **Image:** No indexed image candidate; see source policy and unresolved dependencies. Coverage exception: `MANUAL_CLARIFICATION_REQUIRED`. No neutral slate linked.
+- **Image:** HOLD_SOURCE_FIDELITY_REVIEW — `docs/preproduction/cinematic-art/generated-20261218-opening/diorama/w1-1-convoy-aftermath.png` (file present) Coverage exception: `NONE`. No neutral slate linked.
 - **Camera:** start `{"time":0,"azimuth_rad":0.65,"elevation_rad":0.42,"distance_radius":2.35,"target_normalized":[0,0,0]}`; move After explicit reveal, hold a quiet wide frame on damaged equipment and an injury evidence marker; do not stage a combat reenactment.; end `{"time":4.5,"azimuth_rad":0.25,"elevation_rad":0.24,"distance_radius":1.65,"target_normalized":[0,0,0]}`; duration 4.5 s; contract `data/R15_scene_contracts.json#w1-1`
 - **Sound:** Neutral ambience appropriate to a reviewed set; no film score. Asset/cue: `{'direction': 'Neutral ambience appropriate to a reviewed set; no film score.', 'audio_asset': None, 'default': 'silent', 'rights': 'original or cleared only', 'mix': 'voice optional; no autoplay'}` (sound remains off by default unless linked cue specifies otherwise).
 - **Visitor action / transition:** Select the injury marker to understand why the device matters; cut to the cave on Next. Transition: Next → w1-2. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination).. Previous `none`; next `w1-2`.
 - **Branches:** w1-2 (contributes_to; gate current_title_permission), w3-1 (cross_story_editorial; gate independent_title_permission).
 - **Continuity:** Keep this source unit distinct; no inferred cross-continuity merge. Character/asset state: `{"statePolicy":"No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.","characterReferences":[],"presenceConclusion":"NO_EVENT_LEVEL_CHARACTER_PRESENCE_ESTABLISHED","primaryAssetId":"set_airport","relatedProps":[],"associatedAssets":["afghanistan_cave"],"identityAndStateCertification":"NOT_ESTABLISHED_BY_THIS_BIBLE"}`.
-- **Readiness:** `ART_UNBUILT`; image exception `MANUAL_CLARIFICATION_REQUIRED`; image approval `NOT_APPROVED`; release `NOT_READY`. Unresolved: Provisional study set_airport; not an exact set. Preview in production mode only.; Roadside set and damaged equipment; airport study is not the location.; Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.; Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata..
+- **Readiness:** `ART_SOURCE_HOLD`; image exception `None`; image approval `NOT_APPROVED`; release `NOT_READY`. Unresolved: Provisional study set_airport; not an exact set. Preview in production mode only.; Roadside set and damaged equipment; airport study is not the location.; Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.; Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata..
 
 ### `w1-2` · Iron Man (2008 film) · recap, recap order 2
 

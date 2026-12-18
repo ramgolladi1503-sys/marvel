@@ -4,11 +4,11 @@
   "buildCommand": "python3 cinematic/build_master_storyboard_pdf.py",
   "renderTool": "Google Chrome headless --print-to-pdf",
   "pypdfVersion": "6.16.2",
-  "fileBytes": 79965774,
-  "sha256": "ce6eb384846c56d5cb4562ed2f300ec11874fd2864a705a7f765dfd3f07a923c",
+  "fileBytes": 79976983,
+  "sha256": "b62abf4b86d59cce6c17d5ed2c5056a1bf30c68e687e58e2676cc931be71e60a",
   "pageCount": 4382,
   "sourceSnapshot": {
-    "masterStoryboardSha256": "39b0b68ba7f184b77efac199ce5edff1dd6c961b4f6ade3c67ac8ea1edc9a3b2",
+    "masterStoryboardSha256": "a71558ca60deb14ef49d2059d6fea63ddfb1208202b26ab3ea4d9f854cf2cffb",
     "paths": 205,
     "events": 2139
   },
@@ -23,28 +23,28 @@
     "screen36Found": true,
     "all36ScreenAppendixLabelsPresent": true,
     "all107TransitionIdsPresent": true,
-    "safetyRejectedEventPresent": true,
-    "safetyRejectedEventLabel": true,
-    "w1-2SourceCaptionPresent": true,
-    "w1-2SourceImageOnPage5": true
+    "w1_1SourceCaptionPresent": true,
+    "w1_2SourceCaptionPresent": true
   },
   "imageChecks": {
-    "uniqueRenderedThumbnailInputs": 1252,
-    "newW1_2ImageEmbedded": true,
-    "newW1_2ImagePage": 5,
-    "newW1_2ImageDecoded": true,
-    "newW1_2ImageFormat": "JPEG",
-    "newW1_2ImageSize": [
+    "uniqueRenderedThumbnailInputs": 1253,
+    "w1_1ImageEmbedded": true,
+    "w1_1ImagePage": 3,
+    "w1_1ImageDecoded": true,
+    "w1_1ImageFormat": "JPEG",
+    "w1_1ImageSize": [
       360,
       203
     ],
-    "note": "PDF rebuilt with Google Chrome headless; pypdf extracted the w1-2 page image and Pillow decoded it."
+    "w1_2ImageEmbedded": true,
+    "w1_2ImagePage": 5,
+    "w1_2ImageDecoded": true,
+    "note": "Full PDF text extraction verified all 36 screen labels and 107 transition IDs. New w1-1 and w1-2 page images were extracted and decoded with Pillow."
   },
   "limitations": [
     "No approval is represented; source details remain permission-gated.",
     "901 neutral slate treatments are labeled not event artwork and review required.",
     "PDF thumbnail resolution is at most 360x220; full assets remain linked in source records.",
-    "Full document text extraction verified all 36 screen labels and 107 transition IDs.",
     "Camera, sound, rights, likeness clearance, canonical visual fidelity, and release readiness remain unresolved."
   ]
 }
