@@ -1,0 +1,112 @@
+{
+  "reviewId": "held-art-fullres-20261218-stark-w1-w2-qa",
+  "inspectionMethod": "Individual full-resolution inspection; local SHA-256 and dimensions verified against CINEMATIC_ART_MAP; R15 source detail and visible-set policy checked.",
+  "records": [
+    {
+      "eventId": "w1-s6",
+      "source": {
+        "detail": "Icing disrupts Stane’s suit",
+        "location": "Rooftop",
+        "page": 11,
+        "visibleSetPolicy": "Provisional study set_street; not an exact set. Preview in production mode only."
+      },
+      "image": {
+        "path": "docs/preproduction/cinematic-art/stark/diorama/w1-s6-horizontal.png",
+        "sha256": "ef8b79e7b826808d9fbfb4005b6c2b38b79f89824f58f90d7795e09f7a55e091",
+        "dimensions": [
+          1672,
+          941
+        ]
+      },
+      "visualObservation": "Floating circular diorama of an empty rooftop with HVAC equipment at night; no characters or suit disruption is depicted. No flags/national symbols, readable text, or logos observed. The source event’s defining interaction is absent.",
+      "flagSymbolTextLogoReview": "PASS: no flag, national symbol, readable text, or logo observed at full resolution.",
+      "sourceFidelityRecommendation": "EXCLUDE_SOURCE_ACTION_ABSENT",
+      "approval": "NONE"
+    },
+    {
+      "eventId": "w1-s7",
+      "source": {
+        "detail": "Pepper frames the old reactor",
+        "location": "Workshop; framed old reactor",
+        "page": 11,
+        "visibleSetPolicy": "Existing environment/asset study stark_workshop; event-specific staging, continuity and locator require review."
+      },
+      "image": {
+        "path": "docs/preproduction/cinematic-art/stark/diorama/w1-s7-horizontal.png",
+        "sha256": "1f01839073e78c3cccbe8f4723bbbd5ee2843a61611acad60642d6ea0fd57b3d",
+        "dimensions": [
+          1672,
+          941
+        ]
+      },
+      "visualObservation": "Stylized workshop diorama with two adults observing a framed circular blue device on a table. This could suggest a person framing an old reactor, but the source detail and exact staging are not clear enough to verify. No flags/national symbols, readable text, or logos observed.",
+      "flagSymbolTextLogoReview": "PASS: no flag, national symbol, readable text, or logo observed at full resolution.",
+      "sourceFidelityRecommendation": "KEEP_HELD_FOR_SOURCE_FIDELITY_REVIEW",
+      "approval": "NONE"
+    },
+    {
+      "eventId": "w2-1",
+      "source": {
+        "detail": "Banner hides in Brazil",
+        "location": "Location not supplied in source beat",
+        "page": 12,
+        "visibleSetPolicy": "Neutral production slate only; no location geometry or camera path asserted."
+      },
+      "image": {
+        "path": "docs/preproduction/cinematic-art/stark/diorama/w2-1-horizontal.png",
+        "sha256": "3c52375ceb4f80acf2e6c60e65f58f8c9e173e2e5a78a28935eab02e7c492943",
+        "dimensions": [
+          1672,
+          941
+        ]
+      },
+      "visualObservation": "Generic rooftop city scene with a single adult figure and skyline; no hiding action is shown. No flags/national symbols, readable text, or logos observed. The R15 source contract requires a neutral production slate and forbids asserting location geometry.",
+      "flagSymbolTextLogoReview": "PASS: no flag, national symbol, readable text, or logo observed at full resolution.",
+      "sourceFidelityRecommendation": "EXCLUDE_R15_NEUTRAL_SLATE_ONLY",
+      "approval": "NONE"
+    },
+    {
+      "eventId": "w2-2",
+      "source": {
+        "detail": "Blood contaminates a bottle",
+        "location": "Location not supplied in source beat",
+        "page": 12,
+        "visibleSetPolicy": "Neutral production slate only; no location geometry or camera path asserted."
+      },
+      "image": {
+        "path": "docs/preproduction/cinematic-art/stark/diorama/w2-2-horizontal.png",
+        "sha256": "199aa96c18dd52e80bc5ff0bc40634e6c8cf22ef23a3c935821c25d5afa63065",
+        "dimensions": [
+          1672,
+          941
+        ]
+      },
+      "visualObservation": "Industrial bottling line with a worker and green bottles; no bottle contamination cue is visible. No flags/national symbols, readable text, or logos observed. The R15 source contract requires a neutral production slate and forbids asserting location geometry.",
+      "flagSymbolTextLogoReview": "PASS: no flag, national symbol, readable text, or logo observed at full resolution.",
+      "sourceFidelityRecommendation": "EXCLUDE_R15_NEUTRAL_SLATE_ONLY",
+      "approval": "NONE"
+    },
+    {
+      "eventId": "w2-3",
+      "source": {
+        "detail": "Ross traces Banner",
+        "location": "Location not supplied in source beat",
+        "page": 12,
+        "visibleSetPolicy": "Neutral production slate only; no location geometry or camera path asserted."
+      },
+      "image": {
+        "path": "docs/preproduction/cinematic-art/stark/diorama/w2-3-horizontal.png",
+        "sha256": "daf2e549eed1479b045ddde6e3ebd64484500729705f7cdc717a8ad795fa2a20",
+        "dimensions": [
+          1672,
+          941
+        ]
+      },
+      "visualObservation": "Office conversation across a desk between two adults; no records, map, or tracing activity is visible. No flags/national symbols, readable text, or logos observed. The R15 source contract requires a neutral production slate and forbids asserting location geometry.",
+      "flagSymbolTextLogoReview": "PASS: no flag, national symbol, readable text, or logo observed at full resolution.",
+      "sourceFidelityRecommendation": "EXCLUDE_R15_NEUTRAL_SLATE_ONLY",
+      "approval": "NONE"
+    }
+  ],
+  "limitations": "Advisory review only. This review does not establish likeness/canonical accuracy or authorize production use and does not change statuses."
+}

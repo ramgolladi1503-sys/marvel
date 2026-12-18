@@ -1,0 +1,91 @@
+{
+  "reportId": "held-art-fullres-20261218-w1-observations",
+  "reviewScope": "Five exact mapped candidates individually inspected at full resolution. Each file hash and dimensions verified against current art map. Report makes recommendations only; no statuses, provenance, seals, or source assets changed.",
+  "records": [
+    {
+      "eventId": "w1-s1",
+      "sourceDetail": "Rhodey accepts an award for the absent Tony",
+      "sourcePage": 11,
+      "location": "Casino",
+      "visibleSetPolicy": "Provisional study set_venue; not an exact set. Preview in production mode only.",
+      "imagePath": "docs/preproduction/cinematic-art/stark/diorama/w1-s1-horizontal.png",
+      "sha256": "677ad8962e2b415da849329ec58783c604ad3b79da5a00e97f9f99b69e62fff0",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "observation": "Floating diorama depicts a formal casino-style award ceremony: two adult men exchange a small award at a podium while guests applaud. No flags or national symbols, logos, or readable text observed. The award handoff broadly fits Rhodey accepting an award for absent Tony, but Tony’s absence, exact venue, identities, and uniform details are not established.",
+      "sourceFidelityRecommendation": "KEEP_HELD: broad source correspondence; venue is provisional and character/wardrobe details require review.",
+      "flagSymbolReview": "PASS: no flags or national symbols observed; no readable text/logos observed. Uniform insignia/pattern details noted as non-verified where applicable.",
+      "approval": "NONE"
+    },
+    {
+      "eventId": "w1-s2",
+      "sourceDetail": "Pepper replaces Tony’s chest device",
+      "sourcePage": 11,
+      "location": "Workshop; reactor replacement",
+      "visibleSetPolicy": "Existing environment/asset study stark_workshop; event-specific staging, continuity and locator require review.",
+      "imagePath": "docs/preproduction/cinematic-art/stark/diorama/w1-s2-horizontal.png",
+      "sha256": "816084fc5850578e74b1149291cd8f905839204780f610e27f3fd6e8cf35d6a2",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "observation": "Workshop diorama shows a woman standing and gesturing while a man sits on a bench. No chest device or replacement action is visible. No flag, national symbol, logo, or readable text observed. Workshop is plausible under R15 provisional environment policy, but defining action is absent.",
+      "sourceFidelityRecommendation": "EXCLUDE: essential device replacement action is absent.",
+      "flagSymbolReview": "PASS: no flags or national symbols observed; no readable text/logos observed. Uniform insignia/pattern details noted as non-verified where applicable.",
+      "approval": "NONE"
+    },
+    {
+      "eventId": "w1-s3",
+      "sourceDetail": "Tony tests boot thrust",
+      "sourcePage": 11,
+      "location": "Garage / workshop",
+      "visibleSetPolicy": "Existing environment/asset study stark_workshop; event-specific staging, continuity and locator require review.",
+      "imagePath": "docs/preproduction/cinematic-art/stark/diorama/w1-s3-horizontal.png",
+      "sha256": "c11d9f5a83a6748708a5eed39815c57fc92a9e2e5a5949025da8de6d8363e9dd",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "observation": "Empty modern garage/workshop with cabinets, windows and a coastal view; no person, armor boot, or thrust test is depicted. No flags, national symbols, logos, or readable text observed.",
+      "sourceFidelityRecommendation": "EXCLUDE: essential character and boot-thrust test action are absent.",
+      "flagSymbolReview": "PASS: no flags or national symbols observed; no readable text/logos observed. Uniform insignia/pattern details noted as non-verified where applicable.",
+      "approval": "NONE"
+    },
+    {
+      "eventId": "w1-s4",
+      "sourceDetail": "Tony identifies hostile targets among civilians",
+      "sourcePage": 11,
+      "location": "Gulmira",
+      "visibleSetPolicy": "Neutral production slate only; no location geometry or camera path asserted.",
+      "imagePath": "docs/preproduction/cinematic-art/stark/diorama/w1-s4-horizontal.png",
+      "sha256": "496187679d38d5cae3f34872419cc7e647e855115a15b54fafccef66b3847f62",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "observation": "Detailed village street with civilians, market stalls and mountain backdrop; Tony and any target-identification cue are absent. No flag or national symbol observed; textiles show patterns, not identifiable national emblems. No readable text or logos observed. R15 requires neutral production slate only for Gulmira.",
+      "sourceFidelityRecommendation": "EXCLUDE: source-defining action absent and violates neutral-production-slate-only policy.",
+      "flagSymbolReview": "PASS: no flags or national symbols observed; no readable text/logos observed. Uniform insignia/pattern details noted as non-verified where applicable.",
+      "approval": "NONE"
+    },
+    {
+      "eventId": "w1-s5",
+      "sourceDetail": "Stane lifts a car",
+      "sourcePage": 11,
+      "location": "Freeway",
+      "visibleSetPolicy": "Provisional study set_street; not an exact set. Preview in production mode only.",
+      "imagePath": "docs/preproduction/cinematic-art/stark/diorama/w1-s5-horizontal.png",
+      "sha256": "521e30720589a9f510f1e13459884c56dd0d140ceab71934bf14c54c68bd5d99",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "observation": "Freeway diorama shows a single sedan driving on an elevated road at sunset; no person lifting or otherwise raising the car is depicted. No flags, national symbols, logos, or readable text observed.",
+      "sourceFidelityRecommendation": "EXCLUDE: source-defining car-lifting action and Stane are absent.",
+      "flagSymbolReview": "PASS: no flags or national symbols observed; no readable text/logos observed. Uniform insignia/pattern details noted as non-verified where applicable.",
+      "approval": "NONE"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "reviewer": "/root/opening_hold_review_a",
+  "reviewType": "full-resolution pixel inspection; current R15 policy and exact mapped asset checked",
+  "generatedAt": "2026-12-18",
+  "records": [
+    {
+      "eventId": "w1-4",
+      "sourceDetail": "Tony secretly builds armour",
+      "sourceLocation": "Afghanistan \u00b7 Captivity cave",
+      "visibleSetPolicy": "Existing environment/asset study afghanistan_cave; event-specific staging, continuity and locator require review.",
+      "image": "docs/preproduction/cinematic-art/stark/diorama/w1-4-horizontal.png",
+      "sha256": "1a5058396562ff9fa9f6e1e417d51c2ab1065150fc60436ad3550f616d1d9727",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "observed": "R15 permits only the existing provisional Afghanistan captivity cave study. Image shows an adult seated alone at a rough table reading or writing in a book inside a cave; no armor fabrication, tools, or assembly action is visible. No flag or national symbol observed; no legible text/logo.",
+      "recommendation": "EXCLUDE",
+      "rationale": "The defining source action \u201csecretly builds armour\u201d is absent; the book-reading pose does not depict armor construction.",
+      "flagReview": "PASS_NO_FLAG_OR_NATIONAL_SYMBOL_OBSERVED",
+      "approval": "NONE"
+    },
+    {
+      "eventId": "w1-6",
+      "sourceDetail": "Tony escapes",
+      "sourceLocation": "Afghanistan \u00b7 Captivity cave",
+      "visibleSetPolicy": "Existing environment/asset study afghanistan_cave; event-specific staging, continuity and locator require review.",
+      "image": "docs/preproduction/cinematic-art/stark/diorama/w1-6-horizontal.png",
+      "sha256": "1f140d88108cd60d5b2520219fd6a39cf360fc0deaf060d732c9d756a9053675",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "observed": "R15 permits only the existing provisional Afghanistan captivity cave study. Image shows an adult standing with back to camera at the cave mouth looking out toward a mountainous landscape, consistent with an escape/departure beat. No flag/national symbol, logo, or readable text observed.",
+      "recommendation": "KEEP_HELD",
+      "rationale": "Escape/departure is broadly conveyed; exact action, geography, identity, and continuity remain unverified.",
+      "flagReview": "PASS_NO_FLAG_OR_NATIONAL_SYMBOL_OBSERVED",
+      "approval": "NONE"
+    },
+    {
+      "eventId": "w1-8",
+      "sourceDetail": "Pepper uncovers Stane\u2019s deals",
+      "sourceLocation": "Location not supplied in source beat",
+      "visibleSetPolicy": "Neutral production slate only; no location geometry or camera path asserted.",
+      "image": "docs/preproduction/cinematic-art/stark/diorama/w1-8-horizontal.png",
+      "sha256": "341a93906a45eae7df7fa0d2d7f8018ebbcf691d54e89323f665a44f8e79a636",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "observed": "R15 visible-set policy requires a neutral production slate only and forbids location geometry/camera-path claims. Image depicts a specific modern office with a woman reviewing a document; no deals/evidence content is legible. No flags/national symbols, logos or readable text observed.",
+      "recommendation": "EXCLUDE",
+      "rationale": "Scene geometry violates the neutral-slate-only policy, and the source action \u201cuncovers Stane\u2019s deals\u201d is not established.",
+      "flagReview": "PASS_NO_FLAG_OR_NATIONAL_SYMBOL_OBSERVED",
+      "approval": "NONE"
+    },
+    {
+      "eventId": "w1-9",
+      "sourceDetail": "Stane steals the reactor",
+      "sourceLocation": "Setting unresolved; isolated artifact insert only",
+      "visibleSetPolicy": "Isolated artifact study arc_reactor; do not claim scene setting.",
+      "image": "docs/preproduction/cinematic-art/stark/diorama/w1-9-horizontal.png",
+      "sha256": "6400ec1ac3a74b060c4bc943f85c88bb8e31bec22196af39d8dd26d0311aabdb",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "observed": "R15 policy allows an isolated artifact study of the arc reactor and explicitly says not to claim a scene setting. Image instead depicts a detailed dark office, open empty presentation case, desk and a silhouetted person in a doorway; no reactor is visible. No flag/national symbol, logo or readable text observed.",
+      "recommendation": "EXCLUDE",
+      "rationale": "The required artifact is absent and unsupported scene setting is asserted, contrary to the isolated-artifact-only policy.",
+      "flagReview": "PASS_NO_FLAG_OR_NATIONAL_SYMBOL_OBSERVED",
+      "approval": "NONE"
+    },
+    {
+      "eventId": "w1-10",
+      "sourceDetail": "Pepper overloads the plant",
+      "sourceLocation": "Location not supplied in source beat",
+      "visibleSetPolicy": "Neutral production slate only; no location geometry or camera path asserted.",
+      "image": "docs/preproduction/cinematic-art/stark/diorama/w1-10-horizontal.png",
+      "sha256": "62b298f578121f9cb73ac850aa1945719760cccf1e5bedde18be3b3feda0d83a",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "observed": "R15 visible-set policy requires a neutral production slate only and forbids location geometry/camera-path claims. Image depicts a detailed modern office with a woman looking down at an open folder/desk; no plant overload, reactor plant, controls, or action is visible. No flags/national symbols, logos or readable text observed.",
+      "recommendation": "EXCLUDE",
+      "rationale": "Scene geometry is forbidden by policy and the source action \u201cPepper overloads the plant\u201d is absent.",
+      "flagReview": "PASS_NO_FLAG_OR_NATIONAL_SYMBOL_OBSERVED",
+      "approval": "NONE"
+    }
+  ],
+  "limitations": [
+    "Recommendations do not alter existing production statuses.",
+    "No canonical likeness, rights clearance, or founder approval is established."
+  ]
+}
