@@ -2,7 +2,7 @@
 
 **Status: PASS structural validation; founder review and source/rights gates remain open. This is a private illustrated storyboard package, not the final website.**
 
-Checkpoint: `preprod/visual-wave-09-20261217` at `51c6f9d6587ec95f27aecf5b2e837070406b2c11`. Generated 2026-12-18T17:54:13+05:30.
+Checkpoint: `preprod/visual-wave-09-20261217` at `6d5885fa74d0fa9a880ecc1c6a907ed5968112a5`. Generated 2026-12-18T17:58:22+05:30.
 
 ## Coverage
 
@@ -20,9 +20,9 @@ Checkpoint: `preprod/visual-wave-09-20261217` at `51c6f9d6587ec95f27aecf5b2e8370
 | Events without a permitted indexed scene image | 1630 |
 | Separate neutral production slates; not scene art | 1590 |
 | Events with neither scene image nor slate | 40 |
-| Manual editorial/source clarification | 28 |
+| Manual editorial/source clarification | 27 |
 | Explicitly blocked | 7 |
-| Safety no-retry | 5 |
+| Safety no-retry | 6 |
 | Camera cue records | 2139 |
 | Events with bounded 2D crop proposals linked to held panel hashes | 509 |
 | Camera proposals requiring review | 493 |
@@ -44,7 +44,7 @@ The current image queue has 0 generation-ready jobs and 0 direction-required job
 
 - Founder review of the complete story, image/status exceptions, camera and sound direction.
 - Resolve source fidelity, rights and likeness clearance for all held candidates.
-- Review/accept the 1590 neutral treatments; editorially resolve 28 scenes and retain the 7 blocked plus 5 no-retry cases as explicit exceptions unless their source status changes.
+- Review/accept the 1590 neutral treatments; editorially resolve 27 scenes and retain the 7 blocked plus 6 no-retry cases as explicit exceptions unless their source status changes.
 - The current art queue has 0 eligible image-generation jobs and 0 direction-required jobs; held candidates and unresolved source gates are not counted as completed approval.
 - Certify camera cues against available images and confirm all transition/continuity choices.
 - Confirm the private HTML/PDF review package is usable and accept the final storyboard before post-production assembly.

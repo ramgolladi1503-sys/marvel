@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T17:54:13+05:30",
+  "generatedAt": "2026-12-18T17:58:22+05:30",
   "status": "PASS",
   "preproductionComplete": false,
   "acceptance": "FOUNDER_REVIEW_REQUIRED",
   "currentCheckpoint": {
     "branch": "preprod/visual-wave-09-20261217",
-    "commit": "51c6f9d6587ec95f27aecf5b2e837070406b2c11"
+    "commit": "6d5885fa74d0fa9a880ecc1c6a907ed5968112a5"
   },
   "counts": {
     "paths": 205,
@@ -21,9 +21,9 @@
     "eventsWithoutIndexedImage": 1630,
     "neutralSlatesNotCountedAsArt": 1590,
     "eventsWithoutImageOrSlate": 40,
-    "manualEditorialReview": 28,
+    "manualEditorialReview": 27,
     "generationBlocked": 7,
-    "safetyNoRetry": 5,
+    "safetyNoRetry": 6,
     "eventsWithNeutralTreatmentLink": 1590,
     "approvedImages": 0,
     "approvedPanels": 0,
@@ -49,7 +49,7 @@
     "cinematicStoryboard": "e26919f822422996a7f52130bb38d651481a8539949784d7c27060481180e02a",
     "cinematicDirector": "dbfa8da702b3d662d7ec7c1070e2ab72c39f76c9c72d06591446ad1f9af10d0c",
     "neutralSlates": "1ae2582e84390503810c7c38e3b5bfd1f9c634b59319f609713f5c2ebecb4ea7",
-    "artQueue": "cb665acb960a89940906483de29d3370aeb001e2cb0b3dc1cb777a68ed4bccd0",
+    "artQueue": "a7256484973a48e63e6e5c9c56a99c5bee3f0f5bf10eda0b2c7072ecd7024d22",
     "screenManifest": "a63c6860888d6d87961df273444c040645c5546eef97e2eccefc42537b78af46",
     "screenStudies": "bf90e2c72d77806bacec9c09ec93b0487f7eba149083251d5724f2496f4e6d75",
     "transitions": "98313afe2c5f5f6d68ee11f9da519464df147716ecbc89f4d9ea7d93c033f0d4"
@@ -335,7 +335,7 @@
   "openGates": [
     "All existing images are unapproved or held; founder visual acceptance is pending.",
     "1630 events have no permitted indexed scene image; 1590 linked neutral slates remain separate from scene art.",
-    "40 events have neither scene image nor slate (28 manual clarification, 7 blocked, 5 safety no-retry).",
+    "40 events have neither scene image nor slate (27 manual clarification, 7 blocked, 6 safety no-retry).",
     "Image queue: 0 eligible generation jobs and 0 direction-required jobs; 213 queue rows already have held candidates.",
     "Camera direction is proposed/clarification-required; semantic visual locators and production timing are not certified.",
     "Sound cues are specifications/studies only; unapproved audio studies remain outside release.",
