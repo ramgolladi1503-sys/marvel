@@ -36,5 +36,25 @@
     "flagReview": "PASS",
     "inspection": "Full-resolution inspection: a frost-coated armored suit is immobilized on a provisional rooftop platform; one observer stands at a distance. No flag or national symbol, recognizable insignia/logo, or readable text observed. Exact suit, identity and scene fidelity remain unverified. Candidate remains unapproved.",
     "approval": "NONE"
+  },
+  {
+    "eventId": "w1-s5",
+    "file": "w1-s5-diorama-grille-v2.png",
+    "sha256": "ae140c3cfcf4ad390e0b7a473374efa2561eff0135867531f3d4f347e9ad98cc",
+    "dimensions": [
+      1536,
+      1024
+    ],
+    "sourcePage": 11,
+    "sourceDetailSha256": "f3674185a7634fe2722724dbfc461b5b64b3b4ad1eafe47c4d61380ace087dad",
+    "sourceNote": "R15 source beat: Stane lifts a car. Non-destructive grille edit of prior provisional image; staging remains interpretive.",
+    "prompt": "Edit the supplied image. Change only the car's front grille: remove the visible emblem and replace it with a plain, unmarked grille made of neutral dark horizontal slats. Preserve every other part of the scene exactly: overall composition, floating circular diorama platform, armored figure and pose, sedan body, headlights, bridge, road, sunset, lighting, rim glow, colors, materials, crop, and background. Do not add any text, logo, emblem, badge, flag, or symbol anywhere. Keep the grille physically plausible and smoothly integrated. Do not alter vehicle geometry except the small grille center where the emblem is currently visible.",
+    "generatorOutputPath": "/Users/madhuram/.codex/generated_images/01a28714-220b-7940-a15d-f6429b963124/exec-37053477-5140-4b08-8277-6c99cedc655f.png",
+    "origin": "OpenAI built-in image_gen edit with original w1-s5 image as reference target",
+    "status": "SOURCE_FIDELITY_REVIEW_REQUIRED",
+    "flagReview": "PASS",
+    "inspection": "Full-resolution inspection: grille emblem removed and replaced by horizontal unmarked slats; scene composition appears preserved. No flags, national symbols, other visible emblems/logos, or readable text observed. Candidate remains unapproved.",
+    "approval": "NONE",
+    "editTarget": "w1-s5-diorama.png"
   }
 ]
