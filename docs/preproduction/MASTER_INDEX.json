@@ -12,7 +12,7 @@
     "eventsWithAuditOnlyCandidatesUnderSlatePolicy": 674,
     "panelAssociationsForEffectiveSceneImages": 1506,
     "panelAssociationsForAuditOnlySlatePolicyCandidates": 2022,
-    "imageCandidateRecords": 1224,
+    "imageCandidateRecords": 1223,
     "eventsWithoutIndexedImage": 1637,
     "neutralSlatesNotCountedAsArt": 1590,
     "eventsWithoutImageOrSlate": 47,
@@ -30,21 +30,21 @@
     "screens": 36,
     "transitions": 107,
     "artQueue": {
-      "MANUAL_REVIEW": 1498,
-      "CANDIDATE_HELD": 207
+      "MANUAL_REVIEW": 1497,
+      "CANDIDATE_HELD": 208
     },
     "eligibleImageJobs": 0,
     "directionRequiredJobs": 0,
-    "candidateHeldQueueRows": 207
+    "candidateHeldQueueRows": 208
   },
   "sourceHashes": {
     "sourceAtlas": "0fd87e363cf4fa979a91b217783dd84f76c14e4e3deab9a96b0dddecbc072f45",
     "sceneContracts": "fc720a899f5af9b02560a5c980d8ee314e7e271931b19e1f16c804b65aae6ed0",
-    "cinematicIndex": "09a040bf1d69d9eff8cb889ff2ecb07d39a5a04a09609e58145f5692c526cf44",
-    "cinematicStoryboard": "4b7b743ba0cde3ab77843340f64bd20d9f03094e12ab1ca38b4b2e4e0e28f2e9",
+    "cinematicIndex": "6fedb9a3d8b7d3dbaad235d492b6bd3d06eca60e57c35fc36eda52cef64921d6",
+    "cinematicStoryboard": "c7380f9ea05797d7510beb93edd0953a3a077e7a2bb6bd02a77f8c3bfa3b538a",
     "cinematicDirector": "dbfa8da702b3d662d7ec7c1070e2ab72c39f76c9c72d06591446ad1f9af10d0c",
-    "neutralSlates": "1e9e82bbd7ea7686e403b0680c1f03e2c79676326b0edcf840113ec63108f3b0",
-    "artQueue": "32f4d53ff5a3fc8c2e4483f3e51d5193041dc1202185aea4ddfb6788924b5161",
+    "neutralSlates": "1ae2582e84390503810c7c38e3b5bfd1f9c634b59319f609713f5c2ebecb4ea7",
+    "artQueue": "c62277d865b6141c7e7391cae137137a117ee337ac844b26b54b78301e8809a1",
     "screenManifest": "a63c6860888d6d87961df273444c040645c5546eef97e2eccefc42537b78af46",
     "screenStudies": "bf90e2c72d77806bacec9c09ec93b0487f7eba149083251d5724f2496f4e6d75",
     "transitions": "98313afe2c5f5f6d68ee11f9da519464df147716ecbc89f4d9ea7d93c033f0d4"
@@ -52,18 +52,18 @@
   "artifacts": {
     "masterStoryboardMarkdown": {
       "path": "docs/preproduction/MASTER_STORYBOARD.md",
-      "sha256": "af1ef2aac5262ebe3cb82446bbd4477bc606357d9ee9d33a9321c6a95968b7de",
-      "bytes": 6366353
+      "sha256": "36869ffd9f3d8e25b480d2de9baac52f1920f663c674c131e658e140d8d293c7",
+      "bytes": 6366368
     },
     "masterStoryboardJson": {
       "path": "docs/preproduction/MASTER_STORYBOARD.json",
-      "sha256": "d75343b773f460687dc55fae2fc59160dfac7bbd370da3ad0874386f802f5db8",
-      "bytes": 15866767
+      "sha256": "502a55a812a2d9d0fb2ad10a64bc4260a22503817d3b0aefbba7374aa14417d2",
+      "bytes": 15866829
     },
     "masterStoryboardPdf": {
       "path": "docs/preproduction/MASTER_STORYBOARD.pdf",
-      "sha256": "eff97e603507acc45246d231974d16ffa1b2e6d86e4ecad5b1ccfd5510b1f082",
-      "bytes": 72128797
+      "sha256": "c69a71abf6308bb71c7d698033dce62c8fbb3d5fa0bcf7a0e92c69be0892f493",
+      "bytes": 72123338
     },
     "masterStoryboardHtml": {
       "path": "docs/preproduction/MASTER_STORYBOARD.html",
@@ -72,13 +72,13 @@
     },
     "imageManifest": {
       "path": "docs/preproduction/IMAGE_MANIFEST.csv",
-      "sha256": "632a8a47ec372fe2522d4967bf11ac78755b88bb9a1656d4314902b42cae4a8a",
-      "bytes": 2039643
+      "sha256": "eb86deea51afd00aca45bb8c44974ea47f53b8825b65c0b862be1400891c79da",
+      "bytes": 2040364
     },
     "cameraCues": {
       "path": "docs/preproduction/CAMERA_CUES.json",
-      "sha256": "2664fa1c65a6b97d4f8cfa92a0922aaa25f6cd1c29c67e84d34613a3aa3ae784",
-      "bytes": 4028830
+      "sha256": "3118eb6c922451486ba250a28c801624a42674d4a01b2a603187e4ba28f9fedd",
+      "bytes": 4028845
     },
     "soundCues": {
       "path": "docs/preproduction/SOUND_CUES.json",
@@ -92,12 +92,12 @@
     },
     "status": {
       "path": "docs/preproduction/PREPRODUCTION_STATUS.md",
-      "sha256": "548ef64b4b1731fb0836f39047f50ced0bb0f23e8adccee2866ff628ab3cf5f6",
+      "sha256": "78aca9598c08ced703fd6977b75fe7d68a21f84ce65ee859173df58b82ab44ef",
       "bytes": 3164
     },
     "validation": {
       "path": "docs/preproduction/PREPRODUCTION_VALIDATION.json",
-      "sha256": "1f26b94757d30997b2aa637cb4ac9a49f54576c108066edbb65c061fd5a35f9b",
+      "sha256": "ac88a2aa86f152a95707cc20d370a1c95a1665c650ed29197ca461b17cde02d8",
       "bytes": 10986
     }
   },

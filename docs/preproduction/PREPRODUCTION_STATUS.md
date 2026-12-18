@@ -2,7 +2,7 @@
 
 **Status: PASS structural validation; founder review and source/rights gates remain open. This is a private illustrated storyboard package, not the final website.**
 
-Checkpoint: `preprod/visual-wave-09-20261217` at `531a305483dd0f19214056e634764cb8545c4376`. Generated 2026-12-18T14:38:38+05:30.
+Checkpoint: `preprod/visual-wave-09-20261217` at `618ca9ed220fa57048e6b6ddad002d52b9a812d4`. Generated 2026-12-18T14:54:29+05:30.
 
 ## Coverage
 
@@ -16,7 +16,7 @@ Checkpoint: `preprod/visual-wave-09-20261217` at `531a305483dd0f19214056e634764c
 | Events with audit-only candidates under slate-only policy | 674 |
 | Panel associations for effective scene-image candidates | 1506 |
 | Panel associations for audit-only slate-policy candidates | 2022 |
-| Image candidate records, including alternatives | 1224 |
+| Image candidate records, including alternatives | 1223 |
 | Events without a permitted indexed scene image | 1637 |
 | Separate neutral production slates; not scene art | 1590 |
 | Events with neither scene image nor slate | 47 |
@@ -31,7 +31,7 @@ Checkpoint: `preprod/visual-wave-09-20261217` at `531a305483dd0f19214056e634764c
 | Website screen states / transitions | 36 / 107 |
 | Approved images / panels | 0 / 0 |
 
-The current image queue has 0 generation-ready jobs and 0 direction-required jobs. 207 queue rows are already held candidates; they are not counted as new event coverage. Unresolved source, safety and R15 slate-only restrictions were not bypassed. The 2D crop proposals remain unapproved and apply only to the exact held panel image hashes; they do not imply camera or image acceptance.
+The current image queue has 0 generation-ready jobs and 0 direction-required jobs. 208 queue rows are already held candidates; they are not counted as new event coverage. Unresolved source, safety and R15 slate-only restrictions were not bypassed. The 2D crop proposals remain unapproved and apply only to the exact held panel image hashes; they do not imply camera or image acceptance.
 
 ## Deliverables
 
