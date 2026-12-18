@@ -1,6 +1,7 @@
 # Independent art review batch 9
 
 Private review only. All candidates remain held. Contact sheets were inspected against indexed event details. Source hashes were verified and blocked paths and hashes excluded. No obvious national flags were visible at contact-sheet scale. Full-resolution inspection of small details, symbols and identities remains necessary. No production approval is granted.
+Events w7-7, w26-3 and w31-1 are omitted where R15 requires neutral production slates only; they have no eligible scene artwork in this review.
 
 | Event | Indexed detail | Source image | SHA256 | Visible content and uncertainty |
 | --- | --- | --- | --- | --- |
@@ -22,5 +23,4 @@ Private review only. All candidates remain held. Contact sheets were inspected a
 | w25-5 | Shang-Chi seeks Xialing | `docs/preproduction/cinematic-art/worlds/diorama/shang-chi-seeks-xialing.png` | `aae44befa69aa0a4d85c9a258c45e505f52acfedf8c96bf275c3efdb24351a90` | Person in ornate gallery. Search for Xialing requires a clearer cue. |
 | w26-4 | Sersi seeks an alternative | `docs/preproduction/cinematic-art/worlds/diorama/sersi-seeks-alternative.png` | `23aa2ea9a848ed9bee7064eac2cdc6b847044e379478098da01f6845cb803511` | Figure in cosmic hall. Seeking an alternative is not explicit. |
 | w27-1 | Peter’s friends lose opportunities | `docs/preproduction/cinematic-art/worlds/diorama/queens-admission-letters.png` | `e5a375d49371561fb11e7d58af94984c59124b3b7b9e0ce642e93f3330cfb782` | Two people at kitchen table. Lost opportunities need dialogue. |
-| w30-2 | A detector finds vibranium | `docs/preproduction/cinematic-art/worlds/diorama/atlantic-vibranium-discovery.png` | `a277dcc8f4d82e97224da9ed207c7a714f64d8f2ca381d33e1899a2455a91d54` | Submerged environment. Detector and vibranium discovery are unclear. |
-| w31-1 | Cassie sends a signal | `docs/preproduction/cinematic-art/worlds/diorama/quantum-signal-realm.png` | `f78006f5c8f9d88748d63565d0566aa04e0f60d38d0983e50b8fc420a1f0dac1` | Colorful cosmic landscape. Cassie and signal are not clearly visible. |
+| w30-2 | A detector finds vibranium | `docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w30-2-rbd16f682319b6d8b.png` | `bd16f682319b6d8bd053393425871113971be33e05072c1648da8b814ae4be13` | Two generic detector modules flank an unmarked mineral sample; the lit module suggests detection. Device and sample identity remain interpretive; no coast is depicted or asserted. |

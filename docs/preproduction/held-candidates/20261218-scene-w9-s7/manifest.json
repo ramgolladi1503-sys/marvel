@@ -1,0 +1,122 @@
+{
+  "scope": "Private candidates only. No source, rights or founder approval.",
+  "records": [
+    {
+      "eventId": "w9-s7",
+      "file": "w9-s7.png",
+      "sha256": "7a18ab36a5cd15153c156ee4cb33888ba500a5e1f0d79325036ddb114a63ef9e",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "source": {
+        "id": "w9-s7",
+        "unit": "w9",
+        "title": "Captain America: The Winter Soldier",
+        "kind": "observation",
+        "order": null,
+        "observation_index": 7,
+        "source_detail": "Bucky reads his own history",
+        "source_cue": "Museum",
+        "source_page": 19,
+        "plot_source": "https://en.wikipedia.org/wiki/Captain_America:_The_Winter_Soldier#Plot",
+        "location": "Museum",
+        "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+        "model_status": "BLOCKING_ONLY",
+        "primary_asset": "set_gallery",
+        "related_props": [],
+        "other_associated_assets": [],
+        "manifest_asset_associations": [],
+        "preview": "qa/set_gallery.png",
+        "visible_set_policy": "Provisional study set_gallery; not an exact set. Preview in production mode only.",
+        "opening_frame": "Establish the full context with a readable horizon and one quiet focal zone. Proposed context: Museum.",
+        "camera_movement": "Arc gently toward the evidence zone; stop before revealing its annotation. R5 blocking direction: Wide setting or neutral production slate; small parallax arc toward cue marker for “Bucky reads his own history”; pause for evidence, then allow explicit next.",
+        "hold_frame": "Keep a single visible marker and pause; no inferred character movement. Source focus: Bucky reads his own history.",
+        "atmosphere": "Neutral ambience appropriate to a reviewed set; no film score.",
+        "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+        "exit_transition": "Companion observation gallery only; End of this sequence. Offer return to chapter, companion gallery or independently allowed cross-story connection. Never insert into recap chronology without editorial review.",
+        "build_requirements": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+        "source_links": [],
+        "next": null,
+        "previous": "w9-s6",
+        "return": "w9",
+        "camera_blocking": {
+          "style": "Observation / context",
+          "duration_seconds": 4.5,
+          "easing": "smoothstep",
+          "lens_fov_deg": 47,
+          "keyframes": [
+            {
+              "time": 0,
+              "azimuth_rad": 0.65,
+              "elevation_rad": 0.42,
+              "distance_radius": 2.35,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 2.9250000000000003,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 4.5,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+          "reduced_motion": "Cut directly to final keyframe."
+        },
+        "shot_beats": [
+          {
+            "phase": "Establish",
+            "start": 0,
+            "end": 1.12
+          },
+          {
+            "phase": "Approach / focus",
+            "start": 1.12,
+            "end": 2.93
+          },
+          {
+            "phase": "Hold for visitor",
+            "start": 2.93,
+            "end": 4.5
+          }
+        ],
+        "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+        "camera_executable_status": "NOT_CERTIFIED_SEMANTIC_LOCATOR_OR_PATH",
+        "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+        "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+        "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+        "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+      },
+      "existingArtworkSha256": [
+        "f02cda8546b632a5354aba48c7c736093a32ef55a15f833084651e7777db408d"
+      ],
+      "replacementReviewRequired": true,
+      "prompt": "One polished cinematic stylized 3D digital diorama storyboard still for private pre-production. Show a single anonymous, non-identifiable adult male-presenting figure from behind, quietly reading a completely blank, unmarked rectangular display in a generic provisional museum gallery. No face or actor likeness. Keep the display blank: no readable text, pictures, symbols, flags, logos, insignia, weapons, or other narrative content. Do not imply a specific artifact, exhibit, exact canonical location, or character identity. Horizontal elevated three-quarter view on a floating circular cutaway platform, finely sculpted miniature materials, crisp glowing cyan and warm gold rim edges, dramatic cyan/gold studio rim lighting, pure solid #050811 background, sharp focus, centered composition. Single wide landscape image. Interpretive provisional study only, not a verified reconstruction.",
+      "visualReview": null,
+      "limitations": "Anonymous figure and blank display are interpretive. Identity, likeness, exact museum, artifact, exhibit content and continuity are unverified; no canonical set is asserted.",
+      "checkpoint": "loreverse-w9-s7-20261218",
+      "status": "CANDIDATE_REVIEW_REQUIRED",
+      "approval": "NONE"
+    }
+  ]
+}

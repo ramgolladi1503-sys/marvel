@@ -1,11 +1,12 @@
 # Independent held-art review · tail batch 4
 
 Private contact-sheet review only. Source hashes were verified and blocked paths and hashes excluded. No national flags were apparent at sheet scale. Full-resolution inspection of symbols, identity and continuity remains necessary. All candidates remain held.
+Events w7-7, w26-3 and w31-1 are omitted where R15 requires neutral production slates only; they have no eligible scene artwork in this review.
 
 | Event | Indexed detail | Source image | SHA256 | Visible content and uncertainty |
 | --- | --- | --- | --- | --- |
 | w34-1 | Wade fails an Avengers interview | `docs/preproduction/cinematic-art/worlds/diorama/wade-interview.png` | `fa81458b38a1bade0d9ab61c54d1efe68e5fb6477d7557b4b5cbdeb36b4ff242` | Two men sit across an office desk. Interview outcome is not clear. |
-| w26-3 | Arishem reveals Earth’s purpose | `docs/preproduction/cinematic-art/worlds/diorama/arishem-earth-revelation.png` | `06c8585c88f71005ae12cd6dce3d633c4dedb5c02612e5f46702776a2af4df50` | A monumental figure appears above Earth. The purpose is not visually explicit. Upright circular composition needs revision. |
+
 | w4-2 | Thor invades Jotunheim | `docs/preproduction/cinematic-art/worlds/diorama/jotunheim-arrival.png` | `3d6b35d8d72f00865990a6e31bcab29fc766db48bb3e9f975c7a803564e32dcc` | A lone figure overlooks an icy landscape. Arrival and identity need confirmation. |
 | w68-3 | Logan recruits Charles | `docs/preproduction/cinematic-art/worlds/diorama/school-recruitment.png` | `91e12edcf7b01a47f18af13889e7c783ad043eb64b991b3849e5336310bc1a31` | Two men talk in a library. Recruitment is implied. |
 | w41.1-7 | Mobius asks for help | `docs/preproduction/cinematic-art/worlds/diorama/mobius-requests-help.png` | `6c8c57a6a04f3db303d348b026eb49df187e1e53264f5428295f2edac41436c1` | Two men meet across a desk. The request is implied. |

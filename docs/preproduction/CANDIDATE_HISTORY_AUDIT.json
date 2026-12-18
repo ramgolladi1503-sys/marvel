@@ -2,9 +2,9 @@
   "status": "INVENTORY_ONLY",
   "generatedAt": "2026-12-18",
   "scope": "Preserved manifests under indexed held candidates and next-art-wave checkpoint folders",
-  "manifestsScanned": 461,
-  "sourceEventsWithSavedCandidates": 149,
-  "sourceEventsWithOneSavedImage": 144,
+  "manifestsScanned": 464,
+  "sourceEventsWithSavedCandidates": 152,
+  "sourceEventsWithOneSavedImage": 147,
   "sourceEventsWithMultipleDistinctSavedImages": 5,
   "sourceEventsWithFiveOrMoreDistinctSavedImages": 0,
   "sourceEvents": {
@@ -1424,6 +1424,18 @@
         }
       ]
     },
+    "w6-s1": {
+      "savedManifestEntries": 1,
+      "uniqueHashedImages": 1,
+      "entries": [
+        {
+          "manifest": "docs/preproduction/held-candidates/non-indexed-20261218-w6-s1/manifest.json",
+          "image": "docs/preproduction/held-candidates/non-indexed-20261218-w6-s1/w6-s1.png",
+          "sha256": "8c110fca038e1f053ce40463a2ad3c62070ed7f6c05e75cfe72a626fd063ffce",
+          "disposition": "NONE"
+        }
+      ]
+    },
     "w6-s2": {
       "savedManifestEntries": 1,
       "uniqueHashedImages": 1,
@@ -1694,6 +1706,18 @@
         }
       ]
     },
+    "w8-s2": {
+      "savedManifestEntries": 1,
+      "uniqueHashedImages": 1,
+      "entries": [
+        {
+          "manifest": "docs/preproduction/held-candidates/20261218-scene-w8-s2/manifest.json",
+          "image": "w8-s2.png",
+          "sha256": "01aa83372ea278da483fd87f8bf47e139572b344a83a798c2642cb78168fe4b5",
+          "disposition": "NONE"
+        }
+      ]
+    },
     "w8-s6": {
       "savedManifestEntries": 1,
       "uniqueHashedImages": 1,
@@ -1780,6 +1804,18 @@
           "manifest": "docs/preproduction/held-candidates/wave-q-overpass/manifest.json",
           "image": "w9-s5.png",
           "sha256": "8635af1bc198a2c914f8fc70bee8c977ba7f4f76d39fae3a37a7a55a49d74697",
+          "disposition": "NONE"
+        }
+      ]
+    },
+    "w9-s7": {
+      "savedManifestEntries": 1,
+      "uniqueHashedImages": 1,
+      "entries": [
+        {
+          "manifest": "docs/preproduction/held-candidates/20261218-scene-w9-s7/manifest.json",
+          "image": "w9-s7.png",
+          "sha256": "7a18ab36a5cd15153c156ee4cb33888ba500a5e1f0d79325036ddb114a63ef9e",
           "disposition": "NONE"
         }
       ]

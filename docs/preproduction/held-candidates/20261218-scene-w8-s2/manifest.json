@@ -1,0 +1,122 @@
+{
+  "scope": "Private candidates only. No source, rights or founder approval.",
+  "records": [
+    {
+      "eventId": "w8-s2",
+      "file": "w8-s2.png",
+      "sha256": "01aa83372ea278da483fd87f8bf47e139572b344a83a798c2642cb78168fe4b5",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "source": {
+        "id": "w8-s2",
+        "unit": "w8",
+        "title": "Thor: The Dark World",
+        "kind": "observation",
+        "order": null,
+        "observation_index": 2,
+        "source_detail": "A dropped object loops through space",
+        "source_cue": "Warehouse",
+        "source_page": 18,
+        "plot_source": "https://en.wikipedia.org/wiki/Thor:_The_Dark_World#Plot",
+        "location": "Warehouse",
+        "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+        "model_status": "BLOCKING_ONLY",
+        "primary_asset": "set_factory",
+        "related_props": [],
+        "other_associated_assets": [],
+        "manifest_asset_associations": [],
+        "preview": "qa/set_factory.png",
+        "visible_set_policy": "Provisional study set_factory; not an exact set. Preview in production mode only.",
+        "opening_frame": "Establish the full context with a readable horizon and one quiet focal zone. Proposed context: Warehouse.",
+        "camera_movement": "Arc gently toward the evidence zone; stop before revealing its annotation. R5 blocking direction: Wide setting or neutral production slate; small parallax arc toward cue marker for “A dropped object loops through space”; pause for evidence, then allow explicit next.",
+        "hold_frame": "Keep a single visible marker and pause; no inferred character movement. Source focus: A dropped object loops through space.",
+        "atmosphere": "Neutral ambience appropriate to a reviewed set; no film score.",
+        "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+        "exit_transition": "Companion observation gallery only; Next → w8-s3. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination). Never insert into recap chronology without editorial review.",
+        "build_requirements": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+        "source_links": [],
+        "next": "w8-s3",
+        "previous": "w8-s1",
+        "return": "w8",
+        "camera_blocking": {
+          "style": "Observation / context",
+          "duration_seconds": 4.5,
+          "easing": "smoothstep",
+          "lens_fov_deg": 47,
+          "keyframes": [
+            {
+              "time": 0,
+              "azimuth_rad": 0.65,
+              "elevation_rad": 0.42,
+              "distance_radius": 2.35,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 2.9250000000000003,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 4.5,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+          "reduced_motion": "Cut directly to final keyframe."
+        },
+        "shot_beats": [
+          {
+            "phase": "Establish",
+            "start": 0,
+            "end": 1.12
+          },
+          {
+            "phase": "Approach / focus",
+            "start": 1.12,
+            "end": 2.93
+          },
+          {
+            "phase": "Hold for visitor",
+            "start": 2.93,
+            "end": 4.5
+          }
+        ],
+        "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+        "camera_executable_status": "NOT_CERTIFIED_SEMANTIC_LOCATOR_OR_PATH",
+        "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+        "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+        "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+        "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+      },
+      "existingArtworkSha256": [
+        "dee60e99ca6081566409f1a16db486102b0e68f82b9d71959d80ab8a6c6c9776"
+      ],
+      "replacementReviewRequired": true,
+      "prompt": "One polished cinematic stylized 3D digital diorama storyboard still for private pre-production. Scene: a single small unmarked metallic object traces one clear looping arc through space above a sparse generic warehouse floor, visually suggesting a repeated loop; no type, origin, mechanism, people, characters, or other story implications are specified. Elevated three-quarter wide view, floating circular cutaway platform with detailed but restrained warehouse floor, structural supports, and layered earth/rock underside; crisp glowing cyan and warm gold rim edges; refined finely sculpted miniature materials; dramatic cyan and gold studio rim lighting; centered composition, sharp focus, isolated on a pure solid #050811 background. One single landscape composition. No text, flags, national symbols, insignia, logos, readable labels, watermark, people, weapons, extra objects, or alternate frames. This is an interpretive provisional study, not an exact canonical location or depiction.",
+      "visualReview": null,
+      "limitations": "The source does not specify the object type, mechanism, or exact warehouse. The object and looping light trail are interpretive; no character, canonical setting, or exact effect is asserted.",
+      "checkpoint": "loreverse-w8-s2-20261218",
+      "status": "CANDIDATE_REVIEW_REQUIRED",
+      "approval": "NONE"
+    }
+  ]
+}

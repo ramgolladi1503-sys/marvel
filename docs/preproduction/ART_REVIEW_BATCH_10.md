@@ -1,6 +1,6 @@
 # Independent art review batch 10
 
-Private review only. All candidates remain held. Contact sheets were inspected against indexed event details. Source hashes were verified and blocked paths and hashes excluded. No obvious national flags were visible at contact-sheet scale. Full-resolution inspection of small details, symbols and identities remains necessary. No production approval is granted.
+Private review only. All candidates remain held. Contact sheets were inspected against indexed event details. Source hashes were verified and blocked paths and hashes excluded. No obvious national flags were visible at contact-sheet scale. Full-resolution inspection of small details, symbols and identities remains necessary. No production approval is granted. Event w7-7 is omitted from this indexed-art review: its R15 policy permits a neutral production slate only, so both earlier location-art drafts remain excluded.
 
 | Event | Indexed detail | Source image | SHA256 | Visible content and uncertainty |
 | --- | --- | --- | --- | --- |
@@ -8,7 +8,6 @@ Private review only. All candidates remain held. Contact sheets were inspected a
 | w3-2 | Tony gives away possessions | `docs/preproduction/cinematic-art/stark/diorama/w3-2.png` | `38e8fa41bb41ad83f6d121e4286a75b7d535fc8cff7cf4896936a738258e5916` | Person packing objects. Giving possessions away needs recipient context. |
 | w3-5 | Fury delivers Howard’s research | `docs/preproduction/cinematic-art/stark/diorama/w3-5.png` | `401fac8a15270e943ed5e0836baaaa4c7909f8455d0df51d12042a402ed21aeb` | Tentative handoff of papers in a circular inset. Research identity unclear. |
 | w7-6 | Harley helps Tony | `docs/preproduction/cinematic-art/stark/diorama/w7-6-horizontal.png` | `e7f81e7ff414ec5488d716c356b9890c0a8e0316555da5d58389887c0c8e337d` | Two people talking at a table. Help is not specific in the still. |
-| w7-7 | Tony exposes Trevor’s performance | `docs/preproduction/cinematic-art/stark/diorama/w7-7-horizontal.png` | `6368985491a711695cbb224e2426811f7fef335817df0125c40a3e1e0b375b90` | Two people in a bright lounge. Performance and its exposure need a distinct cue. |
 | w7-s4 | Trevor steps out of character | `docs/preproduction/cinematic-art/stark/diorama/w7-s4-horizontal.png` | `b6eec21cb64dd45f7416a83bc79c74445a30c1ea87b60d4989ba86490d0ca453` | Person seated in a lounge. Breaking character is not visually explicit. |
 | w8-1 | Jane finds the Aether | `docs/preproduction/cinematic-art/worlds/diorama/jane-finds-aether.png` | `af0d81f466560d873b70a04ed1d507a7e6932c8ed8463fcaf8a6598292ab2039` | Figure near an object in an enclosed setting. Finding the Aether needs clearer context. |
 | w8-2 | Thor brings Jane home | `docs/preproduction/cinematic-art/worlds/diorama/asgard-jane-home.png` | `903879ac6fc4cd848728de873f95281140df2d549bdbbe527ea1c1544540251e` | Two figures entering ornate room. Home and arrival continuity need review. |

@@ -1,0 +1,117 @@
+{
+  "scope": "Non-indexed generated draft preserved for audit. Excluded from event art and panel coverage; no founder approval, rights clearance, or source-fidelity approval.",
+  "records": [
+    {
+      "eventId": "w6-s1",
+      "file": "docs/preproduction/held-candidates/non-indexed-20261218-w6-s1/w6-s1.png",
+      "sha256": "8c110fca038e1f053ce40463a2ad3c62070ed7f6c05e75cfe72a626fd063ffce",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "source": {
+        "id": "w6-s1",
+        "unit": "w6",
+        "title": "The Avengers (2012 film)",
+        "kind": "observation",
+        "order": null,
+        "observation_index": 1,
+        "source_detail": "Selvig reports unstable energy",
+        "source_cue": "Laboratory",
+        "source_page": 16,
+        "plot_source": "https://en.wikipedia.org/wiki/The_Avengers_(2012_film)#Plot",
+        "location": "Laboratory",
+        "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+        "model_status": "BLOCKING_ONLY",
+        "primary_asset": "set_lab",
+        "related_props": [],
+        "other_associated_assets": [],
+        "manifest_asset_associations": [],
+        "preview": "qa/set_lab.png",
+        "visible_set_policy": "Provisional study set_lab; not an exact set. Preview in production mode only.",
+        "opening_frame": "Establish the full context with a readable horizon and one quiet focal zone. Proposed context: Laboratory.",
+        "camera_movement": "Arc gently toward the evidence zone; stop before revealing its annotation. R5 blocking direction: Wide setting or neutral production slate; small parallax arc toward cue marker for “Selvig reports unstable energy”; pause for evidence, then allow explicit next.",
+        "hold_frame": "Keep a single visible marker and pause; no inferred character movement. Source focus: Selvig reports unstable energy.",
+        "atmosphere": "Neutral ambience appropriate to a reviewed set; no film score.",
+        "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+        "exit_transition": "Companion observation gallery only; Next → w6-s2. Prefetch only after permission; cut after ready; if missing, show a neutral production slate (do not fabricate the destination). Never insert into recap chronology without editorial review.",
+        "build_requirements": "Confirm exact location, era and continuity; build event-specific layout, actors/rigs, props and state changes.",
+        "source_links": [],
+        "next": "w6-s2",
+        "previous": null,
+        "return": "w6",
+        "camera_blocking": {
+          "style": "Observation / context",
+          "duration_seconds": 4.5,
+          "easing": "smoothstep",
+          "lens_fov_deg": 47,
+          "keyframes": [
+            {
+              "time": 0,
+              "azimuth_rad": 0.65,
+              "elevation_rad": 0.42,
+              "distance_radius": 2.35,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 2.9250000000000003,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 4.5,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+          "reduced_motion": "Cut directly to final keyframe."
+        },
+        "shot_beats": [
+          {
+            "phase": "Establish",
+            "start": 0,
+            "end": 1.12
+          },
+          {
+            "phase": "Approach / focus",
+            "start": 1.12,
+            "end": 2.93
+          },
+          {
+            "phase": "Hold for visitor",
+            "start": 2.93,
+            "end": 4.5
+          }
+        ],
+        "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+        "camera_executable_status": "NOT_CERTIFIED_SEMANTIC_LOCATOR_OR_PATH",
+        "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+        "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+        "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+        "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+      },
+      "disposition": "EXCLUDED_FIDELITY",
+      "approval": "NONE",
+      "review": "Independent review found no flags, national symbols, insignia, logos, readable text or watermark. The image shows a woman-presenting researcher pointing toward a detailed energy display, while the named source beat is Selvig reporting unstable energy. The depicted gender presentation conflicts with the named source identity if taken as that character; the elaborate apparatus is also interpretive. Excluded from the cinematic art index. Do not count toward event coverage.",
+      "promptProvenance": "Provider prompt was not retained verbatim; only the generation task brief is available. Do not treat a reconstructed description as the original prompt.",
+      "limitations": "Private non-indexed archive. No source-fidelity or rights approval; no canonical lab claim; no event or panel coverage."
+    }
+  ]
+}
