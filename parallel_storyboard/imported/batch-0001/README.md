@@ -1,0 +1,3 @@
+# Batch 0001 — source-linked storyboard proposals
+
+Ready for import as **additive editorial proposals**, not certified final scene contracts. Event IDs and w1-1 → w1-2 → w1-3 sequence checked against `data/source_atlas.json` (`units.w1.story`); w1-1 → w1-2 independently confirmed by `data/R15_scene_contracts.json` (`w1-1.source.next`). w1-2's R15 `next` field was not independently inspected. Source beats and diorama directions from `cinematic/visual_briefs_batch_20261218_opening.json`; existing pilot `data/R11_pilot_shots.json` for w1-2. Narration is original editorial proposal, not film dialogue. Images unresolved; no founder approval claimed. Never overwrite image or source manifests.

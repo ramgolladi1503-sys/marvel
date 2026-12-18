@@ -1,0 +1,163 @@
+{
+  "schemaVersion": "1.0",
+  "status": "IMPORTED_ADDITIVE_PROPOSALS_WITH_RECONCILIATION_HOLDS",
+  "importedAtUtc": "2026-12-18T07:42:26Z",
+  "sourceBranch": "preprod/storyboard-parallel",
+  "sourceCommit": "2279cd3dcd928ceca8c145a0f9b21441294bc26b",
+  "sourceCommitParents": [
+    "9b25fc80624b506e3124d9bca3567225731cfd95"
+  ],
+  "batchId": "batch-0001",
+  "manifestStatus": "READY_FOR_IMPORT",
+  "eventIds": [
+    "w1-1",
+    "w1-2"
+  ],
+  "validation": {
+    "eventIdsMatchManifest": true,
+    "sceneCountMatches": true,
+    "sourceDetailHashesMatchR15AndVisualBriefs": true,
+    "sourcePagesMatch": true,
+    "storyOrderContiguous": true,
+    "previousNextLinksMatch": true,
+    "storyPathMembershipConfirmed": true,
+    "imagesImported": 0,
+    "founderApprovedImages": 0,
+    "checksByEvent": [
+      {
+        "eventId": "w1-1",
+        "sourceEventText": "Convoy ambush wounds Tony",
+        "sourcePage": 11,
+        "sourceDetailSha256": "8bd7091eac47ccee9b82bc8bac894cb7b30fd39502a7e87868107a50381a1ae7",
+        "sourceBriefStatus": "DIRECTION_PROPOSAL",
+        "sourceChronologyIndex": 0,
+        "previousEventId": null,
+        "importedNextEventId": "w1-2",
+        "r15NextEventId": "w1-2",
+        "sourceReferenceValidated": true,
+        "sourceTimelinePreserved": true,
+        "imageStatus": "UNRESOLVED_NO_IMAGE_IMPORTED",
+        "founderApproval": false
+      },
+      {
+        "eventId": "w1-2",
+        "sourceEventText": "Yinsen fits an electromagnet",
+        "sourcePage": 11,
+        "sourceDetailSha256": "e59244e4b38a221289802dbd186af11b9b1d1aa4823f84ecbae45700e4e8f404",
+        "sourceBriefStatus": "DIRECTION_PROPOSAL",
+        "sourceChronologyIndex": 1,
+        "previousEventId": "w1-1",
+        "importedNextEventId": "w1-3",
+        "r15NextEventId": "w1-3",
+        "sourceReferenceValidated": true,
+        "sourceTimelinePreserved": true,
+        "imageStatus": "UNRESOLVED_NO_IMAGE_IMPORTED",
+        "founderApproval": false
+      }
+    ]
+  },
+  "conflicts": [
+    {
+      "eventId": "w1-1",
+      "field": "camera",
+      "incoming": {
+        "opening": "Wide static diorama framing showing halted convoy and aid gesture",
+        "motion": "HOLD",
+        "duration_seconds": 5
+      },
+      "existing": {
+        "focus": "Distant vehicle on the road bend",
+        "movementType": "2D_IMAGE_CROP_PROPOSAL",
+        "durationSeconds": 4.5
+      },
+      "resolution": "PRESERVE_EXISTING_CODEX_PROPOSAL; retain contributor direction as additive proposal pending reconciliation"
+    },
+    {
+      "eventId": "w1-1",
+      "field": "ambience",
+      "incoming": "Restrained roadside ambience",
+      "existing": "SILENCE",
+      "resolution": "PRESERVE_EXISTING_SILENCE_POLICY; contributor ambience remains unapproved proposal"
+    },
+    {
+      "eventId": "w1-1",
+      "field": "narration",
+      "incoming": "The convoy has stopped. In the aftermath, attention turns to Tony and the help he receives.",
+      "existing": "SOURCE_TEXT_ON_REQUEST",
+      "resolution": "PRESERVE_SOURCE_TEXT_ON_REQUEST; do not treat paraphrase as approved spoken narration"
+    },
+    {
+      "eventId": "w1-1",
+      "field": "transition",
+      "incoming": "CUT",
+      "existing": [
+        {
+          "target": "w1-2",
+          "relationship": "contributes_to",
+          "reason": null,
+          "target_unit": "w1",
+          "target_title": "Iron Man (2008 film)",
+          "gate": "current_title_permission",
+          "transition": "explicit labeled connection; no auto-travel"
+        },
+        {
+          "target": "w3-1",
+          "relationship": "cross_story_editorial",
+          "reason": "The shrapnel keeps Tony dependent on a reactor whose core is poisoning him.",
+          "target_unit": "w3",
+          "target_title": "Iron Man 2",
+          "gate": "independent_title_permission",
+          "transition": "explicit labeled connection; no auto-travel"
+        }
+      ],
+      "resolution": "PRESERVE_PERMISSION_GATED_EXPLICIT_NAVIGATION; CUT is not an automatic progression instruction"
+    },
+    {
+      "eventId": "w1-2",
+      "field": "camera",
+      "incoming": {
+        "opening": "Quiet medium-wide framing with device and careful placement visible",
+        "motion": "HOLD_OR_SUBTLE_CROP_AFTER_REVIEW",
+        "duration_seconds": 5
+      },
+      "existing": {
+        "focus": "Yinsen and Tony together across the cave table",
+        "movementType": "2D_IMAGE_CROP_PROPOSAL",
+        "durationSeconds": 4.5
+      },
+      "resolution": "PRESERVE_EXISTING_CODEX_PROPOSAL; retain contributor direction as additive proposal pending reconciliation"
+    },
+    {
+      "eventId": "w1-2",
+      "field": "ambience",
+      "incoming": "Soft cave room tone",
+      "existing": "SILENCE",
+      "resolution": "PRESERVE_EXISTING_SILENCE_POLICY; contributor ambience remains unapproved proposal"
+    },
+    {
+      "eventId": "w1-2",
+      "field": "narration",
+      "incoming": "In captivity, Yinsen fits an electromagnet. The small device becomes the centre of the moment.",
+      "existing": "SOURCE_TEXT_ON_REQUEST",
+      "resolution": "PRESERVE_SOURCE_TEXT_ON_REQUEST; do not treat paraphrase as approved spoken narration"
+    },
+    {
+      "eventId": "w1-2",
+      "field": "transition",
+      "incoming": "CUT",
+      "existing": [
+        {
+          "target": "w1-3",
+          "relationship": "next_in_recap",
+          "reason": null,
+          "target_unit": "w1",
+          "target_title": "Iron Man (2008 film)",
+          "gate": "current_title_permission",
+          "transition": "explicit labeled connection; no auto-travel"
+        }
+      ],
+      "resolution": "PRESERVE_PERMISSION_GATED_EXPLICIT_NAVIGATION; CUT is not an automatic progression instruction"
+    }
+  ],
+  "resolutionPolicy": "No Codex-owned image, source, camera, sound, storyboard, permission, or founder decision records were overwritten. Imported contracts remain additive proposals pending changed-event reconciliation."
+}

@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "1.0",
+  "imports": [
+    {
+      "sourceCommit": "2279cd3dcd928ceca8c145a0f9b21441294bc26b",
+      "batchId": "batch-0001",
+      "status": "IMPORTED_ADDITIVE_PROPOSALS_WITH_RECONCILIATION_HOLDS",
+      "eventIds": [
+        "w1-1",
+        "w1-2"
+      ],
+      "fileSha256": {
+        "manifest.json": "ac0ccb566d26978bce32db9d0f4e9cdfec4e6114ca9ee487462a45a56050059c",
+        "README.md": "ae91c5ca0e7ae34b1fbf91756f8e6bf45db2ffeeeae46adc128ea6e4d1282e10",
+        "scene_contracts.json": "4dc11f1711ecabd810c113e18ef8dc133ef3dff843b970d9dc7819cea906fe87"
+      },
+      "reconciliation": "parallel_storyboard/RECONCILIATION_batch-0001.json"
+    }
+  ],
+  "lastSynchronizedSourceCommit": "2279cd3dcd928ceca8c145a0f9b21441294bc26b",
+  "lastImportedSourceCommit": "2279cd3dcd928ceca8c145a0f9b21441294bc26b",
+  "lastImportedBatchId": "batch-0001",
+  "updatedAtUtc": "2026-12-18T07:42:26Z"
+}
