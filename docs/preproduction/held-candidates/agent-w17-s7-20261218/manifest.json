@@ -1,0 +1,131 @@
+{
+  "scope": "Generated comparison variant archived for audit; independent review excluded it. Not indexed, approved, or counted toward event coverage.",
+  "records": [
+    {
+      "eventId": "w17-s7",
+      "file": "w17-s7.png",
+      "sha256": "dfad55822f217ff4aa82fecec6a9b0bd885433c9d22630f7488b141e3c7e0b8c",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "source": {
+        "id": "w17-s7",
+        "unit": "w17",
+        "title": "Thor: Ragnarok",
+        "kind": "observation",
+        "order": null,
+        "observation_index": 7,
+        "source_detail": "Survivors choose Earth",
+        "source_cue": "Spacecraft",
+        "source_page": 27,
+        "plot_source": "https://en.wikipedia.org/wiki/Thor:_Ragnarok#Plot",
+        "location": "Spacecraft",
+        "direction_status": "RULE_GENERATED_BLOCKING_DRAFT",
+        "model_status": "MANIFEST_ANCHOR_STUDY",
+        "primary_asset": "statesman",
+        "related_props": [],
+        "other_associated_assets": [],
+        "manifest_asset_associations": [
+          "statesman"
+        ],
+        "preview": "qa/statesman.png",
+        "visible_set_policy": "Existing environment/asset study statesman; event-specific staging, continuity and locator require review.",
+        "opening_frame": "Establish the full context with a readable horizon and one quiet focal zone. Proposed context: Spacecraft.",
+        "camera_movement": "Arc gently toward the evidence zone; stop before revealing its annotation. R5 blocking direction: Wide setting or neutral production slate; small parallax arc toward cue marker for “Survivors choose Earth”; pause for evidence, then allow explicit next.",
+        "hold_frame": "Keep a single visible marker and pause; no inferred character movement. Source focus: Survivors choose Earth.",
+        "atmosphere": "Neutral ambience appropriate to a reviewed set; no film score.",
+        "visitor_action": "Select the scene evidence marker to reveal the recorded event; inspect source and model study independently; choose Next, Back or an allowed related event.",
+        "exit_transition": "Companion observation gallery only; End of this sequence. Offer return to chapter, companion gallery or independently allowed cross-story connection. Never insert into recap chronology without editorial review.",
+        "build_requirements": "Review anchor, verify scale and sightlines; add event-specific acting, props, animation and before/after geometry as applicable.",
+        "source_links": [],
+        "next": null,
+        "previous": "w17-s6",
+        "return": "w17",
+        "camera_blocking": {
+          "style": "Observation / context",
+          "duration_seconds": 4.5,
+          "easing": "smoothstep",
+          "lens_fov_deg": 47,
+          "keyframes": [
+            {
+              "time": 0,
+              "azimuth_rad": 0.65,
+              "elevation_rad": 0.42,
+              "distance_radius": 2.35,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 2.9250000000000003,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "time": 4.5,
+              "azimuth_rad": 0.25,
+              "elevation_rad": 0.24,
+              "distance_radius": 1.65,
+              "target_normalized": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "focus": "bounds-centre blocking camera; object-level focus needs authored locator",
+          "reduced_motion": "Cut directly to final keyframe."
+        },
+        "shot_beats": [
+          {
+            "phase": "Establish",
+            "start": 0,
+            "end": 1.12
+          },
+          {
+            "phase": "Approach / focus",
+            "start": 1.12,
+            "end": 2.93
+          },
+          {
+            "phase": "Hold for visitor",
+            "start": 2.93,
+            "end": 4.5
+          }
+        ],
+        "timing_policy": "Proposed motion duration only; consent, reveal, reading and navigation are visitor-paced. Reduced motion cuts to last reviewed frame. No timer advances history.",
+        "camera_executable_status": "NOT_CERTIFIED_SEMANTIC_LOCATOR_OR_PATH",
+        "state_policy": "No event-specific visual state certified; expose source text only after approval. Before/after comparisons require separate reviewed state IDs.",
+        "spoiler_policy": "Title consent before source, asset or event detail is fetched; cross-title navigation needs independent consent; locked previews reveal no metadata.",
+        "evidence_policy": "Source locator is the R5 Bible page and plot-source pointer, not verified film timecode; all direction is proposed.",
+        "continuity_scope": "Keep this source unit distinct; no inferred cross-continuity merge."
+      },
+      "sourceDetailSha256": "073d3bbbf27555190611213357bc94d97d98152f0bbb5b5ffef04903ab82b900",
+      "existingArtworkSha256": [
+        "5f40c659513b4af9442f92d3adf4dab3c7762e898d620f0d3b5e7b3a2ff04fc4"
+      ],
+      "prompt": "Create exactly one source-linked, interpretive 3D digital diorama image for Loreverse event w17-s7, “Survivors choose Earth” from Thor: Ragnarok. The source identifies survivors choosing Earth aboard a spacecraft; do not claim an exact film frame. Show a small group of anonymous Asgardian survivors in a quiet spacecraft observation bay, gathered near a broad window and looking toward a blue Earth suspended in space. Communicate a moment of collective resolve and refuge, without depicting danger or battle. Use elegant Nordic-inspired spacecraft architecture only as a broad visual interpretation, not a film-accurate set. Floating circular cutaway platform with a crisp luminous cyan left rim and warm gold right rim, smooth sculpted 3D environment and miniature figures, dramatic cyan and gold studio rim lighting, cinematic digital diorama art, centered composition, sharp focus. Isolated on a pure solid #050811 dark background. No flags or national symbols of any kind, no insignia, no weapons, no combat, no injuries, no logos, no text, no watermark.",
+      "visualReference": "docs/preproduction/cinematic-art/reviewed-agent-art-w75-s3-20261218/diorama/w75-s3-ca5cf2cd51.png",
+      "origin": "Built-in image_gen; original preserved under Codex generated_images.",
+      "limitations": [
+        "R15 identifies survivors choosing Earth aboard a spacecraft; this image interprets the scene as an observation bay with a group facing Earth.",
+        "Exact interior architecture, figure count, clothing and staging are not certified; not a verified film frame.",
+        "No character likeness or usage-rights clearance is claimed; candidate is held and unapproved.",
+        "Independent comparison preferred the existing w17-s7 candidate; this variant adds unsupported throne-like architecture and ornate clothing and is excluded from indexing."
+      ],
+      "status": "EXCLUDED_NOT_INDEXED",
+      "reviewStatus": "EXCLUDED_BY_INDEPENDENT_COMPARATIVE_REVIEW",
+      "indexStatus": "NOT_INDEXED",
+      "approval": "NONE"
+    }
+  ]
+}
