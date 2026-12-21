@@ -22068,5 +22068,111 @@
         ]
       }
     ]
+  },
+  {
+    "eventId": "w54.1-2",
+    "path": "docs/preproduction/cinematic-art/worlds/diorama/riri-returns-chicago.png",
+    "sha256": "42d5cbcf1ba10f23ed0a603f808abcde85a698201d5077bd1abdaba755315343",
+    "origin": "EXISTING_AI_GENERATED_HELD_STUDY",
+    "tool": "Pre-existing generated image; no new generation in this review.",
+    "sourceDetail": "Riri returns to Chicago",
+    "sourceDetailSha256": "55b014d9865c634773b3a1d67e3a6a8fb788b4a9a9db3203cd457ed9187b36c9",
+    "sourcePolicy": "Neutral production slate only; no location geometry or camera path asserted.",
+    "sourceEvidence": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Ironheart_(miniseries)#Episodes",
+        "scope": "Episode 1 summary states that Riri takes her new suit of armor home to Chicago. The image represents the return-to-Chicago beat; its apartment and framing are interpretive."
+      }
+    ],
+    "existingProvenance": {
+      "path": "docs/preproduction/cinematic-art/worlds/diorama/provenance.json",
+      "sha256": "2ae9ce3554ed4511d278ff0a658a9c14692ea127ef7b26a96d3580d5f9c59af7",
+      "sourceImageSha256": "42d5cbcf1ba10f23ed0a603f808abcde85a698201d5077bd1abdaba755315343",
+      "originalStatus": "GENERATED_REVIEW_REQUIRED",
+      "originalFlagReview": "PASS",
+      "generationTimestamp": "NOT_RECORDED"
+    },
+    "visualPolicyVersion": "R16",
+    "visualStatus": "PROVISIONAL_INTERPRETIVE_ART",
+    "interpretiveDetails": [
+      "Apartment interior and skyline viewpoint",
+      "Luggage placement",
+      "Clothing and personal appearance",
+      "Lighting and atmosphere",
+      "Camera position and diorama composition"
+    ],
+    "preflight": {
+      "status": "PASS_FOR_PROVISIONAL_INTERPRETIVE_ART",
+      "sourceDetailSha256": "55b014d9865c634773b3a1d67e3a6a8fb788b4a9a9db3203cd457ed9187b36c9",
+      "visualPolicyVersion": "R16",
+      "sourceBeatConfirmed": "Riri takes her suit home to Chicago",
+      "existingArtworkHash": "42d5cbcf1ba10f23ed0a603f808abcde85a698201d5077bd1abdaba755315343",
+      "generationUsed": false,
+      "explicitRestrictionsChecked": {
+        "providerSafetyHold": false,
+        "safetyNoRetry": false,
+        "sourceClarification": false,
+        "eventException": false,
+        "exactAssetExclusion": false,
+        "noNationalFlags": true
+      }
+    },
+    "visualReview": {
+      "decision": "ACCEPT_PROVISIONAL_ANCHOR",
+      "visuallyInspected": true,
+      "reviewedAtUtc": "2026-12-21T20:51:27+00:00",
+      "observation": "A back-facing traveler stands with luggage inside a Chicago apartment and looks toward the clearly recognizable Chicago skyline and lakefront. The frame has no visible face, flag, national symbol, logo or readable text.",
+      "limits": "The source supports Riri taking her suit home to Chicago. The apartment, luggage arrangement, clothing, skyline viewpoint, lighting and composition are interpretive; no armor is shown. No actor likeness is asserted. Rights remain UNVERIFIED; founder approval NONE."
+    },
+    "approval": "NONE",
+    "rights": "UNVERIFIED",
+    "previewMode": "PRODUCTION_ONLY",
+    "activePanelIds": [
+      "w54.1-2/1",
+      "w54.1-2/2",
+      "w54.1-2/3"
+    ],
+    "cameraFocus": "Keep the traveler, luggage and Chicago skyline together in frame.",
+    "prompt": "Wide 16:9 centered floating circular cutaway digital diorama of a young Black woman engineering student returning home to Chicago. She stands with a small backpack and packed suitcase in a modest South Side apartment, gazing through a wide window toward the unmistakable Chicago skyline and lakefront in warm late-afternoon light. Books, neatly arranged electronics hobby parts and a simple desk suggest her inventive interests. Brick walls, comfortable lived-in furniture, intimate homecoming mood. Entire floating circular platform fully visible with crisp glowing cyan and gold rim edges, smooth sculpting, detailed realistic materials, dramatic cyan and gold studio rim lighting, Blender Cycles / Octane render aesthetic, sharp focus, premium 3D UI asset. Isolated on pure solid #050811 background with generous margins. Absolutely no flags, flagpoles, banners, bunting, national symbols or emblems anywhere. No external floor, readable text, logos, borders, weapons or violence.",
+    "frames": [
+      {
+        "id": "w54.1-2/1",
+        "path": "docs/preproduction/cinematic-panels/w54.1-2/establish.webp",
+        "sha256": "84dde178c5e1b9f3793a576fd35d61b36b4dbc6013fb1ab29575e907029ea3e5",
+        "crop": [
+          0,
+          0,
+          1672,
+          941
+        ]
+      },
+      {
+        "id": "w54.1-2/2",
+        "path": "docs/preproduction/cinematic-panels/w54.1-2/approach.webp",
+        "sha256": "aec1132c9654d26171b1b19d05e59ffe6547f2bff7abb13ce5c7920b09edc083",
+        "crop": [
+          76,
+          43,
+          1596,
+          898
+        ]
+      },
+      {
+        "id": "w54.1-2/3",
+        "path": "docs/preproduction/cinematic-panels/w54.1-2/hold.webp",
+        "sha256": "d8297aaf1ba38680bbd0354197ae0ea7c70f716ca5bf329c08894fafcc441c93",
+        "crop": [
+          156,
+          88,
+          1515,
+          853
+        ]
+      }
+    ],
+    "sourceAsset": {
+      "path": "docs/preproduction/cinematic-art/worlds/diorama/riri-returns-chicago.png",
+      "sha256": "42d5cbcf1ba10f23ed0a603f808abcde85a698201d5077bd1abdaba755315343",
+      "review": "Existing generated candidate re-reviewed under R16. The prior GENERATED_REVIEW_REQUIRED status is preserved in visual-existing-review-batch-56.json; no new bytes or image were created."
+    }
   }
 ]

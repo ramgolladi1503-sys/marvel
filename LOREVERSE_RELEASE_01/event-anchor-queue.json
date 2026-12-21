@@ -1,18 +1,18 @@
 {
-  "indexSha256": "57d76b5f6289f3d290d41bb0f94c8763d558cc029ca49c1685fa6d094a61a704",
-  "sourceRevision": "6d51dd679d47f1c190fb0ccb0e0d118e15b4848d",
+  "indexSha256": "f108dbf31014690731d45551075cacd8660c2a8540c57ab80f9a271e80239797",
+  "sourceRevision": "4708242b40dff3ee66e77b8b80a9b69d500c285a",
   "totalEvents": 2139,
-  "anchoredEvents": 508,
-  "distinctAnchorImages": 508,
+  "anchoredEvents": 509,
+  "distinctAnchorImages": 509,
   "approval": "NONE",
   "rights": "UNVERIFIED",
   "counts": {
-    "ANCHORED": 508,
+    "ANCHORED": 509,
     "GENERATION_HOLD": 46,
     "PREFLIGHT_REQUIRED": 125,
     "EDITORIAL_REPAIR_REQUIRED": 46,
     "GENERATION_OR_EDITORIAL_HOLD": 39,
-    "INDIVIDUAL_PREFLIGHT_REQUIRED": 1374,
+    "INDIVIDUAL_PREFLIGHT_REQUIRED": 1373,
     "SOURCE_CLARIFICATION_HOLD": 1
   },
   "policy": "One primary state per event. Preflight is required before generation. Existing imagery is reviewed first.",
@@ -36024,12 +36024,12 @@
     },
     {
       "eventId": "w54.1-2",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Riri returns to Chicago",
       "sourceDetailSha256": "55b014d9865c634773b3a1d67e3a6a8fb788b4a9a9db3203cd457ed9187b36c9",
       "sourceUrl": "https://en.wikipedia.org/wiki/Ironheart_(miniseries)#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Locally reviewed R16 existing candidate visibly represents the source-supported return to Chicago through the back-facing traveler, luggage and Chicago skyline. Environment, clothing and framing remain interpretive; source image provenance is linked and hash-checked. Rights UNVERIFIED; founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w54.1-2/1",
@@ -36047,7 +36047,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {

@@ -12684,6 +12684,45 @@
           "decision": "VERIFIED_VISUAL_INTERPRETIVE"
         }
       ]
+    },
+    {
+      "eventId": "w54.1-2",
+      "sourceDetailSha256": "55b014d9865c634773b3a1d67e3a6a8fb788b4a9a9db3203cd457ed9187b36c9",
+      "sourceEvidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ironheart_(miniseries)#Episodes",
+          "scope": "Episode 1 summary states that Riri takes her new suit of armor home to Chicago. The image represents the return-to-Chicago beat; its apartment and framing are interpretive."
+        }
+      ],
+      "reviewedAtUtc": "2026-12-21T20:51:27+00:00",
+      "reviewer": "Codex visual inspection",
+      "scope": "Existing image review against the exact source beat, R16 interpretation allowance, image hash, flag policy and event-level restrictions. No new image generated.",
+      "continuity": "One still is already associated with three panel positions as establish, approach and hold crops. These remain one distinct visual beat; no additional image or narrative action is claimed.",
+      "approval": "NONE",
+      "rights": "UNVERIFIED",
+      "panels": [
+        {
+          "panelId": "w54.1-2/1",
+          "imageSha256": "42d5cbcf1ba10f23ed0a603f808abcde85a698201d5077bd1abdaba755315343",
+          "renderedSha256": "84dde178c5e1b9f3793a576fd35d61b36b4dbc6013fb1ab29575e907029ea3e5",
+          "observation": "Full establishing view shows a traveler with luggage facing the Chicago skyline.",
+          "decision": "VERIFIED_VISUAL_INTERPRETIVE"
+        },
+        {
+          "panelId": "w54.1-2/2",
+          "imageSha256": "42d5cbcf1ba10f23ed0a603f808abcde85a698201d5077bd1abdaba755315343",
+          "renderedSha256": "aec1132c9654d26171b1b19d05e59ffe6547f2bff7abb13ce5c7920b09edc083",
+          "observation": "Same still and homecoming beat in a tighter crop; repeated image, not a distinct action.",
+          "decision": "VERIFIED_VISUAL_INTERPRETIVE"
+        },
+        {
+          "panelId": "w54.1-2/3",
+          "imageSha256": "42d5cbcf1ba10f23ed0a603f808abcde85a698201d5077bd1abdaba755315343",
+          "renderedSha256": "d8297aaf1ba38680bbd0354197ae0ea7c70f716ca5bf329c08894fafcc441c93",
+          "observation": "Same still and homecoming beat in a tighter crop; repeated image, not a distinct action.",
+          "decision": "VERIFIED_VISUAL_INTERPRETIVE"
+        }
+      ]
     }
   ],
   "note": "Bounded visual verification only. Other mapped panels remain unverified for this metric. Source interpretations and rights remain subject to review."

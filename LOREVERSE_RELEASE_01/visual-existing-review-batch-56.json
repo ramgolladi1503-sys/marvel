@@ -1,0 +1,36 @@
+{
+  "batchId": "R16-EXISTING-ART-REVIEW-56",
+  "reviewedAtUtc": "2026-12-21T20:51:27+00:00",
+  "releaseIndexSha256": "57d76b5f6289f3d290d41bb0f94c8763d558cc029ca49c1685fa6d094a61a704",
+  "reviewScope": "One bounded existing-art review for an unanchored event with no prior event-level decision. Reviewed source-linked image and all three existing crop files; no generation or asset copy.",
+  "acceptedAsProvisionalAnchors": [
+    {
+      "eventId": "w54.1-2",
+      "panelId": "w54.1-2/1",
+      "path": "docs/preproduction/cinematic-art/worlds/diorama/riri-returns-chicago.png",
+      "sha256": "42d5cbcf1ba10f23ed0a603f808abcde85a698201d5077bd1abdaba755315343",
+      "sourceDetail": "Riri returns to Chicago",
+      "sourceDetailSha256": "55b014d9865c634773b3a1d67e3a6a8fb788b4a9a9db3203cd457ed9187b36c9",
+      "observation": "A back-facing traveler stands with luggage inside a Chicago apartment and looks toward the clearly recognizable Chicago skyline and lakefront. The frame has no visible face, flag, national symbol, logo or readable text.",
+      "limits": "The source supports Riri taking her suit home to Chicago. The apartment, luggage arrangement, clothing, skyline viewpoint, lighting and composition are interpretive; no armor is shown. No actor likeness is asserted. Rights remain UNVERIFIED; founder approval NONE.",
+      "provenancePath": "docs/preproduction/cinematic-art/worlds/diorama/provenance.json",
+      "provenanceSha256": "2ae9ce3554ed4511d278ff0a658a9c14692ea127ef7b26a96d3580d5f9c59af7",
+      "existingStatusPreserved": "GENERATED_REVIEW_REQUIRED",
+      "rights": "UNVERIFIED",
+      "approval": "NONE"
+    }
+  ],
+  "heldCandidates": [],
+  "repeatedImageAssociations": {
+    "eventId": "w54.1-2",
+    "panelIds": [
+      "w54.1-2/1",
+      "w54.1-2/2",
+      "w54.1-2/3"
+    ],
+    "distinctImages": 1,
+    "distinctNarrativeBeats": 1
+  },
+  "approval": "NONE",
+  "rights": "UNVERIFIED"
+}
