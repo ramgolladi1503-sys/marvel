@@ -1,18 +1,18 @@
 {
-  "indexSha256": "dd40661d1f2c3c785929675f4802b6fbde713435c4576360bec1ea1986c9362c",
-  "sourceRevision": "89371d1229054cbf4a9b7cea8744fdc26339f4ef",
+  "indexSha256": "156a509cfa829d65af5f3deaad5a44abfda0e3457427724a6f7d356f6b2a0368",
+  "sourceRevision": "38a92d83c1707a4146d87edfe391592732cd1449",
   "totalEvents": 2139,
-  "anchoredEvents": 511,
-  "distinctAnchorImages": 511,
+  "anchoredEvents": 512,
+  "distinctAnchorImages": 512,
   "approval": "NONE",
   "rights": "UNVERIFIED",
   "counts": {
-    "ANCHORED": 511,
+    "ANCHORED": 512,
     "GENERATION_HOLD": 46,
     "PREFLIGHT_REQUIRED": 125,
     "EDITORIAL_REPAIR_REQUIRED": 46,
     "GENERATION_OR_EDITORIAL_HOLD": 39,
-    "INDIVIDUAL_PREFLIGHT_REQUIRED": 1371,
+    "INDIVIDUAL_PREFLIGHT_REQUIRED": 1370,
     "SOURCE_CLARIFICATION_HOLD": 1
   },
   "policy": "One primary state per event. Preflight is required before generation. Existing imagery is reviewed first.",
@@ -7728,12 +7728,12 @@
     },
     {
       "eventId": "w18-5",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Killmonger reveals royal descent",
       "sourceDetailSha256": "6867d56b82bbcb26b54b581036bd808a26dd47fe306b3b15b18a446b1600d450",
       "sourceUrl": "https://en.wikipedia.org/wiki/Black_Panther_(film)#Plot",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Locally reviewed existing artwork shows a speaker addressing a seated council, matching the source-supported reveal of Killmonger’s royal identity and throne claim before tribal elders. Room and staging are interpretive; rights and likeness remain unverified. Founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w18-5/1",
@@ -7751,7 +7751,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {

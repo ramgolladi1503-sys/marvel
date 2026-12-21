@@ -1,0 +1,38 @@
+{
+  "batchId": "R16-EXISTING-ART-REVIEW-60",
+  "reviewedAtUtc": "2026-12-21T21:16:42.733413+00:00",
+  "releaseIndexSha256": "dd40661d1f2c3c785929675f4802b6fbde713435c4576360bec1ea1986c9362c",
+  "reviewScope": "One unanchored event with a pre-existing held image and no final event-level decision. Exact source/image hashes and applicable restrictions checked. No generation, copy or replacement.",
+  "acceptedAsProvisionalAnchors": [
+    {
+      "eventId": "w18-5",
+      "panelId": "w18-5/1",
+      "path": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w18-5.png",
+      "sha256": "3fb9e4863d6266b60596f353fceb442a3e9e10b65147cd3cc7de28694dd0fec5",
+      "sourceDetail": "Killmonger reveals royal descent",
+      "sourceDetailSha256": "6867d56b82bbcb26b54b581036bd808a26dd47fe306b3b15b18a446b1600d450",
+      "observation": "A standing man addresses a seated group of elders in a formal council arrangement. The composition communicates a public claim before the council. No flag, national symbol, logo, readable text, weapon or violence is visible.",
+      "limits": "The source supports Killmonger revealing his royal identity and asserting a throne claim before tribal elders. The room, architecture, garments, faces, gestures and lighting are interpretive. The image does not assert exact set or actor likeness; rights and likeness clearance remain unverified. Founder approval NONE.",
+      "provenancePath": "cinematic/reviewed-art.json",
+      "provenanceSha256": "220198c11ca6d3f5d7d252c6824a4a8e676ccce8f9541fa533e314ee8355746a",
+      "existingStatusPreserved": "HOLD_SOURCE_FIDELITY_REVIEW",
+      "rights": "UNVERIFIED",
+      "approval": "NONE"
+    }
+  ],
+  "heldCandidates": [],
+  "repeatedImageAssociations": [
+    {
+      "eventId": "w18-5",
+      "imageSha256": "3fb9e4863d6266b60596f353fceb442a3e9e10b65147cd3cc7de28694dd0fec5",
+      "panelIds": [
+        "w18-5/1",
+        "w18-5/2",
+        "w18-5/3"
+      ],
+      "countedAs": "one distinct image, one visual beat"
+    }
+  ],
+  "approval": "NONE",
+  "rights": "UNVERIFIED"
+}

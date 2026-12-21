@@ -22392,5 +22392,114 @@
       "review": "Existing candidate reviewed under R16. Original held status is preserved in visual-existing-review-batch-58.json; no new image bytes were created."
     },
     "reviewDecision": "ACCEPT_PROVISIONAL_ANCHOR"
+  },
+  {
+    "eventId": "w18-5",
+    "path": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w18-5.png",
+    "sha256": "3fb9e4863d6266b60596f353fceb442a3e9e10b65147cd3cc7de28694dd0fec5",
+    "origin": "EXISTING_AI_GENERATED_HELD_STUDY",
+    "tool": "Pre-existing generated image; no new generation or asset copy in this review.",
+    "sourceDetail": "Killmonger reveals royal descent",
+    "sourceDetailSha256": "6867d56b82bbcb26b54b581036bd808a26dd47fe306b3b15b18a446b1600d450",
+    "sourcePolicy": "Neutral production slate only; no location geometry or camera path asserted.",
+    "sourceEvidence": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Black_Panther_(film)#Plot",
+        "scope": "The plot summary states Killmonger brings Klaue’s body to Wakanda, is presented before tribal elders, reveals himself as N’Jadaka, and asserts a claim to the throne. The image represents the announcement before the council; architecture, precise costumes and staging are interpretive."
+      }
+    ],
+    "existingProvenance": {
+      "path": "cinematic/reviewed-art.json",
+      "sha256": "220198c11ca6d3f5d7d252c6824a4a8e676ccce8f9541fa533e314ee8355746a",
+      "sourceImageSha256": "3fb9e4863d6266b60596f353fceb442a3e9e10b65147cd3cc7de28694dd0fec5",
+      "recordedImageHash": "3fb9e4863d6266b60596f353fceb442a3e9e10b65147cd3cc7de28694dd0fec5",
+      "originalStatus": "HOLD_SOURCE_FIDELITY_REVIEW",
+      "generationTimestamp": "NOT_RECORDED"
+    },
+    "visualPolicyVersion": "R16",
+    "visualStatus": "PROVISIONAL_INTERPRETIVE_ART",
+    "interpretiveDetails": [
+      "Council hall geometry and layout",
+      "Clothing and appearance",
+      "Character positions and gestures",
+      "Lighting and atmosphere",
+      "Camera framing and diorama composition"
+    ],
+    "preflight": {
+      "status": "PASS_FOR_PROVISIONAL_INTERPRETIVE_ART",
+      "sourceDetailSha256": "6867d56b82bbcb26b54b581036bd808a26dd47fe306b3b15b18a446b1600d450",
+      "visualPolicyVersion": "R16",
+      "sourceBeatConfirmed": "Killmonger reveals himself as N’Jadaka before the elders and asserts a claim to the throne",
+      "existingArtworkHash": "3fb9e4863d6266b60596f353fceb442a3e9e10b65147cd3cc7de28694dd0fec5",
+      "generationUsed": false,
+      "explicitRestrictionsChecked": {
+        "providerSafetyHold": false,
+        "safetyNoRetry": false,
+        "sourceClarification": false,
+        "eventException": false,
+        "exactAssetExclusion": false,
+        "noNationalFlags": true,
+        "rightsClearance": false,
+        "actorLikenessClearance": false
+      }
+    },
+    "visualReview": {
+      "decision": "ACCEPT_PROVISIONAL_ANCHOR",
+      "visuallyInspected": true,
+      "reviewedAtUtc": "2026-12-21T21:16:42.733413+00:00",
+      "observation": "A standing man addresses a seated group of elders in a formal council arrangement. The composition communicates a public claim before the council. No flag, national symbol, logo, readable text, weapon or violence is visible.",
+      "limits": "The source supports Killmonger revealing his royal identity and asserting a throne claim before tribal elders. The room, architecture, garments, faces, gestures and lighting are interpretive. The image does not assert exact set or actor likeness; rights and likeness clearance remain unverified. Founder approval NONE."
+    },
+    "approval": "NONE",
+    "rights": "UNVERIFIED",
+    "previewMode": "PRODUCTION_ONLY",
+    "activePanelIds": [
+      "w18-5/1",
+      "w18-5/2",
+      "w18-5/3"
+    ],
+    "cameraFocus": "Keep the standing speaker and listening council in the same establishing frame; later panel crops remain holds of this image.",
+    "prompt": "Cinematic realistic stylized 3D digital diorama for private storybook, a young Black man in a finely woven contemporary dark coat stands thoughtfully before a seated royal council in a richly textured circular stone hall, he calmly reveals his family heritage while elders listen, warm sunlight and restrained regal fabrics. No conflict or physical confrontation. Floating circular cutaway platform with detailed sculpted surfaces and crisp glowing cyan and gold rim edges, dramatic cyan and gold studio rim lighting, centered sharp focus isolated on pure solid #050811 dark background. No flags, national symbols, writing, logos, weapons or violence.",
+    "frames": [
+      {
+        "id": "w18-5/1",
+        "path": "docs/preproduction/cinematic-panels/w18-5/establish.webp",
+        "sha256": "12394abc579c99c56afed042e2eaf29e42f847107ebae6671c715319b0338458",
+        "crop": [
+          0,
+          0,
+          1536,
+          1024
+        ]
+      },
+      {
+        "id": "w18-5/2",
+        "path": "docs/preproduction/cinematic-panels/w18-5/approach.webp",
+        "sha256": "02945c6493a30d4c99427a36db8cd9934bca16d2aeebff05be2ebfcde6562305",
+        "crop": [
+          70,
+          46,
+          1466,
+          977
+        ]
+      },
+      {
+        "id": "w18-5/3",
+        "path": "docs/preproduction/cinematic-panels/w18-5/hold.webp",
+        "sha256": "5b229847c5e52b6565db002ee37a4486255bdb6e6db3bd267460e6811ef4c705",
+        "crop": [
+          144,
+          96,
+          1393,
+          929
+        ]
+      }
+    ],
+    "sourceAsset": {
+      "path": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w18-5.png",
+      "sha256": "3fb9e4863d6266b60596f353fceb442a3e9e10b65147cd3cc7de28694dd0fec5",
+      "review": "Existing candidate reviewed under R16. Its original held provenance is preserved in visual-existing-review-batch-60.json; no image bytes were created or copied."
+    },
+    "reviewDecision": "ACCEPT_PROVISIONAL_ANCHOR"
   }
 ]

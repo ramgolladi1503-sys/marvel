@@ -938,3 +938,10 @@ A two-prompt parallel generation call for `w23-8` and `w49.4-5` returned an outp
 - Coverage remains **511 / 2,139** distinct event anchors and **2,724 / 6,417** active panel associations. This pass added no verified anchor and no panel association; it removes eight unsuitable candidates from future review consideration.
 - Validation for the pass: exact image hashes matched the release index, each original provenance record had `NO_DECISION`, no prior final anchor decision or recent review record was reopened, and JSON parsed successfully. Release data and viewer were not rebuilt because no mapping changed.
 - Disk remains at approximately **1.5 GiB available**. No image generation or cleanup was performed.
+
+## Existing-art review checkpoint · 2026-12-21T21:17Z
+
+- Accepted the existing `w18-5` candidate (“Killmonger reveals royal descent”) as one R16 provisional anchor. The source states that Killmonger is presented before tribal elders, reveals himself as N’Jadaka and asserts a throne claim; the image shows a speaker addressing a seated council. Room, appearance and staging remain interpretive. Rights and likeness remain UNVERIFIED; founder approval NONE. Original candidate bytes and held provenance were preserved.
+- Coverage advanced **511 → 512 / 2,139** distinct event anchors and anchor images. One existing image and one distinct visual beat were added; no image was generated and no panel association was added. The same still remains across three existing panel positions. Active associations remain **2,724 / 6,417**; **1,627 events** and **3,693 panels** remain unanchored/unassociated respectively.
+- Validation: release build **PASS** (2,139 events, 205 paths, 1,246 artwork associations, 2,724 panels); event-anchor **PASS_VERIFIED** (512); release validation **PASS** (3,834 files, zero errors); browser validation **PASS** (205 paths, 365 production gates, anchor display checks passed).
+- Available disk is approximately **1.5 GiB**. No source, artwork, cache or recovery files were deleted; no generation request was made.
