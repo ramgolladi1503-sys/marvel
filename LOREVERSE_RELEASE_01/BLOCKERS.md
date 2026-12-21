@@ -3649,10 +3649,11 @@ Source page 42 · Guardians raid Orgocorp
 - NO_ELIGIBLE_SCENE_ART — R16 individual preflight required; no artwork has been generated or accepted.
 - Next action — Confirm the central beat from the cited source, check safety, rights and exact-asset exclusions, then document creative staging as interpretive before generation or mapping.
 
-## w32-5 · BLOCKED
+## w32-5 · PARTIAL
 Source page 42 · Records point to Theel
 - INDIVIDUAL_PREFLIGHT_REQUIRED — R16 permits interpretive staging; this event still requires individual source, safety, rights and editorial preflight. Generation is not authorized by this classification.
-- NO_ELIGIBLE_SCENE_ART — R16 individual preflight required; no artwork has been generated or accepted.
+- SOURCE_AND_RIGHTS_REVIEW — Held image. Source fidelity, likeness and rights require review.
+- PANEL_ASSOCIATION_GAP — Not all three slots have an eligible image.
 - Next action — Confirm the central beat from the cited source, check safety, rights and exact-asset exclusions, then document creative staging as interpretive before generation or mapping.
 
 ## w32-6 · BLOCKED
@@ -3661,16 +3662,18 @@ Source page 42 · The High Evolutionary destroys Counter-Earth
 - NO_ELIGIBLE_SCENE_ART — R16 individual preflight required; no artwork has been generated or accepted.
 - Next action — Confirm the central beat from the cited source, check safety, rights and exact-asset exclusions, then document creative staging as interpretive before generation or mapping.
 
-## w32-7 · BLOCKED
+## w32-7 · PARTIAL
 Source page 42 · Quill secures the code
 - INDIVIDUAL_PREFLIGHT_REQUIRED — R16 permits interpretive staging; this event still requires individual source, safety, rights and editorial preflight. Generation is not authorized by this classification.
-- NO_ELIGIBLE_SCENE_ART — R16 individual preflight required; no artwork has been generated or accepted.
+- SOURCE_AND_RIGHTS_REVIEW — Held image. Source fidelity, likeness and rights require review.
+- PANEL_ASSOCIATION_GAP — Not all three slots have an eligible image.
 - Next action — Confirm the central beat from the cited source, check safety, rights and exact-asset exclusions, then document creative staging as interpretive before generation or mapping.
 
-## w32-8 · BLOCKED
+## w32-8 · PARTIAL
 Source page 42 · Rocket revives
 - INDIVIDUAL_PREFLIGHT_REQUIRED — R16 permits interpretive staging; this event still requires individual source, safety, rights and editorial preflight. Generation is not authorized by this classification.
-- NO_ELIGIBLE_SCENE_ART — R16 individual preflight required; no artwork has been generated or accepted.
+- SOURCE_AND_RIGHTS_REVIEW — Held image. Source fidelity, likeness and rights require review.
+- PANEL_ASSOCIATION_GAP — Not all three slots have an eligible image.
 - Next action — Confirm the central beat from the cited source, check safety, rights and exact-asset exclusions, then document creative staging as interpretive before generation or mapping.
 
 ## w32-9 · PARTIAL

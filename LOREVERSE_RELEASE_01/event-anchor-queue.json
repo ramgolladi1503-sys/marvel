@@ -1,19 +1,18 @@
 {
-  "indexSha256": "5b462bca60d11103dc8de9b57cfe5a9b05542740d11b71370d0c79cfea649fe4",
-  "sourceRevision": "5f086175413655589504583997bdec0219f1cd1b",
+  "indexSha256": "97a37970ca26931c8f0d64f1c7abe8490ad75953b9df1e8e08904a092be4ed1c",
+  "sourceRevision": "4f137b9d64d9a3205661787566b945f3d1c59a37",
   "totalEvents": 2139,
-  "anchoredEvents": 502,
-  "distinctAnchorImages": 502,
+  "anchoredEvents": 505,
+  "distinctAnchorImages": 505,
   "approval": "NONE",
   "rights": "UNVERIFIED",
   "counts": {
-    "ANCHORED": 502,
+    "ANCHORED": 505,
     "GENERATION_HOLD": 46,
     "PREFLIGHT_REQUIRED": 125,
-    "REVIEW_EXISTING_FIRST": 28,
+    "EDITORIAL_REPAIR_REQUIRED": 46,
     "GENERATION_OR_EDITORIAL_HOLD": 39,
-    "INDIVIDUAL_PREFLIGHT_REQUIRED": 1380,
-    "EDITORIAL_REPAIR_REQUIRED": 18,
+    "INDIVIDUAL_PREFLIGHT_REQUIRED": 1377,
     "SOURCE_CLARIFICATION_HOLD": 1
   },
   "policy": "One primary state per event. Preflight is required before generation. Existing imagery is reviewed first.",
@@ -2175,12 +2174,12 @@
     },
     {
       "eventId": "w5-s7",
-      "state": "REVIEW_EXISTING_FIRST",
+      "state": "EDITORIAL_REPAIR_REQUIRED",
       "sourceDetail": "The radio broadcast gives away the deception",
       "sourceDetailSha256": "f04aaa0253a6efc3073f75ba5ea3de0d3d43a872d44f15252def0feb524619a1",
       "sourceUrl": "https://en.wikipedia.org/wiki/Captain_America:_The_First_Avenger#Plot",
-      "decision": null,
-      "reason": null,
+      "decision": "EDITORIAL_REPAIR_REQUIRED",
+      "reason": "The existing candidate has a final recorded visual hold. Do not reopen it or generate an alternate without new evidence or an explicit editorial decision; this state is a hold, not generation authorization.",
       "panelStates": [
         {
           "panelId": "w5-s7/1",
@@ -3962,12 +3961,12 @@
     },
     {
       "eventId": "w9-s6",
-      "state": "REVIEW_EXISTING_FIRST",
+      "state": "EDITORIAL_REPAIR_REQUIRED",
       "sourceDetail": "Technicians erase Bucky’s memories",
       "sourceDetailSha256": "b82f4949ed449f7ab422cc5559f6db10e6cfd6170d7ecc2281bbdb0048f3230a",
       "sourceUrl": "https://en.wikipedia.org/wiki/Captain_America:_The_Winter_Soldier#Plot",
-      "decision": null,
-      "reason": null,
+      "decision": "EDITORIAL_REPAIR_REQUIRED",
+      "reason": "The existing candidate has a final recorded visual hold. Do not reopen it or generate an alternate without new evidence or an explicit editorial decision; this state is a hold, not generation authorization.",
       "panelStates": [
         {
           "panelId": "w9-s6/1",
@@ -4133,12 +4132,12 @@
     },
     {
       "eventId": "w10-6",
-      "state": "REVIEW_EXISTING_FIRST",
+      "state": "EDITORIAL_REPAIR_REQUIRED",
       "sourceDetail": "The Stone devastates his collection",
       "sourceDetailSha256": "6d434853c2ed863c5b39c5def865b79e9ef3a04277c4179ba766d9e6591afc7d",
       "sourceUrl": "https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_(film)#Plot",
-      "decision": null,
-      "reason": null,
+      "decision": "EDITORIAL_REPAIR_REQUIRED",
+      "reason": "The existing candidate has a final recorded visual hold. Do not reopen it or generate an alternate without new evidence or an explicit editorial decision; this state is a hold, not generation authorization.",
       "panelStates": [
         {
           "panelId": "w10-6/1",
@@ -8216,12 +8215,12 @@
     },
     {
       "eventId": "w19-6",
-      "state": "REVIEW_EXISTING_FIRST",
+      "state": "EDITORIAL_REPAIR_REQUIRED",
       "sourceDetail": "Thanos sacrifices her",
       "sourceDetailSha256": "8e27c723ae210e71c52d8accbb6c110619b430616f634cc953c0c8be2fac57f1",
       "sourceUrl": "https://en.wikipedia.org/wiki/Avengers:_Infinity_War#Plot",
-      "decision": null,
-      "reason": null,
+      "decision": "EDITORIAL_REPAIR_REQUIRED",
+      "reason": "The existing candidate has a final recorded visual hold. Do not reopen it or generate an alternate without new evidence or an explicit editorial decision; this state is a hold, not generation authorization.",
       "panelStates": [
         {
           "panelId": "w19-6/1",
@@ -8599,12 +8598,12 @@
     },
     {
       "eventId": "w20-3",
-      "state": "REVIEW_EXISTING_FIRST",
+      "state": "EDITORIAL_REPAIR_REQUIRED",
       "sourceDetail": "Ava steals the lab",
       "sourceDetailSha256": "3b77ffc8c505ef7a0290943b7febd0bbaa05c492aa316650231f74004fd6b1ee",
       "sourceUrl": "https://en.wikipedia.org/wiki/Ant-Man_and_the_Wasp#Plot",
-      "decision": null,
-      "reason": null,
+      "decision": "EDITORIAL_REPAIR_REQUIRED",
+      "reason": "The existing candidate has a final recorded visual hold. Do not reopen it or generate an alternate without new evidence or an explicit editorial decision; this state is a hold, not generation authorization.",
       "panelStates": [
         {
           "panelId": "w20-3/1",
@@ -9397,12 +9396,12 @@
     },
     {
       "eventId": "w21-s6",
-      "state": "REVIEW_EXISTING_FIRST",
+      "state": "EDITORIAL_REPAIR_REQUIRED",
       "sourceDetail": "Goose swallows the cube",
       "sourceDetailSha256": "04159f878f2b2562f8446d487c28974d8c6f1a0ade19c4c063fb666015cc5f71",
       "sourceUrl": "https://en.wikipedia.org/wiki/Captain_Marvel_(film)#Plot",
-      "decision": null,
-      "reason": null,
+      "decision": "EDITORIAL_REPAIR_REQUIRED",
+      "reason": "The existing candidate has a final recorded visual hold. Do not reopen it or generate an alternate without new evidence or an explicit editorial decision; this state is a hold, not generation authorization.",
       "panelStates": [
         {
           "panelId": "w21-s6/1",
@@ -10290,12 +10289,12 @@
     },
     {
       "eventId": "w23-s4",
-      "state": "REVIEW_EXISTING_FIRST",
+      "state": "EDITORIAL_REPAIR_REQUIRED",
       "sourceDetail": "Beck drops his performance",
       "sourceDetailSha256": "6e3c993c11911aab2248133b5ecbf263dec80695a7f21fe3c387ace40fa69e5f",
       "sourceUrl": "https://en.wikipedia.org/wiki/Spider-Man:_Far_From_Home#Plot",
-      "decision": null,
-      "reason": null,
+      "decision": "EDITORIAL_REPAIR_REQUIRED",
+      "reason": "The existing candidate has a final recorded visual hold. Do not reopen it or generate an alternate without new evidence or an explicit editorial decision; this state is a hold, not generation authorization.",
       "panelStates": [
         {
           "panelId": "w23-s4/1",
@@ -11220,12 +11219,12 @@
     },
     {
       "eventId": "w25-s3",
-      "state": "REVIEW_EXISTING_FIRST",
+      "state": "EDITORIAL_REPAIR_REQUIRED",
       "sourceDetail": "Wong helps his opponent recover",
       "sourceDetailSha256": "be4c9f38ab0ef7cb64035fdcf277181f239f525e8497d6f7e0df02fa8dfbabc6",
       "sourceUrl": "https://en.wikipedia.org/wiki/Shang-Chi_and_the_Legend_of_the_Ten_Rings#Plot",
-      "decision": null,
-      "reason": null,
+      "decision": "EDITORIAL_REPAIR_REQUIRED",
+      "reason": "The existing candidate has a final recorded visual hold. Do not reopen it or generate an alternate without new evidence or an explicit editorial decision; this state is a hold, not generation authorization.",
       "panelStates": [
         {
           "panelId": "w25-s3/1",
@@ -12428,12 +12427,12 @@
     },
     {
       "eventId": "w28-5",
-      "state": "REVIEW_EXISTING_FIRST",
+      "state": "EDITORIAL_REPAIR_REQUIRED",
       "sourceDetail": "Wanda attacks",
       "sourceDetailSha256": "150731621e4a77390621d2935f5052e28426c9f3870facc9d09316c91761b673",
       "sourceUrl": "https://en.wikipedia.org/wiki/Doctor_Strange_in_the_Multiverse_of_Madness#Plot",
-      "decision": null,
-      "reason": null,
+      "decision": "EDITORIAL_REPAIR_REQUIRED",
+      "reason": "The existing candidate has a final recorded visual hold. Do not reopen it or generate an alternate without new evidence or an explicit editorial decision; this state is a hold, not generation authorization.",
       "panelStates": [
         {
           "panelId": "w28-5/1",
@@ -12739,12 +12738,12 @@
     },
     {
       "eventId": "w28-s5",
-      "state": "REVIEW_EXISTING_FIRST",
+      "state": "EDITORIAL_REPAIR_REQUIRED",
       "sourceDetail": "Black Bolt loses his mouth",
       "sourceDetailSha256": "fc4cecceb72bf2fb4774dad44de9f0e5cc9b739cadb6e7a57e81917f17967735",
       "sourceUrl": "https://en.wikipedia.org/wiki/Doctor_Strange_in_the_Multiverse_of_Madness#Plot",
-      "decision": null,
-      "reason": null,
+      "decision": "EDITORIAL_REPAIR_REQUIRED",
+      "reason": "The existing candidate has a final recorded visual hold. Do not reopen it or generate an alternate without new evidence or an explicit editorial decision; this state is a hold, not generation authorization.",
       "panelStates": [
         {
           "panelId": "w28-s5/1",
@@ -14253,12 +14252,12 @@
     },
     {
       "eventId": "w31-s7",
-      "state": "REVIEW_EXISTING_FIRST",
+      "state": "EDITORIAL_REPAIR_REQUIRED",
       "sourceDetail": "Scott questions the victory",
       "sourceDetailSha256": "cb48d90c0c3b773f50161488fec46599d7225a8c6c9a045274008d98ab43149a",
       "sourceUrl": "https://en.wikipedia.org/wiki/Ant-Man_and_the_Wasp:_Quantumania#Plot",
-      "decision": null,
-      "reason": null,
+      "decision": "EDITORIAL_REPAIR_REQUIRED",
+      "reason": "The existing candidate has a final recorded visual hold. Do not reopen it or generate an alternate without new evidence or an explicit editorial decision; this state is a hold, not generation authorization.",
       "panelStates": [
         {
           "panelId": "w31-s7/1",
@@ -14276,12 +14275,12 @@
     },
     {
       "eventId": "w32-1",
-      "state": "REVIEW_EXISTING_FIRST",
+      "state": "EDITORIAL_REPAIR_REQUIRED",
       "sourceDetail": "Adam attacks Knowhere",
       "sourceDetailSha256": "b944578c33829076fedf80ff3d23f309fde4190c57e3d31cd1a064679a642267",
       "sourceUrl": "https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_Vol._3#Plot",
-      "decision": null,
-      "reason": null,
+      "decision": "EDITORIAL_REPAIR_REQUIRED",
+      "reason": "The existing candidate has a final recorded visual hold. Do not reopen it or generate an alternate without new evidence or an explicit editorial decision; this state is a hold, not generation authorization.",
       "panelStates": [
         {
           "panelId": "w32-1/1",
@@ -14383,12 +14382,12 @@
     },
     {
       "eventId": "w32-5",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Records point to Theel",
       "sourceDetailSha256": "44545f2198090f81dda2179b571278d6565d4ddf1291aeb33ecd8c0fbcd859a6",
       "sourceUrl": "https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_Vol._3#Plot",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Locally reviewed R16 diorama depicts records exposing a missing override-code field and an indistinct advisor pointer. Exact interface and identity cues are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w32-5/1",
@@ -14405,9 +14404,9 @@
       ],
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
-      "preflightWorkOrder": "SOURCE_AND_RESTRICTION_PREFLIGHT",
-      "existingCandidateCount": 0,
-      "associatedPanelCount": 0
+      "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
+      "existingCandidateCount": 1,
+      "associatedPanelCount": 1
     },
     {
       "eventId": "w32-6",
@@ -14439,12 +14438,12 @@
     },
     {
       "eventId": "w32-7",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Quill secures the code",
       "sourceDetailSha256": "6df0f31bcc425ac15cf312d81dcd89ed524200c6d44c65fa6d1b824505e2d38a",
       "sourceUrl": "https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_Vol._3#Plot",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Locally reviewed R16 diorama depicts a faceless traveler retrieving an unmarked data wafer. Identity, armor, spacecraft and code representation are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w32-7/1",
@@ -14461,18 +14460,18 @@
       ],
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
-      "preflightWorkOrder": "SOURCE_AND_RESTRICTION_PREFLIGHT",
-      "existingCandidateCount": 0,
-      "associatedPanelCount": 0
+      "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
+      "existingCandidateCount": 1,
+      "associatedPanelCount": 1
     },
     {
       "eventId": "w32-8",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Rocket revives",
       "sourceDetailSha256": "c157d741ab93df03b5a2fc5b07aed04c197730a9e211ff8a4579d9a3c8fe44b7",
       "sourceUrl": "https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_Vol._3#Plot",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Locally reviewed R16 diorama depicts the raccoon companion awake after revival, with companions reacting. Medbay and companion placement are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w32-8/1",
@@ -14489,9 +14488,9 @@
       ],
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
-      "preflightWorkOrder": "SOURCE_AND_RESTRICTION_PREFLIGHT",
-      "existingCandidateCount": 0,
-      "associatedPanelCount": 0
+      "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
+      "existingCandidateCount": 1,
+      "associatedPanelCount": 1
     },
     {
       "eventId": "w32-9",
@@ -18672,12 +18671,12 @@
     },
     {
       "eventId": "w39.5-s1",
-      "state": "REVIEW_EXISTING_FIRST",
+      "state": "EDITORIAL_REPAIR_REQUIRED",
       "sourceDetail": "Agnes requests another take",
       "sourceDetailSha256": "ecac1cf7194d24a6229d21548a41442f6951c592c701de77a0c9604299882e6e",
       "sourceUrl": "https://en.wikipedia.org/wiki/WandaVision#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "EDITORIAL_REPAIR_REQUIRED",
+      "reason": "The existing candidate has a final recorded visual hold. Do not reopen it or generate an alternate without new evidence or an explicit editorial decision; this state is a hold, not generation authorization.",
       "panelStates": [
         {
           "panelId": "w39.5-s1/1",
@@ -19543,12 +19542,12 @@
     },
     {
       "eventId": "w39.9-s1",
-      "state": "REVIEW_EXISTING_FIRST",
+      "state": "EDITORIAL_REPAIR_REQUIRED",
       "sourceDetail": "Wanda reveals runes on the boundary",
       "sourceDetailSha256": "a6e4db712e0c35fb027c82cb7af5236d19260126ea5666e41a8df321105a3bd6",
       "sourceUrl": "https://en.wikipedia.org/wiki/WandaVision#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "EDITORIAL_REPAIR_REQUIRED",
+      "reason": "The existing candidate has a final recorded visual hold. Do not reopen it or generate an alternate without new evidence or an explicit editorial decision; this state is a hold, not generation authorization.",
       "panelStates": [
         {
           "panelId": "w39.9-s1/1",
@@ -20162,12 +20161,12 @@
     },
     {
       "eventId": "w40.3-s1",
-      "state": "REVIEW_EXISTING_FIRST",
+      "state": "EDITORIAL_REPAIR_REQUIRED",
       "sourceDetail": "A phone call breaks Sam’s cover",
       "sourceDetailSha256": "892850b146e2fa11889691688f08f98b3efc356226319b71cbb3e6ebe3e48bbd",
       "sourceUrl": "https://en.wikipedia.org/wiki/The_Falcon_and_the_Winter_Soldier#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "EDITORIAL_REPAIR_REQUIRED",
+      "reason": "The existing candidate has a final recorded visual hold. Do not reopen it or generate an alternate without new evidence or an explicit editorial decision; this state is a hold, not generation authorization.",
       "panelStates": [
         {
           "panelId": "w40.3-s1/1",
@@ -27017,12 +27016,12 @@
     },
     {
       "eventId": "w45.4-s1",
-      "state": "REVIEW_EXISTING_FIRST",
+      "state": "EDITORIAL_REPAIR_REQUIRED",
       "sourceDetail": "Madisynn spoils a show",
       "sourceDetailSha256": "530f7138733c3d2dae3352c8405d77e7fb987e47c801166a9c77eb2942fb5104",
       "sourceUrl": "https://en.wikipedia.org/wiki/She-Hulk:_Attorney_at_Law#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "EDITORIAL_REPAIR_REQUIRED",
+      "reason": "The existing candidate has a final recorded visual hold. Do not reopen it or generate an alternate without new evidence or an explicit editorial decision; this state is a hold, not generation authorization.",
       "panelStates": [
         {
           "panelId": "w45.4-s1/1",
@@ -31398,12 +31397,12 @@
     },
     {
       "eventId": "w51.1-s1",
-      "state": "REVIEW_EXISTING_FIRST",
+      "state": "EDITORIAL_REPAIR_REQUIRED",
       "sourceDetail": "Young Maya loses her mother",
       "sourceDetailSha256": "33ce05fc07e1ae36e5b957dc420d7273a0415e4c86c8e0c7703f570b1afad525",
       "sourceUrl": "https://en.wikipedia.org/wiki/Echo_(miniseries)#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "EDITORIAL_REPAIR_REQUIRED",
+      "reason": "The existing candidate has a final recorded visual hold. Do not reopen it or generate an alternate without new evidence or an explicit editorial decision; this state is a hold, not generation authorization.",
       "panelStates": [
         {
           "panelId": "w51.1-s1/1",
@@ -31813,12 +31812,12 @@
     },
     {
       "eventId": "w51.3-s1",
-      "state": "REVIEW_EXISTING_FIRST",
+      "state": "EDITORIAL_REPAIR_REQUIRED",
       "sourceDetail": "Bonnie discovers her cousin",
       "sourceDetailSha256": "7395b68032d02b8409c936b44474ae1a39a04f653f3e76210f752e7583209bf8",
       "sourceUrl": "https://en.wikipedia.org/wiki/Echo_(miniseries)#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "EDITORIAL_REPAIR_REQUIRED",
+      "reason": "The existing candidate has a final recorded visual hold. Do not reopen it or generate an alternate without new evidence or an explicit editorial decision; this state is a hold, not generation authorization.",
       "panelStates": [
         {
           "panelId": "w51.3-s1/1",
@@ -33262,12 +33261,12 @@
     },
     {
       "eventId": "w52.5-s1",
-      "state": "REVIEW_EXISTING_FIRST",
+      "state": "EDITORIAL_REPAIR_REQUIRED",
       "sourceDetail": "The board spells a name",
       "sourceDetailSha256": "96bb7d2d4bb5e291b7c8d5e2b1c9119906842ca14711a1c175456829a63b3e51",
       "sourceUrl": "https://en.wikipedia.org/wiki/Agatha_All_Along_(miniseries)#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "EDITORIAL_REPAIR_REQUIRED",
+      "reason": "The existing candidate has a final recorded visual hold. Do not reopen it or generate an alternate without new evidence or an explicit editorial decision; this state is a hold, not generation authorization.",
       "panelStates": [
         {
           "panelId": "w52.5-s1/1",
@@ -37184,12 +37183,12 @@
     },
     {
       "eventId": "w54.6-s1",
-      "state": "REVIEW_EXISTING_FIRST",
+      "state": "EDITORIAL_REPAIR_REQUIRED",
       "sourceDetail": "Parker asks for a stronger spell",
       "sourceDetailSha256": "ab7c921b03ecf089d4f444da1cc0ba972b73bb86ee0616bae53cbb5f9f558fde",
       "sourceUrl": "https://en.wikipedia.org/wiki/Ironheart_(miniseries)#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "EDITORIAL_REPAIR_REQUIRED",
+      "reason": "The existing candidate has a final recorded visual hold. Do not reopen it or generate an alternate without new evidence or an explicit editorial decision; this state is a hold, not generation authorization.",
       "panelStates": [
         {
           "panelId": "w54.6-s1/1",
@@ -42421,12 +42420,12 @@
     },
     {
       "eventId": "w69-s2",
-      "state": "REVIEW_EXISTING_FIRST",
+      "state": "EDITORIAL_REPAIR_REQUIRED",
       "sourceDetail": "Franklin notices Reed’s work",
       "sourceDetailSha256": "daf07d0744fb9e89f117240fb1e681758f57c62992d8cecf5109020895cc618d",
       "sourceUrl": "https://en.wikipedia.org/wiki/Fantastic_Four_(2015_film)#Plot",
-      "decision": null,
-      "reason": null,
+      "decision": "EDITORIAL_REPAIR_REQUIRED",
+      "reason": "The existing candidate has a final recorded visual hold. Do not reopen it or generate an alternate without new evidence or an explicit editorial decision; this state is a hold, not generation authorization.",
       "panelStates": [
         {
           "panelId": "w69-s2/1",
@@ -43555,12 +43554,12 @@
     },
     {
       "eventId": "w72-s3",
-      "state": "REVIEW_EXISTING_FIRST",
+      "state": "EDITORIAL_REPAIR_REQUIRED",
       "sourceDetail": "Logan fights through a seizure",
       "sourceDetailSha256": "440a6a1c4240713c0b25da0e672ef327a2415ce82ba9ed4622cb4b87d0d3c559",
       "sourceUrl": "https://en.wikipedia.org/wiki/Logan_(film)#Plot",
-      "decision": null,
-      "reason": null,
+      "decision": "EDITORIAL_REPAIR_REQUIRED",
+      "reason": "The existing candidate has a final recorded visual hold. Do not reopen it or generate an alternate without new evidence or an explicit editorial decision; this state is a hold, not generation authorization.",
       "panelStates": [
         {
           "panelId": "w72-s3/1",
@@ -45754,12 +45753,12 @@
     },
     {
       "eventId": "w78-s3",
-      "state": "REVIEW_EXISTING_FIRST",
+      "state": "EDITORIAL_REPAIR_REQUIRED",
       "sourceDetail": "Olivia reveals her identity",
       "sourceDetailSha256": "0e7e83c68186c29b11188c785d9e1bb816e08eaa93d8f8848cf36770f2d727d8",
       "sourceUrl": "https://en.wikipedia.org/wiki/Spider-Man:_Into_the_Spider-Verse#Plot",
-      "decision": null,
-      "reason": null,
+      "decision": "EDITORIAL_REPAIR_REQUIRED",
+      "reason": "The existing candidate has a final recorded visual hold. Do not reopen it or generate an alternate without new evidence or an explicit editorial decision; this state is a hold, not generation authorization.",
       "panelStates": [
         {
           "panelId": "w78-s3/1",
@@ -49551,12 +49550,12 @@
     },
     {
       "eventId": "w82.3-s1",
-      "state": "REVIEW_EXISTING_FIRST",
+      "state": "EDITORIAL_REPAIR_REQUIRED",
       "sourceDetail": "The programs remember JARVIS",
       "sourceDetailSha256": "c1d2358504fd9091164f25852fd02193de8e3ec74912befc9a1855d288d782dc",
       "sourceUrl": "https://en.wikipedia.org/wiki/VisionQuest#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "EDITORIAL_REPAIR_REQUIRED",
+      "reason": "The existing candidate has a final recorded visual hold. Do not reopen it or generate an alternate without new evidence or an explicit editorial decision; this state is a hold, not generation authorization.",
       "panelStates": [
         {
           "panelId": "w82.3-s1/1",
@@ -49714,12 +49713,12 @@
     },
     {
       "eventId": "w82.4-s1",
-      "state": "REVIEW_EXISTING_FIRST",
+      "state": "EDITORIAL_REPAIR_REQUIRED",
       "sourceDetail": "Vision tells Tommy about JIM",
       "sourceDetailSha256": "1a8a6be74522ac51b938d372611f4f6fec1c793a617783551744bd29aab678c1",
       "sourceUrl": "https://en.wikipedia.org/wiki/VisionQuest#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "EDITORIAL_REPAIR_REQUIRED",
+      "reason": "The existing candidate has a final recorded visual hold. Do not reopen it or generate an alternate without new evidence or an explicit editorial decision; this state is a hold, not generation authorization.",
       "panelStates": [
         {
           "panelId": "w82.4-s1/1",
@@ -51596,12 +51595,12 @@
     },
     {
       "eventId": "what1.3-s1",
-      "state": "REVIEW_EXISTING_FIRST",
+      "state": "EDITORIAL_REPAIR_REQUIRED",
       "sourceDetail": "Clint fails to respond",
       "sourceDetailSha256": "f906e25b60b582518f5e304be07da09429fc73bb127c5cd779a26e45289c5a10",
       "sourceUrl": "https://en.wikipedia.org/wiki/What_If...%3F_season_1#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "EDITORIAL_REPAIR_REQUIRED",
+      "reason": "The existing candidate has a final recorded visual hold. Do not reopen it or generate an alternate without new evidence or an explicit editorial decision; this state is a hold, not generation authorization.",
       "panelStates": [
         {
           "panelId": "what1.3-s1/1",
@@ -52146,12 +52145,12 @@
     },
     {
       "eventId": "what1.5-s1",
-      "state": "REVIEW_EXISTING_FIRST",
+      "state": "EDITORIAL_REPAIR_REQUIRED",
       "sourceDetail": "Scott survives as a head",
       "sourceDetailSha256": "951af60204258a7332dacef5d947ab41070e12419e40440b2fb416ed4d9c386b",
       "sourceUrl": "https://en.wikipedia.org/wiki/What_If...%3F_season_1#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "EDITORIAL_REPAIR_REQUIRED",
+      "reason": "The existing candidate has a final recorded visual hold. Do not reopen it or generate an alternate without new evidence or an explicit editorial decision; this state is a hold, not generation authorization.",
       "panelStates": [
         {
           "panelId": "what1.5-s1/1",
@@ -56378,12 +56377,12 @@
     },
     {
       "eventId": "what3.5-s1",
-      "state": "REVIEW_EXISTING_FIRST",
+      "state": "EDITORIAL_REPAIR_REQUIRED",
       "sourceDetail": "Riri hears encouragement",
       "sourceDetailSha256": "b0ad500835e7f4e46ee53514d0de07862ce7a8ea2df3dbb8b069b953c7be42c3",
       "sourceUrl": "https://en.wikipedia.org/wiki/What_If...%3F_season_3#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "EDITORIAL_REPAIR_REQUIRED",
+      "reason": "The existing candidate has a final recorded visual hold. Do not reopen it or generate an alternate without new evidence or an explicit editorial decision; this state is a hold, not generation authorization.",
       "panelStates": [
         {
           "panelId": "what3.5-s1/1",
