@@ -1,0 +1,49 @@
+{
+  "batchId": "R16-EXISTING-ART-REVIEW-55",
+  "reviewedAtUtc": "2026-12-21T20:26:48Z",
+  "releaseIndexSha256": "57d76b5f6289f3d290d41bb0f94c8763d558cc029ca49c1685fa6d094a61a704",
+  "reviewScope": "Three existing, previously unanchored images received a bounded visual review. No image was generated, copied, mapped, or promoted. Existing reservations and exact-asset exclusions remain authoritative.",
+  "acceptedAsProvisionalAnchors": [],
+  "heldCandidates": [
+    {
+      "eventId": "w19-s2",
+      "sourceDetail": "Steve catches a spear",
+      "path": "docs/preproduction/cinematic-art/r16-batch58/diorama/w19-s2.png",
+      "sha256": "b27e12c23bfaca1a992e33c418662c293736df744e97586288e1af30598c67fb",
+      "decision": "HOLD_REVIEW_CONFLICT",
+      "reason": "The current exact image has a prior panel reservation HOLD_VISUAL_MISMATCH_OR_AMBIGUITY stating that the catch is not clearly shown. A later independent reviewer read the raised spear as a catch, while direct review still found the action ambiguous. Preserve the existing hold pending editorial adjudication; do not map.",
+      "priorReservationStatus": "HOLD_VISUAL_MISMATCH_OR_AMBIGUITY",
+      "independentReview": "ACCEPT_PROVISIONAL",
+      "visibleObservation": "Two distant anonymous figures in a ruined plaza; one holds a long staff-like spear horizontally. No visible flag, logo, readable text, injury or blood.",
+      "rights": "UNVERIFIED",
+      "approval": "NONE"
+    },
+    {
+      "eventId": "w53.8-4",
+      "sourceDetail": "Dex reaches the gala",
+      "path": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w53.8-4.png",
+      "sha256": "b5c47891eaf1da1a72ae64dd7ce697247cb27c003fada0d847ca6674a4d541a6",
+      "decision": "HOLD_EXACT_ASSET_EXCLUSION_CONFLICT",
+      "reason": "Direct and independent visual review saw an anonymous rear-view guest approaching a gala entrance, which appears compatible with the arrival beat. The exact-hash exclusion record says the same image depicts a desk scene. Preserve the exact-asset exclusion until the conflict is resolved; do not map or regenerate around it.",
+      "exclusionRecord": "cinematic/fidelity_exclusions.json",
+      "independentReview": "ACCEPT_PROVISIONAL",
+      "visibleObservation": "Grand illuminated entrance, rear-view adult male entering, small formally dressed guests in the background. No visible national flag, logo, readable text, weapon or injury.",
+      "rights": "UNVERIFIED",
+      "approval": "NONE"
+    },
+    {
+      "eventId": "w39.9-4",
+      "sourceDetail": "White Vision recovers memories",
+      "path": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w39.9-4.png",
+      "sha256": "9b9369072141d4d45efbe8bd80ec20eb8e51972a1510b7509e29ea77f045343e",
+      "decision": "REJECT_AS_EVENT_ANCHOR",
+      "reason": "Direct and independent visual review found an ordinary human man reviewing old photographs in a domestic room. The image does not establish White Vision or a memory-recovery action, so it does not represent the source-defined central beat. Preserve the image, unmapped.",
+      "independentReview": "REJECT_AS_EVENT_ANCHOR",
+      "visibleObservation": "Man seated with photographs; no synthetic/white figure or transformation/memory-recovery marker. No visible flag, logo, readable text, weapon or injury.",
+      "rights": "UNVERIFIED",
+      "approval": "NONE"
+    }
+  ],
+  "approval": "NONE",
+  "rights": "UNVERIFIED"
+}
