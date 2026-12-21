@@ -1,18 +1,18 @@
 {
-  "indexSha256": "1be0b4998be1e72fd14120bbccbe3e070d6070c99e3f4cf3647ad34c75929153",
-  "sourceRevision": "22d14f8edeecef62b0e3a5091b310a44557d61dd",
+  "indexSha256": "dd40661d1f2c3c785929675f4802b6fbde713435c4576360bec1ea1986c9362c",
+  "sourceRevision": "89371d1229054cbf4a9b7cea8744fdc26339f4ef",
   "totalEvents": 2139,
-  "anchoredEvents": 510,
-  "distinctAnchorImages": 510,
+  "anchoredEvents": 511,
+  "distinctAnchorImages": 511,
   "approval": "NONE",
   "rights": "UNVERIFIED",
   "counts": {
-    "ANCHORED": 510,
+    "ANCHORED": 511,
     "GENERATION_HOLD": 46,
     "PREFLIGHT_REQUIRED": 125,
     "EDITORIAL_REPAIR_REQUIRED": 46,
     "GENERATION_OR_EDITORIAL_HOLD": 39,
-    "INDIVIDUAL_PREFLIGHT_REQUIRED": 1372,
+    "INDIVIDUAL_PREFLIGHT_REQUIRED": 1371,
     "SOURCE_CLARIFICATION_HOLD": 1
   },
   "policy": "One primary state per event. Preflight is required before generation. Existing imagery is reviewed first.",
@@ -11423,12 +11423,12 @@
     },
     {
       "eventId": "w26-4",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Sersi seeks an alternative",
       "sourceDetailSha256": "4a05af6597f3a0a50ab300f498cfaf2cdc633b0a609443425ce2734e36703717",
       "sourceUrl": "https://en.wikipedia.org/wiki/Eternals_(film)#Plot",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Locally reviewed existing artwork communicates Sersi considering alternatives to delay the Emergence. Luminous windows are explicitly a nonliteral metaphor; no canonical device or location is asserted. Rights and likeness remain unverified; founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w26-4/1",
@@ -11446,7 +11446,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {

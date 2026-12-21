@@ -22283,5 +22283,114 @@
       "review": "Existing candidate reviewed under R16. Original held status is preserved in visual-existing-review-batch-57.json; no new image bytes were created."
     },
     "reviewDecision": "ACCEPT_PROVISIONAL_ANCHOR"
+  },
+  {
+    "eventId": "w26-4",
+    "path": "docs/preproduction/cinematic-art/worlds/diorama/sersi-seeks-alternative.png",
+    "sha256": "23aa2ea9a848ed9bee7064eac2cdc6b847044e379478098da01f6845cb803511",
+    "origin": "EXISTING_AI_GENERATED_HELD_STUDY",
+    "tool": "Pre-existing generated image; no new generation or asset copy in this review.",
+    "sourceDetail": "Sersi seeks an alternative",
+    "sourceDetailSha256": "4a05af6597f3a0a50ab300f498cfaf2cdc633b0a609443425ce2734e36703717",
+    "sourcePolicy": "Neutral production slate only; no location geometry or camera path asserted.",
+    "sourceEvidence": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Eternals_(film)#Plot",
+        "scope": "The plot summary says the Eternals reunite hoping to delay the Emergence. This supports the source beat of Sersi seeking an alternative; it does not establish a sanctuary, memory projection or specific visual method."
+      }
+    ],
+    "existingProvenance": {
+      "path": "cinematic/reviewed-art.json",
+      "sha256": "220198c11ca6d3f5d7d252c6824a4a8e676ccce8f9541fa533e314ee8355746a",
+      "sourceImageSha256": "23aa2ea9a848ed9bee7064eac2cdc6b847044e379478098da01f6845cb803511",
+      "recordedImageHash": "23aa2ea9a848ed9bee7064eac2cdc6b847044e379478098da01f6845cb803511",
+      "originalStatus": "HOLD_SOURCE_FIDELITY_REVIEW",
+      "generationTimestamp": "NOT_RECORDED"
+    },
+    "visualPolicyVersion": "R16",
+    "visualStatus": "PROVISIONAL_INTERPRETIVE_ART",
+    "interpretiveDetails": [
+      "Luminous landscape windows as a nonliteral metaphor",
+      "Sanctuary-like architecture",
+      "Character position and expression",
+      "Lighting and atmosphere",
+      "Camera framing and diorama composition"
+    ],
+    "preflight": {
+      "status": "PASS_FOR_PROVISIONAL_INTERPRETIVE_ART",
+      "sourceDetailSha256": "4a05af6597f3a0a50ab300f498cfaf2cdc633b0a609443425ce2734e36703717",
+      "visualPolicyVersion": "R16",
+      "sourceBeatConfirmed": "Sersi and the Eternals seek a way to delay the Emergence",
+      "existingArtworkHash": "23aa2ea9a848ed9bee7064eac2cdc6b847044e379478098da01f6845cb803511",
+      "generationUsed": false,
+      "explicitRestrictionsChecked": {
+        "providerSafetyHold": false,
+        "safetyNoRetry": false,
+        "sourceClarification": false,
+        "eventException": false,
+        "exactAssetExclusion": false,
+        "noNationalFlags": true,
+        "rightsClearance": false,
+        "actorLikenessClearance": false
+      }
+    },
+    "visualReview": {
+      "decision": "ACCEPT_PROVISIONAL_ANCHOR",
+      "visuallyInspected": true,
+      "reviewedAtUtc": "2026-12-21T21:08:58.188977+00:00",
+      "observation": "A woman stands in contemplation before several luminous landscape-like windows, visually communicating a search among possible alternatives. The windows are an editorial metaphor, not a source-established device or literal event.",
+      "limits": "Source supports the Eternals seeking a way to delay the Emergence. The sanctuary, landscape windows, glowing forms, clothing, pose, lighting and camera are interpretive. The image must not be read as a canonical memory projection or identified location. Rights and actor-likeness clearance remain unverified; founder approval NONE."
+    },
+    "approval": "NONE",
+    "rights": "UNVERIFIED",
+    "previewMode": "PRODUCTION_ONLY",
+    "activePanelIds": [
+      "w26-4/1",
+      "w26-4/2",
+      "w26-4/3"
+    ],
+    "cameraFocus": "Keep Sersi and the luminous alternative windows together in a contemplative establishing frame; later crops remain holds of this image.",
+    "prompt": "Wide 16:9 centered floating circular cutaway digital diorama of a timeless celestial sanctuary overlooking an ancient green landscape. A thoughtful adult dark-haired woman in a simple deep green elegant travel outfit stands before a softly luminous abstract golden memory projection, contemplating a difficult choice. Organic pale stone architecture, sweeping curved archways, tranquil plants and warm atmospheric light. Entire floating circular platform fully visible with crisp glowing cyan and gold rim edges, smooth sculpting, detailed realistic materials, dramatic cyan and gold studio rim lighting, Blender Cycles / Octane render aesthetic, sharp focus, premium 3D UI asset. Isolated on pure solid #050811 background with generous margins. Absolutely no flags, flagpoles, banners, bunting, national symbols or emblems anywhere. No external floor, readable text, logos, borders, weapons or violence.",
+    "frames": [
+      {
+        "id": "w26-4/1",
+        "path": "docs/preproduction/cinematic-panels/w26-4/establish.webp",
+        "sha256": "aac5569d0c55edf65e04229d92d3f1fba9c5aeb3b43495dd3664321084f6be94",
+        "crop": [
+          0,
+          0,
+          1672,
+          941
+        ]
+      },
+      {
+        "id": "w26-4/2",
+        "path": "docs/preproduction/cinematic-panels/w26-4/approach.webp",
+        "sha256": "589fbd8f73df1f63e24d09b6ef9d6964ec0e2174aabcf7ae7770b54f8abb13fe",
+        "crop": [
+          76,
+          43,
+          1596,
+          898
+        ]
+      },
+      {
+        "id": "w26-4/3",
+        "path": "docs/preproduction/cinematic-panels/w26-4/hold.webp",
+        "sha256": "6cd29ac736b90ac370f44a8e55be9428d169a8a3795fe5e3de8e5ac1db6b491a",
+        "crop": [
+          156,
+          88,
+          1515,
+          853
+        ]
+      }
+    ],
+    "sourceAsset": {
+      "path": "docs/preproduction/cinematic-art/worlds/diorama/sersi-seeks-alternative.png",
+      "sha256": "23aa2ea9a848ed9bee7064eac2cdc6b847044e379478098da01f6845cb803511",
+      "review": "Existing candidate reviewed under R16. Original held status is preserved in visual-existing-review-batch-58.json; no new image bytes were created."
+    },
+    "reviewDecision": "ACCEPT_PROVISIONAL_ANCHOR"
   }
 ]
