@@ -1,18 +1,18 @@
 {
-  "indexSha256": "f108dbf31014690731d45551075cacd8660c2a8540c57ab80f9a271e80239797",
-  "sourceRevision": "4708242b40dff3ee66e77b8b80a9b69d500c285a",
+  "indexSha256": "1be0b4998be1e72fd14120bbccbe3e070d6070c99e3f4cf3647ad34c75929153",
+  "sourceRevision": "22d14f8edeecef62b0e3a5091b310a44557d61dd",
   "totalEvents": 2139,
-  "anchoredEvents": 509,
-  "distinctAnchorImages": 509,
+  "anchoredEvents": 510,
+  "distinctAnchorImages": 510,
   "approval": "NONE",
   "rights": "UNVERIFIED",
   "counts": {
-    "ANCHORED": 509,
+    "ANCHORED": 510,
     "GENERATION_HOLD": 46,
     "PREFLIGHT_REQUIRED": 125,
     "EDITORIAL_REPAIR_REQUIRED": 46,
     "GENERATION_OR_EDITORIAL_HOLD": 39,
-    "INDIVIDUAL_PREFLIGHT_REQUIRED": 1373,
+    "INDIVIDUAL_PREFLIGHT_REQUIRED": 1372,
     "SOURCE_CLARIFICATION_HOLD": 1
   },
   "policy": "One primary state per event. Preflight is required before generation. Existing imagery is reviewed first.",
@@ -37262,12 +37262,12 @@
     },
     {
       "eventId": "w55-3",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Rogue meets Logan",
       "sourceDetailSha256": "64ab62fdb789b4ea6af7373b908aaec690309b4f2dad38244dd7c0dbfabacffb",
       "sourceUrl": "https://en.wikipedia.org/wiki/X-Men_(film)#Plot",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Locally reviewed existing artwork depicts the source-supported Rogue–Logan meeting. The snowy tavern, pose and framing are interpretive; exact likeness and rights remain unverified. Founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w55-3/1",
@@ -37285,7 +37285,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {

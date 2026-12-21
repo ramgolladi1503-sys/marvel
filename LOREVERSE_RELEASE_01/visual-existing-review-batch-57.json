@@ -1,0 +1,38 @@
+{
+  "batchId": "R16-EXISTING-ART-REVIEW-57",
+  "reviewedAtUtc": "2026-12-21T21:05:10.504912+00:00",
+  "releaseIndexSha256": "a8eb9a996261492ecc2a52653a6c738d420692bdcac56e0b782a130cb1205351",
+  "reviewScope": "One bounded review of an unanchored event with a pre-existing held candidate and no event-level final decision. No image generated, copied or regenerated.",
+  "acceptedAsProvisionalAnchors": [
+    {
+      "eventId": "w55-3",
+      "panelId": "w55-3/1",
+      "path": "docs/preproduction/cinematic-art/worlds/diorama/rogue-meets-logan.png",
+      "sha256": "d229fcaf9851e41cc734e25b4f7861f9f101db7022fbc899c55a2e4e63806f51",
+      "sourceDetail": "Rogue meets Logan",
+      "sourceDetailSha256": "64ab62fdb789b4ea6af7373b908aaec690309b4f2dad38244dd7c0dbfabacffb",
+      "observation": "The diorama shows a young woman with a white forelock entering and meeting a rugged adult man seated at a counter; their facing positions read as a first encounter. No flag, national symbol, logo, readable text, weapon or violence is visible.",
+      "limits": "The source supports Rogue meeting Logan in Alberta. The tavern, snow, clothing, pose, expressions, lighting and camera composition are interpretive. The figures may evoke screen performers; no actor-likeness clearance is established. Rights remain UNVERIFIED and founder approval NONE.",
+      "provenancePath": "cinematic/reviewed-art.json",
+      "provenanceSha256": "220198c11ca6d3f5d7d252c6824a4a8e676ccce8f9541fa533e314ee8355746a",
+      "existingStatusPreserved": "HOLD_SOURCE_FIDELITY_REVIEW",
+      "rights": "UNVERIFIED",
+      "approval": "NONE"
+    }
+  ],
+  "heldCandidates": [],
+  "repeatedImageAssociations": [
+    {
+      "eventId": "w55-3",
+      "imageSha256": "d229fcaf9851e41cc734e25b4f7861f9f101db7022fbc899c55a2e4e63806f51",
+      "panelIds": [
+        "w55-3/1",
+        "w55-3/2",
+        "w55-3/3"
+      ],
+      "countedAs": "one distinct image, one visual beat"
+    }
+  ],
+  "approval": "NONE",
+  "rights": "UNVERIFIED"
+}

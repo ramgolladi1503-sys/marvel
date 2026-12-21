@@ -12723,6 +12723,31 @@
           "decision": "VERIFIED_VISUAL_INTERPRETIVE"
         }
       ]
+    },
+    {
+      "eventId": "w55-3",
+      "sourceDetailSha256": "64ab62fdb789b4ea6af7373b908aaec690309b4f2dad38244dd7c0dbfabacffb",
+      "sourceEvidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/X-Men_(film)#Plot",
+          "scope": "The plot summary states that Rogue flees to Alberta, where she meets Logan/Wolverine. It supports the identities and meeting beat, not a tavern, winter conditions, pose or exact framing."
+        }
+      ],
+      "reviewedAtUtc": "2026-12-21T21:05:10.504912+00:00",
+      "reviewer": "Codex visual inspection",
+      "scope": "Local visual review of an existing image against source beat, R16 staging allowance and explicit safety/exclusion checks. No rights or actor-likeness clearance inferred.",
+      "continuity": "One existing still is already associated to three panel positions as establish, approach and hold crops. Counted as one anchor and one beat; no new panel association or separate action claimed.",
+      "approval": "NONE",
+      "rights": "UNVERIFIED",
+      "panels": [
+        {
+          "panelId": "w55-3/1",
+          "imageSha256": "d229fcaf9851e41cc734e25b4f7861f9f101db7022fbc899c55a2e4e63806f51",
+          "renderedSha256": "6952e13948133594b22d928437a70f42aa892974736ef2fd20c91c81d2c59c93",
+          "observation": "The diorama shows a young woman with a white forelock entering and meeting a rugged adult man seated at a counter; their facing positions read as a first encounter. No flag, national symbol, logo, readable text, weapon or violence is visible.",
+          "decision": "VERIFIED_VISUAL_INTERPRETIVE"
+        }
+      ]
     }
   ],
   "note": "Bounded visual verification only. Other mapped panels remain unverified for this metric. Source interpretations and rights remain subject to review."
