@@ -931,3 +931,10 @@ A two-prompt parallel generation call for `w23-8` and `w49.4-5` returned an outp
 - Coverage advanced **510 → 511 / 2,139** distinct event anchors and anchor images. One existing image and one visual beat were added; no image was generated and no new panel association was created. Three established/approach/hold positions remain repeated crops of the same still. Active panel associations remain **2,724 / 6,417**; **1,628 events** and **3,693 panel positions** remain without an event anchor/active association respectively.
 - Validation: event-anchor **PASS_VERIFIED** (511 distinct images); release **PASS** (3,834 files, zero errors); browser storyboard **PASS** (205 paths, 364 production gates, anchor display checks passed). The release record links `w26-4/1` to its existing rendered panel and records the visual verification.
 - Disk remains at approximately **1.5 GiB available**. No files or caches were deleted; no generation request was made.
+
+## Existing-art triage checkpoint · 2026-12-21T21:18Z
+
+- Reviewed eight additional exact-hash existing candidates with no final event-level decision (`w9-4`, `w9-6`, `w11-1`, `w11-8`, `w12-6`, `w12-8`, `w13-4`, `w13-5`). All were held for a specific visible-action mismatch or ambiguity and recorded in `visual-existing-review-batch-59.json`; none was mapped or counted as a beat. Original images and prior provenance remain unchanged.
+- Coverage remains **511 / 2,139** distinct event anchors and **2,724 / 6,417** active panel associations. This pass added no verified anchor and no panel association; it removes eight unsuitable candidates from future review consideration.
+- Validation for the pass: exact image hashes matched the release index, each original provenance record had `NO_DECISION`, no prior final anchor decision or recent review record was reopened, and JSON parsed successfully. Release data and viewer were not rebuilt because no mapping changed.
+- Disk remains at approximately **1.5 GiB available**. No image generation or cleanup was performed.
