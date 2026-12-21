@@ -22501,5 +22501,223 @@
       "review": "Existing candidate reviewed under R16. Its original held provenance is preserved in visual-existing-review-batch-60.json; no image bytes were created or copied."
     },
     "reviewDecision": "ACCEPT_PROVISIONAL_ANCHOR"
+  },
+  {
+    "eventId": "w48.1-1",
+    "path": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w48.1-1.png",
+    "sha256": "062b6fa5f9d34437ad946ca1d5f94a8fc49f50e07d21a5b797d313c460adb540",
+    "origin": "EXISTING_AI_GENERATED_HELD_STUDY",
+    "tool": "Pre-existing generated image; no new generation or asset copy in this review.",
+    "sourceDetail": "Fury returns to Earth",
+    "sourceDetailSha256": "b140baf4ea2d1280b645fa773959af7edb347c84f646c3a198d7ab245a28c0bf",
+    "sourcePolicy": "Neutral production slate only; no location geometry or camera path asserted.",
+    "sourceEvidence": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Secret_Invasion_(miniseries)#Episodes",
+        "scope": "The source description states Fury had worked with Skrulls in space before returning to Earth. The image communicates a ground arrival beside a spacecraft; the exact craft, location and time are not established by that source detail."
+      }
+    ],
+    "existingProvenance": {
+      "path": "cinematic/reviewed-art.json",
+      "sha256": "220198c11ca6d3f5d7d252c6824a4a8e676ccce8f9541fa533e314ee8355746a",
+      "sourceImageSha256": "062b6fa5f9d34437ad946ca1d5f94a8fc49f50e07d21a5b797d313c460adb540",
+      "recordedImageHash": "062b6fa5f9d34437ad946ca1d5f94a8fc49f50e07d21a5b797d313c460adb540",
+      "originalStatus": "HOLD_SOURCE_FIDELITY_REVIEW",
+      "generationTimestamp": "NOT_RECORDED"
+    },
+    "visualPolicyVersion": "R16",
+    "visualStatus": "PROVISIONAL_INTERPRETIVE_ART",
+    "interpretiveDetails": [
+      "Spacecraft design and position",
+      "Landing landscape and distant lights",
+      "Character clothing and pose",
+      "Lighting and atmosphere",
+      "Camera framing and diorama composition"
+    ],
+    "preflight": {
+      "status": "PASS_FOR_PROVISIONAL_INTERPRETIVE_ART",
+      "sourceDetailSha256": "b140baf4ea2d1280b645fa773959af7edb347c84f646c3a198d7ab245a28c0bf",
+      "visualPolicyVersion": "R16",
+      "sourceBeatConfirmed": "Fury returns to Earth after working with the Skrulls in space",
+      "existingArtworkHash": "062b6fa5f9d34437ad946ca1d5f94a8fc49f50e07d21a5b797d313c460adb540",
+      "generationUsed": false,
+      "explicitRestrictionsChecked": {
+        "providerSafetyHold": false,
+        "safetyNoRetry": false,
+        "sourceClarification": false,
+        "eventException": false,
+        "exactAssetExclusion": false,
+        "noNationalFlags": true,
+        "rightsClearance": false,
+        "actorLikenessClearance": false
+      }
+    },
+    "visualReview": {
+      "decision": "ACCEPT_PROVISIONAL_ANCHOR",
+      "visuallyInspected": true,
+      "reviewedAtUtc": "2026-12-21T21:20:37.796178+00:00",
+      "observation": "Fury stands beside an open spacecraft hatch on a terrestrial landscape, with distant lights on the horizon. The figure, ship and ground setting communicate a return from space; no flag, national symbol, logo, readable text, weapon or violence is visible.",
+      "limits": "The central source-supported beat is Fury returning to Earth after working with Skrulls in space. Specific spacecraft design, landing location, night sky, moon, clothing and staging are interpretive. Facial likeness and rights clearance remain unverified; founder approval NONE."
+    },
+    "approval": "NONE",
+    "rights": "UNVERIFIED",
+    "previewMode": "PRODUCTION_ONLY",
+    "activePanelIds": [
+      "w48.1-1/1",
+      "w48.1-1/2",
+      "w48.1-1/3"
+    ],
+    "cameraFocus": "Keep Fury and the open spacecraft together in a wide arrival frame; later positions remain holds of this still.",
+    "prompt": "Cinematic realistic stylized 3D digital diorama. A middle-aged Black man in a dark coat and eyepatch stands in a quiet rural field at night beside a modest metallic spacecraft landing capsule, looking out across Earth’s distant city lights. Floating circular cutaway platform, crisp glowing cyan and gold rim edges, detailed realistic textures, dramatic studio rim lighting, centered sharp focus on solid #050811 background. No flags, national symbols, text, logos, weapons or violence.",
+    "frames": [
+      {
+        "id": "w48.1-1/1",
+        "path": "docs/preproduction/cinematic-panels/w48.1-1/establish.webp",
+        "sha256": "832c4f2cceefe84a3cd2f11888cb6559a5a87a1393af62e1b9148ee0aa617e36",
+        "crop": [
+          0,
+          0,
+          1536,
+          1024
+        ]
+      },
+      {
+        "id": "w48.1-1/2",
+        "path": "docs/preproduction/cinematic-panels/w48.1-1/approach.webp",
+        "sha256": "0a28169ee55d27ea3b2fdbec949d406229f8fae57f18671a12c0c4ff6bceb5d6",
+        "crop": [
+          70,
+          46,
+          1466,
+          977
+        ]
+      },
+      {
+        "id": "w48.1-1/3",
+        "path": "docs/preproduction/cinematic-panels/w48.1-1/hold.webp",
+        "sha256": "ea2adce5f815ec0db718d972d5a0b4e47d4bdc722aa12263dcde4f3d6d5f8583",
+        "crop": [
+          144,
+          96,
+          1393,
+          929
+        ]
+      }
+    ],
+    "sourceAsset": {
+      "path": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w48.1-1.png",
+      "sha256": "062b6fa5f9d34437ad946ca1d5f94a8fc49f50e07d21a5b797d313c460adb540",
+      "review": "Existing candidate reviewed under R16. Original held provenance is preserved in visual-existing-review-batch-61.json; no image bytes were created or copied."
+    },
+    "reviewDecision": "ACCEPT_PROVISIONAL_ANCHOR"
+  },
+  {
+    "eventId": "w45.8-1",
+    "path": "docs/preproduction/cinematic-art/series/diorama/w45.8-1.png",
+    "sha256": "c51689e16b47a0fb773b2ccd39444cfdaa9824b8f6fab10c0b90d93f241b5c42",
+    "origin": "EXISTING_AI_GENERATED_HELD_STUDY",
+    "tool": "Pre-existing generated image; no new generation or asset copy in this review.",
+    "sourceDetail": "Leap-Frog sues Luke",
+    "sourceDetailSha256": "89108bd7757ede7b3d9abd282bf999ecc2aed8833ec57ffc79088fa7c6f79bc7",
+    "sourcePolicy": "Neutral production slate only; no location geometry or camera path asserted.",
+    "sourceEvidence": [
+      {
+        "url": "https://en.wikipedia.org/wiki/She-Hulk:_Attorney_at_Law#Episodes",
+        "scope": "The episode summary states Walters represents Eugene Patilio/Leap-Frog, who wants to sue Luke Jacobson over a faulty supersuit. This supports the client-attorney consultation and dispute; the exact office and staging are not specified."
+      }
+    ],
+    "existingProvenance": {
+      "path": "cinematic/reviewed-art.json",
+      "sha256": "220198c11ca6d3f5d7d252c6824a4a8e676ccce8f9541fa533e314ee8355746a",
+      "sourceImageSha256": "c51689e16b47a0fb773b2ccd39444cfdaa9824b8f6fab10c0b90d93f241b5c42",
+      "recordedImageHash": "c51689e16b47a0fb773b2ccd39444cfdaa9824b8f6fab10c0b90d93f241b5c42",
+      "originalStatus": "HOLD_SOURCE_FIDELITY_REVIEW",
+      "generationTimestamp": "NOT_RECORDED"
+    },
+    "visualPolicyVersion": "R16",
+    "visualStatus": "PROVISIONAL_INTERPRETIVE_ART",
+    "interpretiveDetails": [
+      "Office layout and legal props",
+      "Clothing and appearance",
+      "Client and attorney positions",
+      "Lighting and atmosphere",
+      "Camera framing and diorama composition"
+    ],
+    "preflight": {
+      "status": "PASS_FOR_PROVISIONAL_INTERPRETIVE_ART",
+      "sourceDetailSha256": "89108bd7757ede7b3d9abd282bf999ecc2aed8833ec57ffc79088fa7c6f79bc7",
+      "visualPolicyVersion": "R16",
+      "sourceBeatConfirmed": "Walters represents Leap-Frog in his claim against Luke Jacobson over a faulty supersuit",
+      "existingArtworkHash": "c51689e16b47a0fb773b2ccd39444cfdaa9824b8f6fab10c0b90d93f241b5c42",
+      "generationUsed": false,
+      "explicitRestrictionsChecked": {
+        "providerSafetyHold": false,
+        "safetyNoRetry": false,
+        "sourceClarification": false,
+        "eventException": false,
+        "exactAssetExclusion": false,
+        "noNationalFlags": true,
+        "rightsClearance": false,
+        "actorLikenessClearance": false
+      }
+    },
+    "visualReview": {
+      "decision": "ACCEPT_PROVISIONAL_ANCHOR",
+      "visuallyInspected": true,
+      "reviewedAtUtc": "2026-12-21T21:22:26.061213+00:00",
+      "observation": "A green-skinned attorney listens and writes at her desk while a seated costumed-client-like man gestures across from her. The desk, books and legal scales suggest a consultation; the image does not show a filed pleading or establish legal outcome. No flag, national symbol, logo, readable text, weapon or violence is visible.",
+      "limits": "The source supports Walters representing Leap-Frog in a suit against Jacobson over a faulty supersuit. The office layout, clothes, client pose, legal scales, lighting and framing are interpretive. The image is an intake/consultation beat, not proof of a filed case or verdict. Actor likeness and rights remain unverified; founder approval NONE."
+    },
+    "approval": "NONE",
+    "rights": "UNVERIFIED",
+    "previewMode": "PRODUCTION_ONLY",
+    "activePanelIds": [
+      "w45.8-1/1",
+      "w45.8-1/2",
+      "w45.8-1/3"
+    ],
+    "cameraFocus": "Frame the listening attorney, gesturing client and work surface together; later positions are holds/crops of the existing image.",
+    "prompt": "An OPEN HORIZONTAL floating circular cutaway diorama, low flat circular platform seen from elevated three-quarter camera, entirely visible circular rim. No arches, portals, enclosing dome or tall backdrop ring. Highly detailed realistic 3D digital render aesthetic, crisp glowing cyan and gold rim edges, smooth geometric sculpting, dramatic cyan and gold studio rim lighting, physically believable materials, sharp focus, isolated on pure solid #050811 background with generous margins. No flags, banners, national symbols, emblems, text, logos, borders, weapons or UI anywhere. Scene: A green-skinned female attorney listens to a frustrated adult male client in colorful casual clothing in a contemporary law office, folders on a walnut desk and soft city daylight.",
+    "frames": [
+      {
+        "id": "w45.8-1/1",
+        "path": "docs/preproduction/cinematic-panels/w45.8-1/establish.webp",
+        "sha256": "73e256e9b734a0f18c2b91034703e8f4dbe8dac257b9e9211ed2b81b6fcb04d3",
+        "crop": [
+          0,
+          0,
+          1536,
+          1024
+        ]
+      },
+      {
+        "id": "w45.8-1/2",
+        "path": "docs/preproduction/cinematic-panels/w45.8-1/approach.webp",
+        "sha256": "319bc5fe12a3347cd26b86b157dc697f3c8759e6514ce1a2a17f0631717ad5e7",
+        "crop": [
+          70,
+          46,
+          1466,
+          977
+        ]
+      },
+      {
+        "id": "w45.8-1/3",
+        "path": "docs/preproduction/cinematic-panels/w45.8-1/hold.webp",
+        "sha256": "7be1473c5debbed6eaa2ff6e0c2b828fa69975dd00aaa58248ead8e67e1d0792",
+        "crop": [
+          144,
+          96,
+          1393,
+          929
+        ]
+      }
+    ],
+    "sourceAsset": {
+      "path": "docs/preproduction/cinematic-art/series/diorama/w45.8-1.png",
+      "sha256": "c51689e16b47a0fb773b2ccd39444cfdaa9824b8f6fab10c0b90d93f241b5c42",
+      "review": "Existing candidate reviewed under R16. Original held provenance is preserved in visual-existing-review-batch-62.json; no image bytes were created or copied."
+    },
+    "reviewDecision": "ACCEPT_PROVISIONAL_ANCHOR"
   }
 ]

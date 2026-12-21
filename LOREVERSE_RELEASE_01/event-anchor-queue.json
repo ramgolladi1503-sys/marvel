@@ -1,18 +1,18 @@
 {
-  "indexSha256": "156a509cfa829d65af5f3deaad5a44abfda0e3457427724a6f7d356f6b2a0368",
-  "sourceRevision": "38a92d83c1707a4146d87edfe391592732cd1449",
+  "indexSha256": "cc329fcf9603380dad024c8c2500c8bca11d40afbd55e9f37e768d0eca2c0b0b",
+  "sourceRevision": "64c40e6f63eeb6f50b33fb8c990c8dc97742683b",
   "totalEvents": 2139,
-  "anchoredEvents": 512,
-  "distinctAnchorImages": 512,
+  "anchoredEvents": 514,
+  "distinctAnchorImages": 514,
   "approval": "NONE",
   "rights": "UNVERIFIED",
   "counts": {
-    "ANCHORED": 512,
+    "ANCHORED": 514,
     "GENERATION_HOLD": 46,
     "PREFLIGHT_REQUIRED": 125,
     "EDITORIAL_REPAIR_REQUIRED": 46,
     "GENERATION_OR_EDITORIAL_HOLD": 39,
-    "INDIVIDUAL_PREFLIGHT_REQUIRED": 1370,
+    "INDIVIDUAL_PREFLIGHT_REQUIRED": 1368,
     "SOURCE_CLARIFICATION_HOLD": 1
   },
   "policy": "One primary state per event. Preflight is required before generation. Existing imagery is reviewed first.",
@@ -27645,12 +27645,12 @@
     },
     {
       "eventId": "w45.8-1",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Leap-Frog sues Luke",
       "sourceDetailSha256": "89108bd7757ede7b3d9abd282bf999ecc2aed8833ec57ffc79088fa7c6f79bc7",
       "sourceUrl": "https://en.wikipedia.org/wiki/She-Hulk:_Attorney_at_Law#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Locally reviewed existing artwork shows a green attorney listening to and recording a client’s case, matching the source-supported representation of Leap-Frog in his suit against Luke Jacobson over a faulty supersuit. Office and staging are interpretive; no filing or verdict is asserted. Rights and likeness remain unverified; founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w45.8-1/1",
@@ -27668,7 +27668,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -28766,12 +28766,12 @@
     },
     {
       "eventId": "w48.1-1",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Fury returns to Earth",
       "sourceDetailSha256": "b140baf4ea2d1280b645fa773959af7edb347c84f646c3a198d7ab245a28c0bf",
       "sourceUrl": "https://en.wikipedia.org/wiki/Secret_Invasion_(miniseries)#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Locally reviewed existing artwork shows Fury beside an open spacecraft on a terrestrial landscape, matching the source-supported return to Earth after his work with Skrulls in space. The exact ship, place, time and staging are interpretive; rights and likeness remain unverified. Founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w48.1-1/1",
@@ -28789,7 +28789,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
