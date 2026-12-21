@@ -1,18 +1,18 @@
 {
-  "indexSha256": "cc329fcf9603380dad024c8c2500c8bca11d40afbd55e9f37e768d0eca2c0b0b",
-  "sourceRevision": "64c40e6f63eeb6f50b33fb8c990c8dc97742683b",
+  "indexSha256": "4914c4bc5e907f8c8401fa6b245603bba7a75c14da93e24b1639e44d5ca98136",
+  "sourceRevision": "8dc76f4d2da17b32466fc78ccdf5ded34ec61b97",
   "totalEvents": 2139,
-  "anchoredEvents": 514,
-  "distinctAnchorImages": 514,
+  "anchoredEvents": 523,
+  "distinctAnchorImages": 523,
   "approval": "NONE",
   "rights": "UNVERIFIED",
   "counts": {
-    "ANCHORED": 514,
+    "ANCHORED": 523,
     "GENERATION_HOLD": 46,
     "PREFLIGHT_REQUIRED": 125,
     "EDITORIAL_REPAIR_REQUIRED": 46,
     "GENERATION_OR_EDITORIAL_HOLD": 39,
-    "INDIVIDUAL_PREFLIGHT_REQUIRED": 1368,
+    "INDIVIDUAL_PREFLIGHT_REQUIRED": 1359,
     "SOURCE_CLARIFICATION_HOLD": 1
   },
   "policy": "One primary state per event. Preflight is required before generation. Existing imagery is reviewed first.",
@@ -7812,12 +7812,12 @@
     },
     {
       "eventId": "w18-8",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Nakia saves one herb",
       "sourceDetailSha256": "fbe820e2380fa11e5626da5cb5d8d00bee45b1f23bbe2cc611830a78077a79f2",
       "sourceUrl": "https://en.wikipedia.org/wiki/Black_Panther_(film)#Plot",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Locally inspected existing artwork depicts the source-linked central beat: A woman studies and cradles one potted purple flowering plant in a garden, visually communicating Nakia preserving a single herb. The frame does not show the other herbs being destroyed. Staging details remain interpretive; rights and likeness unverified; founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w18-8/1",
@@ -7835,7 +7835,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -7942,12 +7942,12 @@
     },
     {
       "eventId": "w18-s2",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "T’Challa spares M’Baku",
       "sourceDetailSha256": "36fd03cdb1ee487f1129f8e1eb4cd5ac3ccb438d71c41c02fcb2dcce9078e852",
       "sourceUrl": "https://en.wikipedia.org/wiki/Black_Panther_(film)#Plot",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Locally inspected existing artwork depicts the source-linked central beat: At a waterfall, one standing man offers an open hand toward a kneeling man. The image reads as yielding and being spared, without showing a continuing strike. Staging details remain interpretive; rights and likeness unverified; founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w18-s2/1",
@@ -7965,7 +7965,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -8039,12 +8039,12 @@
     },
     {
       "eventId": "w18-s6",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "T’Challa challenges his father",
       "sourceDetailSha256": "4046c7ae46ab453714e9a8faa7523d7c76b5dbf81d06e990b4efe07d2dddefce",
       "sourceUrl": "https://en.wikipedia.org/wiki/Black_Panther_(film)#Plot",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Locally inspected existing artwork depicts the source-linked central beat: A younger man stands and addresses an older seated man beneath a luminous tree, conveying a difficult father-and-son exchange. Staging details remain interpretive; rights and likeness unverified; founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w18-s6/1",
@@ -8062,17 +8062,17 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
       "eventId": "w18-s7",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Shuri sees the planned centre",
       "sourceDetailSha256": "c47252b4151d2045b59c0f372cb7dbc2bddfadafdcc28effa59cceb9eb14cd14",
       "sourceUrl": "https://en.wikipedia.org/wiki/Black_Panther_(film)#Plot",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Locally inspected existing artwork depicts the source-linked central beat: Three people review a large architectural model and plan together, representing the planned centre as a concept. Staging details remain interpretive; rights and likeness unverified; founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w18-s7/1",
@@ -8090,7 +8090,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -8542,12 +8542,12 @@
     },
     {
       "eventId": "w20-1",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Scott dreams of Janet",
       "sourceDetailSha256": "cc6865049f03c26df015938fb30eab1749255ba12aa368077774bf858b4f91c6",
       "sourceUrl": "https://en.wikipedia.org/wiki/Ant-Man_and_the_Wasp#Plot",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Locally inspected existing artwork depicts the source-linked central beat: A seated man looks toward a luminous woman-shaped apparition while the bedroom dissolves into a colourful quantum landscape, making the apparent message/dream beat legible. Staging details remain interpretive; rights and likeness unverified; founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w20-1/1",
@@ -8565,17 +8565,17 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
       "eventId": "w20-2",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Hope collects Scott",
       "sourceDetailSha256": "fa8d06a5c1c902ad4a41e8122100e3f3eba50e060401347f137be439476eaf07",
       "sourceUrl": "https://en.wikipedia.org/wiki/Ant-Man_and_the_Wasp#Plot",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Locally inspected existing artwork depicts the source-linked central beat: A man steps from a residential doorway while a woman waits beside an unbranded car, communicating that Hope comes to collect Scott. Staging details remain interpretive; rights and likeness unverified; founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w20-2/1",
@@ -8593,7 +8593,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -8649,12 +8649,12 @@
     },
     {
       "eventId": "w20-5",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Janet guides the rescue",
       "sourceDetailSha256": "2682c4a8555e09706a6f61d2923f81e6afcb4d90f9e52d0f21017ce84af669e2",
       "sourceUrl": "https://en.wikipedia.org/wiki/Ant-Man_and_the_Wasp#Plot",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Locally inspected existing artwork depicts the source-linked central beat: A woman leads two suited explorers along a path through a luminous microscopic landscape, representing Janet guiding the rescue. Staging details remain interpretive; rights and likeness unverified; founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w20-5/1",
@@ -8672,7 +8672,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -8751,12 +8751,12 @@
     },
     {
       "eventId": "w20-9",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Scott collects particles",
       "sourceDetailSha256": "01c696b467b8f4def16a65d63778e47a923f8fefcde8debca5e6b20296b352f6",
       "sourceUrl": "https://en.wikipedia.org/wiki/Ant-Man_and_the_Wasp#Plot",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Locally inspected existing artwork depicts the source-linked central beat: A scientist directs glowing particles into a small clear vessel, showing collection/harvesting as the focal action. Staging details remain interpretive; rights and likeness unverified; founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w20-9/1",
@@ -8774,7 +8774,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -8807,12 +8807,12 @@
     },
     {
       "eventId": "w20-11",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Scott is stranded",
       "sourceDetailSha256": "afb3e92372210cc3f67d70c272f502f17d0ea4719b4d0b3d732987fd1c663841",
       "sourceUrl": "https://en.wikipedia.org/wiki/Ant-Man_and_the_Wasp#Plot",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Locally inspected existing artwork depicts the source-linked central beat: A lone small figure stands amid vast ridges and crystalline terrain, communicating isolation and being stranded. Staging details remain interpretive; rights and likeness unverified; founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w20-11/1",
@@ -8830,7 +8830,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {

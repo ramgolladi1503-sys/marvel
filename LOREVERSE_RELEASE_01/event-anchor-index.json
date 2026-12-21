@@ -1,9 +1,9 @@
 {
-  "indexSha256": "cc329fcf9603380dad024c8c2500c8bca11d40afbd55e9f37e768d0eca2c0b0b",
-  "sourceRevision": "64c40e6f63eeb6f50b33fb8c990c8dc97742683b",
+  "indexSha256": "4914c4bc5e907f8c8401fa6b245603bba7a75c14da93e24b1639e44d5ca98136",
+  "sourceRevision": "8dc76f4d2da17b32466fc78ccdf5ded34ec61b97",
   "totalEvents": 2139,
-  "anchoredEvents": 514,
-  "distinctAnchorImages": 514,
+  "anchoredEvents": 523,
+  "distinctAnchorImages": 523,
   "approval": "NONE",
   "rights": "UNVERIFIED",
   "events": {
@@ -8496,6 +8496,195 @@
         }
       ],
       "observation": "A green-skinned attorney listens and writes at her desk while a seated costumed-client-like man gestures across from her. The desk, books and legal scales suggest a consultation; the image does not show a filed pleading or establish legal outcome. No flag, national symbol, logo, readable text, weapon or violence is visible.",
+      "approval": "NONE",
+      "rights": "UNVERIFIED"
+    },
+    "w18-8": {
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Locally inspected existing artwork depicts the source-linked central beat: A woman studies and cradles one potted purple flowering plant in a garden, visually communicating Nakia preserving a single herb. The frame does not show the other herbs being destroyed. Staging details remain interpretive; rights and likeness unverified; founder approval NONE.",
+      "panelId": "w18-8/1",
+      "sourceDetail": "Nakia saves one herb",
+      "sourceDetailSha256": "fbe820e2380fa11e5626da5cb5d8d00bee45b1f23bbe2cc611830a78077a79f2",
+      "image": "docs/preproduction/cinematic-panels/w18-8/establish.webp",
+      "imageSha256": "45ff5c8e8b9603143b7f31b88ace95099800129b6a338b042721a34b5b219fbd",
+      "sourceImageSha256": "2287aace4fb5f0fb3d0333b2511e9e23b747c6f6c208addd7339f700e736868c",
+      "sourceEvidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Black_Panther_(film)#Plot",
+          "scope": "The plot summary states Killmonger orders the remaining heart-shaped herbs incinerated and Nakia extracts one. It supports preservation of one herb, not this flower, pot or garden staging.",
+          "sourceDetailSha256": "fbe820e2380fa11e5626da5cb5d8d00bee45b1f23bbe2cc611830a78077a79f2",
+          "sourceContract": "data/R15_scene_contracts.json"
+        }
+      ],
+      "observation": "A woman studies and cradles one potted purple flowering plant in a garden, visually communicating Nakia preserving a single herb. The frame does not show the other herbs being destroyed.",
+      "approval": "NONE",
+      "rights": "UNVERIFIED"
+    },
+    "w18-s2": {
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Locally inspected existing artwork depicts the source-linked central beat: At a waterfall, one standing man offers an open hand toward a kneeling man. The image reads as yielding and being spared, without showing a continuing strike. Staging details remain interpretive; rights and likeness unverified; founder approval NONE.",
+      "panelId": "w18-s2/1",
+      "sourceDetail": "T’Challa spares M’Baku",
+      "sourceDetailSha256": "36fd03cdb1ee487f1129f8e1eb4cd5ac3ccb438d71c41c02fcb2dcce9078e852",
+      "image": "docs/preproduction/cinematic-panels/w18-s2/establish.webp",
+      "imageSha256": "95c4d7c8177b9283e97a5ae874074cd0bca8c669e799ea4d7eff9c87e543ffd2",
+      "sourceImageSha256": "796235ffda0ed4fbf46fd77072eed931f35c31d918dd98afed958ef9ffeac813",
+      "sourceEvidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Black_Panther_(film)#Plot",
+          "scope": "The plot summary states T’Challa persuades M’Baku to yield rather than die; the scene contract supplies the waterfall cue. Exact blocking is interpretive.",
+          "sourceDetailSha256": "36fd03cdb1ee487f1129f8e1eb4cd5ac3ccb438d71c41c02fcb2dcce9078e852",
+          "sourceContract": "data/R15_scene_contracts.json"
+        }
+      ],
+      "observation": "At a waterfall, one standing man offers an open hand toward a kneeling man. The image reads as yielding and being spared, without showing a continuing strike.",
+      "approval": "NONE",
+      "rights": "UNVERIFIED"
+    },
+    "w18-s6": {
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Locally inspected existing artwork depicts the source-linked central beat: A younger man stands and addresses an older seated man beneath a luminous tree, conveying a difficult father-and-son exchange. Staging details remain interpretive; rights and likeness unverified; founder approval NONE.",
+      "panelId": "w18-s6/1",
+      "sourceDetail": "T’Challa challenges his father",
+      "sourceDetailSha256": "4046c7ae46ab453714e9a8faa7523d7c76b5dbf81d06e990b4efe07d2dddefce",
+      "image": "docs/preproduction/cinematic-panels/w18-s6/establish.webp",
+      "imageSha256": "91360d8071f19be6d64aaccaab31f0af23a23ceabd330250de4da526dc60ecd9",
+      "sourceImageSha256": "1f4341c0572b4ab9a3772bc96afecb33c57e9182a9f51eff7233ee77b596c5a2",
+      "sourceEvidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Black_Panther_(film)#Plot",
+          "scope": "The event is source-linked by the R15 scene contract to T’Challa challenging his father in the Ancestral Plane. The still represents a dialogue exchange; its exact dialogue and composition are not asserted.",
+          "sourceDetailSha256": "4046c7ae46ab453714e9a8faa7523d7c76b5dbf81d06e990b4efe07d2dddefce",
+          "sourceContract": "data/R15_scene_contracts.json"
+        }
+      ],
+      "observation": "A younger man stands and addresses an older seated man beneath a luminous tree, conveying a difficult father-and-son exchange.",
+      "approval": "NONE",
+      "rights": "UNVERIFIED"
+    },
+    "w18-s7": {
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Locally inspected existing artwork depicts the source-linked central beat: Three people review a large architectural model and plan together, representing the planned centre as a concept. Staging details remain interpretive; rights and likeness unverified; founder approval NONE.",
+      "panelId": "w18-s7/1",
+      "sourceDetail": "Shuri sees the planned centre",
+      "sourceDetailSha256": "c47252b4151d2045b59c0f372cb7dbc2bddfadafdcc28effa59cceb9eb14cd14",
+      "image": "docs/preproduction/cinematic-panels/w18-s7/establish.webp",
+      "imageSha256": "dfd8f0548fb6b8ff48a599ce247b07d4816d72986b802667bf75225fc9de5475",
+      "sourceImageSha256": "acd2ed56b5d2f047c30c3505964584d33dba066690ea7f082ce3804cadeef404",
+      "sourceEvidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Black_Panther_(film)#Plot",
+          "scope": "The plot summary says T’Challa establishes an outreach centre to be run by Nakia and Shuri. The image’s architectural model is interpretive.",
+          "sourceDetailSha256": "c47252b4151d2045b59c0f372cb7dbc2bddfadafdcc28effa59cceb9eb14cd14",
+          "sourceContract": "data/R15_scene_contracts.json"
+        }
+      ],
+      "observation": "Three people review a large architectural model and plan together, representing the planned centre as a concept.",
+      "approval": "NONE",
+      "rights": "UNVERIFIED"
+    },
+    "w20-1": {
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Locally inspected existing artwork depicts the source-linked central beat: A seated man looks toward a luminous woman-shaped apparition while the bedroom dissolves into a colourful quantum landscape, making the apparent message/dream beat legible. Staging details remain interpretive; rights and likeness unverified; founder approval NONE.",
+      "panelId": "w20-1/1",
+      "sourceDetail": "Scott dreams of Janet",
+      "sourceDetailSha256": "cc6865049f03c26df015938fb30eab1749255ba12aa368077774bf858b4f91c6",
+      "image": "docs/preproduction/cinematic-panels/w20-1/establish.webp",
+      "imageSha256": "b6ddf2eaa70e3920f89ec844355bcec142e720945ef3c4012d021d23ee02cf1d",
+      "sourceImageSha256": "380486e94727428460da2cf828deb76096f55847df6432bdfade6fa2e47cbbd1",
+      "sourceEvidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ant-Man_and_the_Wasp#Plot",
+          "scope": "The plot summary says Lang, quantumly entangled with Janet, receives an apparent message from her. Bedroom and apparition depiction are interpretive.",
+          "sourceDetailSha256": "cc6865049f03c26df015938fb30eab1749255ba12aa368077774bf858b4f91c6",
+          "sourceContract": "data/R15_scene_contracts.json"
+        }
+      ],
+      "observation": "A seated man looks toward a luminous woman-shaped apparition while the bedroom dissolves into a colourful quantum landscape, making the apparent message/dream beat legible.",
+      "approval": "NONE",
+      "rights": "UNVERIFIED"
+    },
+    "w20-2": {
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Locally inspected existing artwork depicts the source-linked central beat: A man steps from a residential doorway while a woman waits beside an unbranded car, communicating that Hope comes to collect Scott. Staging details remain interpretive; rights and likeness unverified; founder approval NONE.",
+      "panelId": "w20-2/1",
+      "sourceDetail": "Hope collects Scott",
+      "sourceDetailSha256": "fa8d06a5c1c902ad4a41e8122100e3f3eba50e060401347f137be439476eaf07",
+      "image": "docs/preproduction/cinematic-panels/w20-2/establish.webp",
+      "imageSha256": "142ca3694bbef76b977fb8ab09bc7de7d3724eacbf237f22aa2ca2b363b849cc",
+      "sourceImageSha256": "e8c628651877331bef7a7ba793743179c718df3b067788aaee0a75cb0a171471",
+      "sourceEvidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ant-Man_and_the_Wasp#Plot",
+          "scope": "The plot summary says Hope and Pym take Lang from house arrest to work on retrieving Janet. The street and vehicle are interpretive.",
+          "sourceDetailSha256": "fa8d06a5c1c902ad4a41e8122100e3f3eba50e060401347f137be439476eaf07",
+          "sourceContract": "data/R15_scene_contracts.json"
+        }
+      ],
+      "observation": "A man steps from a residential doorway while a woman waits beside an unbranded car, communicating that Hope comes to collect Scott.",
+      "approval": "NONE",
+      "rights": "UNVERIFIED"
+    },
+    "w20-5": {
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Locally inspected existing artwork depicts the source-linked central beat: A woman leads two suited explorers along a path through a luminous microscopic landscape, representing Janet guiding the rescue. Staging details remain interpretive; rights and likeness unverified; founder approval NONE.",
+      "panelId": "w20-5/1",
+      "sourceDetail": "Janet guides the rescue",
+      "sourceDetailSha256": "2682c4a8555e09706a6f61d2923f81e6afcb4d90f9e52d0f21017ce84af669e2",
+      "image": "docs/preproduction/cinematic-panels/w20-5/establish.webp",
+      "imageSha256": "033a0da4e1de27008daf8b99a639c6ed8950c0056c94a059e8434b0d4cbc2a4c",
+      "sourceImageSha256": "2a0479f1212e83e6ab398211999b92ecc3d1199001b65a2d8a6d8d47d78649a0",
+      "sourceEvidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ant-Man_and_the_Wasp#Plot",
+          "scope": "The plot summary says Janet gives them a precise location in the Quantum Realm. The image represents her as guiding the rescue; exact path and blocking are interpretive.",
+          "sourceDetailSha256": "2682c4a8555e09706a6f61d2923f81e6afcb4d90f9e52d0f21017ce84af669e2",
+          "sourceContract": "data/R15_scene_contracts.json"
+        }
+      ],
+      "observation": "A woman leads two suited explorers along a path through a luminous microscopic landscape, representing Janet guiding the rescue.",
+      "approval": "NONE",
+      "rights": "UNVERIFIED"
+    },
+    "w20-9": {
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Locally inspected existing artwork depicts the source-linked central beat: A scientist directs glowing particles into a small clear vessel, showing collection/harvesting as the focal action. Staging details remain interpretive; rights and likeness unverified; founder approval NONE.",
+      "panelId": "w20-9/1",
+      "sourceDetail": "Scott collects particles",
+      "sourceDetailSha256": "01c696b467b8f4def16a65d63778e47a923f8fefcde8debca5e6b20296b352f6",
+      "image": "docs/preproduction/cinematic-panels/w20-9/establish.webp",
+      "imageSha256": "0a0e72b7ac369ec556db3f17d92ab42cceb3117091fb50d4e179530342e9e27a",
+      "sourceImageSha256": "90e860e6e88a08a5d67a3ac27331cdea0b765eb33782aee173f4563c8dc26241",
+      "sourceEvidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ant-Man_and_the_Wasp#Plot",
+          "scope": "The mid-credits summary says Lang is sent into the Quantum Realm to harvest quantum energy. The shown vessel and particle form are interpretive.",
+          "sourceDetailSha256": "01c696b467b8f4def16a65d63778e47a923f8fefcde8debca5e6b20296b352f6",
+          "sourceContract": "data/R15_scene_contracts.json"
+        }
+      ],
+      "observation": "A scientist directs glowing particles into a small clear vessel, showing collection/harvesting as the focal action.",
+      "approval": "NONE",
+      "rights": "UNVERIFIED"
+    },
+    "w20-11": {
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Locally inspected existing artwork depicts the source-linked central beat: A lone small figure stands amid vast ridges and crystalline terrain, communicating isolation and being stranded. Staging details remain interpretive; rights and likeness unverified; founder approval NONE.",
+      "panelId": "w20-11/1",
+      "sourceDetail": "Scott is stranded",
+      "sourceDetailSha256": "afb3e92372210cc3f67d70c272f502f17d0ea4719b4d0b3d732987fd1c663841",
+      "image": "docs/preproduction/cinematic-panels/w20-11/establish.webp",
+      "imageSha256": "0cbacef9406cfa0db02b8a4a5192e447545be3a6daaa5dbccadf1535b191dfe3",
+      "sourceImageSha256": "2a137e7e2df61fc54061b6371712fb240fc1abe6787b2098c821859decefe79d",
+      "sourceEvidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ant-Man_and_the_Wasp#Plot",
+          "scope": "The mid-credits summary says the others turn to dust before retrieving Lang, leaving him in the Quantum Realm. The terrain is interpretive.",
+          "sourceDetailSha256": "afb3e92372210cc3f67d70c272f502f17d0ea4719b4d0b3d732987fd1c663841",
+          "sourceContract": "data/R15_scene_contracts.json"
+        }
+      ],
+      "observation": "A lone small figure stands amid vast ridges and crystalline terrain, communicating isolation and being stranded.",
       "approval": "NONE",
       "rights": "UNVERIFIED"
     }

@@ -22719,5 +22719,1121 @@
       "review": "Existing candidate reviewed under R16. Original held provenance is preserved in visual-existing-review-batch-62.json; no image bytes were created or copied."
     },
     "reviewDecision": "ACCEPT_PROVISIONAL_ANCHOR"
+  },
+  {
+    "eventId": "w18-8",
+    "path": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w18-8.png",
+    "sha256": "2287aace4fb5f0fb3d0333b2511e9e23b747c6f6c208addd7339f700e736868c",
+    "origin": "EXISTING_AI_GENERATED_HELD_STUDY",
+    "tool": "See original provenance",
+    "existingProvenance": {
+      "path": "cinematic/reviewed-art.json",
+      "sha256": "220198c11ca6d3f5d7d252c6824a4a8e676ccce8f9541fa533e314ee8355746a",
+      "sourceImageSha256": "2287aace4fb5f0fb3d0333b2511e9e23b747c6f6c208addd7339f700e736868c",
+      "recordedImageHash": "2287aace4fb5f0fb3d0333b2511e9e23b747c6f6c208addd7339f700e736868c",
+      "originalStatus": "HOLD_SOURCE_FIDELITY_REVIEW",
+      "generationTimestamp": "NOT_RECORDED"
+    },
+    "sourceDetail": "Nakia saves one herb",
+    "sourceDetailSha256": "fbe820e2380fa11e5626da5cb5d8d00bee45b1f23bbe2cc611830a78077a79f2",
+    "sourcePolicy": "Neutral production slate only; no location geometry or camera path asserted.",
+    "sourceEvidence": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Black_Panther_(film)#Plot",
+        "scope": "The plot summary states Killmonger orders the remaining heart-shaped herbs incinerated and Nakia extracts one. It supports preservation of one herb, not this flower, pot or garden staging.",
+        "sourceDetailSha256": "fbe820e2380fa11e5626da5cb5d8d00bee45b1f23bbe2cc611830a78077a79f2",
+        "sourceContract": "data/R15_scene_contracts.json"
+      }
+    ],
+    "sourceNote": "Herb appearance, garden and likeness are interpretive and unverified.",
+    "visualPolicyVersion": "R16",
+    "visualStatus": "PROVISIONAL_INTERPRETIVE_ART",
+    "interpretiveDetails": [
+      "Environment geometry",
+      "Lighting and atmosphere",
+      "Camera position and framing",
+      "Character appearance and positioning",
+      "Props and diorama composition"
+    ],
+    "preflight": {
+      "status": "PASS_FOR_PROVISIONAL_INTERPRETIVE_ART",
+      "visualPolicyVersion": "R16",
+      "sourceDetailSha256": "fbe820e2380fa11e5626da5cb5d8d00bee45b1f23bbe2cc611830a78077a79f2",
+      "centralBeat": "Nakia saves one herb",
+      "sourceEvidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Black_Panther_(film)#Plot",
+          "scope": "The plot summary states Killmonger orders the remaining heart-shaped herbs incinerated and Nakia extracts one. It supports preservation of one herb, not this flower, pot or garden staging.",
+          "sourceDetailSha256": "fbe820e2380fa11e5626da5cb5d8d00bee45b1f23bbe2cc611830a78077a79f2",
+          "sourceContract": "data/R15_scene_contracts.json"
+        }
+      ],
+      "restrictionsChecked": [
+        "No event-specific provider/no-retry hold",
+        "No source-audit exception",
+        "Image hash matches release index and cinematic/reviewed-art.json seal",
+        "Candidate hash/path absent from fidelity exclusions, rejected artwork and blocked art policy",
+        "No national flag, logo, readable text, weapon or graphic injury observed"
+      ],
+      "interpretiveStaging": [
+        "Environment geometry",
+        "Lighting and atmosphere",
+        "Camera position and framing",
+        "Character appearance and positioning",
+        "Props and diorama composition"
+      ],
+      "generationAuthorized": false,
+      "sourcePolicyVersion": "R16"
+    },
+    "visualReview": {
+      "decision": "ACCEPT_PROVISIONAL_ANCHOR",
+      "visuallyInspected": true,
+      "reviewedAtUtc": "2026-12-21T22:18:15.508392+00:00",
+      "observation": "A woman studies and cradles one potted purple flowering plant in a garden, visually communicating Nakia preserving a single herb. The frame does not show the other herbs being destroyed.",
+      "limits": "The source supports Nakia extracting one heart-shaped herb after Killmonger orders the remaining herbs incinerated. The exact flower appearance, pot, garden layout, wardrobe, face, lighting and staging are interpretive. No flag, logo, readable text, weapon or graphic injury is visible; likeness and rights remain unverified."
+    },
+    "approval": "NONE",
+    "rights": "UNVERIFIED",
+    "previewMode": "PRODUCTION_ONLY",
+    "activePanelIds": [
+      "w18-8/1",
+      "w18-8/2",
+      "w18-8/3"
+    ],
+    "cameraFocus": "One source-supported narrative beat; later distinct action remains unbuilt.",
+    "prompt": "Cinematic stylized realistic 3D digital diorama for private storybook. A thoughtful young Black woman in a simple elegant dark green wrap gently cradles a single rare purple flowering herb with its roots in a small earthen vessel, in a quiet lush garden alcove of carved stone. Focus on the single flower and careful gesture. Floating circular cutaway platform with textured soil and crisp glowing cyan and gold rim edges, dramatic studio rim lighting, centered sharp detailed composition isolated on pure solid #050811 background. No flags, national symbols, text, logos, weapons or violence.",
+    "frames": [
+      {
+        "id": "w18-8/1",
+        "path": "docs/preproduction/cinematic-panels/w18-8/establish.webp",
+        "sha256": "45ff5c8e8b9603143b7f31b88ace95099800129b6a338b042721a34b5b219fbd",
+        "crop": [
+          0,
+          0,
+          1254,
+          1254
+        ]
+      },
+      {
+        "id": "w18-8/2",
+        "path": "docs/preproduction/cinematic-panels/w18-8/approach.webp",
+        "sha256": "3a3bc781bc726ad65d27db40984b2fde97ea893bc0480f28ab4306d84c10fc69",
+        "crop": [
+          57,
+          57,
+          1197,
+          1197
+        ]
+      },
+      {
+        "id": "w18-8/3",
+        "path": "docs/preproduction/cinematic-panels/w18-8/hold.webp",
+        "sha256": "d08d4530ca870c39d39574ad9ba3660423dc9b2a053a9339d6708b556b9d20b5",
+        "crop": [
+          117,
+          117,
+          1137,
+          1137
+        ]
+      }
+    ],
+    "sourceAsset": {
+      "path": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w18-8.png",
+      "sha256": "2287aace4fb5f0fb3d0333b2511e9e23b747c6f6c208addd7339f700e736868c",
+      "originalStatus": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    "reviewDecision": "ACCEPT_PROVISIONAL_ANCHOR"
+  },
+  {
+    "eventId": "w18-s2",
+    "path": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w18-s2.png",
+    "sha256": "796235ffda0ed4fbf46fd77072eed931f35c31d918dd98afed958ef9ffeac813",
+    "origin": "EXISTING_AI_GENERATED_HELD_STUDY",
+    "tool": "See original provenance",
+    "existingProvenance": {
+      "path": "cinematic/reviewed-art.json",
+      "sha256": "220198c11ca6d3f5d7d252c6824a4a8e676ccce8f9541fa533e314ee8355746a",
+      "sourceImageSha256": "796235ffda0ed4fbf46fd77072eed931f35c31d918dd98afed958ef9ffeac813",
+      "recordedImageHash": "796235ffda0ed4fbf46fd77072eed931f35c31d918dd98afed958ef9ffeac813",
+      "originalStatus": "HOLD_SOURCE_FIDELITY_REVIEW",
+      "generationTimestamp": "NOT_RECORDED"
+    },
+    "sourceDetail": "T’Challa spares M’Baku",
+    "sourceDetailSha256": "36fd03cdb1ee487f1129f8e1eb4cd5ac3ccb438d71c41c02fcb2dcce9078e852",
+    "sourcePolicy": "Neutral production slate only; no location geometry or camera path asserted.",
+    "sourceEvidence": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Black_Panther_(film)#Plot",
+        "scope": "The plot summary states T’Challa persuades M’Baku to yield rather than die; the scene contract supplies the waterfall cue. Exact blocking is interpretive.",
+        "sourceDetailSha256": "36fd03cdb1ee487f1129f8e1eb4cd5ac3ccb438d71c41c02fcb2dcce9078e852",
+        "sourceContract": "data/R15_scene_contracts.json"
+      }
+    ],
+    "sourceNote": "Generated candidate; character, costume, and staging fidelity require review against the source. No exact landmark asserted.",
+    "visualPolicyVersion": "R16",
+    "visualStatus": "PROVISIONAL_INTERPRETIVE_ART",
+    "interpretiveDetails": [
+      "Environment geometry",
+      "Lighting and atmosphere",
+      "Camera position and framing",
+      "Character appearance and positioning",
+      "Props and diorama composition"
+    ],
+    "preflight": {
+      "status": "PASS_FOR_PROVISIONAL_INTERPRETIVE_ART",
+      "visualPolicyVersion": "R16",
+      "sourceDetailSha256": "36fd03cdb1ee487f1129f8e1eb4cd5ac3ccb438d71c41c02fcb2dcce9078e852",
+      "centralBeat": "T’Challa spares M’Baku",
+      "sourceEvidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Black_Panther_(film)#Plot",
+          "scope": "The plot summary states T’Challa persuades M’Baku to yield rather than die; the scene contract supplies the waterfall cue. Exact blocking is interpretive.",
+          "sourceDetailSha256": "36fd03cdb1ee487f1129f8e1eb4cd5ac3ccb438d71c41c02fcb2dcce9078e852",
+          "sourceContract": "data/R15_scene_contracts.json"
+        }
+      ],
+      "restrictionsChecked": [
+        "No event-specific provider/no-retry hold",
+        "No source-audit exception",
+        "Image hash matches release index and cinematic/reviewed-art.json seal",
+        "Candidate hash/path absent from fidelity exclusions, rejected artwork and blocked art policy",
+        "No national flag, logo, readable text, weapon or graphic injury observed"
+      ],
+      "interpretiveStaging": [
+        "Environment geometry",
+        "Lighting and atmosphere",
+        "Camera position and framing",
+        "Character appearance and positioning",
+        "Props and diorama composition"
+      ],
+      "generationAuthorized": false,
+      "sourcePolicyVersion": "R16"
+    },
+    "visualReview": {
+      "decision": "ACCEPT_PROVISIONAL_ANCHOR",
+      "visuallyInspected": true,
+      "reviewedAtUtc": "2026-12-21T22:18:15.508392+00:00",
+      "observation": "At a waterfall, one standing man offers an open hand toward a kneeling man. The image reads as yielding and being spared, without showing a continuing strike.",
+      "limits": "The source says T’Challa persuades M’Baku to yield rather than die; the waterfall is the recorded cue. Exact posture, gesture, clothing, watercourse and framing are interpretive. No flag, logo, readable text, weapon or graphic injury is visible; likeness and rights remain unverified."
+    },
+    "approval": "NONE",
+    "rights": "UNVERIFIED",
+    "previewMode": "PRODUCTION_ONLY",
+    "activePanelIds": [
+      "w18-s2/1",
+      "w18-s2/2",
+      "w18-s2/3"
+    ],
+    "cameraFocus": "One source-supported narrative beat; later distinct action remains unbuilt.",
+    "prompt": "Stylized 3D waterfall diorama; two generic adult men; one signals mercy, the other kneels unharmed. Cyan/gold rim, dark background; no flags, symbols, text or logos.",
+    "frames": [
+      {
+        "id": "w18-s2/1",
+        "path": "docs/preproduction/cinematic-panels/w18-s2/establish.webp",
+        "sha256": "95c4d7c8177b9283e97a5ae874074cd0bca8c669e799ea4d7eff9c87e543ffd2",
+        "crop": [
+          0,
+          0,
+          1536,
+          1024
+        ]
+      },
+      {
+        "id": "w18-s2/2",
+        "path": "docs/preproduction/cinematic-panels/w18-s2/approach.webp",
+        "sha256": "31f9b84b6069fd45078010e8cf2e63b8abbfed6a5cc892e9f2f09e0c4c289aa2",
+        "crop": [
+          70,
+          46,
+          1466,
+          977
+        ]
+      },
+      {
+        "id": "w18-s2/3",
+        "path": "docs/preproduction/cinematic-panels/w18-s2/hold.webp",
+        "sha256": "39e5bab5d6a9e1227563139d26fa77e13bef90d40f5df138526d5c059f77b98b",
+        "crop": [
+          144,
+          96,
+          1393,
+          929
+        ]
+      }
+    ],
+    "sourceAsset": {
+      "path": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w18-s2.png",
+      "sha256": "796235ffda0ed4fbf46fd77072eed931f35c31d918dd98afed958ef9ffeac813",
+      "originalStatus": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    "reviewDecision": "ACCEPT_PROVISIONAL_ANCHOR"
+  },
+  {
+    "eventId": "w18-s6",
+    "path": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w18-s6.png",
+    "sha256": "1f4341c0572b4ab9a3772bc96afecb33c57e9182a9f51eff7233ee77b596c5a2",
+    "origin": "EXISTING_AI_GENERATED_HELD_STUDY",
+    "tool": "See original provenance",
+    "existingProvenance": {
+      "path": "cinematic/reviewed-art.json",
+      "sha256": "220198c11ca6d3f5d7d252c6824a4a8e676ccce8f9541fa533e314ee8355746a",
+      "sourceImageSha256": "1f4341c0572b4ab9a3772bc96afecb33c57e9182a9f51eff7233ee77b596c5a2",
+      "recordedImageHash": "1f4341c0572b4ab9a3772bc96afecb33c57e9182a9f51eff7233ee77b596c5a2",
+      "originalStatus": "HOLD_SOURCE_FIDELITY_REVIEW",
+      "generationTimestamp": "NOT_RECORDED"
+    },
+    "sourceDetail": "T’Challa challenges his father",
+    "sourceDetailSha256": "4046c7ae46ab453714e9a8faa7523d7c76b5dbf81d06e990b4efe07d2dddefce",
+    "sourcePolicy": "Neutral production slate only; no location geometry or camera path asserted.",
+    "sourceEvidence": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Black_Panther_(film)#Plot",
+        "scope": "The event is source-linked by the R15 scene contract to T’Challa challenging his father in the Ancestral Plane. The still represents a dialogue exchange; its exact dialogue and composition are not asserted.",
+        "sourceDetailSha256": "4046c7ae46ab453714e9a8faa7523d7c76b5dbf81d06e990b4efe07d2dddefce",
+        "sourceContract": "data/R15_scene_contracts.json"
+      }
+    ],
+    "sourceNote": "Ancestral setting and character likenesses are interpretive.",
+    "visualPolicyVersion": "R16",
+    "visualStatus": "PROVISIONAL_INTERPRETIVE_ART",
+    "interpretiveDetails": [
+      "Environment geometry",
+      "Lighting and atmosphere",
+      "Camera position and framing",
+      "Character appearance and positioning",
+      "Props and diorama composition"
+    ],
+    "preflight": {
+      "status": "PASS_FOR_PROVISIONAL_INTERPRETIVE_ART",
+      "visualPolicyVersion": "R16",
+      "sourceDetailSha256": "4046c7ae46ab453714e9a8faa7523d7c76b5dbf81d06e990b4efe07d2dddefce",
+      "centralBeat": "T’Challa challenges his father",
+      "sourceEvidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Black_Panther_(film)#Plot",
+          "scope": "The event is source-linked by the R15 scene contract to T’Challa challenging his father in the Ancestral Plane. The still represents a dialogue exchange; its exact dialogue and composition are not asserted.",
+          "sourceDetailSha256": "4046c7ae46ab453714e9a8faa7523d7c76b5dbf81d06e990b4efe07d2dddefce",
+          "sourceContract": "data/R15_scene_contracts.json"
+        }
+      ],
+      "restrictionsChecked": [
+        "No event-specific provider/no-retry hold",
+        "No source-audit exception",
+        "Image hash matches release index and cinematic/reviewed-art.json seal",
+        "Candidate hash/path absent from fidelity exclusions, rejected artwork and blocked art policy",
+        "No national flag, logo, readable text, weapon or graphic injury observed"
+      ],
+      "interpretiveStaging": [
+        "Environment geometry",
+        "Lighting and atmosphere",
+        "Camera position and framing",
+        "Character appearance and positioning",
+        "Props and diorama composition"
+      ],
+      "generationAuthorized": false,
+      "sourcePolicyVersion": "R16"
+    },
+    "visualReview": {
+      "decision": "ACCEPT_PROVISIONAL_ANCHOR",
+      "visuallyInspected": true,
+      "reviewedAtUtc": "2026-12-21T22:18:15.508392+00:00",
+      "observation": "A younger man stands and addresses an older seated man beneath a luminous tree, conveying a difficult father-and-son exchange.",
+      "limits": "The scene contract identifies T’Challa challenging his father in the Ancestral Plane. The image does not claim exact dialogue; tree, sky, landscape, pose, clothing and lighting are interpretive. No flag, logo, readable text, weapon or graphic injury is visible; likeness and rights remain unverified."
+    },
+    "approval": "NONE",
+    "rights": "UNVERIFIED",
+    "previewMode": "PRODUCTION_ONLY",
+    "activePanelIds": [
+      "w18-s6/1",
+      "w18-s6/2",
+      "w18-s6/3"
+    ],
+    "cameraFocus": "One source-supported narrative beat; later distinct action remains unbuilt.",
+    "prompt": "Cinematic realistic stylized 3D digital diorama for private storybook, a young Black man in a plain dark patterned ceremonial robe stands in quiet emotional conversation with an older Black man seated beneath an expansive luminous purple ancestral tree on a grassy plain at twilight. Both look at each other with solemn expressions, no confrontation. Floating circular cutaway platform with sculpted layered soil and crisp glowing cyan gold rim edges, dramatic studio rim lighting, centered sharp composition isolated on pure solid #050811 background. No flags, national symbols, text, logos, weapons or violence.",
+    "frames": [
+      {
+        "id": "w18-s6/1",
+        "path": "docs/preproduction/cinematic-panels/w18-s6/establish.webp",
+        "sha256": "91360d8071f19be6d64aaccaab31f0af23a23ceabd330250de4da526dc60ecd9",
+        "crop": [
+          0,
+          0,
+          1536,
+          1024
+        ]
+      },
+      {
+        "id": "w18-s6/2",
+        "path": "docs/preproduction/cinematic-panels/w18-s6/approach.webp",
+        "sha256": "181320bd4cb10faf6b5893299777dba5d8bf5070eef96218933452468390426c",
+        "crop": [
+          70,
+          46,
+          1466,
+          977
+        ]
+      },
+      {
+        "id": "w18-s6/3",
+        "path": "docs/preproduction/cinematic-panels/w18-s6/hold.webp",
+        "sha256": "60084117217d4f44474bac013a2158b41a02b1af2ce886fb43bf68089a97a9a1",
+        "crop": [
+          144,
+          96,
+          1393,
+          929
+        ]
+      }
+    ],
+    "sourceAsset": {
+      "path": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w18-s6.png",
+      "sha256": "1f4341c0572b4ab9a3772bc96afecb33c57e9182a9f51eff7233ee77b596c5a2",
+      "originalStatus": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    "reviewDecision": "ACCEPT_PROVISIONAL_ANCHOR"
+  },
+  {
+    "eventId": "w18-s7",
+    "path": "docs/preproduction/cinematic-art/generated-20261215/diorama/w18-s7.png",
+    "sha256": "acd2ed56b5d2f047c30c3505964584d33dba066690ea7f082ce3804cadeef404",
+    "origin": "EXISTING_AI_GENERATED_HELD_STUDY",
+    "tool": "See original provenance",
+    "existingProvenance": {
+      "path": "cinematic/reviewed-art.json",
+      "sha256": "220198c11ca6d3f5d7d252c6824a4a8e676ccce8f9541fa533e314ee8355746a",
+      "sourceImageSha256": "acd2ed56b5d2f047c30c3505964584d33dba066690ea7f082ce3804cadeef404",
+      "recordedImageHash": "acd2ed56b5d2f047c30c3505964584d33dba066690ea7f082ce3804cadeef404",
+      "originalStatus": "HOLD_SOURCE_FIDELITY_REVIEW",
+      "generationTimestamp": "NOT_RECORDED"
+    },
+    "sourceDetail": "Shuri sees the planned centre",
+    "sourceDetailSha256": "c47252b4151d2045b59c0f372cb7dbc2bddfadafdcc28effa59cceb9eb14cd14",
+    "sourcePolicy": "Neutral production slate only; no location geometry or camera path asserted.",
+    "sourceEvidence": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Black_Panther_(film)#Plot",
+        "scope": "The plot summary says T’Challa establishes an outreach centre to be run by Nakia and Shuri. The image’s architectural model is interpretive.",
+        "sourceDetailSha256": "c47252b4151d2045b59c0f372cb7dbc2bddfadafdcc28effa59cceb9eb14cd14",
+        "sourceContract": "data/R15_scene_contracts.json"
+      }
+    ],
+    "sourceNote": "R15 source beat: Shuri sees the planned centre. Staging interpretive.",
+    "visualPolicyVersion": "R16",
+    "visualStatus": "PROVISIONAL_INTERPRETIVE_ART",
+    "interpretiveDetails": [
+      "Environment geometry",
+      "Lighting and atmosphere",
+      "Camera position and framing",
+      "Character appearance and positioning",
+      "Props and diorama composition"
+    ],
+    "preflight": {
+      "status": "PASS_FOR_PROVISIONAL_INTERPRETIVE_ART",
+      "visualPolicyVersion": "R16",
+      "sourceDetailSha256": "c47252b4151d2045b59c0f372cb7dbc2bddfadafdcc28effa59cceb9eb14cd14",
+      "centralBeat": "Shuri sees the planned centre",
+      "sourceEvidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Black_Panther_(film)#Plot",
+          "scope": "The plot summary says T’Challa establishes an outreach centre to be run by Nakia and Shuri. The image’s architectural model is interpretive.",
+          "sourceDetailSha256": "c47252b4151d2045b59c0f372cb7dbc2bddfadafdcc28effa59cceb9eb14cd14",
+          "sourceContract": "data/R15_scene_contracts.json"
+        }
+      ],
+      "restrictionsChecked": [
+        "No event-specific provider/no-retry hold",
+        "No source-audit exception",
+        "Image hash matches release index and cinematic/reviewed-art.json seal",
+        "Candidate hash/path absent from fidelity exclusions, rejected artwork and blocked art policy",
+        "No national flag, logo, readable text, weapon or graphic injury observed"
+      ],
+      "interpretiveStaging": [
+        "Environment geometry",
+        "Lighting and atmosphere",
+        "Camera position and framing",
+        "Character appearance and positioning",
+        "Props and diorama composition"
+      ],
+      "generationAuthorized": false,
+      "sourcePolicyVersion": "R16"
+    },
+    "visualReview": {
+      "decision": "ACCEPT_PROVISIONAL_ANCHOR",
+      "visuallyInspected": true,
+      "reviewedAtUtc": "2026-12-21T22:18:15.508392+00:00",
+      "observation": "Three people review a large architectural model and plan together, representing the planned centre as a concept.",
+      "limits": "The source supports an outreach centre established by T’Challa and run by Nakia and Shuri. The model, participants’ exact positions, layout, skyline and design are interpretive and do not establish the final building. No flag, logo, readable text, weapon or graphic injury is visible; likeness and rights remain unverified."
+    },
+    "approval": "NONE",
+    "rights": "UNVERIFIED",
+    "previewMode": "PRODUCTION_ONLY",
+    "activePanelIds": [
+      "w18-s7/1",
+      "w18-s7/2",
+      "w18-s7/3"
+    ],
+    "cameraFocus": "One source-supported narrative beat; later distinct action remains unbuilt.",
+    "prompt": "A young woman architect in modern clothes studies a detailed plan for a neighborhood cultural center with two adult community organizers at a bright Oakland design studio table. Create a single cinematic realistic stylized 3D digital diorama still, wide landscape composition, centered floating circular cutaway platform with crisp glowing cyan and gold rim edges, entire platform visible, dramatic cyan and gold studio rim lighting, finely sculpted realistic materials, sharp focus. Isolated on solid #050811 dark background. No flags, national symbols, logos, captions, readable text or weapons. Source-linked interpretive visual study.",
+    "frames": [
+      {
+        "id": "w18-s7/1",
+        "path": "docs/preproduction/cinematic-panels/w18-s7/establish.webp",
+        "sha256": "dfd8f0548fb6b8ff48a599ce247b07d4816d72986b802667bf75225fc9de5475",
+        "crop": [
+          0,
+          0,
+          1672,
+          941
+        ]
+      },
+      {
+        "id": "w18-s7/2",
+        "path": "docs/preproduction/cinematic-panels/w18-s7/approach.webp",
+        "sha256": "216e82d351cf57713d0242d518a644b721541186a18166519daaaa51dcd0ec46",
+        "crop": [
+          76,
+          43,
+          1596,
+          898
+        ]
+      },
+      {
+        "id": "w18-s7/3",
+        "path": "docs/preproduction/cinematic-panels/w18-s7/hold.webp",
+        "sha256": "a40b67e80f63e87081e9df38bd75e089474fc003e816ebb616f3b7a3c4114bdc",
+        "crop": [
+          156,
+          88,
+          1515,
+          853
+        ]
+      }
+    ],
+    "sourceAsset": {
+      "path": "docs/preproduction/cinematic-art/generated-20261215/diorama/w18-s7.png",
+      "sha256": "acd2ed56b5d2f047c30c3505964584d33dba066690ea7f082ce3804cadeef404",
+      "originalStatus": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    "reviewDecision": "ACCEPT_PROVISIONAL_ANCHOR"
+  },
+  {
+    "eventId": "w20-1",
+    "path": "docs/preproduction/cinematic-art/worlds/diorama/scott-dreams-of-janet.png",
+    "sha256": "380486e94727428460da2cf828deb76096f55847df6432bdfade6fa2e47cbbd1",
+    "origin": "EXISTING_AI_GENERATED_HELD_STUDY",
+    "tool": "See original provenance",
+    "existingProvenance": {
+      "path": "cinematic/reviewed-art.json",
+      "sha256": "220198c11ca6d3f5d7d252c6824a4a8e676ccce8f9541fa533e314ee8355746a",
+      "sourceImageSha256": "380486e94727428460da2cf828deb76096f55847df6432bdfade6fa2e47cbbd1",
+      "recordedImageHash": "380486e94727428460da2cf828deb76096f55847df6432bdfade6fa2e47cbbd1",
+      "originalStatus": "HOLD_SOURCE_FIDELITY_REVIEW",
+      "generationTimestamp": "NOT_RECORDED"
+    },
+    "sourceDetail": "Scott dreams of Janet",
+    "sourceDetailSha256": "cc6865049f03c26df015938fb30eab1749255ba12aa368077774bf858b4f91c6",
+    "sourcePolicy": "Neutral production slate only; no location geometry or camera path asserted.",
+    "sourceEvidence": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Ant-Man_and_the_Wasp#Plot",
+        "scope": "The plot summary says Lang, quantumly entangled with Janet, receives an apparent message from her. Bedroom and apparition depiction are interpretive.",
+        "sourceDetailSha256": "cc6865049f03c26df015938fb30eab1749255ba12aa368077774bf858b4f91c6",
+        "sourceContract": "data/R15_scene_contracts.json"
+      }
+    ],
+    "sourceNote": "Ant-Man and the Wasp. Scott dreams of Janet. Dream staging and location interpretive.",
+    "visualPolicyVersion": "R16",
+    "visualStatus": "PROVISIONAL_INTERPRETIVE_ART",
+    "interpretiveDetails": [
+      "Environment geometry",
+      "Lighting and atmosphere",
+      "Camera position and framing",
+      "Character appearance and positioning",
+      "Props and diorama composition"
+    ],
+    "preflight": {
+      "status": "PASS_FOR_PROVISIONAL_INTERPRETIVE_ART",
+      "visualPolicyVersion": "R16",
+      "sourceDetailSha256": "cc6865049f03c26df015938fb30eab1749255ba12aa368077774bf858b4f91c6",
+      "centralBeat": "Scott dreams of Janet",
+      "sourceEvidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ant-Man_and_the_Wasp#Plot",
+          "scope": "The plot summary says Lang, quantumly entangled with Janet, receives an apparent message from her. Bedroom and apparition depiction are interpretive.",
+          "sourceDetailSha256": "cc6865049f03c26df015938fb30eab1749255ba12aa368077774bf858b4f91c6",
+          "sourceContract": "data/R15_scene_contracts.json"
+        }
+      ],
+      "restrictionsChecked": [
+        "No event-specific provider/no-retry hold",
+        "No source-audit exception",
+        "Image hash matches release index and cinematic/reviewed-art.json seal",
+        "Candidate hash/path absent from fidelity exclusions, rejected artwork and blocked art policy",
+        "No national flag, logo, readable text, weapon or graphic injury observed"
+      ],
+      "interpretiveStaging": [
+        "Environment geometry",
+        "Lighting and atmosphere",
+        "Camera position and framing",
+        "Character appearance and positioning",
+        "Props and diorama composition"
+      ],
+      "generationAuthorized": false,
+      "sourcePolicyVersion": "R16"
+    },
+    "visualReview": {
+      "decision": "ACCEPT_PROVISIONAL_ANCHOR",
+      "visuallyInspected": true,
+      "reviewedAtUtc": "2026-12-21T22:18:15.508392+00:00",
+      "observation": "A seated man looks toward a luminous woman-shaped apparition while the bedroom dissolves into a colourful quantum landscape, making the apparent message/dream beat legible.",
+      "limits": "The source says Lang is quantumly entangled with Janet and receives an apparent message from her. The bedroom, apparition form, quantum motifs, costume, faces and lighting are interpretive. No flag, logo, readable text, weapon or graphic injury is visible; likeness and rights remain unverified."
+    },
+    "approval": "NONE",
+    "rights": "UNVERIFIED",
+    "previewMode": "PRODUCTION_ONLY",
+    "activePanelIds": [
+      "w20-1/1",
+      "w20-1/2",
+      "w20-1/3"
+    ],
+    "cameraFocus": "One source-supported narrative beat; later distinct action remains unbuilt.",
+    "prompt": "Wide 16:9 centered floating circular cutaway digital diorama of a dreamlike quantum vision. A middle-aged man in plain casual clothes sits on the edge of a bed in a softly lit modest apartment bedroom, looking toward a gentle apparition of a mature woman in simple light clothing formed in a translucent luminous haze. The bedroom subtly opens into iridescent microscopic landscape colors beyond, contemplative atmosphere. Entire floating circular platform fully visible with crisp glowing cyan and gold rim edges, smooth sculpting, highly detailed realistic materials, dramatic cyan and gold studio rim lighting, Blender Cycles / Octane render aesthetic, sharp focus, premium 3D UI asset. Isolated on pure solid #050811 background with generous margins. Absolutely no flags, flagpoles, banners, bunting, national symbols or emblems anywhere. No external floor, readable text, logos, borders, weapons or violence.",
+    "frames": [
+      {
+        "id": "w20-1/1",
+        "path": "docs/preproduction/cinematic-panels/w20-1/establish.webp",
+        "sha256": "b6ddf2eaa70e3920f89ec844355bcec142e720945ef3c4012d021d23ee02cf1d",
+        "crop": [
+          0,
+          0,
+          1672,
+          941
+        ]
+      },
+      {
+        "id": "w20-1/2",
+        "path": "docs/preproduction/cinematic-panels/w20-1/approach.webp",
+        "sha256": "df54073093494b4b30d45c75a8b34894438c002781cac131843ad6cf9f5dc754",
+        "crop": [
+          76,
+          43,
+          1596,
+          898
+        ]
+      },
+      {
+        "id": "w20-1/3",
+        "path": "docs/preproduction/cinematic-panels/w20-1/hold.webp",
+        "sha256": "c05b97d0ca83eecf52d6d8efa65b917f1bdce2cff1753343d94e51b6276a9cb5",
+        "crop": [
+          156,
+          88,
+          1515,
+          853
+        ]
+      }
+    ],
+    "sourceAsset": {
+      "path": "docs/preproduction/cinematic-art/worlds/diorama/scott-dreams-of-janet.png",
+      "sha256": "380486e94727428460da2cf828deb76096f55847df6432bdfade6fa2e47cbbd1",
+      "originalStatus": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    "reviewDecision": "ACCEPT_PROVISIONAL_ANCHOR"
+  },
+  {
+    "eventId": "w20-2",
+    "path": "docs/preproduction/cinematic-art/worlds/diorama/hope-collects-scott.png",
+    "sha256": "e8c628651877331bef7a7ba793743179c718df3b067788aaee0a75cb0a171471",
+    "origin": "EXISTING_AI_GENERATED_HELD_STUDY",
+    "tool": "See original provenance",
+    "existingProvenance": {
+      "path": "cinematic/reviewed-art.json",
+      "sha256": "220198c11ca6d3f5d7d252c6824a4a8e676ccce8f9541fa533e314ee8355746a",
+      "sourceImageSha256": "e8c628651877331bef7a7ba793743179c718df3b067788aaee0a75cb0a171471",
+      "recordedImageHash": "e8c628651877331bef7a7ba793743179c718df3b067788aaee0a75cb0a171471",
+      "originalStatus": "HOLD_SOURCE_FIDELITY_REVIEW",
+      "generationTimestamp": "NOT_RECORDED"
+    },
+    "sourceDetail": "Hope collects Scott",
+    "sourceDetailSha256": "fa8d06a5c1c902ad4a41e8122100e3f3eba50e060401347f137be439476eaf07",
+    "sourcePolicy": "Neutral production slate only; no location geometry or camera path asserted.",
+    "sourceEvidence": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Ant-Man_and_the_Wasp#Plot",
+        "scope": "The plot summary says Hope and Pym take Lang from house arrest to work on retrieving Janet. The street and vehicle are interpretive.",
+        "sourceDetailSha256": "fa8d06a5c1c902ad4a41e8122100e3f3eba50e060401347f137be439476eaf07",
+        "sourceContract": "data/R15_scene_contracts.json"
+      }
+    ],
+    "sourceNote": "Ant-Man and the Wasp. Hope collects Scott. Street and vehicle staging interpretive; source beat omits location.",
+    "visualPolicyVersion": "R16",
+    "visualStatus": "PROVISIONAL_INTERPRETIVE_ART",
+    "interpretiveDetails": [
+      "Environment geometry",
+      "Lighting and atmosphere",
+      "Camera position and framing",
+      "Character appearance and positioning",
+      "Props and diorama composition"
+    ],
+    "preflight": {
+      "status": "PASS_FOR_PROVISIONAL_INTERPRETIVE_ART",
+      "visualPolicyVersion": "R16",
+      "sourceDetailSha256": "fa8d06a5c1c902ad4a41e8122100e3f3eba50e060401347f137be439476eaf07",
+      "centralBeat": "Hope collects Scott",
+      "sourceEvidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ant-Man_and_the_Wasp#Plot",
+          "scope": "The plot summary says Hope and Pym take Lang from house arrest to work on retrieving Janet. The street and vehicle are interpretive.",
+          "sourceDetailSha256": "fa8d06a5c1c902ad4a41e8122100e3f3eba50e060401347f137be439476eaf07",
+          "sourceContract": "data/R15_scene_contracts.json"
+        }
+      ],
+      "restrictionsChecked": [
+        "No event-specific provider/no-retry hold",
+        "No source-audit exception",
+        "Image hash matches release index and cinematic/reviewed-art.json seal",
+        "Candidate hash/path absent from fidelity exclusions, rejected artwork and blocked art policy",
+        "No national flag, logo, readable text, weapon or graphic injury observed"
+      ],
+      "interpretiveStaging": [
+        "Environment geometry",
+        "Lighting and atmosphere",
+        "Camera position and framing",
+        "Character appearance and positioning",
+        "Props and diorama composition"
+      ],
+      "generationAuthorized": false,
+      "sourcePolicyVersion": "R16"
+    },
+    "visualReview": {
+      "decision": "ACCEPT_PROVISIONAL_ANCHOR",
+      "visuallyInspected": true,
+      "reviewedAtUtc": "2026-12-21T22:18:15.508392+00:00",
+      "observation": "A man steps from a residential doorway while a woman waits beside an unbranded car, communicating that Hope comes to collect Scott.",
+      "limits": "The source supports Hope and Pym taking Lang from house arrest to pursue Janet’s rescue. The exact house, street, car, clothing, time and positions are interpretive. No flag, logo, readable text, weapon or graphic injury is visible; likeness and rights remain unverified."
+    },
+    "approval": "NONE",
+    "rights": "UNVERIFIED",
+    "previewMode": "PRODUCTION_ONLY",
+    "activePanelIds": [
+      "w20-2/1",
+      "w20-2/2",
+      "w20-2/3"
+    ],
+    "cameraFocus": "One source-supported narrative beat; later distinct action remains unbuilt.",
+    "prompt": "Wide 16:9 centered floating circular cutaway digital diorama of a quiet San Francisco residential street at golden hour. A poised adult woman with a short dark bob haircut in a simple black jacket waits beside an understated dark modern car as a casually dressed middle-aged man approaches from a colorful Victorian house. Painted timber facades, steep street, bay windows, warm late sun and small potted plants. Entire floating circular platform fully visible with crisp glowing cyan and gold rim edges, smooth sculpting, detailed realistic materials, dramatic cyan and gold studio rim lighting, Blender Cycles / Octane render aesthetic, sharp focus, premium 3D UI asset. Isolated on pure solid #050811 background with generous margins. Absolutely no flags, flagpoles, banners, bunting, national symbols or emblems anywhere. No external floor, readable text, logos, borders, weapons or violence.",
+    "frames": [
+      {
+        "id": "w20-2/1",
+        "path": "docs/preproduction/cinematic-panels/w20-2/establish.webp",
+        "sha256": "142ca3694bbef76b977fb8ab09bc7de7d3724eacbf237f22aa2ca2b363b849cc",
+        "crop": [
+          0,
+          0,
+          1672,
+          941
+        ]
+      },
+      {
+        "id": "w20-2/2",
+        "path": "docs/preproduction/cinematic-panels/w20-2/approach.webp",
+        "sha256": "8b0163c34eeb172ea1e862b69c693f088aa87229a2115d4f8f82bcbc10253b2a",
+        "crop": [
+          76,
+          43,
+          1596,
+          898
+        ]
+      },
+      {
+        "id": "w20-2/3",
+        "path": "docs/preproduction/cinematic-panels/w20-2/hold.webp",
+        "sha256": "7a4f8a50161e825f20a7d06aa92d2aaa261c4a7fc408cd90d3a957f8200f3c54",
+        "crop": [
+          156,
+          88,
+          1515,
+          853
+        ]
+      }
+    ],
+    "sourceAsset": {
+      "path": "docs/preproduction/cinematic-art/worlds/diorama/hope-collects-scott.png",
+      "sha256": "e8c628651877331bef7a7ba793743179c718df3b067788aaee0a75cb0a171471",
+      "originalStatus": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    "reviewDecision": "ACCEPT_PROVISIONAL_ANCHOR"
+  },
+  {
+    "eventId": "w20-5",
+    "path": "docs/preproduction/cinematic-art/generated-20261215/diorama/w20-5.png",
+    "sha256": "2a0479f1212e83e6ab398211999b92ecc3d1199001b65a2d8a6d8d47d78649a0",
+    "origin": "EXISTING_AI_GENERATED_HELD_STUDY",
+    "tool": "See original provenance",
+    "existingProvenance": {
+      "path": "cinematic/reviewed-art.json",
+      "sha256": "220198c11ca6d3f5d7d252c6824a4a8e676ccce8f9541fa533e314ee8355746a",
+      "sourceImageSha256": "2a0479f1212e83e6ab398211999b92ecc3d1199001b65a2d8a6d8d47d78649a0",
+      "recordedImageHash": "2a0479f1212e83e6ab398211999b92ecc3d1199001b65a2d8a6d8d47d78649a0",
+      "originalStatus": "HOLD_SOURCE_FIDELITY_REVIEW",
+      "generationTimestamp": "NOT_RECORDED"
+    },
+    "sourceDetail": "Janet guides the rescue",
+    "sourceDetailSha256": "2682c4a8555e09706a6f61d2923f81e6afcb4d90f9e52d0f21017ce84af669e2",
+    "sourcePolicy": "Neutral production slate only; no location geometry or camera path asserted.",
+    "sourceEvidence": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Ant-Man_and_the_Wasp#Plot",
+        "scope": "The plot summary says Janet gives them a precise location in the Quantum Realm. The image represents her as guiding the rescue; exact path and blocking are interpretive.",
+        "sourceDetailSha256": "2682c4a8555e09706a6f61d2923f81e6afcb4d90f9e52d0f21017ce84af669e2",
+        "sourceContract": "data/R15_scene_contracts.json"
+      }
+    ],
+    "sourceNote": "R15 source beat: Janet guides the rescue. Staging interpretive.",
+    "visualPolicyVersion": "R16",
+    "visualStatus": "PROVISIONAL_INTERPRETIVE_ART",
+    "interpretiveDetails": [
+      "Environment geometry",
+      "Lighting and atmosphere",
+      "Camera position and framing",
+      "Character appearance and positioning",
+      "Props and diorama composition"
+    ],
+    "preflight": {
+      "status": "PASS_FOR_PROVISIONAL_INTERPRETIVE_ART",
+      "visualPolicyVersion": "R16",
+      "sourceDetailSha256": "2682c4a8555e09706a6f61d2923f81e6afcb4d90f9e52d0f21017ce84af669e2",
+      "centralBeat": "Janet guides the rescue",
+      "sourceEvidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ant-Man_and_the_Wasp#Plot",
+          "scope": "The plot summary says Janet gives them a precise location in the Quantum Realm. The image represents her as guiding the rescue; exact path and blocking are interpretive.",
+          "sourceDetailSha256": "2682c4a8555e09706a6f61d2923f81e6afcb4d90f9e52d0f21017ce84af669e2",
+          "sourceContract": "data/R15_scene_contracts.json"
+        }
+      ],
+      "restrictionsChecked": [
+        "No event-specific provider/no-retry hold",
+        "No source-audit exception",
+        "Image hash matches release index and cinematic/reviewed-art.json seal",
+        "Candidate hash/path absent from fidelity exclusions, rejected artwork and blocked art policy",
+        "No national flag, logo, readable text, weapon or graphic injury observed"
+      ],
+      "interpretiveStaging": [
+        "Environment geometry",
+        "Lighting and atmosphere",
+        "Camera position and framing",
+        "Character appearance and positioning",
+        "Props and diorama composition"
+      ],
+      "generationAuthorized": false,
+      "sourcePolicyVersion": "R16"
+    },
+    "visualReview": {
+      "decision": "ACCEPT_PROVISIONAL_ANCHOR",
+      "visuallyInspected": true,
+      "reviewedAtUtc": "2026-12-21T22:18:15.508392+00:00",
+      "observation": "A woman leads two suited explorers along a path through a luminous microscopic landscape, representing Janet guiding the rescue.",
+      "limits": "The source supports Janet giving the group a location to find her in the Quantum Realm. The exact path, terrain, suits, gestures, lighting and staging are interpretive. No flag, logo, readable text, weapon or graphic injury is visible; likeness and rights remain unverified."
+    },
+    "approval": "NONE",
+    "rights": "UNVERIFIED",
+    "previewMode": "PRODUCTION_ONLY",
+    "activePanelIds": [
+      "w20-5/1",
+      "w20-5/2",
+      "w20-5/3"
+    ],
+    "cameraFocus": "One source-supported narrative beat; later distinct action remains unbuilt.",
+    "prompt": "A mature dark-haired woman scientist in a practical exploration suit calmly guides two adult scientists through a luminous microscopic quantum landscape, the path illuminated by intricate organic structures. Interpretive staging, no danger. Stylized highly realistic 3D digital diorama as a 2D still. Wide horizontal centered composition. Entire floating circular cutaway platform visible with textured sculpted underside, crisp glowing cyan and gold rim edges. Dramatic cyan and gold studio rim lighting, finely detailed believable materials and architecture, elevated three-quarter camera, sharp focus, generous solid pure #050811 dark background margins. Original faces, source-inspired interpretive staging. No flags, national symbols, logos, readable text, weapons, injury or watermark.",
+    "frames": [
+      {
+        "id": "w20-5/1",
+        "path": "docs/preproduction/cinematic-panels/w20-5/establish.webp",
+        "sha256": "033a0da4e1de27008daf8b99a639c6ed8950c0056c94a059e8434b0d4cbc2a4c",
+        "crop": [
+          0,
+          0,
+          1672,
+          941
+        ]
+      },
+      {
+        "id": "w20-5/2",
+        "path": "docs/preproduction/cinematic-panels/w20-5/approach.webp",
+        "sha256": "8194e1c40c5251a7a9b09f6e2d0122eef832af4debfafc67335374f37af1b609",
+        "crop": [
+          76,
+          43,
+          1596,
+          898
+        ]
+      },
+      {
+        "id": "w20-5/3",
+        "path": "docs/preproduction/cinematic-panels/w20-5/hold.webp",
+        "sha256": "b1fb818a7a4b84c57208bc503cf7c88a40b2858fd0f60381f65ab1e46da96546",
+        "crop": [
+          156,
+          88,
+          1515,
+          853
+        ]
+      }
+    ],
+    "sourceAsset": {
+      "path": "docs/preproduction/cinematic-art/generated-20261215/diorama/w20-5.png",
+      "sha256": "2a0479f1212e83e6ab398211999b92ecc3d1199001b65a2d8a6d8d47d78649a0",
+      "originalStatus": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    "reviewDecision": "ACCEPT_PROVISIONAL_ANCHOR"
+  },
+  {
+    "eventId": "w20-9",
+    "path": "docs/preproduction/cinematic-art/generated-20261215/diorama/w20-9.png",
+    "sha256": "90e860e6e88a08a5d67a3ac27331cdea0b765eb33782aee173f4563c8dc26241",
+    "origin": "EXISTING_AI_GENERATED_HELD_STUDY",
+    "tool": "See original provenance",
+    "existingProvenance": {
+      "path": "cinematic/reviewed-art.json",
+      "sha256": "220198c11ca6d3f5d7d252c6824a4a8e676ccce8f9541fa533e314ee8355746a",
+      "sourceImageSha256": "90e860e6e88a08a5d67a3ac27331cdea0b765eb33782aee173f4563c8dc26241",
+      "recordedImageHash": "90e860e6e88a08a5d67a3ac27331cdea0b765eb33782aee173f4563c8dc26241",
+      "originalStatus": "HOLD_SOURCE_FIDELITY_REVIEW",
+      "generationTimestamp": "NOT_RECORDED"
+    },
+    "sourceDetail": "Scott collects particles",
+    "sourceDetailSha256": "01c696b467b8f4def16a65d63778e47a923f8fefcde8debca5e6b20296b352f6",
+    "sourcePolicy": "Neutral production slate only; no location geometry or camera path asserted.",
+    "sourceEvidence": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Ant-Man_and_the_Wasp#Plot",
+        "scope": "The mid-credits summary says Lang is sent into the Quantum Realm to harvest quantum energy. The shown vessel and particle form are interpretive.",
+        "sourceDetailSha256": "01c696b467b8f4def16a65d63778e47a923f8fefcde8debca5e6b20296b352f6",
+        "sourceContract": "data/R15_scene_contracts.json"
+      }
+    ],
+    "sourceNote": "R15 source beat: Scott collects particles. Staging interpretive.",
+    "visualPolicyVersion": "R16",
+    "visualStatus": "PROVISIONAL_INTERPRETIVE_ART",
+    "interpretiveDetails": [
+      "Environment geometry",
+      "Lighting and atmosphere",
+      "Camera position and framing",
+      "Character appearance and positioning",
+      "Props and diorama composition"
+    ],
+    "preflight": {
+      "status": "PASS_FOR_PROVISIONAL_INTERPRETIVE_ART",
+      "visualPolicyVersion": "R16",
+      "sourceDetailSha256": "01c696b467b8f4def16a65d63778e47a923f8fefcde8debca5e6b20296b352f6",
+      "centralBeat": "Scott collects particles",
+      "sourceEvidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ant-Man_and_the_Wasp#Plot",
+          "scope": "The mid-credits summary says Lang is sent into the Quantum Realm to harvest quantum energy. The shown vessel and particle form are interpretive.",
+          "sourceDetailSha256": "01c696b467b8f4def16a65d63778e47a923f8fefcde8debca5e6b20296b352f6",
+          "sourceContract": "data/R15_scene_contracts.json"
+        }
+      ],
+      "restrictionsChecked": [
+        "No event-specific provider/no-retry hold",
+        "No source-audit exception",
+        "Image hash matches release index and cinematic/reviewed-art.json seal",
+        "Candidate hash/path absent from fidelity exclusions, rejected artwork and blocked art policy",
+        "No national flag, logo, readable text, weapon or graphic injury observed"
+      ],
+      "interpretiveStaging": [
+        "Environment geometry",
+        "Lighting and atmosphere",
+        "Camera position and framing",
+        "Character appearance and positioning",
+        "Props and diorama composition"
+      ],
+      "generationAuthorized": false,
+      "sourcePolicyVersion": "R16"
+    },
+    "visualReview": {
+      "decision": "ACCEPT_PROVISIONAL_ANCHOR",
+      "visuallyInspected": true,
+      "reviewedAtUtc": "2026-12-21T22:18:15.508392+00:00",
+      "observation": "A scientist directs glowing particles into a small clear vessel, showing collection/harvesting as the focal action.",
+      "limits": "The source supports Lang entering the Quantum Realm to harvest quantum energy. The vessel, particle appearance, terrain, suit and method of collection are interpretive. No flag, logo, readable text, weapon or graphic injury is visible; likeness and rights remain unverified."
+    },
+    "approval": "NONE",
+    "rights": "UNVERIFIED",
+    "previewMode": "PRODUCTION_ONLY",
+    "activePanelIds": [
+      "w20-9/1",
+      "w20-9/2",
+      "w20-9/3"
+    ],
+    "cameraFocus": "One source-supported narrative beat; later distinct action remains unbuilt.",
+    "prompt": "Private interpretive cinematic storyboard w20-9. An adult scientist carefully gathers floating luminous particles into a small open transparent sample vessel held in his hands, in a surreal layered quantum landscape. Show particles visibly entering the vessel, clear focal action. Wide horizontal realistic digital diorama, open composition, detailed setting and textured rocky underside, entire low floating circular cutaway platform visible. Elevated three-quarter camera, crisp glowing cyan and gold rim, dramatic cyan and gold studio rim lighting, sculpted believable materials, sharp focus, generous solid pure #050811 dark margins. No flags, national symbols, logos, readable text, weapons, injury or watermark.",
+    "frames": [
+      {
+        "id": "w20-9/1",
+        "path": "docs/preproduction/cinematic-panels/w20-9/establish.webp",
+        "sha256": "0a0e72b7ac369ec556db3f17d92ab42cceb3117091fb50d4e179530342e9e27a",
+        "crop": [
+          0,
+          0,
+          1870,
+          841
+        ]
+      },
+      {
+        "id": "w20-9/2",
+        "path": "docs/preproduction/cinematic-panels/w20-9/approach.webp",
+        "sha256": "6ee6e8fc86276dcbc581690318b29a87f97474484673ba4b6b4fdadd033ca94b",
+        "crop": [
+          85,
+          38,
+          1785,
+          803
+        ]
+      },
+      {
+        "id": "w20-9/3",
+        "path": "docs/preproduction/cinematic-panels/w20-9/hold.webp",
+        "sha256": "1e8311ef8acfd70e1ba8fc9b81f7572eb0a1078940dab1e594d1c81a0cfd66cc",
+        "crop": [
+          175,
+          78,
+          1695,
+          762
+        ]
+      }
+    ],
+    "sourceAsset": {
+      "path": "docs/preproduction/cinematic-art/generated-20261215/diorama/w20-9.png",
+      "sha256": "90e860e6e88a08a5d67a3ac27331cdea0b765eb33782aee173f4563c8dc26241",
+      "originalStatus": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    "reviewDecision": "ACCEPT_PROVISIONAL_ANCHOR"
+  },
+  {
+    "eventId": "w20-11",
+    "path": "docs/preproduction/cinematic-art/generated-20261215/diorama/w20-11.png",
+    "sha256": "2a137e7e2df61fc54061b6371712fb240fc1abe6787b2098c821859decefe79d",
+    "origin": "EXISTING_AI_GENERATED_HELD_STUDY",
+    "tool": "See original provenance",
+    "existingProvenance": {
+      "path": "cinematic/reviewed-art.json",
+      "sha256": "220198c11ca6d3f5d7d252c6824a4a8e676ccce8f9541fa533e314ee8355746a",
+      "sourceImageSha256": "2a137e7e2df61fc54061b6371712fb240fc1abe6787b2098c821859decefe79d",
+      "recordedImageHash": "2a137e7e2df61fc54061b6371712fb240fc1abe6787b2098c821859decefe79d",
+      "originalStatus": "HOLD_SOURCE_FIDELITY_REVIEW",
+      "generationTimestamp": "NOT_RECORDED"
+    },
+    "sourceDetail": "Scott is stranded",
+    "sourceDetailSha256": "afb3e92372210cc3f67d70c272f502f17d0ea4719b4d0b3d732987fd1c663841",
+    "sourcePolicy": "Neutral production slate only; no location geometry or camera path asserted.",
+    "sourceEvidence": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Ant-Man_and_the_Wasp#Plot",
+        "scope": "The mid-credits summary says the others turn to dust before retrieving Lang, leaving him in the Quantum Realm. The terrain is interpretive.",
+        "sourceDetailSha256": "afb3e92372210cc3f67d70c272f502f17d0ea4719b4d0b3d732987fd1c663841",
+        "sourceContract": "data/R15_scene_contracts.json"
+      }
+    ],
+    "sourceNote": "R15 source beat: Scott is stranded. Staging interpretive.",
+    "visualPolicyVersion": "R16",
+    "visualStatus": "PROVISIONAL_INTERPRETIVE_ART",
+    "interpretiveDetails": [
+      "Environment geometry",
+      "Lighting and atmosphere",
+      "Camera position and framing",
+      "Character appearance and positioning",
+      "Props and diorama composition"
+    ],
+    "preflight": {
+      "status": "PASS_FOR_PROVISIONAL_INTERPRETIVE_ART",
+      "visualPolicyVersion": "R16",
+      "sourceDetailSha256": "afb3e92372210cc3f67d70c272f502f17d0ea4719b4d0b3d732987fd1c663841",
+      "centralBeat": "Scott is stranded",
+      "sourceEvidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ant-Man_and_the_Wasp#Plot",
+          "scope": "The mid-credits summary says the others turn to dust before retrieving Lang, leaving him in the Quantum Realm. The terrain is interpretive.",
+          "sourceDetailSha256": "afb3e92372210cc3f67d70c272f502f17d0ea4719b4d0b3d732987fd1c663841",
+          "sourceContract": "data/R15_scene_contracts.json"
+        }
+      ],
+      "restrictionsChecked": [
+        "No event-specific provider/no-retry hold",
+        "No source-audit exception",
+        "Image hash matches release index and cinematic/reviewed-art.json seal",
+        "Candidate hash/path absent from fidelity exclusions, rejected artwork and blocked art policy",
+        "No national flag, logo, readable text, weapon or graphic injury observed"
+      ],
+      "interpretiveStaging": [
+        "Environment geometry",
+        "Lighting and atmosphere",
+        "Camera position and framing",
+        "Character appearance and positioning",
+        "Props and diorama composition"
+      ],
+      "generationAuthorized": false,
+      "sourcePolicyVersion": "R16"
+    },
+    "visualReview": {
+      "decision": "ACCEPT_PROVISIONAL_ANCHOR",
+      "visuallyInspected": true,
+      "reviewedAtUtc": "2026-12-21T22:18:15.508392+00:00",
+      "observation": "A lone small figure stands amid vast ridges and crystalline terrain, communicating isolation and being stranded.",
+      "limits": "The source says Lang is left in the Quantum Realm when the others disappear before they can retrieve him. Exact landscape, crystal forms, suit, scale and lighting are interpretive. No flag, logo, readable text, weapon or graphic injury is visible; likeness and rights remain unverified."
+    },
+    "approval": "NONE",
+    "rights": "UNVERIFIED",
+    "previewMode": "PRODUCTION_ONLY",
+    "activePanelIds": [
+      "w20-11/1",
+      "w20-11/2",
+      "w20-11/3"
+    ],
+    "cameraFocus": "One source-supported narrative beat; later distinct action remains unbuilt.",
+    "prompt": "Private cinematic storyboard still for source beat 'Scott is stranded'. Create a high-detail stylized 3D digital diorama showing a lone tiny male explorer in an unbranded red-and-charcoal technical suit standing on layered alien terrain, dwarfed by giant ridges, crystalline outcroppings and a distant foggy horizon. Leave generous empty space around the solitary figure to make the scale and isolation clear. Quantum landscape details are interpretive, without naming a verified location. Horizontal composition, complete low floating circular cutaway platform visible, crisp luminous cyan and gold rim, dramatically sculpted terrain with rich realistic materials and subtle atmospheric haze, cinematic cyan/gold studio rim lighting, elevated three-quarter camera, pure solid #050811 dark background, centered and sharp. No logos, readable text, flags, national symbols, weapons or exact actor likeness. Proposed still, not a verified film frame.",
+    "frames": [
+      {
+        "id": "w20-11/1",
+        "path": "docs/preproduction/cinematic-panels/w20-11/establish.webp",
+        "sha256": "0cbacef9406cfa0db02b8a4a5192e447545be3a6daaa5dbccadf1535b191dfe3",
+        "crop": [
+          0,
+          0,
+          1672,
+          941
+        ]
+      },
+      {
+        "id": "w20-11/2",
+        "path": "docs/preproduction/cinematic-panels/w20-11/approach.webp",
+        "sha256": "1c395257bd9b171dc7cb727f3b3da250d2e8a469584abba6fe83adee9b7db722",
+        "crop": [
+          76,
+          43,
+          1596,
+          898
+        ]
+      },
+      {
+        "id": "w20-11/3",
+        "path": "docs/preproduction/cinematic-panels/w20-11/hold.webp",
+        "sha256": "3eb0eb52d4212f51e69075b9668ad79fd05e04d643c2705a44403b7384670a87",
+        "crop": [
+          156,
+          88,
+          1515,
+          853
+        ]
+      }
+    ],
+    "sourceAsset": {
+      "path": "docs/preproduction/cinematic-art/generated-20261215/diorama/w20-11.png",
+      "sha256": "2a137e7e2df61fc54061b6371712fb240fc1abe6787b2098c821859decefe79d",
+      "originalStatus": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    "reviewDecision": "ACCEPT_PROVISIONAL_ANCHOR"
   }
 ]
