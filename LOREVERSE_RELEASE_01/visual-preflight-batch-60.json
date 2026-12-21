@@ -1,0 +1,36 @@
+{
+  "batchId": "R16-PREFLIGHT-60",
+  "checkedAtUtc": "2026-12-21T13:42:52Z",
+  "sourceRevision": "5f086175413655589504583997bdec0219f1cd1b",
+  "releaseIndexSha256": "d11c3abf40daca263a19c923a4b14752eb2192e343853e090dceb10c8b0a8207",
+  "purpose": "Individual source and restriction preflight for w20-4/1, an empty panel with no candidate.",
+  "records": [
+    {
+      "eventId": "w20-4",
+      "panelId": "w20-4/1",
+      "sourceDetail": "Hank seeks Bill",
+      "sourceDetailSha256": "560cdf044f6606c857babaafafdb18d17ad8d603fd1fc7350a0f01b47aa66d06",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ant-Man_and_the_Wasp#Plot",
+      "sourceEvidenceSummary": "The cited Ant-Man and the Wasp plot states that Pym takes Hope and Lang to visit estranged former partner Bill Foster, who gives them a way to locate the lab. This supports the meeting/seeking-help beat. Exact room, figures, clothing, props and framing are interpretive.",
+      "eventMapMembership": "CONFIRMED",
+      "panelEmpty": true,
+      "existingArtworkFound": false,
+      "providerSafetyHoldRecord": "NONE found; not provider clearance.",
+      "otherHardHoldRecord": "NONE found in generation-holds.json or cinematic/blocked-scenes.json.",
+      "preflightOutcome": "PASS_FOR_PROVISIONAL_INTERPRETIVE_ART",
+      "generationRequest": "COMPLETED; candidate visually inspected and provisionally accepted",
+      "rights": "UNVERIFIED",
+      "founderApproval": "NONE",
+      "visualPolicyVersion": "R16",
+      "visualRestrictions": [
+        "No national flags or symbols",
+        "No logos or insignia",
+        "No actor likeness or copied exact character design",
+        "No readable text"
+      ],
+      "imagePath": "LOREVERSE_RELEASE_01/artwork/w20-4-hank-seeks-bill-r1.png",
+      "imageSha256": "ef7f0f27d5c7f8deeb74e6eb7e04cea6b150a799e98524c76c9a0a80857865b0",
+      "visualReview": "PASS_PROVISIONAL_INTERPRETIVE_ART"
+    }
+  ]
+}

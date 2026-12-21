@@ -1,0 +1,46 @@
+{
+  "batchId": "R16-PREFLIGHT-73",
+  "checkedAtUtc": "2026-12-21T14:58:12Z",
+  "sourceRevision": "5f086175413655589504583997bdec0219f1cd1b",
+  "releaseIndexSha256": "2f5220a5ac67f457437d56311bf11c52633e3f845243fdf1ebff60bbfc5004e8",
+  "purpose": "Source, event membership, restrictions and empty-panel preflight for w2-9/1.",
+  "records": [
+    {
+      "eventId": "w2-9",
+      "panelId": "w2-9/1",
+      "sourceDetail": "Abomination attacks Harlem",
+      "sourceDetailSha256": "5c9c585cb3dc94138fb9beec2163007b86f368ccee0c49dce82b49d1bd094460",
+      "sourceUrl": "https://en.wikipedia.org/wiki/The_Incredible_Hulk_(film)#Plot",
+      "eventMapMembership": "CONFIRMED",
+      "panelEmpty": true,
+      "existingArtworkFound": false,
+      "providerSafetyHoldRecord": "NONE found; absence is not provider clearance.",
+      "otherHardHoldRecord": "NONE found in generation holds, source clarifications, source audit exceptions or blocked scenes.",
+      "sourceEvidenceSummary": "The cited plot says the Abomination rampages through Harlem. It supports the creature attack and Harlem context but not a particular street, landmark, sequence of impacts, injuries or exact creature design.",
+      "preflightOutcome": "PASS_FOR_PROVISIONAL_INTERPRETIVE_ART",
+      "visualPolicyVersion": "R16",
+      "visualRestrictions": [
+        "No national flags or symbols",
+        "No actor likeness or copied exact film creature design",
+        "No visible casualties, injury, blood or gore",
+        "No weapons or readable text",
+        "No identifiable landmark or asserted exact block"
+      ],
+      "rights": "UNVERIFIED",
+      "founderApproval": "NONE",
+      "reservationStatus": "MAPPED_PROVISIONAL",
+      "revalidatedReleaseIndexSha256BeforeMapping": "2f5220a5ac67f457437d56311bf11c52633e3f845243fdf1ebff60bbfc5004e8",
+      "revalidatedAtUtc": "2026-12-21T14:59:37Z",
+      "imagePath": "LOREVERSE_RELEASE_01/artwork/w2-9-abomination-harlem-r1.png",
+      "imageSha256": "2f0a68a8a5eda1a852c4e84f9df87dd42a38eb1fcc43e02026d4d0c998a93ad3",
+      "candidateHistory": [
+        {
+          "path": "LOREVERSE_RELEASE_01/artwork/w2-9-abomination-harlem-r1.png",
+          "sha256": "2f0a68a8a5eda1a852c4e84f9df87dd42a38eb1fcc43e02026d4d0c998a93ad3",
+          "decision": "ACCEPT_PROVISIONAL_INTERPRETIVE_ART",
+          "reason": "Source-compatible non-graphic rampage anchor with generic location and creature design."
+        }
+      ]
+    }
+  ]
+}

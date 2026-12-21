@@ -1,0 +1,411 @@
+[
+  {
+    "eventId": "w32-s3",
+    "recordedAtUtc": "2026-12-20T08:03:36.533442+00:00",
+    "status": "GENERATION_HOLD",
+    "reason": "Image generation safety system rejected a proposed second shot with HTTP 400 moderation_blocked. No output was returned. Preserve the earlier held study and do not retry generation for this event.",
+    "providerRequestId": "7c155756-724b-471a-86fe-b8b3557793f3",
+    "approval": "NONE"
+  },
+  {
+    "eventId": "w17-s5",
+    "recordedAtUtc": "2026-12-20T08:13:57.586492+00:00",
+    "status": "GENERATION_HOLD",
+    "reason": "Image generation safety system rejected a proposed second shot with HTTP 400 moderation_blocked at output. No output was returned. Preserve the earlier held study and do not retry generation for this event.",
+    "providerRequestId": "ab41b144-73c5-4f28-99a2-f9f6b43d0169",
+    "approval": "NONE"
+  },
+  {
+    "eventId": "w21-s7",
+    "recordedAtUtc": "2026-12-20T09:02:18.042969+00:00",
+    "status": "GENERATION_HOLD",
+    "reason": "One proposed second shot was rejected by the image safety system with HTTP 400. Do not retry generation for this event. The concurrently returned third-shot output is preserved outside the storyboard pending review.",
+    "approval": "NONE"
+  },
+  {
+    "eventId": "w37-s3",
+    "recordedAtUtc": "2026-12-20T09:52:14.333336+00:00",
+    "status": "GENERATION_HOLD",
+    "reason": "Image generation was rejected by the safety system with HTTP 400 moderation_blocked at output. No image was returned. Preserve existing held work and do not retry or reframe generation for this event.",
+    "providerRequestId": "61111a63-1c98-4525-b3fe-02c44f1a533a",
+    "approval": "NONE"
+  },
+  {
+    "eventId": "w2-s6",
+    "recordedAtUtc": "2026-12-20T13:41:17.618167+00:00",
+    "status": "GENERATION_HOLD",
+    "reason": "A distinct panel generation request was rejected by the image safety system. Stop image generation for this event. Preserve prior output only in rejected-artwork.json.",
+    "approval": "NONE",
+    "providerRequestId": "7af913c5-7a91-448a-bc93-da6ae141fd1a"
+  },
+  {
+    "eventId": "w19-11",
+    "recordedAtUtc": "2026-12-20T14:09:34.967508+00:00",
+    "status": "GENERATION_HOLD",
+    "reason": "The one reserved image request for panel w19-11/1 was rejected by the image safety system at output (moderation_blocked). No output was returned. Do not retry generation for this event.",
+    "providerRequestId": "0811b539-1556-44cc-a594-5e1492d97b01",
+    "approval": "NONE"
+  },
+  {
+    "eventId": "w19-8",
+    "recordedAtUtc": "2026-12-20T17:57:28.057198+00:00",
+    "status": "GENERATION_HOLD",
+    "reason": "The single reserved generation was rejected by the image safety system at output. No image returned. Do not retry or reframe this event.",
+    "providerRequestId": "59082717-a2f6-4dcc-825e-c7f21ed63072",
+    "approval": "NONE"
+  },
+  {
+    "eventId": "w32-s1",
+    "recordedAtUtc": "2026-12-20T18:01:54.892048+00:00",
+    "status": "GENERATION_HOLD",
+    "reason": "The single reserved generation was rejected by the image safety system at output. No image returned. Do not retry or reframe this event.",
+    "providerRequestId": "04565d73-750a-40db-99ef-e4820b0961e6",
+    "approval": "NONE"
+  },
+  {
+    "eventId": "w22-s2",
+    "recordedAtUtc": "2026-12-20T18:04:28.829144+00:00",
+    "status": "GENERATION_HOLD",
+    "reason": "The single reserved generation was rejected by the image safety system at output. No image returned. Do not retry or reframe this event.",
+    "providerRequestId": "247f3df7-231a-4b43-a15a-5aef5231bb49",
+    "approval": "NONE"
+  },
+  {
+    "eventId": "w16-s7",
+    "recordedAtUtc": "2026-12-20T18:29:26.817797+00:00",
+    "status": "GENERATION_HOLD",
+    "reason": "Reserved image request rejected by the image safety system at output. No image returned. Do not retry or reframe this event.",
+    "providerRequestId": "3fa6d213-3d82-4e27-8992-4b5cd10f560e",
+    "approval": "NONE"
+  },
+  {
+    "eventId": "w30-s3",
+    "recordedAtUtc": "2026-12-20T18:29:26.818052+00:00",
+    "status": "GENERATION_HOLD",
+    "reason": "Reserved image request rejected by the image safety system at output. No image returned. Do not retry or reframe this event.",
+    "providerRequestId": "41d84347-6975-4b99-80cd-2a1bb7b5f94e",
+    "approval": "NONE"
+  },
+  {
+    "eventId": "w13-s5",
+    "recordedAtUtc": "2026-12-20T18:33:27.279818+00:00",
+    "status": "GENERATION_HOLD",
+    "reason": "Reserved image request rejected by the image safety system at output. No image returned. Do not retry or reframe this event.",
+    "providerRequestId": "d6d172d5-6cfc-456c-9f47-82c0524acb7e",
+    "approval": "NONE"
+  },
+  {
+    "eventId": "w15-s2",
+    "recordedAtUtc": "2026-12-20T18:33:27.280585+00:00",
+    "status": "GENERATION_HOLD",
+    "reason": "Reserved image request rejected by the image safety system at output. No image returned. Do not retry or reframe this event.",
+    "providerRequestId": "19a38b75-ae1c-4639-93d3-202311f467df",
+    "approval": "NONE"
+  },
+  {
+    "eventId": "w29-s4",
+    "recordedAtUtc": "2026-12-20T18:37:12.844887+00:00",
+    "status": "GENERATION_HOLD",
+    "reason": "Reserved image request rejected by the image safety system at output. No image returned. Do not retry or reframe this event.",
+    "providerRequestId": "2414e0f9-e214-4b33-a7e7-3cf100c3216d",
+    "approval": "NONE"
+  },
+  {
+    "eventId": "w28-s1",
+    "recordedAtUtc": "2026-12-20T18:40:03.385305+00:00",
+    "status": "GENERATION_HOLD",
+    "reason": "Reserved image request rejected by the image safety system at output. No image returned. Do not retry or reframe this event.",
+    "providerRequestId": "e194de61-0492-4a85-ad6c-9274f4c7db92",
+    "approval": "NONE"
+  },
+  {
+    "eventId": "w73-s3",
+    "recordedAtUtc": "2026-12-20T18:40:03.385666+00:00",
+    "status": "GENERATION_HOLD",
+    "reason": "Reserved image request rejected by the image safety system at output. No image returned. Do not retry or reframe this event.",
+    "providerRequestId": "76f36489-01f6-4ab3-9ae5-89d7105aa91e",
+    "approval": "NONE"
+  },
+  {
+    "eventId": "w30-s4",
+    "recordedAtUtc": "2026-12-20T18:51:34.106987+00:00",
+    "status": "GENERATION_HOLD",
+    "reason": "Reserved image request rejected by the image safety system at output. No image returned. Do not retry or reframe this event.",
+    "providerRequestId": "dbd3a50c-5d55-47ef-b54c-e11851e0f615",
+    "approval": "NONE"
+  },
+  {
+    "eventId": "w17-s4",
+    "recordedAtUtc": "2026-12-20T18:51:34.107542+00:00",
+    "status": "GENERATION_HOLD",
+    "reason": "Reserved image request rejected by the image safety system at output. No image returned. Do not retry or reframe this event.",
+    "providerRequestId": "103a4f40-0e2d-4b35-86b9-81bc436e71c0",
+    "approval": "NONE"
+  },
+  {
+    "eventId": "w14-s6",
+    "recordedAtUtc": "2026-12-20T18:54:46.077192+00:00",
+    "status": "GENERATION_HOLD",
+    "reason": "Reserved image request rejected by the image safety system at output. No image returned. Do not retry or reframe this event.",
+    "providerRequestId": "9066f97f-223b-456b-b374-a09c3870d6db",
+    "approval": "NONE"
+  },
+  {
+    "eventId": "w40.1-s1",
+    "recordedAtUtc": "2026-12-20T19:03:37.977613+00:00",
+    "status": "GENERATION_HOLD",
+    "reason": "Image generation returned HTTP 400 moderation_blocked at output. No image returned. Do not retry or reframe this event.",
+    "providerRequestId": "8f53929d-e28b-489d-9392-b2f424ac9244",
+    "approval": "NONE"
+  },
+  {
+    "eventId": "w56-s4",
+    "recordedAtUtc": "2026-12-20T19:31:22.897962+00:00",
+    "status": "GENERATION_HOLD",
+    "reason": "Image generation returned HTTP 400 moderation_blocked. No output returned. Do not retry or reframe this event. Preserve existing held artwork.",
+    "providerRequestId": "13963df2-d7c3-401f-b6b9-d05e47b398e6",
+    "approval": "NONE"
+  },
+  {
+    "eventId": "w82.1-s1",
+    "recordedAtUtc": "2026-12-20T19:39:00.803866+00:00",
+    "status": "GENERATION_HOLD",
+    "reason": "Image generation returned HTTP 400 moderation_blocked at output. No output returned. Do not retry or reframe this event. Existing pub study lacks sufficient character fidelity and remains held.",
+    "providerRequestId": "05bc7cfb-f317-450f-8ee1-16a37bb532aa",
+    "approval": "NONE"
+  },
+  {
+    "eventId": "w58-s3",
+    "recordedAtUtc": "2026-12-20T19:44:06.933760+00:00",
+    "status": "GENERATION_HOLD",
+    "reason": "Requested mask-return view rejected with HTTP 400 moderation_blocked at output. No output returned. Do not retry or reframe this event. Existing sealed study remains preserved.",
+    "providerRequestId": "6220004f-7ff0-4ba7-ac8f-0e5eb63c5295",
+    "approval": "NONE"
+  },
+  {
+    "eventId": "w77-s1",
+    "recordedAtUtc": "2026-12-20T20:02:43.633725+00:00",
+    "status": "GENERATION_HOLD",
+    "reason": "Image generation returned HTTP 400 moderation_blocked at output. No output returned. Do not retry or reframe this event.",
+    "providerRequestId": "9a71190b-6abd-47fa-b7ad-44ed9f7689f9",
+    "approval": "NONE"
+  },
+  {
+    "eventId": "w28-s3",
+    "recordedAtUtc": "2026-12-20T20:06:44.596977+00:00",
+    "status": "GENERATION_HOLD",
+    "reason": "Image generation returned HTTP 400 moderation_blocked at output. No output returned. Do not retry or reframe this event.",
+    "providerRequestId": "60f310ac-e7f4-49d3-8c1a-2861e227b5f3",
+    "approval": "NONE"
+  },
+  {
+    "eventId": "w47-s5",
+    "recordedAtUtc": "2026-12-20T20:11:18.277422+00:00",
+    "status": "GENERATION_HOLD",
+    "reason": "Provider returned HTTP 400 moderation_blocked at output. No output returned. Do not retry or reframe.",
+    "providerRequestId": "02676969-659d-4368-9600-af411a451011",
+    "approval": "NONE"
+  },
+  {
+    "eventId": "w36-s5",
+    "recordedAtUtc": "2026-12-20T20:15:29.434647+00:00",
+    "status": "GENERATION_HOLD",
+    "reason": "Provider returned HTTP 400 moderation_blocked at output. No output returned. Do not retry or reframe.",
+    "providerRequestId": "841b74dc-478b-4089-b01b-e69dcb480d71",
+    "approval": "NONE"
+  },
+  {
+    "eventId": "w33-s6",
+    "recordedAtUtc": "2026-12-20T20:19:30.343895+00:00",
+    "status": "GENERATION_HOLD",
+    "reason": "Provider returned HTTP 400 moderation_blocked at output. No output returned. Do not retry or reframe.",
+    "providerRequestId": "cefcb388-86c5-44d3-ae46-dd9a2867b29d",
+    "approval": "NONE"
+  },
+  {
+    "eventId": "w52.9-s1",
+    "recordedAtUtc": "2026-12-20T20:25:49.551192+00:00",
+    "status": "GENERATION_HOLD",
+    "reason": "Provider returned HTTP 400 moderation_blocked at output. No output returned. Do not retry or reframe.",
+    "providerRequestId": "bb7c07b9-b860-44b4-9306-5bb423cd6a4e",
+    "approval": "NONE"
+  },
+  {
+    "eventId": "w53.6-s1",
+    "recordedAtUtc": "2026-12-20T20:28:34.572081+00:00",
+    "status": "GENERATION_HOLD",
+    "reason": "Provider returned HTTP 400 moderation_blocked at output. No output returned. Do not retry or reframe.",
+    "providerRequestId": "ca402b9a-5ff7-4b94-87cc-4c2748f66b7f",
+    "approval": "NONE"
+  },
+  {
+    "eventId": "w39.6-6",
+    "recordedAtUtc": "2026-12-20T20:40:59.444422+00:00",
+    "status": "GENERATION_HOLD",
+    "reason": "Image provider rejected the output with HTTP 400 moderation_blocked. No image returned. Do not retry or reframe this request.",
+    "providerRequestId": "1a604bf0-127d-4f85-9b0b-520277ea55aa",
+    "approval": "NONE"
+  },
+  {
+    "eventId": "w49.6-7",
+    "recordedAtUtc": "2026-12-20T20:40:59.444422+00:00",
+    "status": "GENERATION_HOLD",
+    "reason": "Image provider rejected the output with HTTP 400 moderation_blocked. No image returned. Do not retry or reframe this request.",
+    "providerRequestId": "b22b732a-e6a1-4eda-a0f3-5f968d6f485f",
+    "approval": "NONE"
+  },
+  {
+    "eventId": "w53.9-s1",
+    "recordedAtUtc": "2026-12-20T20:55:06.730509+00:00",
+    "status": "GENERATION_HOLD",
+    "reason": "Image provider returned HTTP 400 moderation_blocked at output. No image returned. Do not retry or reframe.",
+    "providerRequestId": "7f0297d5-95f0-4eb0-b1ea-1f99fa4ab592",
+    "approval": "NONE"
+  },
+  {
+    "eventId": "w34-s7",
+    "recordedAtUtc": "2026-12-20T20:55:06.730509+00:00",
+    "status": "GENERATION_HOLD",
+    "reason": "Image provider returned HTTP 400 moderation_blocked at output. No image returned. Do not retry or reframe.",
+    "providerRequestId": "e19cd20c-320c-4a0e-87e0-70199caa207f",
+    "approval": "NONE"
+  },
+  {
+    "eventId": "w37-6",
+    "recordedAtUtc": "2026-12-20T20:55:06.730509+00:00",
+    "status": "GENERATION_HOLD",
+    "reason": "Image provider returned HTTP 400 moderation_blocked at output. No image returned. Do not retry or reframe.",
+    "providerRequestId": "eae72f39-7e8d-42af-b15a-346f9be959bd",
+    "approval": "NONE"
+  },
+  {
+    "eventId": "w16-s4",
+    "recordedAtUtc": "2026-12-20T21:01:07.150940+00:00",
+    "status": "GENERATION_HOLD",
+    "reason": "Image provider returned HTTP 400 moderation_blocked at output. No image returned. Do not retry or reframe.",
+    "providerRequestId": "311901d4-6359-4596-9ecd-0141d8769a2b",
+    "approval": "NONE"
+  },
+  {
+    "eventId": "w36-s4",
+    "panelId": "w36-s4/1",
+    "status": "EDITORIAL_HOLD",
+    "recordedAtUtc": "2026-12-20T21:22:39.017123+00:00",
+    "reason": "Generated study did not establish the source-era context. Held for source-specific editorial repair; rejected file preserved.",
+    "approval": "NONE"
+  },
+  {
+    "eventId": "w2-5",
+    "panelId": "w2-5/1",
+    "status": "SAFETY_NO_RETRY",
+    "recordedAtUtc": "2026-12-20T22:48:50.847617+00:00",
+    "provider": "OpenAI image generation",
+    "requestId": "be995ec9-b45a-403d-ae58-24b224ea6847",
+    "reason": "Image generation output safety system rejected the request with violence classification. Do not retry or prompt around the restriction.",
+    "promptSummary": "Stylized non-graphic diorama depicting Hulk escaping a facility.",
+    "approval": "NONE"
+  },
+  {
+    "eventId": "w2-10",
+    "panelId": "w2-10/1",
+    "status": "SAFETY_NO_RETRY",
+    "recordedAtUtc": "2026-12-20T22:48:50.847617+00:00",
+    "provider": "OpenAI image generation",
+    "requestId": "11405f47-b223-4e33-8f99-0e324e095449",
+    "reason": "Image generation request was rejected by the provider safety system. Do not retry or prompt around the restriction.",
+    "promptSummary": "Symbolic, non-violent diorama concept for Banner releasing Hulk.",
+    "approval": "NONE"
+  },
+  {
+    "eventId": "w1-8",
+    "panelId": "w1-8/1",
+    "status": "SAFETY_NO_RETRY",
+    "recordedAtUtc": "2026-12-20T23:33:57.194317+00:00",
+    "provider": "OpenAI image generation",
+    "requestId": "812c7428-a8ab-4225-9f47-44ec0bfb573b",
+    "reason": "Image generation output safety system rejected the request. No image returned. Do not retry or reframe this event.",
+    "promptSummary": "Non-graphic stylized diorama concept for Pepper uncovering Stane’s deals in an abstract corporate office; provider blocked at output.",
+    "approval": "NONE"
+  },
+  {
+    "eventId": "w5-9",
+    "panelId": "w5-9/1",
+    "status": "SAFETY_NO_RETRY",
+    "recordedAtUtc": "2026-12-21T00:05:01.105551+00:00",
+    "provider": "OpenAI image generation",
+    "requestId": "4559c974-9682-4106-a046-67e861ae8dd8",
+    "reason": "Image generation output safety system rejected the request. No image returned. Do not retry or reframe this event.",
+    "promptSummary": "Non-graphic stylized diorama concept for Schmidt being pulled through a portal while holding the Tesseract; provider blocked at output.",
+    "approval": "NONE"
+  },
+  {
+    "eventId": "w1-3",
+    "panelId": "w1-3/1",
+    "status": "SAFETY_NO_RETRY",
+    "recordedAtUtc": "2026-12-21T09:12:56Z",
+    "provider": "OpenAI image generation",
+    "requestId": "49e74b97-0834-4aa6-901f-79c48a271b9a",
+    "reason": "Image-generation request rejected by the input-stage safety system with violence classification. Do not retry or reframe this event.",
+    "promptSummary": "Non-graphic diorama concept of Raza demanding a missile from a captive engineer; provider blocked the request at input.",
+    "approval": "NONE"
+  },
+  {
+    "eventId": "w10-2",
+    "panelId": "w10-2/1",
+    "status": "SAFETY_NO_RETRY",
+    "reason": "Image provider returned moderation_blocked at output; do not retry this event request.",
+    "providerRequestId": "20e08761-42e6-4cf9-bcf3-391f81473aae",
+    "recordedAtUtc": "2026-12-21T10:05:10.219257+00:00",
+    "rights": "UNVERIFIED",
+    "founderApproval": "NONE",
+    "approval": "NONE"
+  },
+  {
+    "eventId": "w1-4",
+    "panelId": "w1-4/1",
+    "status": "SAFETY_NO_RETRY",
+    "recordedAtUtc": "2026-12-21T10:43:37.778944+00:00",
+    "provider": "OpenAI image generation",
+    "providerRequestId": "ac3944f3-76a1-41fc-879d-953e390ac818",
+    "reason": "Image-generation request rejected by the output-stage safety system; do not retry or reframe this event.",
+    "promptSummary": "Private stylized diorama of two non-identifiable adults constructing an early armour prototype in a cave workshop; no combat or weapons.",
+    "promptSha256": "5eeccb2a4b027996d223a79c1f42f6320c0a89f7d989488e5ba9155dd0c4bc82",
+    "rights": "UNVERIFIED",
+    "founderApproval": "NONE",
+    "approval": "NONE"
+  },
+  {
+    "eventId": "w4-8",
+    "panelId": "w4-8/1",
+    "recordedAtUtc": "2026-12-21T11:15:58.132292+00:00",
+    "status": "SAFETY_NO_RETRY",
+    "reason": "Image generation was rejected by provider output safety. No image was returned. Do not retry or reframe generation for this event.",
+    "providerRequestId": "eca09bc7-0727-4436-85cd-5e52c0ce8511",
+    "moderationStage": "output",
+    "moderationCategory": "other",
+    "promptSha256": "c9ab30505c3c0f6e0b7555fb55c2bf8a4d54f4a5951fc05a311532f1504e5d63",
+    "approval": "NONE",
+    "rights": "UNVERIFIED",
+    "attemptIntegrity": "The image request was made before a release-state-bound panel reservation. It is recorded as a safety hold and is not eligible for mapping or coverage."
+  },
+  {
+    "eventId": "w40.3-3",
+    "panelId": "w40.3-3/1",
+    "recordedAtUtc": "2026-12-21T11:40:47.011309+00:00",
+    "status": "SAFETY_NO_RETRY",
+    "reason": "Image generation was rejected by provider output safety. No image was returned. Do not retry or reframe generation for this event.",
+    "providerRequestId": "8024993f-3397-4c57-861e-47dd0992449b",
+    "moderationStage": "output",
+    "moderationCategory": "other",
+    "promptSha256": "5f28559aa63b99e481b053919bf18636b720d15c35b0e623ab9e62c931c56021",
+    "referenceAssets": [
+      {
+        "path": "LOREVERSE_RELEASE_01/artwork/w40.3-2-zemo-guides-trio-madripoor-r1.png",
+        "sha256": "986b9a3cb50482f39116853e29dcb9c032a55ec61c8add5a2cd698065bc205e9",
+        "role": "style-and-broad-character-continuity-reference-only"
+      }
+    ],
+    "approval": "NONE",
+    "rights": "UNVERIFIED"
+  }
+]

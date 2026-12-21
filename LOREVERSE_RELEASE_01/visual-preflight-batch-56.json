@@ -1,0 +1,37 @@
+{
+  "batchId": "R16-PREFLIGHT-56",
+  "checkedAtUtc": "2026-12-21T13:27:37Z",
+  "sourceRevision": "5f086175413655589504583997bdec0219f1cd1b",
+  "releaseIndexSha256": "c9db30783bfa285086e057e9d0b0adb6386c13de498c238f1ddcb596fb86af7d",
+  "purpose": "Individual source, panel and restriction preflight for w16-4/1, an empty panel with no existing candidate.",
+  "records": [
+    {
+      "eventId": "w16-4",
+      "panelId": "w16-4/1",
+      "sourceDetail": "The ferry splits",
+      "sourceDetailSha256": "32a493fca2b7f5d1f746dfaaa49e90e05eec5d6f01018a7583e6e127e4586b72",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Spider-Man:_Homecoming#Plot",
+      "sourceEvidenceSummary": "The cited Spider-Man: Homecoming plot states that Toomes escapes while a malfunctioning weapon tears the Staten Island Ferry in half. This supports the central split-ferry beat. Ferry layout, colors, lighting, water, cutaway and framing are interpretive; the image shows no people or injury.",
+      "eventMapMembership": "CONFIRMED",
+      "panelEmpty": true,
+      "existingArtworkFound": false,
+      "providerSafetyHoldRecord": "NONE found for this event; not provider clearance.",
+      "otherHardHoldRecord": "NONE found in generation-holds.json or cinematic/blocked-scenes.json.",
+      "preflightOutcome": "PASS_FOR_PROVISIONAL_INTERPRETIVE_ART",
+      "generationRequest": "COMPLETED; candidate visually inspected and provisionally accepted",
+      "rights": "UNVERIFIED",
+      "founderApproval": "NONE",
+      "visualPolicyVersion": "R16",
+      "visualRestrictions": [
+        "No national flags or symbols",
+        "No logos or faction insignia",
+        "No actor likeness or copied exact vehicle design",
+        "No people in danger or graphic harm",
+        "No readable text"
+      ],
+      "imagePath": "LOREVERSE_RELEASE_01/artwork/w16-4-ferry-splits-r1.png",
+      "imageSha256": "f7c08a1a7f369c83b668c1d10e6fe0ca31d163af0897692f393b3155d78fa8ae",
+      "visualReview": "PASS_PROVISIONAL_INTERPRETIVE_ART"
+    }
+  ]
+}

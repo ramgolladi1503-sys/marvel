@@ -1,0 +1,37 @@
+{
+  "batchId": "R16-PREFLIGHT-47",
+  "checkedAtUtc": "2026-12-21T12:40:08.717466+00:00",
+  "sourceRevision": "5f086175413655589504583997bdec0219f1cd1b",
+  "releaseIndexSha256": "a5a5d58d00113c0f8225714ad4ef217e9b49cf8ea0307991cda6e3aa220b5f43",
+  "purpose": "Individual R16 preflight for the target-identification beat; no exact HUD or physical staging is asserted.",
+  "records": [
+    {
+      "eventId": "w1-s4",
+      "panelId": "w1-s4/1",
+      "sourceDetail": "Tony identifies hostile targets among civilians",
+      "sourceDetailSha256": "d790e537f2f3b0640cedeaf5aae2a4198aa6e2cc9951adc9e4547fecfc223a73",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Iron_Man_(2008_film)#Plot",
+      "sourceEvidenceSummary": "The narrative event record states “Tony identifies hostile targets among civilians.” Its R15 source pointer is the Iron Man plot page. Only the event beat itself is treated as canonical; the interface and staging remain interpretive.",
+      "eventMapMembership": "CONFIRMED",
+      "panelEmpty": true,
+      "existingArtworkFound": false,
+      "providerSafetyHoldRecord": "NONE found for this event; not provider clearance.",
+      "otherHardHoldRecord": "NONE found in generation-holds.json, cinematic/blocked-scenes.json or source_audit_policy event exceptions.",
+      "preflightOutcome": "PASS_FOR_PROVISIONAL_INTERPRETIVE_ART",
+      "generationRequest": "COMPLETED; candidate visually inspected and provisionally accepted",
+      "rights": "UNVERIFIED",
+      "founderApproval": "NONE",
+      "visualPolicyVersion": "R16",
+      "visualRestrictions": [
+        "No national flags or symbols",
+        "No actor likeness",
+        "No weapons, attacks, injuries or targeting of identifiable real people",
+        "No readable interface text, logos or insignia",
+        "Target indicators are interpretive and do not claim an exact canonical interface"
+      ],
+      "imagePath": "LOREVERSE_RELEASE_01/artwork/w1-s4-tony-identifies-hostile-targets-r1.png",
+      "imageSha256": "2e6d58cd5a8c65c5eae8b9c6d0c04f51cbc2756376dcc902bec67d78ee8459cb",
+      "visualReview": "PASS_PROVISIONAL_INTERPRETIVE_ART"
+    }
+  ]
+}

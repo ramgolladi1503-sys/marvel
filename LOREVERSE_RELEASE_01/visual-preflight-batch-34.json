@@ -1,0 +1,32 @@
+{
+  "batchId": "R16-PREFLIGHT-34",
+  "checkedAtUtc": "2026-12-21T11:33:23.541125+00:00",
+  "sourceRevision": "5f086175413655589504583997bdec0219f1cd1b",
+  "releaseIndexSha256": "986c10bb71b24681078b13628c5ad90778864d2283901535e4da3f63311b4217",
+  "purpose": "Single-event R16 source, panel and restriction preflight for a source-supported group transition.",
+  "records": [
+    {
+      "eventId": "w40.3-2",
+      "panelId": "w40.3-2/1",
+      "sourceDetail": "Zemo guides them into Madripoor",
+      "sourceDetailSha256": "06467652d8695a3f9b94f2fd2782fc81bdc343509c131b63d86b870421db8ed7",
+      "sourceUrl": "https://en.wikipedia.org/wiki/The_Falcon_and_the_Winter_Soldier#Episodes",
+      "sourceEvidenceSummary": "The episode summary states that Zemo offers to help and the trio travel to Madripoor. This supports the destination and group movement, but not the precise route, street design, composition or lighting. The image must not depict later attacks or other events.",
+      "r16Scope": true,
+      "panelEmpty": true,
+      "existingArtworkFound": false,
+      "providerSafetyHoldRecord": "NONE found for this event; not provider clearance.",
+      "otherHardHoldRecord": "NONE found in generation-holds.json, cinematic/blocked-scenes.json or source_audit_policy event exceptions.",
+      "preflightOutcome": "PASS_FOR_PROVISIONAL_INTERPRETIVE_ART",
+      "generationRequest": "IMAGE_RETURNED, visually inspected, accepted and mapped to w40.3-2/1.",
+      "rights": "UNVERIFIED",
+      "founderApproval": "NONE",
+      "visualPolicyVersion": "R16",
+      "imagePath": "LOREVERSE_RELEASE_01/artwork/w40.3-2-zemo-guides-trio-madripoor-r1.png",
+      "imageSha256": "986b9a3cb50482f39116853e29dcb9c032a55ec61c8add5a2cd698065bc205e9",
+      "visualReview": "ACCEPT_PROVISIONAL_ANCHOR",
+      "referenceImage": "LOREVERSE_RELEASE_01/artwork/w40.2-7-partners-seek-zemo-r1.png",
+      "referenceImageSha256": "48235b8fbd62341d3b359ed24fad774f7707dbabbb7cfe776934dc7459b043b2"
+    }
+  ]
+}

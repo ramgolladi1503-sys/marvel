@@ -1,0 +1,37 @@
+{
+  "batchId": "R16-PREFLIGHT-51",
+  "checkedAtUtc": "2026-12-21T13:04:33.271342+00:00",
+  "sourceRevision": "5f086175413655589504583997bdec0219f1cd1b",
+  "releaseIndexSha256": "962b65134850ba8185111d86d67ae0aa8c2abd5aab00fc0b504a53c180591cbc",
+  "purpose": "Individual source and restriction preflight for w8-s5, an empty first panel with no existing candidate.",
+  "records": [
+    {
+      "eventId": "w8-s5",
+      "panelId": "w8-s5/1",
+      "sourceDetail": "Loki stages a betrayal",
+      "sourceDetailSha256": "54a7f35d37639193fe446ed7bba8ea9c6a609b082a6eb6b050de58443a6bac79",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Thor:_The_Dark_World#Plot",
+      "sourceEvidenceSummary": "The cited plot states that Loki uses an illusion to trick Malekith into drawing the Aether out of Foster. That supports the deception beat. The specific illusion appearance, staging and environment geometry are interpretive.",
+      "eventMapMembership": "CONFIRMED",
+      "panelEmpty": true,
+      "existingArtworkFound": false,
+      "providerSafetyHoldRecord": "NONE found for this event; not provider clearance.",
+      "otherHardHoldRecord": "NONE found in generation-holds.json, cinematic/blocked-scenes.json or source_audit_policy event exceptions.",
+      "preflightOutcome": "PASS_FOR_PROVISIONAL_INTERPRETIVE_ART",
+      "generationRequest": "COMPLETED; candidate visually inspected and provisionally accepted",
+      "rights": "UNVERIFIED",
+      "founderApproval": "NONE",
+      "visualPolicyVersion": "R16",
+      "visualRestrictions": [
+        "No national flags or symbols",
+        "No logos or faction insignia",
+        "No actor likeness or copied exact costume",
+        "No impact, injury, blood or gore",
+        "No readable text"
+      ],
+      "imagePath": "LOREVERSE_RELEASE_01/artwork/w8-s5-loki-stages-betrayal-r1.png",
+      "imageSha256": "05f49dc172331a312f2a8495c1c2fea2ef421ea4c6257dea1a037df7230b30e4",
+      "visualReview": "PASS_PROVISIONAL_INTERPRETIVE_ART"
+    }
+  ]
+}

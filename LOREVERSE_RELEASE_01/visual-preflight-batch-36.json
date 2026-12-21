@@ -1,0 +1,39 @@
+{
+  "batchId": "R16-PREFLIGHT-36",
+  "checkedAtUtc": "2026-12-21T11:47:04.140866+00:00",
+  "sourceRevision": "5f086175413655589504583997bdec0219f1cd1b",
+  "releaseIndexSha256": "2593eaf818955f541961fdff488c8e22a7e3bec25c6db20a6fbe38cf71978358",
+  "purpose": "Individual R16 source, panel and restriction preflight for one source-supported, non-graphic object-destruction beat.",
+  "records": [
+    {
+      "eventId": "w40.4-3",
+      "panelId": "w40.4-3/1",
+      "sourceDetail": "Zemo destroys serum vials",
+      "sourceDetailSha256": "f27bb00631b23a34cb82ea67b6d90a6ee189a68ce3e33157230519cf32042384",
+      "sourceUrl": "https://en.wikipedia.org/wiki/The_Falcon_and_the_Winter_Soldier#Episodes",
+      "sourceEvidenceSummary": "The cited episode synopsis states Zemo destroys most of the serum before Walker apprehends him, while Walker secretly takes the last vial. This supports a scene of Zemo breaking some vials. The art must not depict the later apprehension, Walker taking a vial, bodily harm, or imply that every vial is destroyed. Exact location, bottle design, lighting, costume and camera are not established by the synopsis and will remain interpretive.",
+      "r16Scope": true,
+      "panelEmpty": true,
+      "existingArtworkFound": false,
+      "providerSafetyHoldRecord": "NONE found for this event; not provider clearance.",
+      "otherHardHoldRecord": "NONE found in generation-holds.json, cinematic/blocked-scenes.json or cinematic/source_audit_policy.json event exceptions.",
+      "preflightOutcome": "PASS_FOR_PROVISIONAL_INTERPRETIVE_ART",
+      "generationRequest": "IMAGE_RETURNED, visually inspected, accepted and mapped to w40.4-3/1.",
+      "rights": "UNVERIFIED",
+      "founderApproval": "NONE",
+      "visualPolicyVersion": "R16",
+      "visualRestrictions": [
+        "No national flags",
+        "No graphic injury or bodily harm",
+        "No readable labels or logos",
+        "Do not depict apprehension or Walker taking the final vial",
+        "No claim of exact canonical location, costume or frame"
+      ],
+      "imagePath": "LOREVERSE_RELEASE_01/artwork/w40.4-3-zemo-destroys-serum-vials-r1.png",
+      "imageSha256": "ab9e964f880fcc07efc3d8fc216dcce10f6ffd916f745b03f3399450973e0ac5",
+      "visualReview": "ACCEPT_PROVISIONAL_ANCHOR",
+      "observation": "A non-identifiable man leans across a worktable and sweeps serum vials aside; one vial is visibly shattered and several others are in motion. The action reads as destruction of serum vials. The floating circular diorama platform is visible. No flags, readable labels, injury, arrest or second person taking a vial is shown.",
+      "limitations": "The room, shelves, props, bottle design, clothing, figure appearance, staging and lighting are interpretive. The source supports destruction of most vials, but also states that one vial remains and Walker secretly takes it; this image shows only some vials being destroyed and does not depict the later apprehension or theft. The figure is intentionally non-identifiable. Rights remain unverified; founder approval none."
+    }
+  ]
+}

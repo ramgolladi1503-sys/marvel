@@ -1,0 +1,29 @@
+{
+  "batchId": "R16-PREFLIGHT-35",
+  "checkedAtUtc": "2026-12-21T11:38:46.077067+00:00",
+  "sourceRevision": "5f086175413655589504583997bdec0219f1cd1b",
+  "releaseIndexSha256": "502199d0ca671490e530e2fc49e78f7696555797bc2b6109f41da22effbfee82",
+  "purpose": "Single-event source and restriction preflight: show Sharon directing the trio toward Nagel’s lab, without inventing the discovery method or depicting a later meeting.",
+  "records": [
+    {
+      "eventId": "w40.3-3",
+      "panelId": "w40.3-3/1",
+      "sourceDetail": "Sharon locates Nagel",
+      "sourceDetailSha256": "16a8f51adfa141d03fa6333edd518d75127fa266de6943aeb4b8ed51ab297d5b",
+      "sourceUrl": "https://en.wikipedia.org/wiki/The_Falcon_and_the_Winter_Soldier#Episodes",
+      "sourceEvidenceSummary": "The episode summary states that Sharon saves the trio and directs them to Nagel’s lab. This supports the lead/location discovery, not the exact method, street layout, or a face-to-face meeting with Nagel. The image will show Sharon directing the group toward an unmarked lab entrance; later events are excluded.",
+      "r16Scope": true,
+      "panelEmpty": true,
+      "existingArtworkFound": false,
+      "providerSafetyHoldRecord": "NONE found for this event; not provider clearance.",
+      "otherHardHoldRecord": "NONE found in generation-holds.json, cinematic/blocked-scenes.json or source_audit_policy event exceptions.",
+      "preflightOutcome": "PASS_FOR_PROVISIONAL_INTERPRETIVE_ART",
+      "generationRequest": "PROVIDER_SAFETY_BLOCKED_OUTPUT; no image returned; SAFETY_NO_RETRY.",
+      "rights": "UNVERIFIED",
+      "founderApproval": "NONE",
+      "visualPolicyVersion": "R16",
+      "providerRequestId": "8024993f-3397-4c57-861e-47dd0992449b",
+      "imageReturned": false
+    }
+  ]
+}

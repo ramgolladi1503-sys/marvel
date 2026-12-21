@@ -1,0 +1,68 @@
+{
+  "batchId": "R16-GENERATED-IMAGE-REVIEW-56",
+  "reviewedAtUtc": "2026-12-21T18:11:10Z",
+  "preflightBatch": "LOREVERSE_RELEASE_01/visual-preflight-batch-80.json",
+  "scope": "Nine image-generation calls occurred across the prior parallel save attempt and batch-56 workstreams. Three saved images received local review and two were accepted (w24-7, w23-s5); two saved images were held for likeness review (w24-2, w23-9). Four returned outputs were not materialized (first w17-10 response, two w25-2 responses, one w25-7 response); no hash or review is claimed for them. The second w17-10 response was saved and accepted in batch 55. No safety-blocked request was retried.",
+  "acceptedAsProvisionalAnchors": [
+    {
+      "eventId": "w24-7",
+      "panelId": "w24-7/1",
+      "path": "docs/preproduction/cinematic-art/r16-batch56/diorama/w24-7.png",
+      "sha256": "4de0eebfad1d49a2f5d51f0a81c0d7ecf26d3601663b2c4c6b3d1ef366b297d5",
+      "decision": "ACCEPT_PROVISIONAL_ANCHOR",
+      "prompt": "Cinematic 3D digital diorama for the source-supported story beat “Alexei leads them to Melina.” Show three anonymous adult travelers on a quiet forest path: a broad older guide gestures toward a modest distant cabin while two adult companions follow, making the lead-and-follow action clear. Generic faces and clothing; exact identities, forest and cabin staging are interpretive. Floating circular cutaway platform, crisp cyan and gold luminous rim, smooth sculpted forms, dramatic cyan/gold studio rim lighting, pure solid #050811 background, centered, sharp focus. No flags, national symbols, logos, readable text, watermark, recognizable likeness, weapons, violence or injury.",
+      "reviewStatus": "LOCALLY_VISUALLY_REVIEWED",
+      "rights": "UNVERIFIED",
+      "approval": "NONE"
+    },
+    {
+      "eventId": "w23-s5",
+      "panelId": "w23-s5/1",
+      "path": "docs/preproduction/cinematic-art/r16-batch56/diorama/w23-s5.png",
+      "sha256": "41341fb7f1ac469fd1f1200118f8beb375dbd24a0417c4aa92d671a3b89a9cf1",
+      "decision": "ACCEPT_PROVISIONAL_ANCHOR",
+      "prompt": "One cinematic 3D digital diorama for the source-supported event “Illusions conceal an approaching train.” Show an anonymous masked young adult figure on a generic city railway platform as a false wall of luminous illusion fragments parts to reveal the looming outline and headlights of an approaching train behind it. Keep the train and concealment action clear, no collision or injury. Do not reproduce an exact film frame, actor likeness, recognizable costume, franchise icon, or verified location. No flags, national symbols, logos, readable text, watermark or UI lettering. Floating circular cutaway platform with cyan and gold rim edges, smooth sculpted geometry, dramatic cyan/gold studio lighting, pure solid #050811 background, centered composition, sharp focus, premium 3D diorama UI aesthetic.",
+      "reviewStatus": "LOCALLY_VISUALLY_REVIEWED",
+      "rights": "UNVERIFIED",
+      "approval": "NONE"
+    }
+  ],
+  "heldCandidates": [
+    {
+      "eventId": "w24-2",
+      "path": "docs/preproduction/cinematic-art/r16-batch56/diorama/w24-2.png",
+      "sha256": "cb88df07984b9af569ebce470e34452f8db400273cde99b467273973de1b4ed9",
+      "decision": "HOLD_POTENTIAL_LIKENESS",
+      "observation": "Two close-up faces are visible; no flags, text or logos. Antidote-recovery beat is legible but likeness risk is unresolved."
+    },
+    {
+      "eventId": "w23-9",
+      "path": "docs/preproduction/cinematic-art/r16-batch56/diorama/w23-9.png",
+      "sha256": "1cb1fb19ed493014eec546c005b78f5a6eddd7846e0af60f6cfe3a3ea30745ef",
+      "decision": "HOLD_POTENTIAL_LIKENESS",
+      "observation": "A partly visible face and superhero-like suit silhouette are present; control-recovery action reads broadly but likeness/identity is unresolved."
+    }
+  ],
+  "notMaterialized": [
+    {
+      "eventId": "w17-10",
+      "decision": "NOT_REVIEWABLE_NO_LOCAL_FILE",
+      "attempts": 1,
+      "reason": "Initial parallel response data was lost after shell argv-length failure; a separate later image was saved and accepted, so this output was not used."
+    },
+    {
+      "eventId": "w25-2",
+      "decision": "NOT_REVIEWABLE_NO_LOCAL_FILE",
+      "attempts": 2,
+      "reason": "Two generation responses were returned but neither data URL was saved; no image hash exists. No further attempt in this cycle."
+    },
+    {
+      "eventId": "w25-7",
+      "decision": "NOT_REVIEWABLE_NO_LOCAL_FILE",
+      "attempts": 1,
+      "reason": "One generation response was returned but the data URL was not saved; no image hash exists. No further attempt in this cycle."
+    }
+  ],
+  "approval": "NONE",
+  "rights": "UNVERIFIED"
+}

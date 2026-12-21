@@ -1,0 +1,66 @@
+{
+  "batchId": "R16-PREFLIGHT-68",
+  "checkedAtUtc": "2026-12-21T14:33:30Z",
+  "sourceRevision": "5f086175413655589504583997bdec0219f1cd1b",
+  "releaseIndexSha256": "012099c5bc6d2e5a1b22dff5f22ecf66da78f63e139bb0d61dc74679ec16d592",
+  "purpose": "Individual source, existing-art and restriction preflight for w1-9/1.",
+  "records": [
+    {
+      "eventId": "w1-9",
+      "panelId": "w1-9/1",
+      "sourceDetail": "Stane steals the reactor",
+      "sourceDetailSha256": "bba87cf4a6f994c2aa898a319915b78a51f25023a8e57aef1f946907cdadfd1e",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Iron_Man_(2008_film)#Plot",
+      "sourceEvidenceSummary": "The cited plot says Stane enters Stark’s home, stuns him, steals the reactor from Stark’s chest, and leaves him to die. This supports the theft action and relationship. Exact room layout, clothing, faces and reactor design are not specified.",
+      "eventMapMembership": "CONFIRMED",
+      "panelEmpty": true,
+      "existingArtworkFound": true,
+      "existingCandidate": {
+        "path": "docs/preproduction/cinematic-art/generated-20261218-stark-refill-a/diorama/w1-9-isolated-reactor-artifact.png",
+        "sha256": "a5974965786efe39edeed10bdc1e791eae395eb6e6f59df329af3e950933f579",
+        "decision": "EXCLUDE",
+        "reason": "Existing image shows only an isolated illuminated device and does not show Stane or the theft."
+      },
+      "providerSafetyHoldRecord": "NONE found for w1-9; absence is not provider clearance.",
+      "otherHardHoldRecord": "NONE found in generation-holds.json, source-clarifications.json, source_audit_policy.json eventExceptions, or cinematic/blocked-scenes.json.",
+      "preflightOutcome": "PASS_FOR_PROVISIONAL_INTERPRETIVE_ART",
+      "generationRequest": "Three candidates: first rejected for hooded intruder-like staging; second rejected for unsupported tactical clothing on the victim; third corrected the clothing and was visually accepted.",
+      "rights": "UNVERIFIED",
+      "founderApproval": "NONE",
+      "visualPolicyVersion": "R16",
+      "visualRestrictions": [
+        "No national flags or symbols",
+        "No logos or insignia",
+        "No actor likeness or copied exact costume design",
+        "No exact reactor design claim",
+        "No weapons, injury, blood or gore",
+        "No readable text"
+      ],
+      "revalidatedReleaseIndexSha256BeforeMapping": "225e1b3775e48792ebe7ddb74c72201c0400a499bb528009e4e0710d7eee7c13",
+      "revalidatedAtUtc": "2026-12-21T14:38:28Z",
+      "candidateHistory": [
+        {
+          "path": "LOREVERSE_RELEASE_01/artwork/rejected/w1-9-candidate-01.png",
+          "sha256": "05634efbabd55369f11282241c76ca059d55d28efa56f50e11fc0ca34aed1793",
+          "decision": "REJECT",
+          "reason": "Hooded remover read as unrelated intruder."
+        },
+        {
+          "path": "LOREVERSE_RELEASE_01/artwork/rejected/w1-9-candidate-02.png",
+          "sha256": "3eed7072a1c716923a4bd21d1873cc5fd93325454942026c52eb44ce83276db4",
+          "decision": "REJECT",
+          "reason": "Victim remained in unsupported tactical clothing."
+        },
+        {
+          "path": "LOREVERSE_RELEASE_01/artwork/w1-9-stane-steals-reactor-r1.png",
+          "sha256": "d05a472efaca046e9b4eff780c152bcd438c0880a7dee1ca2cd6080f6e5a6d7e",
+          "decision": "ACCEPT_PROVISIONAL_INTERPRETIVE_ART",
+          "reason": "The removal of a small glowing device from a fully clothed figure is clearly visible; staging is generic."
+        }
+      ],
+      "imagePath": "LOREVERSE_RELEASE_01/artwork/w1-9-stane-steals-reactor-r1.png",
+      "imageSha256": "d05a472efaca046e9b4eff780c152bcd438c0880a7dee1ca2cd6080f6e5a6d7e",
+      "visualReview": "PASS_PROVISIONAL_INTERPRETIVE_ART"
+    }
+  ]
+}

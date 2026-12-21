@@ -1,0 +1,60 @@
+{
+  "batchId": "R16-PREFLIGHT-71",
+  "checkedAtUtc": "2026-12-21T14:45:06Z",
+  "sourceRevision": "5f086175413655589504583997bdec0219f1cd1b",
+  "releaseIndexSha256": "670b091c4abff3a80ae5d3bdf0bd7d11eae3a8388f3d0eb194a0fdddc99095c8",
+  "purpose": "Source, exact event membership, existing-art, restrictions and empty-panel preflight for one provisional interpretive anchor.",
+  "records": [
+    {
+      "eventId": "w1-s2",
+      "panelId": "w1-s2/1",
+      "sourceDetail": "Pepper replaces Tony’s chest device",
+      "sourceDetailSha256": "859d06495baf9c6ffff35ed6af9ef7ed475c2e2ae66c7847107fb0f25412c4a4",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Iron_Man_(2008_film)#Plot",
+      "eventMapMembership": "CONFIRMED",
+      "panelEmpty": true,
+      "existingArtworkFound": true,
+      "existingCandidate": {
+        "path": "docs/preproduction/cinematic-art/generated-20261218-stark-refill-b/diorama/w1-s2-chest-device-exchange.png",
+        "sha256": "8244aaeb7dbd299d3efaa9dc51f17b2d59f8a96cca1158220af04f85d82e38a6",
+        "decision": "EXCLUDE",
+        "reason": "The standing figure does not establish Pepper and the requested event exchange."
+      },
+      "providerSafetyHoldRecord": "NONE found; absence is not provider clearance.",
+      "otherHardHoldRecord": "NONE found in generation holds, source clarifications, source audit exceptions or blocked scenes.",
+      "sourceEvidenceSummary": "The cited plot says Pepper places Tony’s original reactor inside a small glass showcase after Tony builds a more powerful reactor. This supports the device handoff/display action, not exact case design, faces or staging.",
+      "preflightOutcome": "PASS_FOR_PROVISIONAL_INTERPRETIVE_ART",
+      "visualPolicyVersion": "R16",
+      "visualRestrictions": [
+        "No national flags or symbols",
+        "No logos or insignia",
+        "No actor likeness or copied exact costume design",
+        "No exact reactor design claim",
+        "No surgery, injury, blood or gore",
+        "No readable text"
+      ],
+      "rights": "UNVERIFIED",
+      "founderApproval": "NONE",
+      "reservationStatus": "MAPPED_PROVISIONAL",
+      "generationRequest": "One image generated and one targeted edit to remove facial identity cues. Initial render preserved as rejected candidate.",
+      "revalidatedReleaseIndexSha256BeforeMapping": "670b091c4abff3a80ae5d3bdf0bd7d11eae3a8388f3d0eb194a0fdddc99095c8",
+      "revalidatedAtUtc": "2026-12-21T14:47:09Z",
+      "candidateHistory": [
+        {
+          "path": "LOREVERSE_RELEASE_01/artwork/rejected/w1-s2-candidate-01-identifiable-faces.png",
+          "sha256": "084a9661c84dd36646d30bc7a4d7105d45c7f1bbc8cc6bcc889edb8877131719",
+          "decision": "REJECT",
+          "reason": "Faces could imply actor likeness."
+        },
+        {
+          "path": "LOREVERSE_RELEASE_01/artwork/w1-s2-pepper-showcases-reactor-r1.png",
+          "sha256": "bc697fe23583b230e4ee2380bbca9ff32dbbdf23be18bbe70418764c918cc47c",
+          "decision": "ACCEPT_PROVISIONAL_INTERPRETIVE_ART",
+          "reason": "Featureless figures and clear device-to-showcase action."
+        }
+      ],
+      "imagePath": "LOREVERSE_RELEASE_01/artwork/w1-s2-pepper-showcases-reactor-r1.png",
+      "imageSha256": "bc697fe23583b230e4ee2380bbca9ff32dbbdf23be18bbe70418764c918cc47c"
+    }
+  ]
+}

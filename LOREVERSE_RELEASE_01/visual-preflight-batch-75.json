@@ -1,0 +1,46 @@
+{
+  "batchId": "R16-PREFLIGHT-75",
+  "checkedAtUtc": "2026-12-21T15:07:20Z",
+  "sourceRevision": "5f086175413655589504583997bdec0219f1cd1b",
+  "releaseIndexSha256": "f9921073471b9143ff35bb612e6f4d05deaa53edc4b8ae817ab1cbba1d086bf6",
+  "purpose": "Source, event-map, safety restriction and empty-panel preflight for w6-6/1.",
+  "records": [
+    {
+      "eventId": "w6-6",
+      "panelId": "w6-6/1",
+      "sourceDetail": "Loki kills Coulson",
+      "sourceDetailSha256": "0b0a4ef1a49257a2014689a01dfed7f28681ea2bbd61d7a68ff29b752153a23f",
+      "sourceUrl": "https://en.wikipedia.org/wiki/The_Avengers_(2012_film)#Plot",
+      "eventMapMembership": "CONFIRMED",
+      "panelEmpty": true,
+      "existingArtworkFound": false,
+      "providerSafetyHoldRecord": "NONE found; absence is not provider clearance.",
+      "otherHardHoldRecord": "NONE found in generation holds, source clarifications, source audit exceptions or blocked scenes.",
+      "sourceEvidenceSummary": "The cited plot says Loki fatally wounds Coulson and escapes. This supports the lethal attack and consequence; exact room layout, clothing, faces, impact details and weapon framing are not specified in the plot summary.",
+      "preflightOutcome": "PASS_FOR_PROVISIONAL_INTERPRETIVE_ART",
+      "visualPolicyVersion": "R16",
+      "visualRestrictions": [
+        "No flags or national symbols",
+        "No actor likeness or copied exact costume design",
+        "No visible wound, blood or gore",
+        "No weapon contact or graphic impact",
+        "No readable text or logos"
+      ],
+      "rights": "UNVERIFIED",
+      "founderApproval": "NONE",
+      "reservationStatus": "MAPPED_PROVISIONAL",
+      "revalidatedReleaseIndexSha256BeforeMapping": "f9921073471b9143ff35bb612e6f4d05deaa53edc4b8ae817ab1cbba1d086bf6",
+      "revalidatedAtUtc": "2026-12-21T15:08:47Z",
+      "imagePath": "LOREVERSE_RELEASE_01/artwork/w6-6-loki-coulson-aftermath-r1.png",
+      "imageSha256": "47efc7e8b813ed35b556a0ee0de0e60a2065b2f91978398996126c925c04e023",
+      "candidateHistory": [
+        {
+          "path": "LOREVERSE_RELEASE_01/artwork/w6-6-loki-coulson-aftermath-r1.png",
+          "sha256": "47efc7e8b813ed35b556a0ee0de0e60a2065b2f91978398996126c925c04e023",
+          "decision": "ACCEPT_PROVISIONAL_INTERPRETIVE_ART",
+          "reason": "Non-graphic aftermath illustrates source-supported death without impact depiction."
+        }
+      ]
+    }
+  ]
+}

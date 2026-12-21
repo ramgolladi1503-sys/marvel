@@ -1,0 +1,61 @@
+{
+  "batchId": "R16-VISUAL-23",
+  "completedAtUtc": "2026-12-21T07:46:02.456781+00:00",
+  "sourceRevision": "5f086175413655589504583997bdec0219f1cd1b",
+  "startingAnchors": 362,
+  "endingAnchors": 363,
+  "eventsAdded": [
+    "w13-s1"
+  ],
+  "existingImageReview": {
+    "eventId": "w13-s1",
+    "path": "docs/preproduction/cinematic-art/stark/diorama/w13-s1-horizontal.png",
+    "sha256": "8127b18ddbf395848269aa01571335559c75fd76577c083860b93c4603f4564d",
+    "decision": "NOT_ANCHOR_DIGITAL_CUE_MISSING",
+    "observation": "A viewer watches two people on a stage; no digital/holographic treatment is visible.",
+    "reason": "The event is a digital memory revisit. This image does not make the digital action legible and remains preserved as comparison-only."
+  },
+  "generatedAndAccepted": [
+    {
+      "eventId": "w13-s1",
+      "panelId": "w13-s1/1",
+      "path": "LOREVERSE_RELEASE_01/artwork/w13-s1-r16-provisional-r1.png",
+      "sha256": "156229082c91a7ccb129d4371fa1a584e1abfba0dae9a8c1703d8766050cae42",
+      "visualReview": "Back-view viewer faces two translucent holographic parents; digital projection and source beat are visible. No actor likeness, text, logo or flag is asserted/visible.",
+      "source": "https://www.slashfilm.com/932444/captain-america-civil-war-was-all-setup-for-a-single-scene/",
+      "rights": "UNVERIFIED",
+      "approval": "NONE"
+    }
+  ],
+  "coverage": {
+    "distinctAnchors": 363,
+    "totalEvents": 2139,
+    "distinctAnchorImages": 363,
+    "panelAssociationsBefore": 2586,
+    "panelAssociationsAfter": 2587,
+    "totalPanelSlots": 6417
+  },
+  "throughput": {
+    "existingImagesReviewed": 1,
+    "existingImagesAccepted": 0,
+    "newImagesGenerated": 1,
+    "newImagesAccepted": 1,
+    "imagegenToolSeconds": 31.5,
+    "endToEndElapsed": "NOT_INDEPENDENTLY_MEASURED"
+  },
+  "failedImages": 0,
+  "continuityIssues": 0,
+  "validation": {
+    "eventAnchors": "PASS_VERIFIED (363; 363 distinct images)",
+    "release": "PASS (3,686 files checked; 0 errors)",
+    "contactSheets": "PASS (202)",
+    "navigation": "PASS (205 paths; 2,139 reachable)",
+    "browser": "PASS (221 gates; w13-s1 image loaded)"
+  },
+  "authority": {
+    "approval": "NONE",
+    "rights": "UNVERIFIED",
+    "repositoryB": "UNCHANGED",
+    "push": "NOT_PERFORMED"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "batchId": "R16-PREFLIGHT-37",
+  "checkedAtUtc": "2026-12-21T11:50:34.237766+00:00",
+  "sourceRevision": "5f086175413655589504583997bdec0219f1cd1b",
+  "releaseIndexSha256": "30ff53146a31373cc6f2c9ce393572ef015c8f55efa2174a3a9c52d7b2947187",
+  "purpose": "Individual R16 preflight for the separate source-supported action of concealing the remaining serum vial.",
+  "records": [
+    {
+      "eventId": "w40.4-4",
+      "panelId": "w40.4-4/1",
+      "sourceDetail": "Walker pockets the survivor",
+      "sourceDetailSha256": "13ee3bfbfdd82e52a1b79830d27d936ef2447d3a56a930683e22f1e2cee0a31e",
+      "sourceUrl": "https://en.wikipedia.org/wiki/The_Falcon_and_the_Winter_Soldier#Episodes",
+      "sourceEvidenceSummary": "The same episode synopsis says Walker secretly takes the last vial after Zemo destroys most of the serum. This supports the single action of concealing one surviving vial. Exact clothing, room, bottle shape, hand pose and framing are interpretive. Do not depict the prior vial destruction as happening simultaneously, nor any later fight or outcome.",
+      "r16Scope": true,
+      "panelEmpty": true,
+      "existingArtworkFound": false,
+      "providerSafetyHoldRecord": "NONE found for this event; not provider clearance.",
+      "otherHardHoldRecord": "NONE found in generation-holds.json or cinematic/blocked-scenes.json.",
+      "preflightOutcome": "PASS_FOR_PROVISIONAL_INTERPRETIVE_ART",
+      "generationRequest": "IMAGE_RETURNED, visually inspected, accepted and mapped to w40.4-4/1.",
+      "rights": "UNVERIFIED",
+      "founderApproval": "NONE",
+      "visualPolicyVersion": "R16",
+      "visualRestrictions": [
+        "No national flags or symbols",
+        "No readable labels or logos",
+        "No weapons or bodily harm",
+        "Do not depict other characters or later events",
+        "Do not assert exact canonical wardrobe, set or prop design"
+      ],
+      "imagePath": "LOREVERSE_RELEASE_01/artwork/w40.4-4-walker-pockets-surviving-vial-r1.png",
+      "imageSha256": "2903f760595c9b7c7833a36712e85c171ce383808abd33dc2613a3b05c360a46",
+      "visualReview": "ACCEPT_PROVISIONAL_ANCHOR",
+      "observation": "A face-cropped non-identifiable figure slides a clear vial into an inner coat pocket; broken empty vials remain on the table behind. The pocketing action is clear. No flags, labels, injury, arrest or other people appear; the entire circular diorama platform is visible.",
+      "limitations": "The clothing, room, tabletop props, vial shape, staging and lighting are interpretive. The episode summary supports Walker secretly taking the last vial after Zemo destroys most of the serum; the image shows that separate action, not the later fight or outcome. Face is excluded to avoid implying actor likeness. A decorative table textile is generic and does not represent a flag or national symbol. Rights remain unverified; founder approval none."
+    }
+  ]
+}

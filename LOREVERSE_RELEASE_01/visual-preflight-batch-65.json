@@ -1,0 +1,37 @@
+{
+  "batchId": "R16-PREFLIGHT-65",
+  "checkedAtUtc": "2026-12-21T14:06:15Z",
+  "sourceRevision": "5f086175413655589504583997bdec0219f1cd1b",
+  "releaseIndexSha256": "020bd992ecea38eab2adac88d34eced8e4b857f0a8c8f17c1152166fbeee435d",
+  "purpose": "Individual source and restriction preflight for w2-4/1, empty panel with no candidate.",
+  "records": [
+    {
+      "eventId": "w2-4",
+      "panelId": "w2-4/1",
+      "sourceDetail": "Blonsky raids the factory",
+      "sourceDetailSha256": "6c6ce71a99fe36408b41a7272a618107270e7179c089d9c3de3b2d56a4b0ad92",
+      "sourceUrl": "https://en.wikipedia.org/wiki/The_Incredible_Hulk_(film)#Plot",
+      "sourceEvidenceSummary": "The cited plot states Banner is working at a bottling factory in Rio and Ross sends a special-forces team led by Blonsky to capture him. It supports the factory setting and capture-team arrival; exact team size, clothing, layout and staging are not specified.",
+      "eventMapMembership": "CONFIRMED",
+      "panelEmpty": true,
+      "existingArtworkFound": false,
+      "providerSafetyHoldRecord": "NONE found for w2-4; absence is not provider clearance.",
+      "otherHardHoldRecord": "NONE found in generation-holds.json, source-clarifications.json or cinematic/blocked-scenes.json.",
+      "preflightOutcome": "PASS_FOR_PROVISIONAL_INTERPRETIVE_ART",
+      "generationRequest": "Completed after the recorded R16 preflight; visually inspected and provisionally accepted.",
+      "rights": "UNVERIFIED",
+      "founderApproval": "NONE",
+      "visualPolicyVersion": "R16",
+      "visualRestrictions": [
+        "No national flags or symbols",
+        "No logos or insignia",
+        "No actor likeness or copied exact character design",
+        "No weapons, combat or injury",
+        "No readable text"
+      ],
+      "imagePath": "LOREVERSE_RELEASE_01/artwork/w2-4-blonsky-factory-entry-r1.png",
+      "imageSha256": "16a1d2491ae4fd739b757e7ed9d7fc5e5f07a1da177a7274338aebbd319dc56b",
+      "visualReview": "PASS_PROVISIONAL_INTERPRETIVE_ART"
+    }
+  ]
+}

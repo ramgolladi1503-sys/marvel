@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "batch": "generated-candidate-review-17",
+  "eventId": "w39.7-7",
+  "sourceDetail": "Agatha reveals herself",
+  "sourceDetailSha256": "df91599ab054c850fa479313c727b104759e818c2010ca8d42805d15bfc49280",
+  "reviewedAtUtc": "2026-12-21T01:43:29.862656+00:00",
+  "reviewer": "Codex local visual inspection",
+  "records": [
+    {
+      "path": "LOREVERSE_RELEASE_01/artwork/rejected/w39.7-7-actor-likeness-r1.png",
+      "sha256": "835df3b7b5e3bb52c1cdec3e04b45e290cf833805bf2e881a830de24132b82a0",
+      "decision": "REJECT",
+      "visibleEvidence": "One woman in purple/violet magic; corrected version is shown from behind with face fully hidden.",
+      "limitations": "The face strongly resembles the actor associated with the character; actor likeness is not authorized.",
+      "visuallyInspected": true,
+      "flagReview": "PASS",
+      "rights": "UNVERIFIED",
+      "founderApproval": "NONE"
+    },
+    {
+      "path": "LOREVERSE_RELEASE_01/artwork/review-hold/w39.7-7-vague-reveal-r1.png",
+      "sha256": "c4a856d657810d6008d6620aef14908de5f38fbfdecbcf665e5d7788bf82062e",
+      "decision": "HOLD",
+      "visibleEvidence": "One woman in purple/violet magic; corrected version is shown from behind with face fully hidden.",
+      "limitations": "Face is obscured, but the image shows a generic violet-magic woman rather than a legible identity-reveal action.",
+      "visuallyInspected": true,
+      "flagReview": "PASS",
+      "rights": "UNVERIFIED",
+      "founderApproval": "NONE"
+    }
+  ]
+}

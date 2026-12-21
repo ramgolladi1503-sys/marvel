@@ -1,0 +1,37 @@
+{
+  "batchId": "R16-PREFLIGHT-50",
+  "checkedAtUtc": "2026-12-21T12:58:29.910917+00:00",
+  "sourceRevision": "5f086175413655589504583997bdec0219f1cd1b",
+  "releaseIndexSha256": "8b45ddc7e10c1d09e258d445ad4249bf04fa7b907492a791c79a7c76101d104a",
+  "purpose": "Individual source and restriction preflight for w4-10, an empty first panel with no existing candidate.",
+  "records": [
+    {
+      "eventId": "w4-10",
+      "panelId": "w4-10/1",
+      "sourceDetail": "Loki falls",
+      "sourceDetailSha256": "b28c360c1ca6435cdfea38b0bfed3cbf222e91ee89b1d0473d283933d1d112b6",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Thor_(film)#Plot",
+      "sourceEvidenceSummary": "The cited plot says that after Thor destroys the Bifröst Bridge and Odin rejects Loki’s pleas for approval, Loki allows himself to fall into the resulting abyss. This supports the fall beat; later survival is not depicted here, and the precise staging is interpretive.",
+      "eventMapMembership": "CONFIRMED",
+      "panelEmpty": true,
+      "existingArtworkFound": false,
+      "providerSafetyHoldRecord": "NONE found for this event; not provider clearance.",
+      "otherHardHoldRecord": "NONE found in generation-holds.json, cinematic/blocked-scenes.json or source_audit_policy event exceptions.",
+      "preflightOutcome": "PASS_FOR_PROVISIONAL_INTERPRETIVE_ART",
+      "generationRequest": "COMPLETED; candidate visually inspected and provisionally accepted",
+      "rights": "UNVERIFIED",
+      "founderApproval": "NONE",
+      "visualPolicyVersion": "R16",
+      "visualRestrictions": [
+        "No national flags or symbols",
+        "No logos or faction insignia",
+        "No actor likeness or copied exact costume",
+        "No impact, injury, blood or gore",
+        "No readable text"
+      ],
+      "imagePath": "LOREVERSE_RELEASE_01/artwork/w4-10-loki-falls-r1.png",
+      "imageSha256": "ca292e2d36619a424af37cf5d0575e1be60baf208cd470b7c8c2b5b59c6637bc",
+      "visualReview": "PASS_PROVISIONAL_INTERPRETIVE_ART"
+    }
+  ]
+}

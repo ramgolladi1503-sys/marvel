@@ -1,0 +1,208 @@
+{
+  "batchId": "R16-EXISTING-ART-REVIEW-50",
+  "reviewedAtUtc": "2026-12-21T16:54:08+00:00",
+  "scope": "Twenty-one unanchored source-contract candidates were assessed. Four visual matches were accepted provisionally; other candidates remain held because their central action/identity was absent or ambiguous. No generation or replacement.",
+  "records": [
+    {
+      "eventId": "w22-6",
+      "panelId": "w22-6/1",
+      "path": "docs/preproduction/cinematic-art/generated-20261215/diorama/w22-6.png",
+      "sha256": "1ab048dbda8a2deb5f4bba8be57b802a15b5557c262f1625569d65ec7d3e1b14",
+      "decision": "ACCEPT_PROVISIONAL_ANCHOR",
+      "observation": "Loki holds the cube while stepping through a glowing portal; the escape action and artifact are clear. The image does not assert a chronology outside the named escaped-Loki branch.",
+      "limitations": "Portal design, costume, exact artifact appearance, identity/likeness and staging are interpretive; timeline remains the second-visit escaped-Loki branch; rights unverified.",
+      "reviewer": "Codex local visual review",
+      "priorSkippedReview": "reviews-round3-part0.json"
+    },
+    {
+      "eventId": "w22-s3",
+      "panelId": "w22-s3/1",
+      "path": "docs/preproduction/cinematic-art/generated-20261215/diorama/w22-s3.png",
+      "sha256": "3935039f9230ad774444cfbeccf315b0573dcd11dfeaa4dfc6b8c2b7c109016d",
+      "decision": "ACCEPT_PROVISIONAL_ANCHOR",
+      "observation": "A child puts on an oversized helmet in a cabin-like room, clearly representing Morgan trying the helmet. The environment and likeness remain interpretive.",
+      "limitations": "Cabin layout, helmet design, identity/likeness and exact staging are interpretive; rights unverified.",
+      "reviewer": "Parallel visual reviewer group C",
+      "priorSkippedReview": "reviews-round3-part0.json"
+    },
+    {
+      "eventId": "w27-s1",
+      "panelId": "w27-s1/1",
+      "path": "docs/preproduction/cinematic-art/reviewed-20261217-navigation/diorama/w27-s1-d4bbfb93bd.png",
+      "sha256": "d4bbfb93bd65730beaabb45ce5ab64c2c8af773a48b2bd9ed9e77b69b3a4f856",
+      "decision": "ACCEPT_PROVISIONAL_ANCHOR",
+      "observation": "A man catches a brick thrown into an apartment interior. The central catch action is clear; identity and exact room details remain interpretive.",
+      "limitations": "Identity/likeness, apartment layout, brick appearance and exact blocking are interpretive; rights unverified.",
+      "reviewer": "Parallel visual reviewer group C",
+      "priorSkippedReview": "reviews-round3-part0.json"
+    },
+    {
+      "eventId": "w30-s1",
+      "panelId": "w30-s1/1",
+      "path": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w30-s1.png",
+      "sha256": "d5e983dcb1501b87d282980ebca146333188728b69e05eb47086be9f7bbabf7e",
+      "decision": "ACCEPT_PROVISIONAL_ANCHOR",
+      "observation": "A woman works at a laboratory desk beside a prominent hourglass, communicating Shuri racing a deadline. The hourglass and exact lab design are interpretive.",
+      "limitations": "Hourglass, laboratory layout, identity/likeness and exact timing are interpretive; rights unverified.",
+      "reviewer": "Codex local visual review",
+      "priorSkippedReview": "reviews-round3-part0.json"
+    }
+  ],
+  "heldCandidates": [
+    {
+      "eventId": "w11-10",
+      "decision": "HOLD_VISUAL_MISMATCH_OR_AMBIGUITY",
+      "reason": "Shows two figures on a terrace, not Pietro shielding Clint.",
+      "path": "docs/preproduction/cinematic-art/stark/diorama/w11-10-horizontal.png",
+      "sha256": "4574eb59870f86b03ac1cc57f78410138436a5f883d5491f1ba7e43222a043f5",
+      "sourceDetail": "Pietro shields Clint",
+      "priorReviewRecord": "reviews-round3-part0.json"
+    },
+    {
+      "eventId": "w11-s6",
+      "decision": "HOLD_VISUAL_MISMATCH_OR_AMBIGUITY",
+      "reason": "Two figures talk in a lab; the hammer handoff is not visible.",
+      "path": "docs/preproduction/cinematic-art/stark/diorama/w11-s6-horizontal.png",
+      "sha256": "9a0830f936f39f0a3aeffa0e87ee1d27feb13af91aaa1107ec4dd50f710d9a80",
+      "sourceDetail": "Vision hands Thor his hammer",
+      "priorReviewRecord": "reviews-round3-part0.json"
+    },
+    {
+      "eventId": "w14-s4",
+      "decision": "HOLD_VISUAL_MISMATCH_OR_AMBIGUITY",
+      "reason": "Two figures converse; no portal or route home is visible.",
+      "path": "docs/preproduction/cinematic-art/stark/diorama/w14-s4-horizontal.png",
+      "sha256": "05a57bc9638f14542f26a452397be50d9623d17a59b3243aa31d9ebd78435ad3",
+      "sourceDetail": "Stephen opens a route home",
+      "priorReviewRecord": "reviews-round3-part0.json"
+    },
+    {
+      "eventId": "w15-s4",
+      "decision": "HOLD_VISUAL_MISMATCH_OR_AMBIGUITY",
+      "reason": "A man and raccoon-like figure face small objects; Groot retrieving the wrong objects is unclear.",
+      "path": "docs/preproduction/cinematic-art/stark/diorama/w15-s4-horizontal.png",
+      "sha256": "484e8600fddb5541cde0f627f43ac82ee8b879d9ad42131b62225881936d62bd",
+      "sourceDetail": "Groot retrieves the wrong objects",
+      "priorReviewRecord": "reviews-round3-part0.json"
+    },
+    {
+      "eventId": "w17-9",
+      "decision": "HOLD_VISUAL_MISMATCH_OR_AMBIGUITY",
+      "reason": "Two figures on a terrace; Thor ordering Ragnarok is not visible.",
+      "path": "docs/preproduction/cinematic-art/generated-20261217/w17-9/diorama/w17-9.png",
+      "sha256": "1e0ed5447d4eac4b79a34f27bcd2d9a4b63e552a3fc61f4aa619979401ad1c42",
+      "sourceDetail": "Thor orders Ragnarok",
+      "priorReviewRecord": "reviews-round3-part0.json"
+    },
+    {
+      "eventId": "w17-11",
+      "decision": "HOLD_SOURCE_FIDELITY_REVIEW",
+      "reason": "Ruined city and lone figure show devastation but do not establish Asgard or the fall event.",
+      "path": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w17-11.png",
+      "sha256": "9c3a0ee8797d105e41d431bd9844d584c6949163430462c76b7518873057fe41",
+      "sourceDetail": "Asgard falls",
+      "priorReviewRecord": "reviews-round3-part0.json"
+    },
+    {
+      "eventId": "w17-s1",
+      "decision": "HOLD_VISUAL_MISMATCH_OR_AMBIGUITY",
+      "reason": "Two figures converse in a lab; Thor taking Surtur’s crown is not visible.",
+      "path": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w17-s1.png",
+      "sha256": "7e3a4a394b04018b119d976e127f0f8e34cd81c9751de3834a1fa49c72c5518f",
+      "sourceDetail": "Thor takes Surtur’s crown",
+      "priorReviewRecord": "reviews-round3-part0.json"
+    },
+    {
+      "eventId": "w17-s6",
+      "decision": "HOLD_VISUAL_MISMATCH_OR_AMBIGUITY",
+      "reason": "Woman near an ornate hammer; Hela dismissing a replica is not visible.",
+      "path": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w17-s6.png",
+      "sha256": "c9c518d1f64e5ca2d0468c2d9f6f818eab263c4add4ff1218bdb6524e49836a5",
+      "sourceDetail": "Hela dismisses a replica",
+      "priorReviewRecord": "reviews-round3-part0.json"
+    },
+    {
+      "eventId": "w18-s5",
+      "decision": "HOLD_VISUAL_MISMATCH_OR_AMBIGUITY",
+      "reason": "Woman presents a clipboard to a seated man; Shuri treating Ross is ambiguous.",
+      "path": "docs/preproduction/cinematic-art/generated-20261215/diorama/w18-s5.png",
+      "sha256": "367d1f9ac24b95bbcb360a4308635a0416617a4988b7c09f36b71aac536fa08b",
+      "sourceDetail": "Shuri treats Ross",
+      "priorReviewRecord": "reviews-round3-part0.json"
+    },
+    {
+      "eventId": "w19-1",
+      "decision": "HOLD_VISUAL_MISMATCH_OR_AMBIGUITY",
+      "reason": "Hand takes a blue cube; Thanos identity is not established.",
+      "path": "docs/preproduction/cinematic-art/reviewed-20261218-batch4/diorama/w19-1-7139f4ada4.png",
+      "sha256": "7139f4ada4af1c6b8b4890524e86516974bf8e99bf44dc710d299c5795ed09d4",
+      "sourceDetail": "Thanos takes the cube",
+      "priorReviewRecord": "reviews-round3-part0.json"
+    },
+    {
+      "eventId": "w20-6",
+      "decision": "HOLD_VISUAL_MISMATCH_OR_AMBIGUITY",
+      "reason": "Astronaut surveys a speculative realm; Hank entering the realm is not shown.",
+      "path": "docs/preproduction/cinematic-art/generated-20261217/w20-6/diorama/w20-6.png",
+      "sha256": "4393cb5696f6042642412aff322ab59dc257a195f4c590bcfdea245288b7b5aa",
+      "sourceDetail": "Hank enters the realm",
+      "priorReviewRecord": "reviews-round3-part0.json"
+    },
+    {
+      "eventId": "w22-9",
+      "decision": "HOLD_VISUAL_MISMATCH_OR_AMBIGUITY",
+      "reason": "Hand reaches toward a stone; Clint securing it and the narrative consequence are not established.",
+      "path": "docs/preproduction/cinematic-art/generated-20261218/w22-9/diorama/w22-9-soul-stone-aftermath.png",
+      "sha256": "8fbc1cb350a30865e068b80264329f2e90d984eb23e442fb110e6466ef28a79c",
+      "sourceDetail": "Clint secures the Stone",
+      "priorReviewRecord": "reviews-round3-part0.json"
+    },
+    {
+      "eventId": "w22-11",
+      "decision": "HOLD_VISUAL_MISMATCH_OR_AMBIGUITY",
+      "reason": "Spaceship over a planet; the missing return beat is not depicted.",
+      "path": "docs/preproduction/cinematic-art/reviewed-agent-art-w22-11-20261218/diorama/w22-11-45c2a478da.png",
+      "sha256": "45c2a478dab6c30c63fb3d8db074dc21403812ea37ec4f99035235071c4c8b45",
+      "sourceDetail": "The missing return",
+      "priorReviewRecord": "reviews-round3-part0.json"
+    },
+    {
+      "eventId": "w27-s5",
+      "decision": "HOLD_VISUAL_MISMATCH_OR_AMBIGUITY",
+      "reason": "Man stands with mechanical arms; Otto regaining control is not shown.",
+      "path": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w27-s5.png",
+      "sha256": "d5264933714fa18492a99d9c3ec553eb3b8b2927a3ba2df3c01d0c36e66452c2",
+      "sourceDetail": "Otto regains control",
+      "priorReviewRecord": "reviews-round3-part0.json"
+    },
+    {
+      "eventId": "w29-s3",
+      "decision": "HOLD_VISUAL_MISMATCH_OR_AMBIGUITY",
+      "reason": "Two figures converse; the disguise reveal is not visually legible.",
+      "path": "docs/preproduction/cinematic-art/reviewed-20261217-navigation/diorama/w29-s3-f7ddf98934.png",
+      "sha256": "f7ddf98934812d02cc3c99943937b1af0f449b2d1cd1ecc96477fe9c0e0333ff",
+      "sourceDetail": "Zeus exposes Thor’s disguise",
+      "priorReviewRecord": "reviews-round3-part0.json"
+    },
+    {
+      "eventId": "w31-s6",
+      "decision": "HOLD_VISUAL_MISMATCH_OR_AMBIGUITY",
+      "reason": "Figures in ruins; Darren turning against Kang is not visibly established.",
+      "path": "docs/preproduction/cinematic-art/reviewed-20261218-batch3/diorama/w31-s6-4109f0170a.png",
+      "sha256": "4109f0170afc5398d628a43b059ffe068abc64f9ee7b065be6839dd5112a810c",
+      "sourceDetail": "Darren turns against Kang",
+      "priorReviewRecord": "reviews-round3-part0.json"
+    },
+    {
+      "eventId": "w12-s1",
+      "decision": "HOLD_VISUAL_MISMATCH_OR_AMBIGUITY",
+      "reason": "Two men stand in a corridor; the farewell punch is absent.",
+      "path": "docs/preproduction/cinematic-art/stark/diorama/w12-s1-horizontal.png",
+      "sha256": "42506c8cd257720035e82e7cbdf82e3997999efebc08ce057f50198a4ad72dfb",
+      "sourceDetail": "Scott takes a farewell punch",
+      "priorReviewRecord": "reviews-w12-w20.json"
+    }
+  ],
+  "approval": "NONE",
+  "rights": "UNVERIFIED"
+}

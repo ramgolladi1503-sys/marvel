@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "batch": "R16-visual-production-17",
+  "preflightedAtUtc": "2026-12-21T01:38:50.729857+00:00",
+  "releaseIndexSha256": "5a49506aa0eff048974c55e42162f3fdd382d79a6f050eb50a498f858dcac36b",
+  "visualPolicyVersion": "R16",
+  "records": [
+    {
+      "eventId": "w41.5-s1",
+      "panelId": "w41.5-s1/1",
+      "sourceDetail": "Loki meets an alligator",
+      "sourceDetailSha256": "f9f55ad6892e427ffa59276d82147675a2be9b93a233e45555a197aaa14dd5b5",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Loki_season_1#Episodes",
+      "visualPolicyVersion": "R16",
+      "releaseIndexSha256": "5a49506aa0eff048974c55e42162f3fdd382d79a6f050eb50a498f858dcac36b",
+      "stateBefore": "EMPTY_UNMAPPED",
+      "existingArtwork": "NONE",
+      "providerSafety": "No matching blocked-scenes or generation-holds record; do not retry if provider blocks.",
+      "otherRestrictions": "No event exception; preserve global no-national-flags and exact-asset exclusions.",
+      "canonicalBeatCheck": "Prompt limited to event source detail; no unverified action or outcome.",
+      "status": "PASS_FOR_PROVISIONAL_INTERPRETIVE_ART",
+      "rights": "UNVERIFIED",
+      "founderApproval": "NONE",
+      "imagePath": "LOREVERSE_RELEASE_01/artwork/w41.5-s1-r16-provisional.png",
+      "imageSha256": "881b705737eabc8367a79effb15355ef0bd5f87f6079116d8b2d56a804c9ac74",
+      "visualReview": "A traveler crouches and offers an open hand toward a small horned alligator; the two meet calmly.",
+      "flagReview": "PASS",
+      "decision": "ACCEPT_PROVISIONAL_ANCHOR"
+    },
+    {
+      "eventId": "w39.7-7",
+      "panelId": "w39.7-7/1",
+      "sourceDetail": "Agatha reveals herself",
+      "sourceDetailSha256": "df91599ab054c850fa479313c727b104759e818c2010ca8d42805d15bfc49280",
+      "sourceUrl": "https://en.wikipedia.org/wiki/WandaVision#Episodes",
+      "visualPolicyVersion": "R16",
+      "releaseIndexSha256": "5a49506aa0eff048974c55e42162f3fdd382d79a6f050eb50a498f858dcac36b",
+      "stateBefore": "EMPTY_UNMAPPED",
+      "existingArtwork": "NONE",
+      "providerSafety": "No matching blocked-scenes or generation-holds record; do not retry if provider blocks.",
+      "otherRestrictions": "No event exception; preserve global no-national-flags and exact-asset exclusions.",
+      "canonicalBeatCheck": "Prompt limited to event source detail; no unverified action or outcome.",
+      "status": "PREFLIGHT_PASS_ARTWORK_NOT_ANCHORABLE",
+      "rights": "UNVERIFIED",
+      "founderApproval": "NONE",
+      "candidateAttempts": [
+        {
+          "path": "LOREVERSE_RELEASE_01/artwork/rejected/w39.7-7-actor-likeness-r1.png",
+          "sha256": "835df3b7b5e3bb52c1cdec3e04b45e290cf833805bf2e881a830de24132b82a0",
+          "decision": "REJECT",
+          "reason": "The face strongly resembles the actor associated with the character; actor likeness is not authorized."
+        },
+        {
+          "path": "LOREVERSE_RELEASE_01/artwork/review-hold/w39.7-7-vague-reveal-r1.png",
+          "sha256": "c4a856d657810d6008d6620aef14908de5f38fbfdecbcf665e5d7788bf82062e",
+          "decision": "HOLD",
+          "reason": "Face is obscured, but the image shows a generic violet-magic woman rather than a legible identity-reveal action."
+        }
+      ],
+      "decision": "HOLD_FOR_SOURCE_VISUAL_REVIEW"
+    },
+    {
+      "eventId": "w27-9",
+      "panelId": "w27-9/1",
+      "sourceDetail": "Ned finds two Peters",
+      "sourceDetailSha256": "6e7c3bb9f8cb5d99b71e01e3e363551c3a5aa898ef6b4d54fc958b69b43f1948",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Spider-Man:_No_Way_Home#Plot",
+      "visualPolicyVersion": "R16",
+      "releaseIndexSha256": "5a49506aa0eff048974c55e42162f3fdd382d79a6f050eb50a498f858dcac36b",
+      "stateBefore": "EMPTY_UNMAPPED",
+      "existingArtwork": "NONE",
+      "providerSafety": "No matching blocked-scenes or generation-holds record; do not retry if provider blocks.",
+      "otherRestrictions": "No event exception; preserve global no-national-flags and exact-asset exclusions.",
+      "canonicalBeatCheck": "Prompt limited to event source detail; no unverified action or outcome.",
+      "status": "PASS_FOR_PROVISIONAL_INTERPRETIVE_ART",
+      "rights": "UNVERIFIED",
+      "founderApproval": "NONE",
+      "imagePath": "LOREVERSE_RELEASE_01/artwork/w27-9-r16-provisional.png",
+      "imageSha256": "430629d37ae7bac880c65b510821116fffe4e435acaf17bcca1772f91e6a942b",
+      "visualReview": "A central silhouette faces two male silhouettes arriving through separate portals, clearly representing Ned finding two Peters without actor-like features.",
+      "flagReview": "PASS",
+      "decision": "ACCEPT_PROVISIONAL_ANCHOR"
+    }
+  ],
+  "globalBoundaries": {
+    "noNationalFlags": true,
+    "providerSafetyHoldsPreserved": true,
+    "exactAssetExclusionsPreserved": true,
+    "rights": "UNVERIFIED",
+    "founderApproval": "NONE"
+  }
+}

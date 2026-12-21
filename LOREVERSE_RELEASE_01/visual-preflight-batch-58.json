@@ -1,0 +1,36 @@
+{
+  "batchId": "R16-PREFLIGHT-58",
+  "checkedAtUtc": "2026-12-21T13:36:47Z",
+  "sourceRevision": "5f086175413655589504583997bdec0219f1cd1b",
+  "releaseIndexSha256": "20ba8d159c3776dab91f5bb423d245b46a18f9e91d3901af99b311d3b8687f31",
+  "purpose": "Individual source and restriction preflight for w16-6/1, an empty panel with no candidate.",
+  "records": [
+    {
+      "eventId": "w16-6",
+      "panelId": "w16-6/1",
+      "sourceDetail": "Tony takes the suit",
+      "sourceDetailSha256": "b5d556bdd33b70f4f041b9885384079b3c8a963eff9df61cc14df80756df89c8",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Spider-Man:_Homecoming#Plot",
+      "sourceEvidenceSummary": "The cited Spider-Man: Homecoming plot states that Stark confiscates Peter\u2019s suit as punishment after helping with the ferry rescue. This supports the suit-taken beat. Exact clothing, figures, setting, lighting and framing are interpretive.",
+      "eventMapMembership": "CONFIRMED",
+      "panelEmpty": true,
+      "existingArtworkFound": false,
+      "providerSafetyHoldRecord": "NONE found; not provider clearance.",
+      "otherHardHoldRecord": "NONE found in generation-holds.json or cinematic/blocked-scenes.json.",
+      "preflightOutcome": "PASS_FOR_PROVISIONAL_INTERPRETIVE_ART",
+      "generationRequest": "COMPLETED; candidate visually inspected and provisionally accepted",
+      "rights": "UNVERIFIED",
+      "founderApproval": "NONE",
+      "visualPolicyVersion": "R16",
+      "visualRestrictions": [
+        "No flags or logos",
+        "No actor likeness or copied exact costume design",
+        "No distress or graphic harm",
+        "No readable text"
+      ],
+      "imagePath": "LOREVERSE_RELEASE_01/artwork/w16-6-tony-takes-suit-r1.png",
+      "imageSha256": "7cb497ba30bd72d65085a1d71f5c66b7be163f0aedc6329ee6632debcc3688e6",
+      "visualReview": "PASS_PROVISIONAL_INTERPRETIVE_ART"
+    }
+  ]
+}

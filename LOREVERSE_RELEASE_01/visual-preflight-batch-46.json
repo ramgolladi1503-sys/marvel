@@ -1,0 +1,37 @@
+{
+  "batchId": "R16-PREFLIGHT-46",
+  "checkedAtUtc": "2026-12-21T12:32:14.106925+00:00",
+  "sourceRevision": "5f086175413655589504583997bdec0219f1cd1b",
+  "releaseIndexSha256": "1c446232ba9282c86d1e916f0c8db1f15380d594bdf916662221fe3110c209c8",
+  "purpose": "Source and restriction preflight for the empty first anchor panel of w10-8.",
+  "records": [
+    {
+      "eventId": "w10-8",
+      "panelId": "w10-8/1",
+      "sourceDetail": "Guardians defend Xandar",
+      "sourceDetailSha256": "88068f6fdb3aa54b57976650568c3cca30e44b7caa6ccd74a01a0c194a3f8c46",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_(film)#Plot",
+      "sourceEvidenceSummary": "The cited plot summary states that Quill’s group joins the Ravagers and Nova Corps to confront Ronan’s Dark Aster at Xandar; the group is outmatched, and the damaged ship crash-lands on Xandar. This supports the central defense beat. Specific character poses, architecture, insignia, camera and light remain interpretive.",
+      "eventMapMembership": "CONFIRMED",
+      "panelEmpty": true,
+      "existingArtworkFound": false,
+      "generationHold": "NONE found for this event; not provider clearance.",
+      "otherHardHoldRecord": "NONE found in generation-holds.json, cinematic/blocked-scenes.json or source_audit_policy event exceptions.",
+      "preflightOutcome": "PASS_FOR_PROVISIONAL_INTERPRETIVE_ART",
+      "generationRequest": "COMPLETED; candidate visually inspected and provisionally accepted",
+      "rights": "UNVERIFIED",
+      "founderApproval": "NONE",
+      "visualPolicyVersion": "R16",
+      "visualRestrictions": [
+        "No national flags or symbols",
+        "No logos or military insignia",
+        "No graphic injury or gore",
+        "No actor likeness",
+        "No assertion of exact canonical city/ship geometry"
+      ],
+      "imagePath": "LOREVERSE_RELEASE_01/artwork/w10-8-guardians-defend-xandar-r1.png",
+      "imageSha256": "ac5528cb3c2c77d3c0890b09eae0bc0c51a210152e24e5b1c3409992a6f1619f",
+      "visualReview": "PASS_PROVISIONAL_INTERPRETIVE_ART"
+    }
+  ]
+}

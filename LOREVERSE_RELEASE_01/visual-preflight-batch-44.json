@@ -1,0 +1,38 @@
+{
+  "batchId": "R16-PREFLIGHT-44",
+  "checkedAtUtc": "2026-12-21T12:18:45.739519+00:00",
+  "sourceRevision": "5f086175413655589504583997bdec0219f1cd1b",
+  "releaseIndexSha256": "5b76cf7cabbc260842835666084985e407125cf7912550da83c5caf7928d0bee",
+  "purpose": "Individual source and restriction preflight for the What If...? scene in which Peggy opens the armour and Steve is revealed inside.",
+  "records": [
+    {
+      "eventId": "what2.5-1",
+      "panelId": "what2.5-1/1",
+      "sourceDetail": "Peggy opens the armour",
+      "sourceDetailSha256": "9ac23c40265933b605146f823192ef9caec63dd01869c046d0930f02009558a0",
+      "sourceUrl": "https://en.wikipedia.org/wiki/What_If...%3F_season_2#Episodes",
+      "sourceEvidenceSummary": "The cited episode summary states that Peggy Carter and Natasha Romanoff find Steve Rogers inside the Hydra Stomper armor aboard the Lemurian Star. This supports the reveal of Steve inside the opened armor. Exact chamber, armor construction, symbols, camera and lighting are not established by the summary. The image remains within the What If...? season 2 alternate timeline.",
+      "r16Scope": true,
+      "panelEmpty": true,
+      "existingArtworkFound": false,
+      "providerSafetyHoldRecord": "NONE found for this event; not provider clearance.",
+      "otherHardHoldRecord": "NONE found in generation-holds.json, cinematic/blocked-scenes.json or source_audit_policy event exceptions.",
+      "preflightOutcome": "PASS_FOR_PROVISIONAL_INTERPRETIVE_ART",
+      "generationRequest": "COMPLETED; candidate visually inspected and provisionally accepted",
+      "rights": "UNVERIFIED",
+      "founderApproval": "NONE",
+      "visualPolicyVersion": "R16",
+      "visualRestrictions": [
+        "No national flags or symbols",
+        "No Hydra or military insignia",
+        "No attack or harm",
+        "No readable text or logos",
+        "No actor likeness",
+        "No implication of mainline MCU continuity"
+      ],
+      "imagePath": "LOREVERSE_RELEASE_01/artwork/what2.5-1-peggy-opens-armour-r1.png",
+      "imageSha256": "d49fddfdd29da79b3e452310f684f7720f95869241cb2e3d803cbfdff763a8f9",
+      "visualReview": "PASS_PROVISIONAL_INTERPRETIVE_ART"
+    }
+  ]
+}

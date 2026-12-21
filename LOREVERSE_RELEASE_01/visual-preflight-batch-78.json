@@ -1,0 +1,783 @@
+{
+  "batchId": "R16-PREFLIGHT-78",
+  "checkedAtUtc": "2026-12-21T17:26:37Z",
+  "sourceRevision": "5f086175413655589504583997bdec0219f1cd1b",
+  "releaseIndexSha256": "dc3b44142ddd482ec42746a971bbad7ffcd7f5d95ca955ba1513b3f830ad6071",
+  "purpose": "Source, event-map, restrictions, existing-candidate and empty-panel preflight for 20 unanchored existing-image candidates; no new generation.",
+  "records": [
+    {
+      "eventId": "w3-s4",
+      "panelId": "w3-s4/1",
+      "sourceDetail": "Rhodey takes an armour home",
+      "sourceDetailSha256": "b322e3fb239976372bb6dd095d2779bbef054ca5c4ffb8addd5c3b1058e33df5",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Iron_Man_2#Plot",
+      "eventMapMembership": "CONFIRMED",
+      "panelEmpty": true,
+      "existingArtworkFound": true,
+      "existingCandidate": {
+        "path": "docs/preproduction/cinematic-art/stark/diorama/w3-s4-horizontal.png",
+        "sha256": "c3b02d2316078d5a7e1f2d235f6066915b579ae2d56d0b3b65d348fbf7f44343"
+      },
+      "providerSafetyHoldRecord": "NONE found in provider hold files; absence is not provider clearance.",
+      "otherHardHoldRecord": "No hard source/provider block found; candidate held for visual fit or likeness review.",
+      "sourceEvidenceSummary": "Source Atlas and R15 contract identify the central beat: Rhodey takes an armour home; candidate assessed against that beat.",
+      "preflightOutcome": "HOLD_EXISTING_CANDIDATE",
+      "visualPolicyVersion": "R15_SOURCE_CONTRACT_PRIVATE_VISUAL_REVIEW",
+      "visualRestrictions": [
+        "No flags or national symbols",
+        "No logos or readable text",
+        "No actor likeness",
+        "No rights clearance or founder approval implied"
+      ],
+      "rights": "UNVERIFIED",
+      "founderApproval": "NONE",
+      "reservationStatus": "NOT_RESERVED_HOLD",
+      "imagePath": "docs/preproduction/cinematic-art/stark/diorama/w3-s4-horizontal.png",
+      "imageSha256": "c3b02d2316078d5a7e1f2d235f6066915b579ae2d56d0b3b65d348fbf7f44343",
+      "candidateHistory": [
+        {
+          "path": "docs/preproduction/cinematic-art/stark/diorama/w3-s4-horizontal.png",
+          "sha256": "c3b02d2316078d5a7e1f2d235f6066915b579ae2d56d0b3b65d348fbf7f44343",
+          "decision": "HOLD_VISUAL_MISMATCH_OR_AMBIGUITY",
+          "reason": "A cocktail-party group is visible, but no one is taking armour home."
+        }
+      ]
+    },
+    {
+      "eventId": "w6-5",
+      "panelId": "w6-5/1",
+      "sourceDetail": "Banner transforms",
+      "sourceDetailSha256": "62a3f9a00d90874fb43539f1a40c65f2c8c670b24803030d27cdf2405f380b31",
+      "sourceUrl": "https://en.wikipedia.org/wiki/The_Avengers_(2012_film)#Plot",
+      "eventMapMembership": "CONFIRMED",
+      "panelEmpty": true,
+      "existingArtworkFound": true,
+      "existingCandidate": {
+        "path": "docs/preproduction/cinematic-art/reviewed-20261217-waveu/diorama/w6-5-5a57cb5744.png",
+        "sha256": "5a57cb57445365addfe0f1e6e46930d51c201e754fec4b5041937c11f3501236"
+      },
+      "providerSafetyHoldRecord": "NONE found in provider hold files; absence is not provider clearance.",
+      "otherHardHoldRecord": "No hard source/provider block found; candidate held for visual fit or likeness review.",
+      "sourceEvidenceSummary": "Source Atlas and R15 contract identify the central beat: Banner transforms; candidate assessed against that beat.",
+      "preflightOutcome": "HOLD_EXISTING_CANDIDATE",
+      "visualPolicyVersion": "R15_SOURCE_CONTRACT_PRIVATE_VISUAL_REVIEW",
+      "visualRestrictions": [
+        "No flags or national symbols",
+        "No logos or readable text",
+        "No actor likeness",
+        "No rights clearance or founder approval implied"
+      ],
+      "rights": "UNVERIFIED",
+      "founderApproval": "NONE",
+      "reservationStatus": "NOT_RESERVED_HOLD",
+      "imagePath": "docs/preproduction/cinematic-art/reviewed-20261217-waveu/diorama/w6-5-5a57cb5744.png",
+      "imageSha256": "5a57cb57445365addfe0f1e6e46930d51c201e754fec4b5041937c11f3501236",
+      "candidateHistory": [
+        {
+          "path": "docs/preproduction/cinematic-art/reviewed-20261217-waveu/diorama/w6-5-5a57cb5744.png",
+          "sha256": "5a57cb57445365addfe0f1e6e46930d51c201e754fec4b5041937c11f3501236",
+          "decision": "HOLD_LIKENESS_OR_SOURCE_AMBIGUITY",
+          "reason": "A transformation-like green figure is behind a detailed, potentially recognizable human face; likeness risk prevents use."
+        }
+      ]
+    },
+    {
+      "eventId": "w15-9",
+      "panelId": "w15-9/1",
+      "sourceDetail": "Ego dies",
+      "sourceDetailSha256": "b5b13c51075a6b460c3bb2832f22bb812dedb30e32eb5cdc216436719fd8f581",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_Vol._2#Plot",
+      "eventMapMembership": "CONFIRMED",
+      "panelEmpty": true,
+      "existingArtworkFound": true,
+      "existingCandidate": {
+        "path": "docs/preproduction/cinematic-art/stark/diorama/w15-9-horizontal.png",
+        "sha256": "8605b41831fecb070dd93246d043d294eeccd66a9953f578f52bd0c2baf8e99a"
+      },
+      "providerSafetyHoldRecord": "NONE found in provider hold files; absence is not provider clearance.",
+      "otherHardHoldRecord": "No hard source/provider block found; candidate held for visual fit or likeness review.",
+      "sourceEvidenceSummary": "Source Atlas and R15 contract identify the central beat: Ego dies; candidate assessed against that beat.",
+      "preflightOutcome": "HOLD_EXISTING_CANDIDATE",
+      "visualPolicyVersion": "R15_SOURCE_CONTRACT_PRIVATE_VISUAL_REVIEW",
+      "visualRestrictions": [
+        "No flags or national symbols",
+        "No logos or readable text",
+        "No actor likeness",
+        "No rights clearance or founder approval implied"
+      ],
+      "rights": "UNVERIFIED",
+      "founderApproval": "NONE",
+      "reservationStatus": "NOT_RESERVED_HOLD",
+      "imagePath": "docs/preproduction/cinematic-art/stark/diorama/w15-9-horizontal.png",
+      "imageSha256": "8605b41831fecb070dd93246d043d294eeccd66a9953f578f52bd0c2baf8e99a",
+      "candidateHistory": [
+        {
+          "path": "docs/preproduction/cinematic-art/stark/diorama/w15-9-horizontal.png",
+          "sha256": "8605b41831fecb070dd93246d043d294eeccd66a9953f578f52bd0c2baf8e99a",
+          "decision": "HOLD_VISUAL_MISMATCH_OR_AMBIGUITY",
+          "reason": "Only an empty alien landscape is visible; the death/consequence beat is absent."
+        }
+      ]
+    },
+    {
+      "eventId": "w15-s3",
+      "panelId": "w15-s3/1",
+      "sourceDetail": "Rocket traps Ravagers",
+      "sourceDetailSha256": "737943a5b86d57321fbf27f032ada078283e6de23e588c988ddf04bcab51b892",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_Vol._2#Plot",
+      "eventMapMembership": "CONFIRMED",
+      "panelEmpty": true,
+      "existingArtworkFound": true,
+      "existingCandidate": {
+        "path": "docs/preproduction/cinematic-art/stark/diorama/w15-s3-horizontal.png",
+        "sha256": "9b41940f5006e2a49ac4829812e4e9125c0b57c8e51063d1a229d90de2348689"
+      },
+      "providerSafetyHoldRecord": "NONE found in provider hold files; absence is not provider clearance.",
+      "otherHardHoldRecord": "No hard source/provider block found; candidate held for visual fit or likeness review.",
+      "sourceEvidenceSummary": "Source Atlas and R15 contract identify the central beat: Rocket traps Ravagers; candidate assessed against that beat.",
+      "preflightOutcome": "HOLD_EXISTING_CANDIDATE",
+      "visualPolicyVersion": "R15_SOURCE_CONTRACT_PRIVATE_VISUAL_REVIEW",
+      "visualRestrictions": [
+        "No flags or national symbols",
+        "No logos or readable text",
+        "No actor likeness",
+        "No rights clearance or founder approval implied"
+      ],
+      "rights": "UNVERIFIED",
+      "founderApproval": "NONE",
+      "reservationStatus": "NOT_RESERVED_HOLD",
+      "imagePath": "docs/preproduction/cinematic-art/stark/diorama/w15-s3-horizontal.png",
+      "imageSha256": "9b41940f5006e2a49ac4829812e4e9125c0b57c8e51063d1a229d90de2348689",
+      "candidateHistory": [
+        {
+          "path": "docs/preproduction/cinematic-art/stark/diorama/w15-s3-horizontal.png",
+          "sha256": "9b41940f5006e2a49ac4829812e4e9125c0b57c8e51063d1a229d90de2348689",
+          "decision": "HOLD_VISUAL_MISMATCH_OR_AMBIGUITY",
+          "reason": "A small raccoon-like figure stands alone on a forest path; no trap or Ravagers are shown."
+        }
+      ]
+    },
+    {
+      "eventId": "w16-10",
+      "panelId": "w16-10/1",
+      "sourceDetail": "Peter saves Toomes",
+      "sourceDetailSha256": "7519b4886b43c7cf96b620045cde2bcbeca308340e8cee841a899a683e843ae0",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Spider-Man:_Homecoming#Plot",
+      "eventMapMembership": "CONFIRMED",
+      "panelEmpty": true,
+      "existingArtworkFound": true,
+      "existingCandidate": {
+        "path": "docs/preproduction/cinematic-art/reviewed-20261218-art-wave-16/diorama/w16-10-5bf2499fc8.png",
+        "sha256": "5bf2499fc8296831ad7f3aedbdebd72d8bb290c571e37f6a95a25e94bbcb8e7b"
+      },
+      "providerSafetyHoldRecord": "NONE found in provider hold files; absence is not provider clearance.",
+      "otherHardHoldRecord": "No hard source/provider block found; candidate held for visual fit or likeness review.",
+      "sourceEvidenceSummary": "Source Atlas and R15 contract identify the central beat: Peter saves Toomes; candidate assessed against that beat.",
+      "preflightOutcome": "HOLD_EXISTING_CANDIDATE",
+      "visualPolicyVersion": "R15_SOURCE_CONTRACT_PRIVATE_VISUAL_REVIEW",
+      "visualRestrictions": [
+        "No flags or national symbols",
+        "No logos or readable text",
+        "No actor likeness",
+        "No rights clearance or founder approval implied"
+      ],
+      "rights": "UNVERIFIED",
+      "founderApproval": "NONE",
+      "reservationStatus": "NOT_RESERVED_HOLD",
+      "imagePath": "docs/preproduction/cinematic-art/reviewed-20261218-art-wave-16/diorama/w16-10-5bf2499fc8.png",
+      "imageSha256": "5bf2499fc8296831ad7f3aedbdebd72d8bb290c571e37f6a95a25e94bbcb8e7b",
+      "candidateHistory": [
+        {
+          "path": "docs/preproduction/cinematic-art/reviewed-20261218-art-wave-16/diorama/w16-10-5bf2499fc8.png",
+          "sha256": "5bf2499fc8296831ad7f3aedbdebd72d8bb290c571e37f6a95a25e94bbcb8e7b",
+          "decision": "HOLD_LIKENESS_REVIEW",
+          "reason": "A masked figure helps an older man amid rubble, but the older face is detailed enough to raise actor-likeness concern."
+        }
+      ]
+    },
+    {
+      "eventId": "w17-4",
+      "panelId": "w17-4/1",
+      "sourceDetail": "Hela breaks Mjolnir",
+      "sourceDetailSha256": "6b15b9d82a937069c165d92f30aa4d4eb74eb8ebafa4ad77acd806ef86790b7f",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Thor:_Ragnarok#Plot",
+      "eventMapMembership": "CONFIRMED",
+      "panelEmpty": true,
+      "existingArtworkFound": true,
+      "existingCandidate": {
+        "path": "docs/preproduction/cinematic-art/reviewed-20261218-w17-4/diorama/w17-4-612b63e5c9.png",
+        "sha256": "612b63e5c9143078f815a797c72392f920db9c40e9f7d331f6002196926baf4b"
+      },
+      "providerSafetyHoldRecord": "NONE found in provider hold files; absence is not provider clearance.",
+      "otherHardHoldRecord": "No hard source/provider block found; candidate held for visual fit or likeness review.",
+      "sourceEvidenceSummary": "Source Atlas and R15 contract identify the central beat: Hela breaks Mjolnir; candidate assessed against that beat.",
+      "preflightOutcome": "HOLD_EXISTING_CANDIDATE",
+      "visualPolicyVersion": "R15_SOURCE_CONTRACT_PRIVATE_VISUAL_REVIEW",
+      "visualRestrictions": [
+        "No flags or national symbols",
+        "No logos or readable text",
+        "No actor likeness",
+        "No rights clearance or founder approval implied"
+      ],
+      "rights": "UNVERIFIED",
+      "founderApproval": "NONE",
+      "reservationStatus": "NOT_RESERVED_HOLD",
+      "imagePath": "docs/preproduction/cinematic-art/reviewed-20261218-w17-4/diorama/w17-4-612b63e5c9.png",
+      "imageSha256": "612b63e5c9143078f815a797c72392f920db9c40e9f7d331f6002196926baf4b",
+      "candidateHistory": [
+        {
+          "path": "docs/preproduction/cinematic-art/reviewed-20261218-w17-4/diorama/w17-4-612b63e5c9.png",
+          "sha256": "612b63e5c9143078f815a797c72392f920db9c40e9f7d331f6002196926baf4b",
+          "decision": "HOLD_VISUAL_MISMATCH_OR_AMBIGUITY",
+          "reason": "A broken hammer is shown without Hela or the breaking action."
+        }
+      ]
+    },
+    {
+      "eventId": "w17-5",
+      "panelId": "w17-5/1",
+      "sourceDetail": "Thor lands on Sakaar",
+      "sourceDetailSha256": "c13e786eb9fda167346788d4b7d62404fcddfd63e0c02e8c3d77aeab74e12c09",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Thor:_Ragnarok#Plot",
+      "eventMapMembership": "CONFIRMED",
+      "panelEmpty": true,
+      "existingArtworkFound": true,
+      "existingCandidate": {
+        "path": "docs/preproduction/cinematic-art/generated-20261217/w17-5/diorama/w17-5.png",
+        "sha256": "affa61e7ac51d90048ce8b8e0c4b913c65e7fa63dc5f05e0cb4b1f367ff328fb"
+      },
+      "providerSafetyHoldRecord": "NONE found in provider hold files; absence is not provider clearance.",
+      "otherHardHoldRecord": "No hard source/provider block found; candidate held for visual fit or likeness review.",
+      "sourceEvidenceSummary": "Source Atlas and R15 contract identify the central beat: Thor lands on Sakaar; candidate assessed against that beat.",
+      "preflightOutcome": "HOLD_EXISTING_CANDIDATE",
+      "visualPolicyVersion": "R15_SOURCE_CONTRACT_PRIVATE_VISUAL_REVIEW",
+      "visualRestrictions": [
+        "No flags or national symbols",
+        "No logos or readable text",
+        "No actor likeness",
+        "No rights clearance or founder approval implied"
+      ],
+      "rights": "UNVERIFIED",
+      "founderApproval": "NONE",
+      "reservationStatus": "NOT_RESERVED_HOLD",
+      "imagePath": "docs/preproduction/cinematic-art/generated-20261217/w17-5/diorama/w17-5.png",
+      "imageSha256": "affa61e7ac51d90048ce8b8e0c4b913c65e7fa63dc5f05e0cb4b1f367ff328fb",
+      "candidateHistory": [
+        {
+          "path": "docs/preproduction/cinematic-art/generated-20261217/w17-5/diorama/w17-5.png",
+          "sha256": "affa61e7ac51d90048ce8b8e0c4b913c65e7fa63dc5f05e0cb4b1f367ff328fb",
+          "decision": "HOLD_VISUAL_MISMATCH_OR_AMBIGUITY",
+          "reason": "A caped figure and spacecraft appear in an arena-like landscape, but the landing action is not shown."
+        }
+      ]
+    },
+    {
+      "eventId": "w52.1-s1",
+      "panelId": "w52.1-s1/1",
+      "sourceDetail": "Agatha studies a body tag",
+      "sourceDetailSha256": "f292d8e138286d44356dbbb10817f2a3796522da6effacacd9d63cf9c45ff928",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Agatha_All_Along_(miniseries)#Episodes",
+      "eventMapMembership": "CONFIRMED",
+      "panelEmpty": true,
+      "existingArtworkFound": true,
+      "existingCandidate": {
+        "path": "docs/preproduction/cinematic-art/reviewed-20261218-batch6/diorama/w52.1-s1-156331cffd.png",
+        "sha256": "156331cffd9e8fed7a1bf7c2e44058a8ef833ae7a61659acffd8efd74ba5fdfb"
+      },
+      "providerSafetyHoldRecord": "NONE found in provider hold files; absence is not provider clearance.",
+      "otherHardHoldRecord": "No generation hold, blocked-scene, clarification, event exception, fidelity exclusion or rejected-artifact match found.",
+      "sourceEvidenceSummary": "Source Atlas and R15 contract identify the central beat: Agatha studies a body tag; exact visual staging remains interpretive.",
+      "preflightOutcome": "PASS_FOR_PROVISIONAL_INTERPRETIVE_ART_REUSE",
+      "visualPolicyVersion": "R15_SOURCE_CONTRACT_PRIVATE_VISUAL_REVIEW",
+      "visualRestrictions": [
+        "No flags or national symbols",
+        "No logos or readable text",
+        "No actor likeness",
+        "No rights clearance or founder approval implied"
+      ],
+      "rights": "UNVERIFIED",
+      "founderApproval": "NONE",
+      "reservationStatus": "MAPPED_PROVISIONAL",
+      "revalidatedReleaseIndexSha256BeforeMapping": "dc3b44142ddd482ec42746a971bbad7ffcd7f5d95ca955ba1513b3f830ad6071",
+      "revalidatedAtUtc": "2026-12-21T17:26:37Z",
+      "imagePath": "docs/preproduction/cinematic-art/reviewed-20261218-batch6/diorama/w52.1-s1-156331cffd.png",
+      "imageSha256": "156331cffd9e8fed7a1bf7c2e44058a8ef833ae7a61659acffd8efd74ba5fdfb",
+      "candidateHistory": [
+        {
+          "path": "docs/preproduction/cinematic-art/reviewed-20261218-batch6/diorama/w52.1-s1-156331cffd.png",
+          "sha256": "156331cffd9e8fed7a1bf7c2e44058a8ef833ae7a61659acffd8efd74ba5fdfb",
+          "decision": "ACCEPT_PROVISIONAL_ANCHOR",
+          "reason": "An anonymous dark-haired figure studies a blank unmarked tag clipped to a fully covered body in a morgue-like room. The examination action reads clearly; no exposed body, graphic detail, readable text, flag, national symbol or logo is visible."
+        }
+      ]
+    },
+    {
+      "eventId": "w66-s2",
+      "panelId": "w66-s2/1",
+      "sourceDetail": "Logan tracks an injured bear",
+      "sourceDetailSha256": "f6bfe19215c2e4b05ec0329dd75e55bc3ea3a92320eff26ffd2d6b0fe8ee3e45",
+      "sourceUrl": "https://en.wikipedia.org/wiki/The_Wolverine_(film)#Plot",
+      "eventMapMembership": "CONFIRMED",
+      "panelEmpty": true,
+      "existingArtworkFound": true,
+      "existingCandidate": {
+        "path": "docs/preproduction/cinematic-art/reviewed-agent-art-w66-w46-20261218/diorama/w66-s2-97b45124e9.png",
+        "sha256": "97b45124e9af1737746e01cfd70783972ef8c0e18ec4832620e69ec40a663df2"
+      },
+      "providerSafetyHoldRecord": "NONE found in provider hold files; absence is not provider clearance.",
+      "otherHardHoldRecord": "No hard source/provider block found; candidate held for visual fit or likeness review.",
+      "sourceEvidenceSummary": "Source Atlas and R15 contract identify the central beat: Logan tracks an injured bear; candidate assessed against that beat.",
+      "preflightOutcome": "HOLD_EXISTING_CANDIDATE",
+      "visualPolicyVersion": "R15_SOURCE_CONTRACT_PRIVATE_VISUAL_REVIEW",
+      "visualRestrictions": [
+        "No flags or national symbols",
+        "No logos or readable text",
+        "No actor likeness",
+        "No rights clearance or founder approval implied"
+      ],
+      "rights": "UNVERIFIED",
+      "founderApproval": "NONE",
+      "reservationStatus": "NOT_RESERVED_HOLD",
+      "imagePath": "docs/preproduction/cinematic-art/reviewed-agent-art-w66-w46-20261218/diorama/w66-s2-97b45124e9.png",
+      "imageSha256": "97b45124e9af1737746e01cfd70783972ef8c0e18ec4832620e69ec40a663df2",
+      "candidateHistory": [
+        {
+          "path": "docs/preproduction/cinematic-art/reviewed-agent-art-w66-w46-20261218/diorama/w66-s2-97b45124e9.png",
+          "sha256": "97b45124e9af1737746e01cfd70783972ef8c0e18ec4832620e69ec40a663df2",
+          "decision": "HOLD_VISUAL_MISMATCH_OR_AMBIGUITY",
+          "reason": "A crouched figure studies tracks toward a bear, but the source-specific injured-bear cue is not visible."
+        }
+      ]
+    },
+    {
+      "eventId": "w67-s1",
+      "panelId": "w67-s1/1",
+      "sourceDetail": "Richard tries to transmit data",
+      "sourceDetailSha256": "98a8f54eea1103b612a27c0c4fb1ba22d3efefc40998490786f06c56c32edcae",
+      "sourceUrl": "https://en.wikipedia.org/wiki/The_Amazing_Spider-Man_2#Plot",
+      "eventMapMembership": "CONFIRMED",
+      "panelEmpty": true,
+      "existingArtworkFound": true,
+      "existingCandidate": {
+        "path": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w67-s1.png",
+        "sha256": "5bc4a6253e84e460da6cf4c3d5b236bec00c5279f6eb356c07eed36073707975"
+      },
+      "providerSafetyHoldRecord": "NONE found in provider hold files; absence is not provider clearance.",
+      "otherHardHoldRecord": "No hard source/provider block found; candidate held for visual fit or likeness review.",
+      "sourceEvidenceSummary": "Source Atlas and R15 contract identify the central beat: Richard tries to transmit data; candidate assessed against that beat.",
+      "preflightOutcome": "HOLD_EXISTING_CANDIDATE",
+      "visualPolicyVersion": "R15_SOURCE_CONTRACT_PRIVATE_VISUAL_REVIEW",
+      "visualRestrictions": [
+        "No flags or national symbols",
+        "No logos or readable text",
+        "No actor likeness",
+        "No rights clearance or founder approval implied"
+      ],
+      "rights": "UNVERIFIED",
+      "founderApproval": "NONE",
+      "reservationStatus": "NOT_RESERVED_HOLD",
+      "imagePath": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w67-s1.png",
+      "imageSha256": "5bc4a6253e84e460da6cf4c3d5b236bec00c5279f6eb356c07eed36073707975",
+      "candidateHistory": [
+        {
+          "path": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w67-s1.png",
+          "sha256": "5bc4a6253e84e460da6cf4c3d5b236bec00c5279f6eb356c07eed36073707975",
+          "decision": "HOLD_VISUAL_MISMATCH_OR_AMBIGUITY",
+          "reason": "A figure works an aircraft console; attempted data transmission is not visually established."
+        }
+      ]
+    },
+    {
+      "eventId": "w67-s4",
+      "panelId": "w67-s4/1",
+      "sourceDetail": "Peter uncovers a hidden lab",
+      "sourceDetailSha256": "165499a587b995edd6773c94ebd2a99ecc545f2f7ee620b673eecc7fb528c5b3",
+      "sourceUrl": "https://en.wikipedia.org/wiki/The_Amazing_Spider-Man_2#Plot",
+      "eventMapMembership": "CONFIRMED",
+      "panelEmpty": true,
+      "existingArtworkFound": true,
+      "existingCandidate": {
+        "path": "docs/preproduction/cinematic-art/generated-20261215/diorama/w67-s4.png",
+        "sha256": "1278af8a8e3d72ed638f48b3b5863c4d06ddb8ae083601d730f2c9ecf64fa6eb"
+      },
+      "providerSafetyHoldRecord": "NONE found in provider hold files; absence is not provider clearance.",
+      "otherHardHoldRecord": "No generation hold, blocked-scene, clarification, event exception, fidelity exclusion or rejected-artifact match found.",
+      "sourceEvidenceSummary": "Source Atlas and R15 contract identify the central beat: Peter uncovers a hidden lab; exact visual staging remains interpretive.",
+      "preflightOutcome": "PASS_FOR_PROVISIONAL_INTERPRETIVE_ART_REUSE",
+      "visualPolicyVersion": "R15_SOURCE_CONTRACT_PRIVATE_VISUAL_REVIEW",
+      "visualRestrictions": [
+        "No flags or national symbols",
+        "No logos or readable text",
+        "No actor likeness",
+        "No rights clearance or founder approval implied"
+      ],
+      "rights": "UNVERIFIED",
+      "founderApproval": "NONE",
+      "reservationStatus": "MAPPED_PROVISIONAL",
+      "revalidatedReleaseIndexSha256BeforeMapping": "dc3b44142ddd482ec42746a971bbad7ffcd7f5d95ca955ba1513b3f830ad6071",
+      "revalidatedAtUtc": "2026-12-21T17:26:37Z",
+      "imagePath": "docs/preproduction/cinematic-art/generated-20261215/diorama/w67-s4.png",
+      "imageSha256": "1278af8a8e3d72ed638f48b3b5863c4d06ddb8ae083601d730f2c9ecf64fa6eb",
+      "candidateHistory": [
+        {
+          "path": "docs/preproduction/cinematic-art/generated-20261215/diorama/w67-s4.png",
+          "sha256": "1278af8a8e3d72ed638f48b3b5863c4d06ddb8ae083601d730f2c9ecf64fa6eb",
+          "decision": "ACCEPT_PROVISIONAL_ANCHOR",
+          "reason": "A back-facing figure opens a doorway from a transit-station concourse into a lit laboratory. The discovery of a hidden lab is legible; no readable text, flag, national symbol or logo is visible."
+        }
+      ]
+    },
+    {
+      "eventId": "w68-s1",
+      "panelId": "w68-s1/1",
+      "sourceDetail": "Kitty demonstrates a mental escape",
+      "sourceDetailSha256": "11a9946cf49b3e6a95f41671e5892e67b32ca9adaee9a0f092cc6952ba123915",
+      "sourceUrl": "https://en.wikipedia.org/wiki/X-Men:_Days_of_Future_Past#Plot",
+      "eventMapMembership": "CONFIRMED",
+      "panelEmpty": true,
+      "existingArtworkFound": true,
+      "existingCandidate": {
+        "path": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w68-s1.png",
+        "sha256": "1df848ea74e49466caee8fe8d0dd2db4d7a57d33ad5836c4ae236b908fed0b84"
+      },
+      "providerSafetyHoldRecord": "NONE found in provider hold files; absence is not provider clearance.",
+      "otherHardHoldRecord": "No hard source/provider block found; candidate held for visual fit or likeness review.",
+      "sourceEvidenceSummary": "Source Atlas and R15 contract identify the central beat: Kitty demonstrates a mental escape; candidate assessed against that beat.",
+      "preflightOutcome": "HOLD_EXISTING_CANDIDATE",
+      "visualPolicyVersion": "R15_SOURCE_CONTRACT_PRIVATE_VISUAL_REVIEW",
+      "visualRestrictions": [
+        "No flags or national symbols",
+        "No logos or readable text",
+        "No actor likeness",
+        "No rights clearance or founder approval implied"
+      ],
+      "rights": "UNVERIFIED",
+      "founderApproval": "NONE",
+      "reservationStatus": "NOT_RESERVED_HOLD",
+      "imagePath": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w68-s1.png",
+      "imageSha256": "1df848ea74e49466caee8fe8d0dd2db4d7a57d33ad5836c4ae236b908fed0b84",
+      "candidateHistory": [
+        {
+          "path": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w68-s1.png",
+          "sha256": "1df848ea74e49466caee8fe8d0dd2db4d7a57d33ad5836c4ae236b908fed0b84",
+          "decision": "HOLD_VISUAL_MISMATCH_OR_AMBIGUITY",
+          "reason": "Two figures sit in a cabin with a glowing effect, but the mental escape is not established."
+        }
+      ]
+    },
+    {
+      "eventId": "w68-s5",
+      "panelId": "w68-s5/1",
+      "sourceDetail": "Raven impersonates Stryker",
+      "sourceDetailSha256": "17392ea9ea2f7133de011c4e720a755c2cb21fb82182bef8da3c45d5384f234f",
+      "sourceUrl": "https://en.wikipedia.org/wiki/X-Men:_Days_of_Future_Past#Plot",
+      "eventMapMembership": "CONFIRMED",
+      "panelEmpty": true,
+      "existingArtworkFound": true,
+      "existingCandidate": {
+        "path": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w68-s5.png",
+        "sha256": "ebc48fe0ef9aa33f0dfb5c55783df4849aa40a8c8a0b6f662934d1fd1964c733"
+      },
+      "providerSafetyHoldRecord": "NONE found in provider hold files; absence is not provider clearance.",
+      "otherHardHoldRecord": "No hard source/provider block found; candidate held for visual fit or likeness review.",
+      "sourceEvidenceSummary": "Source Atlas and R15 contract identify the central beat: Raven impersonates Stryker; candidate assessed against that beat.",
+      "preflightOutcome": "HOLD_EXISTING_CANDIDATE",
+      "visualPolicyVersion": "R15_SOURCE_CONTRACT_PRIVATE_VISUAL_REVIEW",
+      "visualRestrictions": [
+        "No flags or national symbols",
+        "No logos or readable text",
+        "No actor likeness",
+        "No rights clearance or founder approval implied"
+      ],
+      "rights": "UNVERIFIED",
+      "founderApproval": "NONE",
+      "reservationStatus": "NOT_RESERVED_HOLD",
+      "imagePath": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w68-s5.png",
+      "imageSha256": "ebc48fe0ef9aa33f0dfb5c55783df4849aa40a8c8a0b6f662934d1fd1964c733",
+      "candidateHistory": [
+        {
+          "path": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w68-s5.png",
+          "sha256": "ebc48fe0ef9aa33f0dfb5c55783df4849aa40a8c8a0b6f662934d1fd1964c733",
+          "decision": "HOLD_VISUAL_MISMATCH_OR_AMBIGUITY",
+          "reason": "Two figures speak beside a river; impersonation or identity reveal is not established."
+        }
+      ]
+    },
+    {
+      "eventId": "w74-s2",
+      "panelId": "w74-s2/1",
+      "sourceDetail": "Eddie climbs into a tank",
+      "sourceDetailSha256": "4391fe0049e29c9d8e69e8925e938c12156e4d3d9d7ac6e1f994be566e40abb3",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Venom_(2018_film)#Plot",
+      "eventMapMembership": "CONFIRMED",
+      "panelEmpty": true,
+      "existingArtworkFound": true,
+      "existingCandidate": {
+        "path": "docs/preproduction/cinematic-art/reviewed-agent-art-w74-s2-20261218/diorama/w74-s2-ce660975d6.png",
+        "sha256": "ce660975d690c2e6d40bde0f3688500f24c1304729dc7e7a83c8dd2aa306ca95"
+      },
+      "providerSafetyHoldRecord": "NONE found in provider hold files; absence is not provider clearance.",
+      "otherHardHoldRecord": "No hard source/provider block found; candidate held for visual fit or likeness review.",
+      "sourceEvidenceSummary": "Source Atlas and R15 contract identify the central beat: Eddie climbs into a tank; candidate assessed against that beat.",
+      "preflightOutcome": "HOLD_EXISTING_CANDIDATE",
+      "visualPolicyVersion": "R15_SOURCE_CONTRACT_PRIVATE_VISUAL_REVIEW",
+      "visualRestrictions": [
+        "No flags or national symbols",
+        "No logos or readable text",
+        "No actor likeness",
+        "No rights clearance or founder approval implied"
+      ],
+      "rights": "UNVERIFIED",
+      "founderApproval": "NONE",
+      "reservationStatus": "NOT_RESERVED_HOLD",
+      "imagePath": "docs/preproduction/cinematic-art/reviewed-agent-art-w74-s2-20261218/diorama/w74-s2-ce660975d6.png",
+      "imageSha256": "ce660975d690c2e6d40bde0f3688500f24c1304729dc7e7a83c8dd2aa306ca95",
+      "candidateHistory": [
+        {
+          "path": "docs/preproduction/cinematic-art/reviewed-agent-art-w74-s2-20261218/diorama/w74-s2-ce660975d6.png",
+          "sha256": "ce660975d690c2e6d40bde0f3688500f24c1304729dc7e7a83c8dd2aa306ca95",
+          "decision": "HOLD_LIKENESS_REVIEW",
+          "reason": "The figure climbs into an aquarium tank, matching the action, but the detailed face raises potential actor-likeness concern."
+        }
+      ]
+    },
+    {
+      "eventId": "w74-s4",
+      "panelId": "w74-s4/1",
+      "sourceDetail": "Anne carries the symbiote",
+      "sourceDetailSha256": "bf7edb9eba7fc5cc231eb14a6aa1406e7b7d3e1317beb3b5a5c79bd8ebe13477",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Venom_(2018_film)#Plot",
+      "eventMapMembership": "CONFIRMED",
+      "panelEmpty": true,
+      "existingArtworkFound": true,
+      "existingCandidate": {
+        "path": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w74-s4.png",
+        "sha256": "fd693ffc432283b575677389ef69f4615712a87a2e64b116e1e3257066a6ac67"
+      },
+      "providerSafetyHoldRecord": "NONE found in provider hold files; absence is not provider clearance.",
+      "otherHardHoldRecord": "No hard source/provider block found; candidate held for visual fit or likeness review.",
+      "sourceEvidenceSummary": "Source Atlas and R15 contract identify the central beat: Anne carries the symbiote; candidate assessed against that beat.",
+      "preflightOutcome": "HOLD_EXISTING_CANDIDATE",
+      "visualPolicyVersion": "R15_SOURCE_CONTRACT_PRIVATE_VISUAL_REVIEW",
+      "visualRestrictions": [
+        "No flags or national symbols",
+        "No logos or readable text",
+        "No actor likeness",
+        "No rights clearance or founder approval implied"
+      ],
+      "rights": "UNVERIFIED",
+      "founderApproval": "NONE",
+      "reservationStatus": "NOT_RESERVED_HOLD",
+      "imagePath": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w74-s4.png",
+      "imageSha256": "fd693ffc432283b575677389ef69f4615712a87a2e64b116e1e3257066a6ac67",
+      "candidateHistory": [
+        {
+          "path": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w74-s4.png",
+          "sha256": "fd693ffc432283b575677389ef69f4615712a87a2e64b116e1e3257066a6ac67",
+          "decision": "HOLD_VISUAL_MISMATCH_OR_LIKENESS",
+          "reason": "A woman carries a jar through a forest; the symbiote is not visually identifiable and the face appears recognizable."
+        }
+      ]
+    },
+    {
+      "eventId": "w80.1-s1",
+      "panelId": "w80.1-s1/1",
+      "sourceDetail": "Matt follows a shipment",
+      "sourceDetailSha256": "e90319387df6239011859472839708e9ef4a933568da967b9b6159b95dbe4a0e",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Daredevil:_Born_Again_season_2#Episodes",
+      "eventMapMembership": "CONFIRMED",
+      "panelEmpty": true,
+      "existingArtworkFound": true,
+      "existingCandidate": {
+        "path": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w80.1-s1.png",
+        "sha256": "3047dfaba0eeeda34d8bc9516daa423d7cccc2adf98acb9f09f4148a5dd37f23"
+      },
+      "providerSafetyHoldRecord": "NONE found in provider hold files; absence is not provider clearance.",
+      "otherHardHoldRecord": "No hard source/provider block found; candidate held for visual fit or likeness review.",
+      "sourceEvidenceSummary": "Source Atlas and R15 contract identify the central beat: Matt follows a shipment; candidate assessed against that beat.",
+      "preflightOutcome": "HOLD_EXISTING_CANDIDATE",
+      "visualPolicyVersion": "R15_SOURCE_CONTRACT_PRIVATE_VISUAL_REVIEW",
+      "visualRestrictions": [
+        "No flags or national symbols",
+        "No logos or readable text",
+        "No actor likeness",
+        "No rights clearance or founder approval implied"
+      ],
+      "rights": "UNVERIFIED",
+      "founderApproval": "NONE",
+      "reservationStatus": "NOT_RESERVED_HOLD",
+      "imagePath": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w80.1-s1.png",
+      "imageSha256": "3047dfaba0eeeda34d8bc9516daa423d7cccc2adf98acb9f09f4148a5dd37f23",
+      "candidateHistory": [
+        {
+          "path": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w80.1-s1.png",
+          "sha256": "3047dfaba0eeeda34d8bc9516daa423d7cccc2adf98acb9f09f4148a5dd37f23",
+          "decision": "HOLD_VISUAL_MISMATCH_OR_LIKENESS",
+          "reason": "A man watches cargo in a ship interior, but following the shipment is unclear and the face appears recognizable."
+        }
+      ]
+    },
+    {
+      "eventId": "w81-s3",
+      "panelId": "w81-s3/1",
+      "sourceDetail": "Frank changes his priority",
+      "sourceDetailSha256": "e4868bcc8bbca411ba3450679effe7007ff0ec1e07db88f58ac720fccfa56735",
+      "sourceUrl": "https://en.wikipedia.org/wiki/The_Punisher:_One_Last_Kill#Plot",
+      "eventMapMembership": "CONFIRMED",
+      "panelEmpty": true,
+      "existingArtworkFound": true,
+      "existingCandidate": {
+        "path": "docs/preproduction/cinematic-art/reviewed-agent-w81-s3-20261218/diorama/w81-s3-e46e069fe2.png",
+        "sha256": "e46e069fe292491e6cd66c4fbaefbc1cf2d15b431750532c6d1db8be2709daf9"
+      },
+      "providerSafetyHoldRecord": "NONE found in provider hold files; absence is not provider clearance.",
+      "otherHardHoldRecord": "No hard source/provider block found; candidate held for visual fit or likeness review.",
+      "sourceEvidenceSummary": "Source Atlas and R15 contract identify the central beat: Frank changes his priority; candidate assessed against that beat.",
+      "preflightOutcome": "HOLD_EXISTING_CANDIDATE",
+      "visualPolicyVersion": "R15_SOURCE_CONTRACT_PRIVATE_VISUAL_REVIEW",
+      "visualRestrictions": [
+        "No flags or national symbols",
+        "No logos or readable text",
+        "No actor likeness",
+        "No rights clearance or founder approval implied"
+      ],
+      "rights": "UNVERIFIED",
+      "founderApproval": "NONE",
+      "reservationStatus": "NOT_RESERVED_HOLD",
+      "imagePath": "docs/preproduction/cinematic-art/reviewed-agent-w81-s3-20261218/diorama/w81-s3-e46e069fe2.png",
+      "imageSha256": "e46e069fe292491e6cd66c4fbaefbc1cf2d15b431750532c6d1db8be2709daf9",
+      "candidateHistory": [
+        {
+          "path": "docs/preproduction/cinematic-art/reviewed-agent-w81-s3-20261218/diorama/w81-s3-e46e069fe2.png",
+          "sha256": "e46e069fe292491e6cd66c4fbaefbc1cf2d15b431750532c6d1db8be2709daf9",
+          "decision": "HOLD_VISUAL_MISMATCH_OR_LIKENESS",
+          "reason": "A man stands apart while a family greets him at a doorway; the priority change is unclear and faces appear recognizable."
+        }
+      ]
+    },
+    {
+      "eventId": "what1.6-s1",
+      "panelId": "what1.6-s1/1",
+      "sourceDetail": "Tony challenges Erik",
+      "sourceDetailSha256": "d3886860ca3c1a09e7bc2a5a71fdc3053925913d880a74948f02736d8eca618f",
+      "sourceUrl": "https://en.wikipedia.org/wiki/What_If...%3F_season_1#Episodes",
+      "eventMapMembership": "CONFIRMED",
+      "panelEmpty": true,
+      "existingArtworkFound": true,
+      "existingCandidate": {
+        "path": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/what1.6-s1.png",
+        "sha256": "9d99faa103a2f8483920e6458e007addc816ed68de59a0fa32013044ace01b1f"
+      },
+      "providerSafetyHoldRecord": "NONE found in provider hold files; absence is not provider clearance.",
+      "otherHardHoldRecord": "No hard source/provider block found; candidate held for visual fit or likeness review.",
+      "sourceEvidenceSummary": "Source Atlas and R15 contract identify the central beat: Tony challenges Erik; candidate assessed against that beat.",
+      "preflightOutcome": "HOLD_EXISTING_CANDIDATE",
+      "visualPolicyVersion": "R15_SOURCE_CONTRACT_PRIVATE_VISUAL_REVIEW",
+      "visualRestrictions": [
+        "No flags or national symbols",
+        "No logos or readable text",
+        "No actor likeness",
+        "No rights clearance or founder approval implied"
+      ],
+      "rights": "UNVERIFIED",
+      "founderApproval": "NONE",
+      "reservationStatus": "NOT_RESERVED_HOLD",
+      "imagePath": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/what1.6-s1.png",
+      "imageSha256": "9d99faa103a2f8483920e6458e007addc816ed68de59a0fa32013044ace01b1f",
+      "candidateHistory": [
+        {
+          "path": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/what1.6-s1.png",
+          "sha256": "9d99faa103a2f8483920e6458e007addc816ed68de59a0fa32013044ace01b1f",
+          "decision": "HOLD_VISUAL_MISMATCH_OR_LIKENESS",
+          "reason": "Two men face each other in a lab, but the challenge is not visually communicated and faces appear recognizable."
+        }
+      ]
+    },
+    {
+      "eventId": "what2.7-s1",
+      "panelId": "what2.7-s1/1",
+      "sourceDetail": "Hela practises restraint",
+      "sourceDetailSha256": "830194ab137d57b2248cd6f6429949b1d762a96003409c1564bf161544bfe729",
+      "sourceUrl": "https://en.wikipedia.org/wiki/What_If...%3F_season_2#Episodes",
+      "eventMapMembership": "CONFIRMED",
+      "panelEmpty": true,
+      "existingArtworkFound": true,
+      "existingCandidate": {
+        "path": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/what2.7-s1.png",
+        "sha256": "03312948485a67df9ff4f4aca7ec6fb28db853f0cda46ea3ea2f07017cc6ad83"
+      },
+      "providerSafetyHoldRecord": "NONE found in provider hold files; absence is not provider clearance.",
+      "otherHardHoldRecord": "No hard source/provider block found; candidate held for visual fit or likeness review.",
+      "sourceEvidenceSummary": "Source Atlas and R15 contract identify the central beat: Hela practises restraint; candidate assessed against that beat.",
+      "preflightOutcome": "HOLD_EXISTING_CANDIDATE",
+      "visualPolicyVersion": "R15_SOURCE_CONTRACT_PRIVATE_VISUAL_REVIEW",
+      "visualRestrictions": [
+        "No flags or national symbols",
+        "No logos or readable text",
+        "No actor likeness",
+        "No rights clearance or founder approval implied"
+      ],
+      "rights": "UNVERIFIED",
+      "founderApproval": "NONE",
+      "reservationStatus": "NOT_RESERVED_HOLD",
+      "imagePath": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/what2.7-s1.png",
+      "imageSha256": "03312948485a67df9ff4f4aca7ec6fb28db853f0cda46ea3ea2f07017cc6ad83",
+      "candidateHistory": [
+        {
+          "path": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/what2.7-s1.png",
+          "sha256": "03312948485a67df9ff4f4aca7ec6fb28db853f0cda46ea3ea2f07017cc6ad83",
+          "decision": "HOLD_VISUAL_MISMATCH_OR_LIKENESS",
+          "reason": "A woman gestures toward villagers; practising restraint is not shown and faces appear recognizable."
+        }
+      ]
+    },
+    {
+      "eventId": "what3.6-s1",
+      "panelId": "what3.6-s1/1",
+      "sourceDetail": "Kate follows Shang-Chi’s lead",
+      "sourceDetailSha256": "d204b18736329b3bab9bb1362efe2d8395a9b55d1c126dc33a7ce8a3268d2c1b",
+      "sourceUrl": "https://en.wikipedia.org/wiki/What_If...%3F_season_3#Episodes",
+      "eventMapMembership": "CONFIRMED",
+      "panelEmpty": true,
+      "existingArtworkFound": true,
+      "existingCandidate": {
+        "path": "docs/preproduction/cinematic-art/generated-20261215/diorama/what3.6-s1.png",
+        "sha256": "05bc11b00fdfa17a098adc4f2e5785c5890f77448e8f31c0825d36c47bb6fb5c"
+      },
+      "providerSafetyHoldRecord": "NONE found in provider hold files; absence is not provider clearance.",
+      "otherHardHoldRecord": "No hard source/provider block found; candidate held for visual fit or likeness review.",
+      "sourceEvidenceSummary": "Source Atlas and R15 contract identify the central beat: Kate follows Shang-Chi’s lead; candidate assessed against that beat.",
+      "preflightOutcome": "HOLD_EXISTING_CANDIDATE",
+      "visualPolicyVersion": "R15_SOURCE_CONTRACT_PRIVATE_VISUAL_REVIEW",
+      "visualRestrictions": [
+        "No flags or national symbols",
+        "No logos or readable text",
+        "No actor likeness",
+        "No rights clearance or founder approval implied"
+      ],
+      "rights": "UNVERIFIED",
+      "founderApproval": "NONE",
+      "reservationStatus": "NOT_RESERVED_HOLD",
+      "imagePath": "docs/preproduction/cinematic-art/generated-20261215/diorama/what3.6-s1.png",
+      "imageSha256": "05bc11b00fdfa17a098adc4f2e5785c5890f77448e8f31c0825d36c47bb6fb5c",
+      "candidateHistory": [
+        {
+          "path": "docs/preproduction/cinematic-art/generated-20261215/diorama/what3.6-s1.png",
+          "sha256": "05bc11b00fdfa17a098adc4f2e5785c5890f77448e8f31c0825d36c47bb6fb5c",
+          "decision": "HOLD_VISUAL_MISMATCH_OR_LIKENESS",
+          "reason": "A woman walks behind a man in a town street; following his lead is not established and faces appear recognizable."
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "eventsPreflighted": 20,
+    "candidatesVisuallyReviewed": 20,
+    "acceptedForProvisionalMapping": 2,
+    "held": 18,
+    "generationRequests": 0,
+    "newGeneratedImages": 0,
+    "rights": "UNVERIFIED",
+    "founderApproval": "NONE"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "batchId": "R16-PREFLIGHT-63",
+  "checkedAtUtc": "2026-12-21T13:54:04Z",
+  "sourceRevision": "5f086175413655589504583997bdec0219f1cd1b",
+  "releaseIndexSha256": "d5b54737383cbca28f1b09f3b2fb12366cdef28748f667a3e04f0329b0964d17",
+  "purpose": "Individual source and restriction preflight for w3-s6/1, empty panel with no candidate.",
+  "records": [
+    {
+      "eventId": "w3-s6",
+      "panelId": "w3-s6/1",
+      "sourceDetail": "Natasha clears a path to the controls",
+      "sourceDetailSha256": "cd0bec38959b1aafcc2fd993c02d7863599dcb55846b8956e6a6a6d0116b631c",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Iron_Man_2#Plot",
+      "sourceEvidenceSummary": "The cited Iron Man 2 plot says Romanoff and Hogan infiltrate Hammer\u2019s factory; Romanoff gains access to Hammer Industries software and returns control of Rhodes\u2019s armor. This supports the access-to-controls beat. Exact factory, console, figure appearance and staging are interpretive.",
+      "eventMapMembership": "CONFIRMED",
+      "panelEmpty": true,
+      "existingArtworkFound": false,
+      "providerSafetyHoldRecord": "NONE found; not provider clearance.",
+      "otherHardHoldRecord": "NONE found in generation-holds.json or cinematic/blocked-scenes.json.",
+      "preflightOutcome": "PASS_FOR_PROVISIONAL_INTERPRETIVE_ART",
+      "generationRequest": "COMPLETED; candidate visually inspected and provisionally accepted",
+      "rights": "UNVERIFIED",
+      "founderApproval": "NONE",
+      "visualPolicyVersion": "R16",
+      "visualRestrictions": [
+        "No national flags or symbols",
+        "No logos or insignia",
+        "No actor likeness or copied exact character design",
+        "No violence or weapons",
+        "No readable text"
+      ],
+      "imagePath": "LOREVERSE_RELEASE_01/artwork/w3-s6-natasha-clears-controls-r1.png",
+      "imageSha256": "4e377b4fa640cd291ff13d771655915f1f05228bdc3ba22f4ef8cac7a3d85bc2",
+      "visualReview": "PASS_PROVISIONAL_INTERPRETIVE_ART"
+    }
+  ]
+}

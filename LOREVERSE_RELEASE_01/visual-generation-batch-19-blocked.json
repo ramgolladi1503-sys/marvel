@@ -1,0 +1,17 @@
+{
+  "batchId": "R16-VISUAL-19",
+  "recordedAtUtc": "2026-12-21T02:06:46.594241+00:00",
+  "events": [
+    "w23-8",
+    "w49.4-5"
+  ],
+  "providerRequestId": "4d536a6a-58cb-4ed9-b7fb-3541f27d6645",
+  "status": "PROVIDER_OUTPUT_MODERATION_BLOCK; EVENT_ATTRIBUTION_UNKNOWN",
+  "requests": "Two distinct image prompts were submitted concurrently. The tool returned a single output-stage moderation_blocked error. It did not identify which prompt triggered it; no output path was returned to the caller.",
+  "action": "No retry was made. Both panel reservations were conservatively held with unattributed provider block status. No event-specific generation-hold record was added because attribution is unknown.",
+  "generatedImagesRetrieved": 0,
+  "acceptedImages": 0,
+  "mappings": 0,
+  "approval": "NONE",
+  "rights": "UNVERIFIED"
+}

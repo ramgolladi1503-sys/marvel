@@ -1,0 +1,36 @@
+{
+  "eventId": "w42.1-2",
+  "name": "r16-provisional",
+  "generatedFile": "/Users/madhuram/.codex/generated_images/01a2960a-187c-7e22-8dd6-c132ee459b68/exec-3fabe701-a0c6-413d-b0ee-d874d0396c3c.png",
+  "noLegacyEvidence": "No existing event-specific artwork or legacy candidate was associated at preflight; no legacy candidate is being overwritten.",
+  "preflight": {
+    "eventId": "w42.1-2",
+    "panelId": "w42.1-2/1",
+    "sourceDetail": "Kate learns archery",
+    "sourceDetailSha256": "d32d83bd3e071d20b376dbdd9f11ec91a73c6bce23168f93a661ba52d35e08cc",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hawkeye_(miniseries)#Episodes",
+    "visualPolicyVersion": "R16",
+    "releaseIndexSha256": "fd2f9acbcc18f7c8baffed53500ed35e8049691fdf9268e0afac2fe926809e20",
+    "stateBefore": "EMPTY_UNMAPPED",
+    "existingArtwork": "NONE",
+    "existingArtworkSearch": "Release event artwork, panel map, anchor index, and candidate records checked; no event artwork associated.",
+    "providerSafety": "No matching blocked-scenes or generation-holds record; no retry history found for exact event ID.",
+    "otherRestrictions": "No event exception in source_audit_policy; global no-national-flags rule retained.",
+    "canonicalBeatCheck": "Kate is self-taught; corrected image contains one adult woman practicing alone, without a mentor.",
+    "status": "PASS_FOR_PROVISIONAL_INTERPRETIVE_ART",
+    "reason": "R16 individual preflight passed; source beat is supported and no provider or source restriction blocks provisional concept art.",
+    "imagePath": "LOREVERSE_RELEASE_01/artwork/w42.1-2-r16-provisional.png",
+    "imageSha256": "77a25746aeb919ee17ec280718ca9d3cc5c41f2f94a5e429615725701d9ea5fb",
+    "visualReview": "Single woman practices archery alone at a target; no other people, flags, logos or readable text visible.",
+    "flagReview": "PASS",
+    "decision": "ACCEPT_PROVISIONAL_ANCHOR",
+    "correctiveGeneration": {
+      "initialImageSha256": "5bee0465c95eff27657fc6b485e621bf525650a3565d72edf3e0574e4fb66f55",
+      "initialDecision": "REJECT",
+      "reason": "Initial output added a male instructor; the referenced source describes Kate as self-taught. One corrective output removed the unsupported mentor."
+    }
+  },
+  "prompt": "Create one corrective provisional cinematic 3D digital diorama for Kate learns archery. Depict a single young adult woman practicing archery alone, self-taught, with no other people and no implied mentor or coach. Show a safe training bow and practice target. Generic original appearance, no exact canon costume or actor likeness. Floating circular cutaway platform, crisp cyan and gold glowing rim, pure solid #050811 outside, polished dimensional materials. No readable text, flags, national symbols, logos, injury, violence or labels.",
+  "observation": "A single young adult woman practices with a bow at a target alone, visually representing Kate learning archery without introducing a mentor.",
+  "limits": "Exact face, clothing, practice layout and staging are interpretive; likeness and rights remain unverified. No flag or national symbol visible. Founder approval is NONE."
+}

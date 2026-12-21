@@ -1,0 +1,193 @@
+{
+  "batchId": "R16-EXISTING-ART-REVIEW-53",
+  "reviewedAtUtc": "2026-12-21T17:26:37Z",
+  "scope": "Twenty unanchored existing candidates were individually preflighted and visually assessed. Two source-compatible images were accepted as provisional anchors; eighteen remain held for visible-action mismatch, ambiguity or potential actor likeness. No generation or replacement.",
+  "acceptedAsProvisionalAnchors": [
+    {
+      "eventId": "w52.1-s1",
+      "panelId": "w52.1-s1/1",
+      "path": "docs/preproduction/cinematic-art/reviewed-20261218-batch6/diorama/w52.1-s1-156331cffd.png",
+      "sha256": "156331cffd9e8fed7a1bf7c2e44058a8ef833ae7a61659acffd8efd74ba5fdfb",
+      "decision": "ACCEPT_PROVISIONAL_ANCHOR",
+      "observation": "An anonymous dark-haired figure studies a blank unmarked tag clipped to a fully covered body in a morgue-like room. The examination action reads clearly; no exposed body, graphic detail, readable text, flag, national symbol or logo is visible.",
+      "limitations": "Identity and exact morgue geometry are interpretive; rights remain UNVERIFIED and founder approval NONE.",
+      "reviewer": "Parallel visual reviewer group B; parent visual check"
+    },
+    {
+      "eventId": "w67-s4",
+      "panelId": "w67-s4/1",
+      "path": "docs/preproduction/cinematic-art/generated-20261215/diorama/w67-s4.png",
+      "sha256": "1278af8a8e3d72ed638f48b3b5863c4d06ddb8ae083601d730f2c9ecf64fa6eb",
+      "decision": "ACCEPT_PROVISIONAL_ANCHOR",
+      "observation": "A back-facing figure opens a doorway from a transit-station concourse into a lit laboratory. The discovery of a hidden lab is legible; no readable text, flag, national symbol or logo is visible.",
+      "limitations": "Figure identity, station/lab layout and access details are interpretive; rights remain UNVERIFIED and founder approval NONE.",
+      "reviewer": "Parallel visual reviewer group B; parent visual check"
+    }
+  ],
+  "heldCandidates": [
+    {
+      "eventId": "w3-s4",
+      "sourceDetail": "Rhodey takes an armour home",
+      "path": "docs/preproduction/cinematic-art/stark/diorama/w3-s4-horizontal.png",
+      "sha256": "c3b02d2316078d5a7e1f2d235f6066915b579ae2d56d0b3b65d348fbf7f44343",
+      "decision": "HOLD_VISUAL_MISMATCH_OR_AMBIGUITY",
+      "reason": "A cocktail-party group is visible, but no one is taking armour home.",
+      "reviewer": "Parallel visual reviewer group A"
+    },
+    {
+      "eventId": "w6-5",
+      "sourceDetail": "Banner transforms",
+      "path": "docs/preproduction/cinematic-art/reviewed-20261217-waveu/diorama/w6-5-5a57cb5744.png",
+      "sha256": "5a57cb57445365addfe0f1e6e46930d51c201e754fec4b5041937c11f3501236",
+      "decision": "HOLD_LIKENESS_OR_SOURCE_AMBIGUITY",
+      "reason": "A transformation-like green figure is behind a detailed, potentially recognizable human face; likeness risk prevents use.",
+      "reviewer": "Parallel visual reviewer group A"
+    },
+    {
+      "eventId": "w15-9",
+      "sourceDetail": "Ego dies",
+      "path": "docs/preproduction/cinematic-art/stark/diorama/w15-9-horizontal.png",
+      "sha256": "8605b41831fecb070dd93246d043d294eeccd66a9953f578f52bd0c2baf8e99a",
+      "decision": "HOLD_VISUAL_MISMATCH_OR_AMBIGUITY",
+      "reason": "Only an empty alien landscape is visible; the death/consequence beat is absent.",
+      "reviewer": "Parallel visual reviewer group A"
+    },
+    {
+      "eventId": "w15-s3",
+      "sourceDetail": "Rocket traps Ravagers",
+      "path": "docs/preproduction/cinematic-art/stark/diorama/w15-s3-horizontal.png",
+      "sha256": "9b41940f5006e2a49ac4829812e4e9125c0b57c8e51063d1a229d90de2348689",
+      "decision": "HOLD_VISUAL_MISMATCH_OR_AMBIGUITY",
+      "reason": "A small raccoon-like figure stands alone on a forest path; no trap or Ravagers are shown.",
+      "reviewer": "Parallel visual reviewer group A"
+    },
+    {
+      "eventId": "w16-10",
+      "sourceDetail": "Peter saves Toomes",
+      "path": "docs/preproduction/cinematic-art/reviewed-20261218-art-wave-16/diorama/w16-10-5bf2499fc8.png",
+      "sha256": "5bf2499fc8296831ad7f3aedbdebd72d8bb290c571e37f6a95a25e94bbcb8e7b",
+      "decision": "HOLD_LIKENESS_REVIEW",
+      "reason": "A masked figure helps an older man amid rubble, but the older face is detailed enough to raise actor-likeness concern.",
+      "reviewer": "Parallel visual reviewer group A"
+    },
+    {
+      "eventId": "w17-4",
+      "sourceDetail": "Hela breaks Mjolnir",
+      "path": "docs/preproduction/cinematic-art/reviewed-20261218-w17-4/diorama/w17-4-612b63e5c9.png",
+      "sha256": "612b63e5c9143078f815a797c72392f920db9c40e9f7d331f6002196926baf4b",
+      "decision": "HOLD_VISUAL_MISMATCH_OR_AMBIGUITY",
+      "reason": "A broken hammer is shown without Hela or the breaking action.",
+      "reviewer": "Parallel visual reviewer group A"
+    },
+    {
+      "eventId": "w17-5",
+      "sourceDetail": "Thor lands on Sakaar",
+      "path": "docs/preproduction/cinematic-art/generated-20261217/w17-5/diorama/w17-5.png",
+      "sha256": "affa61e7ac51d90048ce8b8e0c4b913c65e7fa63dc5f05e0cb4b1f367ff328fb",
+      "decision": "HOLD_VISUAL_MISMATCH_OR_AMBIGUITY",
+      "reason": "A caped figure and spacecraft appear in an arena-like landscape, but the landing action is not shown.",
+      "reviewer": "Parallel visual reviewer group A"
+    },
+    {
+      "eventId": "w66-s2",
+      "sourceDetail": "Logan tracks an injured bear",
+      "path": "docs/preproduction/cinematic-art/reviewed-agent-art-w66-w46-20261218/diorama/w66-s2-97b45124e9.png",
+      "sha256": "97b45124e9af1737746e01cfd70783972ef8c0e18ec4832620e69ec40a663df2",
+      "decision": "HOLD_VISUAL_MISMATCH_OR_AMBIGUITY",
+      "reason": "A crouched figure studies tracks toward a bear, but the source-specific injured-bear cue is not visible.",
+      "reviewer": "Parallel visual reviewer group B"
+    },
+    {
+      "eventId": "w67-s1",
+      "sourceDetail": "Richard tries to transmit data",
+      "path": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w67-s1.png",
+      "sha256": "5bc4a6253e84e460da6cf4c3d5b236bec00c5279f6eb356c07eed36073707975",
+      "decision": "HOLD_VISUAL_MISMATCH_OR_AMBIGUITY",
+      "reason": "A figure works an aircraft console; attempted data transmission is not visually established.",
+      "reviewer": "Parallel visual reviewer group B; parent visual check"
+    },
+    {
+      "eventId": "w68-s1",
+      "sourceDetail": "Kitty demonstrates a mental escape",
+      "path": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w68-s1.png",
+      "sha256": "1df848ea74e49466caee8fe8d0dd2db4d7a57d33ad5836c4ae236b908fed0b84",
+      "decision": "HOLD_VISUAL_MISMATCH_OR_AMBIGUITY",
+      "reason": "Two figures sit in a cabin with a glowing effect, but the mental escape is not established.",
+      "reviewer": "Parallel visual reviewer group B"
+    },
+    {
+      "eventId": "w68-s5",
+      "sourceDetail": "Raven impersonates Stryker",
+      "path": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w68-s5.png",
+      "sha256": "ebc48fe0ef9aa33f0dfb5c55783df4849aa40a8c8a0b6f662934d1fd1964c733",
+      "decision": "HOLD_VISUAL_MISMATCH_OR_AMBIGUITY",
+      "reason": "Two figures speak beside a river; impersonation or identity reveal is not established.",
+      "reviewer": "Parallel visual reviewer group B"
+    },
+    {
+      "eventId": "w74-s2",
+      "sourceDetail": "Eddie climbs into a tank",
+      "path": "docs/preproduction/cinematic-art/reviewed-agent-art-w74-s2-20261218/diorama/w74-s2-ce660975d6.png",
+      "sha256": "ce660975d690c2e6d40bde0f3688500f24c1304729dc7e7a83c8dd2aa306ca95",
+      "decision": "HOLD_LIKENESS_REVIEW",
+      "reason": "The figure climbs into an aquarium tank, matching the action, but the detailed face raises potential actor-likeness concern.",
+      "reviewer": "Parallel visual reviewer group B"
+    },
+    {
+      "eventId": "w74-s4",
+      "sourceDetail": "Anne carries the symbiote",
+      "path": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w74-s4.png",
+      "sha256": "fd693ffc432283b575677389ef69f4615712a87a2e64b116e1e3257066a6ac67",
+      "decision": "HOLD_VISUAL_MISMATCH_OR_LIKENESS",
+      "reason": "A woman carries a jar through a forest; the symbiote is not visually identifiable and the face appears recognizable.",
+      "reviewer": "Parallel visual reviewer group C"
+    },
+    {
+      "eventId": "w80.1-s1",
+      "sourceDetail": "Matt follows a shipment",
+      "path": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w80.1-s1.png",
+      "sha256": "3047dfaba0eeeda34d8bc9516daa423d7cccc2adf98acb9f09f4148a5dd37f23",
+      "decision": "HOLD_VISUAL_MISMATCH_OR_LIKENESS",
+      "reason": "A man watches cargo in a ship interior, but following the shipment is unclear and the face appears recognizable.",
+      "reviewer": "Parallel visual reviewer group C"
+    },
+    {
+      "eventId": "w81-s3",
+      "sourceDetail": "Frank changes his priority",
+      "path": "docs/preproduction/cinematic-art/reviewed-agent-w81-s3-20261218/diorama/w81-s3-e46e069fe2.png",
+      "sha256": "e46e069fe292491e6cd66c4fbaefbc1cf2d15b431750532c6d1db8be2709daf9",
+      "decision": "HOLD_VISUAL_MISMATCH_OR_LIKENESS",
+      "reason": "A man stands apart while a family greets him at a doorway; the priority change is unclear and faces appear recognizable.",
+      "reviewer": "Parallel visual reviewer group C"
+    },
+    {
+      "eventId": "what1.6-s1",
+      "sourceDetail": "Tony challenges Erik",
+      "path": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/what1.6-s1.png",
+      "sha256": "9d99faa103a2f8483920e6458e007addc816ed68de59a0fa32013044ace01b1f",
+      "decision": "HOLD_VISUAL_MISMATCH_OR_LIKENESS",
+      "reason": "Two men face each other in a lab, but the challenge is not visually communicated and faces appear recognizable.",
+      "reviewer": "Parallel visual reviewer group C"
+    },
+    {
+      "eventId": "what2.7-s1",
+      "sourceDetail": "Hela practises restraint",
+      "path": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/what2.7-s1.png",
+      "sha256": "03312948485a67df9ff4f4aca7ec6fb28db853f0cda46ea3ea2f07017cc6ad83",
+      "decision": "HOLD_VISUAL_MISMATCH_OR_LIKENESS",
+      "reason": "A woman gestures toward villagers; practising restraint is not shown and faces appear recognizable.",
+      "reviewer": "Parallel visual reviewer group C"
+    },
+    {
+      "eventId": "what3.6-s1",
+      "sourceDetail": "Kate follows Shang-Chi’s lead",
+      "path": "docs/preproduction/cinematic-art/generated-20261215/diorama/what3.6-s1.png",
+      "sha256": "05bc11b00fdfa17a098adc4f2e5785c5890f77448e8f31c0825d36c47bb6fb5c",
+      "decision": "HOLD_VISUAL_MISMATCH_OR_LIKENESS",
+      "reason": "A woman walks behind a man in a town street; following his lead is not established and faces appear recognizable.",
+      "reviewer": "Parallel visual reviewer group C"
+    }
+  ],
+  "approval": "NONE",
+  "rights": "UNVERIFIED"
+}

@@ -1,0 +1,34 @@
+{
+  "batchId": "R16-PREFLIGHT-76",
+  "checkedAtUtc": "2026-12-21T15:10:31Z",
+  "sourceRevision": "5f086175413655589504583997bdec0219f1cd1b",
+  "releaseIndexSha256": "ec8d0b73104109e6999d1b2261004e41bd9199093167424e27e54e531ba89b38",
+  "purpose": "Source, event-map, restriction and empty-panel preflight for w16-3/1.",
+  "records": [
+    {
+      "eventId": "w16-3",
+      "panelId": "w16-3/1",
+      "sourceDetail": "Peter tracks a buyer",
+      "sourceDetailSha256": "e0cec10ffabc3e6a7027af6c4a10304a67bc5b7d7be0e996a9ffd57e349dc3d0",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Spider-Man:_Homecoming#Plot",
+      "eventMapMembership": "CONFIRMED",
+      "panelEmpty": true,
+      "existingArtworkFound": false,
+      "providerSafetyHoldRecord": "NONE found; absence is not provider clearance.",
+      "otherHardHoldRecord": "NONE found in generation holds, source clarifications, source audit exceptions or blocked scenes.",
+      "sourceEvidenceSummary": "The cited plot says Peter studies a device, follows its tracking signal to Maryland, later captures Toomes’s buyer on the Staten Island Ferry. It supports tracking and pursuing the buyer but not the exact intermediary shot, interface, clothing or location in this panel.",
+      "preflightOutcome": "PASS_FOR_PROVISIONAL_INTERPRETIVE_ART",
+      "visualPolicyVersion": "R16",
+      "visualRestrictions": [
+        "No flags or national symbols",
+        "No actor likeness or copied Spider-Man suit",
+        "No logos or readable interface text",
+        "No weapon, injury, blood or gore",
+        "No exact location claim"
+      ],
+      "rights": "UNVERIFIED",
+      "founderApproval": "NONE",
+      "reservationStatus": "RESERVED"
+    }
+  ]
+}

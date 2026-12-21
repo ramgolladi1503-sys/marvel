@@ -1,0 +1,37 @@
+{
+  "batchId": "R16-PREFLIGHT-64",
+  "checkedAtUtc": "2026-12-21T13:58:01Z",
+  "sourceRevision": "5f086175413655589504583997bdec0219f1cd1b",
+  "releaseIndexSha256": "a2ff10e2de378057bbfcfef5e696fe1621d4903c78ee19cb511dec0c69e8cb80",
+  "purpose": "Individual source and restriction preflight for w8-8/1, empty panel with no candidate.",
+  "records": [
+    {
+      "eventId": "w8-8",
+      "panelId": "w8-8/1",
+      "sourceDetail": "Thor redirects Malekith\u2019s ship",
+      "sourceDetailSha256": "faf052b7b532b9867183a8546a8bb5c705017c49ae4da23787d0a31cdddde5da",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Thor:_The_Dark_World#Plot",
+      "sourceEvidenceSummary": "The cited Thor: The Dark World plot says Jane\u2019s group uses scientific equipment to transport Malekith to Svartalfheim, where he is crushed by his own ship. This supports the ship-transport beat; it does not identify the ship\u2019s design or exact visual trajectory.",
+      "eventMapMembership": "CONFIRMED",
+      "panelEmpty": true,
+      "existingArtworkFound": false,
+      "providerSafetyHoldRecord": "NONE found; not provider clearance.",
+      "otherHardHoldRecord": "NONE found in generation-holds.json or cinematic/blocked-scenes.json.",
+      "preflightOutcome": "PASS_FOR_PROVISIONAL_INTERPRETIVE_ART",
+      "generationRequest": "First candidate rejected for duplicate-vessel ambiguity and preserved; corrected single-vessel candidate visually inspected and accepted",
+      "rights": "UNVERIFIED",
+      "founderApproval": "NONE",
+      "visualPolicyVersion": "R16",
+      "visualRestrictions": [
+        "No national flags or symbols",
+        "No logos or insignia",
+        "No actor likeness or copied exact design",
+        "No weapons, crashes or impacts",
+        "No readable text"
+      ],
+      "imagePath": "LOREVERSE_RELEASE_01/artwork/w8-8-thor-redirects-ship-r1.png",
+      "imageSha256": "e16ced93865856e5d7d0b351456123d8186c74f4ec5bbde75de06344d9ecc27e",
+      "visualReview": "PASS_PROVISIONAL_INTERPRETIVE_ART"
+    }
+  ]
+}

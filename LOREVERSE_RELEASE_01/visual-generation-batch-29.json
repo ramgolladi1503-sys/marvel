@@ -1,0 +1,39 @@
+{
+  "batchId": "R16-VISUAL-29",
+  "recordedAtUtc": "2026-12-21T09:55:30Z",
+  "sourceRevision": "5f086175413655589504583997bdec0219f1cd1b",
+  "eventId": "w27-11",
+  "panelId": "w27-11/1",
+  "sourceDetail": "Peter accepts erasure",
+  "sourceDetailSha256": "68aa3bf2988e1f2a8e499e1cdb1fb46234c6cf2f6cd7fbc3909cc4341bd23c50",
+  "sourceEvidence": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Spider-Man:_No_Way_Home#Plot",
+      "support": "Peter chooses to erase himself from everyone’s memory and asks Strange to cast the spell while promising to find MJ and Ned."
+    }
+  ],
+  "generation": {
+    "provider": "OpenAI built-in image_gen",
+    "toolCallElapsedSeconds": 27.4,
+    "exactCompletionTimestamp": "not exposed by tool output",
+    "generatorOutputPath": "/Users/madhuram/.codex/generated_images/c8d495c1-c385-4f24-bf03-ae9218b9ea82/exec-014b049e-a226-40b4-958e-568726039c79.png",
+    "projectPath": "LOREVERSE_RELEASE_01/artwork/w27-11-peter-erasure-choice-r1.png",
+    "sha256": "5c4e1a24c407a5fe3e14427e9e805f3ec632e0c1fa02c43ab1a864d429d7ad76",
+    "result": "OUTPUT_RETURNED"
+  },
+  "visualReview": {
+    "decision": "ACCEPT_PROVISIONAL_ANCHOR",
+    "observation": "A non-identifiable teenage boy seen from behind raises his hand toward a luminous spell circle; an anonymous sorcerer silhouette faces him, and two faint companion reflections symbolize memory loss.",
+    "interpretiveDetails": [
+      "spell appearance",
+      "location and geometry",
+      "companion reflections",
+      "lighting and framing"
+    ],
+    "flags": "No national flag or symbol visible."
+  },
+  "status": "MAPPED_AND_VALIDATED_LOCALLY",
+  "approval": "NONE",
+  "rights": "UNVERIFIED",
+  "endToEndElapsedSeconds": null
+}

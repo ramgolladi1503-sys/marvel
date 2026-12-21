@@ -1,0 +1,71 @@
+{
+  "batchId": "R16-EXISTING-REVIEW-15",
+  "reviewedAtUtc": "2026-12-21T15:57:37.935736+00:00",
+  "scope": "Bounded review of previously unreviewed existing artwork. Existing candidate bytes and historical source records were preserved. Rights and founder approval are not granted.",
+  "records": [
+    {
+      "eventId": "w7-8",
+      "image": "docs/preproduction/cinematic-art/stark/diorama/w7-8-horizontal.png",
+      "sha256": "91e20dc53c32c2b662035292eed2296642132b84ba0dd87a3a18c76607255b0b",
+      "decision": "HOLD_VISUAL_MISMATCH",
+      "observation": "A woman stands alone in a loft-like interior.",
+      "reason": "The source event is Killian capturing Pepper; the image shows no capture or interaction.",
+      "reviewer": "Codex local visual inspection",
+      "visuallyInspected": true
+    },
+    {
+      "eventId": "w7-9",
+      "image": "docs/preproduction/cinematic-art/stark/diorama/w7-9-horizontal.png",
+      "sha256": "286c22d6c826f431d5f3ea3c93ff149ac8381f7e757a9d5dc4e074c68e3422e9",
+      "decision": "HOLD_VISUAL_MISMATCH",
+      "observation": "A woman stands in a furnished loft interior.",
+      "reason": "The source event is Pepper gaining Extremis; no transformation or Extremis cue is visible.",
+      "reviewer": "Codex local visual inspection",
+      "visuallyInspected": true
+    },
+    {
+      "eventId": "w7-10",
+      "image": "docs/preproduction/cinematic-art/stark/diorama/w7-10-horizontal.png",
+      "sha256": "ca213c7701aa47e71001bd118942e9df81d9e34f0d87f1f0d2d39c5f00bbe601",
+      "decision": "HOLD_VISUAL_MISMATCH",
+      "observation": "A woman stands alone on a rooftop at sunset.",
+      "reason": "The source event is Pepper defeating Killian; no confrontation or defeat is shown.",
+      "reviewer": "Codex local visual inspection",
+      "visuallyInspected": true
+    },
+    {
+      "eventId": "w7-s4",
+      "image": "docs/preproduction/cinematic-art/stark/diorama/w7-s4-horizontal.png",
+      "sha256": "b6eec21cb64dd45f7416a83bc79c74445a30c1ea87b60d4989ba86490d0ca453",
+      "decision": "HOLD_VISUAL_MISMATCH",
+      "observation": "An older man reclines in a bright luxury interior.",
+      "reason": "The image shows a man reclining in a luxury interior; Trevor stepping out of character is not visible.",
+      "reviewer": "Codex local visual inspection",
+      "visuallyInspected": true
+    },
+    {
+      "eventId": "w13-1",
+      "image": "docs/preproduction/cinematic-art/stark/diorama/w13-1-horizontal.png",
+      "sha256": "52f9cf86a4a42a6ada0f10de5b0bd11a110d150690332fe2238fd61c5849b38b",
+      "decision": "HOLD_VISUAL_MISMATCH",
+      "observation": "Pedestrians and vehicles move along an ordinary market street.",
+      "reason": "The source event is a blast that kills civilians; no blast or consequence is depicted.",
+      "reviewer": "Codex local visual inspection",
+      "visuallyInspected": true
+    },
+    {
+      "eventId": "w13-s7",
+      "image": "docs/preproduction/cinematic-art/stark/diorama/w13-s7-horizontal.png",
+      "sha256": "18d6e71c8d7f90862cf24d9960a9faf636493061c86dbb9b2829a6f629785fa9",
+      "decision": "ACCEPT_PROVISIONAL_ANCHOR",
+      "visuallyInspected": true,
+      "observation": "A blond adult visitor sits across a transparent security divider from two adult friends; a secure prison visiting room and coastal facility are visible. No flag or readable text is present.",
+      "reason": "The visible prison visit matches the event-level beat. Prison layout, identities, appearance and framing remain interpretive.",
+      "limits": "The source supports Steve meeting imprisoned allies at the Raft, but this still does not depict their later escape. The figures are not identified by the image itself; exact staging, likeness and rights remain unverified. Founder approval NONE.",
+      "visualPolicyVersion": "R16",
+      "founderApproval": "NONE",
+      "rights": "UNVERIFIED",
+      "reviewer": "Codex local visual inspection"
+    }
+  ]
+}

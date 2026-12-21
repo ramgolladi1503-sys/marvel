@@ -1,0 +1,49 @@
+{
+  "batchId": "R16-PREFLIGHT-53",
+  "checkedAtUtc": "2026-12-21T13:14:42.983640+00:00",
+  "sourceRevision": "5f086175413655589504583997bdec0219f1cd1b",
+  "releaseIndexSha256": "b7ceb98ff757eedf85f1756bec079f52f24d666c9499d497883583ff9038a2e6",
+  "purpose": "Individual source and restriction preflight for w9-7, an empty first panel with no existing candidate.",
+  "records": [
+    {
+      "eventId": "w9-7",
+      "panelId": "w9-7/1",
+      "sourceDetail": "Steve refuses to kill him",
+      "sourceDetailSha256": "c307c5315676204c806aaac053e84868a810d4a4233876ceb92d94a9c7f3e5db",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Captain_America:_The_Winter_Soldier#Plot",
+      "sourceEvidenceSummary": "The plot states Rogers refuses to fight Barnes; Barnes hesitates when given the chance to kill him. This supports Rogers’s refusal to kill his friend. Exact character appearance, deck layout and staging remain interpretive.",
+      "eventMapMembership": "CONFIRMED",
+      "panelEmpty": true,
+      "existingArtworkFound": false,
+      "providerSafetyHoldRecord": "NONE found for this event; not provider clearance.",
+      "otherHardHoldRecord": "NONE found in generation-holds.json, cinematic/blocked-scenes.json or source_audit_policy event exceptions.",
+      "preflightOutcome": "PASS_FOR_PROVISIONAL_INTERPRETIVE_ART",
+      "generationRequest": "Two candidates held for likeness risk; third targeted edit visually inspected and accepted",
+      "rights": "UNVERIFIED",
+      "founderApproval": "NONE",
+      "visualPolicyVersion": "R16",
+      "visualRestrictions": [
+        "No flags or national symbols",
+        "No logos, shield or insignia",
+        "No actor likeness or copied exact costume",
+        "No weapons, impact, injury, blood or gore",
+        "No readable text"
+      ],
+      "rejectedCandidates": [
+        {
+          "path": "LOREVERSE_RELEASE_01/artwork/rejected/w9-7-face-likeness-risk-r1.png",
+          "sha256": "e9a7c1236dd48130f48e90858ae91ff3234085958ff597520248587c559c2822",
+          "reason": "Initial faces read as recognizable actor likeness. Preserved but not mapped; a later targeted edit replaced both faces with featureless unmarked coverings."
+        },
+        {
+          "path": "LOREVERSE_RELEASE_01/artwork/rejected/w9-7-profile-likeness-risk-r2.png",
+          "sha256": "da87aeaf257e787e7cc7af5d9b5f170e030f158dcbc6d2db588d59ed2ebeec37",
+          "reason": "First correction retained recognizable facial profiles. Preserved but not mapped; a later targeted edit replaced both faces with featureless unmarked coverings."
+        }
+      ],
+      "imagePath": "LOREVERSE_RELEASE_01/artwork/w9-7-steve-refuses-to-kill-r1.png",
+      "imageSha256": "364442aba85ed8bd1f5ddef587c0cfcf227d9b5f5c498e857784fee8ccaeccea",
+      "visualReview": "PASS_PROVISIONAL_INTERPRETIVE_ART"
+    }
+  ]
+}

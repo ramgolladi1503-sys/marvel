@@ -1,0 +1,109 @@
+{
+  "batchId": "R16-EXISTING-ART-REVIEW-49",
+  "reviewedAtUtc": "2026-12-21T16:46:23+00:00",
+  "scope": "Six provisional anchors and four visual holds from unresolved exact-image candidates. Hashes matched local sealed assets; no image generation or replacement.",
+  "records": [
+    {
+      "eventId": "w4-s5",
+      "sourceDetail": "Thor fails to lift the hammer",
+      "image": "docs/preproduction/cinematic-art/reviewed-20261217-wavej/diorama/w4-s5-0a8b16afa6.png",
+      "sha256": "0a8b16afa638e1f6fdf76a28cb15fb9ad64bdaaa222d984ff2a09c3d1aa3f8d6",
+      "decision": "ACCEPT_PROVISIONAL_ANCHOR",
+      "observation": "One long-haired adult strains to lift a grounded hammer in a rocky crater. The failed lift is visually clear; no injury or wounds are shown.",
+      "limitations": "Crater geometry, costume, hammer design, identity/likeness and exact blocking are interpretive or unverified; rights remain unverified.",
+      "reviewer": "Codex local visual review",
+      "priorSkippedReview": "reviews-round3-part0.json"
+    },
+    {
+      "eventId": "w6-1",
+      "sourceDetail": "Loki steals the cube",
+      "image": "docs/preproduction/cinematic-art/reviewed-20261217-wavet/diorama/w6-1-95224a3c57.png",
+      "sha256": "95224a3c5749e08ec29c100176e8765279c244fe1c252d19c0e8a15116deb08d",
+      "decision": "ACCEPT_PROVISIONAL_ANCHOR",
+      "observation": "A gloved hand lifts a glowing blue cube, clearly representing the cube being taken. The image is an isolated artifact insert and does not assert a setting.",
+      "limitations": "The cube appearance and hand are interpretive; setting is intentionally not asserted; identity/likeness and rights remain unverified.",
+      "reviewer": "Parallel visual reviewer group B",
+      "priorSkippedReview": "reviews-round3-part0.json"
+    },
+    {
+      "eventId": "w7-s3",
+      "sourceDetail": "Harley finds the armour",
+      "image": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w7-s3-rde43bf0fb81af40b.png",
+      "sha256": "de43bf0fb81af40bf6d4af258e6061363e9bcca4c26c8e78d15641016772229e",
+      "decision": "ACCEPT_PROVISIONAL_ANCHOR",
+      "observation": "A boy enters a garage and sees an inactive armor suit. The discovery is clear; the garage, suit details and likeness remain interpretive.",
+      "limitations": "Garage layout, suit details, identity/likeness and rights remain unverified; no exact film-set claim.",
+      "reviewer": "Parallel visual reviewer group B",
+      "priorSkippedReview": "reviews-round3-part0.json"
+    },
+    {
+      "eventId": "w7-s5",
+      "sourceDetail": "Savin takes the president",
+      "image": "docs/preproduction/cinematic-art/reviewed-review-import-20261218-wave4/diorama/w7-s5-ae12220b5d.png",
+      "sha256": "ae12220b5df00157534e8cf222674553463fb3b699908c4ad947725afde33a7a",
+      "decision": "ACCEPT_PROVISIONAL_ANCHOR",
+      "observation": "A suited figure escorts an older suited man along an aircraft aisle, conveying the president being taken aboard the aircraft. No graphic harm is shown.",
+      "limitations": "Aircraft interior, clothing, identity/likeness and precise blocking are interpretive; no rights or canonical-frame claim.",
+      "reviewer": "Parallel visual reviewer group B",
+      "priorSkippedReview": "reviews-round3-part0.json"
+    },
+    {
+      "eventId": "w8-s1",
+      "sourceDetail": "Bor hides the Aether",
+      "image": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w8-s1.png",
+      "sha256": "38ccf1ac21d4de98a5c907258617f80d8d307eedae67f714d2df68ecb385884f",
+      "decision": "ACCEPT_PROVISIONAL_ANCHOR",
+      "observation": "An older armored figure conceals a glowing red vessel among broken stone. This communicates hiding the artifact; exact artifact appearance, location and staging are interpretive.",
+      "limitations": "Artifact appearance, battlefield layout, costume, identity/likeness and exact staging are interpretive or unverified; rights remain unverified.",
+      "reviewer": "Parallel visual reviewer group C",
+      "priorSkippedReview": "reviews-round3-part0.json"
+    },
+    {
+      "eventId": "w10-s3",
+      "sourceDetail": "Groot pulls a component early",
+      "image": "docs/preproduction/cinematic-art/reviewed-20261217-waves/diorama/w10-s3-7fe288b5a4.png",
+      "sha256": "7fe288b5a4225528aca0b40accf15251821181df7e561d51bd4c1ad98f4cd5e5",
+      "decision": "ACCEPT_PROVISIONAL_ANCHOR",
+      "observation": "A tree-like figure pulls a rectangular component from a prison-cell wall panel, clearly representing the component-pull beat. Cell layout and materials are interpretive.",
+      "limitations": "Cell layout, panel design, component appearance, identity/likeness and rights remain unverified.",
+      "reviewer": "Parallel visual reviewer group C",
+      "priorSkippedReview": "reviews-round3-part0.json"
+    }
+  ],
+  "heldCandidates": [
+    {
+      "eventId": "w1-s5",
+      "path": "docs/preproduction/cinematic-art/generated-20261218-stark-refill-c/diorama/w1-s5-diorama-grille-v2.png",
+      "sha256": "ae140c3cfcf4ad390e0b7a473374efa2561eff0135867531f3d4f347e9ad98cc",
+      "decision": "HOLD_VISUAL_MISMATCH_OR_AMBIGUITY",
+      "reason": "The lift action is visible, but armor/freeway staging is not source-verified by the current contract.",
+      "flagReview": "PASS"
+    },
+    {
+      "eventId": "w1-s6",
+      "path": "docs/preproduction/cinematic-art/generated-20261218-stark-refill-c/diorama/w1-s6-diorama.png",
+      "sha256": "efd31e77c22815c8c0edafb846df69ddc1e3dae9e6ba74a9927fea3a66084465",
+      "decision": "HOLD_VISUAL_MISMATCH_OR_AMBIGUITY",
+      "reason": "A frost-covered armored figure is visible, but icing disrupting the suit is not clear.",
+      "flagReview": "PASS"
+    },
+    {
+      "eventId": "w4-2",
+      "path": "docs/preproduction/cinematic-art/worlds/diorama/jotunheim-arrival.png",
+      "sha256": "3d6b35d8d72f00865990a6e31bcab29fc766db48bb3e9f975c7a803564e32dcc",
+      "decision": "HOLD_VISUAL_MISMATCH_OR_AMBIGUITY",
+      "reason": "A lone figure overlooks an icy landscape; the group invasion of Jotunheim is not shown.",
+      "flagReview": "PASS"
+    },
+    {
+      "eventId": "w7-s6",
+      "path": "docs/preproduction/cinematic-art/reviewed-20261218-art-wave-2/diorama/w7-s6-2760b40c1d.png",
+      "sha256": "2760b40c1d0690503992379cc4ae10b838d0fde24568636299de539ba8662ed7",
+      "decision": "HOLD_VISUAL_MISMATCH_OR_AMBIGUITY",
+      "reason": "Armored suits walk forward from a hangar-like dock; Tony calling in the spare suits is not shown.",
+      "flagReview": "PASS"
+    }
+  ],
+  "approval": "NONE",
+  "rights": "UNVERIFIED"
+}

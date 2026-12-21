@@ -1,0 +1,24 @@
+{
+  "eventId": "w13-s3",
+  "panelId": "w13-s3/1",
+  "visualPolicyVersion": "R16",
+  "releaseIndexSha256": "56caefdf462ab83e6f8bc8d78deead7f65964bd2e6dac255f6b1be5d068db0d8",
+  "stateBefore": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+  "sourceDetail": "Bucky buys fruit",
+  "sourceDetailSha256": "ee5ab57d046c31779eb9fa37569895a72f1a5f08a87875980d6a0ee380445ba2",
+  "sourceEvidence": {
+    "url": "https://d23.com/the-falcon-and-the-winter-soldiers-mcu-origins-explained/",
+    "supportedBeat": "Bucky is buying plums at a market in Bucharest.",
+    "scope": "Confirms the central fruit-buying moment and Bucharest context. Market layout, architecture, character appearance, lighting and camera remain interpretive."
+  },
+  "existingArtwork": "docs/preproduction/cinematic-art/stark/diorama/w13-s3-horizontal.png",
+  "existingArtworkSha256": "07e02eb2f99c8b674c885c0ebcea18653bd86d06b20e50e6f4bd7c9565c83f3d",
+  "existingArtworkReview": "The sealed image shows a long-haired man selecting a plum from a fruit stall; the prior source audit records the gesture as fitting the source. R16 permits the market and camera staging to remain interpretive.",
+  "providerSafety": "No event entry in generation-holds.json or cinematic/blocked-scenes.json; no no-retry record for this event.",
+  "otherRestrictions": "No source audit exception, exact-asset exclusion, blocked path/hash or flag-review failure found. Rights remain UNVERIFIED. No national flag or symbol is visible.",
+  "canonicalBeatCheck": "D23 confirms Bucky buys plums at a market in Bucharest. Candidate depicts a person selecting fruit at an outdoor stall; no later event is included.",
+  "status": "PASS_FOR_PROVISIONAL_INTERPRETIVE_ART",
+  "reason": "R16 event-specific preflight passes using an existing sealed image. Only the source-supported central beat is treated as factual; visual staging remains interpretive.",
+  "approval": "NONE",
+  "rights": "UNVERIFIED"
+}

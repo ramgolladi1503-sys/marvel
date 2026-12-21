@@ -1,0 +1,42 @@
+{
+  "batchId": "R16-VISUAL-27",
+  "recordedAtUtc": "2026-12-21T09:43:39Z",
+  "sourceRevision": "5f086175413655589504583997bdec0219f1cd1b",
+  "eventId": "w52.6-4",
+  "panelId": "w52.6-4/1",
+  "sourceDetail": "Billy researches Westview",
+  "sourceDetailSha256": "6441e3d07448ec73866461a82b3b68ebbc224aaa96e7e222659b73f6fed0ba11",
+  "sourceEvidence": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Agatha_All_Along_(miniseries)#Episodes",
+      "role": "project source"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Familiar_by_Thy_Side",
+      "support": "Billy investigates the Westview anomaly and continues research into Harkness and the Witches’ Road; source supports the research beat, not exact staging."
+    }
+  ],
+  "generation": {
+    "provider": "OpenAI built-in image_gen",
+    "toolCallElapsedSeconds": 30.6,
+    "exactCompletionTimestamp": "not exposed by tool output",
+    "generatorOutputPath": "/Users/madhuram/.codex/generated_images/c8d495c1-c385-4f24-bf03-ae9218b9ea82/exec-a99dd360-58ca-4e89-a5bc-9d65a6cc0bf6.png",
+    "projectPath": "LOREVERSE_RELEASE_01/artwork/w52.6-4-billy-research-r1.png",
+    "sha256": "45fce7a013f50f37ab94ce3320317d6b3ba37db0d67f2c0ba040dcca299114ed",
+    "result": "OUTPUT_RETURNED"
+  },
+  "visualReview": {
+    "decision": "ACCEPT_PROVISIONAL_ANCHOR",
+    "observation": "Non-identifiable teenager from behind studies a laptop, town map and research notes; focused research is the central readable action.",
+    "interpretiveDetails": [
+      "room and desk layout",
+      "map and screen contents",
+      "lighting and camera staging"
+    ],
+    "flags": "No national flag or symbol visible in inspected image."
+  },
+  "status": "MAPPED_AND_VALIDATED_LOCALLY",
+  "approval": "NONE",
+  "rights": "UNVERIFIED",
+  "endToEndElapsedSeconds": null
+}

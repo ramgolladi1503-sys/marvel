@@ -1,0 +1,50 @@
+{
+  "scope": "SHA256(eventId) modulo 3 = 1, remaining unreviewed artwork events in index order",
+  "status": "REVIEW_RECOMMENDATIONS_ONLY",
+  "records": [
+    {
+      "eventId": "w79.8-s1",
+      "sourceDetail": "Trevor greets an unexpected visitor",
+      "sourcePage": 171,
+      "image": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w79.8-s1.png",
+      "sha256": "b5703504b0520323be5919f7531aff74747e0860e257ec59fd76c67322a3d729",
+      "decision": "RECOMMEND_HELD",
+      "visibleEvidence": "A seated man smiles as a woman enters through a doorway.",
+      "limitations": "A greeting is suggested. Identities and context remain interpretive.",
+      "founderApproval": "NONE",
+      "visuallyInspected": true
+    },
+    {
+      "eventId": "what2.8-s1",
+      "sourceDetail": "A storm interrupts festivities",
+      "sourcePage": 206,
+      "image": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/what2.8-s1.png",
+      "sha256": "ba87dcf55c49cb4e38b3bf6a55dff673e0b88813a9947d78d6c6fa5786ef54e2",
+      "decision": "RECOMMEND_HELD",
+      "visibleEvidence": "Rain falls over a banquet courtyard as guests gather beneath arches.",
+      "limitations": "The storm is visible. The exact festivities and setting are interpretive.",
+      "founderApproval": "NONE",
+      "visuallyInspected": true
+    },
+    {
+      "eventId": "what3.5-s1",
+      "sourceDetail": "Riri hears encouragement",
+      "sourcePage": 212,
+      "image": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/what3.5-s1.png",
+      "sha256": "743cd9d71f948bf5ec36543728947956d7eae7579be0d461ce13377879db3993",
+      "decision": "NEEDS_REVIEW",
+      "visibleEvidence": "A woman stands beside a ruined arch facing a distant luminous figure.",
+      "limitations": "Encouragement is inferred. Riri and the speaker are unverified.",
+      "founderApproval": "NONE",
+      "visuallyInspected": true
+    }
+  ],
+  "skipped": [
+    "w78-s5",
+    "w79.4-s1",
+    "w80.1-s1",
+    "w80.7-s1",
+    "what3.3-s1"
+  ],
+  "skipReason": "Sensitive context or image not inspected. No recommendation."
+}

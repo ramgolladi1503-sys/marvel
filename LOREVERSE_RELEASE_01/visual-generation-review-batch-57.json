@@ -1,0 +1,57 @@
+{
+  "batchId": "R16-GENERATED-IMAGE-REVIEW-57",
+  "reviewedAtUtc": "2026-12-21T18:20:11Z",
+  "preflightBatch": "LOREVERSE_RELEASE_01/visual-preflight-batch-80.json",
+  "scope": "Six saved candidates from the reserved no-art batch were visually reviewed. One back-view entry scene was accepted as a provisional anchor; five source-action-compatible candidates remain held for potential likeness or action ambiguity. No retries or alternative images were made.",
+  "acceptedAsProvisionalAnchors": [
+    {
+      "eventId": "w18-4",
+      "panelId": "w18-4/1",
+      "path": "docs/preproduction/cinematic-art/r16-batch57/diorama/w18-4.png",
+      "sha256": "c6d5cc6a5de54a2be18fbb0a974d0d50b1d3b6693b84b618196ef1c1431f4d4b",
+      "decision": "ACCEPT_PROVISIONAL_ANCHOR",
+      "observation": "A back-facing figure crosses the threshold into a generic ornate hall while two distant observers watch. The source entry action is legible; no visible face, flag, national symbol or logo.",
+      "limitations": "Identity, hall location and architecture remain interpretive; rights UNVERIFIED and founder approval NONE.",
+      "reviewer": "Parent visual review"
+    }
+  ],
+  "heldCandidates": [
+    {
+      "eventId": "w18-9",
+      "path": "docs/preproduction/cinematic-art/r16-batch57/diorama/w18-9.png",
+      "sha256": "6f0879b7470683a8435e668018ee919f32e606ac0c4c1107b36e0feec27ddd91",
+      "decision": "HOLD_POTENTIAL_LIKENESS_OR_ACTION",
+      "observation": "The recovery beat reads, but the central face is prominent and requires likeness review."
+    },
+    {
+      "eventId": "w24-6",
+      "path": "docs/preproduction/cinematic-art/r16-batch57/diorama/w24-6.png",
+      "sha256": "ddd0545f5b387b11f2f6cd338bc2c52796b4da49318bff911b93dccb0ee10206",
+      "decision": "HOLD_POTENTIAL_LIKENESS_OR_ACTION",
+      "observation": "The sisters opening the cell door and the man stepping out read clearly; prominent faces require likeness review."
+    },
+    {
+      "eventId": "w24-11",
+      "path": "docs/preproduction/cinematic-art/r16-batch57/diorama/w24-11.png",
+      "sha256": "c817539ea9af8f081c617bf1a3ff049e4e74c2f0a67502bf235add8f720a9eb1",
+      "decision": "HOLD_POTENTIAL_LIKENESS_OR_ACTION",
+      "observation": "The device-removal action reads, but both faces are prominent and require likeness review."
+    },
+    {
+      "eventId": "w25-3",
+      "path": "docs/preproduction/cinematic-art/r16-batch57/diorama/w25-3.png",
+      "sha256": "5ac7aff965acdeb61e79c2dbe070f9091fb1aecb205581a2fdd57bbd3ac08459",
+      "decision": "HOLD_POTENTIAL_LIKENESS_OR_ACTION",
+      "observation": "The escape action reads, but the runner’s profile is visible and requires likeness review."
+    },
+    {
+      "eventId": "w24-8",
+      "path": "docs/preproduction/cinematic-art/r16-batch57/diorama/w24-8.png",
+      "sha256": "6355b8e6e40ceef293bd9c02872f27c873bbf9a9a7f0e565b0e57c70fa4c8528",
+      "decision": "HOLD_POTENTIAL_LIKENESS_OR_ACTION",
+      "observation": "A woman walks toward an open exit with ghosted prior figures; the psychological-release action remains interpretive and her face is visible."
+    }
+  ],
+  "approval": "NONE",
+  "rights": "UNVERIFIED"
+}

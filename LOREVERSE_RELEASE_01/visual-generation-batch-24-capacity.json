@@ -1,0 +1,46 @@
+{
+  "batchId": "R16-VISUAL-24",
+  "recordedAtUtc": "2026-12-21T08:57:02Z",
+  "sourceRevision": "5f086175413655589504583997bdec0219f1cd1b",
+  "releaseIndexSha256": "c3fa59b4dc52b40be42992d1896afe7057f5058d55a35f8a657649dc406559de",
+  "eventId": "w1-3",
+  "panelId": "w1-3/1",
+  "eventMapMembershipAtAttempt": "Confirmed in the then-current R16 overlay and event queue. After the later provider safety block, w1-3 was removed from the R16 overlay.",
+  "sourceDetail": "Raza demands a missile",
+  "sourceEvidence": [
+    "https://en.wikipedia.org/wiki/Iron_Man_(2008_film)#Plot",
+    "https://www.scifijapan.com/content/iron-man-production-notes"
+  ],
+  "individualPreflight": {
+    "centralBeatSupported": true,
+    "sourceEvidenceCheckedAtUtc": "2026-12-21T08:59:14Z",
+    "sourceEvidenceSummary": "The linked plot summary and separate production notes both identify Raza's coercion of Stark to build the Jericho missile. This supports the event beat only; it does not establish exact staging or clear rights.",
+    "existingArtworkReviewed": [
+      {
+        "path": "docs/preproduction/cinematic-art/stark/diorama/w1-3.png",
+        "decision": "NOT_ANCHOR",
+        "reason": "Two-person cave conversation; no missile design or clear demand cue."
+      },
+      {
+        "path": "docs/preproduction/cinematic-art/stark/diorama/w1-3-horizontal.png",
+        "decision": "NOT_ANCHOR",
+        "reason": "Two-person cave conversation; no missile design or clear demand cue."
+      }
+    ],
+    "providerSafetyHold": "NONE recorded for w1-3; no prior safety block found",
+    "globalNoNationalFlagsRestriction": "PRESERVED",
+    "rights": "UNVERIFIED",
+    "founderApproval": "NONE"
+  },
+  "attempt": {
+    "promptSummary": "Stylized 3D diorama of a captive engineer facing an armed captor who points to a clear missile design sheet across a workbench; interpretive cave workshop; no actor likeness, flags, logos, text, injury or exact-film reconstruction.",
+    "providerResult": "HTTP 429 rate_limit_exceeded",
+    "outputReturned": false,
+    "retryPerformed": false,
+    "safetyBlock": false
+  },
+  "nextAction": "This rate-limited attempt was followed by an input-stage violence safety block recorded in visual-generation-batch-26-safety-hold.json. The current event-level disposition is SAFETY_NO_RETRY; do not submit w1-3 again.",
+  "acceptedImages": 0,
+  "newAnchors": 0,
+  "newPanelAssociations": 0
+}

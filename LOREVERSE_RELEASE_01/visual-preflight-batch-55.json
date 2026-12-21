@@ -1,0 +1,37 @@
+{
+  "batchId": "R16-PREFLIGHT-55",
+  "checkedAtUtc": "2026-12-21T13:22:15.959714+00:00",
+  "sourceRevision": "5f086175413655589504583997bdec0219f1cd1b",
+  "releaseIndexSha256": "ebd249998b65b0f8c03ad764514655e8f5927faeaea4af3de4fa460653fbbfc3",
+  "purpose": "Individual source and restriction preflight for w10-7, an empty first panel with no existing candidate.",
+  "records": [
+    {
+      "eventId": "w10-7",
+      "panelId": "w10-7/1",
+      "sourceDetail": "Ronan claims it",
+      "sourceDetailSha256": "fbbe008cc34c980b20e2a2ea7ee4b383d35e9d2fafa7dc98610f0ef516f331b2",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_(film)#Plot",
+      "sourceEvidenceSummary": "The cited plot says Ronan embeds the Infinity Stone in his warhammer and takes its power. This supports the claim/possession beat. Exact armor, stone casing, hammer design, setting and framing are interpretive.",
+      "eventMapMembership": "CONFIRMED",
+      "panelEmpty": true,
+      "existingArtworkFound": false,
+      "providerSafetyHoldRecord": "NONE found for this event; not provider clearance.",
+      "otherHardHoldRecord": "NONE found in generation-holds.json, cinematic/blocked-scenes.json or source_audit_policy event exceptions.",
+      "preflightOutcome": "PASS_FOR_PROVISIONAL_INTERPRETIVE_ART",
+      "generationRequest": "COMPLETED; candidate visually inspected and provisionally accepted",
+      "rights": "UNVERIFIED",
+      "founderApproval": "NONE",
+      "visualPolicyVersion": "R16",
+      "visualRestrictions": [
+        "No national flags or symbols",
+        "No logos or faction insignia",
+        "No actor likeness or copied exact character design",
+        "No attack, impact, injury, blood or gore",
+        "No readable text"
+      ],
+      "imagePath": "LOREVERSE_RELEASE_01/artwork/w10-7-ronan-claims-stone-r1.png",
+      "imageSha256": "62e46182fac56b0fe776ad496ad590a265496ad3ed3b2facadf55d92b3465dc7",
+      "visualReview": "PASS_PROVISIONAL_INTERPRETIVE_ART"
+    }
+  ]
+}

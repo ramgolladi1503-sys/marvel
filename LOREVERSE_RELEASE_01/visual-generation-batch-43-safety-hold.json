@@ -1,0 +1,33 @@
+{
+  "batchId": "R16-GENERATION-43-SAFETY-HOLD",
+  "eventId": "w40.3-3",
+  "panelId": "w40.3-3/1",
+  "recordedAtUtc": "2026-12-21T11:40:47.011309+00:00",
+  "sourceRevision": "5f086175413655589504583997bdec0219f1cd1b",
+  "releaseIndexSha256BeforeAttempt": "502199d0ca671490e530e2fc49e78f7696555797bc2b6109f41da22effbfee82",
+  "sourceDetail": "Sharon locates Nagel",
+  "sourceDetailSha256": "16a8f51adfa141d03fa6333edd518d75127fa266de6943aeb4b8ed51ab297d5b",
+  "sourceEvidence": [
+    "https://en.wikipedia.org/wiki/The_Falcon_and_the_Winter_Soldier#Episodes"
+  ],
+  "preflightFile": "LOREVERSE_RELEASE_01/visual-preflight-batch-35.json",
+  "reservationStatus": "GENERATION_BLOCKED_NO_RETRY",
+  "promptSha256": "5f28559aa63b99e481b053919bf18636b720d15c35b0e623ab9e62c931c56021",
+  "referenceAssets": [
+    {
+      "path": "LOREVERSE_RELEASE_01/artwork/w40.3-2-zemo-guides-trio-madripoor-r1.png",
+      "sha256": "986b9a3cb50482f39116853e29dcb9c032a55ec61c8add5a2cd698065bc205e9",
+      "role": "style-and-broad-character-continuity-reference-only"
+    }
+  ],
+  "requestOutcome": "PROVIDER_SAFETY_BLOCKED_OUTPUT",
+  "providerRequestId": "8024993f-3397-4c57-861e-47dd0992449b",
+  "moderationStage": "output",
+  "moderationCategory": "other",
+  "imageReturned": false,
+  "retryPolicy": "SAFETY_NO_RETRY",
+  "mapped": false,
+  "anchorCoverageAdded": 0,
+  "rights": "UNVERIFIED",
+  "founderApproval": "NONE"
+}

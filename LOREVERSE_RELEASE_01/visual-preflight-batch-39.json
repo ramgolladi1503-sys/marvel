@@ -1,0 +1,39 @@
+{
+  "batchId": "R16-PREFLIGHT-39",
+  "checkedAtUtc": "2026-12-21T11:58:12.854254+00:00",
+  "sourceRevision": "5f086175413655589504583997bdec0219f1cd1b",
+  "releaseIndexSha256": "a659ae4b121ded75fc2dc0bb9cef39556be2915becb60b1fc10638b067011e50",
+  "purpose": "Individual source, panel and restriction preflight for the source-supported opening of the portal to Eternity.",
+  "records": [
+    {
+      "eventId": "w29-8",
+      "panelId": "w29-8/1",
+      "sourceDetail": "Gorr opens Eternity",
+      "sourceDetailSha256": "2a289dbc7ec312a1afbfcf430361e0ed5b379321862402f80f97fc254ce42547",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Thor:_Love_and_Thunder#Plot",
+      "sourceEvidenceSummary": "The cited film synopsis states that Gorr uses Stormbreaker to open the portal to Eternity. This supports the portal opening and the object\u2019s role, not exact environment, composition, costume, portal geometry or lighting. The illustration will show the portal opening without combat, injury or aftermath.",
+      "r16Scope": true,
+      "panelEmpty": true,
+      "existingArtworkFound": false,
+      "providerSafetyHoldRecord": "NONE found for this event; not provider clearance.",
+      "otherHardHoldRecord": "NONE found in generation-holds.json, cinematic/blocked-scenes.json or source_audit_policy event exceptions.",
+      "preflightOutcome": "PASS_FOR_PROVISIONAL_INTERPRETIVE_ART",
+      "generationRequest": "IMAGE_RETURNED, visually inspected, accepted and mapped to w29-8/1.",
+      "rights": "UNVERIFIED",
+      "founderApproval": "NONE",
+      "visualPolicyVersion": "R16",
+      "visualRestrictions": [
+        "No national flags or symbols",
+        "No person being harmed, no blood, no combat",
+        "No readable text or logos",
+        "No actor likeness",
+        "No exact portal or location claim"
+      ],
+      "imagePath": "LOREVERSE_RELEASE_01/artwork/w29-8-gorr-opens-eternity-r1.png",
+      "imageSha256": "6c9f09b5629d69911b3c5af7dbc61b2901b5aebb81701f20c74073ac260da725",
+      "visualReview": "ACCEPT_PROVISIONAL_ANCHOR",
+      "observation": "A single cloaked non-identifiable figure stands before an immense circular portal; an unmarked axe-shaped relic rests at the threshold. The portal is visibly open into a luminous cosmic realm. No combat, injuries, flags or text appear.",
+      "limitations": "The realm, portal geometry, dais, axe details, costume, pose and lighting are interpretive. The cited plot source supports Gorr using Stormbreaker to open the portal to Eternity; this image does not claim exact film-frame or canonical environment fidelity. Rights remain unverified; founder approval none."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "batchId": "R16-IMAGE-76",
+  "eventId": "w16-3",
+  "panelId": "w16-3/1",
+  "sourceDetail": "Peter tracks a buyer",
+  "sourceDetailSha256": "e0cec10ffabc3e6a7027af6c4a10304a67bc5b7d7be0e996a9ffd57e349dc3d0",
+  "preflight": "LOREVERSE_RELEASE_01/visual-preflight-batch-76.json",
+  "visualPolicyVersion": "R16",
+  "capacity": "Two requests succeeded; no rate limit observed.",
+  "candidates": [
+    {
+      "revision": 1,
+      "source": "/Users/madhuram/.codex/generated_images/c8d495c1-c385-4f24-bf03-ae9218b9ea82/exec-4c8345cc-4c65-41c8-a090-4438a63cd90c.png",
+      "sha256": "08ac6d54e82e75b68396c546520bd2c00e4254c1883b2cec544bfc67d5a22bab",
+      "status": "REJECTED",
+      "reason": "Detailed front-facing face could violate no-actor-likeness restriction. Preserved under artwork/rejected."
+    },
+    {
+      "revision": 2,
+      "projectPath": "LOREVERSE_RELEASE_01/artwork/w16-3-tracking-buyer-r1.png",
+      "sha256": "303983384dc1eeba4543d7a4fbd70d70feb0a041b669d6dac3ca8d315f720933",
+      "status": "ACCEPT_PROVISIONAL_ANCHOR",
+      "reason": "Rear-view tracker, unmarked device and cyan signal to anonymous buyer clearly depict tracking without face, exact location, readable text or national symbols."
+    }
+  ],
+  "approval": "NONE",
+  "rights": "UNVERIFIED"
+}

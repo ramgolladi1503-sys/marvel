@@ -1,0 +1,52 @@
+{
+  "batchId": "R16-GENERATION-70",
+  "eventId": "w1-9",
+  "panelId": "w1-9/1",
+  "recordedAtUtc": "2026-12-21T14:38:28Z",
+  "sourceRevision": "5f086175413655589504583997bdec0219f1cd1b",
+  "releaseIndexSha256BeforeGeneration": "012099c5bc6d2e5a1b22dff5f22ecf66da78f63e139bb0d61dc74679ec16d592",
+  "releaseIndexSha256BeforeMapping": "225e1b3775e48792ebe7ddb74c72201c0400a499bb528009e4e0710d7eee7c13",
+  "sourceDetail": "Stane steals the reactor",
+  "sourceDetailSha256": "bba87cf4a6f994c2aa898a319915b78a51f25023a8e57aef1f946907cdadfd1e",
+  "sourceEvidence": [
+    "https://en.wikipedia.org/wiki/Iron_Man_(2008_film)#Plot"
+  ],
+  "preflightFile": "LOREVERSE_RELEASE_01/visual-preflight-batch-68.json",
+  "reservationStatus": "MAPPED_PROVISIONAL",
+  "generationCallsApproxSeconds": 90,
+  "candidateCount": 3,
+  "acceptedCandidateCount": 1,
+  "rejectedCandidateCount": 2,
+  "generatedFiles": [
+    "/Users/madhuram/.codex/generated_images/c8d495c1-c385-4f24-bf03-ae9218b9ea82/exec-ee49f59f-ed6b-42b6-9e9e-5c8fae0f809e.png",
+    "/Users/madhuram/.codex/generated_images/c8d495c1-c385-4f24-bf03-ae9218b9ea82/exec-c306766c-2042-4ef9-997d-9599d1feb988.png",
+    "/Users/madhuram/.codex/generated_images/c8d495c1-c385-4f24-bf03-ae9218b9ea82/exec-8841ffc5-e559-452f-aa05-527c565782f6.png"
+  ],
+  "mappedFile": "LOREVERSE_RELEASE_01/artwork/w1-9-stane-steals-reactor-r1.png",
+  "sha256": "d05a472efaca046e9b4eff780c152bcd438c0880a7dee1ca2cd6080f6e5a6d7e",
+  "promptSha256": "054e0c5dd354e05a371eb7a281b3c9d666aa44ee8dc9d625448dd3189281e86a",
+  "referenceAssets": [
+    "The initial generated image in this batch was edited twice; rejected intermediates are preserved."
+  ],
+  "requestOutcome": "IMAGE_RETURNED",
+  "visualReview": "ACCEPT_PROVISIONAL_INTERPRETIVE_ART",
+  "observation": "An unhooded, featureless figure in plain business clothing kneels beside a fully clothed, featureless figure and lifts a small glowing circular device from a parted chest panel. The theft reads clearly. No location is asserted; device, clothing and staging are interpretive. No logo, flag, weapon, exposed body, wound, blood, gore or text appears.",
+  "limitations": "The cited plot says Stane enters Stark’s home, stuns him, steals the reactor from Stark’s chest, and leaves him to die. This supports the theft action and relationship. Exact room layout, clothing, faces and reactor design are not specified. The image does not assert the exact reactor design, room or character appearance, and shows no injury. Rights UNVERIFIED; founder approval NONE.",
+  "mapped": true,
+  "panelAssociationsAdded": 1,
+  "distinctEventAnchorsAdded": 1,
+  "rejectedCandidates": [
+    {
+      "path": "LOREVERSE_RELEASE_01/artwork/rejected/w1-9-candidate-01.png",
+      "sha256": "05634efbabd55369f11282241c76ca059d55d28efa56f50e11fc0ca34aed1793",
+      "reason": "Hooded remover read as unrelated intruder."
+    },
+    {
+      "path": "LOREVERSE_RELEASE_01/artwork/rejected/w1-9-candidate-02.png",
+      "sha256": "3eed7072a1c716923a4bd21d1873cc5fd93325454942026c52eb44ce83276db4",
+      "reason": "Victim wore unsupported tactical clothing."
+    }
+  ],
+  "rights": "UNVERIFIED",
+  "founderApproval": "NONE"
+}

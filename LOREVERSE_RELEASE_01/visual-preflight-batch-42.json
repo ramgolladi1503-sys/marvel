@@ -1,0 +1,48 @@
+{
+  "batchId": "R16-PREFLIGHT-42",
+  "checkedAtUtc": "2026-12-21T12:08:52.806172+00:00",
+  "sourceRevision": "5f086175413655589504583997bdec0219f1cd1b",
+  "releaseIndexSha256": "edf2abe3b69237707c54bac916594b258fbba5b36f63cd8291f13fd83dd7d020",
+  "purpose": "Individual source and restriction preflight for the Xandar shield reopening beat in the What If...? season 2 alternate timeline.",
+  "records": [
+    {
+      "eventId": "what2.1-8",
+      "panelId": "what2.1-8/1",
+      "sourceDetail": "Xandar reopens",
+      "sourceDetailSha256": "94c53738bbd0fc255539bbbf5c8f458d5bc4fcd0bfa42224fd2a0a8f2adb423a",
+      "sourceUrl": "https://en.wikipedia.org/wiki/What_If...%3F_season_2#Episodes",
+      "sourceEvidenceSummary": "The cited episode summary states that Xandar had been sealed off from the universe and that its planetary shield reopens as Nebula prepares to continue defending the planet. This supports the shield lifting/opening. It does not establish exact city architecture, shield color, camera position or lighting. Keep this event within the What If...? alternate timeline; no other timeline is implied.",
+      "r16Scope": true,
+      "panelEmpty": true,
+      "existingArtworkFound": false,
+      "providerSafetyHoldRecord": "NONE found for this event; not provider clearance.",
+      "otherHardHoldRecord": "NONE found in generation-holds.json, cinematic/blocked-scenes.json or source_audit_policy event exceptions.",
+      "preflightOutcome": "PASS_FOR_PROVISIONAL_INTERPRETIVE_ART",
+      "generationRequest": "Second image returned after documented first-candidate visual mismatch; replacement visually inspected, accepted and mapped to what2.1-8/1.",
+      "rights": "UNVERIFIED",
+      "founderApproval": "NONE",
+      "visualPolicyVersion": "R16",
+      "visualRestrictions": [
+        "No national flags or symbols",
+        "No combat, injury or bodies",
+        "No readable text or logos",
+        "No actor likeness",
+        "Do not imply other Marvel timeline continuity",
+        "Shield and city design are interpretive"
+      ],
+      "generationAttempts": [
+        {
+          "generatedFile": "/Users/madhuram/.codex/generated_images/c8d495c1-c385-4f24-bf03-ae9218b9ea82/exec-1a0bb7ea-19b8-4c0e-9ce3-670cde4ae478.png",
+          "sha256": "b8c6c67616fa0862e2e98705b89a564f7604531baf3c7151859d58a7fb5d5798",
+          "visualReview": "REJECTED_VISUAL_MISMATCH",
+          "reason": "The image shows a complete closed-looking shield dome over Xandar; it does not visibly communicate the source-supported shield reopening. Preserved outside active storyboard; no mapping."
+        }
+      ],
+      "imagePath": "LOREVERSE_RELEASE_01/artwork/what2.1-8-xandar-shield-reopens-r1.png",
+      "imageSha256": "0d6259c6906e6d9b2c761157121198e2575dea145620393ef50a50a33af14302",
+      "visualReview": "ACCEPT_PROVISIONAL_ANCHOR",
+      "observation": "The city is intact beneath a visibly split translucent shield: two bright curved shield edges peel away to the left and right, leaving a broad opening in the center with open sky visible. The shield opening reads clearly; no attack or harm is depicted.",
+      "limitations": "The city, shield shape, energy colors, architecture, movement and lighting are interpretive. The episode synopsis supports the shield reopening; exact geometry is unknown. This is the What If...? season 2 alternate timeline only. Rights remain unverified; founder approval none."
+    }
+  ]
+}

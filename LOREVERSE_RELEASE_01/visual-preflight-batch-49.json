@@ -1,0 +1,37 @@
+{
+  "batchId": "R16-PREFLIGHT-49",
+  "checkedAtUtc": "2026-12-21T12:47:42.939569+00:00",
+  "sourceRevision": "5f086175413655589504583997bdec0219f1cd1b",
+  "releaseIndexSha256": "0f8f4565db4fdd3d3a6a5f852e8868622e176a8711369a82d8b1654b8ce7fc42",
+  "purpose": "Individual source and restriction preflight for w6-10, an empty first panel with no existing candidate.",
+  "records": [
+    {
+      "eventId": "w6-10",
+      "panelId": "w6-10/1",
+      "sourceDetail": "Tony redirects a missile",
+      "sourceDetailSha256": "b5c1cdc4e3615112063d4eeae6695285ebb7947faa21486aca48b808ab3ae62f",
+      "sourceUrl": "https://en.wikipedia.org/wiki/The_Avengers_(2012_film)#Plot",
+      "sourceEvidenceSummary": "The cited plot says Stark intercepts the missile and flies it through the wormhole toward the Chitauri fleet. This supports the redirection beat; exact armor, missile, portal and framing remain interpretive.",
+      "eventMapMembership": "CONFIRMED",
+      "panelEmpty": true,
+      "existingArtworkFound": false,
+      "providerSafetyHoldRecord": "NONE found for this event; not provider clearance.",
+      "otherHardHoldRecord": "NONE found in generation-holds.json, cinematic/blocked-scenes.json or source_audit_policy event exceptions.",
+      "preflightOutcome": "PASS_FOR_PROVISIONAL_INTERPRETIVE_ART",
+      "generationRequest": "COMPLETED; candidate visually inspected and provisionally accepted",
+      "rights": "UNVERIFIED",
+      "founderApproval": "NONE",
+      "visualPolicyVersion": "R16",
+      "visualRestrictions": [
+        "No national flags or symbols",
+        "No logos or faction insignia",
+        "No actor likeness or exact copied suit design",
+        "No explosion, impact on people, injury or gore",
+        "No readable text"
+      ],
+      "imagePath": "LOREVERSE_RELEASE_01/artwork/w6-10-tony-redirects-missile-r1.png",
+      "imageSha256": "3adc71b4e72c4712b8ea72e04d53c17498d415e94de382831b8ddac671a39465",
+      "visualReview": "PASS_PROVISIONAL_INTERPRETIVE_ART"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "batchId": "R16-VISUAL-22",
+  "completedAtUtc": "2026-12-21T07:41:50.700512+00:00",
+  "sourceRevision": "5f086175413655589504583997bdec0219f1cd1b",
+  "startingAnchors": 361,
+  "endingAnchors": 362,
+  "eventsAdded": [
+    "w13-s4"
+  ],
+  "existingImageReview": {
+    "eventId": "w13-s4",
+    "path": "docs/preproduction/cinematic-art/stark/diorama/w13-s4-horizontal.png",
+    "sha256": "16e88452cc433ac40939271c336ecf36f1f77857773b668923934612e7a5107d",
+    "decision": "NOT_ANCHOR_CENTRAL_ACTION_MISSING",
+    "observation": "A helicopter is parked on a rooftop; no person holds or restrains it.",
+    "reason": "Material mismatch with “Steve holds a departing helicopter.” Original remains preserved as comparison-only."
+  },
+  "generatedAndAccepted": [
+    {
+      "eventId": "w13-s4",
+      "panelId": "w13-s4/1",
+      "path": "LOREVERSE_RELEASE_01/artwork/w13-s4-r16-provisional-r1.png",
+      "sha256": "73784077717765dafc5a4ad579918998615828913655589c911ada2f071367f2",
+      "visualReview": "Face turned away; one figure clearly grips the lifting helicopter skid while bracing against the parapet. No text, logo or flag visible.",
+      "provenance": "R16 one-image replacement after documented central-action defect; original retained as comparison-only.",
+      "source": "https://www.youtube.com/watch?v=1TcweutfmUE",
+      "rights": "UNVERIFIED",
+      "approval": "NONE"
+    }
+  ],
+  "coverage": {
+    "distinctAnchors": 362,
+    "totalEvents": 2139,
+    "distinctAnchorImages": 362,
+    "panelAssociationsBefore": 2588,
+    "panelAssociationsAfter": 2586,
+    "totalPanelSlots": 6417,
+    "panelCountNote": "Two unverified legacy associations for w13-s4 were removed from the active sequence; original image remains preserved and accessible as comparison evidence."
+  },
+  "throughput": {
+    "existingImagesReviewed": 1,
+    "existingImagesAccepted": 0,
+    "newImagesGenerated": 1,
+    "newImagesAccepted": 1,
+    "imagegenToolSeconds": 29.7,
+    "endToEndElapsed": "NOT_INDEPENDENTLY_MEASURED"
+  },
+  "continuityIssues": 0,
+  "failedImages": 0,
+  "validation": {
+    "eventAnchors": "PASS_VERIFIED (362; 362 distinct images)",
+    "release": "PASS (3,685 files checked; 0 errors)",
+    "contactSheets": "PASS (202 sheets)",
+    "shotContactSheets": "PASS (35 sheets)",
+    "navigation": "PASS (205 paths; 2,139 reachable events)",
+    "browser": "PASS (220 production gates; w13-s4 image loaded)"
+  },
+  "restrictions": {
+    "providerSafetyHoldsPreserved": true,
+    "noSafetyRetries": true,
+    "noNationalFlags": true,
+    "approval": "NONE",
+    "rights": "UNVERIFIED",
+    "repositoryB": "UNCHANGED",
+    "push": "NOT_PERFORMED"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "batchId": "R16-EXISTING-REVIEW-05",
+  "reviewedAtUtc": "2026-12-21T01:05:00+00:00",
+  "scope": "Source-specific visual review of existing candidates. Original art, historical holds, rights and founder decisions remain unchanged.",
+  "records": [
+    {
+      "eventId": "w39.1-1",
+      "sha256": "63ac4ea47d46fd7d2fa012f5ab49aa5f57f6182470a2b1228dc6d082e8fa8b8c",
+      "decision": "ACCEPT_PROVISIONAL_ANCHOR",
+      "observation": "Wall calendar has a clearly visible red heart; couple at breakfast provides context.",
+      "reason": "The central event cue is plainly visible. Earlier review noted uncertainty only about identity/context; those remain interpretive."
+    },
+    {
+      "eventId": "w40.3-s1",
+      "sha256": "d1eca6f997d70e25cbc23126167bc1667a7edc69948b8a2259f660e483b39eba",
+      "decision": "HOLD_VISUAL_MISMATCH",
+      "observation": "Two men react to a phone on the table; call controls are visible.",
+      "reason": "The phone call is suggested, but the cover-breaking consequence is not legible. No anchor added."
+    },
+    {
+      "eventId": "w42.6-s1",
+      "sha256": "03c28581b7acb3aaa2877de9a24e730d1925a6cbcb4e74eb30b104499485c04f",
+      "decision": "ACCEPT_PROVISIONAL_ANCHOR",
+      "observation": "Owl visibly grips and lifts a small van above a snowy rink plaza.",
+      "reason": "Direct match to the source-supported transport beat; no national symbol observed."
+    },
+    {
+      "eventId": "w77-s3",
+      "sha256": "268d85b0d06653e3fc64fa71da323029d6ccb4ab18267c932c4326bd0a425e01",
+      "decision": "ACCEPT_PROVISIONAL_ANCHOR",
+      "observation": "Glossy black symbiote-like figure lounges among a dancing party crowd.",
+      "reason": "Relaxed party context supports the independence beat; resemblance and rights remain unverified."
+    },
+    {
+      "eventId": "w82.4-s1",
+      "sha256": "cd0f1a559c6b9451b0bc80dc43593161449e441ad608885113b8e7b0a51fa371",
+      "decision": "HOLD_IDENTITY_MISMATCH",
+      "observation": "Female-coded android and boy converse at a table.",
+      "reason": "The event requires Vision speaking with Tommy; this image risks a materially incorrect character identity and does not show the JIM subject."
+    },
+    {
+      "eventId": "w39.5-s1",
+      "sha256": "d5b4a3beace25f7611258920ebc164dda0a2e07891e661d2e66e4b3161966d5b",
+      "decision": "HOLD_VISUAL_MISMATCH",
+      "observation": "Two women converse in a living room.",
+      "reason": "No camera, filming context or request for another take is visible."
+    }
+  ]
+}

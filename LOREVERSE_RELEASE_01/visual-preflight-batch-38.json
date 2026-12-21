@@ -1,0 +1,39 @@
+{
+  "batchId": "R16-PREFLIGHT-38",
+  "checkedAtUtc": "2026-12-21T11:55:26.596132+00:00",
+  "sourceRevision": "5f086175413655589504583997bdec0219f1cd1b",
+  "releaseIndexSha256": "f624080bc91b4bf480b638b887a4047441e5c3eaf6f54a722f800c3a09edfca6",
+  "purpose": "Individual source and restriction preflight for the source-supported first bank visit; exclude the subsequent robbery.",
+  "records": [
+    {
+      "eventId": "w53.5-1",
+      "panelId": "w53.5-1/1",
+      "sourceDetail": "Matt visits a bank",
+      "sourceDetailSha256": "be3f11b24673fc9aee82dcf2d186527545088e3661ba06d4817fab5279a8ee19",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Daredevil:_Born_Again_season_1#Episodes",
+      "sourceEvidenceSummary": "The cited episode summary states that Matt Murdock goes to New York Mutual Bank to discuss a loan for his law firm; the application is denied. The image represents only his visit and the loan discussion, not the later hostage-taking or robbery. The exact interior layout, wardrobe, expression and framing are interpretive.",
+      "r16Scope": true,
+      "panelEmpty": true,
+      "existingArtworkFound": false,
+      "providerSafetyHoldRecord": "NONE found for this event; not provider clearance.",
+      "otherHardHoldRecord": "NONE found in generation-holds.json, cinematic/blocked-scenes.json or source_audit_policy event exceptions.",
+      "preflightOutcome": "PASS_FOR_PROVISIONAL_INTERPRETIVE_ART",
+      "generationRequest": "IMAGE_RETURNED, visually inspected, accepted and mapped to w53.5-1/1.",
+      "rights": "UNVERIFIED",
+      "founderApproval": "NONE",
+      "visualPolicyVersion": "R16",
+      "visualRestrictions": [
+        "No national flags or symbols",
+        "No robbery, weapons, hostages or violence",
+        "No bank logos, signs or readable text",
+        "No actor likeness",
+        "Do not assert the exact bank interior or wardrobe"
+      ],
+      "imagePath": "LOREVERSE_RELEASE_01/artwork/w53.5-1-matt-visits-bank-r1.png",
+      "imageSha256": "4f7fad8f35dd7b1d90d25d66332a10edc2970c4664b93ff7412dde381bc2d934",
+      "visualReview": "ACCEPT_PROVISIONAL_ANCHOR",
+      "observation": "Two generic adults sit across a bank counter, one consulting the other with a closed unmarked folder on the table. Their faces are softened and non-identifiable. The diorama depicts a quiet bank visit; no robbery, weapons, hostages or logos are visible.",
+      "limitations": "The bank interior, furniture, wardrobe, expressions and framing are interpretive. The episode summary supports Matt Murdock visiting New York Mutual Bank to discuss a loan; it does not establish this exact layout or pose. The later bank robbery is not depicted. Faces are softened to avoid actor likeness. Rights remain unverified; founder approval none."
+    }
+  ]
+}

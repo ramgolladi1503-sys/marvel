@@ -1,0 +1,37 @@
+{
+  "batchId": "R16-PREFLIGHT-61",
+  "checkedAtUtc": "2026-12-21T13:47:09Z",
+  "sourceRevision": "5f086175413655589504583997bdec0219f1cd1b",
+  "releaseIndexSha256": "ad9a24835a2db72ce30d2e02157757e885db312db905cf222997034e6526dca0",
+  "purpose": "Individual source and restriction preflight for w17-1/1, empty panel with no candidate.",
+  "records": [
+    {
+      "eventId": "w17-1",
+      "panelId": "w17-1/1",
+      "sourceDetail": "Thor exposes Loki",
+      "sourceDetailSha256": "fc1eec5d696c9d1fb1b7b25063e396c26f9cfcfd21e71445c560fda02c53a37d",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Thor:_Ragnarok#Plot",
+      "sourceEvidenceSummary": "The cited Thor: Ragnarok plot says Thor returns to Asgard and finds Loki posing as Odin. This supports the impostor/disguise reveal. The light-based effect, room, figures, clothing and framing are interpretive; the source does not specify a literal mask or this visual transformation.",
+      "eventMapMembership": "CONFIRMED",
+      "panelEmpty": true,
+      "existingArtworkFound": false,
+      "providerSafetyHoldRecord": "NONE found; not provider clearance.",
+      "otherHardHoldRecord": "NONE found in generation-holds.json or cinematic/blocked-scenes.json.",
+      "preflightOutcome": "PASS_FOR_PROVISIONAL_INTERPRETIVE_ART",
+      "generationRequest": "First candidate rejected for identity risk and preserved; corrected candidate visually inspected and provisionally accepted",
+      "rights": "UNVERIFIED",
+      "founderApproval": "NONE",
+      "visualPolicyVersion": "R16",
+      "visualRestrictions": [
+        "No national flags or symbols",
+        "No logos or insignia",
+        "No actor likeness or copied exact character design",
+        "No facial detail",
+        "No readable text"
+      ],
+      "imagePath": "LOREVERSE_RELEASE_01/artwork/w17-1-thor-exposes-loki-r1.png",
+      "imageSha256": "13584abfb38e9a60d84261e20ca4682faac7f9e79b4c80654545317e16cd81a9",
+      "visualReview": "PASS_PROVISIONAL_INTERPRETIVE_ART"
+    }
+  ]
+}

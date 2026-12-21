@@ -1,0 +1,37 @@
+{
+  "batchId": "R16-PREFLIGHT-59",
+  "checkedAtUtc": "2026-12-21T13:39:56Z",
+  "sourceRevision": "5f086175413655589504583997bdec0219f1cd1b",
+  "releaseIndexSha256": "7fb4e6d1b545cc5cb31cc4d3dc9f31b8a832521057c277488fdae6d6fe19e038",
+  "purpose": "Individual source and restriction preflight for w2-8/1, an empty panel with no candidate.",
+  "records": [
+    {
+      "eventId": "w2-8",
+      "panelId": "w2-8/1",
+      "sourceDetail": "Blonsky demands an injection",
+      "sourceDetailSha256": "7b5f46703490fd369004a93b238733e5e764da19045edf82b039ac6ecb48d0fc",
+      "sourceUrl": "https://en.wikipedia.org/wiki/The_Incredible_Hulk_(film)#Plot",
+      "sourceEvidenceSummary": "The cited The Incredible Hulk plot states that Blonsky stays behind and orders Sterns to inject him with Banner\u2019s blood. This supports the demand-for-injection beat. Exact lab, vial, syringe, character appearance and staging are interpretive.",
+      "eventMapMembership": "CONFIRMED",
+      "panelEmpty": true,
+      "existingArtworkFound": false,
+      "providerSafetyHoldRecord": "NONE found; not provider clearance.",
+      "otherHardHoldRecord": "NONE found in generation-holds.json or cinematic/blocked-scenes.json.",
+      "preflightOutcome": "PASS_FOR_PROVISIONAL_INTERPRETIVE_ART",
+      "generationRequest": "COMPLETED; candidate visually inspected and provisionally accepted",
+      "rights": "UNVERIFIED",
+      "founderApproval": "NONE",
+      "visualPolicyVersion": "R16",
+      "visualRestrictions": [
+        "No national flags or symbols",
+        "No logos or insignia",
+        "No actor likeness or copied exact character design",
+        "No injection, blood, injury or graphic content",
+        "No readable text"
+      ],
+      "imagePath": "LOREVERSE_RELEASE_01/artwork/w2-8-blonsky-demands-injection-r1.png",
+      "imageSha256": "e7295c3c6e1c20f1c40b5698edb888385f27698a15a8d84e414efa11eb0bf16d",
+      "visualReview": "PASS_PROVISIONAL_INTERPRETIVE_ART"
+    }
+  ]
+}

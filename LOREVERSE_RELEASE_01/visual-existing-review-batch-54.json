@@ -1,0 +1,121 @@
+{
+  "batchId": "R16-EXISTING-ART-REVIEW-54",
+  "reviewedAtUtc": "2026-12-21T17:50:56Z",
+  "scope": "Twenty unanchored existing candidates were individually preflighted and reviewed. Two candidates were accepted as provisional event anchors; the other eighteen remain held for action mismatch, ambiguity or likeness concerns. No new image generation, replacements, rights clearance or founder approval.",
+  "acceptedAsProvisionalAnchors": [
+    {
+      "eventId": "w22-s7",
+      "panelId": "w22-s7/1",
+      "path": "docs/preproduction/cinematic-art/generated-20261215/diorama/w22-s7.png",
+      "sha256": "52b8e4d2a082ebe5286b067e4f515224f4b90643a254e4e6021df20a2768c678",
+      "decision": "ACCEPT_PROVISIONAL_ANCHOR",
+      "observation": "A family seen from behind watches a small glowing reactor-like object float on the lake. The family and floating object make the source beat legible. No readable text, flags, national symbols or logos are visible.",
+      "limitations": "Family floats the old reactor at a lakeside; object identity is represented by the source-linked glowing floating object, while exact people and location geometry remain interpretive. Rights remain UNVERIFIED; founder approval NONE.",
+      "reviewer": "Parallel existing-art reviewer; parent visual check"
+    },
+    {
+      "eventId": "w25-s2",
+      "panelId": "w25-s2/1",
+      "path": "docs/preproduction/cinematic-art/reviewed-w25-s2-20261218/diorama/w25-s2-1fb6937a84.png",
+      "sha256": "1fb6937a840d1d7200a25b0fab02ef3e21a11415d23caf110292a4cd7c4c9795",
+      "decision": "ACCEPT_PROVISIONAL_ANCHOR",
+      "observation": "From the rear of a bus, a passenger records two separated arguing figures on a phone. The recording action and disturbance are clear; no contact, injury, readable UI text, flags or logos are visible.",
+      "limitations": "Passenger records a fight on a generic bus; the figures and exact staging remain interpretive. Rights remain UNVERIFIED; founder approval NONE.",
+      "reviewer": "Parallel existing-art reviewer; parent visual check"
+    }
+  ],
+  "heldCandidates": [
+    {
+      "eventId": "w15-s6",
+      "decision": "HOLD_VISUAL_MISMATCH",
+      "reason": "Candidate shows Gamora in a cavern/lakeside setting but no skeletons or discovery marker."
+    },
+    {
+      "eventId": "w19-5",
+      "decision": "HOLD_ACTION_OR_IDENTITY_AMBIGUITY",
+      "reason": "Two silhouettes on a precipice do not make Gamora revealing Vormir legible."
+    },
+    {
+      "eventId": "w19-12",
+      "decision": "HOLD_LIKENESS_REVIEW",
+      "reason": "Snap/disintegration broadly reads, but character likeness remains unresolved."
+    },
+    {
+      "eventId": "w19-s4",
+      "decision": "HOLD_VISUAL_MISMATCH",
+      "reason": "Floating branch-like handle is shown without Groot or a handoff."
+    },
+    {
+      "eventId": "w19-s6",
+      "decision": "HOLD_VISUAL_MISMATCH",
+      "reason": "Detached android head is unsupported and does not show separating Vision from the Stone."
+    },
+    {
+      "eventId": "w18-s4",
+      "decision": "HOLD_VISUAL_MISMATCH",
+      "reason": "Running over a vehicle does not depict Okoye stopping it."
+    },
+    {
+      "eventId": "what1.7-s1",
+      "decision": "HOLD_LIKENESS_REVIEW",
+      "reason": "Greeting action reads, but recognizable likeness concern remains unresolved."
+    },
+    {
+      "eventId": "w20-s5",
+      "decision": "HOLD_VISUAL_MISMATCH",
+      "reason": "Car conversation does not communicate the source pressure beat."
+    },
+    {
+      "eventId": "w20-s6",
+      "decision": "HOLD_LIKENESS_REVIEW",
+      "reason": "Exhausted figure beside a ship fits broadly, but likeness remains unresolved."
+    },
+    {
+      "eventId": "w22-1",
+      "decision": "REJECT_SOURCE_CONTRADICTION",
+      "reason": "Shows intact Stones in the garden, inconsistent with the event’s established destruction state."
+    },
+    {
+      "eventId": "w22-10",
+      "decision": "HOLD_VISUAL_MISMATCH",
+      "reason": "Hooded figure touching an orb does not show Bruce snapping."
+    },
+    {
+      "eventId": "w22-12",
+      "decision": "HOLD_VISUAL_MISMATCH",
+      "reason": "Gauntlet on ground does not show Tony using it."
+    },
+    {
+      "eventId": "w22-14",
+      "decision": "HOLD_LIKENESS_REVIEW",
+      "reason": "Shield handoff reads, but faces raise unresolved likeness concerns."
+    },
+    {
+      "eventId": "w22-s6",
+      "decision": "HOLD_VISUAL_MISMATCH",
+      "reason": "Shield-like disc handoff does not show wielding Mjolnir."
+    },
+    {
+      "eventId": "w23-s3",
+      "decision": "HOLD_LIKENESS_REVIEW",
+      "reason": "Drone targeting on a bus is legible; foreground face likeness remains unresolved."
+    },
+    {
+      "eventId": "w24-s3",
+      "decision": "HOLD_VISUAL_MISMATCH",
+      "reason": "Tense seated conversation does not show the source fight."
+    },
+    {
+      "eventId": "w27-12",
+      "decision": "HOLD_VISUAL_MISMATCH",
+      "reason": "Abstract portal/ring does not show rifts closing."
+    },
+    {
+      "eventId": "w28-12",
+      "decision": "HOLD_VISUAL_MISMATCH_OR_IDENTITY",
+      "reason": "Book disintegration is visible, but Wanda’s source action is not represented."
+    }
+  ],
+  "approval": "NONE",
+  "rights": "UNVERIFIED"
+}

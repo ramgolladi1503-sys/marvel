@@ -1,0 +1,65 @@
+{
+  "batchId": "R16-PREFLIGHT-72",
+  "checkedAtUtc": "2026-12-21T14:50:24Z",
+  "sourceRevision": "5f086175413655589504583997bdec0219f1cd1b",
+  "releaseIndexSha256": "9e0a12f9d5e2e01961cec8524ff8e6f971d1e83167dea58a157acb128ed22209",
+  "purpose": "Bounded review of the existing w1-s3 image and preflight for a corrected provisional event anchor.",
+  "records": [
+    {
+      "eventId": "w1-s3",
+      "panelId": "w1-s3/1",
+      "sourceDetail": "Tony tests boot thrust",
+      "sourceDetailSha256": "4194a03c5e33d434f05e8f415e77a91bad6edaa931286be7f85039bf8c1934cb",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Iron_Man_(2008_film)#Plot",
+      "eventMapMembership": "CONFIRMED",
+      "panelEmpty": true,
+      "existingArtworkFound": true,
+      "existingCandidate": {
+        "path": "docs/preproduction/cinematic-art/generated-20261218-stark-refill-b/diorama/w1-s3-boot-thrust-test.png",
+        "sha256": "d24098c2ca58af8110556e09944a70d8c8d7d278e78c0d1f3e26230a10598657",
+        "priorDecision": "NEEDS_REVIEW",
+        "visibleEvidence": "A red-and-gold boot module is secured above a test plate with controlled thrust; an observer is visible.",
+        "concerns": [
+          "Armor color and panel arrangement evoke a specific film suit; exact costume/design claim unsupported.",
+          "Observer face is visible and may imply likeness.",
+          "Small interface schematic is interpretive."
+        ],
+        "originalPreserved": true
+      },
+      "providerSafetyHoldRecord": "NONE found for w1-s3. Historical NEEDS_REVIEW note referred to sensitive-action/weapon context; it is not a SAFETY_NO_RETRY record.",
+      "otherHardHoldRecord": "NONE found in generation holds, source clarifications, source audit exceptions or blocked scenes.",
+      "sourceEvidenceSummary": "The source record supports Tony testing boot thrust. The panel contract asks for a restrained light pulse from a boot test rig; the exact boot design and staging are interpretive.",
+      "preflightOutcome": "PASS_FOR_PROVISIONAL_INTERPRETIVE_ART_AFTER_DESIGN_CORRECTION",
+      "visualPolicyVersion": "R16",
+      "visualRestrictions": [
+        "No flags or national symbols",
+        "No logo or insignia",
+        "No copied exact film costume",
+        "No actor likeness",
+        "No weapons, injury, blood or gore",
+        "No readable text"
+      ],
+      "rights": "UNVERIFIED",
+      "founderApproval": "NONE",
+      "reservationStatus": "MAPPED_PROVISIONAL",
+      "revalidatedReleaseIndexSha256BeforeMapping": "9e0a12f9d5e2e01961cec8524ff8e6f971d1e83167dea58a157acb128ed22209",
+      "revalidatedAtUtc": "2026-12-21T14:52:12Z",
+      "imagePath": "LOREVERSE_RELEASE_01/artwork/w1-s3-generic-boot-thrust-test-r1.png",
+      "imageSha256": "d33df7f3306b94f01bb3aba033c4f1ac04157eaeb1a0e7215e2cf66bbe077123",
+      "candidateHistory": [
+        {
+          "path": "/Users/madhuram/projects/Loreverse-working/docs/preproduction/cinematic-art/generated-20261218-stark-refill-b/diorama/w1-s3-boot-thrust-test.png",
+          "sha256": "d24098c2ca58af8110556e09944a70d8c8d7d278e78c0d1f3e26230a10598657",
+          "decision": "HOLD_ORIGINAL_NOT_MAPPED",
+          "reason": "Film-specific suit styling and visible face; original preserved."
+        },
+        {
+          "path": "LOREVERSE_RELEASE_01/artwork/w1-s3-generic-boot-thrust-test-r1.png",
+          "sha256": "d33df7f3306b94f01bb3aba033c4f1ac04157eaeb1a0e7215e2cf66bbe077123",
+          "decision": "ACCEPT_PROVISIONAL_INTERPRETIVE_ART",
+          "reason": "Generic module and featureless observer show controlled boot-thrust test."
+        }
+      ]
+    }
+  ]
+}

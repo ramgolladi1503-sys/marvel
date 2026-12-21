@@ -1,0 +1,197 @@
+{
+  "batchId": "R16-EXISTING-ART-REVIEW-51",
+  "reviewedAtUtc": "2026-12-21T17:06:07+00:00",
+  "scope": "Twenty-one source-contract candidates were assessed. Six visual matches were accepted provisionally; fifteen remain held because the central action, identity or context is absent or ambiguous. No generation or replacement.",
+  "records": [
+    {
+      "eventId": "w35-s5",
+      "panelId": "w35-s5/1",
+      "path": "docs/preproduction/cinematic-art/reviewed-20261218-batch5/diorama/w35-s5-163b510ccd.png",
+      "sha256": "163b510ccd04fa7ad65390f8b4ea6d801c7694894aa5c01e8e62009ed10611a6",
+      "decision": "ACCEPT_PROVISIONAL_ANCHOR",
+      "observation": "A winged figure redirects a bright strike away over the ocean. The central diversion is legible; identity and exact energy effect are interpretive.",
+      "limitations": "Flight, suit design, strike effect, identity/likeness and exact blocking are interpretive; rights unverified.",
+      "reviewer": "Codex local visual review",
+      "priorSkippedReview": "reviews-round4-part0.json"
+    },
+    {
+      "eventId": "w35-s8",
+      "panelId": "w35-s8/1",
+      "path": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w35-s8.png",
+      "sha256": "5d07e969380ce70660b2818a1d992888492a0271aea14d1906eb9f85af274ac5",
+      "decision": "ACCEPT_PROVISIONAL_ANCHOR",
+      "observation": "A group of leaders debate around a table with a large metal specimen displayed behind them. The central debate beat is visible.",
+      "limitations": "Summit room, speaker identities/likeness, specimen appearance and exact blocking are interpretive; rights unverified.",
+      "reviewer": "Codex local visual review",
+      "priorSkippedReview": "reviews-round4-part0.json"
+    },
+    {
+      "eventId": "w55-s1",
+      "panelId": "w55-s1/1",
+      "path": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w55-s1.png",
+      "sha256": "b4f6eba51f44d694910f019c2e8bb252d9b121e8b3b565382b2e43ffdaa196ad",
+      "decision": "ACCEPT_PROVISIONAL_ANCHOR",
+      "observation": "A man shields a woman on a transit platform. The protective action is clear; identities remain interpretive.",
+      "limitations": "Station design, identities/likeness and precise staging are interpretive; rights unverified.",
+      "reviewer": "Parallel visual reviewer group B",
+      "priorSkippedReview": "reviews-w41-w60.json"
+    },
+    {
+      "eventId": "w55-s2",
+      "panelId": "w55-s2/1",
+      "path": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w55-s2.png",
+      "sha256": "694cdbe0c769a25031ed83df3fd3fc2b37a2bc988da3f492865fd7263e6fddb5",
+      "decision": "ACCEPT_PROVISIONAL_ANCHOR",
+      "observation": "A red-haired woman places a hand on a seated man’s forehead in a school infirmary-like room, clearly representing Jean examining Logan.",
+      "limitations": "Exact room, identities/likeness and exam details are interpretive; rights unverified.",
+      "reviewer": "Codex local visual review",
+      "priorSkippedReview": "reviews-w41-w60.json"
+    },
+    {
+      "eventId": "w55-s3",
+      "panelId": "w55-s3/1",
+      "path": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w55-s3.png",
+      "sha256": "0cba5303756dbc08b6aec6bf9a67be3565e9714ae220682173eaa82cf623218b",
+      "decision": "ACCEPT_PROVISIONAL_ANCHOR",
+      "observation": "A woman’s body visibly passes through prison bars. The central passage-through-bars action is clear.",
+      "limitations": "Prison layout and character identity/likeness are interpretive; rights unverified.",
+      "reviewer": "Parallel visual reviewer group B",
+      "priorSkippedReview": "reviews-w41-w60.json"
+    },
+    {
+      "eventId": "w57-s2",
+      "panelId": "w57-s2/1",
+      "path": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w57-s2.png",
+      "sha256": "e1cd9bac26df87034fbb9dbbefa58c2b6aca5fef26c79a65be0fbe2cb59fb176",
+      "decision": "ACCEPT_PROVISIONAL_ANCHOR",
+      "observation": "A man stands protectively in front of students in a corridor. The shielding action is clear and non-graphic.",
+      "limitations": "School layout, identities/likeness and exact blocking are interpretive; rights unverified.",
+      "reviewer": "Parallel visual reviewer group C",
+      "priorSkippedReview": "reviews-w41-w60.json"
+    }
+  ],
+  "heldCandidates": [
+    {
+      "eventId": "w12-s4",
+      "sourceDetail": "Hope demonstrates a punch",
+      "path": "docs/preproduction/cinematic-art/stark/diorama/w12-s4-horizontal.png",
+      "sha256": "0c003f0ce114f4cffd9c61ecbbf72b30ed1652042a21a4712e9ccaa6b2f140d4",
+      "decision": "HOLD_VISUAL_MISMATCH_OR_AMBIGUITY",
+      "reason": "Yoga studio and standing woman; no punch demonstration."
+    },
+    {
+      "eventId": "w13-8",
+      "sourceDetail": "Teams clash at Leipzig",
+      "path": "docs/preproduction/cinematic-art/stark/diorama/w13-8-horizontal.png",
+      "sha256": "7c333c6d4b65e9f9857cf79d7f52dc0029f6e553e527703b7fcdc5a01f123910",
+      "decision": "HOLD_VISUAL_MISMATCH_OR_AMBIGUITY",
+      "reason": "Empty airport runway/terminal; no teams, clash or Leipzig action."
+    },
+    {
+      "eventId": "w13-11",
+      "sourceDetail": "Steve abandons his shield",
+      "path": "docs/preproduction/cinematic-art/stark/diorama/w13-11-horizontal.png",
+      "sha256": "6da830f3a5c0bb0d8a0e02169e4170a691898ad746adbde2e9f230d3e0d8c5dc",
+      "decision": "HOLD_VISUAL_MISMATCH_OR_AMBIGUITY",
+      "reason": "Empty airport runway; no Steve, shield or abandonment."
+    },
+    {
+      "eventId": "w13-s8",
+      "sourceDetail": "Natasha lets Steve and Bucky escape",
+      "path": "docs/preproduction/cinematic-art/stark/diorama/w13-s8-horizontal.png",
+      "sha256": "93c84e069824391f9235c4133f56827bcc88dec75cd7dab1de7eb78c35bf8856",
+      "decision": "HOLD_VISUAL_MISMATCH_OR_AMBIGUITY",
+      "reason": "Empty operating room; no escape by Natasha, Steve and Bucky."
+    },
+    {
+      "eventId": "w14-6",
+      "sourceDetail": "Kaecilius attacks the sanctums",
+      "path": "docs/preproduction/cinematic-art/stark/diorama/w14-6-horizontal.png",
+      "sha256": "9869af2c9730a487283b2eef238a21f421c454688333080de2dde246245a2901",
+      "decision": "HOLD_VISUAL_MISMATCH_OR_AMBIGUITY",
+      "reason": "Empty operating room; no Kaecilius or sanctums attack."
+    },
+    {
+      "eventId": "w14-8",
+      "sourceDetail": "Stephen traps Dormammu in a loop",
+      "path": "docs/preproduction/cinematic-art/stark/diorama/w14-8-horizontal.png",
+      "sha256": "1f9dfcc047995f79e0dba99e9b91be39baf5f6cf258674b402450076212b0acd",
+      "decision": "HOLD_VISUAL_MISMATCH_OR_AMBIGUITY",
+      "reason": "Empty operating room; no Stephen, Dormammu or time loop."
+    },
+    {
+      "eventId": "w14-s1",
+      "sourceDetail": "Stephen locates a bullet",
+      "path": "docs/preproduction/cinematic-art/stark/diorama/w14-s1-horizontal.png",
+      "sha256": "325ac30e79e5223be669df7a348f1fed91f677318b6bc9c4c32b9f6648802c10",
+      "decision": "HOLD_VISUAL_MISMATCH_OR_AMBIGUITY",
+      "reason": "Empty operating room; no Stephen or located bullet."
+    },
+    {
+      "eventId": "w46-s4",
+      "sourceDetail": "Jack memorizes Elsa’s scent",
+      "path": "docs/preproduction/cinematic-art/reviewed-agent-art-w66-w46-20261218/diorama/w46-s4-65fe6dd829.png",
+      "sha256": "65fe6dd829d6dd80a5235d87a996d6e19ca51b3f090bdfd0c1171920b8fadb03",
+      "decision": "HOLD_VISUAL_MISMATCH_OR_AMBIGUITY",
+      "reason": "Two people seated separately in an enclosure; no scent-memorizing cue."
+    },
+    {
+      "eventId": "w47-s4",
+      "sourceDetail": "Kevin flees the visitors",
+      "path": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w47-s4.png",
+      "sha256": "55070dfa1c9f9c18a73b215482d4fc95955a16354702bea55a3498406c7c2480",
+      "decision": "HOLD_VISUAL_MISMATCH_OR_AMBIGUITY",
+      "reason": "Child climbs stairs in a decorated home; visitors and flight are absent."
+    },
+    {
+      "eventId": "w55-5",
+      "sourceDetail": "The X-Men intervene",
+      "path": "docs/preproduction/cinematic-art/generated-20261218/w55-5/diorama/w55-5.png",
+      "sha256": "d09ba0b4955eb21f69a139336493c5a70e9a938a0a8f4b9b37bacf1f1a8007d8",
+      "decision": "HOLD_VISUAL_MISMATCH_OR_AMBIGUITY",
+      "reason": "Group faces a manor; intervention/action is absent."
+    },
+    {
+      "eventId": "w55-s4",
+      "sourceDetail": "Wolverine challenges the uniforms",
+      "path": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w55-s4.png",
+      "sha256": "307e18ccc2e4c679354e665defa0a1011389f1a8ba32947aa7cff4c14d6c64ce",
+      "decision": "HOLD_VISUAL_MISMATCH_OR_AMBIGUITY",
+      "reason": "Wolverine-like figure faces uniformed people aboard a plane; challenge is implied, not shown."
+    },
+    {
+      "eventId": "w56-s3",
+      "sourceDetail": "Spider-Man catches MJ",
+      "path": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w56-s3.png",
+      "sha256": "598c760090fd0eee8285cac224526a85f484f6ab3defa2805a4b9cd4cf9f85ab",
+      "decision": "HOLD_VISUAL_MISMATCH_OR_AMBIGUITY",
+      "reason": "Spider-Man holds MJ in a public scene; no fall/catch or rescue motion."
+    },
+    {
+      "eventId": "w56-s5",
+      "sourceDetail": "Peter hides Norman’s secret",
+      "path": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w56-s5.png",
+      "sha256": "fd0aa1bf6b409d368b1ba4772e1712a4a204788b217f0db7079c1459a21fe822",
+      "decision": "HOLD_VISUAL_MISMATCH_OR_AMBIGUITY",
+      "reason": "Man grieves among grave markers; no hidden Norman secret is shown."
+    },
+    {
+      "eventId": "w35-s2",
+      "sourceDetail": "Sam remembers training with Isaiah",
+      "path": "docs/preproduction/cinematic-art/generated-20261215/diorama/w35-s2.png",
+      "sha256": "113a2e5956021b2c53e2c797cfad057e6f7fbf111a90018515ff430ab1c302de",
+      "decision": "HOLD_VISUAL_MISMATCH_OR_AMBIGUITY",
+      "reason": "Two men talk on a bench; memory of training is not visible."
+    },
+    {
+      "eventId": "w36-s1",
+      "sourceDetail": "Yelena destroys research",
+      "path": "docs/preproduction/cinematic-art/reviewed-20261218-batch5/diorama/w36-s1-b9ea464f52.png",
+      "sha256": "b9ea464f52f8b1cccc69e1e38dddc12a914e9de020bd2e14b023427d69182947",
+      "decision": "HOLD_VISUAL_MISMATCH_OR_AMBIGUITY",
+      "reason": "Damaged terminal and woman leaving suggest aftermath; actual research destruction is not shown."
+    }
+  ],
+  "approval": "NONE",
+  "rights": "UNVERIFIED"
+}

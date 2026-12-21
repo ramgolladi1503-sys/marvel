@@ -1,0 +1,51 @@
+{
+  "batchId": "R16-PREFLIGHT-77",
+  "checkedAtUtc": "2026-12-21T15:34:01.234852+00:00",
+  "sourceRevision": "5f086175413655589504583997bdec0219f1cd1b",
+  "releaseIndexSha256": "feb75bd6bf8abd7c3f6af73989ef1104f8e2fcdad5ba4ce224bc2bae53ba9020",
+  "purpose": "Event-map, source, restriction, candidate and empty-panel preflight for w12-s7/1.",
+  "records": [
+    {
+      "eventId": "w12-s7",
+      "panelId": "w12-s7/1",
+      "sourceDetail": "Hank shows Hope a prototype",
+      "sourceDetailSha256": "44ed5c1a1e2a5d6115231f50bf611a8f1c7a7c1bd83bb21ed776b1ad35d87207",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ant-Man_(film)#Plot",
+      "eventMapMembership": "CONFIRMED",
+      "panelEmpty": true,
+      "existingArtworkFound": true,
+      "existingCandidateReview": {
+        "path": "LOREVERSE_RELEASE_01/existing-candidate-review-13.json",
+        "imagePath": "docs/preproduction/cinematic-art/stark/diorama/w12-s7-horizontal.png",
+        "imageSha256": "6945a616dd840323ce9055378110465dbe56fb4710caadddec1cf15d2f653926",
+        "decision": "NOT_ANCHOR",
+        "reason": "No prototype suit visible."
+      },
+      "sourceEvidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ant-Man_(film)#Plot",
+          "scope": "The plot summary says Hank shows Hope a new Wasp prototype suit and offers it to her."
+        },
+        {
+          "url": "https://thescriptsavant.com/movies/Antman.pdf#page=35",
+          "scope": "Script passage identifies the vault reveal of a Wasp suit prototype; used only to confirm the central beat, not to reproduce script text."
+        }
+      ],
+      "sourceEvidenceSummary": "The source supports Hank revealing and offering Hope a new Wasp prototype suit. It does not specify the exact suit design, vault layout, characters’ clothing, camera or lighting.",
+      "providerSafetyHoldRecord": "NONE found; absence is not provider clearance.",
+      "otherHardHoldRecord": "NONE found in generation holds, blocked scenes or source audit exceptions.",
+      "preflightOutcome": "PASS_FOR_PROVISIONAL_INTERPRETIVE_ART",
+      "visualPolicyVersion": "R16",
+      "visualRestrictions": [
+        "No actor likeness",
+        "No logos or readable text",
+        "No flags or national symbols",
+        "No weapons, injury, blood or gore",
+        "No exact vault claim beyond source cue"
+      ],
+      "rights": "UNVERIFIED",
+      "founderApproval": "NONE",
+      "reservationStatus": "RESERVED"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "batchId": "R16-VISUAL-21",
+  "completedAtUtc": "2026-12-21T07:29:04.433636+00:00",
+  "sourceRevision": "5f086175413655589504583997bdec0219f1cd1b",
+  "startingAnchors": 360,
+  "endingAnchors": 361,
+  "newlyVerifiedEvents": [
+    "w13-s3"
+  ],
+  "newlyAcceptedExistingImages": 1,
+  "newlyGeneratedAndAcceptedImages": 0,
+  "newPanelAssociations": 1,
+  "distinctAnchorImages": 361,
+  "accepted": [
+    {
+      "eventId": "w13-s3",
+      "panelId": "w13-s3/1",
+      "path": "docs/preproduction/cinematic-art/stark/diorama/w13-s3-horizontal.png",
+      "sha256": "07e02eb2f99c8b674c885c0ebcea18653bd86d06b20e50e6f4bd7c9565c83f3d",
+      "source": "https://d23.com/the-falcon-and-the-winter-soldiers-mcu-origins-explained/",
+      "review": "Existing fruit-stall image depicts a long-haired man selecting a plum. R16 source/staging review accepted central beat; staging interpretive."
+    }
+  ],
+  "outOfScopeGeneratedCandidate": {
+    "eventId": "w43.1-s1",
+    "path": "LOREVERSE_RELEASE_01/artwork/review-hold/w43.1-s1-r16-out-of-scope-r1.png",
+    "sha256": "8a5d4e4c693da43fa97eec98eafab64a3d5ebdebcbad3125f384d615b509e22f",
+    "status": "HOLD_NOT_MAPPED",
+    "reason": "Event is absent from the R16 event map; preserved outside active storyboard."
+  },
+  "coverage": {
+    "anchors": 361,
+    "events": 2139,
+    "distinctAnchorImages": 361,
+    "panels": 2588,
+    "totalPanels": 6417
+  },
+  "timing": {
+    "imageGenerationToolCallSeconds": 29.5,
+    "acceptedGenerationSeconds": 0,
+    "existingReviewStartEnd": "NOT_INDEPENDENTLY_MEASURED",
+    "endToEndBatchSeconds": "NOT_INDEPENDENTLY_MEASURED"
+  },
+  "authority": {
+    "approval": "NONE",
+    "rights": "UNVERIFIED",
+    "repositoryB": "UNCHANGED",
+    "push": "NOT_PERFORMED"
+  },
+  "validation": {
+    "eventAnchors": "PASS_VERIFIED",
+    "release": "PASS; 0 errors",
+    "navigation": "PASS; 205 paths; 2,139 reachable",
+    "browser": "PASS; 219 production gates; w13-s3 image loaded"
+  },
+  "failedImages": 0,
+  "continuityIssues": 0,
+  "repeatedImageAssociations": 0
+}

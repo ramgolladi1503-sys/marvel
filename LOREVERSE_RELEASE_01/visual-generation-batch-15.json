@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "batchId": "R16-GEN-15",
+  "reservedAtUtc": "2026-12-21T00:40:25.796304+00:00",
+  "releaseIndexSha256": "daa9d2755b8441b37e4e82fc591c65076261f47db79b62c8104a9fe9838f4242",
+  "note": "One reserved image per empty event anchor panel. Reservation is not acceptance; verify source fidelity, restrictions and image before mapping.",
+  "records": [
+    {
+      "eventId": "w31-11",
+      "panelId": "w31-11/1",
+      "sourceDetail": "Cassie reopens the portal",
+      "sourceDetailSha256": "c1a43e00ea4969c060d1944f053feb3c43d67e7577482c18cedd2d2209c33bec",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ant-Man_and_the_Wasp:_Quantumania#Plot",
+      "sourceContract": "data/R15_scene_contracts.json#w31-11",
+      "status": "MAPPED_PROVISIONAL",
+      "generationAuthorizedUnder": "R16 founder authorization after recorded event-specific preflight; private provisional candidate only",
+      "imagePath": "LOREVERSE_RELEASE_01/artwork/w31-11-r16-provisional.png",
+      "imageSha256": "f6eb894fabc72d11ecd76d2940c06e5e4f2b719fd2f3cd3bede30e41028353eb",
+      "individualPreflight": {
+        "policy": "R16",
+        "centralBeatSupported": true,
+        "hardAndProviderHoldsAbsent": true,
+        "existingEligibleArtworkAbsent": true,
+        "visualReview": "ACCEPT_PROVISIONAL_ANCHOR",
+        "rights": "UNVERIFIED",
+        "founderApproval": "NONE"
+      },
+      "sourceEvidenceReview": {
+        "checkedAtUtc": "2026-12-21T00:46:03+00:00",
+        "centralBeatMatchedEventContract": true,
+        "providerAndHardHoldRegistersClear": true,
+        "existingEligibleArtworkAbsent": true,
+        "noNationalFlagsRequirementChecked": true,
+        "rights": "UNVERIFIED",
+        "founderApproval": "NONE"
+      }
+    },
+    {
+      "eventId": "w44.5-7",
+      "panelId": "w44.5-7/1",
+      "sourceDetail": "Kamran receives power",
+      "sourceDetailSha256": "e9e55d8f8c5d3a83af96df690fa3538dfee18cf3fc4afc5309c0bb13e7f6ecf9",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ms._Marvel_(miniseries)#Episodes",
+      "sourceContract": "data/R15_scene_contracts.json#w44.5-7",
+      "status": "MAPPED_PROVISIONAL",
+      "generationAuthorizedUnder": "R16 founder authorization after recorded event-specific preflight; private provisional candidate only",
+      "imagePath": "LOREVERSE_RELEASE_01/artwork/w44.5-7-r16-provisional.png",
+      "imageSha256": "c7cbdc963771f5bcbf00b9c5ebc75f335c648ff15f4ec889360a115d2db11261",
+      "individualPreflight": {
+        "policy": "R16",
+        "centralBeatSupported": true,
+        "hardAndProviderHoldsAbsent": true,
+        "existingEligibleArtworkAbsent": true,
+        "visualReview": "ACCEPT_PROVISIONAL_ANCHOR",
+        "rights": "UNVERIFIED",
+        "founderApproval": "NONE"
+      },
+      "sourceEvidenceReview": {
+        "checkedAtUtc": "2026-12-21T00:46:03+00:00",
+        "centralBeatMatchedEventContract": true,
+        "providerAndHardHoldRegistersClear": true,
+        "existingEligibleArtworkAbsent": true,
+        "noNationalFlagsRequirementChecked": true,
+        "rights": "UNVERIFIED",
+        "founderApproval": "NONE"
+      }
+    },
+    {
+      "eventId": "w52.3-5",
+      "panelId": "w52.3-5/1",
+      "sourceDetail": "The oven opens",
+      "sourceDetailSha256": "a7f11ad95fa5f769236d4bf46a1246be53a6a6587715209d57184c1b1e68721a",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Agatha_All_Along_(miniseries)#Episodes",
+      "sourceContract": "data/R15_scene_contracts.json#w52.3-5",
+      "status": "MAPPED_PROVISIONAL",
+      "generationAuthorizedUnder": "R16 founder authorization after recorded event-specific preflight; private provisional candidate only",
+      "imagePath": "LOREVERSE_RELEASE_01/artwork/w52.3-5-r16-provisional.png",
+      "imageSha256": "225e06f942536f883c3446419c8e31d0ce395f19159f8cfad134e68c52f7d197",
+      "individualPreflight": {
+        "policy": "R16",
+        "centralBeatSupported": true,
+        "hardAndProviderHoldsAbsent": true,
+        "existingEligibleArtworkAbsent": true,
+        "visualReview": "ACCEPT_PROVISIONAL_ANCHOR",
+        "rights": "UNVERIFIED",
+        "founderApproval": "NONE"
+      },
+      "sourceEvidenceReview": {
+        "checkedAtUtc": "2026-12-21T00:46:03+00:00",
+        "centralBeatMatchedEventContract": true,
+        "providerAndHardHoldRegistersClear": true,
+        "existingEligibleArtworkAbsent": true,
+        "noNationalFlagsRequirementChecked": true,
+        "rights": "UNVERIFIED",
+        "founderApproval": "NONE"
+      }
+    }
+  ],
+  "preflightCompletedAtUtc": "2026-12-21T00:46:03+00:00",
+  "individualPreflightRule": "Fresh per-event check of source beat, restrictions/holds, existing eligible artwork and flags before private provisional generation; R16 overlay remains non-automatic."
+}

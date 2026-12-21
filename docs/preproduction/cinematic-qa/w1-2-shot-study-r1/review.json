@@ -1,0 +1,96 @@
+{
+  "eventId": "w1-2",
+  "status": "EDITORIAL_STUDY_REVIEW_REQUIRED",
+  "approval": "NONE",
+  "source": {
+    "contract": "data/R15_scene_contracts.json",
+    "page": 11,
+    "detail": "Yinsen fits an electromagnet",
+    "plot": "https://en.wikipedia.org/wiki/Iron_Man_(2008_film)#Plot",
+    "location": "Afghanistan · Captivity cave"
+  },
+  "image": "docs/preproduction/cinematic-art/generated-20261218-opening/diorama/w1-2-electromagnet-cave.png",
+  "imageSha256": "08304abeab4db44b29c7b6e5a0e015a1fbeca39189bb30c0fa5b6e31be518cff",
+  "sourceStatus": "HOLD_SOURCE_FIDELITY_REVIEW",
+  "storyboard": "docs/preproduction/MASTER_STORYBOARD.json",
+  "panelIds": [
+    "w1-2/1",
+    "w1-2/2",
+    "w1-2/3"
+  ],
+  "sourceDimensions": [
+    1536,
+    1024
+  ],
+  "subjectRegionNormalized": [
+    0.32,
+    0.12,
+    0.82,
+    0.73
+  ],
+  "frames": [
+    {
+      "phase": "Establish",
+      "at": 0,
+      "scale": 1,
+      "centerOffsetX": 0,
+      "cropPixels": [
+        0,
+        0,
+        1536,
+        1024
+      ]
+    },
+    {
+      "phase": "Approach sample",
+      "at": 0.5,
+      "scale": 1.025,
+      "centerOffsetX": 0.01,
+      "cropPixels": [
+        34,
+        12,
+        1498,
+        998
+      ]
+    },
+    {
+      "phase": "Hold",
+      "at": 0.7143,
+      "scale": 1.05,
+      "centerOffsetX": 0.02,
+      "cropPixels": [
+        66,
+        24,
+        1462,
+        974
+      ]
+    }
+  ],
+  "durationSeconds": 4.5,
+  "motion": "Proposed still crop only. Establish to 1.2857s, ease to hold at 3.2144s, then wait.",
+  "focus": "Yinsen on the left, Tony on the right and the visible coil at Tony’s chest.",
+  "editorialNote": "The existing camera cue mentions a table. This image shows the coil at the chest. Device placement and likeness remain interpretive.",
+  "interaction": "After title permission, select the coil to reveal the source beat. Return to this image. Next to w1-3 requires its own permitted state.",
+  "reducedMotion": "Show the entire source still. Reveal and Next remain explicit actions.",
+  "sound": "Existing sound cue has silence for ambience, no SFX and optional unapproved cave-resolve music. Default silent.",
+  "limitations": [
+    "Contact sheet contains three crops of one still.",
+    "No independent shots or spatial movement.",
+    "Source fidelity, likeness and rights remain unapproved."
+  ],
+  "contactSheet": "framing.png",
+  "contactSheetSha256": "65dfba681bc2ebb91d98c60344320d2996dd00c16a5a39035b5198248d3251b6",
+  "layout": "Left to right: establish, approach sample, hold.",
+  "provenance": {
+    "index": "docs/preproduction/CINEMATIC_INDEX.json",
+    "seal": "cinematic/reviewed-art.json",
+    "origin": "AI-generated as recorded in the index; generation receipt not verified"
+  },
+  "sourceDetailSha256": "e59244e4b38a221289802dbd186af11b9b1d1aa4823f84ecbae45700e4e8f404",
+  "proposedRevealRegion": [
+    0.58,
+    0.38,
+    0.66,
+    0.52
+  ]
+}

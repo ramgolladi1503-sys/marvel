@@ -1,0 +1,57 @@
+{
+  "batchId": "R16-PREFLIGHT-66",
+  "checkedAtUtc": "2026-12-21T14:15:45Z",
+  "sourceRevision": "5f086175413655589504583997bdec0219f1cd1b",
+  "releaseIndexSha256": "e7a68244263f1d0316bf16d38e58b0d74aaf8f5e76ba1a1b300b24a57e5c4529",
+  "purpose": "Individual source and restriction preflight for w1-1/1, empty panel with no candidate.",
+  "records": [
+    {
+      "eventId": "w1-1",
+      "panelId": "w1-1/1",
+      "sourceDetail": "Convoy ambush wounds Tony",
+      "sourceDetailSha256": "8bd7091eac47ccee9b82bc8bac894cb7b30fd39502a7e87868107a50381a1ae7",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Iron_Man_(2008_film)#Plot",
+      "sourceEvidenceSummary": "The cited plot states the convoy is ambushed after the missile demonstration and Stark is gravely wounded. It supports the convoy attack, injury beat and Afghanistan context, but not exact road geometry, attacker positions or staging.",
+      "eventMapMembership": "CONFIRMED",
+      "panelEmpty": true,
+      "existingArtworkFound": false,
+      "providerSafetyHoldRecord": "NONE found for w1-1; absence is not provider clearance.",
+      "otherHardHoldRecord": "NONE found in event-level generation, source-clarification, source-audit or blocked-scene registers.",
+      "exactAssetExclusion": {
+        "path": "docs/preproduction/cinematic-art/stark/diorama/w1-1.png",
+        "sha256": "345399b97f0e53873b6e78cf5154de663ef944c74e31bd1567549056c0b96356",
+        "reason": "Existing image omitted the convoy, ambush and visible consequence. Exclusion is preserved and applies to that asset only."
+      },
+      "preflightOutcome": "PASS_FOR_PROVISIONAL_INTERPRETIVE_ART",
+      "generationRequest": "Two candidate calls: first rejected for unsupported face wraps and ambiguous roles; a targeted edit corrected the figures. Historical uninspected review remains linked; corrected candidate is separately reviewed and provisionally accepted.",
+      "rights": "UNVERIFIED",
+      "founderApproval": "NONE",
+      "visualPolicyVersion": "R16",
+      "visualRestrictions": [
+        "No national flags or symbols",
+        "No logos or insignia",
+        "No actor likeness or copied exact character design",
+        "No visible wounds, blood or gore",
+        "No weapons or readable text"
+      ],
+      "revalidatedReleaseIndexSha256BeforeMapping": "6b63ca7f4a8951216859ff0b6581b7e6c75dc8734e2e2f7c0130472eadf9e00b",
+      "revalidatedAtUtc": "2026-12-21T14:20:07Z",
+      "firstCandidate": {
+        "path": "LOREVERSE_RELEASE_01/artwork/rejected/w1-1-candidate-01.png",
+        "sha256": "3c54aeb0d3d4474376a222c8b4a42b0ae4c70db62adfd442aab3796bdd67007f",
+        "decision": "REJECT",
+        "reason": "Face wraps and indistinct roles make helpers potentially read as attackers; clothing is unsupported."
+      },
+      "imagePath": "LOREVERSE_RELEASE_01/artwork/w1-1-convoy-ambush-aftermath-r1.png",
+      "imageSha256": "43fdcfdf54c5e68e91e7c0a5d9ce482112e2cfcac15b92692e5395c13f2c973f",
+      "visualReview": "PASS_PROVISIONAL_INTERPRETIVE_ART",
+      "acceptedLimits": "The cited plot states the convoy is ambushed after the missile demonstration and Stark is gravely wounded. It supports the convoy attack, injury beat and Afghanistan context, but not exact road geometry, attacker positions or staging. The still depicts aftermath and assistance, not the instant of impact. Exact convoy design, damage mechanism, road geometry and staging are not asserted. Rights UNVERIFIED; founder approval NONE.",
+      "historicalReview": {
+        "path": "LOREVERSE_RELEASE_01/reviews-round3-part0.json",
+        "decision": "NEEDS_REVIEW",
+        "visuallyInspected": false,
+        "reason": "Skipped due to sensitive action or weapon context; preserved as a historical review hold. This is not a provider safety/no-retry record."
+      }
+    }
+  ]
+}

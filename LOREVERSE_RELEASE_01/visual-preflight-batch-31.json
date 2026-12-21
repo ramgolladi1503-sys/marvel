@@ -1,0 +1,27 @@
+{
+  "batchId": "R16-PREFLIGHT-31",
+  "checkedAtUtc": "2026-12-21T10:31:51.791421+00:00",
+  "sourceRevision": "5f086175413655589504583997bdec0219f1cd1b",
+  "releaseIndexSha256": "284d34a8ff1a573623a4fcb4441ab41c9b5da18fdcc12cbf079d956057bb83ca",
+  "purpose": "Single-panel source and restriction preflight for one source-supported R16 meeting scene.",
+  "records": [
+    {
+      "eventId": "w30-s5",
+      "panelId": "w30-s5/1",
+      "sourceDetail": "Shuri meets Killmonger",
+      "sourceDetailSha256": "beff33ba2896c9217b8c0bc187bb420cbfc853c889d298c174a69a9182509f80",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Black_Panther:_Wakanda_Forever#Plot",
+      "additionalSourceEvidence": "https://www.gamesradar.com/black-panther-wakanda-forever-ending-explained/",
+      "sourceEvidenceSummary": "The event source identifies Shuri meeting Killmonger in the Ancestral Plane. The visual may show a quiet meeting only; no additional dialogue, choice or consequence is represented.",
+      "r16Scope": true,
+      "panelEmpty": true,
+      "existingArtworkFound": false,
+      "providerSafetyHoldRecord": "NONE found; this is not a provider safety clearance.",
+      "otherHardHoldRecord": "NONE found in generation-holds.json or blocked-scenes.json.",
+      "preflightOutcome": "PASS_FOR_PROVISIONAL_INTERPRETIVE_ART",
+      "generationRequest": "ONE IMAGE RETURNED, visually inspected, accepted and mapped to w30-s5/1.",
+      "rights": "UNVERIFIED",
+      "founderApproval": "NONE"
+    }
+  ]
+}

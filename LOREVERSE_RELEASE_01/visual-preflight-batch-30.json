@@ -1,0 +1,27 @@
+{
+  "batchId": "R16-PREFLIGHT-30",
+  "checkedAtUtc": "2026-12-21T10:03:58.945062+00:00",
+  "sourceRevision": "5f086175413655589504583997bdec0219f1cd1b",
+  "releaseIndexSha256": "03389fdfd66c4ac05a3c94cc7e8785f94ad57dc7919748cb38d8fcb3417d57b2",
+  "purpose": "Single-event source and restriction preflight before one reserved image request.",
+  "records": [
+    {
+      "eventId": "w10-2",
+      "panelId": "w10-2/1",
+      "sourceDetail": "Gamora pursues Quill",
+      "sourceDetailSha256": "b548d94312ce2002fde7040122fa7167ad135b5bb11281f9f1893e140ce8d88c",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_(film)#Plot",
+      "sourceEvidenceSummary": "The checked plot source supports Gamora ambushing Quill on Xandar and taking the Orb. Artwork will show that encounter and transfer only, without adding dialogue or unsupported chase details.",
+      "r16Scope": true,
+      "panelEmpty": true,
+      "existingArtworkFound": false,
+      "providerSafetyHoldRecord": "NONE found in generation-holds.json or blocked-scenes.json; not a provider clearance.",
+      "otherHardHoldRecord": "NONE found in the event restriction registers checked for this preflight.",
+      "preflightOutcome": "PASS_FOR_PROVISIONAL_INTERPRETIVE_ART",
+      "generationRequest": "SAFETY_BLOCKED_AT_OUTPUT; SAFETY_NO_RETRY recorded; no image returned.",
+      "rights": "UNVERIFIED",
+      "founderApproval": "NONE",
+      "visualPolicyVersion": "R16"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "batchId": "R16-VISUAL-28",
+  "recordedAtUtc": "2026-12-21T09:51:34Z",
+  "sourceRevision": "5f086175413655589504583997bdec0219f1cd1b",
+  "eventId": "w39.7-7",
+  "panelId": "w39.7-7/1",
+  "sourceDetail": "Agatha reveals herself",
+  "sourceDetailSha256": "df91599ab054c850fa479313c727b104759e818c2010ca8d42805d15bfc49280",
+  "sourceEvidence": [
+    {
+      "url": "https://en.wikipedia.org/wiki/WandaVision#Episodes",
+      "role": "project source"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Breaking_the_Fourth_Wall_(WandaVision)",
+      "support": "The plot says Agnes reveals herself as Agatha Harkness, a powerful witch, in a mysterious lair."
+    }
+  ],
+  "generationCalls": [
+    {
+      "elapsedSeconds": 24.6,
+      "result": "REJECTED_ACTOR_LIKENESS",
+      "sha256": "05b5c3de508e2c3bca05eaa3fc0f30faaaa53d42a1582aace7befe6e03b185f4",
+      "path": "LOREVERSE_RELEASE_01/artwork/rejected/w39.7-7-actor-likeness-r2.png"
+    },
+    {
+      "elapsedSeconds": 36.1,
+      "result": "OUTPUT_RETURNED_AND_MAPPED",
+      "sha256": "06a334114e2f728cd49b832b17ec35a73b173ed1bdcf6714b5227bab893ddccf",
+      "path": "LOREVERSE_RELEASE_01/artwork/w39.7-7-agatha-identity-reveal-r1.png",
+      "generatorOutputPath": "/Users/madhuram/.codex/generated_images/c8d495c1-c385-4f24-bf03-ae9218b9ea82/exec-4af170ed-07cf-4e2b-8916-86be6ca7034d.png"
+    }
+  ],
+  "visualReview": {
+    "decision": "ACCEPT_PROVISIONAL_ANCHOR",
+    "observation": "A facially obscured woman raises subtle violet magic while facing a second woman from behind; the reveal gesture and witness make the witch-identity reveal readable.",
+    "interpretiveDetails": [
+      "lair geometry",
+      "costume",
+      "spell appearance",
+      "lighting and framing"
+    ],
+    "flags": "No national flag or symbol visible."
+  },
+  "status": "MAPPED_AND_VALIDATED_LOCALLY",
+  "approval": "NONE",
+  "rights": "UNVERIFIED",
+  "endToEndElapsedSeconds": null,
+  "coverageBefore": 364,
+  "coverageAfter": 365,
+  "validation": {
+    "validatedAtUtc": "2026-12-21T09:52:39Z",
+    "eventAnchor": "PASS_VERIFIED; 2,139 events; 365 anchors; 365 distinct images",
+    "release": "PASS; 3,689 files; 0 errors",
+    "browser": "PASS; 223 production gates; w39.7-7 image loaded in the anchor display loop"
+  }
+}

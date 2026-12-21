@@ -1,0 +1,34 @@
+{
+  "batchId": "R16-PREFLIGHT-33",
+  "checkedAtUtc": "2026-12-21T11:28:39.149357+00:00",
+  "sourceRevision": "5f086175413655589504583997bdec0219f1cd1b",
+  "releaseIndexSha256": "b7fee5a7b948f2c267af216314171a1445305d36fb81fba5a1c426d4490bb259",
+  "purpose": "Bounded source and restriction preflight for one empty panel; represent the decision to seek Zemo without depicting the later prison visit or escape.",
+  "records": [
+    {
+      "eventId": "w40.2-7",
+      "panelId": "w40.2-7/1",
+      "sourceDetail": "The partners seek Zemo",
+      "sourceDetailSha256": "d9e5ced0aeb7d416e5769c6b1a2d4fe900d4f5ef2ee381e6a978d0e476a7b3ee",
+      "sourceUrl": "https://en.wikipedia.org/wiki/The_Falcon_and_the_Winter_Soldier#Episodes",
+      "additionalSourceEvidence": [
+        "https://www.tvline.com/recaps/falcon-and-the-winter-soldier-recap-episode-2-sam-bucky-reunite-1234654750/",
+        "https://www.comicbook.com/tv-shows/news/the-falcon-and-the-winter-soldier-who-is-isaiah-bradley-carl-lumbly-character-revealed/"
+      ],
+      "sourceEvidenceSummary": "The episode plot says Barnes suggests Wilson visit the imprisoned Helmut Zemo; a contemporary episode recap also reports the partners head to see Zemo. This supports the decision/intent to seek him, not a later prison interview or escape. Exact room, gesture and props are interpretive.",
+      "r16Scope": true,
+      "panelEmpty": true,
+      "existingArtworkFound": false,
+      "providerSafetyHoldRecord": "NONE found for this event; not provider safety clearance.",
+      "otherHardHoldRecord": "NONE found in generation-holds.json, cinematic/blocked-scenes.json or source_audit_policy event exceptions.",
+      "preflightOutcome": "PASS_FOR_PROVISIONAL_INTERPRETIVE_ART",
+      "generationRequest": "IMAGE_RETURNED, visually inspected, accepted and mapped to w40.2-7/1.",
+      "rights": "UNVERIFIED",
+      "founderApproval": "NONE",
+      "visualPolicyVersion": "R16",
+      "imagePath": "LOREVERSE_RELEASE_01/artwork/w40.2-7-partners-seek-zemo-r1.png",
+      "imageSha256": "48235b8fbd62341d3b359ed24fad774f7707dbabbb7cfe776934dc7459b043b2",
+      "visualReview": "ACCEPT_PROVISIONAL_ANCHOR"
+    }
+  ]
+}

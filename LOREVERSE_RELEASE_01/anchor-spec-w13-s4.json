@@ -1,0 +1,25 @@
+{
+  "eventId": "w13-s4",
+  "panelId": "w13-s4/1",
+  "sourceDetail": "Steve holds a departing helicopter",
+  "sourceDetailSha256": "85c04b3d33bad3e81645763a2df035e5f44be8b6eb651cc5b39ac62d85157822",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Captain_America:_Civil_War#Plot",
+  "sourceEvidence": {
+    "url": "https://www.youtube.com/watch?v=1TcweutfmUE",
+    "supportedBeat": "Official Marvel clip is titled \u201cCaptain America Stops The Winter Soldier's Helicopter\u201d and identifies the Steve Rogers/Bucky Barnes helicopter scene.",
+    "scope": "Supports the source event that Steve holds the departing helicopter; do not depict the later outcome or claim exact frame accuracy."
+  },
+  "visualPolicyVersion": "R16",
+  "releaseIndexSha256": "a625763ad21b0b4429410b23808b9645d80ea6899456fd5e4ea15fddb8c55d33",
+  "stateBefore": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+  "existingArtwork": "docs/preproduction/cinematic-art/stark/diorama/w13-s4-horizontal.png",
+  "existingArtworkSha256": "16e88452cc433ac40939271c336ecf36f1f77857773b668923934612e7a5107d",
+  "existingArtworkDefect": "Locally inspected image shows an empty helicopter parked on a rooftop; Steve holding or restraining it is absent. This is a material central-action defect, so one replacement view is justified. Preserve the original as comparison.",
+  "providerSafety": "No generation-holds or blocked-scenes entry; no safety no-retry record for this event.",
+  "otherRestrictions": "No source audit exception, fidelity exclusion, blocked path/hash or flag-review failure. Rights remain UNVERIFIED. No national flags or symbols.",
+  "canonicalBeatCheck": "Event contract and Marvel official clip support Steve holding the departing helicopter. Render only the central action, without face likeness, logos, flags, injury or later outcome.",
+  "status": "PASS_FOR_ONE_REPLACEMENT_PROVISIONAL_IMAGE",
+  "reason": "Existing image fails the central source action. R16 permits interpretive staging after individual checks. One replacement image for panel 1 only; no unnecessary alternatives.",
+  "approval": "NONE",
+  "rights": "UNVERIFIED"
+}

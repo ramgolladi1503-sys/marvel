@@ -1,0 +1,53 @@
+{
+  "checkedAtUtc": "2026-12-21T09:18:27.549725+00:00",
+  "sourceRevision": "5f086175413655589504583997bdec0219f1cd1b",
+  "checks": {
+    "release": {
+      "exitCode": 0,
+      "output": "{\n  \"status\": \"PASS\",\n  \"filesChecked\": 3686,\n  \"errorCount\": 0,\n  \"errors\": []\n}",
+      "stderr": ""
+    },
+    "contactSheets": {
+      "exitCode": 0,
+      "output": "PASS: 202 contact sheets verified",
+      "stderr": ""
+    },
+    "shotContactSheets": {
+      "exitCode": 0,
+      "output": "PASS: 35 distinct-shot sheets",
+      "stderr": ""
+    },
+    "navigation": {
+      "exitCode": 0,
+      "output": "{\n  \"paths\": 205,\n  \"reachableEvents\": 2139,\n  \"errors\": 0,\n  \"examples\": []\n}",
+      "stderr": ""
+    },
+    "browser": {
+      "exitCode": 0,
+      "output": "{\n  \"status\": \"PASS\",\n  \"checks\": {\n    \"paths\": 205,\n    \"restrictionRegister\": true,\n    \"restrictionEvidence\": true,\n    \"anchorIndex\": true,\n    \"anchorDisplayed\": true,\n    \"consentGate\": true,\n    \"sceneLoaded\": true,\n    \"nextAndArtwork\": true,\n    \"sceneReveal\": true,\n    \"silentDefault\": true,\n    \"cameraPreview\": true,\n    \"cameraReset\": true,\n    \"sourceRailNavigation\": true,\n    \"observationRail\": true,\n    \"newPathConsent\": true,\n    \"neutralStudy\": true,\n    \"sourceTextStudy\": true,\n    \"r16PilotDisclosure\": true,\n    \"r16PilotArtworkDisplayed\": true,\n    \"productionGate\": true,\n    \"productionPreview\": true,\n    \"productionCamera\": true,\n    \"productionProgression\": true,\n    \"productionReveal\": true,\n    \"mobileComposition\": true,\n    \"compositionReveal\": true,\n    \"editorialComparison\": true,\n    \"distinctShot\": true,\n    \"shotSequence\": true,\n    \"studySoundSilent\": true,\n    \"studySoundLoaded\": true,\n    \"studySoundPlaying\": true,\n    \"studySoundStopped\": true,\n    \"sealedShotGate\": true,\n    \"sealedShotSequence\": true,\n    \"workshopPanelsLoaded\": true,\n    \"newStudyPanelsLoaded\": true,\n    \"generatedSequence\": true,\n    \"focusAndHold\": true,\n    \"visualVerification\": true,\n    \"shotMusicSilent\": true,\n    \"shotMusicPlaying\": true,\n    \"shotMusicStopped\": true,\n    \"threeShotSequence\": true,\n    \"newVisualAnchorsDisplayed\": true,\n    \"productionGates\": 221\n  }\n}",
+      "stderr": ""
+    }
+  },
+  "coverage": {
+    "events": 2139,
+    "paths": 205,
+    "statuses": {
+      "BLOCKED": 1179,
+      "COMPLETE_FOR_REVIEW": 140,
+      "PARTIAL": 820
+    },
+    "eventsWithHeldArtwork": 990,
+    "associatedPanels": 2587,
+    "neutralTextStudies": 5,
+    "sourceSceneConnections": 1433,
+    "founderApproved": 0,
+    "independentShotPanels": 60,
+    "eventsWithThreeDistinctShots": 25,
+    "panelSlotStatuses": {
+      "UNBUILT_OR_RESTRICTED": 3830,
+      "HELD_CROP": 2481,
+      "HELD_STILL": 46,
+      "HELD_DISTINCT_SHOT": 60
+    }
+  }
+}

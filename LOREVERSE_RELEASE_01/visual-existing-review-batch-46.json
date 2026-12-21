@@ -1,0 +1,51 @@
+{
+  "batchId": "R16-EXISTING-ART-REVIEW-46",
+  "reviewedAtUtc": "2026-12-21T15:57:37.935736+00:00",
+  "releaseIndexSha256": "49c7ec8783982b75cd8ab4151620f947ff17da42f2810cf475bc99c0b1940211",
+  "reviewScope": "Bounded pass over six previously unreviewed candidates among the first 25 existing-art queue entries; earlier reviewed/held records were left unchanged. No new images generated.",
+  "acceptedAsProvisionalAnchors": [
+    {
+      "eventId": "w13-s7",
+      "panelId": "w13-s7/1",
+      "path": "docs/preproduction/cinematic-art/stark/diorama/w13-s7-horizontal.png",
+      "sha256": "18d6e71c8d7f90862cf24d9960a9faf636493061c86dbb9b2829a6f629785fa9",
+      "observation": "A blond adult visitor sits across a transparent security divider from two adult friends; a secure prison visiting room and coastal facility are visible. No flag or readable text is present.",
+      "preflight": {
+        "visualPolicyVersion": "R16",
+        "centralBeatSha256": "9bd41947c588a92649ba7e2490030a2555a191fbfe70752202751886a7a6f026",
+        "sourceEvidence": "https://en.wikipedia.org/wiki/Captain_America:_Civil_War#Plot",
+        "eventMapMembership": "CONFIRMED",
+        "generationHold": "NONE",
+        "sourceAuditException": "NONE",
+        "flagReview": "PASS",
+        "exactAssetExclusion": "NONE",
+        "rights": "UNVERIFIED",
+        "founderApproval": "NONE"
+      }
+    }
+  ],
+  "heldCandidates": [
+    {
+      "eventId": "w7-8",
+      "reason": "Candidate does not depict the capture action."
+    },
+    {
+      "eventId": "w7-9",
+      "reason": "Candidate does not depict Extremis or a transformation."
+    },
+    {
+      "eventId": "w7-10",
+      "reason": "Candidate does not depict the confrontation or defeat."
+    },
+    {
+      "eventId": "w7-s4",
+      "reason": "Candidate mismatch; source clarification remains active."
+    },
+    {
+      "eventId": "w13-1",
+      "reason": "Candidate does not depict the blast or its consequence."
+    }
+  ],
+  "approval": "NONE",
+  "rights": "UNVERIFIED"
+}

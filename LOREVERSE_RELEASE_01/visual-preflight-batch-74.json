@@ -1,0 +1,47 @@
+{
+  "batchId": "R16-PREFLIGHT-74",
+  "checkedAtUtc": "2026-12-21T15:03:16Z",
+  "sourceRevision": "5f086175413655589504583997bdec0219f1cd1b",
+  "releaseIndexSha256": "bcb132d4acbfa07696d8b6892bd27e6e0381c2f006db71fa3c652c605f94e0ad",
+  "purpose": "Source, event-map, restriction and empty-panel preflight for w9-9/1.",
+  "records": [
+    {
+      "eventId": "w9-9",
+      "panelId": "w9-9/1",
+      "sourceDetail": "Carriers destroy one another",
+      "sourceDetailSha256": "1bcfa96892e60e45f5511cd2547514faf0cdd0fa7ba40b6d93e7df9be0f93d84",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Captain_America:_The_Winter_Soldier#Plot",
+      "eventMapMembership": "CONFIRMED",
+      "panelEmpty": true,
+      "existingArtworkFound": false,
+      "providerSafetyHoldRecord": "NONE found; absence is not provider clearance.",
+      "otherHardHoldRecord": "NONE found in generation holds, source clarifications, source audit exceptions or blocked scenes.",
+      "sourceEvidenceSummary": "The plot says Hill takes control of the Helicarriers, causing the vessels to destroy each other. This supports the carrier-to-carrier collision/destruction beat; exact hull design, altitude, camera, debris and geography are not specified.",
+      "preflightOutcome": "PASS_FOR_PROVISIONAL_INTERPRETIVE_ART",
+      "visualPolicyVersion": "R16",
+      "visualRestrictions": [
+        "No national flags or symbols",
+        "No copied exact Helicarrier design",
+        "No logos or insignia",
+        "No crew casualties or injury",
+        "No readable text",
+        "No exact city/location claim"
+      ],
+      "rights": "UNVERIFIED",
+      "founderApproval": "NONE",
+      "reservationStatus": "MAPPED_PROVISIONAL",
+      "revalidatedReleaseIndexSha256BeforeMapping": "bcb132d4acbfa07696d8b6892bd27e6e0381c2f006db71fa3c652c605f94e0ad",
+      "revalidatedAtUtc": "2026-12-21T15:04:43Z",
+      "imagePath": "LOREVERSE_RELEASE_01/artwork/w9-9-carriers-collide-r1.png",
+      "imageSha256": "b05f66c51973dea7a3bf9cec94eede2bca824f516edbbe092b1388a86f3fb3a4",
+      "candidateHistory": [
+        {
+          "path": "LOREVERSE_RELEASE_01/artwork/w9-9-carriers-collide-r1.png",
+          "sha256": "b05f66c51973dea7a3bf9cec94eede2bca824f516edbbe092b1388a86f3fb3a4",
+          "decision": "ACCEPT_PROVISIONAL_INTERPRETIVE_ART",
+          "reason": "Clear pair collision within source-supported carrier destruction sequence; no unsafe human depiction."
+        }
+      ]
+    }
+  ]
+}

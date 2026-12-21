@@ -1,0 +1,20 @@
+{
+  "batchId": "R16-VISUAL-26",
+  "recordedAtUtc": "2026-12-21T09:12:56Z",
+  "sourceRevision": "5f086175413655589504583997bdec0219f1cd1b",
+  "eventId": "w1-3",
+  "panelId": "w1-3/1",
+  "sourceDetail": "Raza demands a missile",
+  "preflightRecord": "LOREVERSE_RELEASE_01/visual-generation-batch-24-capacity.json",
+  "provider": "OpenAI image generation",
+  "providerRequestId": "49e74b97-0834-4aa6-901f-79c48a271b9a",
+  "providerResult": "HTTP 400 moderation_blocked at input stage; violence classification",
+  "status": "SAFETY_NO_RETRY",
+  "currentR16Disposition": "Removed from data/R16_scene_contracts.json events because the safety hold takes precedence over provisional creative-staging eligibility.",
+  "outputReturned": false,
+  "imageAccepted": false,
+  "panelMapped": false,
+  "action": "Recorded in generation-holds.json. Do not retry, reframe or route around the provider restriction.",
+  "approval": "NONE",
+  "rights": "UNVERIFIED"
+}

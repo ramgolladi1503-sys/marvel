@@ -1,0 +1,43 @@
+{
+  "batchId": "R16-PREFLIGHT-54",
+  "checkedAtUtc": "2026-12-21T13:19:18.601869+00:00",
+  "sourceRevision": "5f086175413655589504583997bdec0219f1cd1b",
+  "releaseIndexSha256": "93b2059b28f3dc70ba255b43f5f513088a6495ed1864590e53635203df6e062b",
+  "purpose": "Individual source and restriction preflight for w10-4, an empty first panel with no existing candidate.",
+  "records": [
+    {
+      "eventId": "w10-4",
+      "panelId": "w10-4/1",
+      "sourceDetail": "Rocket engineers an escape",
+      "sourceDetailSha256": "ed593b6c48ebe2bdd399eeaf95918b41530fca0b233ea42b80d4448c357edf58",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_(film)#Plot",
+      "sourceEvidenceSummary": "The film plot says Quill, Rocket, Groot, Drax and Gamora work together to escape the Kyln in Quill’s ship; the Rocket character summary specifically says Rocket devises a plan to escape from the Kyln. This supports Rocket’s planning beat. Exact panel, control interface, prison layout and staging are interpretive.",
+      "additionalSourceEvidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rocket_(Marvel_Cinematic_Universe)",
+          "scope": "Rocket devises a plan to escape from the Kyln."
+        }
+      ],
+      "eventMapMembership": "CONFIRMED",
+      "panelEmpty": true,
+      "existingArtworkFound": false,
+      "providerSafetyHoldRecord": "NONE found for this event; not provider clearance.",
+      "otherHardHoldRecord": "NONE found in generation-holds.json, cinematic/blocked-scenes.json or source_audit_policy event exceptions.",
+      "preflightOutcome": "PASS_FOR_PROVISIONAL_INTERPRETIVE_ART",
+      "generationRequest": "COMPLETED; candidate visually inspected and provisionally accepted",
+      "rights": "UNVERIFIED",
+      "founderApproval": "NONE",
+      "visualPolicyVersion": "R16",
+      "visualRestrictions": [
+        "No national flags or symbols",
+        "No logos or faction marks",
+        "No copied exact character design or actor likeness",
+        "No weapons, attack, injury, blood or gore",
+        "No readable text"
+      ],
+      "imagePath": "LOREVERSE_RELEASE_01/artwork/w10-4-rocket-engineers-escape-r1.png",
+      "imageSha256": "e88aa6538dcb7be6c8a2517be9427f51c35eb855a4054f053b3c7686867abb50",
+      "visualReview": "PASS_PROVISIONAL_INTERPRETIVE_ART"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "batchId": "R16-PREFLIGHT-67",
+  "checkedAtUtc": "2026-12-21T14:30:00Z",
+  "sourceRevision": "5f086175413655589504583997bdec0219f1cd1b",
+  "releaseIndexSha256": "f4a6f4384e22dc6f2b613fc0e42c1ebf8f08e24054b57eaf702b201de92467d1",
+  "purpose": "Individual source, existing-art and restriction preflight for w1-6/1.",
+  "records": [
+    {
+      "eventId": "w1-6",
+      "panelId": "w1-6/1",
+      "sourceDetail": "Tony escapes",
+      "sourceDetailSha256": "f29151f498c5747d58a753674f9091b2b4d2ba0bb553d5a39f41564bb65b092e",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Iron_Man_(2008_film)#Plot",
+      "sourceEvidenceSummary": "The cited plot states armored Stark battles his way out of the cave, finds Yinsen, and later flies away. The central escape is supported. The image will show only an anonymous figure in generic prototype armor crossing the cave threshold; no combat, weapons, injury, exact suit design, or film frame will be depicted.",
+      "eventMapMembership": "CONFIRMED",
+      "panelEmpty": true,
+      "existingArtworkFound": true,
+      "existingCandidate": {
+        "path": "docs/preproduction/cinematic-art/stark/diorama/w1-6-horizontal.png",
+        "sha256": "1f140d88108cd60d5b2520219fd6a39cf360fc0deaf060d732c9d756a9053675",
+        "review": "HOLD_CENTRAL_BEAT_NOT_VISUALLY_ESTABLISHED",
+        "reason": "Shows a person looking out from a cave, not an escape action or prototype armor; remains preserved and unmapped."
+      },
+      "providerSafetyHoldRecord": "NONE found for w1-6; absence is not provider clearance.",
+      "otherHardHoldRecord": "NONE found in generation-holds.json, source-clarifications.json, source_audit_policy.json eventExceptions, or cinematic/blocked-scenes.json.",
+      "historicalReview": {
+        "path": "LOREVERSE_RELEASE_01/reviews-round3-part0.json",
+        "decision": "NEEDS_REVIEW",
+        "visuallyInspected": false,
+        "reason": "Skipped due to sensitive action or weapon context; remains preserved as historical evidence. New depiction excludes combat and weapons."
+      },
+      "preflightOutcome": "PASS_FOR_PROVISIONAL_INTERPRETIVE_ART",
+      "generationRequest": "Completed one candidate after preflight; visually inspected and provisionally accepted. Existing cave image remains held and unmapped.",
+      "rights": "UNVERIFIED",
+      "founderApproval": "NONE",
+      "visualPolicyVersion": "R16",
+      "visualRestrictions": [
+        "No national flags or symbols",
+        "No logos or insignia",
+        "No actor likeness or copied exact suit design",
+        "No combat, weapons or injuries",
+        "No readable text"
+      ],
+      "imagePath": "LOREVERSE_RELEASE_01/artwork/w1-6-cave-escape-r1.png",
+      "imageSha256": "dc610d3af144b2cae225cc80c6f9f46b82f742cb2f2c14b6b7ceddedcb84478f",
+      "visualReview": "PASS_PROVISIONAL_INTERPRETIVE_ART",
+      "acceptedLimits": "The cited plot states armored Stark battles his way out of the cave. This supports the escape action; the image depicts only the threshold exit and does not claim exact suit, cave, or film-frame details. Rights UNVERIFIED; founder approval NONE."
+    }
+  ]
+}

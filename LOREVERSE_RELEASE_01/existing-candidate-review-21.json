@@ -1,0 +1,73 @@
+{
+  "batchId": "R16-EXISTING-ART-REVIEW-52",
+  "reviewedAtUtc": "2026-12-21T17:06:07+00:00",
+  "scope": "Seven source-contract candidates were visually reviewed; two matched provisionally and five remain held. No generation, replacement or provider retry.",
+  "records": [
+    {
+      "eventId": "w75-s3",
+      "panelId": "w75-s3/1",
+      "path": "docs/preproduction/cinematic-art/reviewed-agent-art-w75-s3-20261218/diorama/w75-s3-ca5cf2cd51.png",
+      "sha256": "ca5cf2cd51928d182964a84651ecdc1639d919f19e8634c94a2f020559af3037",
+      "decision": "ACCEPT_PROVISIONAL_ANCHOR",
+      "observation": "Two figures face one another outdoors; the confrontation is legible without physical violence.",
+      "limitations": "Identity/likeness, location, pose and exact confrontation staging are interpretive; rights unverified.",
+      "reviewer": "Parallel visual reviewer group B",
+      "priorSkippedReview": "reviews-round4-part0.json"
+    },
+    {
+      "eventId": "w80.3-s1",
+      "panelId": "w80.3-s1/1",
+      "path": "docs/preproduction/cinematic-art/reviewed-20261218-c3/diorama/w80.3-s1-5287d4c059.png",
+      "sha256": "5287d4c059b0303777b58f6cdd435a7711a527c8eeb3f67135d93052d9ae7338",
+      "decision": "ACCEPT_PROVISIONAL_ANCHOR",
+      "observation": "Three captives turn toward a bright doorway, visibly noticing a possible route out.",
+      "limitations": "Captive identities, detention site layout and route details are interpretive; rights unverified.",
+      "reviewer": "Parallel visual reviewer group C",
+      "priorSkippedReview": "reviews-round4-part0.json"
+    }
+  ],
+  "heldCandidates": [
+    {
+      "eventId": "w45.8-s1",
+      "sourceDetail": "Matt identifies a heartbeat",
+      "path": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w45.8-s1.png",
+      "sha256": "827504f55bc27caef2dfed02b563366430eb8a764b3e3465cc9609aab497b026",
+      "decision": "HOLD_VISUAL_MISMATCH_OR_AMBIGUITY",
+      "reason": "A man appears to listen in an arched interior, but the image does not distinguish heartbeat identification from ordinary listening."
+    },
+    {
+      "eventId": "w49.6-1",
+      "sourceDetail": "Loki repeats the repair",
+      "path": "docs/preproduction/cinematic-art/generated-20261218/w49.6-1/diorama/w49.6-1-temporal-loom-repair.png",
+      "sha256": "73d0056aa4155d43933b87a6e49a0963e478db47b2a3819600085cdba04453e9",
+      "decision": "HOLD_VISUAL_MISMATCH_OR_AMBIGUITY",
+      "reason": "A cloaked figure reaches toward a temporal loom; Loki and a repeated repair are not established."
+    },
+    {
+      "eventId": "w49.6-6",
+      "sourceDetail": "Loki destroys the Loom",
+      "path": "docs/preproduction/cinematic-art/reviewed-20261218-art-wave-11/diorama/w49.6-6-9d6d0d4cef.png",
+      "sha256": "9d6d0d4cef1fe3e4307cf5155e49a19c3d2b6d4ee39b0eb26d51863a1f2db192",
+      "decision": "HOLD_VISUAL_MISMATCH_OR_AMBIGUITY",
+      "reason": "The damaged loom suggests aftermath but does not show Loki destroying it."
+    },
+    {
+      "eventId": "w53.7-s1",
+      "sourceDetail": "Heather defends herself",
+      "path": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w53.7-s1.png",
+      "sha256": "f01d6bbb6e7f0a8fa2075199a3e47c96276bba93ac498e516c6990b20d1985fe",
+      "decision": "HOLD_VISUAL_MISMATCH_OR_AMBIGUITY",
+      "reason": "Two women have a calm office conversation; Heather defending herself is not visible."
+    },
+    {
+      "eventId": "w76-s5",
+      "sourceDetail": "Rahne confronts a nightmare",
+      "path": "docs/preproduction/cinematic-art/reviewed-agent-w76-s5-20261218/diorama/w76-s5-82ddc45a12.png",
+      "sha256": "82ddc45a12d258ed17f279a895cbbb90018ad45a68016330c687290470343c8f",
+      "decision": "HOLD_VISUAL_MISMATCH_OR_AMBIGUITY",
+      "reason": "A solitary woman faces chapel light; the nightmare beat is not depicted."
+    }
+  ],
+  "approval": "NONE",
+  "rights": "UNVERIFIED"
+}

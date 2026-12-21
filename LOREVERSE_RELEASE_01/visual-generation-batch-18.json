@@ -1,0 +1,153 @@
+{
+  "batchId": "R16-VISUAL-18",
+  "completedAtUtc": "2026-12-21T01:57:15Z",
+  "sourceRevision": "5f086175413655589504583997bdec0219f1cd1b",
+  "startingAnchors": 358,
+  "endingAnchors": 360,
+  "newlyAcceptedImages": 2,
+  "newlyVerifiedEvents": [
+    "w23-6",
+    "w23-10"
+  ],
+  "newPanelAssociations": 2,
+  "generated": [
+    {
+      "eventId": "w23-6",
+      "panelId": "w23-6/1",
+      "path": "LOREVERSE_RELEASE_01/artwork/w23-6-r16-provisional-r2-r1.png",
+      "sha256": "c33100540b721d785ef1a23bb7babd6edc36dc0653c313f1d4d46300e2e4cc29",
+      "review": "Accepted provisionally after source and restriction preflight; rendered image visually inspected."
+    },
+    {
+      "eventId": "w23-10",
+      "panelId": "w23-10/1",
+      "path": "LOREVERSE_RELEASE_01/artwork/w23-10-r16-provisional-r1-r1.png",
+      "sha256": "08a6b9d468d91db2af34069d7272aabbf733f977991d167493e69f449608732a",
+      "review": "Accepted provisionally after source and restriction preflight; rendered image visually inspected."
+    }
+  ],
+  "existingArtworkReview": {
+    "candidateCount": 8,
+    "acceptedAnchors": 0,
+    "records": [
+      {
+        "eventId": "w5-s7",
+        "image": "docs/preproduction/cinematic-art/series/diorama/w5-s7.png",
+        "observation": "Man sits beside a tabletop radio in a bedroom.",
+        "decision": "NOT_ANCHOR_CONTEXT_ONLY",
+        "reason": "Broadcast revealing deception is not visible.",
+        "sha256": "acdf7339497c130a90cce97a99a961fb186a7faee0ba0d402d6eaacb56d8a231",
+        "hashCheckedAgainst": "release-index.json",
+        "status": "HELD; NOT_MAPPED"
+      },
+      {
+        "eventId": "w9-s6",
+        "image": "docs/preproduction/cinematic-art/reviewed-w9-s6-memory-erasure-20261218/diorama/w9-s6-ba449bcc43.png",
+        "observation": "Two technicians at a console face a person behind glass in a stone chamber.",
+        "decision": "NOT_ANCHOR_CONTEXT_ONLY",
+        "reason": "Memory erasure is not visible.",
+        "sha256": "ba449bcc431920142026c7ddc0dbd263125770951e3fed6de860d1221b2afa4a",
+        "hashCheckedAgainst": "release-index.json",
+        "status": "HELD; NOT_MAPPED"
+      },
+      {
+        "eventId": "w10-6",
+        "image": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w10-6.png",
+        "observation": "Ornate collection room with display cases, shattered glass and artifacts.",
+        "decision": "NOT_ANCHOR_PARTIAL_CONTEXT",
+        "reason": "No clear source-specific event or characters.",
+        "sha256": "d68677972f6813f492b6c1dfd5dabadf638cb916aad416ac001f467e15ee589b",
+        "hashCheckedAgainst": "release-index.json",
+        "status": "HELD; NOT_MAPPED"
+      },
+      {
+        "eventId": "w19-6",
+        "image": "LOREVERSE_RELEASE_01/artwork/w19-6-study-r1.png",
+        "observation": "Two figures stand at a rocky precipice.",
+        "decision": "NOT_ANCHOR_CONTEXT_ONLY",
+        "reason": "Sacrifice action is not depicted.",
+        "sha256": "ca42efafd8408b3eefa01b9bddf64b337cc2590e3873e24f02d94db91dede0c1",
+        "hashCheckedAgainst": "release-index.json",
+        "status": "HELD; NOT_MAPPED"
+      },
+      {
+        "eventId": "w20-3",
+        "image": "LOREVERSE_RELEASE_01/artwork/w20-3-panel1-r1.png",
+        "observation": "Woman holds a miniature laboratory in a workshop.",
+        "decision": "NOT_ANCHOR_PARTIAL_CONTEXT",
+        "reason": "Ava stealing the lab is not established.",
+        "sha256": "5251cf43bf5dd7add9c297f75a35f146965f4461a7662faf6023b8620cd8f40d",
+        "hashCheckedAgainst": "release-index.json",
+        "status": "HELD; NOT_MAPPED"
+      },
+      {
+        "eventId": "w21-s6",
+        "image": "LOREVERSE_RELEASE_01/artwork/w21-s6-study-r1.png",
+        "observation": "Cat approaches a glowing cube on a laboratory table.",
+        "decision": "NOT_ANCHOR_CENTRAL_ACTION_MISSING",
+        "reason": "Swallowing the cube is not shown.",
+        "sha256": "4c6664455d7d299bfd35d1037374f806b6a686e866b41017980d305d89b02230",
+        "hashCheckedAgainst": "release-index.json",
+        "status": "HELD; NOT_MAPPED"
+      },
+      {
+        "eventId": "w23-s4",
+        "image": "docs/preproduction/cinematic-art/generated-20261215/diorama/w23-s4.png",
+        "observation": "Man sits in a pub among other patrons.",
+        "decision": "NOT_ANCHOR_CONTEXT_ONLY",
+        "reason": "The performance dropping is not evident.",
+        "sha256": "30ca678c1b3d315e00d3e5c78269e1d00c365a25baff3d0f5907bb4678f68b0d",
+        "hashCheckedAgainst": "release-index.json",
+        "status": "HELD; NOT_MAPPED"
+      },
+      {
+        "eventId": "w25-s3",
+        "image": "LOREVERSE_RELEASE_01/artwork/w25-s3-panel1-r1.png",
+        "observation": "Two men sit in a locker room, one speaking to the other.",
+        "decision": "NOT_ANCHOR_PARTIAL_CONTEXT",
+        "reason": "Recovery assistance is not clear.",
+        "sha256": "32eab569828ba679f4b4f3131bbc069027f08059e364dd15e2e57d74d05873e3",
+        "hashCheckedAgainst": "release-index.json",
+        "status": "HELD; NOT_MAPPED"
+      }
+    ],
+    "restrictionFilesChecked": [
+      "cinematic/blocked-scenes.json",
+      "cinematic/source_audit_policy.json",
+      "LOREVERSE_RELEASE_01/generation-holds.json",
+      "LOREVERSE_RELEASE_01/panel-reservations.json"
+    ],
+    "rights": "UNVERIFIED",
+    "note": "Read-only reviewer found no matching entries in the listed restriction files; this is not full rights, safety or editorial clearance."
+  },
+  "elapsed": {
+    "imageGenerationToolCallSeconds": [
+      23.6,
+      26.5
+    ],
+    "totalImageGenerationSeconds": 50.1,
+    "endToEndBatchSeconds": "NOT_INDEPENDENTLY_MEASURED"
+  },
+  "coverage": {
+    "distinctEventAnchors": 360,
+    "totalEvents": 2139,
+    "distinctImages": 360,
+    "panelAssociations": 2587,
+    "totalPanels": 6417
+  },
+  "validation": {
+    "eventAnchors": "PASS_VERIFIED",
+    "release": "PASS; 0 errors",
+    "navigation": "PASS; 205 paths and 2,139 reachable events",
+    "browser": "PASS; 218 production gates including w23-6 and w23-10 image loads"
+  },
+  "authority": {
+    "approval": "NONE",
+    "rights": "UNVERIFIED",
+    "publication": "NOT_AUTHORIZED",
+    "repositoryB": "UNCHANGED"
+  },
+  "failedImages": 0,
+  "continuityIssues": 0,
+  "repeatedImageAssociations": 0
+}

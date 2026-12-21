@@ -1,0 +1,42 @@
+{
+  "batchId": "R16-PREFLIGHT-52",
+  "checkedAtUtc": "2026-12-21T13:09:48.557145+00:00",
+  "sourceRevision": "5f086175413655589504583997bdec0219f1cd1b",
+  "releaseIndexSha256": "4e841939b0cac38a484e9feb135d54d0f1b29ba4e88014f6619b736de18fca98",
+  "purpose": "Individual source and restriction preflight for w9-3, an empty first panel with no existing candidate.",
+  "records": [
+    {
+      "eventId": "w9-3",
+      "panelId": "w9-3/1",
+      "sourceDetail": "HYDRA targets Fury",
+      "sourceDetailSha256": "3a0e4b9d953a422b1b6c4665aebf8676d1e6043a8a0a7e3e56438b8389325748",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Captain_America:_The_Winter_Soldier#Plot",
+      "sourceEvidenceSummary": "The cited plot says Fury becomes suspicious about Project Insight and is ambushed by assailants led by the Winter Soldier while going to meet Maria Hill. This supports the targeting/ambush beat; exact street, vehicle, weapon details, appearance and staging are interpretive.",
+      "eventMapMembership": "CONFIRMED",
+      "panelEmpty": true,
+      "existingArtworkFound": false,
+      "providerSafetyHoldRecord": "NONE found for this event; not provider clearance.",
+      "otherHardHoldRecord": "NONE found in generation-holds.json, cinematic/blocked-scenes.json or source_audit_policy event exceptions.",
+      "preflightOutcome": "PASS_FOR_PROVISIONAL_INTERPRETIVE_ART",
+      "generationRequest": "IMAGE RETURNED; initial candidate held for potential actor-likeness risk, targeted edit visually reviewed and accepted",
+      "rights": "UNVERIFIED",
+      "founderApproval": "NONE",
+      "visualPolicyVersion": "R16",
+      "visualRestrictions": [
+        "No national flags or symbols",
+        "No agency badges, logos or faction marks",
+        "No visible actor likeness or exact copied costume",
+        "No impact on a person, injury, blood or gore",
+        "No readable text"
+      ],
+      "rejectedCandidate": {
+        "path": "LOREVERSE_RELEASE_01/artwork/rejected/w9-3-actor-likeness-risk-r1.png",
+        "sha256": "4382a313f0e168dd77fedf99a92e60b324f5e633614d945d3a5a20b589133207",
+        "reason": "Potential actor-likeness risk"
+      },
+      "imagePath": "LOREVERSE_RELEASE_01/artwork/w9-3-hydra-targets-fury-r1.png",
+      "imageSha256": "873f4077e5b619d8d9d9a69d0a98fa6214b681a4e9f8adbfea0bb5b1047c1e64",
+      "visualReview": "PASS_PROVISIONAL_INTERPRETIVE_ART"
+    }
+  ]
+}
