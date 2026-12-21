@@ -901,3 +901,12 @@ A two-prompt parallel generation call for `w23-8` and `w49.4-5` returned an outp
 - Validation after batch integration: event-anchor **PASS_VERIFIED** (505 anchors, 505 distinct images); release **PASS** (3,831 files, zero errors); browser storyboard **PASS** (205 paths, 358 production gates, anchor display verified).
 - Storage after duplicate-cache cleanup: **3.3 GiB available** at the immediate check; later capacity readings fluctuated between 3.0 and 3.3 GiB. Current large directories include `.git` (8.6 GiB; no Git LFS), release package (1.1 GiB), cinematic artwork (3.2 GiB), Codex sessions (11 GiB), unique generated-image cache (117 MiB), and `/private/tmp` (13 GiB, mixed project data left untouched). The Mac volume remains at 99% capacity.
 - A separate `w26-7` image request had completed before its preflight reservation and is preserved only as an unreviewed, unmapped cache candidate; it is excluded from all coverage. No provider safety hold was retried. Repository B remains untouched.
+
+## R16 visual production checkpoint · 2026-12-21T20:05Z
+
+- Batch 86 preflighted and reserved `w34-6`, `w34-10` and `w34-11` against the current release-index hash. Existing imagery and final candidate review decisions were excluded.
+- Generated, visually inspected and mapped three distinct images: the first meeting in the Void, two anonymous figures sharing the load of an abstract energy device, and that device failing afterward. The paired machine images use a common generic figure/environment treatment; all exact forms remain interpretive. Rights UNVERIFIED; founder approval NONE.
+- Coverage advanced **505 → 508 / 2,139** distinct event anchors and images. Active panel associations advanced **2,721 → 2,724 / 6,417**. Three new narrative beats; no image reuse or crop counted. **1,631 events remain unanchored** and **3,693 panel slots remain without active associations**.
+- Generation completed in parallel in approximately **69 seconds**; full preflight-to-validation elapsed time was not separately measured.
+- Validation: event-anchor **PASS_VERIFIED** (508 distinct images); release **PASS** (3,834 files, zero errors); browser storyboard **PASS** (205 paths, 361 production gates, new anchors displayed).
+- Disk: **2.2 GiB available** after the batch; SSD remains at 99%. No additional cache or project files were removed. Existing source, rights, provider, no-retry and approval restrictions remain in force.

@@ -1,18 +1,18 @@
 {
-  "indexSha256": "97a37970ca26931c8f0d64f1c7abe8490ad75953b9df1e8e08904a092be4ed1c",
-  "sourceRevision": "4f137b9d64d9a3205661787566b945f3d1c59a37",
+  "indexSha256": "57d76b5f6289f3d290d41bb0f94c8763d558cc029ca49c1685fa6d094a61a704",
+  "sourceRevision": "6d51dd679d47f1c190fb0ccb0e0d118e15b4848d",
   "totalEvents": 2139,
-  "anchoredEvents": 505,
-  "distinctAnchorImages": 505,
+  "anchoredEvents": 508,
+  "distinctAnchorImages": 508,
   "approval": "NONE",
   "rights": "UNVERIFIED",
   "counts": {
-    "ANCHORED": 505,
+    "ANCHORED": 508,
     "GENERATION_HOLD": 46,
     "PREFLIGHT_REQUIRED": 125,
     "EDITORIAL_REPAIR_REQUIRED": 46,
     "GENERATION_OR_EDITORIAL_HOLD": 39,
-    "INDIVIDUAL_PREFLIGHT_REQUIRED": 1377,
+    "INDIVIDUAL_PREFLIGHT_REQUIRED": 1374,
     "SOURCE_CLARIFICATION_HOLD": 1
   },
   "policy": "One primary state per event. Preflight is required before generation. Existing imagery is reviewed first.",
@@ -15320,12 +15320,12 @@
     },
     {
       "eventId": "w34-6",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "They meet Cassandra",
       "sourceDetailSha256": "63ea3e83db29feaf67f77595a9edf34f076824eb61b9ef765de4bea94b895ad4",
       "sourceUrl": "https://en.wikipedia.org/wiki/Deadpool_&_Wolverine#Plot",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Locally reviewed R16 diorama depicts two indistinct travelers meeting a distant woman-shaped figure. Environment, identities and exact staging are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w34-6/1",
@@ -15342,9 +15342,9 @@
       ],
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
-      "preflightWorkOrder": "SOURCE_AND_RESTRICTION_PREFLIGHT",
-      "existingCandidateCount": 0,
-      "associatedPanelCount": 0
+      "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
+      "existingCandidateCount": 1,
+      "associatedPanelCount": 1
     },
     {
       "eventId": "w34-7",
@@ -15432,12 +15432,12 @@
     },
     {
       "eventId": "w34-10",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Wade and Logan share the load",
       "sourceDetailSha256": "97863411cf0c20fd248b703dc45db0982a10d42ccb2055a8730ecac0bdf8813b",
       "sourceUrl": "https://en.wikipedia.org/wiki/Deadpool_&_Wolverine#Plot",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Locally reviewed R16 diorama depicts two indistinct travelers sharing the load of an abstract energy device. Device and energy staging are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w34-10/1",
@@ -15454,18 +15454,18 @@
       ],
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
-      "preflightWorkOrder": "SOURCE_AND_RESTRICTION_PREFLIGHT",
-      "existingCandidateCount": 0,
-      "associatedPanelCount": 0
+      "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
+      "existingCandidateCount": 1,
+      "associatedPanelCount": 1
     },
     {
       "eventId": "w34-11",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "The machine fails",
       "sourceDetailSha256": "45bd45636cc4f7dd51caa58da9298c637eaa8f1f29a69dee1e1829c4ea78f02d",
       "sourceUrl": "https://en.wikipedia.org/wiki/Deadpool_&_Wolverine#Plot",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Locally reviewed R16 diorama depicts the device dark and motionless after the shared intervention. Exact machine and chamber design are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w34-11/1",
@@ -15482,9 +15482,9 @@
       ],
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
-      "preflightWorkOrder": "SOURCE_AND_RESTRICTION_PREFLIGHT",
-      "existingCandidateCount": 0,
-      "associatedPanelCount": 0
+      "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
+      "existingCandidateCount": 1,
+      "associatedPanelCount": 1
     },
     {
       "eventId": "w34-s1",
