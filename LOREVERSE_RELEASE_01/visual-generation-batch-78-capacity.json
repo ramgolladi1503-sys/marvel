@@ -1,0 +1,22 @@
+{
+  "batchId": "R16-VISUAL-78",
+  "recordedAtUtc": "2026-12-22T09:00:48.723746+00:00",
+  "sourceRevision": "df77172ab9280a234bdc0471f84fea0818a8dfc2",
+  "releaseIndexSha256": "27009d3b9ec493bd0b18789c3cf660b1b9b27db211186d5d490519a2a149ee1f",
+  "eventId": "w54.3-1",
+  "panelId": "w54.3-1/1",
+  "preflight": "LOREVERSE_RELEASE_01/visual-preflight-batch-88.json",
+  "eventMapMembershipAtAttempt": "CONFIRMED",
+  "sourceDetail": "Riri investigates the cloak",
+  "intendedImage": "Non-identifiable rear-view inventor inspecting a small dark cloth fragment; interpretive staging only.",
+  "generationOutcome": {
+    "result": "HTTP_429_RATE_LIMIT",
+    "imageReturned": false,
+    "providerMessage": "TPM limit reached; usage at limit, request denied.",
+    "retryAfterReportedMs": 932,
+    "retryPolicy": "No retry in this execution. Preserve deterministic queue for a later execution.",
+    "safetyHold": "NONE; this was a capacity limit, not a safety rejection."
+  },
+  "approval": "NONE",
+  "rights": "UNVERIFIED"
+}

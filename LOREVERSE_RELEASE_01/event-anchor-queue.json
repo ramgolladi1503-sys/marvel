@@ -1,18 +1,18 @@
 {
-  "indexSha256": "27009d3b9ec493bd0b18789c3cf660b1b9b27db211186d5d490519a2a149ee1f",
-  "sourceRevision": "df77172ab9280a234bdc0471f84fea0818a8dfc2",
+  "indexSha256": "c2c4e9c110b4e051c44fc1eee5b628c5bec9343b8b058561ef84565c64019f1e",
+  "sourceRevision": "46ce81c633dc4ae8b8404239fd8dc7ab501362ed",
   "totalEvents": 2139,
-  "anchoredEvents": 527,
-  "distinctAnchorImages": 527,
+  "anchoredEvents": 528,
+  "distinctAnchorImages": 528,
   "approval": "NONE",
   "rights": "UNVERIFIED",
   "counts": {
-    "ANCHORED": 527,
+    "ANCHORED": 528,
     "GENERATION_HOLD": 46,
     "PREFLIGHT_REQUIRED": 125,
     "EDITORIAL_REPAIR_REQUIRED": 46,
     "GENERATION_OR_EDITORIAL_HOLD": 39,
-    "INDIVIDUAL_PREFLIGHT_REQUIRED": 1355,
+    "INDIVIDUAL_PREFLIGHT_REQUIRED": 1354,
     "SOURCE_CLARIFICATION_HOLD": 1
   },
   "policy": "One primary state per event. Preflight is required before generation. Existing imagery is reviewed first.",
@@ -12450,12 +12450,12 @@
     },
     {
       "eventId": "w28-6",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "America transports Strange",
       "sourceDetailSha256": "bbd288ba0796ca938967066982c90c822bf5c7de0172a9d1f975feaa962982d4",
       "sourceUrl": "https://en.wikipedia.org/wiki/Doctor_Strange_in_the_Multiverse_of_Madness#Plot",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Source-confirmed transport action is legible in the existing sealed diorama; staging and likeness remain interpretive/unverified; rights UNVERIFIED and founder approval NONE. Evidence in visual-preflight-batch-89.json.",
       "panelStates": [
         {
           "panelId": "w28-6/1",
@@ -12473,7 +12473,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {

@@ -1,0 +1,49 @@
+{
+  "batchId": "R16-PREFLIGHT-88",
+  "checkedAtUtc": "2026-12-22T08:58:33.986492+00:00",
+  "repositoryHead": "46ce81c633dc4ae8b8404239fd8dc7ab501362ed",
+  "sourceRevision": "df77172ab9280a234bdc0471f84fea0818a8dfc2",
+  "releaseIndexSha256": "27009d3b9ec493bd0b18789c3cf660b1b9b27db211186d5d490519a2a149ee1f",
+  "purpose": "Single-event R16 preflight: source-supported central beat, no indexed artwork; exact room geometry, garment condition, cutting tool, pose, camera, and lighting remain interpretive and are not asserted as canonical.",
+  "records": [
+    {
+      "eventId": "w54.3-1",
+      "panelId": "w54.3-1/1",
+      "sourceDetail": "Riri investigates the cloak",
+      "sourceDetailSha256": "511f2cfbd0146b8f3860d0f189bdbe01caf0e805c48adb9f6fb99a71dbcb4da8",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ironheart_(miniseries)#Episodes",
+      "sourceContract": "data/R15_scene_contracts.json",
+      "eventMapMembership": "CONFIRMED",
+      "panelEmpty": true,
+      "noExistingArtwork": true,
+      "existingEventSpecificFileFound": false,
+      "currentEventDecision": null,
+      "r16Classification": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "visualPolicyVersion": "R16",
+      "preflightOutcome": "PASS_FOR_PROVISIONAL_INTERPRETIVE_ART",
+      "sourceEvidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ironheart_(miniseries)#Episodes",
+          "scope": "Episode 3 recap states Riri cuts a piece from Parker’s cloak to analyze it; supports the central investigation action only, not the exact room, garment fragment shape, cutting method, pose, lighting, or camera."
+        }
+      ],
+      "interpretiveStaging": [
+        "neutral work surface and abstract work-bay geometry",
+        "non-identifiable rear-view figure",
+        "small dark cloth fragment and magnified inspection cue",
+        "camera framing, lighting, atmosphere, and diorama composition"
+      ],
+      "restrictions": [
+        "No national flags or symbols",
+        "No logos or readable text",
+        "No recognizable actor likeness",
+        "No violence, injury, death imagery, or operational instructions",
+        "Do not imply canonical frame accuracy, rights clearance, or founder approval"
+      ],
+      "providerSafetyHoldRecord": "NONE in explicit local hold register; provider may independently block",
+      "explicitHardHoldRecord": "NONE",
+      "rights": "UNVERIFIED",
+      "founderApproval": "NONE"
+    }
+  ]
+}

@@ -9325,6 +9325,35 @@
       "rights": "UNVERIFIED",
       "imagePath": "LOREVERSE_RELEASE_01/artwork/w33-6-dar-benn-bands-r1.png",
       "imageSha256": "e70e671f4b29c924cc9b8723da7064de05137b236878c5e5fc7369ab63caf42e"
+    },
+    {
+      "eventId": "w54.3-1",
+      "panelId": "w54.3-1/1",
+      "status": "GENERATION_CAPACITY_BLOCKED",
+      "reservedAtUtc": "2026-12-22T08:58:33.986492+00:00",
+      "repositoryHead": "46ce81c633dc4ae8b8404239fd8dc7ab501362ed",
+      "releaseSourceRevision": "df77172ab9280a234bdc0471f84fea0818a8dfc2",
+      "releaseIndexSha256": "27009d3b9ec493bd0b18789c3cf660b1b9b27db211186d5d490519a2a149ee1f",
+      "panelStatusAtReservation": "UNBUILT_OR_RESTRICTED",
+      "sourceDetail": "Riri investigates the cloak",
+      "sourceDetailSha256": "511f2cfbd0146b8f3860d0f189bdbe01caf0e805c48adb9f6fb99a71dbcb4da8",
+      "sourceEvidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ironheart_(miniseries)#Episodes",
+          "scope": "Episode 3 recap states Riri cuts a piece from Parker’s cloak to analyze it; supports the central investigation action only, not the exact room, garment fragment shape, cutting method, pose, lighting, or camera."
+        }
+      ],
+      "intendedImage": "A non-identifiable rear-view inventor carefully examines a small fragment of dark cloth on a work surface, communicating the source-supported cloak investigation without claiming exact staging.",
+      "preflight": "LOREVERSE_RELEASE_01/visual-preflight-batch-88.json",
+      "approval": "NONE",
+      "rights": "UNVERIFIED",
+      "generationOutcome": {
+        "result": "HTTP_429_RATE_LIMIT",
+        "providerMessage": "TPM limit reached; usage at limit, request denied.",
+        "retryAfterReportedMs": 932,
+        "retry": "No retry in this execution; preserve deterministic target.",
+        "safetyClassification": "NOT_A_SAFETY_BLOCK"
+      }
     }
   ]
 }

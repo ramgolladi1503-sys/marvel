@@ -1,0 +1,56 @@
+{
+  "batchId": "R16-PREFLIGHT-89",
+  "checkedAtUtc": "2026-12-22T09:09:32.295215+00:00",
+  "repositoryHead": "46ce81c633dc4ae8b8404239fd8dc7ab501362ed",
+  "sourceRevision": "df77172ab9280a234bdc0471f84fea0818a8dfc2",
+  "releaseIndexSha256": "27009d3b9ec493bd0b18789c3cf660b1b9b27db211186d5d490519a2a149ee1f",
+  "purpose": "Fresh source-bound review of one existing held candidate. R16 allows interpretive staging once the central beat and restrictions pass.",
+  "records": [
+    {
+      "eventId": "w28-6",
+      "panelIds": [
+        "w28-6/1",
+        "w28-6/2",
+        "w28-6/3"
+      ],
+      "sourceDetail": "America transports Strange",
+      "sourceDetailSha256": "bbd288ba0796ca938967066982c90c822bf5c7de0172a9d1f975feaa962982d4",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Doctor_Strange_in_the_Multiverse_of_Madness#Plot",
+      "sourceContract": "data/R15_scene_contracts.json",
+      "eventMapMembership": "CONFIRMED",
+      "existingCandidatePath": "docs/preproduction/cinematic-art/generated-20261215/diorama/w28-6.png",
+      "existingCandidateSha256": "ec6984c375e42769700f6b5d3e155d80c9c5608cce7577671fddcecd3a95b280",
+      "candidateSeal": "cinematic/reviewed-art.json",
+      "candidateHashVerified": true,
+      "candidateVisualReview": "PASS_FOR_PROVISIONAL_INTERPRETIVE_ANCHOR",
+      "visualObservation": "Across the full view and three existing crops, two stylized figures cross a luminous ground portal; the younger figure guides the cloaked traveler. The transport action is legible. These are crops of one image and not three distinct narrative beats.",
+      "sourceEvidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Doctor_Strange_in_the_Multiverse_of_Madness#Plot",
+          "scope": "Plot states that after Wanda attacks Kamar-Taj, America Chavez accidentally transports herself and Strange to Earth-838. This directly supports the transport action, but does not establish the exact portal effect, courtyard, destination landscape, clothing, camera, lighting, or likeness."
+        }
+      ],
+      "interpretiveStaging": [
+        "portal form and luminous effect",
+        "courtyard and distant landscape",
+        "clothing, pose and facial appearance",
+        "camera, lighting and diorama composition"
+      ],
+      "restrictions": [
+        "No national flags or symbols are visible",
+        "No logos or readable text are visible",
+        "Character likeness is not asserted or cleared",
+        "No injury or violence is depicted",
+        "Rights remain UNVERIFIED; founder approval remains NONE"
+      ],
+      "providerSafetyHoldRecord": "NONE in explicit local hold register",
+      "generationSafetyNoRetryRecord": "NONE for this event; no generation requested",
+      "exactAssetExclusion": "NONE found for candidate path/hash",
+      "hardEventBlock": "NONE",
+      "preflightOutcome": "PASS_FOR_EXISTING_PROVISIONAL_INTERPRETIVE_ART",
+      "visualPolicyVersion": "R16",
+      "rights": "UNVERIFIED",
+      "founderApproval": "NONE"
+    }
+  ]
+}

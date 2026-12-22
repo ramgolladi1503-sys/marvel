@@ -24262,5 +24262,94 @@
         ]
       }
     ]
+  },
+  {
+    "eventId": "w28-6",
+    "path": "docs/preproduction/cinematic-art/generated-20261215/diorama/w28-6.png",
+    "sha256": "ec6984c375e42769700f6b5d3e155d80c9c5608cce7577671fddcecd3a95b280",
+    "origin": "EXISTING_AI_GENERATED_HELD_STUDY",
+    "ingestedAtUtc": "2026-12-22T09:09:32.295215+00:00",
+    "createdAtUtc": null,
+    "sourceAsset": {
+      "path": "docs/preproduction/cinematic-art/generated-20261215/diorama/w28-6.png",
+      "sha256": "ec6984c375e42769700f6b5d3e155d80c9c5608cce7577671fddcecd3a95b280",
+      "review": "Existing candidate remains preserved in original release history; new R16 review accepts a source-compatible provisional interpretation."
+    },
+    "originalPrompt": "Wide horizontal cinematic realistic 3D diorama of a safe, quiet spatial transition: a teenage Latina girl with short dark curls gently guides an adult dark-haired traveler in a plain navy cloak across a shallow luminous ripple in the ground, from a calm stone courtyard toward a softly colored distant landscape. Both remain relaxed and steady; no peril, combat or vertical portal. The threshold is a low, flat iridescent ring integrated into the terrain. Elevated three-quarter view of a low floating circular cutaway platform, entire cyan and gold glowing rim visible, centered on pure solid #050811. Realistic sculpting, smooth geometric terrain, subtle subsurface scattering, dramatic cyan/gold studio rim light, sharp focus. No flags, national symbols, logos, readable text, weapons, violence, watermark or UI. Interpretive study; source location and visual effect need confirmation.",
+    "sourceNote": "Plot supports America transporting herself and Strange to Earth-838. Exact portal design, location, clothing, pose, lighting and likeness remain unverified.",
+    "sourceDetail": "America transports Strange",
+    "sourceDetailSha256": "bbd288ba0796ca938967066982c90c822bf5c7de0172a9d1f975feaa962982d4",
+    "sourcePolicy": "Neutral production slate only; no location geometry or camera path asserted.",
+    "sourceEvidence": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Doctor_Strange_in_the_Multiverse_of_Madness#Plot",
+        "scope": "Plot states that after Wanda attacks Kamar-Taj, America Chavez accidentally transports herself and Strange to Earth-838. This directly supports the transport action, but does not establish the exact portal effect, courtyard, destination landscape, clothing, camera, lighting, or likeness."
+      }
+    ],
+    "visualPolicyVersion": "R16",
+    "visualStatus": "PROVISIONAL_INTERPRETIVE_ART",
+    "interpretiveDetails": [
+      "Portal effect and environment geometry",
+      "Lighting and atmosphere",
+      "Camera position and framing",
+      "Character appearance and positioning",
+      "Diorama composition"
+    ],
+    "visualReview": {
+      "observation": "Full view: two figures cross a luminous ground portal from a courtyard toward a new landscape; one guides the other. This communicates transport without asserting exact staging.",
+      "limits": "Character identity is mapped by the source/event label; the image does not certify actor likeness. Exact portal effect, courtyard, destination landscape, clothing, camera and lighting are interpretive. Rights UNVERIFIED; founder approval NONE.",
+      "decision": "ACCEPT_PROVISIONAL_ANCHOR",
+      "visuallyInspected": true,
+      "reviewedAtUtc": "2026-12-22T09:09:32.295215+00:00"
+    },
+    "previewMode": "PRODUCTION_ONLY",
+    "activePanelIds": [
+      "w28-6/1",
+      "w28-6/2",
+      "w28-6/3"
+    ],
+    "frames": [
+      {
+        "id": "w28-6/1",
+        "path": "docs/preproduction/cinematic-panels/w28-6/establish.webp",
+        "sha256": "e4f77aa69105d1605d63ce7e200f2b5864f8f94ccb48e17641b1ef30c57fa47b",
+        "crop": [
+          0,
+          0,
+          1672,
+          941
+        ]
+      },
+      {
+        "id": "w28-6/2",
+        "path": "docs/preproduction/cinematic-panels/w28-6/approach.webp",
+        "sha256": "fdd7f26499fca3e970aa1afd9183d9e80144d1abe54f9ea7b14d2746b8021bcf",
+        "crop": [
+          76,
+          43,
+          1596,
+          898
+        ]
+      },
+      {
+        "id": "w28-6/3",
+        "path": "docs/preproduction/cinematic-panels/w28-6/hold.webp",
+        "sha256": "363b6ba6028329654e3f4e1304bdc2c1bbbdde6b9b42ce63fed7407d52656cea",
+        "crop": [
+          156,
+          88,
+          1515,
+          853
+        ]
+      }
+    ],
+    "cameraFocus": "The two figures crossing the luminous ground portal.",
+    "approval": "NONE",
+    "rights": "UNVERIFIED",
+    "existingCandidateReview": {
+      "path": "LOREVERSE_RELEASE_01/visual-existing-review-batch-67.json",
+      "imagePath": "docs/preproduction/cinematic-art/generated-20261215/diorama/w28-6.png",
+      "imageSha256": "ec6984c375e42769700f6b5d3e155d80c9c5608cce7577671fddcecd3a95b280"
+    }
   }
 ]

@@ -13365,6 +13365,46 @@
           "decision": "VERIFIED_VISUAL_INTERPRETIVE"
         }
       ]
+    },
+    {
+      "eventId": "w28-6",
+      "sourceDetailSha256": "bbd288ba0796ca938967066982c90c822bf5c7de0172a9d1f975feaa962982d4",
+      "sourceEvidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Doctor_Strange_in_the_Multiverse_of_Madness#Plot",
+          "scope": "Plot states that after Wanda attacks Kamar-Taj, America Chavez accidentally transports herself and Strange to Earth-838. This directly supports the transport action, but does not establish the exact portal effect, courtyard, destination landscape, clothing, camera, lighting, or likeness."
+        }
+      ],
+      "preflight": "LOREVERSE_RELEASE_01/visual-preflight-batch-89.json",
+      "reviewedAtUtc": "2026-12-22T09:09:32.295215+00:00",
+      "reviewer": "Codex visual inspection; separate read-only image review also completed",
+      "scope": "Local source-bound visual review of the existing diorama and its three rendered crops. This verifies a provisional interpretation of the transport beat, not a canonical frame or likeness.",
+      "continuity": "One central transport moment across establish, approach and hold crops. The repeated crops are not distinct narrative beats.",
+      "approval": "NONE",
+      "rights": "UNVERIFIED",
+      "panels": [
+        {
+          "panelId": "w28-6/1",
+          "imageSha256": "ec6984c375e42769700f6b5d3e155d80c9c5608cce7577671fddcecd3a95b280",
+          "renderedSha256": "e4f77aa69105d1605d63ce7e200f2b5864f8f94ccb48e17641b1ef30c57fa47b",
+          "observation": "Full view: two figures cross a luminous ground portal from a courtyard toward a new landscape; one guides the other. This communicates transport without asserting exact staging.",
+          "decision": "VERIFIED_VISUAL_INTERPRETIVE"
+        },
+        {
+          "panelId": "w28-6/2",
+          "imageSha256": "ec6984c375e42769700f6b5d3e155d80c9c5608cce7577671fddcecd3a95b280",
+          "renderedSha256": "fdd7f26499fca3e970aa1afd9183d9e80144d1abe54f9ea7b14d2746b8021bcf",
+          "observation": "Closer crop: the two figures and portal remain visible; same transport moment, not a new beat.",
+          "decision": "VERIFIED_VISUAL_INTERPRETIVE"
+        },
+        {
+          "panelId": "w28-6/3",
+          "imageSha256": "ec6984c375e42769700f6b5d3e155d80c9c5608cce7577671fddcecd3a95b280",
+          "renderedSha256": "363b6ba6028329654e3f4e1304bdc2c1bbbdde6b9b42ce63fed7407d52656cea",
+          "observation": "Hold crop: portal and stepping figures remain visible; same transport moment, not a new beat.",
+          "decision": "VERIFIED_VISUAL_INTERPRETIVE"
+        }
+      ]
     }
   ],
   "note": "Bounded visual verification only. Other mapped panels remain unverified for this metric. Source interpretations and rights remain subject to review."
