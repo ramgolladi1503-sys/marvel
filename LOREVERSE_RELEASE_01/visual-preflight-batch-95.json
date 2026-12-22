@@ -1,0 +1,29 @@
+{
+  "batchId": "R16-PREFLIGHT-95",
+  "checkedAtUtc": "2026-12-22T10:02:00Z",
+  "repositoryHead": "02657c6a06ba8ace1255f56ace653d5c7f368d03",
+  "sourceRevision": "02657c6a06ba8ace1255f56ace653d5c7f368d03",
+  "purpose": "Source fidelity check for an existing image; candidate retained but not promoted.",
+  "records": [
+    {
+      "eventId": "w39.2-1",
+      "sourceDetail": "A toy helicopter appears",
+      "sourceDetailSha256": "c94d491ae49d96aa20b8101b3310919c3a31d2ae757fbc079ac0565d343784bc",
+      "sourceUrl": "https://en.wikipedia.org/wiki/WandaVision#Episodes",
+      "existingCandidatePath": "docs/preproduction/cinematic-art/series/diorama/w39.2-1.png",
+      "existingCandidateSha256": "19b6139675afcd0a59bb5fc2aac26cdc0f4cb02bbfcbdf8cf254b884cf4f3635",
+      "candidateHashVerified": true,
+      "sourceEvidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/WandaVision#Episodes",
+          "scope": "Episode 2 recap describes a yellow and red toy helicopter appearing in the black-and-white world."
+        }
+      ],
+      "visualObservation": "Red/yellow toy helicopter in a fully colored garden scene.",
+      "preflightOutcome": "HOLD_CANONICAL_BLACK_AND_WHITE_CONTEXT_MISSING",
+      "reason": "The source-established black-and-white context that makes the colorful toy anomalous is absent.",
+      "rights": "UNVERIFIED",
+      "founderApproval": "NONE"
+    }
+  ]
+}

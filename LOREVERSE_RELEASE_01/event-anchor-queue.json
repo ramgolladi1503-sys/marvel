@@ -1,18 +1,18 @@
 {
-  "indexSha256": "c2c4e9c110b4e051c44fc1eee5b628c5bec9343b8b058561ef84565c64019f1e",
-  "sourceRevision": "46ce81c633dc4ae8b8404239fd8dc7ab501362ed",
+  "indexSha256": "f0e3ebd7cf9e590cafdff8faea9ac001c7f94232c2fa5f043d2370c573bc6c36",
+  "sourceRevision": "02657c6a06ba8ace1255f56ace653d5c7f368d03",
   "totalEvents": 2139,
-  "anchoredEvents": 528,
-  "distinctAnchorImages": 528,
+  "anchoredEvents": 531,
+  "distinctAnchorImages": 531,
   "approval": "NONE",
   "rights": "UNVERIFIED",
   "counts": {
-    "ANCHORED": 528,
+    "ANCHORED": 531,
     "GENERATION_HOLD": 46,
     "PREFLIGHT_REQUIRED": 125,
     "EDITORIAL_REPAIR_REQUIRED": 46,
     "GENERATION_OR_EDITORIAL_HOLD": 39,
-    "INDIVIDUAL_PREFLIGHT_REQUIRED": 1354,
+    "INDIVIDUAL_PREFLIGHT_REQUIRED": 1351,
     "SOURCE_CLARIFICATION_HOLD": 1
   },
   "policy": "One primary state per event. Preflight is required before generation. Existing imagery is reviewed first.",
@@ -16497,12 +16497,12 @@
     },
     {
       "eventId": "w36-13",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Val announces the New Avengers",
       "sourceDetailSha256": "498009338b594722e9c379bee27c7cbe998e16c50609b375b0c9da5c9e19f07c",
       "sourceUrl": "https://en.wikipedia.org/wiki/Thunderbolts*#Plot",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Source states Valentina introduces the team as the New Avengers at a press conference; the existing sealed image visibly depicts a speaker at a podium before an assembled team and audience. Exact staging and facial likeness remain unverified; rights UNVERIFIED and founder approval NONE. See visual-preflight-batch-92.json.",
       "panelStates": [
         {
           "panelId": "w36-13/1",
@@ -16520,7 +16520,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -17665,12 +17665,12 @@
     },
     {
       "eventId": "w39.1-2",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Wanda expects romance",
       "sourceDetailSha256": "a11e8218e28d45b60e77b79a2ec5900adb8050b5b225f321859654457957722b",
       "sourceUrl": "https://en.wikipedia.org/wiki/WandaVision#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Episode recap supports Wanda interpreting the calendar heart as an anniversary and preparing to celebrate; the existing sealed image shows her setting a candlelit table. Room and staging are interpretive; likeness and rights remain unverified; founder approval NONE. See visual-preflight-batch-93.json.",
       "panelStates": [
         {
           "panelId": "w39.1-2/1",
@@ -17688,7 +17688,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -17800,12 +17800,12 @@
     },
     {
       "eventId": "w39.1-7",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Someone watches the broadcast",
       "sourceDetailSha256": "7a8a5709b0d763462098f7b9ef89be9f9e7b997fd5f8eda4d52f70cc3573817f",
       "sourceUrl": "https://en.wikipedia.org/wiki/WandaVision#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Episode 1 recap explicitly states that someone watches the fictional broadcast; the sealed image clearly depicts an anonymous viewer watching a black-and-white sitcom on television. Viewer identity and control-room staging are interpretive; likeness/rights remain unverified; founder approval NONE. See visual-preflight-batch-94.json.",
       "panelStates": [
         {
           "panelId": "w39.1-7/1",
@@ -17823,7 +17823,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {

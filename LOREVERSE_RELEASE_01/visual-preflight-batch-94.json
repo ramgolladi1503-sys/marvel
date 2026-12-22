@@ -1,0 +1,56 @@
+{
+  "batchId": "R16-PREFLIGHT-94",
+  "checkedAtUtc": "2026-12-22T10:02:00Z",
+  "repositoryHead": "02657c6a06ba8ace1255f56ace653d5c7f368d03",
+  "sourceRevision": "02657c6a06ba8ace1255f56ace653d5c7f368d03",
+  "purpose": "Source and restriction preflight for an existing sealed candidate; no generation requested.",
+  "records": [
+    {
+      "eventId": "w39.1-7",
+      "panelIds": [
+        "w39.1-7/1",
+        "w39.1-7/2",
+        "w39.1-7/3"
+      ],
+      "sourceDetail": "Someone watches the broadcast",
+      "sourceDetailSha256": "7a8a5709b0d763462098f7b9ef89be9f9e7b997fd5f8eda4d52f70cc3573817f",
+      "sourceUrl": "https://en.wikipedia.org/wiki/WandaVision#Episodes",
+      "sourceContract": "data/R15_scene_contracts.json",
+      "eventMapMembership": "CONFIRMED",
+      "existingCandidatePath": "docs/preproduction/cinematic-art/series/diorama/w39.1-7.png",
+      "existingCandidateSha256": "cb1729f28703c156f87da92836e44745acd1eec3e785fa49057bb59e2ebe22d7",
+      "candidateSeal": "cinematic/reviewed-art.json",
+      "candidateHashVerified": true,
+      "candidateVisualReview": "PASS_FOR_PROVISIONAL_INTERPRETIVE_ART",
+      "visualObservation": "A single anonymous seated viewer faces a television showing a black-and-white sitcom. The viewer-to-broadcast relationship is clear.",
+      "sourceEvidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/WandaVision#Episodes",
+          "scope": "Episode 1 recap explicitly says the fictional sitcom is being watched on a television. The still depicts an anonymous seated viewer watching a television showing a black-and-white sitcom. The viewer identity, room/control equipment and exact broadcast setup are not established by this source and remain interpretive."
+        }
+      ],
+      "interpretiveStaging": [
+        "Viewer identity and appearance",
+        "Control-room or room layout",
+        "Lighting and atmosphere",
+        "Camera position and framing",
+        "Diorama composition"
+      ],
+      "restrictions": [
+        "No national flags or symbols visible",
+        "No logos or readable text visible",
+        "Exact likeness not asserted or cleared",
+        "Rights UNVERIFIED",
+        "Founder approval NONE"
+      ],
+      "providerSafetyHoldRecord": "NONE in explicit local hold register",
+      "generationSafetyNoRetryRecord": "NONE; no generation requested",
+      "exactAssetExclusion": "NONE found for candidate path/hash",
+      "hardEventBlock": "NONE",
+      "preflightOutcome": "PASS_FOR_EXISTING_PROVISIONAL_INTERPRETIVE_ART",
+      "visualPolicyVersion": "R16",
+      "rights": "UNVERIFIED",
+      "founderApproval": "NONE"
+    }
+  ]
+}

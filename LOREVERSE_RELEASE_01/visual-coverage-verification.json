@@ -13405,6 +13405,135 @@
           "decision": "VERIFIED_VISUAL_INTERPRETIVE"
         }
       ]
+    },
+    {
+      "eventId": "w36-13",
+      "sourceDetailSha256": "498009338b594722e9c379bee27c7cbe998e16c50609b375b0c9da5c9e19f07c",
+      "sourceEvidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Thunderbolts*#Plot",
+          "scope": "The plot states Valentina stages a press conference, introduces the team as the New Avengers, and takes credit for their actions. This supports a podium announcement with an assembled team; it does not establish the exact venue, wording in the image, clothing, camera or likeness."
+        }
+      ],
+      "preflight": "LOREVERSE_RELEASE_01/visual-preflight-batch-92.json",
+      "reviewedAtUtc": "2026-12-22T09:20:09.127543+00:00",
+      "reviewer": "Codex visual inspection; independent read-only visual review also completed",
+      "scope": "Source-bound local visual review of the existing sealed image and its three existing rendered crops. The announcement tableau is clear; figures and staging remain interpretive.",
+      "continuity": "Three crop/hold panels show one announcement moment. They are not distinct narrative beats.",
+      "approval": "NONE",
+      "rights": "UNVERIFIED",
+      "panels": [
+        {
+          "panelId": "w36-13/1",
+          "imageSha256": "b7cbd5014c119ec888a1678115e89284327e2eb53fa2f1ce597b9fd9290ed165",
+          "renderedSha256": "b9bc0f93f8d23d6623e0151204afb0a2fb69e8419f3afb49a5a3b3f5ac88de89",
+          "observation": "Full diorama: a woman addresses a seated audience from a podium while an assembled group stands behind her; a press announcement reads clearly.",
+          "decision": "VERIFIED_VISUAL_INTERPRETIVE"
+        },
+        {
+          "panelId": "w36-13/2",
+          "imageSha256": "b7cbd5014c119ec888a1678115e89284327e2eb53fa2f1ce597b9fd9290ed165",
+          "renderedSha256": "3cb66d5982c8b41b78823bd7ce45e340eb4d0a18d9a038d7983a06f3d5ce9b38",
+          "observation": "Closer crop retains the speaker, podium and assembled group; same announcement moment, not a separate beat.",
+          "decision": "VERIFIED_VISUAL_INTERPRETIVE"
+        },
+        {
+          "panelId": "w36-13/3",
+          "imageSha256": "b7cbd5014c119ec888a1678115e89284327e2eb53fa2f1ce597b9fd9290ed165",
+          "renderedSha256": "64c2c5217569b1dbd6a23d3f025f13d0c1946e24feb28367a55aa32bb7210ec1",
+          "observation": "Hold crop stays on the speaker and assembled group; same moment, not a separate beat.",
+          "decision": "VERIFIED_VISUAL_INTERPRETIVE"
+        }
+      ]
+    },
+    {
+      "eventId": "w39.1-2",
+      "sourceDetailSha256": "a11e8218e28d45b60e77b79a2ec5900adb8050b5b225f321859654457957722b",
+      "sourceEvidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/WandaVision#Episodes",
+          "scope": "Episode 1 recap says Wanda notices a heart drawn on the calendar, decides it represents their anniversary, and prepares to celebrate. The image shows her setting a candlelit table. This supports the expectation/celebration beat but not exact room geometry, flowers, tableware, wardrobe, time of day, or likeness."
+        }
+      ],
+      "preflight": "LOREVERSE_RELEASE_01/visual-preflight-batch-93.json",
+      "reviewedAtUtc": "2026-12-22T09:24:30.790844+00:00",
+      "reviewer": "Codex visual inspection; parallel read-only candidate review completed",
+      "scope": "Local source-bound visual review of the sealed image and three rendered crops. The romantic preparation beat is legible; all exact staging and likeness remain interpretive/unverified.",
+      "continuity": "Three crop/hold panels show one preparation moment; they are not three distinct narrative beats.",
+      "approval": "NONE",
+      "rights": "UNVERIFIED",
+      "panels": [
+        {
+          "panelId": "w39.1-2/1",
+          "imageSha256": "fd354e20c258a2db390380e0e62b292fde3f3fb79dc6454d8c8784be9c1ee34e",
+          "renderedSha256": "e9842107a3d86bae853d51a093c0f232310a09f8efd377b507de124a41a5b8d7",
+          "observation": "Full view: a woman sets a candlelit dinner table with two place settings, communicating an anticipated anniversary celebration.",
+          "decision": "VERIFIED_VISUAL_INTERPRETIVE"
+        },
+        {
+          "panelId": "w39.1-2/2",
+          "imageSha256": "fd354e20c258a2db390380e0e62b292fde3f3fb79dc6454d8c8784be9c1ee34e",
+          "renderedSha256": "07270860e904c8c8d70e78d7755c7b8fe7a4b0cdc9c35eefbde1797b321d263b",
+          "observation": "Closer crop retains the woman arranging the place setting and the prepared table; same expectation/celebration beat.",
+          "decision": "VERIFIED_VISUAL_INTERPRETIVE"
+        },
+        {
+          "panelId": "w39.1-2/3",
+          "imageSha256": "fd354e20c258a2db390380e0e62b292fde3f3fb79dc6454d8c8784be9c1ee34e",
+          "renderedSha256": "e9e89490a597b1db9b299e83d97990d38805f30ff99afff08bbe080404aa7f82",
+          "observation": "Hold crop stays on the woman and romantic table setting; same moment, not a distinct additional action.",
+          "decision": "VERIFIED_VISUAL_INTERPRETIVE"
+        }
+      ]
+    },
+    {
+      "eventId": "w39.1-7",
+      "sourceDetailSha256": "7a8a5709b0d763462098f7b9ef89be9f9e7b997fd5f8eda4d52f70cc3573817f",
+      "sourceEvidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/WandaVision#Episodes",
+          "scope": "Episode 1 recap explicitly says the fictional sitcom is being watched on a television. The still depicts an anonymous seated viewer watching a television showing a black-and-white sitcom. The viewer identity, room/control equipment and exact broadcast setup are not established by this source and remain interpretive."
+        }
+      ],
+      "preflight": "LOREVERSE_RELEASE_01/visual-preflight-batch-94.json",
+      "reviewedAtUtc": "2026-12-22T10:02:00Z",
+      "reviewer": "Codex visual inspection; parallel read-only source and candidate preflight completed",
+      "scope": "Source-bound local inspection of the existing sealed image and its three rendered crops. Anonymous broadcast-watching beat is legible; viewer identity and environment are interpretive.",
+      "continuity": "Three crop/hold panels show one viewing moment; they are not three distinct narrative beats.",
+      "approval": "NONE",
+      "rights": "UNVERIFIED",
+      "panels": [
+        {
+          "panelId": "w39.1-7/1",
+          "phase": "establish",
+          "imageSha256": "cb1729f28703c156f87da92836e44745acd1eec3e785fa49057bb59e2ebe22d7",
+          "renderedSha256": "dbf99b56495c6bbfc3a5fd5c50e1e8f9e8e96a91df10be86d8de9a49271a3eed",
+          "decision": "VERIFIED_VISUAL_INTERPRETIVE",
+          "observation": "A single anonymous seated viewer faces a television showing a black-and-white sitcom. The viewer-to-broadcast relationship is clear. This crop is a hold/crop of the same broadcast-watching beat, not a distinct action.",
+          "approval": "NONE",
+          "rights": "UNVERIFIED"
+        },
+        {
+          "panelId": "w39.1-7/2",
+          "phase": "approach",
+          "imageSha256": "cb1729f28703c156f87da92836e44745acd1eec3e785fa49057bb59e2ebe22d7",
+          "renderedSha256": "e8023080ef81cf103d5d4aa0e6cb217f8162b2d39e1288aaf5e3ae6b17f6d043",
+          "decision": "VERIFIED_VISUAL_INTERPRETIVE",
+          "observation": "A single anonymous seated viewer faces a television showing a black-and-white sitcom. The viewer-to-broadcast relationship is clear. This crop is a hold/crop of the same broadcast-watching beat, not a distinct action.",
+          "approval": "NONE",
+          "rights": "UNVERIFIED"
+        },
+        {
+          "panelId": "w39.1-7/3",
+          "phase": "hold",
+          "imageSha256": "cb1729f28703c156f87da92836e44745acd1eec3e785fa49057bb59e2ebe22d7",
+          "renderedSha256": "177d8adad697d36423dc1cf1b938798dd7b7ed95934b5fa6f88acd386dd7d84c",
+          "decision": "VERIFIED_VISUAL_INTERPRETIVE",
+          "observation": "A single anonymous seated viewer faces a television showing a black-and-white sitcom. The viewer-to-broadcast relationship is clear. This crop is a hold/crop of the same broadcast-watching beat, not a distinct action.",
+          "approval": "NONE",
+          "rights": "UNVERIFIED"
+        }
+      ]
     }
   ],
   "note": "Bounded visual verification only. Other mapped panels remain unverified for this metric. Source interpretations and rights remain subject to review."

@@ -1,0 +1,56 @@
+{
+  "batchId": "R16-PREFLIGHT-93",
+  "checkedAtUtc": "2026-12-22T09:24:30.790844+00:00",
+  "repositoryHead": "02657c6a06ba8ace1255f56ace653d5c7f368d03",
+  "sourceRevision": "02657c6a06ba8ace1255f56ace653d5c7f368d03",
+  "releaseIndexSha256": "e66324004aceb190071201a85050a28e1b8f74ef6b8a97a90df8174c974cf362",
+  "purpose": "R16 source and restriction preflight for a sealed existing image whose visual fit is supported by the episode recap.",
+  "records": [
+    {
+      "eventId": "w39.1-2",
+      "panelIds": [
+        "w39.1-2/1",
+        "w39.1-2/2",
+        "w39.1-2/3"
+      ],
+      "sourceDetail": "Wanda expects romance",
+      "sourceDetailSha256": "a11e8218e28d45b60e77b79a2ec5900adb8050b5b225f321859654457957722b",
+      "sourceUrl": "https://en.wikipedia.org/wiki/WandaVision#Episodes",
+      "sourceContract": "data/R15_scene_contracts.json",
+      "eventMapMembership": "CONFIRMED",
+      "existingCandidatePath": "docs/preproduction/cinematic-art/series/diorama/w39.1-2.png",
+      "existingCandidateSha256": "fd354e20c258a2db390380e0e62b292fde3f3fb79dc6454d8c8784be9c1ee34e",
+      "candidateSeal": "cinematic/reviewed-art.json",
+      "candidateHashVerified": true,
+      "candidateVisualReview": "PASS_FOR_PROVISIONAL_INTERPRETIVE_ART",
+      "visualObservation": "Full view: a woman sets a candlelit dinner table with two place settings, communicating an anticipated anniversary celebration.",
+      "sourceEvidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/WandaVision#Episodes",
+          "scope": "Episode 1 recap says Wanda notices a heart drawn on the calendar, decides it represents their anniversary, and prepares to celebrate. The image shows her setting a candlelit table. This supports the expectation/celebration beat but not exact room geometry, flowers, tableware, wardrobe, time of day, or likeness."
+        }
+      ],
+      "interpretiveStaging": [
+        "suburban interior layout",
+        "dinner table, flowers, candles, tableware",
+        "clothing and facial appearance",
+        "camera framing, lighting, time-of-day atmosphere"
+      ],
+      "restrictions": [
+        "No national flags or symbols are visible",
+        "No logos or readable text are visible",
+        "Exact actor likeness is not asserted or cleared",
+        "Rights UNVERIFIED",
+        "Founder approval NONE"
+      ],
+      "providerSafetyHoldRecord": "NONE in explicit local hold register",
+      "generationSafetyNoRetryRecord": "NONE; no generation requested",
+      "exactAssetExclusion": "NONE found for candidate path/hash",
+      "hardEventBlock": "NONE",
+      "preflightOutcome": "PASS_FOR_EXISTING_PROVISIONAL_INTERPRETIVE_ART",
+      "visualPolicyVersion": "R16",
+      "rights": "UNVERIFIED",
+      "founderApproval": "NONE"
+    }
+  ]
+}

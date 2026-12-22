@@ -1,0 +1,44 @@
+{
+  "batchId": "R16-PREFLIGHT-91",
+  "checkedAtUtc": "2026-12-22T09:19:00.490979+00:00",
+  "repositoryHead": "02657c6a06ba8ace1255f56ace653d5c7f368d03",
+  "sourceRevision": "46ce81c633dc4ae8b8404239fd8dc7ab501362ed",
+  "releaseIndexSha256": "c2c4e9c110b4e051c44fc1eee5b628c5bec9343b8b058561ef84565c64019f1e",
+  "purpose": "Complete source and visual preflight for the sealed w36-3 candidate; determine whether R16 provisional acceptance is supported.",
+  "records": [
+    {
+      "eventId": "w36-3",
+      "panelId": "w36-3/1",
+      "sourceDetail": "Bob wakes",
+      "sourceDetailSha256": "0c22ed70f622de40d63f6c957ba5341e3d1b3c4e595459f859b9463708ac10c9",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Thunderbolts*#Plot",
+      "sourceContract": "data/R15_scene_contracts.json",
+      "eventMapMembership": "CONFIRMED",
+      "candidatePath": "docs/preproduction/cinematic-art/generated-20261215/diorama/w36-3.png",
+      "candidateSha256": "bef5f1cc0a9774e5efac55a7355c64e2765a2349ef2694ab1ed87b0c4251fb80",
+      "candidateSeal": "cinematic/reviewed-art.json",
+      "candidateHashVerified": true,
+      "r16Classification": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "sourceEvidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Thunderbolts*#Plot",
+          "scope": "Plot states Bob is released from a suspended-animation pod. This supports the wake/release beat and establishes the pod as the source-described object."
+        }
+      ],
+      "visualObservation": "An adult man sits upright in a domestic bed with pillows and blanket; no suspended-animation pod, pod opening, or release mechanism is visible.",
+      "sourceFidelityFinding": "The visible waking gesture is broadly compatible, but a domestic bed materially substitutes for the source-described suspended-animation pod. The central visual context/object is therefore not source-compatible enough to anchor this event.",
+      "restrictionsCheck": {
+        "providerSafetyHold": "NONE found",
+        "safetyNoRetry": "NONE found",
+        "exactAssetExclusion": "NONE found",
+        "noNationalFlags": "No flag or national symbol visible",
+        "rights": "UNVERIFIED",
+        "founderApproval": "NONE"
+      },
+      "preflightOutcome": "HOLD_SOURCE_FIDELITY_MISMATCH",
+      "decision": "HOLD",
+      "generationRequested": false,
+      "nextAction": "Preserve this image and its provenance. Do not map it as an event anchor. A materially different source-compatible candidate would be needed."
+    }
+  ]
+}

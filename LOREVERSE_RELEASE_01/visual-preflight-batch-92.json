@@ -1,0 +1,56 @@
+{
+  "batchId": "R16-PREFLIGHT-92",
+  "checkedAtUtc": "2026-12-22T09:20:09.127543+00:00",
+  "repositoryHead": "02657c6a06ba8ace1255f56ace653d5c7f368d03",
+  "sourceRevision": "46ce81c633dc4ae8b8404239fd8dc7ab501362ed",
+  "releaseIndexSha256": "c2c4e9c110b4e051c44fc1eee5b628c5bec9343b8b058561ef84565c64019f1e",
+  "purpose": "R16 source and restriction preflight for an existing candidate whose visual-only review was held pending source evidence.",
+  "records": [
+    {
+      "eventId": "w36-13",
+      "panelIds": [
+        "w36-13/1",
+        "w36-13/2",
+        "w36-13/3"
+      ],
+      "sourceDetail": "Val announces the New Avengers",
+      "sourceDetailSha256": "498009338b594722e9c379bee27c7cbe998e16c50609b375b0c9da5c9e19f07c",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Thunderbolts*#Plot",
+      "sourceContract": "data/R15_scene_contracts.json",
+      "eventMapMembership": "CONFIRMED",
+      "existingCandidatePath": "docs/preproduction/cinematic-art/generated-20261215/diorama/w36-13.png",
+      "existingCandidateSha256": "b7cbd5014c119ec888a1678115e89284327e2eb53fa2f1ce597b9fd9290ed165",
+      "candidateSeal": "cinematic/reviewed-art.json",
+      "candidateHashVerified": true,
+      "candidateVisualReview": "PASS_FOR_PROVISIONAL_INTERPRETIVE_ART",
+      "visualObservation": "Full diorama: a woman addresses a seated audience from a podium while an assembled group stands behind her; a press announcement reads clearly.",
+      "sourceEvidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Thunderbolts*#Plot",
+          "scope": "The plot states Valentina stages a press conference, introduces the team as the New Avengers, and takes credit for their actions. This supports a podium announcement with an assembled team; it does not establish the exact venue, wording in the image, clothing, camera or likeness."
+        }
+      ],
+      "interpretiveStaging": [
+        "venue geometry and stage layout",
+        "wardrobe and figure appearance",
+        "podium design and lighting",
+        "camera and diorama composition"
+      ],
+      "restrictions": [
+        "No national flags or symbols are visible",
+        "No logos or readable text are visible",
+        "Character identity is conveyed by event context; exact facial likeness is not certified",
+        "Rights UNVERIFIED",
+        "Founder approval NONE"
+      ],
+      "providerSafetyHoldRecord": "NONE in explicit local hold register",
+      "generationSafetyNoRetryRecord": "NONE; no generation requested",
+      "exactAssetExclusion": "NONE found for path and hash",
+      "hardEventBlock": "NONE",
+      "preflightOutcome": "PASS_FOR_EXISTING_PROVISIONAL_INTERPRETIVE_ART",
+      "visualPolicyVersion": "R16",
+      "rights": "UNVERIFIED",
+      "founderApproval": "NONE"
+    }
+  ]
+}
