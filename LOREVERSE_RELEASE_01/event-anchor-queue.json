@@ -1,18 +1,18 @@
 {
-  "indexSha256": "761384efdc2f8f345877e19fab0b495ca1f264c7b8b92b0e839eacc5c116608b",
-  "sourceRevision": "3b77066d16280fbc5319c6d337115477381f1a2a",
+  "indexSha256": "b0653757387b2a191b1162c08a1834e68ad2d005bd76a7d97cc5d18ed1b3cc09",
+  "sourceRevision": "32efc8e721e5461d49bdf6d64ecd9828afe2df7f",
   "totalEvents": 2139,
-  "anchoredEvents": 554,
-  "distinctAnchorImages": 554,
+  "anchoredEvents": 565,
+  "distinctAnchorImages": 565,
   "approval": "NONE",
   "rights": "UNVERIFIED",
   "counts": {
-    "ANCHORED": 554,
+    "ANCHORED": 565,
     "GENERATION_HOLD": 48,
     "PREFLIGHT_REQUIRED": 119,
     "EDITORIAL_REPAIR_REQUIRED": 46,
     "GENERATION_OR_EDITORIAL_HOLD": 39,
-    "INDIVIDUAL_PREFLIGHT_REQUIRED": 1332,
+    "INDIVIDUAL_PREFLIGHT_REQUIRED": 1321,
     "SOURCE_CLARIFICATION_HOLD": 1
   },
   "policy": "One primary state per event. Preflight is required before generation. Existing imagery is reviewed first.",
@@ -23497,12 +23497,12 @@
     },
     {
       "eventId": "w42.6-8",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Clint brings Kate home",
       "sourceDetailSha256": "1c54bcb17809e4ecda24a3828945c64a84f0afbeae992dedcd54e0cb0e520785",
       "sourceUrl": "https://en.wikipedia.org/wiki/Hawkeye_(miniseries)#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "A man and young woman arrive at a warmly lit snowy home, welcomed by family. Clint brings Kate home for Christmas. The house and greeting are interpretive.",
       "panelStates": [
         {
           "panelId": "w42.6-8/1",
@@ -23520,7 +23520,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -25753,12 +25753,12 @@
     },
     {
       "eventId": "w44.5-1",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Aisha builds a family",
       "sourceDetailSha256": "2926e5c086e23f02d1f6b644efb78f2b561fa38ed408e8fe688e2099e50d044b",
       "sourceUrl": "https://en.wikipedia.org/wiki/Ms._Marvel_(miniseries)#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "A woman and man sit affectionately with their daughter in a modest home. Aisha builds a family with Hasan and their daughter Sana. The home, clothing and ages are interpretive and need cultural review.",
       "panelStates": [
         {
           "panelId": "w44.5-1/1",
@@ -25776,7 +25776,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 2,
+      "existingCandidateCount": 3,
       "associatedPanelCount": 3
     },
     {
@@ -26494,12 +26494,12 @@
     },
     {
       "eventId": "w45.2-4",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Jen visits prison",
       "sourceDetailSha256": "43450740269d560464ed235f148bf7d3f5dad82bd0d4064bd38305cdc82e8836",
       "sourceUrl": "https://en.wikipedia.org/wiki/She-Hulk:_Attorney_at_Law#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Jen sits across a table from an incarcerated client in a visiting room. Jen visits Blonsky in prison. Room layout, appearance and gestures are interpretive.",
       "panelStates": [
         {
           "panelId": "w45.2-4/1",
@@ -26517,8 +26517,8 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
-      "associatedPanelCount": 0
+      "existingCandidateCount": 2,
+      "associatedPanelCount": 1
     },
     {
       "eventId": "w45.2-5",
@@ -26904,12 +26904,12 @@
     },
     {
       "eventId": "w45.4-4",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Jen dates in Hulk form",
       "sourceDetailSha256": "996d951d57ef04d6e369981822098fda0eabf4ce73d05de4f8e144ba5e357df0",
       "sourceUrl": "https://en.wikipedia.org/wiki/She-Hulk:_Attorney_at_Law#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Green-form Jen shares a restaurant table with a smiling date. Jen dates in her She-Hulk form. Venue, clothing and appearance are interpretive.",
       "panelStates": [
         {
           "panelId": "w45.4-4/1",
@@ -26927,7 +26927,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -27179,12 +27179,12 @@
     },
     {
       "eventId": "w45.5-6",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Luke fits Jen",
       "sourceDetailSha256": "e56310c45c50398e0978ac533579986fd8a0404b8f8c8eebc7fb708f025ec131",
       "sourceUrl": "https://en.wikipedia.org/wiki/She-Hulk:_Attorney_at_Law#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "A tailor adjusts the sleeve of a green woman’s purple suit. Luke fits Jen. Garment design, room and appearance are interpretive.",
       "panelStates": [
         {
           "panelId": "w45.5-6/1",
@@ -27202,7 +27202,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -27230,12 +27230,12 @@
     },
     {
       "eventId": "w45.6-1",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Jen attends a wedding",
       "sourceDetailSha256": "dd43df615a1ffb36614e3cdcbfe0539687389f45efe5ade93ce748ee1f8251c2",
       "sourceUrl": "https://en.wikipedia.org/wiki/She-Hulk:_Attorney_at_Law#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "A woman in formal dress greets another amid a decorated wedding reception. Jen attends Lulu’s wedding. Venue, dresses and greeting are interpretive.",
       "panelStates": [
         {
           "panelId": "w45.6-1/1",
@@ -27253,8 +27253,8 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
-      "associatedPanelCount": 0
+      "existingCandidateCount": 2,
+      "associatedPanelCount": 1
     },
     {
       "eventId": "w45.6-2",
@@ -27342,12 +27342,12 @@
     },
     {
       "eventId": "w45.6-5",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Jen connects with Josh",
       "sourceDetailSha256": "d2ecf6d708dffbae7079800798e46d234b7b4f73f5983bd259f14d4afee2b5d2",
       "sourceUrl": "https://en.wikipedia.org/wiki/She-Hulk:_Attorney_at_Law#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Jen and Josh smile and talk over drinks at the wedding reception. Jen connects with Josh at the wedding. Setting, clothing and gestures are interpretive.",
       "panelStates": [
         {
           "panelId": "w45.6-5/1",
@@ -27365,7 +27365,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -40417,12 +40417,12 @@
     },
     {
       "eventId": "w64-3",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "The two recruit mutants",
       "sourceDetailSha256": "5c14772fb6d10f41654fd4fa9d8eb1b26e02ca998935a1bd5488d87ced57e2fb",
       "sourceUrl": "https://en.wikipedia.org/wiki/X-Men:_First_Class#Plot",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Two men speak with a small group seated in a period sitting room. Charles and Erik recruit mutants. The group arrangement and setting are interpretive.",
       "panelStates": [
         {
           "panelId": "w64-3/1",
@@ -40440,7 +40440,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -46726,12 +46726,12 @@
     },
     {
       "eventId": "w79.6-1",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "The actors face Kovak",
       "sourceDetailSha256": "5dc4d4ea74562afd46d69346733aa123422865ad7c806c42db44cfd55246caf0",
       "sourceUrl": "https://en.wikipedia.org/wiki/Wonder_Man_(miniseries)#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Two actors sit opposite a director across a desk. The actors meet Kovak at the callback. The office and seating are interpretive.",
       "panelStates": [
         {
           "panelId": "w79.6-1/1",
@@ -46749,17 +46749,17 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
       "eventId": "w79.6-2",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "They test their partnership",
       "sourceDetailSha256": "ed2b8302d615794503e06b80c4a32d3303a80d1cb1579eb02bc182d059f701b1",
       "sourceUrl": "https://en.wikipedia.org/wiki/Wonder_Man_(miniseries)#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Two actors rehearse with scripts in hand. The callback pairs Simon and Trevor for improvisation. Their poses and room are interpretive.",
       "panelStates": [
         {
           "panelId": "w79.6-2/1",
@@ -46777,7 +46777,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -46889,12 +46889,12 @@
     },
     {
       "eventId": "w79.7-1",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "A journalist presses the actors",
       "sourceDetailSha256": "4e6ebbec1e3602abaeaf3a8896cf4bde21c30317674614d60c3a69a7b9a91ede",
       "sourceUrl": "https://en.wikipedia.org/wiki/Wonder_Man_(miniseries)#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "A journalist with a notebook and microphone questions two actors. Friedman interviews Simon and Slattery. Seating and appearance are interpretive.",
       "panelStates": [
         {
           "panelId": "w79.7-1/1",
@@ -46912,7 +46912,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {

@@ -996,3 +996,10 @@ A two-prompt parallel generation call for `w23-8` and `w49.4-5` returned an outp
 - Coverage 546 → 554 distinct provisional event anchors and 2,734 → 2,738 active panel associations. Eight distinct beats added, seven existing images and one generated image. The four new panel associations do not establish additional distinct beats.
 - Generated `w43.1-3`. Existing artwork accepted for `w40.1-4`, `w79.1-4`, `w79.2-1`, `w79.3-1`, `w79.1-3`, `w79.2-2`, `w79.2-3`, `w79.3-4`. Held `w58-2`, `w65-1`, `w79.3-5` for unclear or mismatched actions. Original alternatives remain comparison-only.
 - Anchor and release checks passed with zero errors. Browser PASS across 205 paths and 408 production gates. Measured 583 seconds from first new reservation to checkpoint, 49.4 anchors/hour over that window. Rights UNVERIFIED, founder approval NONE. Free disk approximately 13 GiB. No push.
+
+## R16 additional existing-art checkpoint · 2026-12-22T18:48:28.305137+00:00
+
+- Coverage 554 → 565 distinct provisional event anchors, 2,738 → 2,740 active panel associations. Eleven distinct beats added from existing images. Batches 82–84 cover She-Hulk, Hawkeye, Ms. Marvel, X-Men and Wonder Man. No new generation in these batches.
+- Holds remain for `w45.6-6`, `w79.3-5`, `w45.2-3`, `w45.2-5` where the visible action does not establish the specific beat. Original art and all prior holds retained.
+- Across this execution 546 → 565 anchors, 18 existing and one generated. Six new panel associations, 19 distinct beats. Anchor and release validation PASS, zero errors. Browser PASS across 205 paths and 419 production gates. Rights UNVERIFIED, founder approval NONE.
+- From first new reservation to this checkpoint 1230 seconds, 55.6 anchors/hour including integration and validation. Free disk approximately 13 GiB. No push.

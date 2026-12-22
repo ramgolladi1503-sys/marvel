@@ -6383,7 +6383,7 @@ Source page 89 · Jen must represent Blonsky
 - SOURCE_AND_RIGHTS_REVIEW — Held image. Source fidelity, likeness and rights require review.
 - Next action — Confirm the central beat from the cited source, check safety, rights and exact-asset exclusions, then document creative staging as interpretive before generation or mapping.
 
-## w45.2-4 · BLOCKED
+## w45.2-4 · PARTIAL
 Source page 89 · Jen visits prison
 - INDIVIDUAL_PREFLIGHT_REQUIRED — R16 permits interpretive staging; this event still requires individual source, safety, rights and editorial preflight. Generation is not authorized by this classification.
 - SOURCE_AND_RIGHTS_REVIEW — Held image. Source fidelity, likeness and rights require review.
@@ -6545,7 +6545,7 @@ Source page 92 · Former dates discuss the profile
 - SOURCE_AND_RIGHTS_REVIEW — Held image. Source fidelity, likeness and rights require review.
 - Next action — Resolve the recorded visual limitation against the source before advancing the held study. Retain the existing image and review history.
 
-## w45.6-1 · BLOCKED
+## w45.6-1 · PARTIAL
 Source page 93 · Jen attends a wedding
 - INDIVIDUAL_PREFLIGHT_REQUIRED — R16 permits interpretive staging; this event still requires individual source, safety, rights and editorial preflight. Generation is not authorized by this classification.
 - SOURCE_AND_RIGHTS_REVIEW — Held image. Source fidelity, likeness and rights require review.
