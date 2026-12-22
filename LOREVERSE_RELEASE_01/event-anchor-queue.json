@@ -1,15 +1,15 @@
 {
-  "indexSha256": "f0e3ebd7cf9e590cafdff8faea9ac001c7f94232c2fa5f043d2370c573bc6c36",
-  "sourceRevision": "02657c6a06ba8ace1255f56ace653d5c7f368d03",
+  "indexSha256": "a377d6ed4a6e1d4d0de7dec51041e9b8ef72d894c8d5387179e11dcab5d69e09",
+  "sourceRevision": "5b2cee90264065508508998beeab904dd268d376",
   "totalEvents": 2139,
-  "anchoredEvents": 531,
-  "distinctAnchorImages": 531,
+  "anchoredEvents": 533,
+  "distinctAnchorImages": 533,
   "approval": "NONE",
   "rights": "UNVERIFIED",
   "counts": {
-    "ANCHORED": 531,
-    "GENERATION_HOLD": 46,
-    "PREFLIGHT_REQUIRED": 125,
+    "ANCHORED": 533,
+    "GENERATION_HOLD": 47,
+    "PREFLIGHT_REQUIRED": 122,
     "EDITORIAL_REPAIR_REQUIRED": 46,
     "GENERATION_OR_EDITORIAL_HOLD": 39,
     "INDIVIDUAL_PREFLIGHT_REQUIRED": 1351,
@@ -8016,12 +8016,12 @@
     },
     {
       "eventId": "w18-s5",
-      "state": "PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Shuri treats Ross",
       "sourceDetailSha256": "c02b89789c0632e2463944248a42019e9e588e327cefc526f901d49b04f4e6cb",
       "sourceUrl": "https://en.wikipedia.org/wiki/Black_Panther_(film)#Plot",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "The plot recap states Shuri tends to Ross. The generated still shows a scientist attending a resting patient beside a diagnostic display. Room, equipment, appearance and staging are interpretive. Rights unverified, founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w18-s5/1",
@@ -44326,7 +44326,7 @@
     },
     {
       "eventId": "w74-s4",
-      "state": "PREFLIGHT_REQUIRED",
+      "state": "GENERATION_HOLD",
       "sourceDetail": "Anne carries the symbiote",
       "sourceDetailSha256": "bf7edb9eba7fc5cc231eb14a6aa1406e7b7d3e1317beb3b5a5c79bd8ebe13477",
       "sourceUrl": "https://en.wikipedia.org/wiki/Venom_(2018_film)#Plot",
@@ -51320,12 +51320,12 @@
     },
     {
       "eventId": "what1.2-s1",
-      "state": "PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "T’Challa finds a ship",
       "sourceDetailSha256": "ae6ee54b4741383d879b15b258fb3e5de52af9c198a7491af12fc2d978be8fef",
       "sourceUrl": "https://en.wikipedia.org/wiki/What_If...%3F_season_1#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "The episode recap identifies the discovery of a Wakandan spacecraft searching for T’Challa. The still shows an explorer looking through a viewport toward a distinct spacecraft. Design and viewpoint are interpretive, identity and rights unverified, founder approval NONE.",
       "panelStates": [
         {
           "panelId": "what1.2-s1/1",

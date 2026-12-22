@@ -1,9 +1,9 @@
 {
-  "indexSha256": "f0e3ebd7cf9e590cafdff8faea9ac001c7f94232c2fa5f043d2370c573bc6c36",
-  "sourceRevision": "02657c6a06ba8ace1255f56ace653d5c7f368d03",
+  "indexSha256": "a377d6ed4a6e1d4d0de7dec51041e9b8ef72d894c8d5387179e11dcab5d69e09",
+  "sourceRevision": "5b2cee90264065508508998beeab904dd268d376",
   "totalEvents": 2139,
-  "anchoredEvents": 531,
-  "distinctAnchorImages": 531,
+  "anchoredEvents": 533,
+  "distinctAnchorImages": 533,
   "approval": "NONE",
   "rights": "UNVERIFIED",
   "events": {
@@ -8843,6 +8843,42 @@
         }
       ],
       "observation": "A single anonymous seated viewer faces a television showing a black-and-white sitcom. The viewer-to-broadcast relationship is clear. This crop is a hold/crop of the same broadcast-watching beat, not a distinct action.",
+      "approval": "NONE",
+      "rights": "UNVERIFIED"
+    },
+    "w18-s5": {
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "The plot recap states Shuri tends to Ross. The generated still shows a scientist attending a resting patient beside a diagnostic display. Room, equipment, appearance and staging are interpretive. Rights unverified, founder approval NONE.",
+      "panelId": "w18-s5/1",
+      "sourceDetail": "Shuri treats Ross",
+      "sourceDetailSha256": "c02b89789c0632e2463944248a42019e9e588e327cefc526f901d49b04f4e6cb",
+      "image": "LOREVERSE_RELEASE_01/artwork/w18-s5-shuri-treats-ross-r1.png",
+      "imageSha256": "f1d25cd662f636e14b8513b88973451c36f85bb42ad65048e290c3f8f8e3fdc0",
+      "sourceImageSha256": "f1d25cd662f636e14b8513b88973451c36f85bb42ad65048e290c3f8f8e3fdc0",
+      "sourceEvidence": {
+        "url": "https://en.wikipedia.org/wiki/Black_Panther_(film)#Plot",
+        "supportedBeat": "Shuri treats Ross. The plot recap places Shuri tending to Ross in Wakanda.",
+        "scope": "The diagnostic equipment, room, pose and appearance are interpretive."
+      },
+      "observation": "A scientist attends to a resting adult patient, examining a glowing diagnostic display beside the medical bed.",
+      "approval": "NONE",
+      "rights": "UNVERIFIED"
+    },
+    "what1.2-s1": {
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "The episode recap identifies the discovery of a Wakandan spacecraft searching for T’Challa. The still shows an explorer looking through a viewport toward a distinct spacecraft. Design and viewpoint are interpretive, identity and rights unverified, founder approval NONE.",
+      "panelId": "what1.2-s1/1",
+      "sourceDetail": "T’Challa finds a ship",
+      "sourceDetailSha256": "ae6ee54b4741383d879b15b258fb3e5de52af9c198a7491af12fc2d978be8fef",
+      "image": "LOREVERSE_RELEASE_01/artwork/what1.2-s1-tchalla-finds-spacecraft-r1.png",
+      "imageSha256": "b6d022db37d525ed57cdd9905f6540eeada8b4eeb0d7ccef7cd2a473e1ce9828",
+      "sourceImageSha256": "b6d022db37d525ed57cdd9905f6540eeada8b4eeb0d7ccef7cd2a473e1ce9828",
+      "sourceEvidence": {
+        "url": "https://en.wikipedia.org/wiki/What_If...%3F_season_1#Episodes",
+        "supportedBeat": "T’Challa finds a Wakandan spacecraft that had been searching for him.",
+        "scope": "Discovery is supported. Ship design, vantage point and lighting are interpretive."
+      },
+      "observation": "An explorer seen from behind looks through a spacecraft viewport toward a distinct purple and gold ship. The discovery is visible.",
       "approval": "NONE",
       "rights": "UNVERIFIED"
     }

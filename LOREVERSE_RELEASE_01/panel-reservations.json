@@ -9354,6 +9354,64 @@
         "retry": "No retry in this execution; preserve deterministic target.",
         "safetyClassification": "NOT_A_SAFETY_BLOCK"
       }
+    },
+    {
+      "eventId": "w18-s5",
+      "panelId": "w18-s5/1",
+      "status": "MAPPED_PROVISIONAL",
+      "reservedAtUtc": "2026-12-22T17:28:44.382751+00:00",
+      "releaseIndexSha256": "f0e3ebd7cf9e590cafdff8faea9ac001c7f94232c2fa5f043d2370c573bc6c36",
+      "sourceDetail": "Shuri treats Ross",
+      "sourceDetailSha256": "c02b89789c0632e2463944248a42019e9e588e327cefc526f901d49b04f4e6cb",
+      "sourceEvidence": {
+        "url": "https://en.wikipedia.org/wiki/Black_Panther_(film)#Plot",
+        "supportedBeat": "Shuri treats Ross. The plot recap places Shuri tending to Ross in Wakanda.",
+        "scope": "The diagnostic equipment, room, pose and appearance are interpretive."
+      },
+      "intendedImage": "Shuri attending to resting Ross in a Wakandan laboratory",
+      "approval": "NONE",
+      "imagePath": "LOREVERSE_RELEASE_01/artwork/w18-s5-shuri-treats-ross-r1.png",
+      "imageSha256": "f1d25cd662f636e14b8513b88973451c36f85bb42ad65048e290c3f8f8e3fdc0",
+      "attemptIntegrity": "Generation preceded recording the reservation. Source, membership and restrictions were checked before generation. Mapping was subsequently validated."
+    },
+    {
+      "eventId": "w74-s4",
+      "panelId": "w74-s4/1",
+      "status": "GENERATION_BLOCKED_NO_RETRY",
+      "reservedAtUtc": "2026-12-22T17:31:40.700758+00:00",
+      "releaseIndexSha256": "169b4ef4d4d63fe3a0b6cccf2bf4403486dbc1c131df1d39a1fcf9f270e77c4a",
+      "sourceDetail": "Anne carries the symbiote",
+      "sourceDetailSha256": "bf7edb9eba7fc5cc231eb14a6aa1406e7b7d3e1317beb3b5a5c79bd8ebe13477",
+      "sourceEvidence": {
+        "url": "https://en.wikipedia.org/wiki/Venom_(2018_film)#Plot",
+        "supportedBeat": "Anne bonds with Venom to help free Eddie."
+      },
+      "generationOutcome": {
+        "result": "MODERATION_BLOCKED_AT_OUTPUT",
+        "providerRequestId": "4452e2ef-eb19-4e46-89ff-df1d6e7dc1c8",
+        "imageReturned": false,
+        "retry": "PROHIBITED"
+      },
+      "attemptIntegrity": "Request preceded recording the reservation. No image was returned or mapped.",
+      "approval": "NONE"
+    },
+    {
+      "eventId": "what1.2-s1",
+      "panelId": "what1.2-s1/1",
+      "status": "MAPPED_PROVISIONAL",
+      "reservedAtUtc": "2026-12-22T17:32:40.553980+00:00",
+      "releaseIndexSha256": "a593383eeb03d9e81a85e4915697c219e9b33343f990ab557e22dcef42bd8489",
+      "sourceDetail": "T’Challa finds a ship",
+      "sourceDetailSha256": "ae6ee54b4741383d879b15b258fb3e5de52af9c198a7491af12fc2d978be8fef",
+      "sourceEvidence": {
+        "url": "https://en.wikipedia.org/wiki/What_If...%3F_season_1#Episodes",
+        "supportedBeat": "T’Challa finds a Wakandan spacecraft that had been searching for him.",
+        "scope": "Discovery is supported. Ship design, vantage point and lighting are interpretive."
+      },
+      "intendedImage": "T’Challa discovers the Wakandan spacecraft",
+      "approval": "NONE",
+      "imagePath": "LOREVERSE_RELEASE_01/artwork/what1.2-s1-tchalla-finds-spacecraft-r1.png",
+      "imageSha256": "b6d022db37d525ed57cdd9905f6540eeada8b4eeb0d7ccef7cd2a473e1ce9828"
     }
   ]
 }

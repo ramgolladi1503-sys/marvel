@@ -2084,12 +2084,13 @@ Source page 28 · Okoye stops a vehicle
 - NO_ELIGIBLE_SCENE_ART — No eligible sealed image linked.
 - Next action — Resolve the listed source requirements and candidate exclusions before proposing a replacement.
 
-## w18-s5 · BLOCKED
+## w18-s5 · PARTIAL
 Source page 28 · Shuri treats Ross
 - EXCLUDED_OR_UNVERIFIED_ART — Existing candidate excluded by source, review, safety or seal policy.
-- VISUAL_REVIEW_SKIPPED — Independent review withheld this scene. Preserve the hold.
-- NO_ELIGIBLE_SCENE_ART — No eligible sealed image linked.
-- Next action — Retain the review hold. Resolve the recorded review restriction before showing any candidate.
+- VISUAL_REVIEW_SKIPPED — Legacy artwork review was skipped. The selected study has separate provisional evidence; other legacy holds remain.
+- SOURCE_AND_RIGHTS_REVIEW — Held image. Source fidelity, likeness and rights require review.
+- PANEL_ASSOCIATION_GAP — Not all three slots have an eligible image.
+- Next action — Review the held image against the source requirements and clear rights before approval.
 
 ## w18-s6 · PARTIAL
 Source page 28 · T’Challa challenges his father
@@ -11994,12 +11995,13 @@ Source page 191 · The crew visits Wakanda
 - SOURCE_AND_RIGHTS_REVIEW — Held image. Source fidelity, likeness and rights require review.
 - Next action — Confirm the central beat from the cited source, check safety, rights and exact-asset exclusions, then document creative staging as interpretive before generation or mapping.
 
-## what1.2-s1 · BLOCKED
+## what1.2-s1 · PARTIAL
 Source page 191 · T’Challa finds a ship
 - EXCLUDED_OR_UNVERIFIED_ART — Existing candidate excluded by source, review, safety or seal policy.
-- VISUAL_REVIEW_SKIPPED — Independent review withheld this scene. Preserve the hold.
-- NO_ELIGIBLE_SCENE_ART — No eligible sealed image linked.
-- Next action — Retain the review hold. Resolve the recorded review restriction before showing any candidate.
+- VISUAL_REVIEW_SKIPPED — Legacy artwork review was skipped. The selected study has separate provisional evidence; other legacy holds remain.
+- SOURCE_AND_RIGHTS_REVIEW — Held image. Source fidelity, likeness and rights require review.
+- PANEL_ASSOCIATION_GAP — Not all three slots have an eligible image.
+- Next action — Review the held image against the source requirements and clear rights before approval.
 
 ## what1.3-1 · BLOCKED
 Source page 192 · Tony dies during treatment
