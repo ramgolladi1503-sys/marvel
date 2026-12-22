@@ -24792,5 +24792,252 @@
       "legacyScope": "BOUNDED_REVIEW_SKIPPED",
       "evidence": "LOREVERSE_RELEASE_01/reviews-round5-part2.json Legacy candidate skipped in bounded review. Separately generated nonviolent portal study inspected; original remains held."
     }
+  },
+  {
+    "eventId": "w39.4-4",
+    "path": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w39.4-4.png",
+    "sha256": "837c5d81bddcfa24396e3b45eafd945387c088b5a5268804d3b908b1a8e740f0",
+    "origin": "EXISTING_AI_GENERATED_HELD_STUDY",
+    "ingestedAtUtc": "2026-12-22T17:41:01.626361+00:00",
+    "createdAtUtc": null,
+    "sourceAsset": {
+      "path": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w39.4-4.png",
+      "sha256": "837c5d81bddcfa24396e3b45eafd945387c088b5a5268804d3b908b1a8e740f0",
+      "review": "Existing sealed candidate retained."
+    },
+    "originalPrompt": "Cinematic realistic stylized 3D digital diorama for private storyboard. A thoughtful Black woman in plain casual denim steps across a shimmering translucent boundary in a suburban field, blue and gold light rippling at the edge, clear calm daytime sky. Floating circular cutaway platform with sculpted detailed surfaces and crisp glowing cyan and gold rim edges, dramatic studio rim lighting, centered sharp composition isolated on pure solid #050811 dark background. No flags, national symbols, text, logos, weapons or violence.",
+    "sourceNote": "Episode 4 recap describes Monica being pulled into the field around Westview. The image shows a woman crossing a luminous boundary. The exact effect, location, clothing and likeness remain interpretive.",
+    "sourceDetail": "Monica crosses the boundary",
+    "sourceDetailSha256": "b44717850d40b3209e66ab608b6fdd78b8a44e5e00676fdb553a4c79d94f1bd6",
+    "sourcePolicy": "Neutral production slate only; no location geometry or camera path asserted.",
+    "sourceEvidence": [
+      {
+        "url": "https://en.wikipedia.org/wiki/WandaVision#Episodes",
+        "scope": "Episode 4 recap describes Monica being pulled into the field around Westview. The image shows a woman crossing a luminous boundary. The exact effect, location, clothing and likeness remain interpretive."
+      }
+    ],
+    "visualPolicyVersion": "R16",
+    "visualStatus": "PROVISIONAL_INTERPRETIVE_ART",
+    "interpretiveDetails": [
+      "Boundary appearance",
+      "Suburban layout",
+      "Character appearance and positioning",
+      "Lighting and framing"
+    ],
+    "visualReview": {
+      "observation": "A woman steps through a luminous boundary between a path and a suburban lawn. The crossing is visible.",
+      "limits": "The source supports Monica entering the field. The still does not establish the force pulling her in. Setting geometry, effects, appearance and framing are interpretive; rights unverified, founder approval NONE.",
+      "decision": "ACCEPT_PROVISIONAL_ANCHOR",
+      "visuallyInspected": true,
+      "reviewedAtUtc": "2026-12-22T17:41:01.626361+00:00"
+    },
+    "previewMode": "PRODUCTION_ONLY",
+    "activePanelIds": [
+      "w39.4-4/1",
+      "w39.4-4/2",
+      "w39.4-4/3"
+    ],
+    "frames": [
+      {
+        "id": "w39.4-4/1",
+        "path": "docs/preproduction/cinematic-panels/w39.4-4/establish.webp",
+        "sha256": "6d635f4b4bef7e8ff24b01317e0926c030c5b7bdbe3040be6f23a8cf79e88485",
+        "crop": [
+          0,
+          0,
+          1536,
+          1024
+        ]
+      },
+      {
+        "id": "w39.4-4/2",
+        "path": "docs/preproduction/cinematic-panels/w39.4-4/approach.webp",
+        "sha256": "671f3dcaef6c21afbf6dceabc3bc9e257069a048f8822ed67e57f2c55994c818",
+        "crop": [
+          70,
+          46,
+          1466,
+          977
+        ]
+      },
+      {
+        "id": "w39.4-4/3",
+        "path": "docs/preproduction/cinematic-panels/w39.4-4/hold.webp",
+        "sha256": "d0a10ba45539a05fbbe6aa7bd68c6ae6123cb3d0e149560e8f79075cdc2dfb37",
+        "crop": [
+          144,
+          96,
+          1393,
+          929
+        ]
+      }
+    ],
+    "cameraFocus": "The woman crossing the luminous boundary.",
+    "rights": "UNVERIFIED",
+    "approval": "NONE"
+  },
+  {
+    "eventId": "w39.4-5",
+    "path": "docs/preproduction/cinematic-art/series/diorama/w39.4-5.png",
+    "sha256": "5b7ac2a3f9f65ce051ed8f3577d60ff31f3c3b3b8120f2edc18ef60b11e4db4a",
+    "origin": "EXISTING_AI_GENERATED_HELD_STUDY",
+    "ingestedAtUtc": "2026-12-22T17:42:08.088866+00:00",
+    "createdAtUtc": null,
+    "sourceAsset": {
+      "path": "docs/preproduction/cinematic-art/series/diorama/w39.4-5.png",
+      "sha256": "5b7ac2a3f9f65ce051ed8f3577d60ff31f3c3b3b8120f2edc18ef60b11e4db4a",
+      "review": "Existing sealed candidate retained."
+    },
+    "originalPrompt": "An OPEN HORIZONTAL floating circular cutaway diorama, low flat circular platform seen from elevated three-quarter camera, entirely visible circular rim. No arches, portals, enclosing dome or tall backdrop ring. Highly detailed realistic 3D digital render aesthetic, crisp glowing cyan and gold rim edges, smooth geometric sculpting, dramatic cyan and gold studio rim lighting, physically believable materials, sharp focus, isolated on pure solid #050811 background with generous margins. No flags, banners, national symbols, emblems, text, logos, borders, weapons or UI anywhere. Scene: A focused female scientist with dark glasses studies a vintage television showing a black-and-white suburban sitcom in a modest research office, desk electronics and warm practical light, no readable labels.",
+    "sourceNote": "Episode 4 describes Darcy studying the phenomena and discovering the WandaVision broadcast signals.",
+    "sourceDetail": "Darcy detects a broadcast",
+    "sourceDetailSha256": "36c99bfb33522b16da6f0226528b169fdea9e1d399dc30d63100e464eff30669",
+    "sourcePolicy": "Neutral production slate only; no location geometry or camera path asserted.",
+    "sourceEvidence": [
+      {
+        "url": "https://en.wikipedia.org/wiki/WandaVision#Episodes",
+        "scope": "Episode 4 describes Darcy studying the phenomena and discovering the WandaVision broadcast signals."
+      }
+    ],
+    "visualPolicyVersion": "R16",
+    "visualStatus": "PROVISIONAL_INTERPRETIVE_ART",
+    "interpretiveDetails": [
+      "Environment and props",
+      "Character appearance and positioning",
+      "Lighting and framing"
+    ],
+    "visualReview": {
+      "observation": "A scientist studies a television showing the sitcom while waveform displays sit beside her.",
+      "limits": "Research equipment, room and appearance are interpretive. The image cannot establish an exact likeness.",
+      "decision": "ACCEPT_PROVISIONAL_ANCHOR",
+      "visuallyInspected": true,
+      "reviewedAtUtc": "2026-12-22T17:42:08.088866+00:00"
+    },
+    "previewMode": "PRODUCTION_ONLY",
+    "activePanelIds": [
+      "w39.4-5/1",
+      "w39.4-5/2",
+      "w39.4-5/3"
+    ],
+    "frames": [
+      {
+        "id": "w39.4-5/1",
+        "path": "docs/preproduction/cinematic-panels/w39.4-5/establish.webp",
+        "sha256": "0f5cab0a314e50ee132680d9dfd3253d515e7a2a9e4a61972ad6d918490b458f",
+        "crop": [
+          0,
+          0,
+          1536,
+          1024
+        ]
+      },
+      {
+        "id": "w39.4-5/2",
+        "path": "docs/preproduction/cinematic-panels/w39.4-5/approach.webp",
+        "sha256": "fbfe7ab9afe6a19f34bd709ce0d206468b2221774c53dd535169372fd111f56b",
+        "crop": [
+          70,
+          46,
+          1466,
+          977
+        ]
+      },
+      {
+        "id": "w39.4-5/3",
+        "path": "docs/preproduction/cinematic-panels/w39.4-5/hold.webp",
+        "sha256": "aa113a6ee3fa260b6f71bbdca29e075166f1f5d404724cf16cc05d01a43ab2f4",
+        "crop": [
+          144,
+          96,
+          1393,
+          929
+        ]
+      }
+    ],
+    "cameraFocus": "A scientist studies a television showing the sitcom while waveform displays sit beside her.",
+    "rights": "UNVERIFIED",
+    "approval": "NONE"
+  },
+  {
+    "eventId": "w39.4-6",
+    "path": "docs/preproduction/cinematic-art/generated-20261215/diorama/w39.4-6.png",
+    "sha256": "04e152b5ee41e89f50205e9285a27ca3fa823168577afe347391000b358cf819",
+    "origin": "EXISTING_AI_GENERATED_HELD_STUDY",
+    "ingestedAtUtc": "2026-12-22T17:42:08.088866+00:00",
+    "createdAtUtc": null,
+    "sourceAsset": {
+      "path": "docs/preproduction/cinematic-art/generated-20261215/diorama/w39.4-6.png",
+      "sha256": "04e152b5ee41e89f50205e9285a27ca3fa823168577afe347391000b358cf819",
+      "review": "Existing sealed candidate retained."
+    },
+    "originalPrompt": "Create a cinematic, highly realistic digital diorama image for a private visual storyboard. Wide horizontal composition, centered floating circular cutaway platform fully visible with ample solid pure #050811 dark background. Crisp glowing cyan and gold rim edges, dramatic cyan and gold studio rim lighting, physically believable materials, sharp focus and richly detailed realistic sculpting. Elevated three-quarter view. Scene: two civilian adult analysts at a modest observation desk carefully compare unlabelled resident portrait cards with a schematic neighbourhood map. Quiet focused expressions, original non-celebrity faces, warm practical desk lighting, subtle contemporary room interior. Interpretive staging, no readable text, logos, flags, national symbols, weapons or UI.",
+    "sourceNote": "Episode 4 describes the investigators learning that real residents have been cast in the sitcom.",
+    "sourceDetail": "Agents identify residents",
+    "sourceDetailSha256": "2c6533c125919e0913befceb260182fe5c06cbbd6df130d51e69a48d551dd147",
+    "sourcePolicy": "Neutral production slate only; no location geometry or camera path asserted.",
+    "sourceEvidence": [
+      {
+        "url": "https://en.wikipedia.org/wiki/WandaVision#Episodes",
+        "scope": "Episode 4 describes the investigators learning that real residents have been cast in the sitcom."
+      }
+    ],
+    "visualPolicyVersion": "R16",
+    "visualStatus": "PROVISIONAL_INTERPRETIVE_ART",
+    "interpretiveDetails": [
+      "Environment and props",
+      "Character appearance and positioning",
+      "Lighting and framing"
+    ],
+    "visualReview": {
+      "observation": "Two investigators compare portraits with a town map.",
+      "limits": "Portraits, map and location are interpretive. The image does not establish the actual identities of the residents or agents.",
+      "decision": "ACCEPT_PROVISIONAL_ANCHOR",
+      "visuallyInspected": true,
+      "reviewedAtUtc": "2026-12-22T17:42:08.088866+00:00"
+    },
+    "previewMode": "PRODUCTION_ONLY",
+    "activePanelIds": [
+      "w39.4-6/1",
+      "w39.4-6/2",
+      "w39.4-6/3"
+    ],
+    "frames": [
+      {
+        "id": "w39.4-6/1",
+        "path": "docs/preproduction/cinematic-panels/w39.4-6/establish.webp",
+        "sha256": "a9e2dacca139d173975c5ed6839e4c239b2a42307eb8923d517bf77bee3e0a6f",
+        "crop": [
+          0,
+          0,
+          1536,
+          1024
+        ]
+      },
+      {
+        "id": "w39.4-6/2",
+        "path": "docs/preproduction/cinematic-panels/w39.4-6/approach.webp",
+        "sha256": "fc94caaa2456212bec49794c99b6b49cd264b7794734c6bd461e735e5ccb8779",
+        "crop": [
+          70,
+          46,
+          1466,
+          977
+        ]
+      },
+      {
+        "id": "w39.4-6/3",
+        "path": "docs/preproduction/cinematic-panels/w39.4-6/hold.webp",
+        "sha256": "7b3d80e42e882b691adfed07918165c62f397d595bb0fcef6fcc013740e049e4",
+        "crop": [
+          144,
+          96,
+          1393,
+          929
+        ]
+      }
+    ],
+    "cameraFocus": "Two investigators compare portraits with a town map.",
+    "rights": "UNVERIFIED",
+    "approval": "NONE"
   }
 ]

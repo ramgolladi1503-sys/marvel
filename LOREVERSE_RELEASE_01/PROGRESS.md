@@ -971,3 +971,9 @@ A two-prompt parallel generation call for `w23-8` and `w49.4-5` returned an outp
 
 - `what2.6-s1/1` adds one generated, visually inspected provisional anchor and one panel association. The image depicts passage through the lake portal. Clothing, appearance and landscape require cultural review. Rights UNVERIFIED, founder approval NONE.
 - Coverage is 534 / 2,139 anchors and 2,728 / 6,417 associated panels. Release and anchor validation passed. Browser assertions printed PASS for 205 paths, then the test process lingered in shutdown and was interrupted. No temporary browser profile remained.
+
+## R16 WandaVision checkpoint · 2026-12-22T17:42:59.835724+00:00
+
+- Existing sealed artwork for `w39.4-4`, `w39.4-5` and `w39.4-6` was visually reviewed against the episode recap. Three provisional anchors show boundary crossing, broadcast detection and investigators comparing resident portraits. Staging and likeness remain interpretive.
+- Coverage advanced 534 → 537 distinct anchors. Panel associations remain 2,728 / 6,417 because these images already occupied three crop positions each. No images were generated in this batch. Rights UNVERIFIED and founder approval NONE.
+- Anchor, release and browser validation passed.

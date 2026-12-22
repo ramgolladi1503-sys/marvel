@@ -1,18 +1,18 @@
 {
-  "indexSha256": "57dc8d291f7101df6b0bd21802d78e46c8df840377c09a3e4529bc48daf65dd7",
-  "sourceRevision": "3b1f79264a00714cec223fccc256e344ee74a1a2",
+  "indexSha256": "5d9fe15eca10c3fa97767ab808948f28ec757c50fd879b2b2dca54e2a0148315",
+  "sourceRevision": "b79798f0cca9971b44d51963357d59ba883c9fc7",
   "totalEvents": 2139,
-  "anchoredEvents": 534,
-  "distinctAnchorImages": 534,
+  "anchoredEvents": 537,
+  "distinctAnchorImages": 537,
   "approval": "NONE",
   "rights": "UNVERIFIED",
   "counts": {
-    "ANCHORED": 534,
+    "ANCHORED": 537,
     "GENERATION_HOLD": 47,
     "PREFLIGHT_REQUIRED": 121,
     "EDITORIAL_REPAIR_REQUIRED": 46,
     "GENERATION_OR_EDITORIAL_HOLD": 39,
-    "INDIVIDUAL_PREFLIGHT_REQUIRED": 1351,
+    "INDIVIDUAL_PREFLIGHT_REQUIRED": 1348,
     "SOURCE_CLARIFICATION_HOLD": 1
   },
   "policy": "One primary state per event. Preflight is required before generation. Existing imagery is reviewed first.",
@@ -18340,12 +18340,12 @@
     },
     {
       "eventId": "w39.4-4",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Monica crosses the boundary",
       "sourceDetailSha256": "b44717850d40b3209e66ab608b6fdd78b8a44e5e00676fdb553a4c79d94f1bd6",
       "sourceUrl": "https://en.wikipedia.org/wiki/WandaVision#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Episode 4 recap describes Monica being pulled into the field around Westview. The image shows a woman crossing a luminous boundary. The exact effect, location, clothing and likeness remain interpretive. The source supports Monica entering the field. The still does not establish the force pulling her in. Setting geometry, effects, appearance and framing are interpretive; rights unverified, founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w39.4-4/1",
@@ -18363,17 +18363,17 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
       "eventId": "w39.4-5",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Darcy detects a broadcast",
       "sourceDetailSha256": "36c99bfb33522b16da6f0226528b169fdea9e1d399dc30d63100e464eff30669",
       "sourceUrl": "https://en.wikipedia.org/wiki/WandaVision#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Episode 4 describes Darcy studying the phenomena and discovering the WandaVision broadcast signals. A scientist studies a television showing the sitcom while waveform displays sit beside her. Research equipment, room and appearance are interpretive. The image cannot establish an exact likeness.",
       "panelStates": [
         {
           "panelId": "w39.4-5/1",
@@ -18391,17 +18391,17 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 2,
+      "existingCandidateCount": 3,
       "associatedPanelCount": 3
     },
     {
       "eventId": "w39.4-6",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Agents identify residents",
       "sourceDetailSha256": "2c6533c125919e0913befceb260182fe5c06cbbd6df130d51e69a48d551dd147",
       "sourceUrl": "https://en.wikipedia.org/wiki/WandaVision#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Episode 4 describes the investigators learning that real residents have been cast in the sitcom. Two investigators compare portraits with a town map. Portraits, map and location are interpretive. The image does not establish the actual identities of the residents or agents.",
       "panelStates": [
         {
           "panelId": "w39.4-6/1",
@@ -18419,7 +18419,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
