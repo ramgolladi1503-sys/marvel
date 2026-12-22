@@ -977,3 +977,10 @@ A two-prompt parallel generation call for `w23-8` and `w49.4-5` returned an outp
 - Existing sealed artwork for `w39.4-4`, `w39.4-5` and `w39.4-6` was visually reviewed against the episode recap. Three provisional anchors show boundary crossing, broadcast detection and investigators comparing resident portraits. Staging and likeness remain interpretive.
 - Coverage advanced 534 → 537 distinct anchors. Panel associations remain 2,728 / 6,417 because these images already occupied three crop positions each. No images were generated in this batch. Rights UNVERIFIED and founder approval NONE.
 - Anchor, release and browser validation passed.
+
+## R16 source-first checkpoint · 2026-12-22T18:09:22.432132+00:00
+
+- Coverage 537 → 542 distinct provisional event anchors and 2,728 → 2,731 active panel associations. Five new visual beats use five distinct images. Two anchors were generated and three used existing artwork. No new repeated-image positions were added.
+- Existing art accepted for `w39.6-1`, `w39.5-7` and `w44.2-2`. New studies accepted for `w41.2-1` and `w11-s5`. The latter uses a nonviolent abstract vision and retains the historical bounded-review skip.
+- `w36-3` remains held because the bedroom image conflicts with the source pod emergence. Review batches 74–77 preserve the other held candidates. The selected `w44.2-2` study was explicitly chosen over a second historical candidate, both retained. An initial release validation flagged its supplementary-evidence status; the comparison-only handling was corrected and the checks passed.
+- Anchor and release validation passed with zero errors. Browser validation exited successfully across 205 paths and 395 production gates. Rights UNVERIFIED, founder approval NONE. Free disk approximately 14 GiB. No push.

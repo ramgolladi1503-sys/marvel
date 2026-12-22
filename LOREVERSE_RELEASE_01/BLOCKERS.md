@@ -1269,12 +1269,13 @@ Source page 21 · The team meets Clint’s family
 - SOURCE_AND_RIGHTS_REVIEW — Held image. Source fidelity, likeness and rights require review.
 - Next action — Review the held image against the source requirements and clear rights before approval.
 
-## w11-s5 · BLOCKED
+## w11-s5 · PARTIAL
 Source page 21 · Thor examines a vision
 - EXCLUDED_OR_UNVERIFIED_ART — Existing candidate excluded by source, review, safety or seal policy.
-- VISUAL_REVIEW_SKIPPED — Independent review withheld this scene. Preserve the hold.
-- NO_ELIGIBLE_SCENE_ART — No eligible sealed image linked.
-- Next action — Retain the review hold. Resolve the recorded review restriction before showing any candidate.
+- VISUAL_REVIEW_SKIPPED — Legacy artwork review was skipped. The selected study has separate provisional evidence; other legacy holds remain.
+- SOURCE_AND_RIGHTS_REVIEW — Held image. Source fidelity, likeness and rights require review.
+- PANEL_ASSOCIATION_GAP — Not all three slots have an eligible image.
+- Next action — Review the held image against the source requirements and clear rights before approval.
 
 ## w11-s6 · BLOCKED
 Source page 21 · Vision hands Thor his hammer
@@ -5196,10 +5197,11 @@ Source page 64 · Loki attempts to use magic
 - PANEL_ASSOCIATION_GAP — Not all three slots have an eligible image.
 - Next action — Review the held image against the source requirements and clear rights before approval.
 
-## w41.2-1 · BLOCKED
+## w41.2-1 · PARTIAL
 Source page 65 · Loki studies destroyed worlds
 - INDIVIDUAL_PREFLIGHT_REQUIRED — R16 permits interpretive staging; this event still requires individual source, safety, rights and editorial preflight. Generation is not authorized by this classification.
-- NO_ELIGIBLE_SCENE_ART — R16 individual preflight required; no artwork has been generated or accepted.
+- SOURCE_AND_RIGHTS_REVIEW — Held image. Source fidelity, likeness and rights require review.
+- PANEL_ASSOCIATION_GAP — Not all three slots have an eligible image.
 - Next action — Confirm the central beat from the cited source, check safety, rights and exact-asset exclusions, then document creative staging as interpretive before generation or mapping.
 
 ## w41.2-2 · PARTIAL
@@ -6076,7 +6078,7 @@ Source page 83 · Bruno tests Kamala’s powers
 - SOURCE_AND_RIGHTS_REVIEW — Held image. Source fidelity, likeness and rights require review.
 - Next action — Confirm the central beat from the cited source, check safety, rights and exact-asset exclusions, then document creative staging as interpretive before generation or mapping.
 
-## w44.2-2 · BLOCKED
+## w44.2-2 · PARTIAL
 Source page 83 · Kamala meets Kamran
 - INDIVIDUAL_PREFLIGHT_REQUIRED — R16 permits interpretive staging; this event still requires individual source, safety, rights and editorial preflight. Generation is not authorized by this classification.
 - SOURCE_AND_RIGHTS_REVIEW — Held image. Source fidelity, likeness and rights require review.

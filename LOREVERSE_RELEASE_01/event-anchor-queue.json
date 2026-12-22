@@ -1,18 +1,18 @@
 {
-  "indexSha256": "5d9fe15eca10c3fa97767ab808948f28ec757c50fd879b2b2dca54e2a0148315",
-  "sourceRevision": "b79798f0cca9971b44d51963357d59ba883c9fc7",
+  "indexSha256": "2c89eef206b2f0ca6f54b6abfef8eb07a8741221c6294de44ed214c60f726b3f",
+  "sourceRevision": "cb18eba22c63248a741c84d233caa48138c86cc4",
   "totalEvents": 2139,
-  "anchoredEvents": 537,
-  "distinctAnchorImages": 537,
+  "anchoredEvents": 542,
+  "distinctAnchorImages": 542,
   "approval": "NONE",
   "rights": "UNVERIFIED",
   "counts": {
-    "ANCHORED": 537,
+    "ANCHORED": 542,
     "GENERATION_HOLD": 47,
-    "PREFLIGHT_REQUIRED": 121,
+    "PREFLIGHT_REQUIRED": 120,
     "EDITORIAL_REPAIR_REQUIRED": 46,
     "GENERATION_OR_EDITORIAL_HOLD": 39,
-    "INDIVIDUAL_PREFLIGHT_REQUIRED": 1348,
+    "INDIVIDUAL_PREFLIGHT_REQUIRED": 1344,
     "SOURCE_CLARIFICATION_HOLD": 1
   },
   "policy": "One primary state per event. Preflight is required before generation. Existing imagery is reviewed first.",
@@ -4821,12 +4821,12 @@
     },
     {
       "eventId": "w11-s5",
-      "state": "PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Thor examines a vision",
       "sourceDetailSha256": "a66cc356f225b6fedd641cbd0f6f7e7770706f90bbdc5325164849153659a5d2",
       "sourceUrl": "https://en.wikipedia.org/wiki/Avengers:_Age_of_Ultron#Plot",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "The figure visibly contemplates a luminous reflection. Vision, clothing and setting are interpretive; rights and likeness remain unverified.",
       "panelStates": [
         {
           "panelId": "w11-s5/1",
@@ -18643,12 +18643,12 @@
     },
     {
       "eventId": "w39.5-7",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "A different Pietro arrives",
       "sourceDetailSha256": "4497a8c8d3de39ad9a436f2a3901a339b5784837f3349fe1c0852a9b53359575",
       "sourceUrl": "https://en.wikipedia.org/wiki/WandaVision#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "A silver-haired man stands at an open suburban front door with a woman looking toward him. Source identifies the visitor as Pietro. Likeness and rights remain unverified.",
       "panelStates": [
         {
           "panelId": "w39.5-7/1",
@@ -18666,7 +18666,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -18694,12 +18694,12 @@
     },
     {
       "eventId": "w39.6-1",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Pietro takes the boys trick-or-treating",
       "sourceDetailSha256": "309ac8a828e4d38f5e7459f5557fc61ea26a5108de87e7df03cf55eff67b8727",
       "sourceUrl": "https://en.wikipedia.org/wiki/WandaVision#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Locally reviewed image shows a silver-haired adult taking two costumed children trick-or-treating. Costume and likeness are interpretive; rights and approval remain unverified.",
       "panelStates": [
         {
           "panelId": "w39.6-1/1",
@@ -18717,7 +18717,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -21068,12 +21068,12 @@
     },
     {
       "eventId": "w41.2-1",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Loki studies destroyed worlds",
       "sourceDetailSha256": "b8ede191ee53dd70f8207343900aaf7bd911c726c9acd9bf11648b0465b31cc8",
       "sourceUrl": "https://en.wikipedia.org/wiki/Loki_season_1#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Locally reviewed image shows a reader studying a file depicting a ruined city. Staging and likeness are interpretive.",
       "panelStates": [
         {
           "panelId": "w41.2-1/1",
@@ -21090,9 +21090,9 @@
       ],
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
-      "preflightWorkOrder": "SOURCE_AND_RESTRICTION_PREFLIGHT",
-      "existingCandidateCount": 0,
-      "associatedPanelCount": 0
+      "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
+      "existingCandidateCount": 1,
+      "associatedPanelCount": 1
     },
     {
       "eventId": "w41.2-2",
@@ -25119,12 +25119,12 @@
     },
     {
       "eventId": "w44.2-2",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Kamala meets Kamran",
       "sourceDetailSha256": "60c24533cfb610774115bf562542374e58064d9e479f306b8a0c01e4f97c5d0c",
       "sourceUrl": "https://en.wikipedia.org/wiki/Ms._Marvel_(miniseries)#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Two students visibly meet in a school hallway, matching the source-supported encounter. Likeness and rights remain unverified.",
       "panelStates": [
         {
           "panelId": "w44.2-2/1",
@@ -25142,8 +25142,8 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 2,
-      "associatedPanelCount": 0
+      "existingCandidateCount": 3,
+      "associatedPanelCount": 1
     },
     {
       "eventId": "w44.2-3",
