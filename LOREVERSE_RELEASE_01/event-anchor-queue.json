@@ -1,18 +1,18 @@
 {
-  "indexSha256": "2c39d404ca08077e499ca55ed9f332efdac8626c01df7d49e912238933e100e4",
-  "sourceRevision": "d2138968fb924c8cbde08757907f891af07e0b62",
+  "indexSha256": "27009d3b9ec493bd0b18789c3cf660b1b9b27db211186d5d490519a2a149ee1f",
+  "sourceRevision": "df77172ab9280a234bdc0471f84fea0818a8dfc2",
   "totalEvents": 2139,
-  "anchoredEvents": 526,
-  "distinctAnchorImages": 526,
+  "anchoredEvents": 527,
+  "distinctAnchorImages": 527,
   "approval": "NONE",
   "rights": "UNVERIFIED",
   "counts": {
-    "ANCHORED": 526,
+    "ANCHORED": 527,
     "GENERATION_HOLD": 46,
     "PREFLIGHT_REQUIRED": 125,
     "EDITORIAL_REPAIR_REQUIRED": 46,
     "GENERATION_OR_EDITORIAL_HOLD": 39,
-    "INDIVIDUAL_PREFLIGHT_REQUIRED": 1356,
+    "INDIVIDUAL_PREFLIGHT_REQUIRED": 1355,
     "SOURCE_CLARIFICATION_HOLD": 1
   },
   "policy": "One primary state per event. Preflight is required before generation. Existing imagery is reviewed first.",
@@ -14874,12 +14874,12 @@
     },
     {
       "eventId": "w33-6",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Dar-Benn combines bangles",
       "sourceDetailSha256": "72db29c53b704e1ee2cdc2dc4212524512026a6d8c56628993e2856f68cc6c3c",
       "sourceUrl": "https://en.wikipedia.org/wiki/The_Marvels#Plot",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Locally inspected generated diorama represents the source-supported action of Dar-Benn bringing the two Quantum Bands together. Exact staging and figure appearance are interpretive; no aftermath is shown; rights and likeness unverified; founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w33-6/1",
@@ -14896,9 +14896,9 @@
       ],
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
-      "preflightWorkOrder": "SOURCE_AND_RESTRICTION_PREFLIGHT",
-      "existingCandidateCount": 0,
-      "associatedPanelCount": 0
+      "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
+      "existingCandidateCount": 1,
+      "associatedPanelCount": 1
     },
     {
       "eventId": "w33-7",

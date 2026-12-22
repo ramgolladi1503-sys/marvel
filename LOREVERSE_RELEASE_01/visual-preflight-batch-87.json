@@ -1,0 +1,49 @@
+{
+  "batchId": "R16-PREFLIGHT-87",
+  "checkedAtUtc": "2026-12-22T08:28:04.176159+00:00",
+  "repositoryHead": "df77172ab9280a234bdc0471f84fea0818a8dfc2",
+  "sourceRevision": "d2138968fb924c8cbde08757907f891af07e0b62",
+  "releaseIndexSha256": "2c39d404ca08077e499ca55ed9f332efdac8626c01df7d49e912238933e100e4",
+  "purpose": "Fresh single-event R16 preflight for w33-6/1; the source-supported central beat is Dar-Benn attempting to use both Quantum Bands; no existing scene artwork is indexed or present by event-specific filename.",
+  "records": [
+    {
+      "eventId": "w33-6",
+      "panelId": "w33-6/1",
+      "sourceDetail": "Dar-Benn combines bangles",
+      "sourceDetailSha256": "72db29c53b704e1ee2cdc2dc4212524512026a6d8c56628993e2856f68cc6c3c",
+      "sourceUrl": "https://en.wikipedia.org/wiki/The_Marvels#Plot",
+      "sourceContract": "data/R15_scene_contracts.json",
+      "eventMapMembership": "CONFIRMED",
+      "panelEmpty": true,
+      "noExistingArtwork": true,
+      "existingEventSpecificFileFound": false,
+      "currentEventDecision": null,
+      "r16Classification": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "visualPolicyVersion": "R16",
+      "preflightOutcome": "PASS_FOR_PROVISIONAL_INTERPRETIVE_ART",
+      "sourceEvidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Marvels#Plot",
+          "scope": "The plot says Dar-Benn takes Kamala’s Quantum Band and attempts to use both Bands. This supports the act of combining the two Bands; it does not specify the precise chamber geometry, camera position, hand pose, lighting, or visual effect at the moment they meet."
+        }
+      ],
+      "interpretiveStaging": [
+        "abstract chamber geometry",
+        "camera framing",
+        "lighting and atmosphere",
+        "non-identifiable stylized figure appearance and position"
+      ],
+      "restrictions": [
+        "No national flags or symbols",
+        "No logos or readable text",
+        "No recognizable actor likeness",
+        "No violence, injury, or death imagery",
+        "Do not imply rights clearance or founder approval"
+      ],
+      "providerSafetyHoldRecord": "NONE in explicit local hold register; provider may independently block",
+      "explicitHardHoldRecord": "NONE",
+      "rights": "UNVERIFIED",
+      "founderApproval": "NONE"
+    }
+  ]
+}
