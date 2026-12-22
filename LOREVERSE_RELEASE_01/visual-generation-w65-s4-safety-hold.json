@@ -1,0 +1,20 @@
+{
+  "eventId": "w65-s4",
+  "panelId": "w65-s4/1",
+  "recordedAtUtc": "2026-12-22T18:21:51.449083+00:00",
+  "status": "SAFETY_NO_RETRY",
+  "providerRequestId": "bcfcad45-8717-4d55-bf34-af4d391a8c37",
+  "providerCode": "moderation_blocked",
+  "stage": "output",
+  "httpStatus": 400,
+  "outputReturned": false,
+  "approval": "NONE",
+  "reason": "Provider safety rejection. No retry or reframing.",
+  "priorR16OverlayEntry": {
+    "classification": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+    "centralBeatSha256": "c6ffce23fc11eabfd27eab1fe206367ff92a3157f5b4e336b31e7ecdf6dabf72",
+    "generationAuthorized": false,
+    "legacyR15Policy": "Neutral production slate only; no location geometry or camera path asserted."
+  },
+  "overlayChangeReason": "The R16 overlay excludes provider-held events. The prior preflight entry is retained here as history."
+}

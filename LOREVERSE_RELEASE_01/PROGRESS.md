@@ -984,3 +984,9 @@ A two-prompt parallel generation call for `w23-8` and `w49.4-5` returned an outp
 - Existing art accepted for `w39.6-1`, `w39.5-7` and `w44.2-2`. New studies accepted for `w41.2-1` and `w11-s5`. The latter uses a nonviolent abstract vision and retains the historical bounded-review skip.
 - `w36-3` remains held because the bedroom image conflicts with the source pod emergence. Review batches 74–77 preserve the other held candidates. The selected `w44.2-2` study was explicitly chosen over a second historical candidate, both retained. An initial release validation flagged its supplementary-evidence status; the comparison-only handling was corrected and the checks passed.
 - Anchor and release validation passed with zero errors. Browser validation exited successfully across 205 paths and 395 production gates. Rights UNVERIFIED, founder approval NONE. Free disk approximately 14 GiB. No push.
+
+## R16 visual checkpoint · 2026-12-22T18:26:35.594667+00:00
+
+- Coverage 542 → 546 distinct provisional anchors and 2,731 → 2,734 active panel associations. Four distinct beats added. Generated accepted: `w64-9`, `w14-s4`, `w58-s2`. Existing art accepted: `w51.1-6`. Its panel positions already existed.
+- The first `w14-s4` study was rejected for a permanent arch and preserved. `w65-s4` received a provider moderation block and is recorded SAFETY_NO_RETRY. Do not retry. Rights UNVERIFIED and founder approval NONE.
+- Release and anchor checks passed, release validation zero errors, browser validation PASS across 205 paths and 399 production gates. Free disk approximately 13 GiB.

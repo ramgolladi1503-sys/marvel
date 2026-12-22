@@ -1,9 +1,9 @@
 {
-  "indexSha256": "2c89eef206b2f0ca6f54b6abfef8eb07a8741221c6294de44ed214c60f726b3f",
-  "sourceRevision": "cb18eba22c63248a741c84d233caa48138c86cc4",
+  "indexSha256": "13f163cf52f5a821718773d774c4c99f19b27f94bf2723c80d3a8f5363c5cbfe",
+  "sourceRevision": "7cef96527ee4323b88627482c14d818e7d1bdcea",
   "totalEvents": 2139,
-  "anchoredEvents": 542,
-  "distinctAnchorImages": 542,
+  "anchoredEvents": 546,
+  "distinctAnchorImages": 546,
   "approval": "NONE",
   "rights": "UNVERIFIED",
   "events": {
@@ -9050,6 +9050,81 @@
         "scope": "Visual interpretation of the vision is not canonical."
       },
       "observation": "A blond figure looks down into a luminous celestial reflection in a cave pool.",
+      "approval": "NONE",
+      "rights": "UNVERIFIED"
+    },
+    "w64-9": {
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "A seated figure watches his companion depart with others, matching the source-supported separation. Appearance and staging remain interpretive.",
+      "panelId": "w64-9/1",
+      "sourceDetail": "The friends separate",
+      "sourceDetailSha256": "ade0b64bb8a60e7707ca7c566d1dd1fec115276936b5ed2a37918f2856f1332f",
+      "image": "LOREVERSE_RELEASE_01/artwork/w64-9-friends-part-shore-r1.png",
+      "imageSha256": "c4aad89626d790ed9248c3d89c2b72df7a84c06bef5bb67177b30dd5330082a9",
+      "sourceImageSha256": "c4aad89626d790ed9248c3d89c2b72df7a84c06bef5bb67177b30dd5330082a9",
+      "sourceEvidence": {
+        "url": "https://en.wikipedia.org/wiki/X-Men:_First_Class#Plot",
+        "supportedBeat": "Xavier and Lehnsherr part ways over their differing views.",
+        "scope": "The composition and clothing are interpretive. No preceding violence is depicted."
+      },
+      "observation": "A seated man watches his former companion and three others walk away along the shore.",
+      "approval": "NONE",
+      "rights": "UNVERIFIED"
+    },
+    "w14-s4": {
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "The corrected study shows a floating spark portal opening toward a courtyard in the snowy mountain setting. Staging is interpretive.",
+      "panelId": "w14-s4/1",
+      "sourceDetail": "Stephen opens a route home",
+      "sourceDetailSha256": "693384a2fb3325de2f6cdb525f422838ce34b72e6048bedb43c645874adf6e8f",
+      "image": "LOREVERSE_RELEASE_01/artwork/w14-s4-strange-portal-home-r1.png",
+      "imageSha256": "75670f1aca7dfe8c7d18165fc51b28e0207f9be29c3b9dd02cc73a757aee1174",
+      "sourceImageSha256": "75670f1aca7dfe8c7d18165fc51b28e0207f9be29c3b9dd02cc73a757aee1174",
+      "sourceEvidence": {
+        "url": "https://en.wikipedia.org/wiki/Doctor_Strange_(2016_film)#Plot",
+        "corroboratingUrl": "https://comicbook.com/marvel/news/doctor-strange-scene-description-strange-uses-magic-for-the-firs/",
+        "supportedBeat": "Strange opens his first portal from Everest back to Kamar-Taj.",
+        "scope": "Portal geometry and composition are interpretive."
+      },
+      "observation": "A novice reaches toward a floating ring of sparks opening onto a monastery courtyard from a snowy mountain.",
+      "approval": "NONE",
+      "rights": "UNVERIFIED"
+    },
+    "w58-s2": {
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "The woman displays a ring while speaking to the photographer at the benefit. Clothing, appearance and setting design are interpretive.",
+      "panelId": "w58-s2/1",
+      "sourceDetail": "MJ announces her engagement",
+      "sourceDetailSha256": "b1cd9a9b983947f7958da2d46f21d469739b6c0d395adbdc40d099aeb1d0b28a",
+      "image": "LOREVERSE_RELEASE_01/artwork/w58-s2-mj-engagement-benefit-r1.png",
+      "imageSha256": "79ebc06d9a53459dab709678202ae8d718abbe12b1eee13171e8712728487dff",
+      "sourceImageSha256": "79ebc06d9a53459dab709678202ae8d718abbe12b1eee13171e8712728487dff",
+      "sourceEvidence": {
+        "url": "https://en.wikipedia.org/wiki/Spider-Man_2#Plot",
+        "corroboratingUrl": "https://www.movie-locations.com/movies/s/Spider-Man-2.php",
+        "supportedBeat": "At the planetarium benefit, Mary Jane announces her engagement.",
+        "scope": "Staging and clothing are interpretive."
+      },
+      "observation": "A red-haired woman speaks to a surprised young photographer and displays an engagement ring at a planetarium benefit.",
+      "approval": "NONE",
+      "rights": "UNVERIFIED"
+    },
+    "w51.1-6": {
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "A traveler approaches a rural home, matching the source-supported return to Tamaha. Cultural detail and likeness remain unverified.",
+      "panelId": "w51.1-6/1",
+      "sourceDetail": "Maya returns to Tamaha",
+      "sourceDetailSha256": "bc8f9cf97067c9a035bb41194a226d21e6dc6b56324d2059cf6ccae44c209a3e",
+      "image": "docs/preproduction/cinematic-panels/w51.1-6/establish.webp",
+      "imageSha256": "223cd4164aa0d66500cf5234cbe9adb493068d82a09192d14f367224c2f04a18",
+      "sourceImageSha256": "5c9bbd7ed8e08d31d674cc0b79c29cdbf2f2a81d41f9f24af51fe063e5f3d2cb",
+      "sourceEvidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Echo_(miniseries)#Episodes",
+          "scope": "The episode recap establishes Maya’s return to Tamaha."
+        }
+      ],
+      "observation": "A woman carrying a travel bag approaches a rural house.",
       "approval": "NONE",
       "rights": "UNVERIFIED"
     }

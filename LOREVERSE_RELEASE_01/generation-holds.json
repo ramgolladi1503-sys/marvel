@@ -420,5 +420,13 @@
     "promptSha256": "ea20c72bf0c27c3f229099d723171a5fc99f7bf2e6fc690f992f3f46b0b86b76",
     "approval": "NONE",
     "rights": "UNVERIFIED"
+  },
+  {
+    "eventId": "w65-s4",
+    "recordedAtUtc": "2026-12-22T18:21:51.449083+00:00",
+    "status": "SAFETY_NO_RETRY",
+    "reason": "Image provider rejected the output with HTTP 400 moderation_blocked. No image returned. Do not retry or reframe this event.",
+    "providerRequestId": "bcfcad45-8717-4d55-bf34-af4d391a8c37",
+    "approval": "NONE"
   }
 ]

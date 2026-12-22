@@ -1610,12 +1610,13 @@ Source page 24 · Wong guards restricted books
 - SOURCE_AND_RIGHTS_REVIEW — Held image. Source fidelity, likeness and rights require review.
 - Next action — Resolve the recorded visual limitation against the source before advancing the held study. Retain the existing image and review history.
 
-## w14-s4 · BLOCKED
+## w14-s4 · PARTIAL
 Source page 24 · Stephen opens a route home
 - EXCLUDED_OR_UNVERIFIED_ART — Existing candidate excluded by source, review, safety or seal policy.
-- VISUAL_REVIEW_SKIPPED — Independent review withheld this scene. Preserve the hold.
-- NO_ELIGIBLE_SCENE_ART — No eligible sealed image linked.
-- Next action — Retain the review hold. Resolve the recorded review restriction before showing any candidate.
+- VISUAL_REVIEW_SKIPPED — Legacy artwork review was skipped. The selected study has separate provisional evidence; other legacy holds remain.
+- SOURCE_AND_RIGHTS_REVIEW — Held image. Source fidelity, likeness and rights require review.
+- PANEL_ASSOCIATION_GAP — Not all three slots have an eligible image.
+- Next action — Review the held image against the source requirements and clear rights before approval.
 
 ## w14-s5 · PARTIAL
 Source page 24 · The cloak chooses Stephen
@@ -9079,10 +9080,11 @@ Source page 143 · Peter misses a delivery
 - SOURCE_AND_RIGHTS_REVIEW — Held image. Source fidelity, likeness and rights require review.
 - Next action — Resolve the recorded visual limitation against the source before advancing the held study. Retain the existing image and review history.
 
-## w58-s2 · BLOCKED
+## w58-s2 · PARTIAL
 Source page 143 · MJ announces her engagement
 - INDIVIDUAL_PREFLIGHT_REQUIRED — R16 permits interpretive staging; this event still requires individual source, safety, rights and editorial preflight. Generation is not authorized by this classification.
-- NO_ELIGIBLE_SCENE_ART — R16 individual preflight required; no artwork has been generated or accepted.
+- SOURCE_AND_RIGHTS_REVIEW — Held image. Source fidelity, likeness and rights require review.
+- PANEL_ASSOCIATION_GAP — Not all three slots have an eligible image.
 - Next action — Confirm the central beat from the cited source, check safety, rights and exact-asset exclusions, then document creative staging as interpretive before generation or mapping.
 
 ## w58-s3 · BLOCKED
@@ -9559,10 +9561,11 @@ Source page 149 · A bullet hits Charles
 - NO_ELIGIBLE_SCENE_ART — R16 individual preflight required; no artwork has been generated or accepted.
 - Next action — Confirm the central beat from the cited source, check safety, rights and exact-asset exclusions, then document creative staging as interpretive before generation or mapping.
 
-## w64-9 · BLOCKED
+## w64-9 · PARTIAL
 Source page 149 · The friends separate
 - INDIVIDUAL_PREFLIGHT_REQUIRED — R16 permits interpretive staging; this event still requires individual source, safety, rights and editorial preflight. Generation is not authorized by this classification.
-- NO_ELIGIBLE_SCENE_ART — R16 individual preflight required; no artwork has been generated or accepted.
+- SOURCE_AND_RIGHTS_REVIEW — Held image. Source fidelity, likeness and rights require review.
+- PANEL_ASSOCIATION_GAP — Not all three slots have an eligible image.
 - Next action — Confirm the central beat from the cited source, check safety, rights and exact-asset exclusions, then document creative staging as interpretive before generation or mapping.
 
 ## w64-s1 · BLOCKED
@@ -9673,9 +9676,9 @@ Source page 150 · Captain Stacy questions vigilantism
 
 ## w65-s4 · BLOCKED
 Source page 150 · Peter gives a child his mask
-- INDIVIDUAL_PREFLIGHT_REQUIRED — R16 permits interpretive staging; this event still requires individual source, safety, rights and editorial preflight. Generation is not authorized by this classification.
-- NO_ELIGIBLE_SCENE_ART — R16 individual preflight required; no artwork has been generated or accepted.
-- Next action — Confirm the central beat from the cited source, check safety, rights and exact-asset exclusions, then document creative staging as interpretive before generation or mapping.
+- NEUTRAL_SLATE_ONLY — Neutral production slate only; no location geometry or camera path asserted.
+- NO_ELIGIBLE_SCENE_ART — NEUTRAL_SLATE_ONLY
+- Next action — Check the cited source for the setting and continuity of “Peter gives a child his mask”. Record the evidence or retain the neutral treatment if the source is silent.
 
 ## w65-s5 · PARTIAL
 Source page 150 · Crane operators align a route

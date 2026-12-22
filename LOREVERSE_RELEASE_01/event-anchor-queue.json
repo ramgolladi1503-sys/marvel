@@ -1,18 +1,18 @@
 {
-  "indexSha256": "2c89eef206b2f0ca6f54b6abfef8eb07a8741221c6294de44ed214c60f726b3f",
-  "sourceRevision": "cb18eba22c63248a741c84d233caa48138c86cc4",
+  "indexSha256": "13f163cf52f5a821718773d774c4c99f19b27f94bf2723c80d3a8f5363c5cbfe",
+  "sourceRevision": "7cef96527ee4323b88627482c14d818e7d1bdcea",
   "totalEvents": 2139,
-  "anchoredEvents": 542,
-  "distinctAnchorImages": 542,
+  "anchoredEvents": 546,
+  "distinctAnchorImages": 546,
   "approval": "NONE",
   "rights": "UNVERIFIED",
   "counts": {
-    "ANCHORED": 542,
-    "GENERATION_HOLD": 47,
-    "PREFLIGHT_REQUIRED": 120,
+    "ANCHORED": 546,
+    "GENERATION_HOLD": 48,
+    "PREFLIGHT_REQUIRED": 119,
     "EDITORIAL_REPAIR_REQUIRED": 46,
     "GENERATION_OR_EDITORIAL_HOLD": 39,
-    "INDIVIDUAL_PREFLIGHT_REQUIRED": 1344,
+    "INDIVIDUAL_PREFLIGHT_REQUIRED": 1340,
     "SOURCE_CLARIFICATION_HOLD": 1
   },
   "policy": "One primary state per event. Preflight is required before generation. Existing imagery is reviewed first.",
@@ -6162,12 +6162,12 @@
     },
     {
       "eventId": "w14-s4",
-      "state": "PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Stephen opens a route home",
       "sourceDetailSha256": "693384a2fb3325de2f6cdb525f422838ce34b72e6048bedb43c645874adf6e8f",
       "sourceUrl": "https://en.wikipedia.org/wiki/Doctor_Strange_(2016_film)#Plot",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "The corrected study shows a floating spark portal opening toward a courtyard in the snowy mountain setting. Staging is interpretive.",
       "panelStates": [
         {
           "panelId": "w14-s4/1",
@@ -31341,12 +31341,12 @@
     },
     {
       "eventId": "w51.1-6",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Maya returns to Tamaha",
       "sourceDetailSha256": "bc8f9cf97067c9a035bb41194a226d21e6dc6b56324d2059cf6ccae44c209a3e",
       "sourceUrl": "https://en.wikipedia.org/wiki/Echo_(miniseries)#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "A traveler approaches a rural home, matching the source-supported return to Tamaha. Cultural detail and likeness remain unverified.",
       "panelStates": [
         {
           "panelId": "w51.1-6/1",
@@ -31364,7 +31364,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -38493,12 +38493,12 @@
     },
     {
       "eventId": "w58-s2",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "MJ announces her engagement",
       "sourceDetailSha256": "b1cd9a9b983947f7958da2d46f21d469739b6c0d395adbdc40d099aeb1d0b28a",
       "sourceUrl": "https://en.wikipedia.org/wiki/Spider-Man_2#Plot",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "The woman displays a ring while speaking to the photographer at the benefit. Clothing, appearance and setting design are interpretive.",
       "panelStates": [
         {
           "panelId": "w58-s2/1",
@@ -38515,9 +38515,9 @@
       ],
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
-      "preflightWorkOrder": "SOURCE_AND_RESTRICTION_PREFLIGHT",
-      "existingCandidateCount": 0,
-      "associatedPanelCount": 0
+      "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
+      "existingCandidateCount": 1,
+      "associatedPanelCount": 1
     },
     {
       "eventId": "w58-s3",
@@ -40585,12 +40585,12 @@
     },
     {
       "eventId": "w64-9",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "The friends separate",
       "sourceDetailSha256": "ade0b64bb8a60e7707ca7c566d1dd1fec115276936b5ed2a37918f2856f1332f",
       "sourceUrl": "https://en.wikipedia.org/wiki/X-Men:_First_Class#Plot",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "A seated figure watches his companion depart with others, matching the source-supported separation. Appearance and staging remain interpretive.",
       "panelStates": [
         {
           "panelId": "w64-9/1",
@@ -40607,9 +40607,9 @@
       ],
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
-      "preflightWorkOrder": "SOURCE_AND_RESTRICTION_PREFLIGHT",
-      "existingCandidateCount": 0,
-      "associatedPanelCount": 0
+      "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
+      "existingCandidateCount": 1,
+      "associatedPanelCount": 1
     },
     {
       "eventId": "w64-s1",
@@ -41049,7 +41049,7 @@
     },
     {
       "eventId": "w65-s4",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "GENERATION_HOLD",
       "sourceDetail": "Peter gives a child his mask",
       "sourceDetailSha256": "c6ffce23fc11eabfd27eab1fe206367ff92a3157f5b4e336b31e7ecdf6dabf72",
       "sourceUrl": "https://en.wikipedia.org/wiki/The_Amazing_Spider-Man_(film)#Plot",
@@ -41068,12 +41068,7 @@
           "panelId": "w65-s4/3",
           "state": "INDIVIDUAL_PREFLIGHT_REQUIRED"
         }
-      ],
-      "visualPolicyVersion": "R16",
-      "generationAuthorized": false,
-      "preflightWorkOrder": "SOURCE_AND_RESTRICTION_PREFLIGHT",
-      "existingCandidateCount": 0,
-      "associatedPanelCount": 0
+      ]
     },
     {
       "eventId": "w65-s5",
