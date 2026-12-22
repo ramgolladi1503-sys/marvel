@@ -1,0 +1,76 @@
+{
+  "batchId": "R16-EXISTING-ART-REVIEW-92",
+  "reviewedAtUtc": "2026-12-22T19:25:43.833348+00:00",
+  "sourceRevision": "dc3c7bd3c13b78dd15ebcaa47fe4bc5dc1cb5f24",
+  "reviewScope": "Local visual inspection of existing candidates.",
+  "heldCandidates": [
+    {
+      "eventId": "w80.5-s1",
+      "path": "docs/preproduction/cinematic-art/generated-20261215/diorama/w80.5-s1.png",
+      "sha256": "4ab96b31fcb74efff5f617e1b9655c96be27b033b2dad0a76317ce8eb1ddd5fe",
+      "visuallyInspected": true,
+      "decision": "HOLD_VISUAL_MISMATCH",
+      "reason": "The source neighbor is a man; image depicts an older woman."
+    },
+    {
+      "eventId": "w52.4-4",
+      "path": "docs/preproduction/cinematic-art/generated-20261215/diorama/w52.4-4.png",
+      "sha256": "818fbf4312d598a0abc7cafe5b2583a987d0946d8770fa0b28c5a3215c26960b",
+      "visuallyInspected": true,
+      "decision": "HOLD_VISUAL_MISMATCH",
+      "reason": "Image shows a domestic solo performance, while source places the Ballad performance in a recording studio with the coven."
+    },
+    {
+      "eventId": "w52.9-3",
+      "path": "docs/preproduction/cinematic-art/generated-20261215/diorama/w52.9-3.png",
+      "sha256": "89c7f1966b42afb0812dd816b772c1ca27de60fc08f43a7506da075fd89f2411",
+      "visuallyInspected": true,
+      "decision": "HOLD_VISUAL_MISMATCH",
+      "reason": "Image shows a child listening to a woman at the piano; joint creation is not visibly represented."
+    },
+    {
+      "eventId": "w54.1-3",
+      "path": "docs/preproduction/cinematic-art/generated-20261215/diorama/w54.1-3.png",
+      "sha256": "6f530be4c49a79e6d5902cce49476b53043cfdc6ddaf57dccc18ae9cd9c1c175",
+      "visuallyInspected": true,
+      "decision": "HOLD_VISUAL_MISMATCH",
+      "reason": "Image depicts two men, omitting Riri from Parker’s offer."
+    },
+    {
+      "eventId": "w79.5-5",
+      "path": "docs/preproduction/cinematic-art/generated-20261215/diorama/w79.5-5.png",
+      "sha256": "0df7c377cfa20348b2e5b4227844f327b432a9e4f1d134c3220cb8fc94e1c1a7",
+      "visuallyInspected": true,
+      "decision": "HOLD_VISUAL_MISMATCH",
+      "reason": "Image shows a woman receiving a phone message; source identifies Janelle as the person communicating the schedule change."
+    },
+    {
+      "eventId": "w68-s4",
+      "path": "docs/preproduction/cinematic-art/generated-20261215/diorama/w68-s4.png",
+      "sha256": "d438face294a1028bbc08c3b613677cfb9c603240aaaab17db9e4bf6a54195ba",
+      "visuallyInspected": true,
+      "decision": "HOLD_VISUAL_MISMATCH",
+      "reason": "The two figures do not clearly share an identity as younger and older Charles."
+    }
+  ],
+  "acceptedAsProvisionalAnchors": [
+    {
+      "eventId": "w58-s5",
+      "path": "docs/preproduction/cinematic-art/generated-20261215/diorama/w58-s5.png",
+      "sha256": "2885d3837e7752aafb066ce2bdce6a0fa746c7878d45a72bdb73abe9f811e6d5",
+      "visuallyInspected": true,
+      "observation": "A red-haired woman watches a man walk away from her window.",
+      "limits": "Window, rooftop and lighting are interpretive.",
+      "focus": "Hold on the departing figure from her perspective.",
+      "sourceEvidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Spider-Man_2#Plot",
+          "scope": "MJ watches Peter leave in the source contract."
+        }
+      ],
+      "sourceDetailSha256": "ec6586660c428686c795e7f5125983de0589a0e631cb41a501d5941710eda869"
+    }
+  ],
+  "rights": "UNVERIFIED",
+  "approval": "NONE"
+}

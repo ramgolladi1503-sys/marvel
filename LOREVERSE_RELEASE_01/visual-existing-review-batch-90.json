@@ -1,0 +1,59 @@
+{
+  "batchId": "R16-EXISTING-ART-REVIEW-90",
+  "reviewedAtUtc": "2026-12-22T19:16:58.047768+00:00",
+  "sourceRevision": "dc3c7bd3c13b78dd15ebcaa47fe4bc5dc1cb5f24",
+  "reviewScope": "Local visual inspection of existing candidates.",
+  "heldCandidates": [],
+  "acceptedAsProvisionalAnchors": [
+    {
+      "eventId": "w53.5-7",
+      "path": "docs/preproduction/cinematic-art/series/diorama/w53.5-7.png",
+      "sha256": "4ca85f60592a5b512ef56536c2bf2446dd615ec4cb061c528706d4a13516bc7d",
+      "visuallyInspected": true,
+      "observation": "A seated man offers a plate of food across a dinner table.",
+      "limits": "The dining room and gesture are interpretive. Yusuf invites Matt to family dinner.",
+      "focus": "Focus on the offered plate.",
+      "sourceEvidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Daredevil:_Born_Again_season_1#Episodes",
+          "scope": "Yusuf offers dinner in source narrative."
+        }
+      ],
+      "sourceDetailSha256": "6689c66ba3ecbb8e5f8b964cf89ba2ac01a9ff3fd198b97ee0d967a8d1703a72"
+    },
+    {
+      "eventId": "w53.3-4",
+      "path": "docs/preproduction/cinematic-art/series/diorama/w53.3-4.png",
+      "sha256": "2803243818ed2bb360ab48f4075c1562850d08754e120e303842e48a48e1d51f",
+      "visuallyInspected": true,
+      "observation": "A relieved man celebrates with a companion in a courtroom.",
+      "limits": "The source supports Hector’s acquittal; the gestures and courtroom layout are interpretive.",
+      "focus": "Hold on the relieved reaction.",
+      "sourceEvidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Daredevil:_Born_Again_season_1#Episodes",
+          "scope": "Hector wins acquittal in source narrative."
+        }
+      ],
+      "sourceDetailSha256": "02535cb8fd3e7a2417bce576651abf387b5dcd77a96f80995fd3851ecef49bdf"
+    },
+    {
+      "eventId": "w54.1-1",
+      "path": "docs/preproduction/cinematic-art/worlds/diorama/riri-mit-expulsion.png",
+      "sha256": "d324d7941ea06b392e30f4e6365d09e3a93f456013b7805874049ea4229867b4",
+      "visuallyInspected": true,
+      "observation": "A student carrying a box of books faces an academic seated behind a desk.",
+      "limits": "The source supports Riri’s expulsion from MIT. The office and box are interpretive.",
+      "focus": "Focus on the student’s response.",
+      "sourceEvidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ironheart_(miniseries)#Episodes",
+          "scope": "MIT expels Riri in source narrative."
+        }
+      ],
+      "sourceDetailSha256": "0fd90e359251194c0c15a61c7e130016871d8a3a58008df68cd3bbd8dfeea4ac"
+    }
+  ],
+  "rights": "UNVERIFIED",
+  "approval": "NONE"
+}

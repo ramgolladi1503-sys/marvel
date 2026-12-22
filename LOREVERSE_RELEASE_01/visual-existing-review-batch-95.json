@@ -1,0 +1,60 @@
+{
+  "batchId": "R16-EXISTING-ART-REVIEW-95",
+  "reviewedAtUtc": "2026-12-22T19:48:59.793523+00:00",
+  "sourceRevision": "dc3c7bd3c13b78dd15ebcaa47fe4bc5dc1cb5f24",
+  "reviewScope": "Local visual inspection of existing candidates.",
+  "heldCandidates": [
+    {
+      "eventId": "w70-8",
+      "path": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w70-8.png",
+      "sha256": "c7ac31b18e192f4a6fbfbe34dedb8ec56496ddba2abfa1fda2b2f64667104358",
+      "visuallyInspected": true,
+      "decision": "HOLD_VISUAL_MISMATCH",
+      "reason": "The source reunion includes Vanessa seeing Wade’s changed appearance; image shows an unscarred man."
+    },
+    {
+      "eventId": "w74-1",
+      "path": "docs/preproduction/cinematic-art/worlds/diorama/eddie-investigates-office.png",
+      "sha256": "0ba199238a3d8acd98fffdbd0f0a43dcf3633af9f7700128218e661a262fd3aa",
+      "visuallyInspected": true,
+      "decision": "HOLD_VISUAL_MISMATCH",
+      "reason": "The portrait and investigator scene do not establish Drake’s identity; the pictured person differs materially from the character."
+    },
+    {
+      "eventId": "w69-1",
+      "path": "docs/preproduction/cinematic-art/worlds/diorama/young-scientists-cross-dimensions.png",
+      "sha256": "ce751926c9535831a9ae5616f19c79d168f5aa066e7e1799fec5b4eb9d03966c",
+      "visuallyInspected": true,
+      "decision": "HOLD_VISUAL_MISMATCH",
+      "reason": "The scientists stand before a portal; the source crossing is not shown."
+    },
+    {
+      "eventId": "w44.3-7",
+      "path": "docs/preproduction/cinematic-art/series/diorama/w44.3-7.png",
+      "sha256": "1fdd651ca50c99fe7803f9eb5519fcfdbafedc2ee33b236e1f2ee3f74cd71a35",
+      "visuallyInspected": true,
+      "decision": "HOLD_VISUAL_MISMATCH",
+      "reason": "Source describes Sana contacting Kamala remotely; image shows an in-person family gathering."
+    }
+  ],
+  "acceptedAsProvisionalAnchors": [
+    {
+      "eventId": "w53.5-s1",
+      "path": "docs/preproduction/cinematic-art/series/diorama/w53.5-s1.png",
+      "sha256": "4e2afbe0ee94f520b2004870ce15e24f2e0420601ab2f40d5120201895f87c2c",
+      "visuallyInspected": true,
+      "observation": "A man speaks across an office desk with a seated man wearing red glasses and holding a cane.",
+      "limits": "The source identifies Yusuf meeting Matt. Office and gestures are interpretive.",
+      "focus": "Hold the meeting across the desk.",
+      "sourceEvidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Daredevil:_Born_Again_season_1#Episodes",
+          "scope": "Yusuf meets Matt in the episode narrative."
+        }
+      ],
+      "sourceDetailSha256": "db030cab0e85817d6e810b2732395de7045e5e34fea3d20569b15af58f51dc82"
+    }
+  ],
+  "rights": "UNVERIFIED",
+  "approval": "NONE"
+}

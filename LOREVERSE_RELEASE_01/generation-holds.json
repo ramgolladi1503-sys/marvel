@@ -428,5 +428,13 @@
     "reason": "Image provider rejected the output with HTTP 400 moderation_blocked. No image returned. Do not retry or reframe this event.",
     "providerRequestId": "bcfcad45-8717-4d55-bf34-af4d391a8c37",
     "approval": "NONE"
+  },
+  {
+    "eventId": "w47-2",
+    "recordedAtUtc": "2026-12-22T19:23:34.165436+00:00",
+    "status": "GENERATION_HOLD",
+    "reason": "Provider returned HTTP 400 moderation_blocked at output. No image returned. Do not retry or reframe generation for this event.",
+    "providerRequestId": "1a7901de-0dde-4215-939d-8ead628c5050",
+    "approval": "NONE"
   }
 ]

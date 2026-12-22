@@ -37,18 +37,17 @@ def main():
     states = {r['eventId']: r['state'] for r in queue['events']}
     assert set(states) == set(events)
     assert dict(collections.Counter(states.values())) == queue['counts']
-    # Two events acquired hard provider SAFETY_NO_RETRY holds during R16 preflight.
-    # Locally verified R16 anchors leave the open preflight queue.
+    # Verified anchors and subsequent hard holds leave the open queue.
     r16_open = set(r16['events']) - {
         eid for eid, row in anchors['events'].items()
         if row.get('decision') == 'ANCHOR_VERIFIED_INTERPRETIVE'
-    }
+    } - holds
     assert 'w1-3' not in r16['events']
     assert states['w1-3'] == 'GENERATION_HOLD'
     assert queue['counts'].get(INDIVIDUAL_PREFLIGHT) == len(r16_open)
     assert states['w33-s3'] == SOURCE_CLARIFICATION
     for eid in r16['events']:
-        assert states[eid] in ('ANCHORED', INDIVIDUAL_PREFLIGHT)
+        assert states[eid] in ('ANCHORED', INDIVIDUAL_PREFLIGHT, 'GENERATION_HOLD')
         row = next(r for r in queue['events'] if r['eventId'] == eid)
         assert row.get('generationAuthorized') is False
     for eid in (set(blocked) | holds) & set(r16['events']):

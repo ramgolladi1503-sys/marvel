@@ -1,0 +1,52 @@
+{
+  "batchId": "R16-EXISTING-ART-REVIEW-93",
+  "reviewedAtUtc": "2026-12-22T19:42:11.913107+00:00",
+  "sourceRevision": "dc3c7bd3c13b78dd15ebcaa47fe4bc5dc1cb5f24",
+  "reviewScope": "Local visual inspection of existing candidates.",
+  "heldCandidates": [
+    {
+      "eventId": "w81-5",
+      "path": "docs/preproduction/cinematic-art/generated-20261215/diorama/w81-5.png",
+      "sha256": "1775e7c680e72d8b33ab113d662f0d2881261bf5cc6a10c79ff2f47db5eb9840",
+      "visuallyInspected": true,
+      "decision": "HOLD_VISUAL_MISMATCH",
+      "reason": "Source specifies Charli gives Frank a paper rose; image shows an adult woman offering a real rose."
+    },
+    {
+      "eventId": "w51.5-2",
+      "path": "docs/preproduction/cinematic-art/series/diorama/w51.5-2.png",
+      "sha256": "02fe276b56e576eeda827073d90d8cb750f6157af94dd4ab024c8cf5e9697323",
+      "visuallyInspected": true,
+      "decision": "HOLD_VISUAL_MISMATCH",
+      "reason": "Domestic family welcome does not establish the source gathering at the Choctaw powwow."
+    },
+    {
+      "eventId": "w42.3-6",
+      "path": "docs/preproduction/cinematic-art/series/diorama/w42.3-6.png",
+      "sha256": "352a0f183ee48d3673b2b9c199ac77b31f95208a00381308b0f7462cdb358d9b",
+      "visuallyInspected": true,
+      "decision": "HOLD_VISUAL_MISMATCH",
+      "reason": "A phone exchange does not establish Kate helping Clint hear; prior review also held this image."
+    }
+  ],
+  "acceptedAsProvisionalAnchors": [
+    {
+      "eventId": "w43.2-3",
+      "path": "docs/preproduction/cinematic-art/series/diorama/w43.2-3.png",
+      "sha256": "a68cff703a13abf376043c1239f5ca0a2134e38b13499fbcb6c55eb0257da5f2",
+      "visuallyInspected": true,
+      "observation": "A woman finds a surprised man in an open doorway.",
+      "limits": "Doorway, clothing and expressions are interpretive. The source identifies Layla finding Steven/Spector.",
+      "focus": "Hold on Layla and the man she has found.",
+      "sourceEvidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Moon_Knight_(miniseries)#Episodes",
+          "scope": "Episode 3 identifies Layla finding Spector, whose body Steven shares."
+        }
+      ],
+      "sourceDetailSha256": "868cabc03136cf2317d321ccfb5d3c78a33571c36c3e59d82861eef48da4f8ae"
+    }
+  ],
+  "rights": "UNVERIFIED",
+  "approval": "NONE"
+}

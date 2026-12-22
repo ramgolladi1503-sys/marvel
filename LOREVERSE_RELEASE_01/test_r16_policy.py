@@ -30,7 +30,7 @@ class R16PolicyTests(unittest.TestCase):
             if row.get('source', {}).get('visible_set_policy', '').startswith(
                 'Neutral production slate only')
         } - self.blocked - self.generation_holds
-        self.assertEqual(set(self.policy['events']), expected)
+        self.assertEqual(set(self.policy['events']) - self.generation_holds, expected)
         self.assertNotIn('w1-3', self.policy['events'])
         self.assertNotIn('w2-5', self.policy['events'])
         self.assertNotIn('w2-10', self.policy['events'])
@@ -50,6 +50,13 @@ class R16PolicyTests(unittest.TestCase):
         self.assertFalse(can_preflight('w1-3', self.policy,
                                        set(), self.generation_holds))
         self.assertTrue(can_preflight(event_id, self.policy, set(), set()))
+
+    def test_new_hold_preserves_historical_overlay(self):
+        event_id = next(iter(self.policy['events']))
+        holds = self.blocked | self.generation_holds | {event_id}
+        validate_policy(self.policy, self.contracts,
+                        hashlib.sha256(self.r15_path.read_bytes()).hexdigest(), holds)
+        self.assertFalse(can_preflight(event_id, self.policy, set(), holds))
 
     def test_stale_r15_or_expanded_scope_fails_closed(self):
         stale = dict(self.policy, r15ContractsSha256='0' * 64)

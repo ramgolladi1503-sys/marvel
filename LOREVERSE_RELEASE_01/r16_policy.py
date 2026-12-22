@@ -29,8 +29,10 @@ def validate_policy(policy: dict, contracts: dict, r15_sha256: str,
         if row.get("source", {}).get("visible_set_policy", "").startswith(
             "Neutral production slate only")
     }
-    expected -= provider_holds or set()
-    if set(entries) != expected:
+    # The versioned overlay is historical. New provider holds may apply to
+    # existing entries without rewriting it. Eligibility still checks holds.
+    holds = provider_holds or set()
+    if set(entries) - expected or expected - set(entries) - holds:
         raise ValueError("R16 event overlay does not exactly match R15 neutral-slate scope")
     for eid, row in entries.items():
         if row.get("classification") != INDIVIDUAL_PREFLIGHT:

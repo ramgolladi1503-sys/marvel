@@ -206,6 +206,14 @@ try{
     await evaluate(`(()=>{const p=data.paths.find(p=>p.eventIds.includes('${id}'));selectPath(p.id,p.recapEventIds.includes('${id}')?'recap':'observation','${id}');for(const label of ['Open this story path','Enable private production study']){const b=[...document.querySelectorAll('#scene button')].find(b=>b.textContent===label);if(b)b.click()}})()`);
     await until(`document.querySelector('#scene h2')?.textContent==='${id}'`);
     const expectedImage=await evaluate(`anchorIndex.events['${id}'].image`);
+    await evaluate(`[...document.querySelectorAll('#scene img')].find(i=>i.src.endsWith('${expectedImage}'))?.scrollIntoView({block:'center'})`);
+    await until(`[...document.querySelectorAll('#scene img')].some(i=>i.complete&&i.naturalWidth>0&&i.src.endsWith('${expectedImage}'))`);
+  }
+  for(const id of ['w53.5-7','w53.3-4','w54.1-1','w75-3','w77-6','w70-2','w58-s5','w43.2-3','what1.7-2','w44.3-6','w44.3-2','what1.7-1','w53.5-s1','w54.6-2']){
+    await evaluate(`(()=>{const p=data.paths.find(p=>p.eventIds.includes('${id}'));selectPath(p.id,p.recapEventIds.includes('${id}')?'recap':'observation','${id}');for(const label of ['Open this story path','Enable private production study']){const b=[...document.querySelectorAll('#scene button')].find(b=>b.textContent===label);if(b)b.click()}})()`);
+    await until(`document.querySelector('#scene h2')?.textContent==='${id}'`);
+    const expectedImage=await evaluate(`anchorIndex.events['${id}'].image`);
+    await evaluate(`[...document.querySelectorAll('#scene img')].find(i=>i.src.endsWith('${expectedImage}'))?.scrollIntoView({block:'center'})`);
     await until(`[...document.querySelectorAll('#scene img')].some(i=>i.complete&&i.naturalWidth>0&&i.src.endsWith('${expectedImage}'))`);
   }
   checks.newVisualAnchorsDisplayed=true;

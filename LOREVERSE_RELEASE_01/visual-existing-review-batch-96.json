@@ -1,0 +1,27 @@
+{
+  "batchId": "R16-EXISTING-ART-REVIEW-96",
+  "reviewedAtUtc": "2026-12-22T19:52:54.720828+00:00",
+  "sourceRevision": "dc3c7bd3c13b78dd15ebcaa47fe4bc5dc1cb5f24",
+  "reviewScope": "Local visual inspection of existing candidates.",
+  "heldCandidates": [
+    {
+      "eventId": "w79.1-5",
+      "path": "docs/preproduction/cinematic-art/series/diorama/w79.1-5.png",
+      "sha256": "8fc690757382868c9e60253211d970c3a1feca5d66c6899cc939064bd6b14d53",
+      "visuallyInspected": true,
+      "decision": "HOLD_VISUAL_MISMATCH",
+      "reason": "A man on the phone is shown, but the image does not establish the other party as Cleary."
+    },
+    {
+      "eventId": "w79.4-2",
+      "path": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w79.4-2.png",
+      "sha256": "13e5beb05eef76e01e78c1f60852d525a627874bbe83d4253c2c569c8ea669ca",
+      "visuallyInspected": true,
+      "decision": "HOLD_VISUAL_MISMATCH",
+      "reason": "The red-carpet figure does not match the source character DeMarr; the scene is only a generic celebrity reception."
+    }
+  ],
+  "acceptedAsProvisionalAnchors": [],
+  "rights": "UNVERIFIED",
+  "approval": "NONE"
+}
