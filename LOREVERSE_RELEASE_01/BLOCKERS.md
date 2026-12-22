@@ -5753,10 +5753,11 @@ Source page 76 · Harrow demands the scarab
 - NO_ELIGIBLE_SCENE_ART — R16 individual preflight required; no artwork has been generated or accepted.
 - Next action — Confirm the central beat from the cited source, check safety, rights and exact-asset exclusions, then document creative staging as interpretive before generation or mapping.
 
-## w43.1-3 · BLOCKED
+## w43.1-3 · PARTIAL
 Source page 76 · Steven loses time
 - INDIVIDUAL_PREFLIGHT_REQUIRED — R16 permits interpretive staging; this event still requires individual source, safety, rights and editorial preflight. Generation is not authorized by this classification.
-- NO_ELIGIBLE_SCENE_ART — R16 individual preflight required; no artwork has been generated or accepted.
+- SOURCE_AND_RIGHTS_REVIEW — Held image. Source fidelity, likeness and rights require review.
+- PANEL_ASSOCIATION_GAP — Not all three slots have an eligible image.
 - Next action — Confirm the central beat from the cited source, check safety, rights and exact-asset exclusions, then document creative staging as interpretive before generation or mapping.
 
 ## w43.1-4 · PARTIAL
@@ -10797,7 +10798,7 @@ Source page 164 · Simon pursues a remake
 - SOURCE_AND_RIGHTS_REVIEW — Held image. Source fidelity, likeness and rights require review.
 - Next action — Confirm the central beat from the cited source, check safety, rights and exact-asset exclusions, then document creative staging as interpretive before generation or mapping.
 
-## w79.1-3 · BLOCKED
+## w79.1-3 · PARTIAL
 Source page 164 · Trevor meets Simon
 - INDIVIDUAL_PREFLIGHT_REQUIRED — R16 permits interpretive staging; this event still requires individual source, safety, rights and editorial preflight. Generation is not authorized by this classification.
 - SOURCE_AND_RIGHTS_REVIEW — Held image. Source fidelity, likeness and rights require review.
@@ -10862,7 +10863,7 @@ Source page 165 · Trevor helps frame a performance
 - SOURCE_AND_RIGHTS_REVIEW — Held image. Source fidelity, likeness and rights require review.
 - Next action — Review the held image against the source requirements and clear rights before approval.
 
-## w79.3-1 · BLOCKED
+## w79.3-1 · PARTIAL
 Source page 166 · Trevor visits Simon’s family
 - INDIVIDUAL_PREFLIGHT_REQUIRED — R16 permits interpretive staging; this event still requires individual source, safety, rights and editorial preflight. Generation is not authorized by this classification.
 - SOURCE_AND_RIGHTS_REVIEW — Held image. Source fidelity, likeness and rights require review.
@@ -10881,7 +10882,7 @@ Source page 166 · Trevor destroys a recording
 - NO_ELIGIBLE_SCENE_ART — R16 individual preflight required; no artwork has been generated or accepted.
 - Next action — Confirm the central beat from the cited source, check safety, rights and exact-asset exclusions, then document creative staging as interpretive before generation or mapping.
 
-## w79.3-4 · BLOCKED
+## w79.3-4 · PARTIAL
 Source page 166 · Janelle calls
 - INDIVIDUAL_PREFLIGHT_REQUIRED — R16 permits interpretive staging; this event still requires individual source, safety, rights and editorial preflight. Generation is not authorized by this classification.
 - SOURCE_AND_RIGHTS_REVIEW — Held image. Source fidelity, likeness and rights require review.

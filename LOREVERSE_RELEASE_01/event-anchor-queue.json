@@ -1,18 +1,18 @@
 {
-  "indexSha256": "13f163cf52f5a821718773d774c4c99f19b27f94bf2723c80d3a8f5363c5cbfe",
-  "sourceRevision": "7cef96527ee4323b88627482c14d818e7d1bdcea",
+  "indexSha256": "761384efdc2f8f345877e19fab0b495ca1f264c7b8b92b0e839eacc5c116608b",
+  "sourceRevision": "3b77066d16280fbc5319c6d337115477381f1a2a",
   "totalEvents": 2139,
-  "anchoredEvents": 546,
-  "distinctAnchorImages": 546,
+  "anchoredEvents": 554,
+  "distinctAnchorImages": 554,
   "approval": "NONE",
   "rights": "UNVERIFIED",
   "counts": {
-    "ANCHORED": 546,
+    "ANCHORED": 554,
     "GENERATION_HOLD": 48,
     "PREFLIGHT_REQUIRED": 119,
     "EDITORIAL_REPAIR_REQUIRED": 46,
     "GENERATION_OR_EDITORIAL_HOLD": 39,
-    "INDIVIDUAL_PREFLIGHT_REQUIRED": 1340,
+    "INDIVIDUAL_PREFLIGHT_REQUIRED": 1332,
     "SOURCE_CLARIFICATION_HOLD": 1
   },
   "policy": "One primary state per event. Preflight is required before generation. Existing imagery is reviewed first.",
@@ -19649,12 +19649,12 @@
     },
     {
       "eventId": "w40.1-4",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Sarah struggles to finance the boat",
       "sourceDetailSha256": "2dd9206aad915d136db563f6699db5fc4cd68ec6d6676f091297e11913c6da31",
       "sourceUrl": "https://en.wikipedia.org/wiki/The_Falcon_and_the_Winter_Soldier#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "A woman studies paperwork at a dockside table beside a moored fishing boat. The source supports Sarah struggling to finance the boat. Dockside setting, paperwork and appearance are interpretive. Rights and likeness unverified.",
       "panelStates": [
         {
           "panelId": "w40.1-4/1",
@@ -19672,7 +19672,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -23626,9 +23626,9 @@
       ],
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
-      "preflightWorkOrder": "SOURCE_AND_RESTRICTION_PREFLIGHT",
-      "existingCandidateCount": 0,
-      "associatedPanelCount": 0
+      "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
+      "existingCandidateCount": 1,
+      "associatedPanelCount": 1
     },
     {
       "eventId": "w43.1-4",
@@ -45873,12 +45873,12 @@
     },
     {
       "eventId": "w79.1-3",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Trevor meets Simon",
       "sourceDetailSha256": "e480fd276a0f28a5b8844f8f278f152793450fa74481e4be0bd9444de02d58f2",
       "sourceUrl": "https://en.wikipedia.org/wiki/Wonder_Man_(miniseries)#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Two men greet each other with a clasped handshake. Trevor meets Simon. The handshake and room are interpretive.",
       "panelStates": [
         {
           "panelId": "w79.1-3/1",
@@ -45896,17 +45896,17 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
-      "associatedPanelCount": 0
+      "existingCandidateCount": 2,
+      "associatedPanelCount": 1
     },
     {
       "eventId": "w79.1-4",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "The two discuss auditions",
       "sourceDetailSha256": "f13de49ec6e4d519de4d43a5046935261aace9043ac89ca1ead52a48f6898677",
       "sourceUrl": "https://en.wikipedia.org/wiki/Wonder_Man_(miniseries)#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Two men sit across a café table in conversation, with papers between them. The source describes Trevor advising Simon on his audition. Café, papers and appearance are interpretive.",
       "panelStates": [
         {
           "panelId": "w79.1-4/1",
@@ -45924,7 +45924,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -46008,12 +46008,12 @@
     },
     {
       "eventId": "w79.2-1",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Simon struggles with an audition tape",
       "sourceDetailSha256": "ce6e44a9f6e130f8c17812636b6e61d4e9ac5435ea4a303a287104588edb4537",
       "sourceUrl": "https://en.wikipedia.org/wiki/Wonder_Man_(miniseries)#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "A seated actor looks uncertain while holding a script before a recording camera and lights. The source describes Simon struggling to film a self-tape. The room, posture and appearance are interpretive.",
       "panelStates": [
         {
           "panelId": "w79.2-1/1",
@@ -46031,17 +46031,17 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 2,
+      "existingCandidateCount": 3,
       "associatedPanelCount": 3
     },
     {
       "eventId": "w79.2-2",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Trevor coaches Simon",
       "sourceDetailSha256": "0e64d4b763b4ba9c27e3facdb96d10fe34b3b54851d15477f0b95da1e3e4465f",
       "sourceUrl": "https://en.wikipedia.org/wiki/Wonder_Man_(miniseries)#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "An older actor gestures advice to a younger actor holding a script beside a camera. Trevor helps Simon with the audition. The room and gestures are interpretive.",
       "panelStates": [
         {
           "panelId": "w79.2-2/1",
@@ -46059,17 +46059,17 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
       "eventId": "w79.2-3",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "The partners finish a take",
       "sourceDetailSha256": "e39bdcb8b7ffb8f5e8b9149ccc7c295daaff49be05835cd2eb3bc8f62921e3b3",
       "sourceUrl": "https://en.wikipedia.org/wiki/Wonder_Man_(miniseries)#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Two actors smile beside a recording camera, one applauding the other. The pair finish a successful take. The applause and room are interpretive.",
       "panelStates": [
         {
           "panelId": "w79.2-3/1",
@@ -46087,7 +46087,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -46171,12 +46171,12 @@
     },
     {
       "eventId": "w79.3-1",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Trevor visits Simon’s family",
       "sourceDetailSha256": "770a18e8b7c8ffd52eb37c84ef2b114349795256bfdb899ab60e6d1c28924fa2",
       "sourceUrl": "https://en.wikipedia.org/wiki/Wonder_Man_(miniseries)#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "An older visitor and a younger man extend their arms in greeting before a family group. The source describes Trevor accompanying Simon to his mother’s birthday and meeting relatives. The room and greeting are interpretive.",
       "panelStates": [
         {
           "panelId": "w79.3-1/1",
@@ -46194,8 +46194,8 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 2,
-      "associatedPanelCount": 0
+      "existingCandidateCount": 3,
+      "associatedPanelCount": 1
     },
     {
       "eventId": "w79.3-2",
@@ -46255,12 +46255,12 @@
     },
     {
       "eventId": "w79.3-4",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Janelle calls",
       "sourceDetailSha256": "d420fd26830f83dff7c2d5df423b1bab47cb50e35d82c239ee837d3fa8355012",
       "sourceUrl": "https://en.wikipedia.org/wiki/Wonder_Man_(miniseries)#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "A smiling man answers a phone at a table. Janelle calls Simon with the callback news. The image shows the recipient; the room and reaction are interpretive.",
       "panelStates": [
         {
           "panelId": "w79.3-4/1",
@@ -46278,8 +46278,8 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
-      "associatedPanelCount": 0
+      "existingCandidateCount": 2,
+      "associatedPanelCount": 1
     },
     {
       "eventId": "w79.3-5",

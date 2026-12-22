@@ -990,3 +990,9 @@ A two-prompt parallel generation call for `w23-8` and `w49.4-5` returned an outp
 - Coverage 542 → 546 distinct provisional anchors and 2,731 → 2,734 active panel associations. Four distinct beats added. Generated accepted: `w64-9`, `w14-s4`, `w58-s2`. Existing art accepted: `w51.1-6`. Its panel positions already existed.
 - The first `w14-s4` study was rejected for a permanent arch and preserved. `w65-s4` received a provider moderation block and is recorded SAFETY_NO_RETRY. Do not retry. Rights UNVERIFIED and founder approval NONE.
 - Release and anchor checks passed, release validation zero errors, browser validation PASS across 205 paths and 399 production gates. Free disk approximately 13 GiB.
+
+## R16 Wonder Man and field checkpoint · 2026-12-22T18:37:41.001676+00:00
+
+- Coverage 546 → 554 distinct provisional event anchors and 2,734 → 2,738 active panel associations. Eight distinct beats added, seven existing images and one generated image. The four new panel associations do not establish additional distinct beats.
+- Generated `w43.1-3`. Existing artwork accepted for `w40.1-4`, `w79.1-4`, `w79.2-1`, `w79.3-1`, `w79.1-3`, `w79.2-2`, `w79.2-3`, `w79.3-4`. Held `w58-2`, `w65-1`, `w79.3-5` for unclear or mismatched actions. Original alternatives remain comparison-only.
+- Anchor and release checks passed with zero errors. Browser PASS across 205 paths and 408 production gates. Measured 583 seconds from first new reservation to checkpoint, 49.4 anchors/hour over that window. Rights UNVERIFIED, founder approval NONE. Free disk approximately 13 GiB. No push.
