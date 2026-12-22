@@ -1,18 +1,18 @@
 {
-  "indexSha256": "4914c4bc5e907f8c8401fa6b245603bba7a75c14da93e24b1639e44d5ca98136",
-  "sourceRevision": "8dc76f4d2da17b32466fc78ccdf5ded34ec61b97",
+  "indexSha256": "2c39d404ca08077e499ca55ed9f332efdac8626c01df7d49e912238933e100e4",
+  "sourceRevision": "d2138968fb924c8cbde08757907f891af07e0b62",
   "totalEvents": 2139,
-  "anchoredEvents": 523,
-  "distinctAnchorImages": 523,
+  "anchoredEvents": 526,
+  "distinctAnchorImages": 526,
   "approval": "NONE",
   "rights": "UNVERIFIED",
   "counts": {
-    "ANCHORED": 523,
+    "ANCHORED": 526,
     "GENERATION_HOLD": 46,
     "PREFLIGHT_REQUIRED": 125,
     "EDITORIAL_REPAIR_REQUIRED": 46,
     "GENERATION_OR_EDITORIAL_HOLD": 39,
-    "INDIVIDUAL_PREFLIGHT_REQUIRED": 1359,
+    "INDIVIDUAL_PREFLIGHT_REQUIRED": 1356,
     "SOURCE_CLARIFICATION_HOLD": 1
   },
   "policy": "One primary state per event. Preflight is required before generation. Existing imagery is reviewed first.",
@@ -9085,12 +9085,12 @@
     },
     {
       "eventId": "w21-4",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Maria identifies Carol",
       "sourceDetailSha256": "c4f130609fcdcf74b5592bc2dabc7073db0514ce399f527d935266dbf295a5b7",
       "sourceUrl": "https://en.wikipedia.org/wiki/Captain_Marvel_(film)#Plot",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Locally reviewed existing image represents the source-supported beat: Two women meet warmly in a lived-in home interior, communicating Maria recognizing and welcoming Carol. Exact staging remains interpretive; rights and likeness unverified; founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w21-4/1",
@@ -9108,7 +9108,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -9197,12 +9197,12 @@
     },
     {
       "eventId": "w21-8",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Carol removes the inhibitor",
       "sourceDetailSha256": "3498d3ba589e7ec53469f3533b9416c82fd31986c9d86d4f18ebaece598c27d2",
       "sourceUrl": "https://en.wikipedia.org/wiki/Captain_Marvel_(film)#Plot",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Locally reviewed existing image represents the source-supported beat: A blonde woman in a red-and-blue suit reaches to remove a small device from her neck, clearly communicating removal of an inhibitor. Exact staging remains interpretive; rights and likeness unverified; founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w21-8/1",
@@ -9220,7 +9220,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -10363,12 +10363,12 @@
     },
     {
       "eventId": "w23-s7",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "MJ and Peter reunite",
       "sourceDetailSha256": "4ffdd7ddeeb23b9ff9593b0635bd5b640eb68c9b15deb80a3407f86989da5f62",
       "sourceUrl": "https://en.wikipedia.org/wiki/Spider-Man:_Far_From_Home#Plot",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Locally reviewed existing image represents the source-supported beat: A young woman and man face each other with relaxed smiles on an urban pedestrian bridge, communicating a reunion and new relationship. Exact staging remains interpretive; rights and likeness unverified; founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w23-s7/1",
@@ -10386,7 +10386,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {

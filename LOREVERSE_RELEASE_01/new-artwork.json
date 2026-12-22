@@ -23835,5 +23835,377 @@
       "originalStatus": "HOLD_SOURCE_FIDELITY_REVIEW"
     },
     "reviewDecision": "ACCEPT_PROVISIONAL_ANCHOR"
+  },
+  {
+    "eventId": "w21-4",
+    "path": "docs/preproduction/cinematic-art/generated-20261215/diorama/w21-4.png",
+    "sha256": "3e48df3d22cebbe20b31a69ba0e1c30300aa9a846437c646765349e199764a0a",
+    "origin": "EXISTING_AI_GENERATED_HELD_STUDY",
+    "tool": "See original provenance",
+    "existingProvenance": {
+      "path": "cinematic/reviewed-art.json",
+      "sha256": "220198c11ca6d3f5d7d252c6824a4a8e676ccce8f9541fa533e314ee8355746a",
+      "sourceImageSha256": "3e48df3d22cebbe20b31a69ba0e1c30300aa9a846437c646765349e199764a0a",
+      "recordedImageHash": "3e48df3d22cebbe20b31a69ba0e1c30300aa9a846437c646765349e199764a0a",
+      "originalStatus": "HOLD_SOURCE_FIDELITY_REVIEW",
+      "generationTimestamp": "NOT_RECORDED"
+    },
+    "sourceDetail": "Maria identifies Carol",
+    "sourceDetailSha256": "c4f130609fcdcf74b5592bc2dabc7073db0514ce399f527d935266dbf295a5b7",
+    "sourcePolicy": "Neutral production slate only; no location geometry or camera path asserted.",
+    "sourceEvidence": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Captain_Marvel_(film)#Plot",
+        "scope": "The plot summary states that Maria Rambeau and Monica reveal that Vers is Carol Danvers and that Carol was like family to them. Visual setting, face, clothing, pose and lighting remain interpretive.",
+        "sourceDetailSha256": "c4f130609fcdcf74b5592bc2dabc7073db0514ce399f527d935266dbf295a5b7",
+        "sourceContract": "data/R15_scene_contracts.json"
+      }
+    ],
+    "sourceNote": "R15 source beat: Maria identifies Carol. R16 interpretive staging only; no exact frame or set claim.",
+    "visualPolicyVersion": "R16",
+    "visualStatus": "PROVISIONAL_INTERPRETIVE_ART",
+    "interpretiveDetails": [
+      "Environment geometry",
+      "Lighting and atmosphere",
+      "Camera position and framing",
+      "Character positioning and expressions",
+      "Nonessential props and diorama composition"
+    ],
+    "preflight": {
+      "status": "PASS_FOR_PROVISIONAL_INTERPRETIVE_ART",
+      "visualPolicyVersion": "R16",
+      "sourceDetailSha256": "c4f130609fcdcf74b5592bc2dabc7073db0514ce399f527d935266dbf295a5b7",
+      "centralBeat": "Maria identifies Carol",
+      "sourceEvidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Captain_Marvel_(film)#Plot",
+          "scope": "The plot summary states that Maria Rambeau and Monica reveal that Vers is Carol Danvers and that Carol was like family to them. Visual setting, face, clothing, pose and lighting remain interpretive.",
+          "sourceDetailSha256": "c4f130609fcdcf74b5592bc2dabc7073db0514ce399f527d935266dbf295a5b7",
+          "sourceContract": "data/R15_scene_contracts.json"
+        }
+      ],
+      "restrictionsChecked": [
+        "Event is in authoritative map and R16 contract",
+        "No provider safety hold or SAFETY_NO_RETRY record",
+        "No source-audit exception or unresolved clarification",
+        "Source image SHA matches release and sealed provenance",
+        "No exact-asset exclusion, rejected-art record or blocked-art policy match",
+        "No flag, logo, readable text, weapon or graphic injury observed"
+      ],
+      "interpretiveStaging": [
+        "Environment geometry",
+        "Lighting and atmosphere",
+        "Camera position and framing",
+        "Character positioning and expressions",
+        "Nonessential props and diorama composition"
+      ],
+      "generationAuthorized": false,
+      "sourcePolicyVersion": "R16"
+    },
+    "visualReview": {
+      "decision": "ACCEPT_PROVISIONAL_ANCHOR",
+      "visuallyInspected": true,
+      "reviewedAtUtc": "2026-12-21T22:43:55.996693+00:00",
+      "observation": "Two women meet warmly in a lived-in home interior, communicating Maria recognizing and welcoming Carol.",
+      "limits": "The source supports Maria and Monica revealing Carol’s identity and their prior closeness. Home layout, poses, clothing and lighting are interpretive. No flag, logo, readable text, weapon or graphic injury is visible; likeness and rights remain unverified."
+    },
+    "approval": "NONE",
+    "rights": "UNVERIFIED",
+    "previewMode": "PRODUCTION_ONLY",
+    "activePanelIds": [
+      "w21-4/1",
+      "w21-4/2",
+      "w21-4/3"
+    ],
+    "cameraFocus": "One central beat; remaining frames are crops/holds of this image.",
+    "frames": [
+      {
+        "id": "w21-4/1",
+        "path": "docs/preproduction/cinematic-panels/w21-4/establish.webp",
+        "sha256": "b1bb49b677086f7707378e447d8a87470b9d0481b062b50392c86649950cb7f9",
+        "crop": [
+          0,
+          0,
+          1536,
+          1024
+        ]
+      },
+      {
+        "id": "w21-4/2",
+        "path": "docs/preproduction/cinematic-panels/w21-4/approach.webp",
+        "sha256": "96f957cc72f9f0a7aeecd112a4fd17b597f864a5753ddd86ce6d98f191ad50c8",
+        "crop": [
+          70,
+          46,
+          1466,
+          977
+        ]
+      },
+      {
+        "id": "w21-4/3",
+        "path": "docs/preproduction/cinematic-panels/w21-4/hold.webp",
+        "sha256": "9ffe285e17d08880a51d8a8d52ccf7f58b2acf84c68297d05b215a8fab7a1321",
+        "crop": [
+          144,
+          96,
+          1393,
+          929
+        ]
+      }
+    ],
+    "sourceAsset": {
+      "path": "docs/preproduction/cinematic-art/generated-20261215/diorama/w21-4.png",
+      "sha256": "3e48df3d22cebbe20b31a69ba0e1c30300aa9a846437c646765349e199764a0a",
+      "originalStatus": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    "reviewDecision": "ACCEPT_PROVISIONAL_ANCHOR"
+  },
+  {
+    "eventId": "w21-8",
+    "path": "docs/preproduction/cinematic-art/generated-20261215/diorama/w21-8.png",
+    "sha256": "dcc3a51cec03d722942d9438b53bf01cf0f7421846d6a43eb61c57e9ebb74ef7",
+    "origin": "EXISTING_AI_GENERATED_HELD_STUDY",
+    "tool": "See original provenance",
+    "existingProvenance": {
+      "path": "cinematic/reviewed-art.json",
+      "sha256": "220198c11ca6d3f5d7d252c6824a4a8e676ccce8f9541fa533e314ee8355746a",
+      "sourceImageSha256": "dcc3a51cec03d722942d9438b53bf01cf0f7421846d6a43eb61c57e9ebb74ef7",
+      "recordedImageHash": "dcc3a51cec03d722942d9438b53bf01cf0f7421846d6a43eb61c57e9ebb74ef7",
+      "originalStatus": "HOLD_SOURCE_FIDELITY_REVIEW",
+      "generationTimestamp": "NOT_RECORDED"
+    },
+    "sourceDetail": "Carol removes the inhibitor",
+    "sourceDetailSha256": "3498d3ba589e7ec53469f3533b9416c82fd31986c9d86d4f18ebaece598c27d2",
+    "sourcePolicy": "Neutral production slate only; no location geometry or camera path asserted.",
+    "sourceEvidence": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Captain_Marvel_(film)#Plot",
+        "scope": "The plot summary states that Danvers removes a Kree implant that had been suppressing her powers. Visual setting, face, clothing, pose and lighting remain interpretive.",
+        "sourceDetailSha256": "3498d3ba589e7ec53469f3533b9416c82fd31986c9d86d4f18ebaece598c27d2",
+        "sourceContract": "data/R15_scene_contracts.json"
+      }
+    ],
+    "sourceNote": "R15 source beat: Carol removes the inhibitor. R16 interpretive staging only; no exact frame or set claim.",
+    "visualPolicyVersion": "R16",
+    "visualStatus": "PROVISIONAL_INTERPRETIVE_ART",
+    "interpretiveDetails": [
+      "Environment geometry",
+      "Lighting and atmosphere",
+      "Camera position and framing",
+      "Character positioning and expressions",
+      "Nonessential props and diorama composition"
+    ],
+    "preflight": {
+      "status": "PASS_FOR_PROVISIONAL_INTERPRETIVE_ART",
+      "visualPolicyVersion": "R16",
+      "sourceDetailSha256": "3498d3ba589e7ec53469f3533b9416c82fd31986c9d86d4f18ebaece598c27d2",
+      "centralBeat": "Carol removes the inhibitor",
+      "sourceEvidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Captain_Marvel_(film)#Plot",
+          "scope": "The plot summary states that Danvers removes a Kree implant that had been suppressing her powers. Visual setting, face, clothing, pose and lighting remain interpretive.",
+          "sourceDetailSha256": "3498d3ba589e7ec53469f3533b9416c82fd31986c9d86d4f18ebaece598c27d2",
+          "sourceContract": "data/R15_scene_contracts.json"
+        }
+      ],
+      "restrictionsChecked": [
+        "Event is in authoritative map and R16 contract",
+        "No provider safety hold or SAFETY_NO_RETRY record",
+        "No source-audit exception or unresolved clarification",
+        "Source image SHA matches release and sealed provenance",
+        "No exact-asset exclusion, rejected-art record or blocked-art policy match",
+        "No flag, logo, readable text, weapon or graphic injury observed"
+      ],
+      "interpretiveStaging": [
+        "Environment geometry",
+        "Lighting and atmosphere",
+        "Camera position and framing",
+        "Character positioning and expressions",
+        "Nonessential props and diorama composition"
+      ],
+      "generationAuthorized": false,
+      "sourcePolicyVersion": "R16"
+    },
+    "visualReview": {
+      "decision": "ACCEPT_PROVISIONAL_ANCHOR",
+      "visuallyInspected": true,
+      "reviewedAtUtc": "2026-12-21T22:43:55.996693+00:00",
+      "observation": "A blonde woman in a red-and-blue suit reaches to remove a small device from her neck, clearly communicating removal of an inhibitor.",
+      "limits": "The source says Danvers removes a Kree implant that had suppressed her powers. Device design, chamber, suit details, pose and lighting are interpretive. No flag, logo, readable text, weapon or graphic injury is visible; likeness and rights remain unverified."
+    },
+    "approval": "NONE",
+    "rights": "UNVERIFIED",
+    "previewMode": "PRODUCTION_ONLY",
+    "activePanelIds": [
+      "w21-8/1",
+      "w21-8/2",
+      "w21-8/3"
+    ],
+    "cameraFocus": "One central beat; remaining frames are crops/holds of this image.",
+    "frames": [
+      {
+        "id": "w21-8/1",
+        "path": "docs/preproduction/cinematic-panels/w21-8/establish.webp",
+        "sha256": "b6f0d400a0b17f50184f4a07084cec048f0e2e82b0d9175812af7c864fb2c872",
+        "crop": [
+          0,
+          0,
+          1536,
+          1024
+        ]
+      },
+      {
+        "id": "w21-8/2",
+        "path": "docs/preproduction/cinematic-panels/w21-8/approach.webp",
+        "sha256": "f99332504e1b00addcaf9acbc41eaadb13cb5bf7aaaa7502e82a324aedcd9105",
+        "crop": [
+          70,
+          46,
+          1466,
+          977
+        ]
+      },
+      {
+        "id": "w21-8/3",
+        "path": "docs/preproduction/cinematic-panels/w21-8/hold.webp",
+        "sha256": "91151b74a5529c08bcaf621fedcd8b8bc2e08efba2e8c0c2676ef054d1322fc8",
+        "crop": [
+          144,
+          96,
+          1393,
+          929
+        ]
+      }
+    ],
+    "sourceAsset": {
+      "path": "docs/preproduction/cinematic-art/generated-20261215/diorama/w21-8.png",
+      "sha256": "dcc3a51cec03d722942d9438b53bf01cf0f7421846d6a43eb61c57e9ebb74ef7",
+      "originalStatus": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    "reviewDecision": "ACCEPT_PROVISIONAL_ANCHOR"
+  },
+  {
+    "eventId": "w23-s7",
+    "path": "docs/preproduction/cinematic-art/generated-20261215/diorama/w23-s7.png",
+    "sha256": "adf475104f4f965134eeac407e5b06ed440aa9ab0dbbe2500e8fcad56aa3188f",
+    "origin": "EXISTING_AI_GENERATED_HELD_STUDY",
+    "tool": "See original provenance",
+    "existingProvenance": {
+      "path": "cinematic/reviewed-art.json",
+      "sha256": "220198c11ca6d3f5d7d252c6824a4a8e676ccce8f9541fa533e314ee8355746a",
+      "sourceImageSha256": "adf475104f4f965134eeac407e5b06ed440aa9ab0dbbe2500e8fcad56aa3188f",
+      "recordedImageHash": "adf475104f4f965134eeac407e5b06ed440aa9ab0dbbe2500e8fcad56aa3188f",
+      "originalStatus": "HOLD_SOURCE_FIDELITY_REVIEW",
+      "generationTimestamp": "NOT_RECORDED"
+    },
+    "sourceDetail": "MJ and Peter reunite",
+    "sourceDetailSha256": "4ffdd7ddeeb23b9ff9593b0635bd5b640eb68c9b15deb80a3407f86989da5f62",
+    "sourcePolicy": "Neutral production slate only; no location geometry or camera path asserted.",
+    "sourceEvidence": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Spider-Man:_Far_From_Home#Plot",
+        "scope": "The plot summary states that after returning to New York, Peter begins a relationship with MJ. Visual setting, face, clothing, pose and lighting remain interpretive.",
+        "sourceDetailSha256": "4ffdd7ddeeb23b9ff9593b0635bd5b640eb68c9b15deb80a3407f86989da5f62",
+        "sourceContract": "data/R15_scene_contracts.json"
+      }
+    ],
+    "sourceNote": "R15 source beat: MJ and Peter reunite. R16 interpretive staging only; no exact frame or set claim.",
+    "visualPolicyVersion": "R16",
+    "visualStatus": "PROVISIONAL_INTERPRETIVE_ART",
+    "interpretiveDetails": [
+      "Environment geometry",
+      "Lighting and atmosphere",
+      "Camera position and framing",
+      "Character positioning and expressions",
+      "Nonessential props and diorama composition"
+    ],
+    "preflight": {
+      "status": "PASS_FOR_PROVISIONAL_INTERPRETIVE_ART",
+      "visualPolicyVersion": "R16",
+      "sourceDetailSha256": "4ffdd7ddeeb23b9ff9593b0635bd5b640eb68c9b15deb80a3407f86989da5f62",
+      "centralBeat": "MJ and Peter reunite",
+      "sourceEvidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Spider-Man:_Far_From_Home#Plot",
+          "scope": "The plot summary states that after returning to New York, Peter begins a relationship with MJ. Visual setting, face, clothing, pose and lighting remain interpretive.",
+          "sourceDetailSha256": "4ffdd7ddeeb23b9ff9593b0635bd5b640eb68c9b15deb80a3407f86989da5f62",
+          "sourceContract": "data/R15_scene_contracts.json"
+        }
+      ],
+      "restrictionsChecked": [
+        "Event is in authoritative map and R16 contract",
+        "No provider safety hold or SAFETY_NO_RETRY record",
+        "No source-audit exception or unresolved clarification",
+        "Source image SHA matches release and sealed provenance",
+        "No exact-asset exclusion, rejected-art record or blocked-art policy match",
+        "No flag, logo, readable text, weapon or graphic injury observed"
+      ],
+      "interpretiveStaging": [
+        "Environment geometry",
+        "Lighting and atmosphere",
+        "Camera position and framing",
+        "Character positioning and expressions",
+        "Nonessential props and diorama composition"
+      ],
+      "generationAuthorized": false,
+      "sourcePolicyVersion": "R16"
+    },
+    "visualReview": {
+      "decision": "ACCEPT_PROVISIONAL_ANCHOR",
+      "visuallyInspected": true,
+      "reviewedAtUtc": "2026-12-21T22:43:55.996693+00:00",
+      "observation": "A young woman and man face each other with relaxed smiles on an urban pedestrian bridge, communicating a reunion and new relationship.",
+      "limits": "The source supports Peter returning to New York and beginning a relationship with MJ. The bridge, exact view, clothing, expression, pose and lighting are interpretive; no specific canonical bridge is claimed. No flag, logo, readable text, weapon or graphic injury is visible; likeness and rights remain unverified."
+    },
+    "approval": "NONE",
+    "rights": "UNVERIFIED",
+    "previewMode": "PRODUCTION_ONLY",
+    "activePanelIds": [
+      "w23-s7/1",
+      "w23-s7/2",
+      "w23-s7/3"
+    ],
+    "cameraFocus": "One central beat; remaining frames are crops/holds of this image.",
+    "frames": [
+      {
+        "id": "w23-s7/1",
+        "path": "docs/preproduction/cinematic-panels/w23-s7/establish.webp",
+        "sha256": "8c8223d58edb6d0e472510d1a0798de69e92ebb14368e77e2615250065f4d0aa",
+        "crop": [
+          0,
+          0,
+          1536,
+          1024
+        ]
+      },
+      {
+        "id": "w23-s7/2",
+        "path": "docs/preproduction/cinematic-panels/w23-s7/approach.webp",
+        "sha256": "dd1780b7fda5f8a73955dd2441ce02f8e80b105a12116d166aca1841bdf193be",
+        "crop": [
+          70,
+          46,
+          1466,
+          977
+        ]
+      },
+      {
+        "id": "w23-s7/3",
+        "path": "docs/preproduction/cinematic-panels/w23-s7/hold.webp",
+        "sha256": "26f6dca834fa2a126ea11e4d008bbc9af4fe18a4ca31c4f0e43813fce7a68961",
+        "crop": [
+          144,
+          96,
+          1393,
+          929
+        ]
+      }
+    ],
+    "sourceAsset": {
+      "path": "docs/preproduction/cinematic-art/generated-20261215/diorama/w23-s7.png",
+      "sha256": "adf475104f4f965134eeac407e5b06ed440aa9ab0dbbe2500e8fcad56aa3188f",
+      "originalStatus": "HOLD_SOURCE_FIDELITY_REVIEW"
+    },
+    "reviewDecision": "ACCEPT_PROVISIONAL_ANCHOR"
   }
 ]

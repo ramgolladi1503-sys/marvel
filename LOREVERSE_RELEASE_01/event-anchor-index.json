@@ -1,9 +1,9 @@
 {
-  "indexSha256": "4914c4bc5e907f8c8401fa6b245603bba7a75c14da93e24b1639e44d5ca98136",
-  "sourceRevision": "8dc76f4d2da17b32466fc78ccdf5ded34ec61b97",
+  "indexSha256": "2c39d404ca08077e499ca55ed9f332efdac8626c01df7d49e912238933e100e4",
+  "sourceRevision": "d2138968fb924c8cbde08757907f891af07e0b62",
   "totalEvents": 2139,
-  "anchoredEvents": 523,
-  "distinctAnchorImages": 523,
+  "anchoredEvents": 526,
+  "distinctAnchorImages": 526,
   "approval": "NONE",
   "rights": "UNVERIFIED",
   "events": {
@@ -8685,6 +8685,69 @@
         }
       ],
       "observation": "A lone small figure stands amid vast ridges and crystalline terrain, communicating isolation and being stranded.",
+      "approval": "NONE",
+      "rights": "UNVERIFIED"
+    },
+    "w21-4": {
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Locally reviewed existing image represents the source-supported beat: Two women meet warmly in a lived-in home interior, communicating Maria recognizing and welcoming Carol. Exact staging remains interpretive; rights and likeness unverified; founder approval NONE.",
+      "panelId": "w21-4/1",
+      "sourceDetail": "Maria identifies Carol",
+      "sourceDetailSha256": "c4f130609fcdcf74b5592bc2dabc7073db0514ce399f527d935266dbf295a5b7",
+      "image": "docs/preproduction/cinematic-panels/w21-4/establish.webp",
+      "imageSha256": "b1bb49b677086f7707378e447d8a87470b9d0481b062b50392c86649950cb7f9",
+      "sourceImageSha256": "3e48df3d22cebbe20b31a69ba0e1c30300aa9a846437c646765349e199764a0a",
+      "sourceEvidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Captain_Marvel_(film)#Plot",
+          "scope": "The plot summary states that Maria Rambeau and Monica reveal that Vers is Carol Danvers and that Carol was like family to them. Visual setting, face, clothing, pose and lighting remain interpretive.",
+          "sourceDetailSha256": "c4f130609fcdcf74b5592bc2dabc7073db0514ce399f527d935266dbf295a5b7",
+          "sourceContract": "data/R15_scene_contracts.json"
+        }
+      ],
+      "observation": "Two women meet warmly in a lived-in home interior, communicating Maria recognizing and welcoming Carol.",
+      "approval": "NONE",
+      "rights": "UNVERIFIED"
+    },
+    "w21-8": {
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Locally reviewed existing image represents the source-supported beat: A blonde woman in a red-and-blue suit reaches to remove a small device from her neck, clearly communicating removal of an inhibitor. Exact staging remains interpretive; rights and likeness unverified; founder approval NONE.",
+      "panelId": "w21-8/1",
+      "sourceDetail": "Carol removes the inhibitor",
+      "sourceDetailSha256": "3498d3ba589e7ec53469f3533b9416c82fd31986c9d86d4f18ebaece598c27d2",
+      "image": "docs/preproduction/cinematic-panels/w21-8/establish.webp",
+      "imageSha256": "b6f0d400a0b17f50184f4a07084cec048f0e2e82b0d9175812af7c864fb2c872",
+      "sourceImageSha256": "dcc3a51cec03d722942d9438b53bf01cf0f7421846d6a43eb61c57e9ebb74ef7",
+      "sourceEvidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Captain_Marvel_(film)#Plot",
+          "scope": "The plot summary states that Danvers removes a Kree implant that had been suppressing her powers. Visual setting, face, clothing, pose and lighting remain interpretive.",
+          "sourceDetailSha256": "3498d3ba589e7ec53469f3533b9416c82fd31986c9d86d4f18ebaece598c27d2",
+          "sourceContract": "data/R15_scene_contracts.json"
+        }
+      ],
+      "observation": "A blonde woman in a red-and-blue suit reaches to remove a small device from her neck, clearly communicating removal of an inhibitor.",
+      "approval": "NONE",
+      "rights": "UNVERIFIED"
+    },
+    "w23-s7": {
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Locally reviewed existing image represents the source-supported beat: A young woman and man face each other with relaxed smiles on an urban pedestrian bridge, communicating a reunion and new relationship. Exact staging remains interpretive; rights and likeness unverified; founder approval NONE.",
+      "panelId": "w23-s7/1",
+      "sourceDetail": "MJ and Peter reunite",
+      "sourceDetailSha256": "4ffdd7ddeeb23b9ff9593b0635bd5b640eb68c9b15deb80a3407f86989da5f62",
+      "image": "docs/preproduction/cinematic-panels/w23-s7/establish.webp",
+      "imageSha256": "8c8223d58edb6d0e472510d1a0798de69e92ebb14368e77e2615250065f4d0aa",
+      "sourceImageSha256": "adf475104f4f965134eeac407e5b06ed440aa9ab0dbbe2500e8fcad56aa3188f",
+      "sourceEvidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Spider-Man:_Far_From_Home#Plot",
+          "scope": "The plot summary states that after returning to New York, Peter begins a relationship with MJ. Visual setting, face, clothing, pose and lighting remain interpretive.",
+          "sourceDetailSha256": "4ffdd7ddeeb23b9ff9593b0635bd5b640eb68c9b15deb80a3407f86989da5f62",
+          "sourceContract": "data/R15_scene_contracts.json"
+        }
+      ],
+      "observation": "A young woman and man face each other with relaxed smiles on an urban pedestrian bridge, communicating a reunion and new relationship.",
       "approval": "NONE",
       "rights": "UNVERIFIED"
     }
