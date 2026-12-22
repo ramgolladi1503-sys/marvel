@@ -1,15 +1,15 @@
 {
-  "indexSha256": "a377d6ed4a6e1d4d0de7dec51041e9b8ef72d894c8d5387179e11dcab5d69e09",
-  "sourceRevision": "5b2cee90264065508508998beeab904dd268d376",
+  "indexSha256": "57dc8d291f7101df6b0bd21802d78e46c8df840377c09a3e4529bc48daf65dd7",
+  "sourceRevision": "3b1f79264a00714cec223fccc256e344ee74a1a2",
   "totalEvents": 2139,
-  "anchoredEvents": 533,
-  "distinctAnchorImages": 533,
+  "anchoredEvents": 534,
+  "distinctAnchorImages": 534,
   "approval": "NONE",
   "rights": "UNVERIFIED",
   "counts": {
-    "ANCHORED": 533,
+    "ANCHORED": 534,
     "GENERATION_HOLD": 47,
-    "PREFLIGHT_REQUIRED": 122,
+    "PREFLIGHT_REQUIRED": 121,
     "EDITORIAL_REPAIR_REQUIRED": 46,
     "GENERATION_OR_EDITORIAL_HOLD": 39,
     "INDIVIDUAL_PREFLIGHT_REQUIRED": 1351,
@@ -54554,12 +54554,12 @@
     },
     {
       "eventId": "what2.6-s1",
-      "state": "PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "A portal carries Kahhori away",
       "sourceDetailSha256": "4ec8ea971bcf2385252a7ee544820366233c5138de49f80799f333e443087b1f",
       "sourceUrl": "https://en.wikipedia.org/wiki/What_If...%3F_season_2#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "The episode recap supports Kahhori being transported from the Forbidden Lake to Sky World. The still depicts a woman crossing a luminous portal above water. Landscape, clothing and appearance are interpretive and require cultural review. Rights unverified, founder approval NONE.",
       "panelStates": [
         {
           "panelId": "what2.6-s1/1",

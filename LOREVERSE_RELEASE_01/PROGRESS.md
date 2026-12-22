@@ -966,3 +966,8 @@ A two-prompt parallel generation call for `w23-8` and `w49.4-5` returned an outp
 - Added two locally verified provisional images for `w18-s5/1` and `what1.2-s1/1`. Each represents one new narrative beat and one new panel association. Both were visually inspected. Source-compatible staging remains interpretive. Rights UNVERIFIED and founder approval NONE.
 - Coverage advanced from 531 to 533 / 2,139 anchors and from 2,725 to 2,727 / 6,417 panel associations. Two images generated and accepted. One separate provider output rejection for `w74-s4` was recorded as SAFETY_NO_RETRY. The `w18-s5` reservation was recorded after generation.
 - Release validation passed with zero errors and browser checks passed. Existing candidates in review batch 73 remain held.
+
+## R16 portal checkpoint · 2026-12-22T17:40:02.098052+00:00
+
+- `what2.6-s1/1` adds one generated, visually inspected provisional anchor and one panel association. The image depicts passage through the lake portal. Clothing, appearance and landscape require cultural review. Rights UNVERIFIED, founder approval NONE.
+- Coverage is 534 / 2,139 anchors and 2,728 / 6,417 associated panels. Release and anchor validation passed. Browser assertions printed PASS for 205 paths, then the test process lingered in shutdown and was interrupted. No temporary browser profile remained.

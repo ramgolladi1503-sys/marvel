@@ -24734,5 +24734,63 @@
       "legacyScope": "BOUNDED_REVIEW_SKIPPED",
       "evidence": "LOREVERSE_RELEASE_01/reviews-what-part0.json Legacy candidate deferred. New discovery study inspected separately; historical hold preserved."
     }
+  },
+  {
+    "eventId": "what2.6-s1",
+    "path": "LOREVERSE_RELEASE_01/artwork/what2.6-s1-kahhori-portal-r1.png",
+    "sha256": "ac97d0616175d0427c93db3107618a0c919631fe68b48ab867fc910a4d468996",
+    "origin": "AI_GENERATED_PROVISIONAL_STUDY",
+    "tool": "OpenAI image_gen built-in",
+    "existingProvenance": null,
+    "createdAtUtc": "2026-12-22T17:37:21.807864+00:00",
+    "sourceDetail": "A portal carries Kahhori away",
+    "sourcePolicy": "Provisional study set_coast; not an exact set. Preview in production mode only.",
+    "sourceEvidence": [
+      {
+        "url": "https://en.wikipedia.org/wiki/What_If...%3F_season_2#Episodes",
+        "supportedBeat": "Kahhori falls into the Forbidden Lake and is transported to Sky World.",
+        "scope": "Portal appearance and landscape staging are interpretive."
+      }
+    ],
+    "visualPolicyVersion": "R16",
+    "visualStatus": "PROVISIONAL_INTERPRETIVE_ART",
+    "interpretiveDetails": [
+      "Platform and environment geometry",
+      "Lighting and atmosphere",
+      "Camera position and framing",
+      "Character appearance and positioning",
+      "Diorama composition"
+    ],
+    "prompt": "Cinematic What If? storyboard concept, Kahhori enters Sky World through the Forbidden Lake portal. Show a young adult Mohawk woman with long dark hair and practical historically inspired clothing, seen in a dramatic wide view suspended above rippling water as a luminous blue circular portal carries her toward a serene otherworldly landscape. The portal and her passage are clearly visible. Respectful creative interpretation, no exact actor likeness, no violence. Highly detailed realistic 3D digital diorama on a low open horizontal floating circular cutaway platform, full glowing cyan and gold rim visible, crisp sculpted materials, dramatic studio rim lighting, centered sharp focus, solid #050811 background outside platform. No flags, national symbols, weapons, blood, readable text, logos or watermarks. Wide landscape composition.",
+    "visualReview": {
+      "observation": "A woman passes through a luminous blue portal above water toward an otherworldly landscape. The passage is visible.",
+      "limits": "The episode recap supports Kahhori being transported from the lake to Sky World. Portal, landscape, clothing and appearance are creative interpretations and require cultural review. Rights unverified and founder approval NONE.",
+      "decision": "ACCEPT_PROVISIONAL_ANCHOR",
+      "visuallyInspected": true,
+      "reviewedAtUtc": "2026-12-22T17:37:21.807864+00:00"
+    },
+    "approval": "NONE",
+    "rights": "UNVERIFIED",
+    "previewMode": "PRODUCTION_ONLY",
+    "activePanelIds": [
+      "what2.6-s1/1"
+    ],
+    "frames": [
+      {
+        "id": "what2.6-s1/1",
+        "path": "LOREVERSE_RELEASE_01/artwork/what2.6-s1-kahhori-portal-r1.png",
+        "sha256": "ac97d0616175d0427c93db3107618a0c919631fe68b48ab867fc910a4d468996",
+        "crop": [
+          0,
+          0,
+          1672,
+          941
+        ]
+      }
+    ],
+    "reviewAfterLegacySkip": {
+      "legacyScope": "BOUNDED_REVIEW_SKIPPED",
+      "evidence": "LOREVERSE_RELEASE_01/reviews-round5-part2.json Legacy candidate skipped in bounded review. Separately generated nonviolent portal study inspected; original remains held."
+    }
   }
 ]
