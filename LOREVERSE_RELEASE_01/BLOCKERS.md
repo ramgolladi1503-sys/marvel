@@ -8746,10 +8746,11 @@ Source page 139 · Riri confronts Parker
 - SOURCE_AND_RIGHTS_REVIEW — Held image. Source fidelity, likeness and rights require review.
 - Next action — Confirm the central beat from the cited source, check safety, rights and exact-asset exclusions, then document creative staging as interpretive before generation or mapping.
 
-## w54.6-5 · BLOCKED
+## w54.6-5 · PARTIAL
 Source page 139 · Riri accepts a bargain
 - INDIVIDUAL_PREFLIGHT_REQUIRED — R16 permits interpretive staging; this event still requires individual source, safety, rights and editorial preflight. Generation is not authorized by this classification.
-- NO_ELIGIBLE_SCENE_ART — R16 individual preflight required; no artwork has been generated or accepted.
+- SOURCE_AND_RIGHTS_REVIEW — Held image. Source fidelity, likeness and rights require review.
+- PANEL_ASSOCIATION_GAP — Not all three slots have an eligible image.
 - Next action — Confirm the central beat from the cited source, check safety, rights and exact-asset exclusions, then document creative staging as interpretive before generation or mapping.
 
 ## w54.6-6 · PARTIAL
@@ -11528,10 +11529,11 @@ Source page 181 · Paladin takes control of the encounter
 - NO_ELIGIBLE_SCENE_ART — R16 individual preflight required; no artwork has been generated or accepted.
 - Next action — Confirm the central beat from the cited source, check safety, rights and exact-asset exclusions, then document creative staging as interpretive before generation or mapping.
 
-## w82.1-4 · BLOCKED
+## w82.1-4 · PARTIAL
 Source page 181 · Vision’s internal programs learn of Tommy
 - INDIVIDUAL_PREFLIGHT_REQUIRED — R16 permits interpretive staging; this event still requires individual source, safety, rights and editorial preflight. Generation is not authorized by this classification.
-- NO_ELIGIBLE_SCENE_ART — R16 individual preflight required; no artwork has been generated or accepted.
+- SOURCE_AND_RIGHTS_REVIEW — Held image. Source fidelity, likeness and rights require review.
+- PANEL_ASSOCIATION_GAP — Not all three slots have an eligible image.
 - Next action — Confirm the central beat from the cited source, check safety, rights and exact-asset exclusions, then document creative staging as interpretive before generation or mapping.
 
 ## w82.1-5 · BLOCKED
@@ -11708,10 +11710,11 @@ Source page 186 · Tommy confronts his memories
 - SOURCE_AND_RIGHTS_REVIEW — Held image. Source fidelity, likeness and rights require review.
 - Next action — Confirm the central beat from the cited source, check safety, rights and exact-asset exclusions, then document creative staging as interpretive before generation or mapping.
 
-## w82.6-3 · BLOCKED
+## w82.6-3 · PARTIAL
 Source page 186 · Ultron shares Jocasta’s Mindspace
 - INDIVIDUAL_PREFLIGHT_REQUIRED — R16 permits interpretive staging; this event still requires individual source, safety, rights and editorial preflight. Generation is not authorized by this classification.
-- NO_ELIGIBLE_SCENE_ART — R16 individual preflight required; no artwork has been generated or accepted.
+- SOURCE_AND_RIGHTS_REVIEW — Held image. Source fidelity, likeness and rights require review.
+- PANEL_ASSOCIATION_GAP — Not all three slots have an eligible image.
 - Next action — Confirm the central beat from the cited source, check safety, rights and exact-asset exclusions, then document creative staging as interpretive before generation or mapping.
 
 ## w82.6-4 · PARTIAL
@@ -11720,10 +11723,11 @@ Source page 186 · The pair develop feelings
 - SOURCE_AND_RIGHTS_REVIEW — Held image. Source fidelity, likeness and rights require review.
 - Next action — Confirm the central beat from the cited source, check safety, rights and exact-asset exclusions, then document creative staging as interpretive before generation or mapping.
 
-## w82.6-5 · BLOCKED
+## w82.6-5 · PARTIAL
 Source page 186 · They kiss
 - INDIVIDUAL_PREFLIGHT_REQUIRED — R16 permits interpretive staging; this event still requires individual source, safety, rights and editorial preflight. Generation is not authorized by this classification.
-- NO_ELIGIBLE_SCENE_ART — R16 individual preflight required; no artwork has been generated or accepted.
+- SOURCE_AND_RIGHTS_REVIEW — Held image. Source fidelity, likeness and rights require review.
+- PANEL_ASSOCIATION_GAP — Not all three slots have an eligible image.
 - Next action — Confirm the central beat from the cited source, check safety, rights and exact-asset exclusions, then document creative staging as interpretive before generation or mapping.
 
 ## w82.6-s1 · PARTIAL
@@ -11768,10 +11772,11 @@ Source page 187 · An explosion interrupts delivery
 - NO_ELIGIBLE_SCENE_ART — R16 individual preflight required; no artwork has been generated or accepted.
 - Next action — Confirm the central beat from the cited source, check safety, rights and exact-asset exclusions, then document creative staging as interpretive before generation or mapping.
 
-## w82.8-1 · BLOCKED
+## w82.8-1 · PARTIAL
 Source page 188 · Horton explains his plan
 - INDIVIDUAL_PREFLIGHT_REQUIRED — R16 permits interpretive staging; this event still requires individual source, safety, rights and editorial preflight. Generation is not authorized by this classification.
-- NO_ELIGIBLE_SCENE_ART — R16 individual preflight required; no artwork has been generated or accepted.
+- SOURCE_AND_RIGHTS_REVIEW — Held image. Source fidelity, likeness and rights require review.
+- PANEL_ASSOCIATION_GAP — Not all three slots have an eligible image.
 - Next action — Confirm the central beat from the cited source, check safety, rights and exact-asset exclusions, then document creative staging as interpretive before generation or mapping.
 
 ## w82.8-2 · BLOCKED

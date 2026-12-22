@@ -1003,3 +1003,11 @@ A two-prompt parallel generation call for `w23-8` and `w49.4-5` returned an outp
 - Holds remain for `w45.6-6`, `w79.3-5`, `w45.2-3`, `w45.2-5` where the visible action does not establish the specific beat. Original art and all prior holds retained.
 - Across this execution 546 → 565 anchors, 18 existing and one generated. Six new panel associations, 19 distinct beats. Anchor and release validation PASS, zero errors. Browser PASS across 205 paths and 419 production gates. Rights UNVERIFIED, founder approval NONE.
 - From first new reservation to this checkpoint 1230 seconds, 55.6 anchors/hour including integration and validation. Free disk approximately 13 GiB. No push.
+
+## R16 visual checkpoint · 2026-12-22T19:13:15.952240+00:00
+
+- Coverage advanced 565 → 581 distinct locally verified provisional anchors and 2,740 → 2,745 active panel associations. Eleven existing images and five newly generated images were accepted, representing 16 new central beats. The five new associations are not evidence of additional distinct beats.
+- Existing review batches 85, 86, 88 and 89 added 11 anchors. Generated anchors were w82.8-1, w82.1-4, w82.6-5, w82.6-3 and w54.6-5. Of six generated images, one was rejected and preserved for w39.9-4 due to identity mismatch. Existing w36-3 remains held because the bedroom image conflicts with the source facility pod.
+- Local review yield 16 / 18 candidates with recorded decisions. Approximately 1321 seconds from the first recorded batch review to this checkpoint, or 43.6 accepted anchors/hour over that window. This includes integration and validation and excludes work before the first recorded review.
+- Event-anchor and release validation PASS, zero release errors. Browser PASS across 205 paths and 435 production gates. A stale rejected-artwork hash was caught and corrected by rebuilding the release index. Disk available approximately 14 GiB.
+- Rights UNVERIFIED and founder approval NONE. No push. Remaining queue retains source, editorial, generation and safety holds. Next work is individual source and exclusion preflight of unanchored events, followed by suitable existing-art review or permitted generation.

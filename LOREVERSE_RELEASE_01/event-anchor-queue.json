@@ -1,18 +1,18 @@
 {
-  "indexSha256": "b0653757387b2a191b1162c08a1834e68ad2d005bd76a7d97cc5d18ed1b3cc09",
-  "sourceRevision": "32efc8e721e5461d49bdf6d64ecd9828afe2df7f",
+  "indexSha256": "adbe57130b2947e89543e76f78ab4ab435736a0cd3ab3e4432982578d7643981",
+  "sourceRevision": "94ee34af87acb64322c4f88147dfa13de0f7a18f",
   "totalEvents": 2139,
-  "anchoredEvents": 565,
-  "distinctAnchorImages": 565,
+  "anchoredEvents": 581,
+  "distinctAnchorImages": 581,
   "approval": "NONE",
   "rights": "UNVERIFIED",
   "counts": {
-    "ANCHORED": 565,
+    "ANCHORED": 581,
     "GENERATION_HOLD": 48,
     "PREFLIGHT_REQUIRED": 119,
     "EDITORIAL_REPAIR_REQUIRED": 46,
     "GENERATION_OR_EDITORIAL_HOLD": 39,
-    "INDIVIDUAL_PREFLIGHT_REQUIRED": 1321,
+    "INDIVIDUAL_PREFLIGHT_REQUIRED": 1305,
     "SOURCE_CLARIFICATION_HOLD": 1
   },
   "policy": "One primary state per event. Preflight is required before generation. Existing imagery is reviewed first.",
@@ -16221,8 +16221,8 @@
       "sourceDetail": "Bob wakes",
       "sourceDetailSha256": "0c22ed70f622de40d63f6c957ba5341e3d1b3c4e595459f859b9463708ac10c9",
       "sourceUrl": "https://en.wikipedia.org/wiki/Thunderbolts*#Plot",
-      "decision": null,
-      "reason": null,
+      "decision": "EDITORIAL_REPAIR_REQUIRED",
+      "reason": "The image shows a man sitting up in a furnished bedroom. The cited plot places Bob emerging from suspended animation in the covert facility. The bedroom materially changes the setting and does not establish the release. Hold for editorial repair; no canonical likeness or rights clearance inferred.",
       "panelStates": [
         {
           "panelId": "w36-3/1",
@@ -17693,12 +17693,12 @@
     },
     {
       "eventId": "w39.1-3",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Vision brings his boss home",
       "sourceDetailSha256": "208290f9240d0a1b014b6661bb0f6030d0a1ac554f23f277cc5d709f663cdfe9",
       "sourceUrl": "https://en.wikipedia.org/wiki/WandaVision#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "A man introduces an older suited guest to a woman at their open home doorway. The sitcom setting and gestures are interpretive. The source establishes Vision bringing his boss home.",
       "panelStates": [
         {
           "panelId": "w39.1-3/1",
@@ -17716,7 +17716,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -27095,12 +27095,12 @@
     },
     {
       "eventId": "w45.5-3",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Jen’s dates testify",
       "sourceDetailSha256": "57d736e0db1b574895f456a7f8b91b4a30eb05b2cfe72f65fecf79882e996430",
       "sourceUrl": "https://en.wikipedia.org/wiki/She-Hulk:_Attorney_at_Law#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Jen listens while a former date testifies from the witness stand. Her past dates testify. The courtroom layout and witness appearance are interpretive.",
       "panelStates": [
         {
           "panelId": "w45.5-3/1",
@@ -27118,7 +27118,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -27477,12 +27477,12 @@
     },
     {
       "eventId": "w45.7-2",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Jen grows anxious",
       "sourceDetailSha256": "1d4ebb9d1b4170593da303e66e36d20ad2df829f1983997271df984654a9f054",
       "sourceUrl": "https://en.wikipedia.org/wiki/She-Hulk:_Attorney_at_Law#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Jen looks anxiously at her phone, hand near her mouth. Jen grows anxious while waiting for Josh. The room and pose are interpretive.",
       "panelStates": [
         {
           "panelId": "w45.7-2/1",
@@ -27500,7 +27500,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -27533,12 +27533,12 @@
     },
     {
       "eventId": "w45.7-4",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "The group listens",
       "sourceDetailSha256": "c30b0921581ed6286517ca6190287d08a74bb3cc6fedd2301d4eed5d859f6843",
       "sourceUrl": "https://en.wikipedia.org/wiki/She-Hulk:_Attorney_at_Law#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "A seated group listens as Jen speaks with a hand to her chest. The retreat group listens to Jen. The room, clothing and gestures are interpretive.",
       "panelStates": [
         {
           "panelId": "w45.7-4/1",
@@ -27556,7 +27556,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -37071,12 +37071,12 @@
     },
     {
       "eventId": "w54.6-5",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Riri accepts a bargain",
       "sourceDetailSha256": "e71c94c4efd16f2b8a02af79042d73b3ab0fd1048407b77198eb0a2240dd46a5",
       "sourceUrl": "https://en.wikipedia.org/wiki/Ironheart_(miniseries)#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "A woman reaches toward a man’s open hand in a serious negotiation. The source supports Riri accepting the bargain; room, gesture and faces are interpretive.",
       "panelStates": [
         {
           "panelId": "w54.6-5/1",
@@ -37093,9 +37093,9 @@
       ],
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
-      "preflightWorkOrder": "SOURCE_AND_RESTRICTION_PREFLIGHT",
-      "existingCandidateCount": 0,
-      "associatedPanelCount": 0
+      "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
+      "existingCandidateCount": 1,
+      "associatedPanelCount": 1
     },
     {
       "eventId": "w54.6-6",
@@ -42507,12 +42507,12 @@
     },
     {
       "eventId": "w70-1",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Wade receives a cancer diagnosis",
       "sourceDetailSha256": "9631bb846345d95e5d8f7577feb896d99f85c7fa93a800adf760feadc1c05efd",
       "sourceUrl": "https://en.wikipedia.org/wiki/Deadpool_(film)#Plot",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "A patient listens seriously to a doctor across a desk. Consultation staging is interpretive; the diagnosis is conveyed by the caption.",
       "panelStates": [
         {
           "panelId": "w70-1/1",
@@ -42530,7 +42530,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -43223,12 +43223,12 @@
     },
     {
       "eventId": "w72-1",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Gabriela seeks transport",
       "sourceDetailSha256": "27035d874a608d9ee846b68e368956fb8fd1ac79303406e417617db6a2472547",
       "sourceUrl": "https://en.wikipedia.org/wiki/Logan_(film)#Plot",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "A woman asks a man beside a car for assistance. The staging is interpretive; the image does not establish the full accompanying party.",
       "panelStates": [
         {
           "panelId": "w72-1/1",
@@ -43246,7 +43246,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -44056,12 +44056,12 @@
     },
     {
       "eventId": "w74-2",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Eddie loses his job",
       "sourceDetailSha256": "5ee33a4e7db6b5b2bf558590703b4e8544a7df273338d0a6c8be291a3a2cfbbe",
       "sourceUrl": "https://en.wikipedia.org/wiki/Venom_(2018_film)#Plot",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "A man holds a box of personal belongings as a colleague faces him in an office. Packing and office staging are interpretive. The source establishes Eddie losing his job.",
       "panelStates": [
         {
           "panelId": "w74-2/1",
@@ -44079,17 +44079,17 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
       "eventId": "w74-3",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Dora brings Eddie inside",
       "sourceDetailSha256": "4b9c89ce61ca90b414f419812ad95d88fadfce4c82b3875741c808b144538376",
       "sourceUrl": "https://en.wikipedia.org/wiki/Venom_(2018_film)#Plot",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "A woman accompanies a man through a corporate lobby. The source establishes Dora helping Eddie enter the facility. The lobby and gestures are interpretive.",
       "panelStates": [
         {
           "panelId": "w74-3/1",
@@ -44107,7 +44107,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -45845,12 +45845,12 @@
     },
     {
       "eventId": "w79.1-2",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Simon pursues a remake",
       "sourceDetailSha256": "0ae14a51155ed1144e8c7bfd1feed55217d847f4f0d266f98b47fab90a13fe9b",
       "sourceUrl": "https://en.wikipedia.org/wiki/Wonder_Man_(miniseries)#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "A young man studies a script at home amid film memorabilia. The source establishes Simon pursuing the remake. The room and script-reading pose are interpretive.",
       "panelStates": [
         {
           "panelId": "w79.1-2/1",
@@ -45868,7 +45868,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -49158,12 +49158,12 @@
     },
     {
       "eventId": "w82.1-4",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Vision’s internal programs learn of Tommy",
       "sourceDetailSha256": "21e0e02cd7526b24172a9f32600aa8706035d4485675df237dbbc883ecfb6792",
       "sourceUrl": "https://en.wikipedia.org/wiki/VisionQuest#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Synthetic figures look toward a floating portrait of a young man. The source supports the AIs learning of Tommy; the visual interface and avatars are interpretive.",
       "panelStates": [
         {
           "panelId": "w82.1-4/1",
@@ -49180,9 +49180,9 @@
       ],
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
-      "preflightWorkOrder": "SOURCE_AND_RESTRICTION_PREFLIGHT",
-      "existingCandidateCount": 0,
-      "associatedPanelCount": 0
+      "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
+      "existingCandidateCount": 1,
+      "associatedPanelCount": 1
     },
     {
       "eventId": "w82.1-5",
@@ -49922,12 +49922,12 @@
     },
     {
       "eventId": "w82.6-1",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Vision explains the sitcom",
       "sourceDetailSha256": "5ff02bfd5f5a358a5726ebae96ab7ea0fc2d94e95066ddf8efe7fe48fe03f891",
       "sourceUrl": "https://en.wikipedia.org/wiki/VisionQuest#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Silver Vision gestures toward a television while a young man listens. Staging and framing interpret the disclosure.",
       "panelStates": [
         {
           "panelId": "w82.6-1/1",
@@ -49945,7 +49945,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -49978,12 +49978,12 @@
     },
     {
       "eventId": "w82.6-3",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Ultron shares Jocasta’s Mindspace",
       "sourceDetailSha256": "97cc0117199a4317f1ab1775164dd7db0b41c995d903739ebdc9bc5a9cfa691b",
       "sourceUrl": "https://en.wikipedia.org/wiki/VisionQuest#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Two synthetic figures walk through a luminous landscape of memories. The source supports the shared mindspace; its visual form is interpretive.",
       "panelStates": [
         {
           "panelId": "w82.6-3/1",
@@ -50000,18 +50000,18 @@
       ],
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
-      "preflightWorkOrder": "SOURCE_AND_RESTRICTION_PREFLIGHT",
-      "existingCandidateCount": 0,
-      "associatedPanelCount": 0
+      "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
+      "existingCandidateCount": 1,
+      "associatedPanelCount": 1
     },
     {
       "eventId": "w82.6-4",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "The pair develop feelings",
       "sourceDetailSha256": "dc59de4d1b17ae855d9ea1b82ab6e8dbb5184ffe358817941f21c892e80bfc78",
       "sourceUrl": "https://en.wikipedia.org/wiki/VisionQuest#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Two metallic figures embrace on a sofa. Their pose and room are interpretive.",
       "panelStates": [
         {
           "panelId": "w82.6-4/1",
@@ -50029,17 +50029,17 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
       "eventId": "w82.6-5",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "They kiss",
       "sourceDetailSha256": "9fbaf7fbdb2530f39e6d2c59c1b28228c94170d61c6327f86c6537ba6e8723c8",
       "sourceUrl": "https://en.wikipedia.org/wiki/VisionQuest#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Silver and gold synthetic figures share a gentle kiss on a sofa. The source supports the kiss; staging is interpretive.",
       "panelStates": [
         {
           "panelId": "w82.6-5/1",
@@ -50056,9 +50056,9 @@
       ],
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
-      "preflightWorkOrder": "SOURCE_AND_RESTRICTION_PREFLIGHT",
-      "existingCandidateCount": 0,
-      "associatedPanelCount": 0
+      "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
+      "existingCandidateCount": 1,
+      "associatedPanelCount": 1
     },
     {
       "eventId": "w82.6-s1",
@@ -50258,12 +50258,12 @@
     },
     {
       "eventId": "w82.8-1",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Horton explains his plan",
       "sourceDetailSha256": "aac4bbb9eecb96b5fac10c481f5c92f3c89eeb9e46984b9f9c44e9e6a880bf9c",
       "sourceUrl": "https://en.wikipedia.org/wiki/VisionQuest#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "A seated man gestures toward a blank sheet while a silver humanoid listens. The source supports Horton explaining his plan; the study and gestures are interpretive.",
       "panelStates": [
         {
           "panelId": "w82.8-1/1",
@@ -50280,9 +50280,9 @@
       ],
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
-      "preflightWorkOrder": "SOURCE_AND_RESTRICTION_PREFLIGHT",
-      "existingCandidateCount": 0,
-      "associatedPanelCount": 0
+      "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
+      "existingCandidateCount": 1,
+      "associatedPanelCount": 1
     },
     {
       "eventId": "w82.8-2",
