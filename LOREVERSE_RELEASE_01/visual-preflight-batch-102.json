@@ -1,0 +1,173 @@
+{
+  "batchId": "R16-PREFLIGHT-102",
+  "checkedAtUtc": "2026-12-24T11:08:00+00:00",
+  "sourceRevision": "d1a6df1b76c7eb483e6713f3e434598070fceb19",
+  "anchorBaseline": {
+    "totalEvents": 2139,
+    "anchoredEvents": 595,
+    "distinctAnchorImages": 595,
+    "unanchoredEvents": 1544,
+    "panelAssociations": 2750,
+    "independentShotPanels": 60
+  },
+  "scope": "Five-event read-only existing-art, source fidelity, exclusion and generation-eligibility preflight (w1-s5, w1-s6, w3-s4, w4-2, w5-s1). No images generated, no paid API calls, no prior holds silently overridden, no anchors added.",
+  "approval": "NONE",
+  "rights": "UNVERIFIED",
+  "records": [
+    {
+      "eventId": "w1-s5",
+      "panelId": "w1-s5/1",
+      "sourceDetail": "Stane lifts a car",
+      "sourceDetailSha256": "f3674185a7634fe2722724dbfc461b5b64b3b4ad1eafe47c4d61380ace087dad",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Iron_Man_(2008_film)#Plot",
+      "timelineKind": "observation",
+      "priorHoldRecord": "LOREVERSE_RELEASE_01/existing-candidate-review-18.json (R16-EXISTING-ART-REVIEW-49)",
+      "existingCandidatesInspected": [
+        {
+          "path": "docs/preproduction/cinematic-art/stark/diorama/w1-s5-horizontal.png",
+          "sha256": "521e30720589a9f510f1e13459884c56dd0d140ceab71934bf14c54c68bd5d99",
+          "blockedByArtPolicy": false,
+          "inReviewedArt": true,
+          "visualDisposition": "REJECT_MISSING_ACTION",
+          "observation": "Empty elevated highway with a dark sedan at sunset; no armored figure and no lifting action."
+        },
+        {
+          "path": "docs/preproduction/cinematic-art/generated-20261218-stark-refill-c/diorama/w1-s5-diorama.png",
+          "sha256": "9c1ccb0d69f8f89c551bcccf10f091346902371736ddeb20eff8c3064105cf68",
+          "blockedByArtPolicy": false,
+          "inReviewedArt": false,
+          "visualDisposition": "REUSABLE_CANDIDATE_PENDING_CONTRACT_REVIEW",
+          "observation": "Visored dark-armored figure on a freeway lifts a silver sedan overhead. No flags, logos, readable text, wounds or recognizable faces."
+        },
+        {
+          "path": "docs/preproduction/cinematic-art/generated-20261218-stark-refill-c/diorama/w1-s5-diorama-grille-v2.png",
+          "sha256": "ae140c3cfcf4ad390e0b7a473374efa2561eff0135867531f3d4f347e9ad98cc",
+          "blockedByArtPolicy": false,
+          "inReviewedArt": true,
+          "visualDisposition": "REUSABLE_CANDIDATE_PENDING_CONTRACT_REVIEW",
+          "observation": "Same armored-figure-lifting-sedan staging on a freeway as w1-s5-diorama.png (distinct bytes). No flags, logos, readable text, wounds or recognizable faces. Visually strong match for central beat; prior R16-EXISTING-ART-REVIEW-49 hold preserved until explicit promotion authorization."
+        }
+      ],
+      "providerSafetyHoldRecord": "NONE",
+      "preflightOutcome": "HOLD_PRESERVED_CANDIDATE_REUSABLE_ON_REVIEW",
+      "newGenerationRecommended": false,
+      "rights": "UNVERIFIED",
+      "approval": "NONE"
+    },
+    {
+      "eventId": "w1-s6",
+      "panelId": "w1-s6/1",
+      "sourceDetail": "Icing disrupts Stane’s suit",
+      "sourceDetailSha256": "8dcf8abb5a81e4f59f92af29232c5c7ab01639c10319980c4ebe2ea7235fd1e0",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Iron_Man_(2008_film)#Plot",
+      "timelineKind": "observation",
+      "priorHoldRecord": "LOREVERSE_RELEASE_01/existing-candidate-review-18.json (R16-EXISTING-ART-REVIEW-49)",
+      "existingCandidatesInspected": [
+        {
+          "path": "docs/preproduction/cinematic-art/stark/diorama/w1-s6-horizontal.png",
+          "sha256": "ef8b79e7b826808d9fbfb4005b6c2b38b79f89824f58f90d7795e09f7a55e091",
+          "blockedByArtPolicy": false,
+          "inReviewedArt": true,
+          "visualDisposition": "REJECT_MISSING_ACTION",
+          "observation": "Empty snow-dusted rooftop with HVAC units and skyline; no armored suit or icing disruption."
+        },
+        {
+          "path": "docs/preproduction/cinematic-art/generated-20261218-stark-refill-c/diorama/w1-s6-diorama.png",
+          "sha256": "efd31e77c22815c8c0edafb846df69ddc1e3dae9e6ba74a9927fea3a66084465",
+          "blockedByArtPolicy": false,
+          "inReviewedArt": true,
+          "visualDisposition": "HOLD_VISUAL_MISMATCH_OR_AMBIGUITY",
+          "observation": "Frost-covered armored figure lurches under a field/lab canopy tent with a hooded observer and monitor. No flags, logos, readable text or recognizable faces, but setting reads as ground-level cryo testing rather than icing disrupting the suit on a rooftop/in flight."
+        }
+      ],
+      "providerSafetyHoldRecord": "NONE",
+      "preflightOutcome": "HOLD_PRESERVED_ELIGIBLE_FOR_GENERATION_AFTER_APPROVAL",
+      "newGenerationRecommended": true,
+      "generationPrerequisite": "Explicit paid-generation approval and verified provider capacity. Depict anonymous armored suit visibly seized by frost/ice on a high-altitude/rooftop setting; no flags, logos, readable text, or actor likeness.",
+      "rights": "UNVERIFIED",
+      "approval": "NONE"
+    },
+    {
+      "eventId": "w3-s4",
+      "panelId": "w3-s4/1",
+      "sourceDetail": "Rhodey takes an armour home",
+      "sourceDetailSha256": "b322e3fb239976372bb6dd095d2779bbef054ca5c4ffb8addd5c3b1058e33df5",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Iron_Man_2#Plot",
+      "timelineKind": "observation",
+      "priorHoldRecord": "LOREVERSE_RELEASE_01/existing-candidate-review-22.json (R16-EXISTING-CANDIDATE-REVIEW-22); LOREVERSE_RELEASE_01/visual-preflight-batch-78.json",
+      "existingCandidatesInspected": [
+        {
+          "path": "docs/preproduction/cinematic-art/stark/diorama/w3-s4-horizontal.png",
+          "sha256": "c3b02d2316078d5a7e1f2d235f6066915b579ae2d56d0b3b65d348fbf7f44343",
+          "blockedByArtPolicy": false,
+          "inReviewedArt": true,
+          "visualDisposition": "REJECT_MISSING_ACTION_AND_LIKENESS_CAUTION",
+          "observation": "Coastal cocktail-party group with champagne glasses; zero armor and no departure/taking-home action. Foreground faces are detailed and raise likeness caution."
+        }
+      ],
+      "providerSafetyHoldRecord": "NONE",
+      "preflightOutcome": "HOLD_PRESERVED_ELIGIBLE_FOR_GENERATION_AFTER_APPROVAL",
+      "newGenerationRecommended": true,
+      "generationPrerequisite": "Explicit paid-generation approval and verified provider capacity. Depict anonymous/back-facing armored figure departing a night terrace or hangar toward the distance; no flags, logos, readable text, or actor likeness.",
+      "rights": "UNVERIFIED",
+      "approval": "NONE"
+    },
+    {
+      "eventId": "w4-2",
+      "panelId": "w4-2/1",
+      "sourceDetail": "Thor invades Jotunheim",
+      "sourceDetailSha256": "0993a5482affc2fff81f2862c3ce7201ddf504177b211e62c0ba74e45ca3c898",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Thor_(film)#Plot",
+      "timelineKind": "recap",
+      "priorHoldRecord": "LOREVERSE_RELEASE_01/existing-candidate-review-18.json (R16-EXISTING-ART-REVIEW-49)",
+      "existingCandidatesInspected": [
+        {
+          "path": "docs/preproduction/cinematic-art/worlds/diorama/jotunheim-arrival.png",
+          "sha256": "3d6b35d8d72f00865990a6e31bcab29fc766db48bb3e9f975c7a803564e32dcc",
+          "blockedByArtPolicy": false,
+          "inReviewedArt": false,
+          "visualDisposition": "HOLD_VISUAL_MISMATCH_OR_AMBIGUITY",
+          "observation": "Lone cloaked figure overlooks an icy valley under aurora. Clean (no flags, text, logos or faces), but does not depict a group invasion or active arrival into Jotunheim."
+        }
+      ],
+      "providerSafetyHoldRecord": "NONE",
+      "preflightOutcome": "HOLD_PRESERVED_ELIGIBLE_FOR_GENERATION_AFTER_APPROVAL",
+      "newGenerationRecommended": true,
+      "generationPrerequisite": "Explicit paid-generation approval and verified provider capacity. Depict a small group of anonymous cloaked/armored silhouettes advancing across a frozen expanse toward towering ice arches; non-graphic, no flags, logos, readable text, or actor likeness.",
+      "rights": "UNVERIFIED",
+      "approval": "NONE"
+    },
+    {
+      "eventId": "w5-s1",
+      "panelId": "w5-s1/1",
+      "sourceDetail": "Bucky interrupts a beating",
+      "sourceDetailSha256": "f0ad854a698b814169f9ad223a773a03375d3d7a301b2cbb60c375f0f60e146c",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Captain_America:_The_First_Avenger#Plot",
+      "timelineKind": "observation",
+      "priorHoldRecord": "LOREVERSE_RELEASE_01/existing-candidate-review-16.json (R16-EXISTING-ART-REVIEW-47)",
+      "existingCandidatesInspected": [
+        {
+          "path": "docs/preproduction/cinematic-art/reviewed-20261217-w5-10/diorama/w5-s1-3a32359f31.png",
+          "sha256": "3a32359f31a727bdd1957adb4763fa961fb384ab9abea64371d66e9d586640bd",
+          "blockedByArtPolicy": false,
+          "inReviewedArt": true,
+          "visualDisposition": "HOLD_PRESERVED_SECONDARY_REUSE_CANDIDATE",
+          "observation": "Backlit brick-alley diorama with three anonymous silhouettes: a seated figure slumped by a trash can on the left, a standing figure stepping between them extending an arm to stop a hooded aggressor on the right. No flags, logos, readable text, blood, weapons or recognizable faces. Visually communicates intervention after an altercation; prior R16-EXISTING-ART-REVIEW-47 hold preserved until explicit promotion authorization."
+        },
+        {
+          "path": "docs/preproduction/held-candidates/20261217-w5-10/package/w5-s1.png",
+          "sha256": "3a32359f31a727bdd1957adb4763fa961fb384ab9abea64371d66e9d586640bd",
+          "blockedByArtPolicy": false,
+          "inReviewedArt": false,
+          "visualDisposition": "DUPLICATE_BYTE_COPY",
+          "observation": "Exact SHA-256 duplicate of reviewed-20261217-w5-10/diorama/w5-s1-3a32359f31.png."
+        }
+      ],
+      "providerSafetyHoldRecord": "NONE",
+      "preflightOutcome": "HOLD_PRESERVED_SECONDARY_REUSABLE_CANDIDATE",
+      "newGenerationRecommended": false,
+      "rights": "UNVERIFIED",
+      "approval": "NONE"
+    }
+  ]
+}
