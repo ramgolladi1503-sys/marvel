@@ -1020,3 +1020,15 @@ A two-prompt parallel generation call for `w23-8` and `w49.4-5` returned an outp
 - Anchor and release checks PASS, zero release errors. Four R16 policy tests PASS. Browser PASS across 205 paths and 449 production gates, including loading the 14 new anchors. The first expanded browser check timed out on a lazy image until scrolled into view; the check now scrolls to the target.
 - From the first recorded batch review to this checkpoint, 2451 seconds elapsed, approximately 20.6 accepted anchors/hour. This wall time includes the interrupted execution and validation. Rights UNVERIFIED, founder approval NONE. Disk approximately 14 GiB free. No push.
 - Next work is fresh source and exclusion preflight for unanchored events, followed by visual review of existing artwork or permitted generation. Preserve held decisions and provider no-retry records.
+
+
+## R16 existing-art exhaustion & post-recovery cinematic pilot · 2026-12-24T20:38:00Z
+
+- Batches 97–110 exhausted the entire eligible unheld existing-art recovery queue: `353` reviewed / `220` accepted / `133` held (`62.3%`). Coverage moved `595 → 815` distinct provisional event anchors (`2,139` source events, `205` paths, `2,742` panel associations, `60` independent shot panels / `35` events). Remaining eligible existing-art count: **`0`**.
+- Post-recovery cinematic pilot completed at zero cost for `w41.1` (*Loki S1E01*) and `w44.6` (*Ms. Marvel S1E06*):
+  - Machine-readable dossier: `LOREVERSE_RELEASE_01/cinematic-pilot-w41.1-w44.6.json`
+  - Treatment, failure-mode audit, 10-point QA rubric, decision gate & handoff: `LOREVERSE_RELEASE_01/CINEMATIC_PILOT_TREATMENT_R16.md`
+  - Zero-dependency read-only storyboard review: `LOREVERSE_RELEASE_01/pilot-storyboard-w41.1-w44.6.html` (clearly marks neutral placeholders as NOT finished cinema)
+- Bounded proposal: `6` new event anchors (`w41.1-1`, `w41.1-6`, `w44.6-1`, `w44.6-3`, `w44.6-4`, `w44.6-5`) + `4` truly independent complementary shots (`w41.1-4/shot2`, `w41.1-7/shot2`, `w44.6-2/shot2`, `w44.6-5/shot2`). All marked `generationAuthorized: false`. Zero generation calls executed.
+- Validators: `validate_event_anchors.py` `PASS_VERIFIED` (`815` anchors), `validate_release.py` `PASS` (`3,834` files, `0` errors), `build_contact_sheets.py --check` `PASS` (`202` sheets). `validate_browser.mjs` remains `ENV_BLOCKED` (Chrome debugging endpoint unavailable). Historical `shot-contact-sheets/` left unregenerated (`Lavc62.2` vs `Lavc63.2` byte drift).
+- Rights `UNVERIFIED`, approval `NONE`. Disk free `7.6 GiB`. Next decision: approve or reject the bounded 10-image pilot after confirming provider, per-image cost/credits, and rights terms.
