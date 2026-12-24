@@ -9775,6 +9775,30 @@
       "approval": "NONE",
       "imagePath": "LOREVERSE_RELEASE_01/artwork/w54.6-2-parker-accepts-r1.png",
       "imageSha256": "82c2b416e6166dff504ef2dc4e6980cde9c8ee5ec6fe99e340e8be9582b65571"
+    },
+    {
+      "eventId": "what1.7-7",
+      "panelId": "what1.7-7/1",
+      "status": "CAPACITY_DEFERRED",
+      "reservedAtUtc": "2026-12-22T19:58:29.143401+00:00",
+      "repositoryHead": "84e468ec4fc1f9a86449b5a08ea202365d53ad2b",
+      "releaseIndexSha256": "ec73acc8c3f4c8816484f0fabc8829991ac9a8e6a8a051f1487e96538094741c",
+      "sourceDetail": "Thor organizes cleanup",
+      "sourceDetailSha256": "c7276c947a120627a89332aad7ede8924c3f8eb9498244ef9d73a24694249296",
+      "sourceEvidence": {
+        "url": "https://en.wikipedia.org/wiki/What_If...%3F_season_1#Episodes",
+        "section": "Episode 7",
+        "supportedBeat": "Thor and partygoers clean up before Frigga arrives."
+      },
+      "approval": "NONE",
+      "capacityResult": {
+        "httpStatus": 429,
+        "code": "usage_limit_reached",
+        "resetsAtUnix": 1797972049,
+        "recordedAtUtc": "2026-12-22T20:00:02.066836+00:00",
+        "outputReturned": false,
+        "retryPerformed": false
+      }
     }
   ]
 }
