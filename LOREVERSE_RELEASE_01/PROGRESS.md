@@ -1093,3 +1093,14 @@ A two-prompt parallel generation call for `w23-8` and `w49.4-5` returned an outp
   - Explicit `panelSlotPlans` classifying all **`6,417`** `panelSlots` (`HELD_CROP: 2,635`, `HELD_STILL: 47`, `HELD_DISTINCT_SHOT: 60`, `NEEDS_NEW_ANCHOR_ART: 923`, `BLOCKED_HOLD_OR_EDITORIAL: 257`, `OPTIONAL_COMPLEMENT_OR_REUSE: 2,495`) — zero silent blank slots.
 - Updated `LOREVERSE_RELEASE_01/story-atlas-prototype.html` overlay to display Before → After chain, canonical unit roles, hold/editorial notes, and certainty tag.
 - Zero image generations attempted during active `HTTP 429` cooldown (resets ~`2026-12-25T02:15Z`).
+
+
+## R16 Antigravity built-in 2-image trial (`w39.1-5`, `w39.1-6` → `817` anchors) · 2026-12-24T23:16:00Z
+
+- Executed bounded 2-image reference-conditioned trial using Antigravity's built-in `generate_image` (Nano Banana) with `ImagePaths: [w39.1-2.png, w39.1-3.png]`. Both succeeded on first attempt (`0` retries, `0` paid API calls, `0` `429` errors).
+- **Results (`2/2` accepted at `10/10`, zero hard fails):**
+  - `w39.1-5` (*Mr Hart chokes*): `LOREVERSE_RELEASE_01/artwork/w39.1-5-hart-chokes-r1.png` (`babfb2686232…`).
+  - `w39.1-6` (*Vision intervenes*): `LOREVERSE_RELEASE_01/artwork/w39.1-6-vision-intervenes-r1.png` (`53fd85b4854a…`).
+- **Integrated canonically** via `integrate_event_anchor.py` + `event-anchor-decisions.json` with honest tool label `Antigravity built-in generate_image (Nano Banana)`. **`w39.1` (*WandaVision S1E01*) is now `8/8` (`100%`) anchored** (`2` units total at 100%: `w82.6`, `w39.1`).
+- **Updated counts:** `815 → 817` provisional anchors (`+2`), `2,742 → 2,744` panel associations (`+2`), `60/35` independent shots unchanged, `rights: UNVERIFIED`, `approval: NONE`.
+- **Validators:** `validate_event_anchors.py` `PASS_VERIFIED` (`817` anchors), `validate_release.py` `PASS` (`3,836` files, `0` errors), `build_contact_sheets.py --check` `PASS` (`202` sheets).

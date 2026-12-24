@@ -1,18 +1,18 @@
 {
-  "indexSha256": "3c97440da33887da79966fc5e78be5e21958b6fa67cf0cb9bce9987f4ca4de4c",
-  "sourceRevision": "cee0ebee39cc2fce608a88864b79f8eee2cf2dcd",
+  "indexSha256": "d1055e7ab553adbcae35479738a96e3246b731fccc7450881d18de1106e7cabe",
+  "sourceRevision": "97ae1c7a80994f85798346aea84fff4af4bf93b6",
   "totalEvents": 2139,
-  "anchoredEvents": 815,
-  "distinctAnchorImages": 815,
+  "anchoredEvents": 817,
+  "distinctAnchorImages": 817,
   "approval": "NONE",
   "rights": "UNVERIFIED",
   "counts": {
-    "ANCHORED": 815,
+    "ANCHORED": 817,
     "GENERATION_HOLD": 49,
     "PREFLIGHT_REQUIRED": 119,
     "EDITORIAL_REPAIR_REQUIRED": 46,
     "GENERATION_OR_EDITORIAL_HOLD": 39,
-    "INDIVIDUAL_PREFLIGHT_REQUIRED": 1070,
+    "INDIVIDUAL_PREFLIGHT_REQUIRED": 1068,
     "SOURCE_CLARIFICATION_HOLD": 1
   },
   "policy": "One primary state per event. Preflight is required before generation. Existing imagery is reviewed first.",
@@ -17744,12 +17744,12 @@
     },
     {
       "eventId": "w39.1-5",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Mr Hart chokes",
       "sourceDetailSha256": "6fa9a8b36540a88d8e426977ee3d9d62da5181e1e2b835bc3dbdf79d3705e9d5",
       "sourceUrl": "https://en.wikipedia.org/wiki/WandaVision#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Exact 1950s dining room and wardrobe continuity with w39.1-2.png and w39.1-3.png; stout bespectacled boss clearly clutches throat gasping as his wife reaches out and Wanda/Vision freeze across the table; zero text/logos/gore. Single provisional interpretive diorama; generic likenesses; rights UNVERIFIED, approval NONE.",
       "panelStates": [
         {
           "panelId": "w39.1-5/1",
@@ -17766,18 +17766,18 @@
       ],
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
-      "preflightWorkOrder": "SOURCE_AND_RESTRICTION_PREFLIGHT",
-      "existingCandidateCount": 0,
-      "associatedPanelCount": 0
+      "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
+      "existingCandidateCount": 1,
+      "associatedPanelCount": 1
     },
     {
       "eventId": "w39.1-6",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Vision intervenes",
       "sourceDetailSha256": "7f5384a06a100a6c777e93305c31d4d418773a879926d8bfebc71621d1df9613",
       "sourceUrl": "https://en.wikipedia.org/wiki/WandaVision#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Exact 1950s dining room and wardrobe continuity with w39.1-5; dark-haired husband clearly reaches behind boss with faintly glowing cyan translucent phasing hand to save him; zero text/logos/gore. Single provisional interpretive diorama; generic likenesses; rights UNVERIFIED, approval NONE.",
       "panelStates": [
         {
           "panelId": "w39.1-6/1",
@@ -17794,9 +17794,9 @@
       ],
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
-      "preflightWorkOrder": "SOURCE_AND_RESTRICTION_PREFLIGHT",
-      "existingCandidateCount": 0,
-      "associatedPanelCount": 0
+      "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
+      "existingCandidateCount": 1,
+      "associatedPanelCount": 1
     },
     {
       "eventId": "w39.1-7",
