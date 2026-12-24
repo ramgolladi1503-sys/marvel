@@ -5955,10 +5955,11 @@ Source page 80 · Steven understands their childhood
 - SOURCE_AND_RIGHTS_REVIEW — Held image. Source fidelity, likeness and rights require review.
 - Next action — Confirm the central beat from the cited source, check safety, rights and exact-asset exclusions, then document creative staging as interpretive before generation or mapping.
 
-## w43.5-5 · BLOCKED
+## w43.5-5 · PARTIAL
 Source page 80 · The dead attack
 - INDIVIDUAL_PREFLIGHT_REQUIRED — R16 permits interpretive staging; this event still requires individual source, safety, rights and editorial preflight. Generation is not authorized by this classification.
-- NO_ELIGIBLE_SCENE_ART — R16 individual preflight required; no artwork has been generated or accepted.
+- SOURCE_AND_RIGHTS_REVIEW — Held image. Source fidelity, likeness and rights require review.
+- PANEL_ASSOCIATION_GAP — Not all three slots have an eligible image.
 - Next action — Confirm the central beat from the cited source, check safety, rights and exact-asset exclusions, then document creative staging as interpretive before generation or mapping.
 
 ## w43.5-6 · PARTIAL
@@ -7171,10 +7172,11 @@ Source page 104 · Human captives wake up
 - PANEL_ASSOCIATION_GAP — Not all three slots have an eligible image.
 - Next action — Review the held image against the source requirements and clear rights before approval.
 
-## w49.1-1 · BLOCKED
+## w49.1-1 · PARTIAL
 Source page 105 · Loki slips between times
 - INDIVIDUAL_PREFLIGHT_REQUIRED — R16 permits interpretive staging; this event still requires individual source, safety, rights and editorial preflight. Generation is not authorized by this classification.
-- NO_ELIGIBLE_SCENE_ART — R16 individual preflight required; no artwork has been generated or accepted.
+- SOURCE_AND_RIGHTS_REVIEW — Held image. Source fidelity, likeness and rights require review.
+- PANEL_ASSOCIATION_GAP — Not all three slots have an eligible image.
 - Next action — Confirm the central beat from the cited source, check safety, rights and exact-asset exclusions, then document creative staging as interpretive before generation or mapping.
 
 ## w49.1-2 · PARTIAL
@@ -7195,22 +7197,25 @@ Source page 105 · Present Mobius enters the chamber
 - SOURCE_AND_RIGHTS_REVIEW — Held image. Source fidelity, likeness and rights require review.
 - Next action — Confirm the central beat from the cited source, check safety, rights and exact-asset exclusions, then document creative staging as interpretive before generation or mapping.
 
-## w49.1-5 · BLOCKED
+## w49.1-5 · PARTIAL
 Source page 105 · Loki encounters Sylvie
 - INDIVIDUAL_PREFLIGHT_REQUIRED — R16 permits interpretive staging; this event still requires individual source, safety, rights and editorial preflight. Generation is not authorized by this classification.
-- NO_ELIGIBLE_SCENE_ART — R16 individual preflight required; no artwork has been generated or accepted.
+- SOURCE_AND_RIGHTS_REVIEW — Held image. Source fidelity, likeness and rights require review.
+- PANEL_ASSOCIATION_GAP — Not all three slots have an eligible image.
 - Next action — Confirm the central beat from the cited source, check safety, rights and exact-asset exclusions, then document creative staging as interpretive before generation or mapping.
 
-## w49.1-6 · BLOCKED
+## w49.1-6 · PARTIAL
 Source page 105 · An unseen figure prunes Loki
 - INDIVIDUAL_PREFLIGHT_REQUIRED — R16 permits interpretive staging; this event still requires individual source, safety, rights and editorial preflight. Generation is not authorized by this classification.
-- NO_ELIGIBLE_SCENE_ART — R16 individual preflight required; no artwork has been generated or accepted.
+- SOURCE_AND_RIGHTS_REVIEW — Held image. Source fidelity, likeness and rights require review.
+- PANEL_ASSOCIATION_GAP — Not all three slots have an eligible image.
 - Next action — Confirm the central beat from the cited source, check safety, rights and exact-asset exclusions, then document creative staging as interpretive before generation or mapping.
 
-## w49.1-7 · BLOCKED
+## w49.1-7 · PARTIAL
 Source page 105 · Mobius pulls Loki back
 - INDIVIDUAL_PREFLIGHT_REQUIRED — R16 permits interpretive staging; this event still requires individual source, safety, rights and editorial preflight. Generation is not authorized by this classification.
-- NO_ELIGIBLE_SCENE_ART — R16 individual preflight required; no artwork has been generated or accepted.
+- SOURCE_AND_RIGHTS_REVIEW — Held image. Source fidelity, likeness and rights require review.
+- PANEL_ASSOCIATION_GAP — Not all three slots have an eligible image.
 - Next action — Confirm the central beat from the cited source, check safety, rights and exact-asset exclusions, then document creative staging as interpretive before generation or mapping.
 
 ## w49.1-s1 · PARTIAL

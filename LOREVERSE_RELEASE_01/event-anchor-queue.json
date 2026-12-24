@@ -1,18 +1,18 @@
 {
-  "indexSha256": "d1055e7ab553adbcae35479738a96e3246b731fccc7450881d18de1106e7cabe",
-  "sourceRevision": "97ae1c7a80994f85798346aea84fff4af4bf93b6",
+  "indexSha256": "711e2e6bb98eb7ed7cd2ef4e15c55dd6682482605cacce6339de4c4c8a8bfb65",
+  "sourceRevision": "a3d48883e559a3658f517841ad90c2b43b0ed1dc",
   "totalEvents": 2139,
-  "anchoredEvents": 817,
-  "distinctAnchorImages": 817,
+  "anchoredEvents": 822,
+  "distinctAnchorImages": 822,
   "approval": "NONE",
   "rights": "UNVERIFIED",
   "counts": {
-    "ANCHORED": 817,
+    "ANCHORED": 822,
     "GENERATION_HOLD": 49,
     "PREFLIGHT_REQUIRED": 119,
     "EDITORIAL_REPAIR_REQUIRED": 46,
     "GENERATION_OR_EDITORIAL_HOLD": 39,
-    "INDIVIDUAL_PREFLIGHT_REQUIRED": 1068,
+    "INDIVIDUAL_PREFLIGHT_REQUIRED": 1063,
     "SOURCE_CLARIFICATION_HOLD": 1
   },
   "policy": "One primary state per event. Preflight is required before generation. Existing imagery is reviewed first.",
@@ -24513,12 +24513,12 @@
     },
     {
       "eventId": "w43.5-5",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "The dead attack",
       "sourceDetailSha256": "1492fcf0c8cfbec2e82c5e01c55ede1a77f620b6d5f78eb2708cfc613e011717",
       "sourceUrl": "https://en.wikipedia.org/wiki/Moon_Knight_(miniseries)#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Exact Marc/Steven wardrobe continuity with w43.5-4.png (navy sweater/khakis & cream shirt/olive pants) bracing defensively on Duat ship rail against two spectral spirits rising from golden dunes. Score 9/10; minor caveat: ship deck is slightly schematic. Single provisional interpretive diorama; rights UNVERIFIED, approval NONE.",
       "panelStates": [
         {
           "panelId": "w43.5-5/1",
@@ -24535,9 +24535,9 @@
       ],
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
-      "preflightWorkOrder": "SOURCE_AND_RESTRICTION_PREFLIGHT",
-      "existingCandidateCount": 0,
-      "associatedPanelCount": 0
+      "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
+      "existingCandidateCount": 1,
+      "associatedPanelCount": 1
     },
     {
       "eventId": "w43.5-6",
@@ -29958,12 +29958,12 @@
     },
     {
       "eventId": "w49.1-1",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Loki slips between times",
       "sourceDetailSha256": "e7959755b3dd89d3c97bf3d7b8c662a0f1fc740a57fc75a70f6a9f74b0d8bf6d",
       "sourceUrl": "https://en.wikipedia.org/wiki/Loki_season_2#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Exact TVA teal-and-amber pipe/sconce/underside continuity with mobius-seeks-ob.png; three staggered translucent silhouettes convey uncontrolled time-slipping clearly without text. Score 10/10. Single provisional interpretive diorama; rights UNVERIFIED, approval NONE.",
       "panelStates": [
         {
           "panelId": "w49.1-1/1",
@@ -29980,9 +29980,9 @@
       ],
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
-      "preflightWorkOrder": "SOURCE_AND_RESTRICTION_PREFLIGHT",
-      "existingCandidateCount": 0,
-      "associatedPanelCount": 0
+      "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
+      "existingCandidateCount": 1,
+      "associatedPanelCount": 1
     },
     {
       "eventId": "w49.1-2",
@@ -30070,12 +30070,12 @@
     },
     {
       "eventId": "w49.1-5",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Loki encounters Sylvie",
       "sourceDetailSha256": "7a136eef9b527dd3c61de53ea1d63fb5da1c5091146f6eaec732322f1f97188e",
       "sourceUrl": "https://en.wikipedia.org/wiki/Loki_season_2#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Exact circular marble/brass floor rings and fluted teal columns matching w49.1-4.png; warm amber elevator vs cool cyan corridor highlights reunion cleanly. Score 10/10. Single provisional interpretive diorama; rights UNVERIFIED, approval NONE.",
       "panelStates": [
         {
           "panelId": "w49.1-5/1",
@@ -30092,18 +30092,18 @@
       ],
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
-      "preflightWorkOrder": "SOURCE_AND_RESTRICTION_PREFLIGHT",
-      "existingCandidateCount": 0,
-      "associatedPanelCount": 0
+      "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
+      "existingCandidateCount": 1,
+      "associatedPanelCount": 1
     },
     {
       "eventId": "w49.1-6",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "An unseen figure prunes Loki",
       "sourceDetailSha256": "f79a797f08bd34fee182e3e534aaebaa5ee4b9af5261a65194e273c9f53f3a0e",
       "sourceUrl": "https://en.wikipedia.org/wiki/Loki_season_2#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Matches w49.1-4/5 marble/brass floor and elevator alcove; attacker deliberately obscured in shadow extending only gloved forearm and amber baton. Score 9/10; minor caveat: Loki glances right rather than directly at shadowed arm. Single provisional interpretive diorama; rights UNVERIFIED, approval NONE.",
       "panelStates": [
         {
           "panelId": "w49.1-6/1",
@@ -30120,18 +30120,18 @@
       ],
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
-      "preflightWorkOrder": "SOURCE_AND_RESTRICTION_PREFLIGHT",
-      "existingCandidateCount": 0,
-      "associatedPanelCount": 0
+      "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
+      "existingCandidateCount": 1,
+      "associatedPanelCount": 1
     },
     {
       "eventId": "w49.1-7",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Mobius pulls Loki back",
       "sourceDetailSha256": "5f0a2c96e79347e069b3b9147ec878405e7df339bc603f4c871b0268c85617de",
       "sourceUrl": "https://en.wikipedia.org/wiki/Loki_season_2#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Exact riveted teal pipes, amber cage lamps, and underside machinery matching mobius-seeks-ob.png; dramatic rescue action from golden-cyan storm is unmistakable. Score 10/10. Single provisional interpretive diorama; rights UNVERIFIED, approval NONE.",
       "panelStates": [
         {
           "panelId": "w49.1-7/1",
@@ -30148,9 +30148,9 @@
       ],
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
-      "preflightWorkOrder": "SOURCE_AND_RESTRICTION_PREFLIGHT",
-      "existingCandidateCount": 0,
-      "associatedPanelCount": 0
+      "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
+      "existingCandidateCount": 1,
+      "associatedPanelCount": 1
     },
     {
       "eventId": "w49.1-s1",

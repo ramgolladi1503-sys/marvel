@@ -1104,3 +1104,16 @@ A two-prompt parallel generation call for `w23-8` and `w49.4-5` returned an outp
 - **Integrated canonically** via `integrate_event_anchor.py` + `event-anchor-decisions.json` with honest tool label `Antigravity built-in generate_image (Nano Banana)`. **`w39.1` (*WandaVision S1E01*) is now `8/8` (`100%`) anchored** (`2` units total at 100%: `w82.6`, `w39.1`).
 - **Updated counts:** `815 → 817` provisional anchors (`+2`), `2,742 → 2,744` panel associations (`+2`), `60/35` independent shots unchanged, `rights: UNVERIFIED`, `approval: NONE`.
 - **Validators:** `validate_event_anchors.py` `PASS_VERIFIED` (`817` anchors), `validate_release.py` `PASS` (`3,836` files, `0` errors), `build_contact_sheets.py --check` `PASS` (`202` sheets).
+
+
+## R16 Wave 1 built-in Nano Banana production (`w43.5-5`, `w49.1-1/5/6/7` → `822` anchors) · 2026-12-24T23:31:00Z
+
+- Executed bounded 6-event Wave 1 batch using Antigravity built-in `generate_image` (Nano Banana) with `ImagePaths` reference conditioning (`0` retries, `0` paid API calls, `0` `429` errors).
+- **Results:** `5/6` generated & accepted; `1/6` (`w10-3`) returned `image failed to generate: no image generated in response` (not retried; remains unanchored).
+  - `w43.5-5` (*The dead attack*): `9/10` (`019c91fef582…`) — `w43.5` now `7/8`.
+  - `w49.1-1` (*Loki slips between times*): `10/10` (`7d469d7eb46a…`).
+  - `w49.1-5` (*Loki encounters Sylvie*): `10/10` (`edbab0559ed2…`).
+  - `w49.1-6` (*An unseen figure prunes Loki*): `9/10` (`8ca4ce3e50d5…`).
+  - `w49.1-7` (*Mobius pulls Loki back*): `10/10` (`b2095d39ed34…`).
+- **`w49.1` (*Loki S2E01*) is now `8/8` (`100%`) anchored** (`3` units total at 100%: `w82.6`, `w39.1`, `w49.1`).
+- **Updated canonical counts:** `817 → 822` provisional anchors (`+5`), `2,744 → 2,749` panel associations (`+5`), `60/35` independent shots unchanged, `rights: UNVERIFIED`, `approval: NONE`.
