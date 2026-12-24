@@ -1,18 +1,18 @@
 {
-  "indexSha256": "2abbd209e88f1e2ef32adc004b952eba6812a86ca2f63c60c2928e8f2526d89f",
-  "sourceRevision": "63929841dfdc3ed63fb2470549e222a1c98aeb73",
+  "indexSha256": "65400c8d9e4f3455c95947d181b9d5b203cca6525182b6c5ca351b41ca1a26a2",
+  "sourceRevision": "4214d0b26dd46dc311f621bfa93c8a64d9b698db",
   "totalEvents": 2139,
-  "anchoredEvents": 713,
-  "distinctAnchorImages": 713,
+  "anchoredEvents": 736,
+  "distinctAnchorImages": 736,
   "approval": "NONE",
   "rights": "UNVERIFIED",
   "counts": {
-    "ANCHORED": 713,
+    "ANCHORED": 736,
     "GENERATION_HOLD": 49,
     "PREFLIGHT_REQUIRED": 119,
     "EDITORIAL_REPAIR_REQUIRED": 46,
     "GENERATION_OR_EDITORIAL_HOLD": 39,
-    "INDIVIDUAL_PREFLIGHT_REQUIRED": 1172,
+    "INDIVIDUAL_PREFLIGHT_REQUIRED": 1149,
     "SOURCE_CLARIFICATION_HOLD": 1
   },
   "policy": "One primary state per event. Preflight is required before generation. Existing imagery is reviewed first.",
@@ -32492,12 +32492,12 @@
     },
     {
       "eventId": "w52.2-3",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "The singers gather underground",
       "sourceDetailSha256": "fc5b2b9af182d6ec9e96de1f6324c6e8f929c72363a8bbd8e408f55e4ef01682",
       "sourceUrl": "https://en.wikipedia.org/wiki/Agatha_All_Along_(miniseries)#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Five women gathered around a candlelit wooden table in a stone underground cellar singing from an open music book. No flags, logos, readable text or weapons observed. Cellar architecture, wardrobe and stylized appearances are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w52.2-3/1",
@@ -32515,7 +32515,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -32627,12 +32627,12 @@
     },
     {
       "eventId": "w52.3-1",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "A house presents wine",
       "sourceDetailSha256": "2b688700eb9872350624b8317c56d07c0febbc607b224b827ef583f3fbe94637",
       "sourceUrl": "https://en.wikipedia.org/wiki/Agatha_All_Along_(miniseries)#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Stormy coastal cottage interior with a lit fireplace and candlelit dining table set with poured glasses of red wine awaiting the coven. No faces, flags, logos, readable text or weapons observed. Cottage decor, storm seascape and wine staging are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w52.3-1/1",
@@ -32650,7 +32650,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -32874,12 +32874,12 @@
     },
     {
       "eventId": "w52.4-2",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Rio emerges",
       "sourceDetailSha256": "4d1f62d3266b3594b629fa0fb2154bd5344023db86d81176ac4d16aa5f917209",
       "sourceUrl": "https://en.wikipedia.org/wiki/Agatha_All_Along_(miniseries)#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "An anonymous hooded cloaked figure steps forward emerging out of swirling backlit mist on a circular platform. No recognizable face, flags, logos, readable text or weapons observed. Platform geometry, mist lighting and hooded cloak are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w52.4-2/1",
@@ -32897,7 +32897,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -33093,12 +33093,12 @@
     },
     {
       "eventId": "w52.5-2",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "The witches improvise brooms",
       "sourceDetailSha256": "0c178c29bfb0c1e02a3f93da82ea89330aa8ab5c5c03e21e3527dcf60557ae87",
       "sourceUrl": "https://en.wikipedia.org/wiki/Agatha_All_Along_(miniseries)#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Five women in a moonlit forest clearing gather twigs, twine and bundles of straw binding them together into improvised brooms. No flags, logos, readable text or weapons observed. Forest clearing, costumes and stylized appearances are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w52.5-2/1",
@@ -33116,7 +33116,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -33284,12 +33284,12 @@
     },
     {
       "eventId": "w52.6-1",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Lilia places a sigil on William",
       "sourceDetailSha256": "f41c081ceead54777e6e21a439ca8ef1237dbb18c77a4a5c99629d62f8b15cb6",
       "sourceUrl": "https://en.wikipedia.org/wiki/Agatha_All_Along_(miniseries)#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "An older woman in purple robes at a candlelit tarot shop table extends her hand placing a glowing golden sigil above a teenage boy's shoulder. No flags, logos, readable text or weapons observed. Shop props, sigil glyph and stylized appearances are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w52.6-1/1",
@@ -33307,7 +33307,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -33424,12 +33424,12 @@
     },
     {
       "eventId": "w52.6-6",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Billy seeks Tommy",
       "sourceDetailSha256": "4a8ef11a5aaff9c57348826a8cf9bbdbe8e979c0b2b501479359b7907252563e",
       "sourceUrl": "https://en.wikipedia.org/wiki/Agatha_All_Along_(miniseries)#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "A young man in a blue cloak and pointed hat raises a glowing lantern searching ahead along a misty woodland path. No flags, logos, readable text or weapons observed. Costume styling, misty forest path and stylized appearance are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w52.6-6/1",
@@ -33447,7 +33447,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -33531,12 +33531,12 @@
     },
     {
       "eventId": "w52.7-2",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "The tarot trial gains meaning",
       "sourceDetailSha256": "4ba490b0ca76efa7cf5d7129456a1c81bc0a97195baac63bc18ba01078cd0731",
       "sourceUrl": "https://en.wikipedia.org/wiki/Agatha_All_Along_(miniseries)#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Four coven members gather around a candlelit tarot table under a celestial dome studying the laid-out cards together. No flags, logos, readable text or weapons observed. Chamber dome, card designs and stylized appearances are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w52.7-2/1",
@@ -33554,17 +33554,17 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
       "eventId": "w52.7-3",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Lilia identifies Death",
       "sourceDetailSha256": "94f67aff75c02b7074eedaef51a895108ba9a9f57b330e9c8e9e1fe71c9971bf",
       "sourceUrl": "https://en.wikipedia.org/wiki/Agatha_All_Along_(miniseries)#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "An older woman in purple robes sits beside three laid tarot cards including the Death card facing a dark-cloaked hooded woman in a moonlit stone tower chamber. No flags, logos, readable text or weapons observed. Tower window, card art and stylized appearances are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w52.7-3/1",
@@ -33582,7 +33582,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -33615,12 +33615,12 @@
     },
     {
       "eventId": "w52.7-5",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Lilia sends her friends ahead",
       "sourceDetailSha256": "9a746f0b6d72c939ed53418a588437c412e34d2ee0ffaa3af8de42da7885c90e",
       "sourceUrl": "https://en.wikipedia.org/wiki/Agatha_All_Along_(miniseries)#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "An older woman in purple robes pauses beside a gnarled tree gesturing forward along a moonlit woodland trail as two lantern-carrying companions walk ahead. No flags, logos, readable text or weapons observed. Woodland trail, robes and stylized appearances are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w52.7-5/1",
@@ -33638,7 +33638,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -33722,12 +33722,12 @@
     },
     {
       "eventId": "w52.8-1",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Jen confronts Agatha",
       "sourceDetailSha256": "e4a24a1c1110b90eeb08c12bc7dac6eceab8498e99e2568de040eab9dcf5a775",
       "sourceUrl": "https://en.wikipedia.org/wiki/Agatha_All_Along_(miniseries)#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Two women in ornate dark and purple period attire sit tensely facing each other across a moonlit stone clearing in direct confrontation. No flags, logos, readable text or weapons observed. Period attire, moonlit arch and stylized appearances are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w52.8-1/1",
@@ -33745,7 +33745,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -33890,12 +33890,12 @@
     },
     {
       "eventId": "w52.8-7",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Billy recognizes his room in the Road",
       "sourceDetailSha256": "01f3c746170b5dd6625f76054444d4ee155c5535349672442ca759c6cf942fd2",
       "sourceUrl": "https://en.wikipedia.org/wiki/Agatha_All_Along_(miniseries)#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "A backpacked teenager standing on a glowing mystical stone road gazes in stunned recognition through an open doorway into his familiar suburban bedroom. No flags, logos, readable text or weapons observed. Mystical road arches, bedroom layout and stylized appearance are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w52.8-7/1",
@@ -33913,7 +33913,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -34328,12 +34328,12 @@
     },
     {
       "eventId": "w53.1-7",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Fisk confronts Vanessa",
       "sourceDetailSha256": "7a83495f449a1442e6c0629ffdd2369411ec5fa50134aad9ed510269f0542c5a",
       "sourceUrl": "https://en.wikipedia.org/wiki/Daredevil:_Born_Again_season_1#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "A heavy-set bald suited man with clasped hands sits across a tense night table from a guarded woman overlooking the city skyline. No flags, logos, readable text or weapons observed. Apartment interior, skyline and stylized appearances are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w53.1-7/1",
@@ -34351,7 +34351,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -34435,12 +34435,12 @@
     },
     {
       "eventId": "w53.2-3",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Hector faces prosecution",
       "sourceDetailSha256": "859c46d1d8e0f2378249c17b273cd20d7f6e5e67fae5d79492e41cb6654aa484",
       "sourceUrl": "https://en.wikipedia.org/wiki/Daredevil:_Born_Again_season_1#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "A back-facing defendant stands at a wooden courtroom podium before a presiding judge flanked by opposing counsel tables. No flags, logos, readable text or weapons observed. Courtroom architecture, attendees and rear view are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w53.2-3/1",
@@ -34458,7 +34458,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -34570,12 +34570,12 @@
     },
     {
       "eventId": "w53.3-1",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "A witness retreats",
       "sourceDetailSha256": "3785d3082a95889830909356ff94cf55fd060bea8b83e65dfcc6455adcac2049",
       "sourceUrl": "https://en.wikipedia.org/wiki/Daredevil:_Born_Again_season_1#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "A reluctant man grips his apartment door pulling back in hesitation as a suited blind lawyer in red-tinted glasses holding a cane gestures calmly from the hallway. No flags, logos, readable text or weapons observed. Hallway layout, wardrobe and stylized appearances are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w53.3-1/1",
@@ -34593,7 +34593,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -34817,12 +34817,12 @@
     },
     {
       "eventId": "w53.4-3",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Matt resumes training",
       "sourceDetailSha256": "f637a33832efedb782e11181f9f11d5840bb5ecb2201bd0f50686a1e3529fe35",
       "sourceUrl": "https://en.wikipedia.org/wiki/Daredevil:_Born_Again_season_1#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "A man in red-tinted glasses wearing sweat-damp workout clothes and a neck towel leans against a rowing machine inside a brick training gym. No flags, logos, readable text or weapons observed. Gym equipment, brick loft and stylized appearance are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w53.4-3/1",
@@ -34840,7 +34840,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -35395,12 +35395,12 @@
     },
     {
       "eventId": "w53.7-2",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Matt races to her office",
       "sourceDetailSha256": "7b0e41aebc13895ce148553a43fdac5022f794c5886d935a48d7c49fbb21860a",
       "sourceUrl": "https://en.wikipedia.org/wiki/Daredevil:_Born_Again_season_1#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "A suited man clutching a leather briefcase hurries briskly down a wood-paneled high-rise corridor toward a frosted glass office door. No flags, logos, readable text or weapons observed. Missing red glasses/cane is an interpretive continuity limitation; corridor layout and stylized appearance are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w53.7-2/1",
@@ -35418,7 +35418,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -35586,12 +35586,12 @@
     },
     {
       "eventId": "w53.8-1",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Matt revisits Foggy’s case",
       "sourceDetailSha256": "89887d44a4a5ba7b987cbe10cd099f7af0d25c2f94818a5ae323464a86bdfa32",
       "sourceUrl": "https://en.wikipedia.org/wiki/Daredevil:_Born_Again_season_1#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "A blind lawyer in red-tinted glasses sits alone at a rainy-night desk reading through a thick archival case folder beside stacked file boxes. No flags, logos, readable text or weapons observed. Office interior, rain window and stylized appearance are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w53.8-1/1",
@@ -35609,7 +35609,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -35805,12 +35805,12 @@
     },
     {
       "eventId": "w53.9-2",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Karen returns",
       "sourceDetailSha256": "ff996f2a30977ea22558a7b03024efb59f198db832ed9bfd1375111c58cd033b",
       "sourceUrl": "https://en.wikipedia.org/wiki/Daredevil:_Born_Again_season_1#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "A blonde woman in a dark coat places a warm hand on the arm of a returning man in red-tinted glasses inside a warmly lit night apartment. No flags, logos, readable text or weapons observed. Apartment layout, skyline and stylized appearances are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w53.9-2/1",
@@ -35828,7 +35828,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -36080,12 +36080,12 @@
     },
     {
       "eventId": "w54.1-4",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Riri joins a crew",
       "sourceDetailSha256": "2ae153b1b0e761de8dc7f2c51657777e0e6a70e1ef208e54b01f9aad5db9f3fd",
       "sourceUrl": "https://en.wikipedia.org/wiki/Ironheart_(miniseries)#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "A young Black woman wearing a backpack shakes hands joining a diverse crew of four smiling collaborators around sketches and 3D prototypes in a city loft workshop. No flags, logos, readable text or weapons observed. Workshop loft, skyline and stylized appearances are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w54.1-4/1",
@@ -36103,17 +36103,17 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
       "eventId": "w54.1-5",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Riri scans her memories",
       "sourceDetailSha256": "39b5fb8fc5b8af049cd995587a1fbc0e9ca0b41f4537dc6e68be2184464809b7",
       "sourceUrl": "https://en.wikipedia.org/wiki/Ironheart_(miniseries)#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "A young Black woman sits intently at a curved holographic lab console reviewing floating glowing memory/image panels arcing around her. No flags, logos, readable text or weapons observed. Console design, holographic imagery and stylized appearance are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w54.1-5/1",
@@ -36131,7 +36131,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -36587,12 +36587,12 @@
     },
     {
       "eventId": "w54.4-1",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Riri consults the Stantons",
       "sourceDetailSha256": "cf065c98aede175a424534b64e50db4ee15a7b6520981841c955851331bf3a18",
       "sourceUrl": "https://en.wikipedia.org/wiki/Ironheart_(miniseries)#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "A young Black engineering student with glasses and headphones consults earnestly across a workshop bench with an older couple listening closely beside schematics and electronics. No flags, logos, readable text or weapons observed. Workshop props, city skyline and stylized appearances are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w54.4-1/1",
@@ -36610,17 +36610,17 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
       "eventId": "w54.4-2",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Magic enters her investigation",
       "sourceDetailSha256": "d7aee85e332dbe8c4cd3debd990b639cbe8597add22f9f3e128da7fb92151bed",
       "sourceUrl": "https://en.wikipedia.org/wiki/Ironheart_(miniseries)#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "A young Black woman sits thoughtfully at her engineering workbench studying a glowing golden arcane sigil hovering above the desk emitter. No flags, logos, readable text or weapons observed. Lab architecture, glowing sigil and stylized appearance are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w54.4-2/1",
@@ -36638,7 +36638,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -36908,12 +36908,12 @@
     },
     {
       "eventId": "w54.5-6",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Natalie disappears",
       "sourceDetailSha256": "bbb7798c4f1b09ec6d820d5a9224e2df49dbb0b07d2010cde96edb2d151b8107",
       "sourceUrl": "https://en.wikipedia.org/wiki/Ironheart_(miniseries)#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "A young Black woman sits solemnly at her workshop console as a cyan holographic portrait dissolves upward into dispersing particles. No flags, logos, readable text or weapons observed. Lab console, holographic projection and stylized appearances are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w54.5-6/1",
@@ -36931,7 +36931,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
