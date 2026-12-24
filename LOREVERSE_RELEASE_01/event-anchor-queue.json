@@ -1,18 +1,18 @@
 {
-  "indexSha256": "2cce3e8e7855c03c2d4fedc226f6b130833a307134b7bd8a4d929490ba8d4fc1",
-  "sourceRevision": "47070b63b6972ebcb8f097b6f323807c11717958",
+  "indexSha256": "45407f0de562c4b7a82a56c38ae30607ccf512e22a5f7102a156439471059b75",
+  "sourceRevision": "e6e6a328e04e7deda14cc3ce311fa10de399b5bf",
   "totalEvents": 2139,
-  "anchoredEvents": 762,
-  "distinctAnchorImages": 762,
+  "anchoredEvents": 784,
+  "distinctAnchorImages": 784,
   "approval": "NONE",
   "rights": "UNVERIFIED",
   "counts": {
-    "ANCHORED": 762,
+    "ANCHORED": 784,
     "GENERATION_HOLD": 49,
     "PREFLIGHT_REQUIRED": 119,
     "EDITORIAL_REPAIR_REQUIRED": 46,
     "GENERATION_OR_EDITORIAL_HOLD": 39,
-    "INDIVIDUAL_PREFLIGHT_REQUIRED": 1123,
+    "INDIVIDUAL_PREFLIGHT_REQUIRED": 1101,
     "SOURCE_CLARIFICATION_HOLD": 1
   },
   "policy": "One primary state per event. Preflight is required before generation. Existing imagery is reviewed first.",
@@ -46311,12 +46311,12 @@
     },
     {
       "eventId": "w79.3-s1",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Trevor rethinks the assignment",
       "sourceDetailSha256": "e40b242552d19aad526bbdcc651fe3115960be65be1e0af80a6fa49ab60fd35a",
       "sourceUrl": "https://en.wikipedia.org/wiki/Wonder_Man_(miniseries)#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Older gray-haired man sitting alone at an LA apartment table gazing thoughtfully beside an open script and coffee; clean, no text or logos. Single circular-diorama interpretive study; character likenesses remain generic preproduction representations.",
       "panelStates": [
         {
           "panelId": "w79.3-s1/1",
@@ -46334,17 +46334,17 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
       "eventId": "w79.4-1",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "A doorman gains extraordinary abilities",
       "sourceDetailSha256": "b5d9b344cb9b13bde2af63cac9cd51e6deb3a0ce566529ebfe1f6acd0f38b298",
       "sourceUrl": "https://en.wikipedia.org/wiki/Wonder_Man_(miniseries)#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Uniformed doorman in an apartment lobby staring in astonishment at glowing purple energy radiating from his hand; exact beat, clean. Single circular-diorama interpretive study; character likenesses remain generic preproduction representations.",
       "panelStates": [
         {
           "panelId": "w79.4-1/1",
@@ -46362,7 +46362,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -47439,12 +47439,12 @@
     },
     {
       "eventId": "w80.2-1",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Dex visits the hospital",
       "sourceDetailSha256": "e8d410326ca9266edb3e386bcea6033ad5673b85c165cf580312eab9cd82d617",
       "sourceUrl": "https://en.wikipedia.org/wiki/Daredevil:_Born_Again_season_2#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Back-turned man in dark overcoat walking toward a modern hospital entrance at night; clean, no text or logos. Single circular-diorama interpretive study; character likenesses remain generic preproduction representations.",
       "panelStates": [
         {
           "panelId": "w80.2-1/1",
@@ -47462,7 +47462,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -48017,12 +48017,12 @@
     },
     {
       "eventId": "w80.5-1",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Vanessa receives treatment",
       "sourceDetailSha256": "53850cf362955cdf4bcc51437b4232d7481f90686b8482e4e95b8f6552b5704e",
       "sourceUrl": "https://en.wikipedia.org/wiki/Daredevil:_Born_Again_season_2#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Woman recovering in a sunlit hospital bed while a nurse adjusts her vitals monitor; clean, no readable text or logos. Single circular-diorama interpretive study; character likenesses remain generic preproduction representations.",
       "panelStates": [
         {
           "panelId": "w80.5-1/1",
@@ -48040,17 +48040,17 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
       "eventId": "w80.5-2",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Earlier dealings reveal a gallery connection",
       "sourceDetailSha256": "7840a70020f850dd37214ae8ee837defcea12c4bca462c95917577009be4e360",
       "sourceUrl": "https://en.wikipedia.org/wiki/Daredevil:_Born_Again_season_2#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Blonde woman in cream suit speaking with a dark-haired woman in a contemporary art gallery with abstract paintings and bronze sculpture; clean. Single circular-diorama interpretive study; character likenesses remain generic preproduction representations.",
       "panelStates": [
         {
           "panelId": "w80.5-2/1",
@@ -48068,7 +48068,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -48213,12 +48213,12 @@
     },
     {
       "eventId": "w80.6-2",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "A protest gathers",
       "sourceDetailSha256": "4aeb23615f56c72c0b79c4022bdb59e4b61739bb6cc8b82bd6d38e00f4bac4cc",
       "sourceUrl": "https://en.wikipedia.org/wiki/Daredevil:_Born_Again_season_2#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Diverse crowd gathered outside a classical NYC courthouse holding blank protest placards at dusk (no readable text). Single circular-diorama interpretive study; character likenesses remain generic preproduction representations.",
       "panelStates": [
         {
           "panelId": "w80.6-2/1",
@@ -48236,7 +48236,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -48381,12 +48381,12 @@
     },
     {
       "eventId": "w80.7-1",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Karen faces prosecution",
       "sourceDetailSha256": "863c3d568ab0fc13ff00bd450e6985f28d0b3203bbac29ca4aeac780293361a7",
       "sourceUrl": "https://en.wikipedia.org/wiki/Daredevil:_Born_Again_season_2#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Back-turned blonde woman standing before a judge at the bench in a wood-paneled courtroom flanked by attorneys; clean. Single circular-diorama interpretive study; character likenesses remain generic preproduction representations.",
       "panelStates": [
         {
           "panelId": "w80.7-1/1",
@@ -48404,7 +48404,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -48572,12 +48572,12 @@
     },
     {
       "eventId": "w80.8-2",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Matt discloses his identity",
       "sourceDetailSha256": "5834a238eab8a4cb4d7428a7d0af065d458bff19b88fe3fdb035fa79a7ac3aef",
       "sourceUrl": "https://en.wikipedia.org/wiki/Daredevil:_Born_Again_season_2#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Man wearing red round sunglasses with hand to chest disclosing seriously to a blonde woman in a law office overlooking the NYC skyline. Single circular-diorama interpretive study; character likenesses remain generic preproduction representations.",
       "panelStates": [
         {
           "panelId": "w80.8-2/1",
@@ -48595,7 +48595,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -48847,12 +48847,12 @@
     },
     {
       "eventId": "w81-4",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "The family survives",
       "sourceDetailSha256": "add9277769df289002e5dac7f5c8e35fe181a4a032e45d1022d5807902a06195",
       "sourceUrl": "https://en.wikipedia.org/wiki/The_Punisher:_One_Last_Kill#Plot",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Warm Brooklyn apartment diorama of a surviving family embracing on a couch with the bridge visible outside; clean, heartfelt. Single circular-diorama interpretive study; character likenesses remain generic preproduction representations.",
       "panelStates": [
         {
           "panelId": "w81-4/1",
@@ -48870,7 +48870,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -48903,12 +48903,12 @@
     },
     {
       "eventId": "w81-6",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Frank visits Lisa’s grave",
       "sourceDetailSha256": "c22fd5acb58eb95eae87b16cc4422f89962b214cd546dd7ee1e6fa7680d7c934",
       "sourceUrl": "https://en.wikipedia.org/wiki/The_Punisher:_One_Last_Kill#Plot",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Dark-haired man in dark overcoat standing solemnly before a blank weathered gravestone with white lilies at sunrise; clean, zero text. Single circular-diorama interpretive study; character likenesses remain generic preproduction representations.",
       "panelStates": [
         {
           "panelId": "w81-6/1",
@@ -48926,7 +48926,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -49074,12 +49074,12 @@
     },
     {
       "eventId": "w82.1-1",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Vision lives in Edinburgh",
       "sourceDetailSha256": "e294464782aeb543f52c1c2b5c56a9c8e172b9cde8d73a178474c54f6f0658c1",
       "sourceUrl": "https://en.wikipedia.org/wiki/VisionQuest#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Silver-metallic synthezoid in a casual sweater calmly arranging jars in a cozy shop with Edinburgh Castle visible outside; clean, exact beat. Single circular-diorama interpretive study; character likenesses remain generic preproduction representations.",
       "panelStates": [
         {
           "panelId": "w82.1-1/1",
@@ -49097,7 +49097,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -49321,12 +49321,12 @@
     },
     {
       "eventId": "w82.2-4",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Power reaches the surviving programs",
       "sourceDetailSha256": "0ec89160a99e6a105cecf516dd272eb455a9310764e8b695737cbdd081a723bb",
       "sourceUrl": "https://en.wikipedia.org/wiki/VisionQuest#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Translucent glowing AI program avatars seated in a luminous circular digital chamber as golden power streams down from above; clean. Single circular-diorama interpretive study; character likenesses remain generic preproduction representations.",
       "panelStates": [
         {
           "panelId": "w82.2-4/1",
@@ -49344,7 +49344,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -49405,12 +49405,12 @@
     },
     {
       "eventId": "w82.2-s1",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "JARVIS redirects resources",
       "sourceDetailSha256": "b2a34aae98f814d86792ee8a1f9f8a88662d6dba9ddb0c4a81025e2cd80aeb0c",
       "sourceUrl": "https://en.wikipedia.org/wiki/VisionQuest#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Central blue AI core redirecting golden energy streams to a satellite node across a crystal network platform; clean. Single circular-diorama interpretive study; character likenesses remain generic preproduction representations.",
       "panelStates": [
         {
           "panelId": "w82.2-s1/1",
@@ -49428,7 +49428,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -49461,12 +49461,12 @@
     },
     {
       "eventId": "w82.3-2",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "The programs mourn JARVIS",
       "sourceDetailSha256": "ffbf784e8907afe5b96e3773c337fdc066bb76c5cb4a32c727dc4a2c0fd9c932",
       "sourceUrl": "https://en.wikipedia.org/wiki/VisionQuest#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Five AI program avatars standing and kneeling solemnly around a golden holographic portrait of JARVIS in a circular glass chamber; clean. Single circular-diorama interpretive study; character likenesses remain generic preproduction representations.",
       "panelStates": [
         {
           "panelId": "w82.3-2/1",
@@ -49484,7 +49484,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -49568,12 +49568,12 @@
     },
     {
       "eventId": "w82.4-1",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Wells seeks a biomarker",
       "sourceDetailSha256": "dbfd38184d59088244cfbe46c8cdd2b73eed749f909a590d818cde818513ebb9",
       "sourceUrl": "https://en.wikipedia.org/wiki/VisionQuest#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Scientist in lab coat at a sleek glass lab desk studying a glowing biological cell biomarker diagram on monitor; clean. Single circular-diorama interpretive study; character likenesses remain generic preproduction representations.",
       "panelStates": [
         {
           "panelId": "w82.4-1/1",
@@ -49591,7 +49591,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -49680,12 +49680,12 @@
     },
     {
       "eventId": "w82.4-5",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Tommy leaves without Vision",
       "sourceDetailSha256": "696c01624ecff561430a2455b926ee55d814074d1bd3165e6ac639815e69f03e",
       "sourceUrl": "https://en.wikipedia.org/wiki/VisionQuest#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Back-turned young man walking away down a cool blue hallway through an open apartment doorway; clean emotional beat. Single circular-diorama interpretive study; character likenesses remain generic preproduction representations.",
       "panelStates": [
         {
           "panelId": "w82.4-5/1",
@@ -49703,7 +49703,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -49759,12 +49759,12 @@
     },
     {
       "eventId": "w82.5-2",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Vision recovers",
       "sourceDetailSha256": "3f0db8e333252e715eec179f26fadcd6855622e7ead9901c18e728c0930f5b1f",
       "sourceUrl": "https://en.wikipedia.org/wiki/VisionQuest#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Silver-metallic synthezoid resting in a casual dark sweater on a sunlit living room couch with a reassuring hand on his shoulder; clean. Single circular-diorama interpretive study; character likenesses remain generic preproduction representations.",
       "panelStates": [
         {
           "panelId": "w82.5-2/1",
@@ -49782,7 +49782,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -49843,12 +49843,12 @@
     },
     {
       "eventId": "w82.5-5",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Vision wakes beside Lisa",
       "sourceDetailSha256": "1ff0bef013a4682fd4b492fb82a8282791a69b07cbd0215d2c554f556e159cf2",
       "sourceUrl": "https://en.wikipedia.org/wiki/VisionQuest#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Silver-metallic synthezoid waking in bed at sunrise beside a smiling woman in a calm modern bedroom; clean, tasteful. Single circular-diorama interpretive study; character likenesses remain generic preproduction representations.",
       "panelStates": [
         {
           "panelId": "w82.5-5/1",
@@ -49866,8 +49866,8 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
-      "associatedPanelCount": 0
+      "existingCandidateCount": 2,
+      "associatedPanelCount": 1
     },
     {
       "eventId": "w82.5-6",
@@ -49950,12 +49950,12 @@
     },
     {
       "eventId": "w82.6-2",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Tommy confronts his memories",
       "sourceDetailSha256": "47643262e623d4b7b09fced49f8f61b9ec4fd04e3d5bf5090a50f2708130ccf3",
       "sourceUrl": "https://en.wikipedia.org/wiki/VisionQuest#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Young man sitting barefoot on his bed at dawn staring somberly at an old family photograph; clean, zero text. Single circular-diorama interpretive study; character likenesses remain generic preproduction representations.",
       "panelStates": [
         {
           "panelId": "w82.6-2/1",
@@ -49973,7 +49973,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -50062,12 +50062,12 @@
     },
     {
       "eventId": "w82.6-s1",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Jocasta experiences affection",
       "sourceDetailSha256": "73f831d38f30d357eac135c1abdfd611e86d28a552053a9aa60e9809a07d9a97",
       "sourceUrl": "https://en.wikipedia.org/wiki/VisionQuest#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Female synthezoid peacefully holding a teacup in warm morning light overlooking the sunrise skyline; clean. Single circular-diorama interpretive study; character likenesses remain generic preproduction representations.",
       "panelStates": [
         {
           "panelId": "w82.6-s1/1",
@@ -50085,7 +50085,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -50421,12 +50421,12 @@
     },
     {
       "eventId": "w82.8-7",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "A hooded figure approaches Wanda",
       "sourceDetailSha256": "fc2a1b610f5b70b55525ed6df54f05c4817e03e56e41aa15879d80bf0b40201c",
       "sourceUrl": "https://en.wikipedia.org/wiki/VisionQuest#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Cloaked hooded figure approaching a seated woman on a misty mountaintop stone terrace at sunset; clean, zero text. Single circular-diorama interpretive study; character likenesses remain generic preproduction representations.",
       "panelStates": [
         {
           "panelId": "w82.8-7/1",
@@ -50444,17 +50444,17 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
       "eventId": "w82.8-s1",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Debris moves at Wundagore",
       "sourceDetailSha256": "2d89c86496a920c62a9cb979f5eec45461928f67723f2c9cdc3af0c742862d84",
       "sourceUrl": "https://en.wikipedia.org/wiki/VisionQuest#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Mount Wundagore sanctuary with twin carved stone faces at dusk and floating rock debris drifting in the air; clean, zero text. Single circular-diorama interpretive study; character likenesses remain generic preproduction representations.",
       "panelStates": [
         {
           "panelId": "w82.8-s1/1",
@@ -50472,7 +50472,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
