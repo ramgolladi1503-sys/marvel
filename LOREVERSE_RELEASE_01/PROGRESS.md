@@ -1117,3 +1117,17 @@ A two-prompt parallel generation call for `w23-8` and `w49.4-5` returned an outp
   - `w49.1-7` (*Mobius pulls Loki back*): `10/10` (`b2095d39ed34…`).
 - **`w49.1` (*Loki S2E01*) is now `8/8` (`100%`) anchored** (`3` units total at 100%: `w82.6`, `w39.1`, `w49.1`).
 - **Updated canonical counts:** `817 → 822` provisional anchors (`+5`), `2,744 → 2,749` panel associations (`+5`), `60/35` independent shots unchanged, `rights: UNVERIFIED`, `approval: NONE`.
+
+## R17 Wave 2 production & browser verification checkpoint · 2026-12-24
+
+- Generated and visually inspected 3 new reference-conditioned original dioramas via Antigravity built-in `generate_image` (Nano Banana):
+  - `w45.1-1` (`0a3041c247e6f97cad1d30686a34ddb9398d4e76bf0efad3c1434afd181af2ca`, 10/10, ref `w45.1-3.png`): spacecraft hovering above swerving SUV on coastal highway.
+  - `w45.1-2` (`0e805333acdadc169958171855eb168232f2e808e9a8c6911c31226627f8985f`, 8/10, ref `w45.1-3.png`): wrecked SUV in coastal ravine with accidental emerald drop transfer (minor staging caveat: man's legs visible below open door edge while torso leans over window ledge).
+  - `w49.5-5` (`025c8fc73e841bae9cfac54cd6ea24e308959c54f2282ae22ad74bd95d3582df`, 10/10, ref `w49.5-3.png`): workshop temporal unraveling into luminous cyan-gold ribbons.
+- `w45.1-6` returned `image failed to generate: no image generated in response` (not retried; classified `EMPTY_IMAGE_RESPONSE_UNCLASSIFIED`, matching `w10-3`).
+- Optional v2 refinements inside `w45.1-1` and `w49.5-5` subagents hit `HTTP 429 RESOURCE_EXHAUSTED` (reset `4h36m` from `2026-12-24T23:35:51Z`); image generation stopped immediately.
+- Rebuilt `panel-dependencies.json` (`build_panel_dependencies.py`) after `validate_browser.mjs` flagged stale restriction register.
+- Upgraded `story-atlas-prototype.html` search to filter by characters and locations alongside unit ID, title, and date; synced all 3 new anchors into `story-atlas-data.json`.
+- Counts: `825 / 2,139` provisional anchors (`+3`), `2,752` panel associations (`+3`), `60 / 35` independent shots, `3` fully anchored units (`w39.1`, `w49.1`, `w82.6`), `4` units 1 beat away (`w3`, `w43.5`, `w45.1`, `w49.5`).
+- Validators: `validate_event_anchors.py` `PASS_VERIFIED` (`825`), `validate_release.py` `PASS` (`3,844` files, `0` errors), `build_contact_sheets.py --check` `PASS` (`202` sheets), `validate_browser.mjs` `PASS` (`productionGates: 679`, `newVisualAnchorsDisplayed: true`, process hung post-output and was terminated cleanly).
+- Rights remain `UNVERIFIED`; approval remains `NONE`. No deployment or public release.

@@ -77,7 +77,7 @@
   <header>
     <h1>Loreverse R16 — Full Interactive Story Atlas <span class="badge wait">PREPRODUCTION · PRIVATE</span></h1>
     <div class="controls">
-      <input id="unitSearch" type="search" placeholder="Filter 205 units…" aria-label="Filter story units" />
+      <input id="unitSearch" type="search" placeholder="Search unit, character, location…" aria-label="Search units, characters, and locations" />
       <select id="statusFilter" aria-label="Filter by visual status">
         <option value="ALL">All beats</option>
         <option value="PROVISIONAL_ANCHOR">Anchored only</option>
@@ -209,7 +209,9 @@
         const curId = atlas.units[unitIdx]?.id;
         unitSelect.innerHTML = '';
         atlas.units.forEach((u, i) => {
-          if (q && !(`${u.id} ${u.title} ${u.date}`.toLowerCase().includes(q))) return;
+          const unitChars = (u.ch || []).join(' ');
+          const unitLocs = u.n.map(n => n.loc || '').join(' ');
+          if (q && !(`${u.id} ${u.title} ${u.date} ${unitChars} ${unitLocs}`.toLowerCase().includes(q))) return;
           if (st !== 'ALL' && !u.n.some(n => n.ik === st)) return;
           const opt = document.createElement('option');
           opt.value = i;

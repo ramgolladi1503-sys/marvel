@@ -1,18 +1,18 @@
 {
-  "indexSha256": "711e2e6bb98eb7ed7cd2ef4e15c55dd6682482605cacce6339de4c4c8a8bfb65",
-  "sourceRevision": "a3d48883e559a3658f517841ad90c2b43b0ed1dc",
+  "indexSha256": "c6a2e03c74d8cb5e353cb224396aa9c464cdeb1b97a22eca2341fdb1f04f6a15",
+  "sourceRevision": "53edf43f7a46ecb6323392f5da4c6bd3ca9e1989",
   "totalEvents": 2139,
-  "anchoredEvents": 822,
-  "distinctAnchorImages": 822,
+  "anchoredEvents": 825,
+  "distinctAnchorImages": 825,
   "approval": "NONE",
   "rights": "UNVERIFIED",
   "counts": {
-    "ANCHORED": 822,
+    "ANCHORED": 825,
     "GENERATION_HOLD": 49,
     "PREFLIGHT_REQUIRED": 119,
     "EDITORIAL_REPAIR_REQUIRED": 46,
     "GENERATION_OR_EDITORIAL_HOLD": 39,
-    "INDIVIDUAL_PREFLIGHT_REQUIRED": 1063,
+    "INDIVIDUAL_PREFLIGHT_REQUIRED": 1060,
     "SOURCE_CLARIFICATION_HOLD": 1
   },
   "policy": "One primary state per event. Preflight is required before generation. Existing imagery is reviewed first.",
@@ -26191,12 +26191,12 @@
     },
     {
       "eventId": "w45.1-1",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "A spacecraft interrupts a drive",
       "sourceDetailSha256": "f2f1dcdc524532e9947e5f7208d3ad2be48411d57534af308bd0c114e3d74949",
       "sourceUrl": "https://en.wikipedia.org/wiki/She-Hulk:_Attorney_at_Law#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Exact coastal-sunset circular cutaway diorama continuity with w45.1-3.png; alien spacecraft hovers directly above swerving dark SUV forcing it off course. Score 10/10. Single provisional interpretive diorama; rights UNVERIFIED, approval NONE.",
       "panelStates": [
         {
           "panelId": "w45.1-1/1",
@@ -26213,18 +26213,18 @@
       ],
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
-      "preflightWorkOrder": "SOURCE_AND_RESTRICTION_PREFLIGHT",
-      "existingCandidateCount": 0,
-      "associatedPanelCount": 0
+      "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
+      "existingCandidateCount": 1,
+      "associatedPanelCount": 1
     },
     {
       "eventId": "w45.1-2",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Bruce’s blood enters Jen",
       "sourceDetailSha256": "39eedf38116e2dd732e98c6331ee1f30d7f7362d636470ee12a0eb68d817d2ca",
       "sourceUrl": "https://en.wikipedia.org/wiki/She-Hulk:_Attorney_at_Law#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Clearly depicts accidental emerald blood-drop transfer beside wrecked SUV in coastal ravine with continuity to w45.1-1 and w45.1-3.png. Score 8/10 (minor caveat: man's legs visible below open door edge while torso leans over window ledge). Single provisional interpretive diorama; rights UNVERIFIED, approval NONE.",
       "panelStates": [
         {
           "panelId": "w45.1-2/1",
@@ -26241,9 +26241,9 @@
       ],
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
-      "preflightWorkOrder": "SOURCE_AND_RESTRICTION_PREFLIGHT",
-      "existingCandidateCount": 0,
-      "associatedPanelCount": 0
+      "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
+      "existingCandidateCount": 1,
+      "associatedPanelCount": 1
     },
     {
       "eventId": "w45.1-3",
@@ -30918,12 +30918,12 @@
     },
     {
       "eventId": "w49.5-5",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Friends unravel",
       "sourceDetailSha256": "8fcded344a0a969796045661e2be36824db7fcbf6019e2cf1cf2c45ff208f8b3",
       "sourceUrl": "https://en.wikipedia.org/wiki/Loki_season_2#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Unmistakable temporal unraveling inside cluttered retro workshop with palette/coat continuity to w49.5-3.png. Score 10/10. Single provisional interpretive diorama; rights UNVERIFIED, approval NONE.",
       "panelStates": [
         {
           "panelId": "w49.5-5/1",
@@ -30940,9 +30940,9 @@
       ],
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
-      "preflightWorkOrder": "SOURCE_AND_RESTRICTION_PREFLIGHT",
-      "existingCandidateCount": 0,
-      "associatedPanelCount": 0
+      "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
+      "existingCandidateCount": 1,
+      "associatedPanelCount": 1
     },
     {
       "eventId": "w49.5-6",
