@@ -1,18 +1,18 @@
 {
-  "indexSha256": "45407f0de562c4b7a82a56c38ae30607ccf512e22a5f7102a156439471059b75",
-  "sourceRevision": "e6e6a328e04e7deda14cc3ce311fa10de399b5bf",
+  "indexSha256": "632843f62b4d18b1e7ef86f031ee8863a30b716bceeae8b36233564717dd83e2",
+  "sourceRevision": "404d91459b58991471a6367ba25654749f3d4ce7",
   "totalEvents": 2139,
-  "anchoredEvents": 784,
-  "distinctAnchorImages": 784,
+  "anchoredEvents": 807,
+  "distinctAnchorImages": 807,
   "approval": "NONE",
   "rights": "UNVERIFIED",
   "counts": {
-    "ANCHORED": 784,
+    "ANCHORED": 807,
     "GENERATION_HOLD": 49,
     "PREFLIGHT_REQUIRED": 119,
     "EDITORIAL_REPAIR_REQUIRED": 46,
     "GENERATION_OR_EDITORIAL_HOLD": 39,
-    "INDIVIDUAL_PREFLIGHT_REQUIRED": 1101,
+    "INDIVIDUAL_PREFLIGHT_REQUIRED": 1078,
     "SOURCE_CLARIFICATION_HOLD": 1
   },
   "policy": "One primary state per event. Preflight is required before generation. Existing imagery is reviewed first.",
@@ -50844,12 +50844,12 @@
     },
     {
       "eventId": "what1.1-1",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Peggy stays in the room",
       "sourceDetailSha256": "f99623947c2f30139f01b8b73e67635878a715c6d619529458574e817d46d61c",
       "sourceUrl": "https://en.wikipedia.org/wiki/What_If...%3F_season_1#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Woman in 1940s navy uniform standing decisively before a European war-room map surrounded by seated Allied officers; clean, zero text. Single circular-diorama interpretive study; character likenesses remain generic preproduction representations.",
       "panelStates": [
         {
           "panelId": "what1.1-1/1",
@@ -50867,7 +50867,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -51287,12 +51287,12 @@
     },
     {
       "eventId": "what1.2-8",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "The crew visits Wakanda",
       "sourceDetailSha256": "817c14c66436f57e0a077e2a203709b074cedfb311177029b2bfc520a7e3f13f",
       "sourceUrl": "https://en.wikipedia.org/wiki/What_If...%3F_season_1#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Diverse crew led by a red-jacketed leader overlooking a futuristic Wakandan skyline with waterfalls from a curved terrace; clean, zero text. Single circular-diorama interpretive study; character likenesses remain generic preproduction representations.",
       "panelStates": [
         {
           "panelId": "what1.2-8/1",
@@ -51310,7 +51310,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -51450,12 +51450,12 @@
     },
     {
       "eventId": "what1.3-5",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Natasha leaves a clue",
       "sourceDetailSha256": "d8f2eb33ef06cefb455aeb891f6f8f6f5549e6edac00cf58c0efe58dc516c097",
       "sourceUrl": "https://en.wikipedia.org/wiki/What_If...%3F_season_1#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Red-haired woman in dark burgundy dress pausing inside a dimly lit hotel suite to leave a folded white envelope on the desk; clean, zero text. Single circular-diorama interpretive study; character likenesses remain generic preproduction representations.",
       "panelStates": [
         {
           "panelId": "what1.3-5/1",
@@ -51473,7 +51473,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -51506,12 +51506,12 @@
     },
     {
       "eventId": "what1.3-7",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Fury recruits Loki",
       "sourceDetailSha256": "8e945ec0de059675ca4a84067f5d1167ab76e2d9cfa5d0db315329ef390a658f",
       "sourceUrl": "https://en.wikipedia.org/wiki/What_If...%3F_season_1#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Bald Black man in dark trench coat extending a wax-sealed envelope across a table to a dark-haired man in green-and-gold coat; stylized, clean. Single circular-diorama interpretive study; character likenesses remain generic preproduction representations.",
       "panelStates": [
         {
           "panelId": "what1.3-7/1",
@@ -51529,7 +51529,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -51641,12 +51641,12 @@
     },
     {
       "eventId": "what1.4-2",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Stephen seeks magic",
       "sourceDetailSha256": "77a241b1023a9fef71c18a39ff6b8632a75f15f385bb5b7be49347de5e427d65",
       "sourceUrl": "https://en.wikipedia.org/wiki/What_If...%3F_season_1#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Cloaked dark-haired man approaching a glowing golden mystic seal outside a snowy Himalayan sanctuary courtyard; clean, zero text. Single circular-diorama interpretive study; character likenesses remain generic preproduction representations.",
       "panelStates": [
         {
           "panelId": "what1.4-2/1",
@@ -51664,7 +51664,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -51781,12 +51781,12 @@
     },
     {
       "eventId": "what1.4-7",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Christine returns briefly",
       "sourceDetailSha256": "bc67ab913eddfe829399d8fa63c77202e7dfb8d2bdf5d39d552f5750e7bf65f4",
       "sourceUrl": "https://en.wikipedia.org/wiki/What_If...%3F_season_1#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Female doctor in white coat standing gently in a quiet hospital corridor facing a seated dark-haired man; clean, zero text. Single circular-diorama interpretive study; character likenesses remain generic preproduction representations.",
       "panelStates": [
         {
           "panelId": "what1.4-7/1",
@@ -51804,7 +51804,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -52359,12 +52359,12 @@
     },
     {
       "eventId": "what1.6-8",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Shuri approaches Pepper",
       "sourceDetailSha256": "169713bb40800716f2fa6263ff739e070f458ad3a770d73f6994954f629351aa",
       "sourceUrl": "https://en.wikipedia.org/wiki/What_If...%3F_season_1#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Young Black woman in purple-and-gold Wakandan attire greeting a blonde woman in cream pantsuit inside a futuristic lab; clean. Single circular-diorama interpretive study; character likenesses remain generic preproduction representations.",
       "panelStates": [
         {
           "panelId": "what1.6-8/1",
@@ -52382,7 +52382,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -52708,12 +52708,12 @@
     },
     {
       "eventId": "what1.8-3",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Thanos arrives",
       "sourceDetailSha256": "94b3c1c71d3a4b0ece154a90ad1d8d1e9f6178f1816e1f14153118e64d05b4d5",
       "sourceUrl": "https://en.wikipedia.org/wiki/What_If...%3F_season_1#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Towering broad-shouldered silhouette emerging through a blinding golden portal beam onto a circular metallic platform; clean, zero text. Single circular-diorama interpretive study; character likenesses remain generic preproduction representations.",
       "panelStates": [
         {
           "panelId": "what1.8-3/1",
@@ -52731,7 +52731,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -53477,12 +53477,12 @@
     },
     {
       "eventId": "what2.2-4",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Peter questions Ego’s purpose",
       "sourceDetailSha256": "9f1dfa388de35a917f562c3f90b6f02d71dd062f26fe9676942e7b8b56297e63",
       "sourceUrl": "https://en.wikipedia.org/wiki/What_If...%3F_season_2#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Boy in red jacket crouching beside an older bearded man in robes under a glowing alien tree, gesturing inquisitively; clean, zero text. Single circular-diorama interpretive study; character likenesses remain generic preproduction representations.",
       "panelStates": [
         {
           "panelId": "what2.2-4/1",
@@ -53500,7 +53500,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -53780,12 +53780,12 @@
     },
     {
       "eventId": "what2.3-7",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "The team returns",
       "sourceDetailSha256": "230a17ab81bb220b0261b6ec3d63a37c3ec2ad5313f02f731fe8445cd675ce39",
       "sourceUrl": "https://en.wikipedia.org/wiki/What_If...%3F_season_2#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Five cheerful teammates with backpacks walking arm-in-arm back into a futuristic lounge overlooking a night city; clean, zero text. Single circular-diorama interpretive study; character likenesses remain generic preproduction representations.",
       "panelStates": [
         {
           "panelId": "what2.3-7/1",
@@ -53803,7 +53803,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -53971,12 +53971,12 @@
     },
     {
       "eventId": "what2.4-5",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "A race decides control",
       "sourceDetailSha256": "1a0297e34b75e8b76970bd8b7c56ed9735e95bf54e25b1b4ab25904118fab3d7",
       "sourceUrl": "https://en.wikipedia.org/wiki/What_If...%3F_season_2#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Sleek sci-fi hover racers speeding around a luminous curved track cheered by alien spectators beneath giant moons; clean, zero text. Single circular-diorama interpretive study; character likenesses remain generic preproduction representations.",
       "panelStates": [
         {
           "panelId": "what2.4-5/1",
@@ -53994,7 +53994,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -54325,12 +54325,12 @@
     },
     {
       "eventId": "what2.6-1",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "The Tesseract reaches a lake",
       "sourceDetailSha256": "647e95dea3d2511f8ea9bd1318fe17f01cb8622d81e1c286fe3ae424ba5026d0",
       "sourceUrl": "https://en.wikipedia.org/wiki/What_If...%3F_season_2#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Glowing blue Tesseract cube resting in the center of a sunlit forest lake radiating concentric ripples; clean, zero text. Single circular-diorama interpretive study; character likenesses remain generic preproduction representations.",
       "panelStates": [
         {
           "panelId": "what2.6-1/1",
@@ -54348,17 +54348,17 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
       "eventId": "what2.6-2",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Kahhori crosses into Sky World",
       "sourceDetailSha256": "919c72e4b948cf1176c1facd9ee96680a9bd7c80eb20fbb57f0dab03956c43a5",
       "sourceUrl": "https://en.wikipedia.org/wiki/What_If...%3F_season_2#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Back-turned woman standing on a rocky ledge overlooking a luminous golden-and-turquoise Sky World portal amid floating waterfall islands; clean. Single circular-diorama interpretive study; character likenesses remain generic preproduction representations.",
       "panelStates": [
         {
           "panelId": "what2.6-2/1",
@@ -54376,7 +54376,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -54521,12 +54521,12 @@
     },
     {
       "eventId": "what2.6-8",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Strange arrives",
       "sourceDetailSha256": "4ea2ff9045358fef96c31d082d7f9fc8c9cb3a0465bc69db1d61c7ea78ff6015",
       "sourceUrl": "https://en.wikipedia.org/wiki/What_If...%3F_season_2#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Sorcerer in red cloak stepping dramatically through a golden portal into a candlelit gothic Sanctum overlooking the NYC skyline; clean. Single circular-diorama interpretive study; character likenesses remain generic preproduction representations.",
       "panelStates": [
         {
           "panelId": "what2.6-8/1",
@@ -54544,7 +54544,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -54875,12 +54875,12 @@
     },
     {
       "eventId": "what2.8-3",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Peggy recruits outlaws",
       "sourceDetailSha256": "19b20504c7e432d62bb8ae4a32330b5dcd648712507bc94a07932d8d7eaf7a35",
       "sourceUrl": "https://en.wikipedia.org/wiki/What_If...%3F_season_2#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Woman in period navy garb gesturing persuasively around a candlelit tavern table to a diverse group of medieval outlaws; clean, zero text. Single circular-diorama interpretive study; character likenesses remain generic preproduction representations.",
       "panelStates": [
         {
           "panelId": "what2.8-3/1",
@@ -54898,17 +54898,17 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
       "eventId": "what2.8-4",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Tony builds a detector",
       "sourceDetailSha256": "0b1f345ebd66d4296fddafbbf3886205549a3b5652d4d6d563f33ed69f437934",
       "sourceUrl": "https://en.wikipedia.org/wiki/What_If...%3F_season_2#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Elizabethan-garbed inventor adjusting a brass-and-glass glowing celestial detector with lenses on a candlelit workbench; clean, zero text. Single circular-diorama interpretive study; character likenesses remain generic preproduction representations.",
       "panelStates": [
         {
           "panelId": "what2.8-4/1",
@@ -54926,7 +54926,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -55234,12 +55234,12 @@
     },
     {
       "eventId": "what2.9-8",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Christine’s world returns without him",
       "sourceDetailSha256": "772a89a20351ec564c593366cf01fc2d1428187c7922aaab79e3c328ca90ab16",
       "sourceUrl": "https://en.wikipedia.org/wiki/What_If...%3F_season_2#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Female doctor sitting alone at her clinic desk gazing thoughtfully out the window across a sunlit city skyline; clean, zero text. Single circular-diorama interpretive study; character likenesses remain generic preproduction representations.",
       "panelStates": [
         {
           "panelId": "what2.9-8/1",
@@ -55257,7 +55257,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -55537,12 +55537,12 @@
     },
     {
       "eventId": "what3.2-2",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Agatha recruits Kingo",
       "sourceDetailSha256": "5e13806a615b3da254cfd509a92232b90e0f180144ab24ba562040f81f6261ce",
       "sourceUrl": "https://en.wikipedia.org/wiki/What_If...%3F_season_3#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Purple-robed woman conversing persuasively with a South Asian man in blue-and-gold tunic amid stone ruins by lantern light; clean, zero text. Single circular-diorama interpretive study; character likenesses remain generic preproduction representations.",
       "panelStates": [
         {
           "panelId": "what3.2-2/1",
@@ -55560,17 +55560,17 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
       "eventId": "what3.2-3",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "A film production conceals a ritual",
       "sourceDetailSha256": "aea5ca9477c7c7723f756c49c38e834e33f1a5ed3a6a3ad42d6f9f3c1297cffa",
       "sourceUrl": "https://en.wikipedia.org/wiki/What_If...%3F_season_3#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Cutaway diorama showing a film crew shooting a stage scene on the upper deck above a hidden glowing stone ritual circle below; clean, zero text. Single circular-diorama interpretive study; character likenesses remain generic preproduction representations.",
       "panelStates": [
         {
           "panelId": "what3.2-3/1",
@@ -55588,7 +55588,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -55705,12 +55705,12 @@
     },
     {
       "eventId": "what3.2-s1",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "A musical number hides a ritual",
       "sourceDetailSha256": "0861b4d222671bd28794f6172bab03521634c95742626859fab600142251cdd8",
       "sourceUrl": "https://en.wikipedia.org/wiki/What_If...%3F_season_3#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Cutaway diorama showing a joyful musical dance number filmed on the upper stage above a hidden underground glowing stone ritual circle; clean. Single circular-diorama interpretive study; character likenesses remain generic preproduction representations.",
       "panelStates": [
         {
           "panelId": "what3.2-s1/1",
@@ -55728,7 +55728,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -55817,12 +55817,12 @@
     },
     {
       "eventId": "what3.3-4",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "They uncover a conspiracy",
       "sourceDetailSha256": "47fa47f4e026fa07e0dd1f738ca1153e9cd62cd37e738dd8c58570f88b2712e3",
       "sourceUrl": "https://en.wikipedia.org/wiki/What_If...%3F_season_3#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Bearded man in shearling coat and companion with metallic left arm leaning over blurred red-string conspiracy dossiers on a round table; clean, zero readable text. Single circular-diorama interpretive study; character likenesses remain generic preproduction representations.",
       "panelStates": [
         {
           "panelId": "what3.3-4/1",
@@ -55840,17 +55840,17 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
       "eventId": "what3.3-5",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Alexei chooses his companion",
       "sourceDetailSha256": "3ea9e1998792969e778267a3072bbdc81a4c087407562ab5b60ae6af7579d2e3",
       "sourceUrl": "https://en.wikipedia.org/wiki/What_If...%3F_season_3#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Bearded man in shearling coat sitting warmly beside dark-haired companion outdoors at sunrise with a supportive hand on his shoulder; clean. Single circular-diorama interpretive study; character likenesses remain generic preproduction representations.",
       "panelStates": [
         {
           "panelId": "what3.3-5/1",
@@ -55868,7 +55868,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -55924,12 +55924,12 @@
     },
     {
       "eventId": "what3.4-1",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Darcy and Howard start a family",
       "sourceDetailSha256": "5531b1c7b331ea411f40945615ce8f385f59df7157baa10784c1516c45e01e13",
       "sourceUrl": "https://en.wikipedia.org/wiki/What_If...%3F_season_3#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Animated duck in tweed vest and brunette woman sitting together on a cozy sofa setting down a framed family portrait with their baby duckling; clean. Single circular-diorama interpretive study; character likenesses remain generic preproduction representations.",
       "panelStates": [
         {
           "panelId": "what3.4-1/1",
@@ -55947,7 +55947,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
