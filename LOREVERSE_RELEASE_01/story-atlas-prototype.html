@@ -207,6 +207,7 @@
       function badgeHtml(kind) {
         if (kind === 'PROVISIONAL_ANCHOR') return '<span class="badge ok">PROVISIONAL ANCHOR</span>';
         if (kind === 'STAGED_PILOT_AWAITING_APPROVAL') return '<span class="badge wait">STAGED PILOT · AWAITING APPROVAL</span>';
+        if (kind === 'NEUTRAL_SLATE_ONLY') return '<span class="badge wait">NEUTRAL SLATE · NO SCENE ART</span>';
         if (kind === 'UNRELEASED_PLACEHOLDER') return '<span class="badge miss">UNRELEASED / UNVERIFIED</span>';
         if (kind === 'HOLD_OR_BLOCKED') return '<span class="badge miss">HOLD / BLOCKED</span>';
         return '<span class="badge wait">MISSING ART PLACEHOLDER</span>';
