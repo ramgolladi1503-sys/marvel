@@ -78,7 +78,15 @@
     <h1>Loreverse R16 — Full Interactive Story Atlas <span class="badge wait">PREPRODUCTION · PRIVATE</span></h1>
     <div class="controls">
       <input id="unitSearch" type="search" placeholder="Filter 205 units…" aria-label="Filter story units" />
-      <select id="unitSelect" aria-label="Select story unit" style="max-width: 310px;"></select>
+      <select id="statusFilter" aria-label="Filter by visual status">
+        <option value="ALL">All beats</option>
+        <option value="PROVISIONAL_ANCHOR">Anchored only</option>
+        <option value="STAGED_PILOT_AWAITING_APPROVAL">Staged pilot</option>
+        <option value="NEUTRAL_SLATE_ONLY">Neutral slates</option>
+        <option value="HOLD_OR_BLOCKED">Holds/blocked</option>
+        <option value="MISSING_ART_PLACEHOLDER">Missing art</option>
+      </select>
+      <select id="unitSelect" aria-label="Select story unit" style="max-width: 290px;"></select>
       <label class="toggle"><input id="spoilerToggle" type="checkbox" /> Hide spoilers</label>
       <button id="autoBtn" type="button" aria-pressed="false">Auto: Off</button>
     </div>
@@ -106,9 +114,11 @@
 
     <div class="nav-bar">
       <div class="controls">
+        <button id="prevUnitBtn" type="button">« Prev Unit</button>
         <button id="prevBtn" type="button">← Previous</button>
         <button id="contextBtn" type="button" class="primary">Open Context</button>
         <button id="nextBtn" type="button">Next →</button>
+        <button id="nextUnitBtn" type="button">Next Unit »</button>
       </div>
       <div id="counter" class="sub">0 / 0</div>
     </div>
@@ -165,6 +175,7 @@
       atlas.units.forEach((u, ui) => u.n.forEach((n, ni) => eventLoc.set(n.id, { ui, ni })));
 
       const unitSearch = document.getElementById('unitSearch');
+      const statusFilter = document.getElementById('statusFilter');
       const unitSelect = document.getElementById('unitSelect');
       const stage = document.getElementById('stage');
       const nodeMeta = document.getElementById('nodeMeta');
@@ -174,6 +185,8 @@
       const linksRow = document.getElementById('linksRow');
       const counter = document.getElementById('counter');
       const strip = document.getElementById('strip');
+      const prevUnitBtn = document.getElementById('prevUnitBtn');
+      const nextUnitBtn = document.getElementById('nextUnitBtn');
       const prevBtn = document.getElementById('prevBtn');
       const nextBtn = document.getElementById('nextBtn');
       const contextBtn = document.getElementById('contextBtn');
@@ -192,10 +205,12 @@
 
       function populateUnits(filter) {
         const q = (filter || '').trim().toLowerCase();
+        const st = statusFilter.value || 'ALL';
         const curId = atlas.units[unitIdx]?.id;
         unitSelect.innerHTML = '';
         atlas.units.forEach((u, i) => {
           if (q && !(`${u.id} ${u.title} ${u.date}`.toLowerCase().includes(q))) return;
+          if (st !== 'ALL' && !u.n.some(n => n.ik === st)) return;
           const opt = document.createElement('option');
           opt.value = i;
           opt.textContent = `${u.id} — ${u.title} (${u.anc}/${u.tot}${u.stg ? '+' + u.stg + 'p' : ''})`;
@@ -252,6 +267,8 @@
         counter.textContent = `${nodeIdx + 1} / ${u.n.length}`;
         prevBtn.disabled = nodeIdx === 0;
         nextBtn.disabled = nodeIdx >= u.n.length - 1;
+        prevUnitBtn.disabled = unitIdx === 0;
+        nextUnitBtn.disabled = unitIdx >= atlas.units.length - 1;
         stage.classList.toggle('blurred', spoilerToggle.checked && n.sp && Boolean(n.img));
 
         if (n.img) {
@@ -307,7 +324,19 @@
       }
 
       unitSearch.oninput = () => populateUnits(unitSearch.value);
+      statusFilter.onchange = () => {
+        populateUnits(unitSearch.value);
+        if (unitSelect.options.length > 0) {
+          unitIdx = Number(unitSelect.options[0].value);
+          const st = statusFilter.value;
+          const idx = st === 'ALL' ? 0 : atlas.units[unitIdx].n.findIndex(n => n.ik === st);
+          nodeIdx = idx >= 0 ? idx : 0;
+          render();
+        }
+      };
       unitSelect.onchange = () => { unitIdx = Number(unitSelect.value); nodeIdx = 0; render(); };
+      prevUnitBtn.onclick = () => { if (unitIdx > 0) { unitIdx--; nodeIdx = 0; populateUnits(unitSearch.value); render(); } };
+      nextUnitBtn.onclick = () => { if (unitIdx < atlas.units.length - 1) { unitIdx++; nodeIdx = 0; populateUnits(unitSearch.value); render(); } };
       prevBtn.onclick = () => { if (nodeIdx > 0) { nodeIdx--; render(); } };
       nextBtn.onclick = () => { const u = atlas.units[unitIdx]; if (nodeIdx < u.n.length - 1) { nodeIdx++; render(); } };
       stage.onclick = openContext;

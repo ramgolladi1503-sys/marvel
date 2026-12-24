@@ -20,7 +20,9 @@
 - **Staged pilot candidates awaiting founder visual approval:** `9` (`6` anchors + `3` independent shots in `LOREVERSE_RELEASE_01/pilot-promotion-manifest-r16.json`); `1` rejected (`w44.6-2/shot2`, `INCOHERENT_GEOGRAPHY`).
 
 ## Working Local Previews & Batch Tooling
-- **Full 205-unit Interactive Story Atlas:** `LOREVERSE_RELEASE_01/story-atlas-prototype.html` (powered by `LOREVERSE_RELEASE_01/story-atlas-data.json`, `0` missing images, `0` dangling links)
+- **Codex Built-In `image_gen` Handoff (recommended for high-throughput art):** `LOREVERSE_RELEASE_01/CODEX_HANDOFF_PROMPT.md` + `LOREVERSE_RELEASE_01/codex-wave1-manifest-r16.json` (`19` events across `11` near-complete/priority units)
+- **Geography & Fallback Audit:** `LOREVERSE_RELEASE_01/geography-audit-r16.json` (`1,486` unresolved locations; `1,920/2,139` events render a local file with neutral slates wired)
+- **Full 205-unit Interactive Story Atlas:** `LOREVERSE_RELEASE_01/story-atlas-prototype.html` (powered by `LOREVERSE_RELEASE_01/story-atlas-data.json`, `0` missing images, `0` dangling links, unit Prev/Next & visual status filter)
 - **Pilot Side-by-Side Approval Surface:** `LOREVERSE_RELEASE_01/pilot-storyboard-w41.1-w44.6.html` (`9` staged candidates awaiting approval)
 - **Batch Prompt Manifest (`1,183` eligible unheld events):** `LOREVERSE_RELEASE_01/batch-generation-prompts-r16.jsonl`
 - **Safe Dry-Run Batch Generator:** `LOREVERSE_RELEASE_01/run_batch_diorama_gen.py` (`--dry-run` default; supports `--provider openai|gemini`, `--unit`, `--limit N`, `--execute`)
