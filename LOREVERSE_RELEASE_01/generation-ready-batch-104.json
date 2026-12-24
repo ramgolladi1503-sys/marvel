@@ -1,0 +1,127 @@
+{
+  "batchId": "R16-GENERATION-READY-104",
+  "createdAtUtc": "2026-12-24T11:18:00+00:00",
+  "sourceRevision": "aca68864b30ba170228f2e2f9e1fb0d79f272138",
+  "scope": "Analytical unblocking classification, w1-s5 promotion-governance check, 5 generation-ready R16 specifications (no API calls, no generation executed), and ffmpeg Lavc62-vs-Lavc63 byte-level root-cause proof for the 35 shot-sheet mismatches.",
+  "approval": "NONE",
+  "rights": "UNVERIFIED",
+  "generationExecuted": false,
+  "unanchoredClassification": {
+    "totalUnanchored": 1544,
+    "1_existingArtNotYetHeld_potentiallyPromotable": 353,
+    "2_individualPreflightNoArt": 787,
+    "2_preflightRequiredOpen": 25,
+    "2_preflightRequiredPriorHeldCandidate": 94,
+    "2_individualPreflightPriorHeldCandidate": 150,
+    "3_editorialRepairOrSourceClarification": 47,
+    "4_safetyOrNonRetryHold": 49,
+    "4_generationOrEditorialHold": 39,
+    "pipelineCanProduceNewAnchorsWithoutPolicyChange": true,
+    "basis": "353 unanchored events already have artwork in release-index.json and are absent from visual-existing-review-batch-*.json heldCandidates and generation-holds.json; they can be reviewed and integrated via integrate_existing_visual_batch.py without paid API calls or policy changes."
+  },
+  "w1s5GovernanceResolution": {
+    "eventId": "w1-s5",
+    "status": "HELD_NO_AUTHORIZED_OVERRIDE_USED",
+    "existingCandidate": "docs/preproduction/cinematic-art/generated-20261218-stark-refill-c/diorama/w1-s5-diorama-grille-v2.png",
+    "sha256": "ae140c3cfcf4ad390e0b7a473374efa2561eff0135867531f3d4f347e9ad98cc",
+    "blocker": "integrate_existing_visual_batch.py rejects eventIds present in visual-existing-review-batch-*.json heldCandidates (batch-49 holds w1-s5). integrate_event_anchor.py requires a RESERVED panel-reservations.json entry and does not accept HOLD_VISUAL_MISMATCH_OR_AMBIGUITY.",
+    "requiredApprovalToPromote": "Explicit founder/owner authorization either to supersede the batch-49 hold on w1-s5 with a dedicated audit record + panel reservation, or to generate a fresh study."
+  },
+  "generationReadySpecs": [
+    {
+      "eventId": "what1.7-7",
+      "panelId": "what1.7-7/1",
+      "sourceDetail": "Thor organizes cleanup",
+      "sourceDetailSha256": "c7276c947a120627a89332aad7ede8924c3f8eb9498244ef9d73a24694249296",
+      "sourceUrl": "https://en.wikipedia.org/wiki/What_If...%3F_season_1#Episodes",
+      "reservationStatus": "CAPACITY_DEFERRED",
+      "visualPolicyVersion": "R16",
+      "prompt": "Create a cinematic stylized 3D circular diorama for 'Thor organizes cleanup.' On a sunlit courtyard terrace covered in scattered party debris, a long-haired caped figure directs several anonymous guests who gather cups, straighten tables and sweep up before an inspection. Lighthearted, cooperative, nonviolent. No identifiable actor likeness, flags, logos, readable text or alcohol branding. Floating circular platform, cyan/gold rim lighting, pure #050811 background.",
+      "acceptanceCriteria": [
+        "Clear central beat of a leader directing guests cleaning up scattered party debris",
+        "Anonymous/non-recognizable faces",
+        "No flags, logos, readable text, or alcohol branding"
+      ],
+      "safetyHold": false,
+      "generationAuthorized": false
+    },
+    {
+      "eventId": "w22-s5",
+      "panelId": "w22-s5/1",
+      "sourceDetail": "Steve fights his earlier self",
+      "sourceDetailSha256": "d93ad48cec5bf304032c2dd98f6fa2ef7ebe8f80ec2df29747ca2c036ce3023b",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Avengers:_Endgame#Plot",
+      "reservationStatus": "RESERVED",
+      "visualPolicyVersion": "R16",
+      "prompt": "Create a cinematic stylized 3D circular diorama for 'Steve fights his earlier self.' Inside a gleaming high-rise glass atrium walkway, two identically costumed helmeted/masked armored-suit silhouettes square off in a dynamic non-graphic martial standoff, each carrying a plain unmarked round metal shield. No blood, weapons, flags, stars, logos, readable text or recognizable faces. Floating circular platform, cyan/gold rim lighting, pure #050811 background.",
+      "acceptanceCriteria": [
+        "Two clearly matched figures carrying plain unmarked round shields in a glass atrium standoff",
+        "Non-graphic, no recognizable faces, no stars/flags/logos/text"
+      ],
+      "safetyHold": false,
+      "generationAuthorized": false
+    },
+    {
+      "eventId": "w1-s6",
+      "panelId": "w1-s6/1",
+      "sourceDetail": "Icing disrupts Stane’s suit",
+      "sourceDetailSha256": "8dcf8abb5a81e4f59f92af29232c5c7ab01639c10319980c4ebe2ea7235fd1e0",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Iron_Man_(2008_film)#Plot",
+      "reservationStatus": "PREFLIGHT_COMPLETE_UNRESERVED",
+      "visualPolicyVersion": "R16",
+      "prompt": "Create a cinematic stylized 3D circular diorama for 'Icing disrupts Stane’s suit.' High above a night city skyline on a wind-swept skyscraper rooftop edge, a heavy dark visored armored suit lurches backward as thick jagged frost and ice rapidly seize its joints, vents and chest plate, halting its thrusters. No ground canopy tent, no lab monitor, no flags, logos, readable text, wounds or recognizable faces. Floating circular platform, cyan/gold rim lighting, pure #050811 background.",
+      "acceptanceCriteria": [
+        "Rooftop/high-altitude night setting (not a ground cryo-test tent)",
+        "Ice/frost visibly seizing the suit joints and halting motion",
+        "No flags, logos, readable text, or recognizable faces"
+      ],
+      "safetyHold": false,
+      "generationAuthorized": false
+    },
+    {
+      "eventId": "w3-s4",
+      "panelId": "w3-s4/1",
+      "sourceDetail": "Rhodey takes an armour home",
+      "sourceDetailSha256": "b322e3fb239976372bb6dd095d2779bbef054ca5c4ffb8addd5c3b1058e33df5",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Iron_Man_2#Plot",
+      "reservationStatus": "PREFLIGHT_COMPLETE_UNRESERVED",
+      "visualPolicyVersion": "R16",
+      "prompt": "Create a cinematic stylized 3D circular diorama for 'Rhodey takes an armour home.' Viewed from behind at night, an anonymous silver-armored figure walks out of a glowing modern villa terrace archway away from distant empty party tables toward the open night sky/runway edge, clearly departing with the suit. Back-facing silhouette, no party crowd faces, no flags, logos, readable text or recognizable faces. Floating circular platform, cyan/gold rim lighting, pure #050811 background.",
+      "acceptanceCriteria": [
+        "Armored figure clearly departing a terrace/villa at night",
+        "Back-facing/anonymous framing; zero detailed crowd faces",
+        "No flags, logos, readable text, or weapons"
+      ],
+      "safetyHold": false,
+      "generationAuthorized": false
+    },
+    {
+      "eventId": "w6-9",
+      "panelId": "w6-9/1",
+      "sourceDetail": "Aliens invade",
+      "sourceDetailSha256": "7401abdeb36b391d1288959e71e997f61375380ca561b0dc685a5cd4644831c3",
+      "sourceUrl": "https://en.wikipedia.org/wiki/The_Avengers_(2012_film)#Plot",
+      "reservationStatus": "PREFLIGHT_COMPLETE_UNRESERVED",
+      "visualPolicyVersion": "R16",
+      "prompt": "Create a cinematic stylized 3D circular diorama for 'Aliens invade.' Beneath a luminous swirling blue sky rift above a dense dusk city skyline, silhouettes of numerous alien winged craft and a massive serpentine bio-mechanical vessel pour downward toward the avenues while smoke rises below. Wide establishing scale, non-graphic, no flags, logos, readable text or recognizable faces. Floating circular platform, cyan/gold rim lighting, pure #050811 background.",
+      "acceptanceCriteria": [
+        "Alien craft/invading force clearly emerging from the sky rift above the city",
+        "Non-graphic, wide establishing scale, no flags/logos/text/faces"
+      ],
+      "safetyHold": false,
+      "generationAuthorized": false
+    }
+  ],
+  "shotSheetRootCauseProof": {
+    "sampleEvent": "w2-s1",
+    "storedBytes": 135661,
+    "renderedBytes": 135643,
+    "firstDifferingByteIndex": 29,
+    "storedHeaderTag": "Lavc62.2 (ffmpeg 8.x JPEG COM marker 0xFFFE)",
+    "renderedHeaderTag": "Lavc63.2 (ffmpeg 9.1 JPEG COM marker 0xFFFE)",
+    "missingSheets": 0,
+    "totalIndependentShotEvents": 35,
+    "totalIndependentShotPanels": 60,
+    "sheetsRewritten": false
+  }
+}
