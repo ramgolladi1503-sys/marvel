@@ -1,0 +1,716 @@
+{
+  "manifestId": "R16-CODEX-WAVE1-IMAGE-GEN-HANDOFF",
+  "createdAtUtc": "2026-12-24T22:40:03Z",
+  "branch": "preprod/visual-wave-09-20261217",
+  "baseCommit": "70f92ac3a789b156d13404ba75feb4e839f4764d",
+  "mechanism": "Codex built-in OpenAI image_gen (first-party session tool, NOT external OPENAI_API_KEY REST script)",
+  "integrationScript": "LOREVERSE_RELEASE_01/integrate_event_anchor.py",
+  "totalWave1Events": 19,
+  "unitsIncluded": [
+    "w3",
+    "w4",
+    "w5",
+    "w10",
+    "w54.1",
+    "w8",
+    "w16",
+    "w39.1",
+    "w43.5",
+    "w1",
+    "w49.1"
+  ],
+  "rights": "UNVERIFIED",
+  "approval": "NONE",
+  "items": [
+    {
+      "eventId": "w1-s5",
+      "unitId": "w1",
+      "unitTitle": "Iron Man (2008 film)",
+      "queueState": "PREFLIGHT_REQUIRED",
+      "sourceDetail": "Stane lifts a car",
+      "sourceDetailSha256": "f3674185a7634fe2722724dbfc461b5b64b3b4ad1eafe47c4d61380ace087dad",
+      "referenceImages": [
+        {
+          "eventId": "w1-1",
+          "path": "LOREVERSE_RELEASE_01/artwork/w1-1-convoy-ambush-aftermath-r1.png"
+        },
+        {
+          "eventId": "w1-2",
+          "path": "docs/preproduction/cinematic-art/generated-20261218-opening/diorama/w1-2-electromagnet-cave.png"
+        },
+        {
+          "eventId": "w1-5",
+          "path": "docs/preproduction/cinematic-art/stark/diorama/w1-5-horizontal.png"
+        }
+      ],
+      "prompt": "16:9 widescreen stylized cinematic circular-diorama storyboard illustration for 'Iron Man (2008 film)' (2008), event w1-s5: 'Stane lifts a car'. Entire floating circular cutaway diorama platform centered on pure solid pitch-black background (#000000), thin glowing metallic rim (cool cyan #00e5ff left transitioning to warm gold #ffb300 right). Setting: Freeway. Cast context (generic stylized original faces, NO photorealistic actor likenesses): Tony Stark, James Rhodes, Obadiah Stane, Pepper Potts. Depict the central action unmistakably without any caption. Zero readable text, zero logos, zero flags, zero watermarks.",
+      "negativeConstraints": [
+        "no readable text",
+        "no logos",
+        "no watermarks",
+        "no photorealistic actor clones",
+        "no flags",
+        "no generic office chat if action is specified",
+        "no cropped diorama rim"
+      ],
+      "outputPath": "LOREVERSE_RELEASE_01/generated-batch-r16/w1-s5.jpg",
+      "generationAuthorized": false,
+      "historicalHeldBatches": [
+        "visual-existing-review-batch-49.json"
+      ],
+      "note": "Prior existing artwork was held; do NOT promote old held art. Only generate NEW art if policy permits."
+    },
+    {
+      "eventId": "w1-s6",
+      "unitId": "w1",
+      "unitTitle": "Iron Man (2008 film)",
+      "queueState": "PREFLIGHT_REQUIRED",
+      "sourceDetail": "Icing disrupts Stane’s suit",
+      "sourceDetailSha256": "8dcf8abb5a81e4f59f92af29232c5c7ab01639c10319980c4ebe2ea7235fd1e0",
+      "referenceImages": [
+        {
+          "eventId": "w1-1",
+          "path": "LOREVERSE_RELEASE_01/artwork/w1-1-convoy-ambush-aftermath-r1.png"
+        },
+        {
+          "eventId": "w1-2",
+          "path": "docs/preproduction/cinematic-art/generated-20261218-opening/diorama/w1-2-electromagnet-cave.png"
+        },
+        {
+          "eventId": "w1-5",
+          "path": "docs/preproduction/cinematic-art/stark/diorama/w1-5-horizontal.png"
+        }
+      ],
+      "prompt": "16:9 widescreen stylized cinematic circular-diorama storyboard illustration for 'Iron Man (2008 film)' (2008), event w1-s6: 'Icing disrupts Stane’s suit'. Entire floating circular cutaway diorama platform centered on pure solid pitch-black background (#000000), thin glowing metallic rim (cool cyan #00e5ff left transitioning to warm gold #ffb300 right). Setting: Rooftop. Cast context (generic stylized original faces, NO photorealistic actor likenesses): Tony Stark, James Rhodes, Obadiah Stane, Pepper Potts. Depict the central action unmistakably without any caption. Zero readable text, zero logos, zero flags, zero watermarks.",
+      "negativeConstraints": [
+        "no readable text",
+        "no logos",
+        "no watermarks",
+        "no photorealistic actor clones",
+        "no flags",
+        "no generic office chat if action is specified",
+        "no cropped diorama rim"
+      ],
+      "outputPath": "LOREVERSE_RELEASE_01/generated-batch-r16/w1-s6.jpg",
+      "generationAuthorized": false,
+      "historicalHeldBatches": [
+        "visual-existing-review-batch-49.json"
+      ],
+      "note": "Prior existing artwork was held; do NOT promote old held art. Only generate NEW art if policy permits."
+    },
+    {
+      "eventId": "w3-s4",
+      "unitId": "w3",
+      "unitTitle": "Iron Man 2",
+      "queueState": "PREFLIGHT_REQUIRED",
+      "sourceDetail": "Rhodey takes an armour home",
+      "sourceDetailSha256": "b322e3fb239976372bb6dd095d2779bbef054ca5c4ffb8addd5c3b1058e33df5",
+      "referenceImages": [
+        {
+          "eventId": "w3-1",
+          "path": "docs/preproduction/cinematic-art/stark/diorama/w3-1.png"
+        },
+        {
+          "eventId": "w3-2",
+          "path": "docs/preproduction/cinematic-art/stark/diorama/w3-2.png"
+        },
+        {
+          "eventId": "w3-3",
+          "path": "LOREVERSE_RELEASE_01/artwork/w3-3-vanko-monaco-grand-prix-attack-r1.png"
+        }
+      ],
+      "prompt": "16:9 widescreen stylized cinematic circular-diorama storyboard illustration for 'Iron Man 2' (2010), event w3-s4: 'Rhodey takes an armour home'. Entire floating circular cutaway diorama platform centered on pure solid pitch-black background (#000000), thin glowing metallic rim (cool cyan #00e5ff left transitioning to warm gold #ffb300 right). Setting: Party. Cast context (generic stylized original faces, NO photorealistic actor likenesses): Tony Stark, Pepper Potts, James Rhodes, Natasha Romanoff. Depict the central action unmistakably without any caption. Zero readable text, zero logos, zero flags, zero watermarks.",
+      "negativeConstraints": [
+        "no readable text",
+        "no logos",
+        "no watermarks",
+        "no photorealistic actor clones",
+        "no flags",
+        "no generic office chat if action is specified",
+        "no cropped diorama rim"
+      ],
+      "outputPath": "LOREVERSE_RELEASE_01/generated-batch-r16/w3-s4.jpg",
+      "generationAuthorized": false,
+      "historicalHeldBatches": [
+        "visual-existing-review-batch-53.json"
+      ],
+      "note": "Prior existing artwork was held; do NOT promote old held art. Only generate NEW art if policy permits."
+    },
+    {
+      "eventId": "w4-2",
+      "unitId": "w4",
+      "unitTitle": "Thor (film)",
+      "queueState": "PREFLIGHT_REQUIRED",
+      "sourceDetail": "Thor invades Jotunheim",
+      "sourceDetailSha256": "0993a5482affc2fff81f2862c3ce7201ddf504177b211e62c0ba74e45ca3c898",
+      "referenceImages": [
+        {
+          "eventId": "w4-1",
+          "path": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w4-1.png"
+        },
+        {
+          "eventId": "w4-3",
+          "path": "docs/preproduction/cinematic-art/generated-20261215/diorama/w4-3.png"
+        },
+        {
+          "eventId": "w4-4",
+          "path": "docs/preproduction/cinematic-art/generated-20261215/diorama/w4-4.png"
+        }
+      ],
+      "prompt": "16:9 widescreen stylized cinematic circular-diorama storyboard illustration for 'Thor (film)' (2011), event w4-2: 'Thor invades Jotunheim'. Entire floating circular cutaway diorama platform centered on pure solid pitch-black background (#000000), thin glowing metallic rim (cool cyan #00e5ff left transitioning to warm gold #ffb300 right). Setting: Jotunheim · Frost Giant realm. Cast context (generic stylized original faces, NO photorealistic actor likenesses): Thor, Jane Foster, Loki, Odin. Depict the central action unmistakably without any caption. Zero readable text, zero logos, zero flags, zero watermarks.",
+      "negativeConstraints": [
+        "no readable text",
+        "no logos",
+        "no watermarks",
+        "no photorealistic actor clones",
+        "no flags",
+        "no generic office chat if action is specified",
+        "no cropped diorama rim"
+      ],
+      "outputPath": "LOREVERSE_RELEASE_01/generated-batch-r16/w4-2.jpg",
+      "generationAuthorized": false,
+      "historicalHeldBatches": [
+        "visual-existing-review-batch-49.json"
+      ],
+      "note": "Prior existing artwork was held; do NOT promote old held art. Only generate NEW art if policy permits."
+    },
+    {
+      "eventId": "w5-s1",
+      "unitId": "w5",
+      "unitTitle": "Captain America: The First Avenger",
+      "queueState": "PREFLIGHT_REQUIRED",
+      "sourceDetail": "Bucky interrupts a beating",
+      "sourceDetailSha256": "f0ad854a698b814169f9ad223a773a03375d3d7a301b2cbb60c375f0f60e146c",
+      "referenceImages": [
+        {
+          "eventId": "w5-1",
+          "path": "docs/preproduction/cinematic-art/generated-20261217/diorama/w5-1.png"
+        },
+        {
+          "eventId": "w5-2",
+          "path": "docs/preproduction/cinematic-art/generated-20261215/diorama/w5-2.png"
+        },
+        {
+          "eventId": "w5-3",
+          "path": "docs/preproduction/cinematic-art/generated-20261215/diorama/w5-3.png"
+        }
+      ],
+      "prompt": "16:9 widescreen stylized cinematic circular-diorama storyboard illustration for 'Captain America: The First Avenger' (2011), event w5-s1: 'Bucky interrupts a beating'. Entire floating circular cutaway diorama platform centered on pure solid pitch-black background (#000000), thin glowing metallic rim (cool cyan #00e5ff left transitioning to warm gold #ffb300 right). Setting: Alley. Cast context (generic stylized original faces, NO photorealistic actor likenesses): Steve Rogers, Peggy Carter, Bucky Barnes, Chester Phillips. Depict the central action unmistakably without any caption. Zero readable text, zero logos, zero flags, zero watermarks.",
+      "negativeConstraints": [
+        "no readable text",
+        "no logos",
+        "no watermarks",
+        "no photorealistic actor clones",
+        "no flags",
+        "no generic office chat if action is specified",
+        "no cropped diorama rim"
+      ],
+      "outputPath": "LOREVERSE_RELEASE_01/generated-batch-r16/w5-s1.jpg",
+      "generationAuthorized": false,
+      "historicalHeldBatches": [
+        "visual-existing-review-batch-47.json"
+      ],
+      "note": "Prior existing artwork was held; do NOT promote old held art. Only generate NEW art if policy permits."
+    },
+    {
+      "eventId": "w8-4",
+      "unitId": "w8",
+      "unitTitle": "Thor: The Dark World",
+      "queueState": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "sourceDetail": "Frigga dies",
+      "sourceDetailSha256": "75afb5025400d31c3a8553e3adbe455e7d600e0953ea7b312aa245a96e591b5c",
+      "referenceImages": [
+        {
+          "eventId": "w8-1",
+          "path": "docs/preproduction/cinematic-art/worlds/diorama/jane-finds-aether.png"
+        },
+        {
+          "eventId": "w8-2",
+          "path": "docs/preproduction/cinematic-art/worlds/diorama/asgard-jane-home.png"
+        },
+        {
+          "eventId": "w8-3",
+          "path": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w8-3.png"
+        }
+      ],
+      "prompt": "16:9 widescreen stylized cinematic circular-diorama storyboard illustration for 'Thor: The Dark World' (2013), event w8-4: 'Frigga dies'. Entire floating circular cutaway diorama platform centered on pure solid pitch-black background (#000000), thin glowing metallic rim (cool cyan #00e5ff left transitioning to warm gold #ffb300 right). Setting: Location not supplied in source beat. Cast context (generic stylized original faces, NO photorealistic actor likenesses): Thor, Jane Foster, Loki, Malekith. Depict the central action unmistakably without any caption. Zero readable text, zero logos, zero flags, zero watermarks.",
+      "negativeConstraints": [
+        "no readable text",
+        "no logos",
+        "no watermarks",
+        "no photorealistic actor clones",
+        "no flags",
+        "no generic office chat if action is specified",
+        "no cropped diorama rim"
+      ],
+      "outputPath": "LOREVERSE_RELEASE_01/generated-batch-r16/w8-4.jpg",
+      "generationAuthorized": false,
+      "historicalHeldBatches": [
+        "visual-existing-review-batch-65.json"
+      ],
+      "note": "Prior existing artwork was held; do NOT promote old held art. Only generate NEW art if policy permits."
+    },
+    {
+      "eventId": "w8-s4",
+      "unitId": "w8",
+      "unitTitle": "Thor: The Dark World",
+      "queueState": "PREFLIGHT_REQUIRED",
+      "sourceDetail": "Loki conceals the damage around him",
+      "sourceDetailSha256": "9eecc94416806bc75079ce86652c339ea3c568708fbfa08168f93f47e059459c",
+      "referenceImages": [
+        {
+          "eventId": "w8-1",
+          "path": "docs/preproduction/cinematic-art/worlds/diorama/jane-finds-aether.png"
+        },
+        {
+          "eventId": "w8-2",
+          "path": "docs/preproduction/cinematic-art/worlds/diorama/asgard-jane-home.png"
+        },
+        {
+          "eventId": "w8-3",
+          "path": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w8-3.png"
+        }
+      ],
+      "prompt": "16:9 widescreen stylized cinematic circular-diorama storyboard illustration for 'Thor: The Dark World' (2013), event w8-s4: 'Loki conceals the damage around him'. Entire floating circular cutaway diorama platform centered on pure solid pitch-black background (#000000), thin glowing metallic rim (cool cyan #00e5ff left transitioning to warm gold #ffb300 right). Setting: Cell. Cast context (generic stylized original faces, NO photorealistic actor likenesses): Thor, Jane Foster, Loki, Malekith. Depict the central action unmistakably without any caption. Zero readable text, zero logos, zero flags, zero watermarks.",
+      "negativeConstraints": [
+        "no readable text",
+        "no logos",
+        "no watermarks",
+        "no photorealistic actor clones",
+        "no flags",
+        "no generic office chat if action is specified",
+        "no cropped diorama rim"
+      ],
+      "outputPath": "LOREVERSE_RELEASE_01/generated-batch-r16/w8-s4.jpg",
+      "generationAuthorized": false,
+      "historicalHeldBatches": [
+        "visual-existing-review-batch-47.json"
+      ],
+      "note": "Prior existing artwork was held; do NOT promote old held art. Only generate NEW art if policy permits."
+    },
+    {
+      "eventId": "w10-3",
+      "unitId": "w10",
+      "unitTitle": "Guardians of the Galaxy (film)",
+      "queueState": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "sourceDetail": "A street fight sends four strangers to prison",
+      "sourceDetailSha256": "e41c45435e2351b079cf99c360c80114c0aa56be40f2febfd14844310a664057",
+      "referenceImages": [
+        {
+          "eventId": "w10-1",
+          "path": "docs/preproduction/cinematic-art/generated-20261217/w10-1/diorama/w10-1.png"
+        },
+        {
+          "eventId": "w10-4",
+          "path": "LOREVERSE_RELEASE_01/artwork/w10-4-rocket-engineers-escape-r1.png"
+        },
+        {
+          "eventId": "w10-5",
+          "path": "docs/preproduction/cinematic-art/generated-20261215/diorama/w10-5.png"
+        }
+      ],
+      "prompt": "16:9 widescreen stylized cinematic circular-diorama storyboard illustration for 'Guardians of the Galaxy (film)' (2014), event w10-3: 'A street fight sends four strangers to prison'. Entire floating circular cutaway diorama platform centered on pure solid pitch-black background (#000000), thin glowing metallic rim (cool cyan #00e5ff left transitioning to warm gold #ffb300 right). Setting: Location not supplied in source beat. Cast context (generic stylized original faces, NO photorealistic actor likenesses): Peter Quill, Gamora, Drax, Groot. Depict the central action unmistakably without any caption. Zero readable text, zero logos, zero flags, zero watermarks.",
+      "negativeConstraints": [
+        "no readable text",
+        "no logos",
+        "no watermarks",
+        "no photorealistic actor clones",
+        "no flags",
+        "no generic office chat if action is specified",
+        "no cropped diorama rim"
+      ],
+      "outputPath": "LOREVERSE_RELEASE_01/generated-batch-r16/w10-3.jpg",
+      "generationAuthorized": false
+    },
+    {
+      "eventId": "w16-10",
+      "unitId": "w16",
+      "unitTitle": "Spider-Man: Homecoming",
+      "queueState": "PREFLIGHT_REQUIRED",
+      "sourceDetail": "Peter saves Toomes",
+      "sourceDetailSha256": "7519b4886b43c7cf96b620045cde2bcbeca308340e8cee841a899a683e843ae0",
+      "referenceImages": [
+        {
+          "eventId": "w16-1",
+          "path": "docs/preproduction/cinematic-art/generated-20261215/diorama/w16-1.png"
+        },
+        {
+          "eventId": "w16-2",
+          "path": "LOREVERSE_RELEASE_01/artwork/w16-2-toomes-sells-alien-weapons-r1.png"
+        },
+        {
+          "eventId": "w16-3",
+          "path": "LOREVERSE_RELEASE_01/artwork/w16-3-tracking-buyer-r1.png"
+        }
+      ],
+      "prompt": "16:9 widescreen stylized cinematic circular-diorama storyboard illustration for 'Spider-Man: Homecoming' (2017), event w16-10: 'Peter saves Toomes'. Entire floating circular cutaway diorama platform centered on pure solid pitch-black background (#000000), thin glowing metallic rim (cool cyan #00e5ff left transitioning to warm gold #ffb300 right). Setting: Queens · Neighborhood. Cast context (generic stylized original faces, NO photorealistic actor likenesses): Peter Parker, Adrian Toomes, Tony Stark, May Parker. Depict the central action unmistakably without any caption. Zero readable text, zero logos, zero flags, zero watermarks.",
+      "negativeConstraints": [
+        "no readable text",
+        "no logos",
+        "no watermarks",
+        "no photorealistic actor clones",
+        "no flags",
+        "no generic office chat if action is specified",
+        "no cropped diorama rim"
+      ],
+      "outputPath": "LOREVERSE_RELEASE_01/generated-batch-r16/w16-10.jpg",
+      "generationAuthorized": false,
+      "historicalHeldBatches": [
+        "visual-existing-review-batch-53.json"
+      ],
+      "note": "Prior existing artwork was held; do NOT promote old held art. Only generate NEW art if policy permits."
+    },
+    {
+      "eventId": "w16-s5",
+      "unitId": "w16",
+      "unitTitle": "Spider-Man: Homecoming",
+      "queueState": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "sourceDetail": "Toomes deduces Peter’s identity",
+      "sourceDetailSha256": "adfae799998d0a99aa0099d4e6889cd8156bb5b0f340adbcf18c2b301d8c8865",
+      "referenceImages": [
+        {
+          "eventId": "w16-1",
+          "path": "docs/preproduction/cinematic-art/generated-20261215/diorama/w16-1.png"
+        },
+        {
+          "eventId": "w16-2",
+          "path": "LOREVERSE_RELEASE_01/artwork/w16-2-toomes-sells-alien-weapons-r1.png"
+        },
+        {
+          "eventId": "w16-3",
+          "path": "LOREVERSE_RELEASE_01/artwork/w16-3-tracking-buyer-r1.png"
+        }
+      ],
+      "prompt": "16:9 widescreen stylized cinematic circular-diorama storyboard illustration for 'Spider-Man: Homecoming' (2017), event w16-s5: 'Toomes deduces Peter’s identity'. Entire floating circular cutaway diorama platform centered on pure solid pitch-black background (#000000), thin glowing metallic rim (cool cyan #00e5ff left transitioning to warm gold #ffb300 right). Setting: Car. Cast context (generic stylized original faces, NO photorealistic actor likenesses): Peter Parker, Adrian Toomes, Tony Stark, May Parker. Depict the central action unmistakably without any caption. Zero readable text, zero logos, zero flags, zero watermarks.",
+      "negativeConstraints": [
+        "no readable text",
+        "no logos",
+        "no watermarks",
+        "no photorealistic actor clones",
+        "no flags",
+        "no generic office chat if action is specified",
+        "no cropped diorama rim"
+      ],
+      "outputPath": "LOREVERSE_RELEASE_01/generated-batch-r16/w16-s5.jpg",
+      "generationAuthorized": false,
+      "historicalHeldBatches": [
+        "visual-existing-review-batch-66.json"
+      ],
+      "note": "Prior existing artwork was held; do NOT promote old held art. Only generate NEW art if policy permits."
+    },
+    {
+      "eventId": "w39.1-5",
+      "unitId": "w39.1",
+      "unitTitle": "WandaVision • S1 E01 / Filmed Before a Live Studio Audience",
+      "queueState": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "sourceDetail": "Mr Hart chokes",
+      "sourceDetailSha256": "6fa9a8b36540a88d8e426977ee3d9d62da5181e1e2b835bc3dbdf79d3705e9d5",
+      "referenceImages": [
+        {
+          "eventId": "w39.1-1",
+          "path": "docs/preproduction/cinematic-art/series/diorama/w39.1-1.png"
+        },
+        {
+          "eventId": "w39.1-2",
+          "path": "docs/preproduction/cinematic-art/series/diorama/w39.1-2.png"
+        },
+        {
+          "eventId": "w39.1-3",
+          "path": "docs/preproduction/cinematic-art/series/diorama/w39.1-3.png"
+        }
+      ],
+      "prompt": "16:9 widescreen stylized cinematic circular-diorama storyboard illustration for 'WandaVision • S1 E01 / Filmed Before a Live Studio Audience' (2021-01-15), event w39.1-5: 'Mr Hart chokes'. Entire floating circular cutaway diorama platform centered on pure solid pitch-black background (#000000), thin glowing metallic rim (cool cyan #00e5ff left transitioning to warm gold #ffb300 right). Setting: Location not supplied in source beat. Cast context (generic stylized original faces, NO photorealistic actor likenesses): Phil Jones, Dennis the Mailman, Norm, Wanda Maximoff. Depict the central action unmistakably without any caption. Zero readable text, zero logos, zero flags, zero watermarks.",
+      "negativeConstraints": [
+        "no readable text",
+        "no logos",
+        "no watermarks",
+        "no photorealistic actor clones",
+        "no flags",
+        "no generic office chat if action is specified",
+        "no cropped diorama rim"
+      ],
+      "outputPath": "LOREVERSE_RELEASE_01/generated-batch-r16/w39.1-5.jpg",
+      "generationAuthorized": false
+    },
+    {
+      "eventId": "w39.1-6",
+      "unitId": "w39.1",
+      "unitTitle": "WandaVision • S1 E01 / Filmed Before a Live Studio Audience",
+      "queueState": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "sourceDetail": "Vision intervenes",
+      "sourceDetailSha256": "7f5384a06a100a6c777e93305c31d4d418773a879926d8bfebc71621d1df9613",
+      "referenceImages": [
+        {
+          "eventId": "w39.1-1",
+          "path": "docs/preproduction/cinematic-art/series/diorama/w39.1-1.png"
+        },
+        {
+          "eventId": "w39.1-2",
+          "path": "docs/preproduction/cinematic-art/series/diorama/w39.1-2.png"
+        },
+        {
+          "eventId": "w39.1-3",
+          "path": "docs/preproduction/cinematic-art/series/diorama/w39.1-3.png"
+        }
+      ],
+      "prompt": "16:9 widescreen stylized cinematic circular-diorama storyboard illustration for 'WandaVision • S1 E01 / Filmed Before a Live Studio Audience' (2021-01-15), event w39.1-6: 'Vision intervenes'. Entire floating circular cutaway diorama platform centered on pure solid pitch-black background (#000000), thin glowing metallic rim (cool cyan #00e5ff left transitioning to warm gold #ffb300 right). Setting: Location not supplied in source beat. Cast context (generic stylized original faces, NO photorealistic actor likenesses): Phil Jones, Dennis the Mailman, Norm, Wanda Maximoff. Depict the central action unmistakably without any caption. Zero readable text, zero logos, zero flags, zero watermarks.",
+      "negativeConstraints": [
+        "no readable text",
+        "no logos",
+        "no watermarks",
+        "no photorealistic actor clones",
+        "no flags",
+        "no generic office chat if action is specified",
+        "no cropped diorama rim"
+      ],
+      "outputPath": "LOREVERSE_RELEASE_01/generated-batch-r16/w39.1-6.jpg",
+      "generationAuthorized": false
+    },
+    {
+      "eventId": "w43.5-3",
+      "unitId": "w43.5",
+      "unitTitle": "Moon Knight • S1 E05 / Asylum",
+      "queueState": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "sourceDetail": "Marc revisits his brother’s death",
+      "sourceDetailSha256": "ee1cc8ea1893617520a08826bb16afa11bcad48510d330c1c864c07d76b5bbbb",
+      "referenceImages": [
+        {
+          "eventId": "w43.5-1",
+          "path": "docs/preproduction/cinematic-art/series/diorama/w43.5-1.png"
+        },
+        {
+          "eventId": "w43.5-2",
+          "path": "docs/preproduction/cinematic-art/series/diorama/w43.5-2.png"
+        },
+        {
+          "eventId": "w43.5-4",
+          "path": "docs/preproduction/cinematic-art/series/diorama/w43.5-4.png"
+        }
+      ],
+      "prompt": "16:9 widescreen stylized cinematic circular-diorama storyboard illustration for 'Moon Knight • S1 E05 / Asylum' (2022-04-27), event w43.5-3: 'Marc revisits his brother’s death'. Entire floating circular cutaway diorama platform centered on pure solid pitch-black background (#000000), thin glowing metallic rim (cool cyan #00e5ff left transitioning to warm gold #ffb300 right). Setting: Location not supplied in source beat. Cast context (generic stylized original faces, NO photorealistic actor likenesses): Randall Spector, Marc Spector, Layla El-Faouly, Arthur Harrow. Depict the central action unmistakably without any caption. Zero readable text, zero logos, zero flags, zero watermarks.",
+      "negativeConstraints": [
+        "no readable text",
+        "no logos",
+        "no watermarks",
+        "no photorealistic actor clones",
+        "no flags",
+        "no generic office chat if action is specified",
+        "no cropped diorama rim"
+      ],
+      "outputPath": "LOREVERSE_RELEASE_01/generated-batch-r16/w43.5-3.jpg",
+      "generationAuthorized": false,
+      "historicalHeldBatches": [
+        "visual-existing-review-batch-103.json"
+      ],
+      "note": "Prior existing artwork was held; do NOT promote old held art. Only generate NEW art if policy permits."
+    },
+    {
+      "eventId": "w43.5-5",
+      "unitId": "w43.5",
+      "unitTitle": "Moon Knight • S1 E05 / Asylum",
+      "queueState": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "sourceDetail": "The dead attack",
+      "sourceDetailSha256": "1492fcf0c8cfbec2e82c5e01c55ede1a77f620b6d5f78eb2708cfc613e011717",
+      "referenceImages": [
+        {
+          "eventId": "w43.5-1",
+          "path": "docs/preproduction/cinematic-art/series/diorama/w43.5-1.png"
+        },
+        {
+          "eventId": "w43.5-2",
+          "path": "docs/preproduction/cinematic-art/series/diorama/w43.5-2.png"
+        },
+        {
+          "eventId": "w43.5-4",
+          "path": "docs/preproduction/cinematic-art/series/diorama/w43.5-4.png"
+        }
+      ],
+      "prompt": "16:9 widescreen stylized cinematic circular-diorama storyboard illustration for 'Moon Knight • S1 E05 / Asylum' (2022-04-27), event w43.5-5: 'The dead attack'. Entire floating circular cutaway diorama platform centered on pure solid pitch-black background (#000000), thin glowing metallic rim (cool cyan #00e5ff left transitioning to warm gold #ffb300 right). Setting: Location not supplied in source beat. Cast context (generic stylized original faces, NO photorealistic actor likenesses): Randall Spector, Marc Spector, Layla El-Faouly, Arthur Harrow. Depict the central action unmistakably without any caption. Zero readable text, zero logos, zero flags, zero watermarks.",
+      "negativeConstraints": [
+        "no readable text",
+        "no logos",
+        "no watermarks",
+        "no photorealistic actor clones",
+        "no flags",
+        "no generic office chat if action is specified",
+        "no cropped diorama rim"
+      ],
+      "outputPath": "LOREVERSE_RELEASE_01/generated-batch-r16/w43.5-5.jpg",
+      "generationAuthorized": false
+    },
+    {
+      "eventId": "w49.1-1",
+      "unitId": "w49.1",
+      "unitTitle": "Loki • S2 E01 / Ouroboros",
+      "queueState": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "sourceDetail": "Loki slips between times",
+      "sourceDetailSha256": "e7959755b3dd89d3c97bf3d7b8c662a0f1fc740a57fc75a70f6a9f74b0d8bf6d",
+      "referenceImages": [
+        {
+          "eventId": "w49.1-2",
+          "path": "docs/preproduction/cinematic-art/worlds/diorama/mobius-seeks-ob.png"
+        },
+        {
+          "eventId": "w49.1-3",
+          "path": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w49.1-3.png"
+        },
+        {
+          "eventId": "w49.1-4",
+          "path": "docs/preproduction/cinematic-art/generated-20261215/diorama/w49.1-4.png"
+        }
+      ],
+      "prompt": "16:9 widescreen stylized cinematic circular-diorama storyboard illustration for 'Loki • S2 E01 / Ouroboros' (2023-10-05), event w49.1-1: 'Loki slips between times'. Entire floating circular cutaway diorama platform centered on pure solid pitch-black background (#000000), thin glowing metallic rim (cool cyan #00e5ff left transitioning to warm gold #ffb300 right). Setting: Location not supplied in source beat. Cast context (generic stylized original faces, NO photorealistic actor likenesses): Miss Minutes, Loki, Mobius M. Mobius, Sylvie. Depict the central action unmistakably without any caption. Zero readable text, zero logos, zero flags, zero watermarks.",
+      "negativeConstraints": [
+        "no readable text",
+        "no logos",
+        "no watermarks",
+        "no photorealistic actor clones",
+        "no flags",
+        "no generic office chat if action is specified",
+        "no cropped diorama rim"
+      ],
+      "outputPath": "LOREVERSE_RELEASE_01/generated-batch-r16/w49.1-1.jpg",
+      "generationAuthorized": false
+    },
+    {
+      "eventId": "w49.1-5",
+      "unitId": "w49.1",
+      "unitTitle": "Loki • S2 E01 / Ouroboros",
+      "queueState": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "sourceDetail": "Loki encounters Sylvie",
+      "sourceDetailSha256": "7a136eef9b527dd3c61de53ea1d63fb5da1c5091146f6eaec732322f1f97188e",
+      "referenceImages": [
+        {
+          "eventId": "w49.1-2",
+          "path": "docs/preproduction/cinematic-art/worlds/diorama/mobius-seeks-ob.png"
+        },
+        {
+          "eventId": "w49.1-3",
+          "path": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w49.1-3.png"
+        },
+        {
+          "eventId": "w49.1-4",
+          "path": "docs/preproduction/cinematic-art/generated-20261215/diorama/w49.1-4.png"
+        }
+      ],
+      "prompt": "16:9 widescreen stylized cinematic circular-diorama storyboard illustration for 'Loki • S2 E01 / Ouroboros' (2023-10-05), event w49.1-5: 'Loki encounters Sylvie'. Entire floating circular cutaway diorama platform centered on pure solid pitch-black background (#000000), thin glowing metallic rim (cool cyan #00e5ff left transitioning to warm gold #ffb300 right). Setting: Location not supplied in source beat. Cast context (generic stylized original faces, NO photorealistic actor likenesses): Miss Minutes, Loki, Mobius M. Mobius, Sylvie. Depict the central action unmistakably without any caption. Zero readable text, zero logos, zero flags, zero watermarks.",
+      "negativeConstraints": [
+        "no readable text",
+        "no logos",
+        "no watermarks",
+        "no photorealistic actor clones",
+        "no flags",
+        "no generic office chat if action is specified",
+        "no cropped diorama rim"
+      ],
+      "outputPath": "LOREVERSE_RELEASE_01/generated-batch-r16/w49.1-5.jpg",
+      "generationAuthorized": false
+    },
+    {
+      "eventId": "w49.1-6",
+      "unitId": "w49.1",
+      "unitTitle": "Loki • S2 E01 / Ouroboros",
+      "queueState": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "sourceDetail": "An unseen figure prunes Loki",
+      "sourceDetailSha256": "f79a797f08bd34fee182e3e534aaebaa5ee4b9af5261a65194e273c9f53f3a0e",
+      "referenceImages": [
+        {
+          "eventId": "w49.1-2",
+          "path": "docs/preproduction/cinematic-art/worlds/diorama/mobius-seeks-ob.png"
+        },
+        {
+          "eventId": "w49.1-3",
+          "path": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w49.1-3.png"
+        },
+        {
+          "eventId": "w49.1-4",
+          "path": "docs/preproduction/cinematic-art/generated-20261215/diorama/w49.1-4.png"
+        }
+      ],
+      "prompt": "16:9 widescreen stylized cinematic circular-diorama storyboard illustration for 'Loki • S2 E01 / Ouroboros' (2023-10-05), event w49.1-6: 'An unseen figure prunes Loki'. Entire floating circular cutaway diorama platform centered on pure solid pitch-black background (#000000), thin glowing metallic rim (cool cyan #00e5ff left transitioning to warm gold #ffb300 right). Setting: Location not supplied in source beat. Cast context (generic stylized original faces, NO photorealistic actor likenesses): Miss Minutes, Loki, Mobius M. Mobius, Sylvie. Depict the central action unmistakably without any caption. Zero readable text, zero logos, zero flags, zero watermarks.",
+      "negativeConstraints": [
+        "no readable text",
+        "no logos",
+        "no watermarks",
+        "no photorealistic actor clones",
+        "no flags",
+        "no generic office chat if action is specified",
+        "no cropped diorama rim"
+      ],
+      "outputPath": "LOREVERSE_RELEASE_01/generated-batch-r16/w49.1-6.jpg",
+      "generationAuthorized": false
+    },
+    {
+      "eventId": "w49.1-7",
+      "unitId": "w49.1",
+      "unitTitle": "Loki • S2 E01 / Ouroboros",
+      "queueState": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "sourceDetail": "Mobius pulls Loki back",
+      "sourceDetailSha256": "5f0a2c96e79347e069b3b9147ec878405e7df339bc603f4c871b0268c85617de",
+      "referenceImages": [
+        {
+          "eventId": "w49.1-2",
+          "path": "docs/preproduction/cinematic-art/worlds/diorama/mobius-seeks-ob.png"
+        },
+        {
+          "eventId": "w49.1-3",
+          "path": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w49.1-3.png"
+        },
+        {
+          "eventId": "w49.1-4",
+          "path": "docs/preproduction/cinematic-art/generated-20261215/diorama/w49.1-4.png"
+        }
+      ],
+      "prompt": "16:9 widescreen stylized cinematic circular-diorama storyboard illustration for 'Loki • S2 E01 / Ouroboros' (2023-10-05), event w49.1-7: 'Mobius pulls Loki back'. Entire floating circular cutaway diorama platform centered on pure solid pitch-black background (#000000), thin glowing metallic rim (cool cyan #00e5ff left transitioning to warm gold #ffb300 right). Setting: Location not supplied in source beat. Cast context (generic stylized original faces, NO photorealistic actor likenesses): Miss Minutes, Loki, Mobius M. Mobius, Sylvie. Depict the central action unmistakably without any caption. Zero readable text, zero logos, zero flags, zero watermarks.",
+      "negativeConstraints": [
+        "no readable text",
+        "no logos",
+        "no watermarks",
+        "no photorealistic actor clones",
+        "no flags",
+        "no generic office chat if action is specified",
+        "no cropped diorama rim"
+      ],
+      "outputPath": "LOREVERSE_RELEASE_01/generated-batch-r16/w49.1-7.jpg",
+      "generationAuthorized": false
+    },
+    {
+      "eventId": "w54.1-3",
+      "unitId": "w54.1",
+      "unitTitle": "Ironheart • S1 E01 / Take Me Home",
+      "queueState": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "sourceDetail": "Parker offers money",
+      "sourceDetailSha256": "6fc50bc17524b081511b55eb772dcfd255752daece1170a67b1f50e1faf1c600",
+      "referenceImages": [
+        {
+          "eventId": "w54.1-1",
+          "path": "docs/preproduction/cinematic-art/worlds/diorama/riri-mit-expulsion.png"
+        },
+        {
+          "eventId": "w54.1-2",
+          "path": "docs/preproduction/cinematic-art/worlds/diorama/riri-returns-chicago.png"
+        },
+        {
+          "eventId": "w54.1-4",
+          "path": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w54.1-4.png"
+        }
+      ],
+      "prompt": "16:9 widescreen stylized cinematic circular-diorama storyboard illustration for 'Ironheart • S1 E01 / Take Me Home' (2025-06-24), event w54.1-3: 'Parker offers money'. Entire floating circular cutaway diorama platform centered on pure solid pitch-black background (#000000), thin glowing metallic rim (cool cyan #00e5ff left transitioning to warm gold #ffb300 right). Setting: Location not supplied in source beat. Cast context (generic stylized original faces, NO photorealistic actor likenesses): Arthur Robbins, Natalie Washington, Riri Williams, Parker Robbins. Depict the central action unmistakably without any caption. Zero readable text, zero logos, zero flags, zero watermarks.",
+      "negativeConstraints": [
+        "no readable text",
+        "no logos",
+        "no watermarks",
+        "no photorealistic actor clones",
+        "no flags",
+        "no generic office chat if action is specified",
+        "no cropped diorama rim"
+      ],
+      "outputPath": "LOREVERSE_RELEASE_01/generated-batch-r16/w54.1-3.jpg",
+      "generationAuthorized": false,
+      "historicalHeldBatches": [
+        "visual-existing-review-batch-92.json"
+      ],
+      "note": "Prior existing artwork was held; do NOT promote old held art. Only generate NEW art if policy permits."
+    }
+  ]
+}
