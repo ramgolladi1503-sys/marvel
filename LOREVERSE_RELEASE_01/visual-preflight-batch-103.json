@@ -1,0 +1,161 @@
+{
+  "batchId": "R16-PREFLIGHT-103",
+  "checkedAtUtc": "2026-12-24T11:12:00+00:00",
+  "sourceRevision": "425c324e401150003d52ae9171d2f83784343c6d",
+  "anchorBaseline": {
+    "totalEvents": 2139,
+    "anchoredEvents": 595,
+    "distinctAnchorImages": 595,
+    "unanchoredEvents": 1544,
+    "panelAssociations": 2750,
+    "independentShotPanels": 60,
+    "independentShotEvents": 35
+  },
+  "scope": "Final promotion-gate check for w1-s5 and w5-s1 plus five-event read-only preflight for w6-4, w6-5, w6-9, w6-12, w6-s2 and root-cause check for the 35 pre-existing shot-contact-sheets mismatches. No images generated, no paid API calls, no prior holds overridden, no anchors added.",
+  "approval": "NONE",
+  "rights": "UNVERIFIED",
+  "promotionGateChecks": [
+    {
+      "eventId": "w1-s5",
+      "candidatePath": "docs/preproduction/cinematic-art/generated-20261218-stark-refill-c/diorama/w1-s5-diorama-grille-v2.png",
+      "candidateSha256": "ae140c3cfcf4ad390e0b7a473374efa2561eff0135867531f3d4f347e9ad98cc",
+      "promoted": false,
+      "visualFit": "STRONG_INTERPRETIVE_MATCH (visored armored figure lifting silver sedan overhead on freeway; no flags, logos, text, wounds or recognizable faces).",
+      "blockingGate": "PRIOR_HELD_CANDIDATE_GATE: LOREVERSE_RELEASE_01/visual-existing-review-batch-49.json records w1-s5 in heldCandidates (HOLD_VISUAL_MISMATCH_OR_AMBIGUITY: armor/freeway staging not source-verified by contract). integrate_existing_visual_batch.py rejects any eventId present in visual-existing-review-batch-*.json heldCandidates; release-index.json artwork list is also empty and panel w1-s5/1 has no RESERVED entry in panel-reservations.json.",
+      "nextAction": "Leave unanchored unless founder/owner explicitly authorizes superseding the prior batch-49 hold or generating a fresh study."
+    },
+    {
+      "eventId": "w5-s1",
+      "candidatePath": "docs/preproduction/cinematic-art/reviewed-20261217-w5-10/diorama/w5-s1-3a32359f31.png",
+      "candidateSha256": "3a32359f31a727bdd1957adb4763fa961fb384ab9abea64371d66e9d586640bd",
+      "promoted": false,
+      "visualFit": "AMBIGUOUS_INTERVENTION (three backlit anonymous silhouettes showing post-altercation intervention; no active beating in progress; no flags, logos, text, blood or faces).",
+      "blockingGate": "PRIOR_HELD_CANDIDATE_GATE: LOREVERSE_RELEASE_01/visual-existing-review-batch-47.json records w5-s1 in heldCandidates (HOLD_VISUAL_MISMATCH_OR_AMBIGUITY). integrate_existing_visual_batch.py rejects re-promoting heldCandidates; held-candidate-audit-20261217-w5-10.json also records HOLD_SOURCE_FIDELITY_REVIEW.",
+      "nextAction": "Leave unanchored unless founder/owner explicitly authorizes superseding the prior batch-47 hold or generating a clearer mid-intervention study."
+    }
+  ],
+  "records": [
+    {
+      "eventId": "w6-4",
+      "panelId": "w6-4/1",
+      "sourceDetail": "Clint attacks the carrier",
+      "priorHoldRecord": "LOREVERSE_RELEASE_01/existing-candidate-review-16.json (R16-EXISTING-ART-REVIEW-47)",
+      "existingCandidatesInspected": [
+        {
+          "path": "docs/preproduction/cinematic-art/reviewed-20261217-w6-4/diorama/w6-4-43ac4dd611.png",
+          "sha256": "43ac4dd611ba",
+          "fullSha256Note": "Exact duplicate of docs/preproduction/held-candidates/20261217-w6-4/package/w6-4.png",
+          "blockedByArtPolicy": false,
+          "visualDisposition": "HOLD_VISUAL_MISMATCH_OR_AMBIGUITY",
+          "observation": "Helicarrier above clouds with one smoking/burning turbine engine; no attacker and no attack action depicted. No flags, text, logos or faces."
+        }
+      ],
+      "providerSafetyHoldRecord": "NONE",
+      "preflightOutcome": "HOLD_PRESERVED_ELIGIBLE_FOR_GENERATION_AFTER_APPROVAL",
+      "newGenerationRecommended": true,
+      "rights": "UNVERIFIED",
+      "approval": "NONE"
+    },
+    {
+      "eventId": "w6-5",
+      "panelId": "w6-5/1",
+      "sourceDetail": "Banner transforms",
+      "priorHoldRecord": "LOREVERSE_RELEASE_01/existing-candidate-review-22.json (R16-EXISTING-CANDIDATE-REVIEW-22)",
+      "existingCandidatesInspected": [
+        {
+          "path": "docs/preproduction/cinematic-art/reviewed-20261217-waveu/diorama/w6-5-5a57cb5744.png",
+          "sha256": "5a57cb574453",
+          "fullSha256Note": "Exact duplicate of docs/preproduction/held-candidates/wave-u-transform/w6-5.png",
+          "blockedByArtPolicy": false,
+          "visualDisposition": "HOLD_LIKENESS_OR_SOURCE_AMBIGUITY",
+          "observation": "Detailed, potentially recognizable male face standing in front of a glowing green giant silhouette inside a metallic corridor. Likeness caution prevents use."
+        }
+      ],
+      "providerSafetyHoldRecord": "NONE",
+      "preflightOutcome": "HOLD_PRESERVED_ELIGIBLE_FOR_GENERATION_AFTER_APPROVAL",
+      "newGenerationRecommended": true,
+      "rights": "UNVERIFIED",
+      "approval": "NONE"
+    },
+    {
+      "eventId": "w6-9",
+      "panelId": "w6-9/1",
+      "sourceDetail": "Aliens invade",
+      "priorHoldRecord": "LOREVERSE_RELEASE_01/existing-candidate-review-16.json (R16-EXISTING-ART-REVIEW-47)",
+      "existingCandidatesInspected": [
+        {
+          "path": "docs/preproduction/cinematic-art/reviewed-20261217-w6-9/diorama/w6-9-3bf561b3aa.png",
+          "sha256": "3bf561b3aae6",
+          "fullSha256Note": "Exact duplicate of docs/preproduction/held-candidates/20261217-w6-9/package/w6-9.png",
+          "blockedByArtPolicy": false,
+          "visualDisposition": "HOLD_VISUAL_MISMATCH_OR_AMBIGUITY",
+          "observation": "Damaged smoking city skyline beneath a glowing blue sky rift; no alien figures or invading force visible. No flags, text, logos or faces."
+        }
+      ],
+      "providerSafetyHoldRecord": "NONE",
+      "preflightOutcome": "HOLD_PRESERVED_ELIGIBLE_FOR_GENERATION_AFTER_APPROVAL",
+      "newGenerationRecommended": true,
+      "rights": "UNVERIFIED",
+      "approval": "NONE"
+    },
+    {
+      "eventId": "w6-12",
+      "panelId": "w6-12/1",
+      "sourceDetail": "Natasha closes the portal",
+      "priorHoldRecord": "LOREVERSE_RELEASE_01/existing-candidate-review-16.json (R16-EXISTING-ART-REVIEW-47)",
+      "existingCandidatesInspected": [
+        {
+          "path": "docs/preproduction/cinematic-art/reviewed-20261217-waven/diorama/w6-12-aba2af6afe.png",
+          "sha256": "aba2af6afe42",
+          "fullSha256Note": "Exact duplicate of docs/preproduction/held-candidates/wave-n-portal/w6-12.png",
+          "blockedByArtPolicy": false,
+          "visualDisposition": "HOLD_VISUAL_MISMATCH_OR_AMBIGUITY",
+          "observation": "Back-facing red-haired woman touching an active vertical glowing blue rift on a rooftop; closing action is not visually established. No flags, text, logos or recognizable faces."
+        }
+      ],
+      "providerSafetyHoldRecord": "NONE",
+      "preflightOutcome": "HOLD_PRESERVED_ELIGIBLE_FOR_GENERATION_AFTER_APPROVAL",
+      "newGenerationRecommended": true,
+      "rights": "UNVERIFIED",
+      "approval": "NONE"
+    },
+    {
+      "eventId": "w6-s2",
+      "panelId": "w6-s2/1",
+      "sourceDetail": "Natasha reverses an interrogation",
+      "priorHoldRecord": "LOREVERSE_RELEASE_01/existing-candidate-review-16.json (R16-EXISTING-ART-REVIEW-47)",
+      "existingCandidatesInspected": [
+        {
+          "path": "docs/preproduction/cinematic-art/reviewed-20261217-w6-s2/diorama/w6-s2-3564b5979f.png",
+          "sha256": "3564b5979f8f",
+          "fullSha256Note": "Exact duplicate of docs/preproduction/held-candidates/20261217-w6-s2/package/w6-s2.png",
+          "blockedByArtPolicy": false,
+          "visualDisposition": "HOLD_VISUAL_MISMATCH_OR_AMBIGUITY",
+          "observation": "Woman leans authoritatively over a warehouse table confronting a seated man (profiles mostly shadowed; no flags, text or logos). Reversal/control shift remains ambiguous."
+        },
+        {
+          "path": "docs/preproduction/nonproduction-art-checkpoints/next-art-wave-20261217-13a/w6-s2.png",
+          "sha256": "6e2805e1db68",
+          "blockedByArtPolicy": false,
+          "visualDisposition": "REJECT_MISSING_ACTION_AND_LIKENESS_CAUTION",
+          "observation": "Woman and man seated neutrally in conversation at a metal table with detailed, potentially recognizable faces; no reversal or interrogation-shift action."
+        }
+      ],
+      "providerSafetyHoldRecord": "NONE",
+      "preflightOutcome": "HOLD_PRESERVED_ELIGIBLE_FOR_GENERATION_AFTER_APPROVAL",
+      "newGenerationRecommended": true,
+      "rights": "UNVERIFIED",
+      "approval": "NONE"
+    }
+  ],
+  "shotSheetMismatchInvestigation": {
+    "introducedByBatch102": false,
+    "evidence": "git diff --stat d1a6df1..425c324 touches only LOREVERSE_RELEASE_01/visual-preflight-batch-102.json.",
+    "totalEventsWithIndependentShots": 35,
+    "missingSheetFiles": 0,
+    "failingSheetFiles": 35,
+    "existingSheetFilesOnDisk": 40,
+    "lastRegeneratedCommit": "4f137b9 (Checkpoint Loreverse R16 visual production through 502 anchors)",
+    "rootCause": "All 35 existing shot-contact-sheets JPGs fail exact byte-for-byte comparison (path.read_bytes() != content) against live ffmpeg 9.1 rendering in build_shot_sheets.py. No sheets are missing. Likely encoder/version/font byte drift since commit 4f137b9. Not regenerated to preserve baseline and respect low disk space (~4.7 GiB free)."
+  }
+}
