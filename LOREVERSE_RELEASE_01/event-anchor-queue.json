@@ -1,18 +1,18 @@
 {
-  "indexSha256": "65400c8d9e4f3455c95947d181b9d5b203cca6525182b6c5ca351b41ca1a26a2",
-  "sourceRevision": "4214d0b26dd46dc311f621bfa93c8a64d9b698db",
+  "indexSha256": "2cce3e8e7855c03c2d4fedc226f6b130833a307134b7bd8a4d929490ba8d4fc1",
+  "sourceRevision": "47070b63b6972ebcb8f097b6f323807c11717958",
   "totalEvents": 2139,
-  "anchoredEvents": 736,
-  "distinctAnchorImages": 736,
+  "anchoredEvents": 762,
+  "distinctAnchorImages": 762,
   "approval": "NONE",
   "rights": "UNVERIFIED",
   "counts": {
-    "ANCHORED": 736,
+    "ANCHORED": 762,
     "GENERATION_HOLD": 49,
     "PREFLIGHT_REQUIRED": 119,
     "EDITORIAL_REPAIR_REQUIRED": 46,
     "GENERATION_OR_EDITORIAL_HOLD": 39,
-    "INDIVIDUAL_PREFLIGHT_REQUIRED": 1149,
+    "INDIVIDUAL_PREFLIGHT_REQUIRED": 1123,
     "SOURCE_CLARIFICATION_HOLD": 1
   },
   "policy": "One primary state per event. Preflight is required before generation. Existing imagery is reviewed first.",
@@ -37043,12 +37043,12 @@
     },
     {
       "eventId": "w54.6-4",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Riri confronts Parker",
       "sourceDetailSha256": "508eb642ca59e910cbb3a276a0d6e2cf26972ff9e24da359758501c639c87c9f",
       "sourceUrl": "https://en.wikipedia.org/wiki/Ironheart_(miniseries)#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "A young Black woman in a red jacket stands in an art-deco lounge gesturing firmly confronting a young man in a burgundy coat facing her. No flags, logos, readable text or weapons observed. Lounge decor, wardrobe and stylized appearances are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w54.6-4/1",
@@ -37066,7 +37066,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -37099,12 +37099,12 @@
     },
     {
       "eventId": "w54.6-6",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Natalie returns",
       "sourceDetailSha256": "dd7054483120afbc53b3a179787e1fd5c3237989a416602278f4089da5d42756",
       "sourceUrl": "https://en.wikipedia.org/wiki/Ironheart_(miniseries)#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "A young Black woman in a red hoodie beams joyfully with hands over mouth as a smiling glowing blue hologram of Natalie materializes with outstretched arms above the workshop emitter. No flags, logos, readable text or weapons observed. Workshop props, hologram effect and stylized appearances are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w54.6-6/1",
@@ -37122,7 +37122,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -37234,12 +37234,12 @@
     },
     {
       "eventId": "w55-2",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Rogue runs away",
       "sourceDetailSha256": "b37f4212ef076988c31c867af26484309380450542d857dba6e6bdfbb1614b03",
       "sourceUrl": "https://en.wikipedia.org/wiki/X-Men_(film)#Plot",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "A young woman with a white hair streak wearing a backpack stands inside a rainy bus terminal looking out toward a waiting coach bus at night. No flags, logos, readable text or weapons observed. Station architecture, coach bus and stylized appearance are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w55-2/1",
@@ -37257,7 +37257,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -37568,12 +37568,12 @@
     },
     {
       "eventId": "w56-2",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Peter develops abilities",
       "sourceDetailSha256": "cc2bd3cfaed06282aa6a040514d6be3204203cedac7f8fa1fe56dcb9d07185f2",
       "sourceUrl": "https://en.wikipedia.org/wiki/Spider-Man_(2002_film)#Plot",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "A stunned teenager in a sunlit brick bedroom stares into a full-length mirror discovering his suddenly muscular physique. No flags, logos, readable text or weapons observed. Bedroom furnishings, skyline and stylized appearance are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w56-2/1",
@@ -37591,7 +37591,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -38386,12 +38386,12 @@
     },
     {
       "eventId": "w58-6",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Peter returns",
       "sourceDetailSha256": "47b35e7cb707c84bf1da0c80cc5ceef27fa4179ff6f147b6119fbadd9043a6eb",
       "sourceUrl": "https://en.wikipedia.org/wiki/Spider-Man_2#Plot",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "A back-facing young man stands on a brick porch stepping back into the warmly lit open doorway of a home. No recognizable face, flags, logos, readable text or weapons observed. Porch architecture, lighting and rear view are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w58-6/1",
@@ -38409,7 +38409,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -38595,12 +38595,12 @@
     },
     {
       "eventId": "w59-1",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "A cosmic storm arrives early",
       "sourceDetailSha256": "6457dfee7a10caee9361b5dd53d91d52c01d69bd09fd1bc329ad7b379e5b04d1",
       "sourceUrl": "https://en.wikipedia.org/wiki/Fantastic_Four_(2005_film)#Plot",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Five back-facing crew members in gray jumpsuits on an orbital observation deck watch a vivid swirling cosmic storm approaching above Earth. No flags, logos, readable text or weapons observed. Station deck, storm coloration and rear silhouettes are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w59-1/1",
@@ -38618,7 +38618,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -38674,12 +38674,12 @@
     },
     {
       "eventId": "w59-4",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Reed builds a reversal machine",
       "sourceDetailSha256": "188e08ae7ab03268521d9e80967fcf10f44c35caea66bb2b88609a998cceb1f7",
       "sourceUrl": "https://en.wikipedia.org/wiki/Fantastic_Four_(2005_film)#Plot",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Two scientists in a curved glass lab intently assemble a glowing concentric brass-and-cyan gyroscopic machine on the workbench. No flags, logos, readable text or weapons observed. Lab architecture, machine geometry and stylized appearances are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w59-4/1",
@@ -38697,7 +38697,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -38758,12 +38758,12 @@
     },
     {
       "eventId": "w59-7",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Ben chooses transformation again",
       "sourceDetailSha256": "68fa81dabb7950c15ff1f64bcd372ef88a58e70080f7fffe3ae9da8a3d70da76",
       "sourceUrl": "https://en.wikipedia.org/wiki/Fantastic_Four_(2005_film)#Plot",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "A man inside a lab stares resolutely down at both arms and hands cracking back into textured stone. No flags, logos, readable text or weapons observed. Lab fixtures, stone texture and stylized appearance are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w59-7/1",
@@ -38781,7 +38781,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -38934,12 +38934,12 @@
     },
     {
       "eventId": "w60-1",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "A cure becomes available",
       "sourceDetailSha256": "d0fc48ddbe1a917de19a98a3dbe0491a58004afc8134827266409c9fe4a5c2e6",
       "sourceUrl": "https://en.wikipedia.org/wiki/X-Men:_The_Last_Stand#Plot",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "A lab-coated presenter gestures toward a glowing holographic DNA and cell display before an attentive amphitheater of seated scientists. No flags, logos, readable text or weapons observed. Amphitheater design, hologram visualization and stylized appearances are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w60-1/1",
@@ -38957,7 +38957,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -38990,12 +38990,12 @@
     },
     {
       "eventId": "w60-3",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Jean returns",
       "sourceDetailSha256": "bd4f7d971344dca068c68e7f5d3aeddfe41166aa0ddc249dd635a6458071335a",
       "sourceUrl": "https://en.wikipedia.org/wiki/X-Men:_The_Last_Stand#Plot",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "A red-haired woman in a dark coat stands peacefully at the edge of a misty dawn mountain lake while four companions including an older bald man in a wheelchair watch in awe from shore. No flags, logos, readable text or weapons observed. Lake landscape, wardrobe and stylized appearances are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w60-3/1",
@@ -39013,7 +39013,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -39186,12 +39186,12 @@
     },
     {
       "eventId": "w60-s1",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Warren hides his wings",
       "sourceDetailSha256": "eb1e6fcaf44adade3580ac605d3cdb8ec9682344a9cd42b3d685551d62fc3e1a",
       "sourceUrl": "https://en.wikipedia.org/wiki/X-Men:_The_Last_Stand#Plot",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "A young blond man in a bathroom gazes somberly into the mirror while concealing folded white feathered wings inside an oversized bathrobe. No flags, logos, readable text or weapons observed. Bathroom decor, wing styling and stylized appearance are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w60-s1/1",
@@ -39209,7 +39209,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -39706,12 +39706,12 @@
     },
     {
       "eventId": "w62-2",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Reed tracks cosmic anomalies",
       "sourceDetailSha256": "e3d5d1adf39d45ee9b522dbb20054c70490d2d20dfb3c6910a3996876c5fd9bc",
       "sourceUrl": "https://en.wikipedia.org/wiki/Fantastic_Four:_Rise_of_the_Silver_Surfer#Plot",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "A scientist seated in a dome observatory with a telescope studies a glowing cosmic anomaly screen alongside an attentive colleague. No flags, logos, readable text or weapons observed. Observatory dome, telescope and stylized appearances are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w62-2/1",
@@ -39729,7 +39729,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -39925,12 +39925,12 @@
     },
     {
       "eventId": "w62-s2",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "A river drains into a crater",
       "sourceDetailSha256": "ad4f63f048bc16b39a6e9cc5a627622b48d428eaa969216e9dbe39e3b2e55f12",
       "sourceUrl": "https://en.wikipedia.org/wiki/Fantastic_Four:_Rise_of_the_Silver_Surfer#Plot",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "An evening urban river drains dramatically in waterfalls into a massive circular crater carved out of the riverbed. No faces, flags, logos, readable text or weapons observed. Cityscape architecture and crater geometry are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w62-s2/1",
@@ -39948,7 +39948,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -40106,12 +40106,12 @@
     },
     {
       "eventId": "w63-4",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Logan finds Gambit",
       "sourceDetailSha256": "3586e7daf1004c770cb23759ae8973fb6b469a3773c26e5a052f46bc876374e6",
       "sourceUrl": "https://en.wikipedia.org/wiki/X-Men_Origins:_Wolverine#Plot",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Two anonymous shadowed silhouettes face off on a circular platform: a stocky jacketed figure facing a trench-coated headbanded figure. Zero recognizable faces, flags, logos, readable text or weapons observed. Silhouette staging and rim lighting are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w63-4/1",
@@ -40129,7 +40129,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -41095,12 +41095,12 @@
     },
     {
       "eventId": "w66-1",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Yukio brings Logan to Japan",
       "sourceDetailSha256": "f629af84283a0fad5484700b9ed17cbd6c9b341e53afadd2033cad81caaa0d16",
       "sourceUrl": "https://en.wikipedia.org/wiki/The_Wolverine_(film)#Plot",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "A red-haired woman guides a rugged bearded traveler with a duffel bag along a modern Japanese train station platform overlooking a night skyline. No flags, logos, readable text or weapons observed. Station design, skyline and stylized appearances are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w66-1/1",
@@ -41118,7 +41118,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -41151,12 +41151,12 @@
     },
     {
       "eventId": "w66-3",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Logan refuses",
       "sourceDetailSha256": "32e1aa4ab275c7c8e8942d1665980f78463b121ad83a6cbbb53d429c4bee48d6",
       "sourceUrl": "https://en.wikipedia.org/wiki/The_Wolverine_(film)#Plot",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "A rugged bearded back-facing man turns away from an empty tea table standing at an open shoji doorway looking out over a Japanese rock garden. No recognizable face, flags, logos, readable text or weapons observed. Estate room, garden layout and rear view are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w66-3/1",
@@ -41174,7 +41174,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -41263,12 +41263,12 @@
     },
     {
       "eventId": "w66-7",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Healing returns",
       "sourceDetailSha256": "24c6407304fa811d63859f2f222b348d27098e57df98afa76427436c62da71f9",
       "sourceUrl": "https://en.wikipedia.org/wiki/The_Wolverine_(film)#Plot",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "A bearded man seated in a rustic cabin looks relieved at warm golden healing energy glowing across his forearm and open palm. No flags, logos, readable text or weapons observed. Cabin interior, healing glow metaphor and stylized appearance are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w66-7/1",
@@ -41286,7 +41286,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -41490,12 +41490,12 @@
     },
     {
       "eventId": "w67-2",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Electro emerges",
       "sourceDetailSha256": "c16e37fae89646d73608cead79e213238c8bc732a0fd183daa285f2965f1ca80",
       "sourceUrl": "https://en.wikipedia.org/wiki/The_Amazing_Spider-Man_2#Plot",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "A translucent glowing cyan-and-gold electric humanoid figure materializes amid arcing lightning on a cracked stone platform. Zero recognizable face, flags, logos, readable text or weapons observed. Energy visualization and platform design are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w67-2/1",
@@ -41513,7 +41513,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -42066,12 +42066,12 @@
     },
     {
       "eventId": "w68-s2",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Charles uses serum",
       "sourceDetailSha256": "9eca0f9c666da1fbd5603a88243333ae899fdaaef06dc00910cdb3b2ab9d6ec2",
       "sourceUrl": "https://en.wikipedia.org/wiki/X-Men:_Days_of_Future_Past#Plot",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "A long-haired bearded man sitting beside a walking cane contemplates a small glowing amber serum vial held in his hand. No flags, logos, readable text or weapons observed. Vial glow, cane design and stylized appearance are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w68-s2/1",
@@ -42089,7 +42089,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -42591,12 +42591,12 @@
     },
     {
       "eventId": "w70-4",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Wade hides from Vanessa",
       "sourceDetailSha256": "287b8291dd5bf82591b5e4d18c2391457efd675e066468e70c457b88ed67b0e3",
       "sourceUrl": "https://en.wikipedia.org/wiki/Deadpool_(film)#Plot",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "A man hides anxiously behind a half-open apartment doorway while a woman stands looking out the living-room sunset window beyond. No flags, logos, readable text or weapons observed. Apartment layout, unscarred appearance and staging are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w70-4/1",
@@ -42614,7 +42614,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -42935,12 +42935,12 @@
     },
     {
       "eventId": "w71-4",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Erik joins Apocalypse",
       "sourceDetailSha256": "c415b4f801b4dfe304ec9706e3a4496d7551f3152cc2fe522821577ca0c689ed",
       "sourceUrl": "https://en.wikipedia.org/wiki/X-Men:_Apocalypse#Plot",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Shadowed silhouette handshake between a trench-coated man and a towering bald robed figure on a circular stone platform. Zero recognizable faces, flags, logos, readable text or weapons observed. Robes, silhouettes and lighting are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w71-4/1",
@@ -42958,7 +42958,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -43251,12 +43251,12 @@
     },
     {
       "eventId": "w72-2",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Logan meets Laura",
       "sourceDetailSha256": "0fa73075becc3264d3b7eccbaf47e6eeccbb59eca56a0297bf542088005a38fa",
       "sourceUrl": "https://en.wikipedia.org/wiki/Logan_(film)#Plot",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "A rugged bearded man faces a young backpacked girl across a sunlit rural hillside road at dusk. No flags, logos, readable text or weapons observed. Roadside landscape, wardrobe and stylized appearances are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w72-2/1",
@@ -43274,7 +43274,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -43646,12 +43646,12 @@
     },
     {
       "eventId": "w73-2",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Wade loses purpose",
       "sourceDetailSha256": "824cc0a23a46d37ab88a829778c0048b3ddc8dac292e75437d1e4738ab477a93",
       "sourceUrl": "https://en.wikipedia.org/wiki/Deadpool_2#Plot",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "A despondent man in a dark hoodie sits alone at a rainy-night kitchen table staring past an empty chair and untouched mug. No flags, logos, readable text or weapons observed. Kitchen interior, rain window and stylized appearance are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w73-2/1",
@@ -43669,7 +43669,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -43921,12 +43921,12 @@
     },
     {
       "eventId": "w73-s2",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Wade borrows clothing",
       "sourceDetailSha256": "c94fddd95767f3b5f0b20bb6162c3c52c16c0bb816ee33ffc513aa162e24081a",
       "sourceUrl": "https://en.wikipedia.org/wiki/Deadpool_2#Plot",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "A man inside a grand manor dressing room removes a folded shirt and dark trousers from an open antique wardrobe. No flags, logos, readable text or weapons observed. Manor decor, wardrobe and stylized appearance are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w73-s2/1",
@@ -43944,7 +43944,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -44395,12 +44395,12 @@
     },
     {
       "eventId": "w75-2",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Her childhood memories resurface",
       "sourceDetailSha256": "e2750d3e0f03b56b9c077e470aa7d3393a29e891910b7005c0ecc7766006edec",
       "sourceUrl": "https://en.wikipedia.org/wiki/Dark_Phoenix_(film)#Plot",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "A red-haired woman in 1970s attire pauses before a vintage fireplace mantel gazing thoughtfully at a framed childhood family photograph. No flags, logos, readable text or weapons observed. Period furnishings, photo and stylized appearance are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w75-2/1",
@@ -44418,7 +44418,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -45279,12 +45279,12 @@
     },
     {
       "eventId": "w77-9",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "The room changes",
       "sourceDetailSha256": "ad9aa89e90fa3432d41320eabe9768b06e10183a28db9a35f8235f6e221d515d",
       "sourceUrl": "https://en.wikipedia.org/wiki/Venom:_Let_There_Be_Carnage#Plot",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "An evening apartment living room whose plaster wall visibly transforms into swirling dark veined obsidian texture. No faces, flags, logos, readable text or weapons observed. Room furnishings and dark veined texture are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w77-9/1",
@@ -45302,7 +45302,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
