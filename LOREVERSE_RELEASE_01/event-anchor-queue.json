@@ -1,18 +1,18 @@
 {
-  "indexSha256": "c12156b350fbc2a31e0fc06a7337b507e41d7a079d4517601c225b39f6a15caf",
-  "sourceRevision": "a64af00efd85bf5b9e666d492e9339e1e56d9c97",
+  "indexSha256": "4706844b959909cede9b815116e5418433c407e43c2dec56562a11aab7c792c8",
+  "sourceRevision": "c21eb4b58e97bbedf9a4934edf427fadbf5fdc52",
   "totalEvents": 2139,
-  "anchoredEvents": 613,
-  "distinctAnchorImages": 613,
+  "anchoredEvents": 619,
+  "distinctAnchorImages": 619,
   "approval": "NONE",
   "rights": "UNVERIFIED",
   "counts": {
-    "ANCHORED": 613,
+    "ANCHORED": 619,
     "GENERATION_HOLD": 49,
     "PREFLIGHT_REQUIRED": 119,
     "EDITORIAL_REPAIR_REQUIRED": 46,
     "GENERATION_OR_EDITORIAL_HOLD": 39,
-    "INDIVIDUAL_PREFLIGHT_REQUIRED": 1272,
+    "INDIVIDUAL_PREFLIGHT_REQUIRED": 1266,
     "SOURCE_CLARIFICATION_HOLD": 1
   },
   "policy": "One primary state per event. Preflight is required before generation. Existing imagery is reviewed first.",
@@ -20938,12 +20938,12 @@
     },
     {
       "eventId": "w41.1-4",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Loki learns his family’s fate",
       "sourceDetailSha256": "8ab76a94ebf6f3b0d112c7d8d93e85b0a72f340c95868e3e32d84b1e3d7ef75c",
       "sourceUrl": "https://en.wikipedia.org/wiki/Loki_season_1#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Inside a retro-futuristic screening room, a lone man watches a film projector cast glowing imagery onto a front screen. No flags, logos, readable text or weapons observed. Room architecture, projected abstract imagery and stylized appearance are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w41.1-4/1",
@@ -20961,7 +20961,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -21017,12 +21017,12 @@
     },
     {
       "eventId": "w41.1-7",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Mobius asks for help",
       "sourceDetailSha256": "a58dfe885485b3fe16526c7f9174da3a9e06e8f07f0c9d51421b818e2546ac3a",
       "sourceUrl": "https://en.wikipedia.org/wiki/Loki_season_1#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "In a retro-futuristic high-rise office overlooking monumental towers, a man in a brown suit leans forward with open pleading hands across a desk from a dark-suited man listening thoughtfully. No flags, logos, readable text or weapons observed. Office interior, skyline and stylized appearances are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w41.1-7/1",
@@ -21040,7 +21040,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -21152,12 +21152,12 @@
     },
     {
       "eventId": "w41.2-4",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Agents enter Roxxcart",
       "sourceDetailSha256": "e27679a5d8f2affebb12344904a6e159da3e1277fc3c288b50ec673d45c5c342",
       "sourceUrl": "https://en.wikipedia.org/wiki/Loki_season_1#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Two back-facing suited agents walk together through open automatic sliding doors into a brightly lit supermarket interior flanked by shopping carts. No recognizable faces, flags, logos, readable text or weapons observed. Store layout, exterior lighting and anonymous wardrobe are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w41.2-4/1",
@@ -21175,7 +21175,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -21264,12 +21264,12 @@
     },
     {
       "eventId": "w41.2-s1",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Loki releases goats",
       "sourceDetailSha256": "e5a234249ed4b6c9a53e69534341bc8b350679cd3a1b7c2fdb86045e2eac707b",
       "sourceUrl": "https://en.wikipedia.org/wiki/Loki_season_1#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "A man in a green tunic stands watching three goats trot freely down a cobblestone ancient-Roman street from an open doorway. No flags, logos, readable text or weapons observed. Street architecture, animal staging and stylized appearance are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w41.2-s1/1",
@@ -21287,7 +21287,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -21376,12 +21376,12 @@
     },
     {
       "eventId": "w41.3-4",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "The pair board a train",
       "sourceDetailSha256": "09bef813499f4fffe1e43599cf56f13fd0ec13f1824f2c1c6f834959605aaed6",
       "sourceUrl": "https://en.wikipedia.org/wiki/Loki_season_1#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Two travelers carrying satchels step through the open doorway into a warm vintage passenger railcar interior. No flags, logos, readable text or weapons observed. Railcar design, wardrobe and stylized appearances are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w41.3-4/1",
@@ -21399,7 +21399,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -21460,12 +21460,12 @@
     },
     {
       "eventId": "w41.3-7",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Sylvie reveals the workers’ origins",
       "sourceDetailSha256": "7be5fa4102aa1ae383ba892b07443767fdc18f0fa1d0164ddba7d42d3f40c1d1",
       "sourceUrl": "https://en.wikipedia.org/wiki/Loki_season_1#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "A woman in a dark green coat stands gesturing as she speaks to four seated agency workers listening attentively inside a retro-futuristic hall. No flags, logos, readable text or weapons observed. Hall architecture, attendees and stylized appearances are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w41.3-7/1",
@@ -21483,7 +21483,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {

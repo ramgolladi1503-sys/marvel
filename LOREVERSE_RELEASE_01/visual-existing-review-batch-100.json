@@ -1,0 +1,136 @@
+{
+  "batchId": "R16-EXISTING-ART-REVIEW-100",
+  "reviewedAtUtc": "2026-12-24T14:05:26.979416+00:00",
+  "sourceRevision": "c21eb4b58e97bbedf9a4934edf427fadbf5fdc52",
+  "reviewScope": "Local visual inspection of existing candidates.",
+  "heldCandidates": [
+    {
+      "eventId": "w41.1-6",
+      "path": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w41.1-6.png",
+      "sha256": "a28a95f6efbe4672ff210599fcdcc870b67f5ffeaabf4ba2a18bfa22b2564f11",
+      "decision": "HOLD_VISUAL_MISMATCH_OR_AMBIGUITY",
+      "reason": "Generic reflective pose of a suited man looking at a desk globe; does not clearly convey reconsidering control."
+    },
+    {
+      "eventId": "w41.2-2",
+      "path": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w41.2-2.png",
+      "sha256": "7e699bc69de33db2b9e86fc1dcce7701aa6148f33cd3da41d262888be2eeac40",
+      "decision": "HOLD_VISUAL_MISMATCH_OR_AMBIGUITY",
+      "reason": "Man in Roman market looking at his reflection in a brass bowl; reads as vanity/reflection rather than testing apocalyptic concealment."
+    },
+    {
+      "eventId": "w41.2-3",
+      "path": "docs/preproduction/cinematic-art/generated-20261215/diorama/w41.2-3.png",
+      "sha256": "a3b336d5056c9320f803ef3549c38bac07bd7d802b03f1df2fc02e642dd2d0d1",
+      "decision": "HOLD_VISUAL_MISMATCH_OR_AMBIGUITY",
+      "reason": "Literal pun showing two hikers pointing at candy bars on a retail shelf; does not depict narrowing an apocalyptic search."
+    },
+    {
+      "eventId": "w41.4-4",
+      "path": "docs/preproduction/cinematic-art/generated-20261215/diorama/w41.4-4.png",
+      "sha256": "ea5346688d08016c0c33c618dd0df710687410be9c93ddce4a3ea552798b7a16",
+      "decision": "HOLD_VISUAL_MISMATCH_OR_AMBIGUITY",
+      "reason": "Generic office conversation with hand on chest; also shows character-styling inconsistency versus w41.1-7 (dark hair and glasses)."
+    }
+  ],
+  "acceptedAsProvisionalAnchors": [
+    {
+      "eventId": "w41.1-4",
+      "path": "docs/preproduction/cinematic-art/worlds/diorama/tva-screening.png",
+      "sha256": "9d97348c9f3cc9a077224d44feddde5cc52a936439d9a45e2af063c77398ec97",
+      "visuallyInspected": true,
+      "observation": "Inside a retro-futuristic screening room, a lone man watches a film projector cast glowing imagery onto a front screen. No flags, logos, readable text or weapons observed.",
+      "limits": "Room architecture, projected abstract imagery and stylized appearance are interpretive; rights UNVERIFIED and founder approval NONE.",
+      "focus": "Hold between the seated viewer and the illuminated projection screen.",
+      "sourceEvidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Loki_season_1#Episodes",
+          "scope": "Loki Season 1 Episode 1 supports the central beat: Loki learns his family's fate via screening."
+        }
+      ],
+      "sourceDetailSha256": "8ab76a94ebf6f3b0d112c7d8d93e85b0a72f340c95868e3e32d84b1e3d7ef75c"
+    },
+    {
+      "eventId": "w41.1-7",
+      "path": "docs/preproduction/cinematic-art/worlds/diorama/mobius-requests-help.png",
+      "sha256": "6c8c57a6a04f3db303d348b026eb49df187e1e53264f5428295f2edac41436c1",
+      "visuallyInspected": true,
+      "observation": "In a retro-futuristic high-rise office overlooking monumental towers, a man in a brown suit leans forward with open pleading hands across a desk from a dark-suited man listening thoughtfully. No flags, logos, readable text or weapons observed.",
+      "limits": "Office interior, skyline and stylized appearances are interpretive; rights UNVERIFIED and founder approval NONE.",
+      "focus": "Frame both figures across the desk against the monumental window backdrop.",
+      "sourceEvidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Loki_season_1#Episodes",
+          "scope": "Loki Season 1 Episode 1 supports the central beat: Mobius asks for help."
+        }
+      ],
+      "sourceDetailSha256": "a58dfe885485b3fe16526c7f9174da3a9e06e8f07f0c9d51421b818e2546ac3a"
+    },
+    {
+      "eventId": "w41.2-4",
+      "path": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w41.2-4.png",
+      "sha256": "55b7f573412cc08e249bc891ac05560e0dad162d2c374c6261948823737ffff9",
+      "visuallyInspected": true,
+      "observation": "Two back-facing suited agents walk together through open automatic sliding doors into a brightly lit supermarket interior flanked by shopping carts. No recognizable faces, flags, logos, readable text or weapons observed.",
+      "limits": "Store layout, exterior lighting and anonymous wardrobe are interpretive; rights UNVERIFIED and founder approval NONE.",
+      "focus": "Follow the two agents entering the lit supermarket doorway.",
+      "sourceEvidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Loki_season_1#Episodes",
+          "scope": "Loki Season 1 Episode 2 supports the central beat: agents enter Roxxcart."
+        }
+      ],
+      "sourceDetailSha256": "e27679a5d8f2affebb12344904a6e159da3e1277fc3c288b50ec673d45c5c342"
+    },
+    {
+      "eventId": "w41.2-s1",
+      "path": "docs/preproduction/cinematic-art/generated-20261215/diorama/w41.2-s1.png",
+      "sha256": "fd9db0313fb0597715ec261e26f4dfde37f3321f3e82b711bfb23ac1ffed1935",
+      "visuallyInspected": true,
+      "observation": "A man in a green tunic stands watching three goats trot freely down a cobblestone ancient-Roman street from an open doorway. No flags, logos, readable text or weapons observed.",
+      "limits": "Street architecture, animal staging and stylized appearance are interpretive; rights UNVERIFIED and founder approval NONE.",
+      "focus": "Track the goats emerging onto the cobblestone street as the figure watches.",
+      "sourceEvidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Loki_season_1#Episodes",
+          "scope": "Loki Season 1 Episode 2 supports the central beat: Loki releases goats."
+        }
+      ],
+      "sourceDetailSha256": "e5a234249ed4b6c9a53e69534341bc8b350679cd3a1b7c2fdb86045e2eac707b"
+    },
+    {
+      "eventId": "w41.3-4",
+      "path": "docs/preproduction/cinematic-art/generated-20261215/diorama/w41.3-4.png",
+      "sha256": "f7f4f13c0b94cbd4e7fe64bea4c29329bae6fa980b0929f6d12b498d1a81ae1b",
+      "visuallyInspected": true,
+      "observation": "Two travelers carrying satchels step through the open doorway into a warm vintage passenger railcar interior. No flags, logos, readable text or weapons observed.",
+      "limits": "Railcar design, wardrobe and stylized appearances are interpretive; rights UNVERIFIED and founder approval NONE.",
+      "focus": "Frame both travelers stepping across the railcar doorway.",
+      "sourceEvidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Loki_season_1#Episodes",
+          "scope": "Loki Season 1 Episode 3 supports the central beat: the pair board a train."
+        }
+      ],
+      "sourceDetailSha256": "09bef813499f4fffe1e43599cf56f13fd0ec13f1824f2c1c6f834959605aaed6"
+    },
+    {
+      "eventId": "w41.3-7",
+      "path": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w41.3-7.png",
+      "sha256": "60410a736ab76c3e5a9d56647bca45d90a80d23060a57e81a924fbbe615084b4",
+      "visuallyInspected": true,
+      "observation": "A woman in a dark green coat stands gesturing as she speaks to four seated agency workers listening attentively inside a retro-futuristic hall. No flags, logos, readable text or weapons observed.",
+      "limits": "Hall architecture, attendees and stylized appearances are interpretive; rights UNVERIFIED and founder approval NONE.",
+      "focus": "Frame the standing speaker addressing the seated listeners around the table.",
+      "sourceEvidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Loki_season_1#Episodes",
+          "scope": "Loki Season 1 Episode 3 supports the central beat: Sylvie reveals the workers' origins."
+        }
+      ],
+      "sourceDetailSha256": "7be5fa4102aa1ae383ba892b07443767fdc18f0fa1d0164ddba7d42d3f40c1d1"
+    }
+  ],
+  "rights": "UNVERIFIED",
+  "approval": "NONE"
+}
