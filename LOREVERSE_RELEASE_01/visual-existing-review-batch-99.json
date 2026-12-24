@@ -1,0 +1,136 @@
+{
+  "batchId": "R16-EXISTING-ART-REVIEW-99",
+  "reviewedAtUtc": "2026-12-24T11:31:55.634924+00:00",
+  "sourceRevision": "a64af00efd85bf5b9e666d492e9339e1e56d9c97",
+  "reviewScope": "Local visual inspection of existing candidates.",
+  "heldCandidates": [
+    {
+      "eventId": "w40.3-4",
+      "path": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w40.3-4.png",
+      "sha256": "5d8649b3a5805a1eefddb921053dbe9327bf818b9d386b4b856daa7be5709235",
+      "decision": "HOLD_VISUAL_MISMATCH_OR_AMBIGUITY",
+      "reason": "Generic business-office dialogue between a suited man and seated woman; no lab or serum context is visually shown."
+    },
+    {
+      "eventId": "w40.5-5",
+      "path": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w40.5-5.png",
+      "sha256": "e47cc9aabf32cb0b5f204a548571cc0825f9ce7b01460a88d0aed1322667da81",
+      "decision": "HOLD_VISUAL_MISMATCH_OR_AMBIGUITY",
+      "reason": "Two men conversing across a kitchen table (similar framing to w40.2-6); the imprisonment subject is not visually established."
+    },
+    {
+      "eventId": "w40.5-6",
+      "path": "docs/preproduction/cinematic-art/generated-20261215/diorama/w40.5-6.png",
+      "sha256": "720a014e1d96e439e179010e3c7f734ccaa5bc97b4508755381d10e86278579c",
+      "decision": "HOLD_VISUAL_MISMATCH_OR_AMBIGUITY",
+      "reason": "Character identity mismatch: shows two bearded white men repairing a wooden rowboat rather than Sam and Bucky."
+    },
+    {
+      "eventId": "w40.6-2",
+      "path": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w40.6-2.png",
+      "sha256": "3b5340d380ee494b56ae09ee4514fa07ff6f78c225d9cdd0b64a258b59e343be",
+      "decision": "HOLD_VISUAL_MISMATCH_OR_AMBIGUITY",
+      "reason": "Character and setting mismatch: shows a white man in a futuristic white/blue jumpsuit on a sci-fi balcony rather than Sam arriving in a new suit."
+    }
+  ],
+  "acceptedAsProvisionalAnchors": [
+    {
+      "eventId": "w40.4-1",
+      "path": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w40.4-1.png",
+      "sha256": "a17e756ed62ad97ce3ef6e90335a62827dcedf577ba4bf31e9e699e2bc3eb538",
+      "visuallyInspected": true,
+      "observation": "Inside a candlelit stone memorial hall with white flowers and background mourners, a man in a dark coat speaks gently to a young woman in a red jacket. No flags, logos, readable text or weapons observed.",
+      "limits": "Memorial architecture, floral staging and stylized appearances are interpretive; rights UNVERIFIED and founder approval NONE.",
+      "focus": "Frame the quiet exchange between the two figures amid the candles and flowers.",
+      "sourceEvidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Falcon_and_the_Winter_Soldier#Episodes",
+          "scope": "The Falcon and the Winter Soldier Episode 4 supports the central beat: Sam reaches Karli at a memorial."
+        }
+      ],
+      "sourceDetailSha256": "77f019ff083438cb3a53aae4689c4be1e72812313a934ea5285df71f89075a77"
+    },
+    {
+      "eventId": "w40.5-3",
+      "path": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w40.5-3.png",
+      "sha256": "f5e07276e7ca66a874e9676138ca616fba628fdefd7404f04664ae192f97d2a1",
+      "visuallyInspected": true,
+      "observation": "A blond man in a dark suit sits with bowed head at a witness table before a five-member wood-paneled hearing panel delivering censure. No flags, logos, readable text or weapons observed.",
+      "limits": "Chamber layout, panel members and stylized appearances are interpretive; rights UNVERIFIED and founder approval NONE.",
+      "focus": "Contrast the bowed seated figure against the raised hearing panel.",
+      "sourceEvidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Falcon_and_the_Winter_Soldier#Episodes",
+          "scope": "The Falcon and the Winter Soldier Episode 5 supports the central beat: Walker loses his title."
+        }
+      ],
+      "sourceDetailSha256": "a4903762f0e1389c77602a9cea41cb9eec6ab3e335fda27139eb3fc6b68b3d3f"
+    },
+    {
+      "eventId": "w40.5-4",
+      "path": "docs/preproduction/cinematic-art/generated-20261215/diorama/w40.5-4.png",
+      "sha256": "490b2783a427e6626259934f94ff544f2eea7ef7cd9985ec64f4a49ed81b98fa",
+      "visuallyInspected": true,
+      "observation": "A woman in a dark tailored suit walks across a warm marble lounge toward a seated man who turns attentively to watch her approach. No flags, logos, readable text or weapons observed.",
+      "limits": "Lounge setting, wardrobe and stylized appearances are interpretive; rights UNVERIFIED and founder approval NONE.",
+      "focus": "Track the approaching woman toward the seated man.",
+      "sourceEvidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Falcon_and_the_Winter_Soldier#Episodes",
+          "scope": "The Falcon and the Winter Soldier Episode 5 supports the central beat: Val approaches him."
+        }
+      ],
+      "sourceDetailSha256": "65de8b638edbf86353987b9acd543b790078562be6129c85410bc4a9cf5724f3"
+    },
+    {
+      "eventId": "w40.6-6",
+      "path": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w40.6-6.png",
+      "sha256": "c45951460aef8be9c4489b837ff535724c1daab61aa4134f2063923c77e21006",
+      "visuallyInspected": true,
+      "observation": "A man seated at the head of a marble council table leans forward gesturing emphatically while five seated officials listen across from him. No flags, logos, readable text or weapons observed.",
+      "limits": "Council room architecture, attendees and stylized appearances are interpretive; rights UNVERIFIED and founder approval NONE.",
+      "focus": "Hold on the speaker challenging the assembled officials around the table.",
+      "sourceEvidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Falcon_and_the_Winter_Soldier#Episodes",
+          "scope": "The Falcon and the Winter Soldier Episode 6 supports the central beat: Sam challenges the officials."
+        }
+      ],
+      "sourceDetailSha256": "521725e2194ec8b14b5b693264f23435f0196a0b927cbee52344dc5daadef1a4"
+    },
+    {
+      "eventId": "w40.6-7",
+      "path": "docs/preproduction/cinematic-art/generated-20261215/diorama/w40.6-7.png",
+      "sha256": "0f5b1ed7d2f926391f6c2ac28159efe403cf2b309229c7fcdbf0c629565a6e64",
+      "visuallyInspected": true,
+      "observation": "At an evening apartment table with tea, a younger dark-haired man leans forward speaking earnestly to the older man sitting quietly opposite him. No flags, logos, readable text or weapons observed.",
+      "limits": "Apartment interior, wardrobe and stylized appearances are interpretive; rights UNVERIFIED and founder approval NONE.",
+      "focus": "Hold on the earnest confession across the tea table.",
+      "sourceEvidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Falcon_and_the_Winter_Soldier#Episodes",
+          "scope": "The Falcon and the Winter Soldier Episode 6 supports the central beat: Bucky tells Yori."
+        }
+      ],
+      "sourceDetailSha256": "36c8daff3042b0a4481eaa176d5337f10996fe88b979837bf9e36b9df5c99bb3"
+    },
+    {
+      "eventId": "w40.6-8",
+      "path": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w40.6-8.png",
+      "sha256": "e11e9ecb75e89421ec9a02135782c208e5b8bc46a778bb988391635b3578a114",
+      "visuallyInspected": true,
+      "observation": "Inside a warmly lit museum gallery, an older man in a dark suit stands beside a younger man gesturing warmly toward his large framed gold-lit portrait on the wall. No flags, logos, readable text or weapons observed.",
+      "limits": "Gallery architecture, display artifacts and stylized appearances are interpretive; rights UNVERIFIED and founder approval NONE.",
+      "focus": "Frame both men standing before the illuminated portrait.",
+      "sourceEvidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Falcon_and_the_Winter_Soldier#Episodes",
+          "scope": "The Falcon and the Winter Soldier Episode 6 supports the central beat: Isaiah receives recognition."
+        }
+      ],
+      "sourceDetailSha256": "b8b35991b7f44c86c6aa84f9b16658446c9f097ef2527855bdbdd3d06624e23a"
+    }
+  ],
+  "rights": "UNVERIFIED",
+  "approval": "NONE"
+}

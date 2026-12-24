@@ -1,18 +1,18 @@
 {
-  "indexSha256": "6c02abea9f1d2d49cb4fe3901645b345f1c7b12f9ab51deac4cbcb8e2e107b62",
-  "sourceRevision": "8fa24c5e4a78c1e389858e407d3bfa839c5cc1e3",
+  "indexSha256": "c12156b350fbc2a31e0fc06a7337b507e41d7a079d4517601c225b39f6a15caf",
+  "sourceRevision": "a64af00efd85bf5b9e666d492e9339e1e56d9c97",
   "totalEvents": 2139,
-  "anchoredEvents": 607,
-  "distinctAnchorImages": 607,
+  "anchoredEvents": 613,
+  "distinctAnchorImages": 613,
   "approval": "NONE",
   "rights": "UNVERIFIED",
   "counts": {
-    "ANCHORED": 607,
+    "ANCHORED": 613,
     "GENERATION_HOLD": 49,
     "PREFLIGHT_REQUIRED": 119,
     "EDITORIAL_REPAIR_REQUIRED": 46,
     "GENERATION_OR_EDITORIAL_HOLD": 39,
-    "INDIVIDUAL_PREFLIGHT_REQUIRED": 1278,
+    "INDIVIDUAL_PREFLIGHT_REQUIRED": 1272,
     "SOURCE_CLARIFICATION_HOLD": 1
   },
   "policy": "One primary state per event. Preflight is required before generation. Existing imagery is reviewed first.",
@@ -20184,12 +20184,12 @@
     },
     {
       "eventId": "w40.4-1",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Sam reaches Karli at a memorial",
       "sourceDetailSha256": "77f019ff083438cb3a53aae4689c4be1e72812313a934ea5285df71f89075a77",
       "sourceUrl": "https://en.wikipedia.org/wiki/The_Falcon_and_the_Winter_Soldier#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Inside a candlelit stone memorial hall with white flowers and background mourners, a man in a dark coat speaks gently to a young woman in a red jacket. No flags, logos, readable text or weapons observed. Memorial architecture, floral staging and stylized appearances are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w40.4-1/1",
@@ -20207,7 +20207,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -20459,12 +20459,12 @@
     },
     {
       "eventId": "w40.5-3",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Walker loses his title",
       "sourceDetailSha256": "a4903762f0e1389c77602a9cea41cb9eec6ab3e335fda27139eb3fc6b68b3d3f",
       "sourceUrl": "https://en.wikipedia.org/wiki/The_Falcon_and_the_Winter_Soldier#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "A blond man in a dark suit sits with bowed head at a witness table before a five-member wood-paneled hearing panel delivering censure. No flags, logos, readable text or weapons observed. Chamber layout, panel members and stylized appearances are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w40.5-3/1",
@@ -20482,17 +20482,17 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
       "eventId": "w40.5-4",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Val approaches him",
       "sourceDetailSha256": "65de8b638edbf86353987b9acd543b790078562be6129c85410bc4a9cf5724f3",
       "sourceUrl": "https://en.wikipedia.org/wiki/The_Falcon_and_the_Winter_Soldier#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "A woman in a dark tailored suit walks across a warm marble lounge toward a seated man who turns attentively to watch her approach. No flags, logos, readable text or weapons observed. Lounge setting, wardrobe and stylized appearances are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w40.5-4/1",
@@ -20510,7 +20510,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -20762,12 +20762,12 @@
     },
     {
       "eventId": "w40.6-6",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Sam challenges the officials",
       "sourceDetailSha256": "521725e2194ec8b14b5b693264f23435f0196a0b927cbee52344dc5daadef1a4",
       "sourceUrl": "https://en.wikipedia.org/wiki/The_Falcon_and_the_Winter_Soldier#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "A man seated at the head of a marble council table leans forward gesturing emphatically while five seated officials listen across from him. No flags, logos, readable text or weapons observed. Council room architecture, attendees and stylized appearances are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w40.6-6/1",
@@ -20785,17 +20785,17 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
       "eventId": "w40.6-7",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Bucky tells Yori",
       "sourceDetailSha256": "36c8daff3042b0a4481eaa176d5337f10996fe88b979837bf9e36b9df5c99bb3",
       "sourceUrl": "https://en.wikipedia.org/wiki/The_Falcon_and_the_Winter_Soldier#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "At an evening apartment table with tea, a younger dark-haired man leans forward speaking earnestly to the older man sitting quietly opposite him. No flags, logos, readable text or weapons observed. Apartment interior, wardrobe and stylized appearances are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w40.6-7/1",
@@ -20813,17 +20813,17 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
       "eventId": "w40.6-8",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Isaiah receives recognition",
       "sourceDetailSha256": "b8b35991b7f44c86c6aa84f9b16658446c9f097ef2527855bdbdd3d06624e23a",
       "sourceUrl": "https://en.wikipedia.org/wiki/The_Falcon_and_the_Winter_Soldier#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Inside a warmly lit museum gallery, an older man in a dark suit stands beside a younger man gesturing warmly toward his large framed gold-lit portrait on the wall. No flags, logos, readable text or weapons observed. Gallery architecture, display artifacts and stylized appearances are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w40.6-8/1",
@@ -20841,7 +20841,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
