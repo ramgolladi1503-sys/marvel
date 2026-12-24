@@ -18,9 +18,24 @@ import hashlib
 import json
 import os
 import pathlib
+import ssl
 import sys
 import urllib.error
 import urllib.request
+
+
+def make_ssl_context() -> ssl.SSLContext:
+    for candidate in ("/etc/ssl/cert.pem", "/private/etc/ssl/cert.pem"):
+        if pathlib.Path(candidate).exists():
+            return ssl.create_default_context(cafile=candidate)
+    try:
+        import certifi
+        return ssl.create_default_context(cafile=certifi.where())
+    except ImportError:
+        return ssl.create_default_context()
+
+
+SSL_CTX = make_ssl_context()
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 DEFAULT_MANIFEST = ROOT / "LOREVERSE_RELEASE_01" / "batch-generation-prompts-r16.jsonl"
@@ -44,7 +59,7 @@ def call_gemini(prompt: str, model: str, api_key: str) -> bytes:
         headers={"Content-Type": "application/json", "x-goog-api-key": api_key},
         method="POST",
     )
-    with urllib.request.urlopen(req, timeout=120) as resp:
+    with urllib.request.urlopen(req, timeout=120, context=SSL_CTX) as resp:
         data = json.loads(resp.read().decode("utf-8"))
     b64 = data["predictions"][0]["bytesBase64Encoded"]
     return base64.b64decode(b64)
@@ -64,7 +79,7 @@ def call_openai(prompt: str, model: str, api_key: str) -> bytes:
         headers={"Content-Type": "application/json", "Authorization": f"Bearer {api_key}"},
         method="POST",
     )
-    with urllib.request.urlopen(req, timeout=120) as resp:
+    with urllib.request.urlopen(req, timeout=120, context=SSL_CTX) as resp:
         data = json.loads(resp.read().decode("utf-8"))
     b64 = data["data"][0]["b64_json"]
     return base64.b64decode(b64)
@@ -127,9 +142,9 @@ def main() -> int:
             body = ex.read().decode("utf-8", errors="replace")[:300]
             status = "HTTP_429_STOP" if ex.code == 429 else ("SAFETY_NO_RETRY" if ex.code == 400 else f"HTTP_{ex.code}")
             append_log({"timestampUtc": now, "eventId": r["eventId"], "provider": args.provider, "model": model, "status": status, "error": body})
-            print(f"  [{status}] {r['eventId']} -> {body}", file=sys.stderr)
-            if ex.code == 429:
-                print("Rate limit hit; stopping cleanly to preserve resume state.", file=sys.stderr)
+            print(f"  [{status}] {r['eventId']} -> HTTP {ex.code}", file=sys.stderr)
+            if ex.code in (401, 403, 429):
+                print(f"Auth/quota error (HTTP {ex.code}); stopping cleanly.", file=sys.stderr)
                 return 3
         except Exception as ex:
             append_log({"timestampUtc": now, "eventId": r["eventId"], "provider": args.provider, "model": model, "status": "ERROR", "error": str(ex)[:300]})
