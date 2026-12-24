@@ -1,18 +1,18 @@
 {
-  "indexSha256": "4706844b959909cede9b815116e5418433c407e43c2dec56562a11aab7c792c8",
-  "sourceRevision": "c21eb4b58e97bbedf9a4934edf427fadbf5fdc52",
+  "indexSha256": "6d0ce8a65b685980b91b044db68f97cf5428a7901f87e36381baf4e5227807aa",
+  "sourceRevision": "998048c3d83c109c128b9486b63c934e0080231c",
   "totalEvents": 2139,
-  "anchoredEvents": 619,
-  "distinctAnchorImages": 619,
+  "anchoredEvents": 633,
+  "distinctAnchorImages": 633,
   "approval": "NONE",
   "rights": "UNVERIFIED",
   "counts": {
-    "ANCHORED": 619,
+    "ANCHORED": 633,
     "GENERATION_HOLD": 49,
     "PREFLIGHT_REQUIRED": 119,
     "EDITORIAL_REPAIR_REQUIRED": 46,
     "GENERATION_OR_EDITORIAL_HOLD": 39,
-    "INDIVIDUAL_PREFLIGHT_REQUIRED": 1266,
+    "INDIVIDUAL_PREFLIGHT_REQUIRED": 1252,
     "SOURCE_CLARIFICATION_HOLD": 1
   },
   "policy": "One primary state per event. Preflight is required before generation. Existing imagery is reviewed first.",
@@ -21758,12 +21758,12 @@
     },
     {
       "eventId": "w41.5-1",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Loki meets other survivors",
       "sourceDetailSha256": "34747a3acd85b11762621695577f0f024ee46b8ca4223727470d2e1b82c360c9",
       "sourceUrl": "https://en.wikipedia.org/wiki/Loki_season_1#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "A dark-haired man in a green coat sits around a lantern-lit wooden camp table talking with five weathered survivors inside a makeshift shelter camp. No flags, logos, readable text or weapons observed. Camp architecture, survivor wardrobe and stylized appearances are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w41.5-1/1",
@@ -21781,7 +21781,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -21814,12 +21814,12 @@
     },
     {
       "eventId": "w41.5-3",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Mobius finds her",
       "sourceDetailSha256": "3addb6393a771b1ade64604609ec9d7f1bb8deae2ee4ea207a7c96c402c2a8d2",
       "sourceUrl": "https://en.wikipedia.org/wiki/Loki_season_1#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "A gray-haired man in a brown suit greets a short-haired woman in a dark coat beneath a rocky natural arch in an open wilderness. No flags, logos, readable text or weapons observed. Wilderness rock arch, lighting and stylized appearances are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w41.5-3/1",
@@ -21837,17 +21837,17 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
       "eventId": "w41.5-4",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Classic Loki projects Asgard",
       "sourceDetailSha256": "a1d26214208b1327f598aa844ef0ccc7d02f83e8126a68f51f4f7b9ab27cdebd",
       "sourceUrl": "https://en.wikipedia.org/wiki/Loki_season_1#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "An older man in a worn green coat stands on rocky ground projecting a luminous golden spired city from his glowing hand across the dark sky. No flags, logos, readable text or weapons observed. Projected city architecture, terrain and stylized appearance are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w41.5-4/1",
@@ -21865,7 +21865,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -21926,12 +21926,12 @@
     },
     {
       "eventId": "w41.5-7",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "The Citadel appears",
       "sourceDetailSha256": "4469cfa97d3be513e6887ed6904066e963817ec55e525d16573605750e305803",
       "sourceUrl": "https://en.wikipedia.org/wiki/Loki_season_1#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Two cloaked back-facing travelers on a misty ridge look out at a vast luminous golden citadel rising above swirling clouds. No recognizable faces, flags, logos, readable text or weapons observed. Citadel architecture, cloudscape and cloaks are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w41.5-7/1",
@@ -21949,7 +21949,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -21982,12 +21982,12 @@
     },
     {
       "eventId": "w41.6-1",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Miss Minutes offers rewards",
       "sourceDetailSha256": "baecf87797343da6f9c8c1967a234487d1b5bea4d3c2e227c94f425cbf9dbfe8",
       "sourceUrl": "https://en.wikipedia.org/wiki/Loki_season_1#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "An animated orange smiling clock mascot hovers above a holographic projector gesturing toward a seated man in a wood-paneled retro office. No flags, logos, readable text or weapons observed. Office interior, mascot styling and hologram emitter are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w41.6-1/1",
@@ -22005,17 +22005,17 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
       "eventId": "w41.6-2",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "The pair refuse",
       "sourceDetailSha256": "844f2a83e9f8486f56b416e6a9a45ddcf908cff03b4d1400581b94029d72a883",
       "sourceUrl": "https://en.wikipedia.org/wiki/Loki_season_1#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "A man and woman sit side-by-side at a chamber table with arms crossed and firm skeptical expressions, refusing what sits before them. No flags, logos, readable text or weapons observed. Chamber layout, wardrobe and stylized appearances are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w41.6-2/1",
@@ -22033,7 +22033,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -22066,12 +22066,12 @@
     },
     {
       "eventId": "w41.6-4",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Loki hesitates",
       "sourceDetailSha256": "fe5a6bcaae577671e703e8df2d3745391a3d226a10362cda4758c6df82b3a885",
       "sourceUrl": "https://en.wikipedia.org/wiki/Loki_season_1#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "A man in a dark embroidered coat stands foreground with hand on chin and downcast eyes in tense hesitation while a woman watches from behind. No flags, logos, readable text or weapons observed. Chamber decor, wardrobe and stylized appearances are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w41.6-4/1",
@@ -22089,7 +22089,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -22150,12 +22150,12 @@
     },
     {
       "eventId": "w41.6-7",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Branches multiply",
       "sourceDetailSha256": "4f42a24285b2d64d4424b08a951d38975da8ae65e93de5e9691575df45c69be4",
       "sourceUrl": "https://en.wikipedia.org/wiki/Loki_season_1#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Overhead view of glowing golden and cyan branching timeline tendrils radiating outward across a dark circular marble platform from a central burst. No faces, flags, logos, readable text or weapons observed. Abstract branching geometry and lighting are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w41.6-7/1",
@@ -22173,17 +22173,17 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
       "eventId": "w41.6-8",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Mobius fails to recognize Loki",
       "sourceDetailSha256": "de302a5b168b7c82622974556ee7d8f97241a4e1dc1c45d3d209ab580a2e54b1",
       "sourceUrl": "https://en.wikipedia.org/wiki/Loki_season_1#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "A back-facing dark-coated man stands before a bewildered, unfamiliar bespectacled office worker seated at a desk squinting up in non-recognition. No flags, logos, readable text or weapons observed. Office interior, desk props and stylized appearances are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w41.6-8/1",
@@ -22201,7 +22201,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -22448,12 +22448,12 @@
     },
     {
       "eventId": "w42.2-1",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Clint shelters Kate",
       "sourceDetailSha256": "8ce6ccecff07d7ad89b8df147842900cb667b4b6859fc5f5249438f6204052b8",
       "sourceUrl": "https://en.wikipedia.org/wiki/Hawkeye_(miniseries)#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "A weary older man sits beside a young woman unpacking boxes inside a warm city apartment with a golden retriever resting on the rug. No flags, logos, readable text or weapons observed. Apartment layout, skyline and stylized appearances are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w42.2-1/1",
@@ -22471,7 +22471,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -22504,12 +22504,12 @@
     },
     {
       "eventId": "w42.2-3",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Clint joins a role-playing event",
       "sourceDetailSha256": "6ee8559f4f3af18d018e243433bf39f4782980320e56df52561568b9f8425742",
       "sourceUrl": "https://en.wikipedia.org/wiki/Hawkeye_(miniseries)#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "A smiling slightly awkward man in a purple medieval tunic stands surrounded by festive costumed role-players at a lantern-lit community gathering. No flags, logos, readable text or weapons observed. Hall decor, costumes and stylized appearances are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w42.2-3/1",
@@ -22527,7 +22527,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -22695,12 +22695,12 @@
     },
     {
       "eventId": "w42.3-2",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Maya questions Clint",
       "sourceDetailSha256": "ad0c4831b9c4cda00b6b41aadf95970283b7de7a1a666a5917ddd9f889334e8a",
       "sourceUrl": "https://en.wikipedia.org/wiki/Hawkeye_(miniseries)#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "A young dark-haired woman sits across a bare metal table gesturing firmly while questioning a serious older man opposite in a dim storage room. No flags, logos, readable text or weapons observed. Room fixtures, wardrobe and stylized appearances are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w42.3-2/1",
@@ -22718,7 +22718,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -22947,12 +22947,12 @@
     },
     {
       "eventId": "w42.4-3",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Clint searches Maya’s home",
       "sourceDetailSha256": "d349940a3827574a7cc3b4641bfe33452ee6798d4e18cb104a7d6b671a50f797",
       "sourceUrl": "https://en.wikipedia.org/wiki/Hawkeye_(miniseries)#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Alone in a dim night apartment, an older man leans over a wooden box of scattered photographs inspecting them closely under a brass desk lamp. No flags, logos, readable text or weapons observed. Apartment furnishings, photos and stylized appearance are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w42.4-3/1",
@@ -22970,7 +22970,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -23031,12 +23031,12 @@
     },
     {
       "eventId": "w42.4-6",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Clint sends Kate away",
       "sourceDetailSha256": "285a78ba7efdf28cf50e561794cbf50403a77268359ea98c74800712e03eceb8",
       "sourceUrl": "https://en.wikipedia.org/wiki/Hawkeye_(miniseries)#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "In a snowy-evening apartment, an older man on a sofa gestures earnestly as a downcast young woman sits with arms crossed beside the coat rack and front door, turning away. No flags, logos, readable text or weapons observed. Apartment layout, winter skyline and stylized appearances are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w42.4-6/1",
@@ -23054,7 +23054,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {

@@ -1,0 +1,278 @@
+{
+  "batchId": "R16-EXISTING-ART-REVIEW-101",
+  "reviewedAtUtc": "2026-12-24T14:16:07.239512+00:00",
+  "sourceRevision": "998048c3d83c109c128b9486b63c934e0080231c",
+  "reviewScope": "Local visual inspection of existing candidates.",
+  "heldCandidates": [
+    {
+      "eventId": "w41.6-3",
+      "path": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w41.6-3.png",
+      "sha256": "5d6eecbcc281af5fb99051604b3a664b82e98c9472a7356d47a544773c0547ee",
+      "decision": "HOLD_VISUAL_MISMATCH_OR_AMBIGUITY",
+      "reason": "Generic robed elder conversing across a table with books; does not visually depict explaining the multiversal war."
+    },
+    {
+      "eventId": "w42.3-1",
+      "path": "docs/preproduction/cinematic-art/reviewed-20261217-altnew/diorama/w42.3-1-3182546965.png",
+      "sha256": "3182546965fc38b83023603206441aefd907eb6c75d86c3cbff81b62a966303c",
+      "decision": "HOLD_VISUAL_MISMATCH_OR_AMBIGUITY",
+      "reason": "Conveys fond remembrance of a smiling father beside a photo, not specifically remembering his death."
+    },
+    {
+      "eventId": "w42.3-7",
+      "path": "docs/preproduction/cinematic-art/generated-20261215/diorama/w42.3-7.png",
+      "sha256": "dc2b183f9897782e4ca6559fa9ce03dd20c0ab03b07e2e5987b4f81ecc6b5104",
+      "decision": "HOLD_VISUAL_MISMATCH_OR_AMBIGUITY",
+      "reason": "Generic tuxedoed man entering a cocktail party; surprise confrontation is not clearly conveyed."
+    },
+    {
+      "eventId": "w42.4-1",
+      "path": "docs/preproduction/cinematic-art/series/diorama/w42.4-1.png",
+      "sha256": "f07b0104d7a424228e6740da45d6d40cd95fb621fbe862eac86fdd20ef866e77",
+      "decision": "HOLD_VISUAL_MISMATCH_OR_AMBIGUITY",
+      "reason": "Generic upscale dinner conversation; request to protect Kate is not visually established."
+    },
+    {
+      "eventId": "w42.4-2",
+      "path": "docs/preproduction/cinematic-art/series/diorama/w42.4-2.png",
+      "sha256": "fe1e366a5466f8ce5408551226d88592828c28088106f4e8da2888833ebbc8b0",
+      "decision": "HOLD_VISUAL_MISMATCH_OR_AMBIGUITY",
+      "reason": "Mood/action mismatch: smiling casual coffee chat with cookies does not depict recognizing a secret vigilante identity."
+    },
+    {
+      "eventId": "w42.4-5",
+      "path": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w42.4-5.png",
+      "sha256": "72ca442be8aeff33d70132bca25d6f74d047dfc5b6dab35574eeda3875039821",
+      "decision": "HOLD_VISUAL_MISMATCH_OR_AMBIGUITY",
+      "reason": "Role and prop mismatch: shows a man removing a surgical-style mask before a woman in a hotel hallway rather than Clint unmasking Yelena."
+    }
+  ],
+  "acceptedAsProvisionalAnchors": [
+    {
+      "eventId": "w41.5-1",
+      "path": "docs/preproduction/cinematic-art/generated-20261215/diorama/w41.5-1.png",
+      "sha256": "e594b55fbbdd5d7ba556014e5537ac52ae64acbb93872a088dcdaf1eccc9dbbd",
+      "visuallyInspected": true,
+      "observation": "A dark-haired man in a green coat sits around a lantern-lit wooden camp table talking with five weathered survivors inside a makeshift shelter camp. No flags, logos, readable text or weapons observed.",
+      "limits": "Camp architecture, survivor wardrobe and stylized appearances are interpretive; rights UNVERIFIED and founder approval NONE.",
+      "focus": "Frame the lantern-lit gathering around the camp table.",
+      "sourceEvidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Loki_season_1#Episodes",
+          "scope": "Loki S1E05 supports: Loki meets other survivors."
+        }
+      ],
+      "sourceDetailSha256": "34747a3acd85b11762621695577f0f024ee46b8ca4223727470d2e1b82c360c9"
+    },
+    {
+      "eventId": "w41.5-3",
+      "path": "docs/preproduction/cinematic-art/reviewed-20261217-altnew/diorama/w41.5-3-3bc7ece8dc.png",
+      "sha256": "3bc7ece8dc65b78ff2a45e13c96b7cfcd1e8751bb1d6f05eba647d502d4f275a",
+      "visuallyInspected": true,
+      "observation": "A gray-haired man in a brown suit greets a short-haired woman in a dark coat beneath a rocky natural arch in an open wilderness. No flags, logos, readable text or weapons observed.",
+      "limits": "Wilderness rock arch, lighting and stylized appearances are interpretive; rights UNVERIFIED and founder approval NONE.",
+      "focus": "Frame both figures meeting beneath the stone arch.",
+      "sourceEvidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Loki_season_1#Episodes",
+          "scope": "Loki S1E05 supports: Mobius finds her."
+        }
+      ],
+      "sourceDetailSha256": "3addb6393a771b1ade64604609ec9d7f1bb8deae2ee4ea207a7c96c402c2a8d2"
+    },
+    {
+      "eventId": "w41.5-4",
+      "path": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w41.5-4.png",
+      "sha256": "ff64372d819a86f8b84714132cdf26ac339ffa5a85efc5532c0105e565406157",
+      "visuallyInspected": true,
+      "observation": "An older man in a worn green coat stands on rocky ground projecting a luminous golden spired city from his glowing hand across the dark sky. No flags, logos, readable text or weapons observed.",
+      "limits": "Projected city architecture, terrain and stylized appearance are interpretive; rights UNVERIFIED and founder approval NONE.",
+      "focus": "Connect the outstretched glowing hand to the golden city projection.",
+      "sourceEvidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Loki_season_1#Episodes",
+          "scope": "Loki S1E05 supports: Classic Loki projects Asgard."
+        }
+      ],
+      "sourceDetailSha256": "a1d26214208b1327f598aa844ef0ccc7d02f83e8126a68f51f4f7b9ab27cdebd"
+    },
+    {
+      "eventId": "w41.5-7",
+      "path": "docs/preproduction/cinematic-art/generated-20261215/diorama/w41.5-7.png",
+      "sha256": "18196705340ee09ad91fb6a39360818728fa3da24c0846c94662476dc3479652",
+      "visuallyInspected": true,
+      "observation": "Two cloaked back-facing travelers on a misty ridge look out at a vast luminous golden citadel rising above swirling clouds. No recognizable faces, flags, logos, readable text or weapons observed.",
+      "limits": "Citadel architecture, cloudscape and cloaks are interpretive; rights UNVERIFIED and founder approval NONE.",
+      "focus": "Hold behind both travelers toward the distant golden citadel.",
+      "sourceEvidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Loki_season_1#Episodes",
+          "scope": "Loki S1E05 supports: The Citadel appears."
+        }
+      ],
+      "sourceDetailSha256": "4469cfa97d3be513e6887ed6904066e963817ec55e525d16573605750e305803"
+    },
+    {
+      "eventId": "w41.6-1",
+      "path": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w41.6-1.png",
+      "sha256": "cb1e4f3f3dede125bd66a3a78d8a93d25c4dc169b4f7851478ee24a134c502e3",
+      "visuallyInspected": true,
+      "observation": "An animated orange smiling clock mascot hovers above a holographic projector gesturing toward a seated man in a wood-paneled retro office. No flags, logos, readable text or weapons observed.",
+      "limits": "Office interior, mascot styling and hologram emitter are interpretive; rights UNVERIFIED and founder approval NONE.",
+      "focus": "Frame the gesturing clock hologram above the desk facing the seated listener.",
+      "sourceEvidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Loki_season_1#Episodes",
+          "scope": "Loki S1E06 supports: Miss Minutes offers rewards."
+        }
+      ],
+      "sourceDetailSha256": "baecf87797343da6f9c8c1967a234487d1b5bea4d3c2e227c94f425cbf9dbfe8"
+    },
+    {
+      "eventId": "w41.6-2",
+      "path": "docs/preproduction/cinematic-art/generated-20261215/diorama/w41.6-2.png",
+      "sha256": "ce7339268bde5c187592fc8f9880e9cf35415a3a831c71afa30797a10890fbc3",
+      "visuallyInspected": true,
+      "observation": "A man and woman sit side-by-side at a chamber table with arms crossed and firm skeptical expressions, refusing what sits before them. No flags, logos, readable text or weapons observed.",
+      "limits": "Chamber layout, wardrobe and stylized appearances are interpretive; rights UNVERIFIED and founder approval NONE.",
+      "focus": "Hold symmetrically on both figures with arms crossed.",
+      "sourceEvidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Loki_season_1#Episodes",
+          "scope": "Loki S1E06 supports: The pair refuse."
+        }
+      ],
+      "sourceDetailSha256": "844f2a83e9f8486f56b416e6a9a45ddcf908cff03b4d1400581b94029d72a883"
+    },
+    {
+      "eventId": "w41.6-4",
+      "path": "docs/preproduction/cinematic-art/generated-20261215/diorama/w41.6-4.png",
+      "sha256": "0b422d7bdee34cd5d648485a96716e709333b1183fe1c11acb0a5496012738e9",
+      "visuallyInspected": true,
+      "observation": "A man in a dark embroidered coat stands foreground with hand on chin and downcast eyes in tense hesitation while a woman watches from behind. No flags, logos, readable text or weapons observed.",
+      "limits": "Chamber decor, wardrobe and stylized appearances are interpretive; rights UNVERIFIED and founder approval NONE.",
+      "focus": "Focus on the hesitating foreground expression with the watcher behind.",
+      "sourceEvidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Loki_season_1#Episodes",
+          "scope": "Loki S1E06 supports: Loki hesitates."
+        }
+      ],
+      "sourceDetailSha256": "fe5a6bcaae577671e703e8df2d3745391a3d226a10362cda4758c6df82b3a885"
+    },
+    {
+      "eventId": "w41.6-7",
+      "path": "docs/preproduction/cinematic-art/generated-20261215/diorama/w41.6-7.png",
+      "sha256": "ebd898590da4297d3321781f612df2a7e7d4a093e32e275b91f50b3e38580484",
+      "visuallyInspected": true,
+      "observation": "Overhead view of glowing golden and cyan branching timeline tendrils radiating outward across a dark circular marble platform from a central burst. No faces, flags, logos, readable text or weapons observed.",
+      "limits": "Abstract branching geometry and lighting are interpretive; rights UNVERIFIED and founder approval NONE.",
+      "focus": "Hold wide to emphasize the multiplying radial branches.",
+      "sourceEvidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Loki_season_1#Episodes",
+          "scope": "Loki S1E06 supports: Branches multiply."
+        }
+      ],
+      "sourceDetailSha256": "4f42a24285b2d64d4424b08a951d38975da8ae65e93de5e9691575df45c69be4"
+    },
+    {
+      "eventId": "w41.6-8",
+      "path": "docs/preproduction/cinematic-art/generated-20261215/diorama/w41.6-8.png",
+      "sha256": "5d2a6485b6e21d84494015151f754aada4722186ad19196c94b0a7ce7ab1ca52",
+      "visuallyInspected": true,
+      "observation": "A back-facing dark-coated man stands before a bewildered, unfamiliar bespectacled office worker seated at a desk squinting up in non-recognition. No flags, logos, readable text or weapons observed.",
+      "limits": "Office interior, desk props and stylized appearances are interpretive; rights UNVERIFIED and founder approval NONE.",
+      "focus": "Frame the startled desk worker reacting to the unfamiliar visitor.",
+      "sourceEvidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Loki_season_1#Episodes",
+          "scope": "Loki S1E06 supports: Mobius fails to recognize Loki."
+        }
+      ],
+      "sourceDetailSha256": "de302a5b168b7c82622974556ee7d8f97241a4e1dc1c45d3d209ab580a2e54b1"
+    },
+    {
+      "eventId": "w42.2-1",
+      "path": "docs/preproduction/cinematic-art/series/diorama/w42.2-1.png",
+      "sha256": "58dc2294d91ad42d07b8c8ff31d0773b371f43d418a77f85f9e42c149543a97b",
+      "visuallyInspected": true,
+      "observation": "A weary older man sits beside a young woman unpacking boxes inside a warm city apartment with a golden retriever resting on the rug. No flags, logos, readable text or weapons observed.",
+      "limits": "Apartment layout, skyline and stylized appearances are interpretive; rights UNVERIFIED and founder approval NONE.",
+      "focus": "Frame both figures and the dog inside the sheltered apartment.",
+      "sourceEvidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hawkeye_(miniseries)#Episodes",
+          "scope": "Hawkeye Episode 2 supports: Clint shelters Kate."
+        }
+      ],
+      "sourceDetailSha256": "8ce6ccecff07d7ad89b8df147842900cb667b4b6859fc5f5249438f6204052b8"
+    },
+    {
+      "eventId": "w42.2-3",
+      "path": "docs/preproduction/cinematic-art/series/diorama/w42.2-3.png",
+      "sha256": "b9c5fe87f6cfc053253b903fdcaabd72dca646eaceee7b6bcefc64b377cc5f56",
+      "visuallyInspected": true,
+      "observation": "A smiling slightly awkward man in a purple medieval tunic stands surrounded by festive costumed role-players at a lantern-lit community gathering. No flags, logos, readable text or weapons observed.",
+      "limits": "Hall decor, costumes and stylized appearances are interpretive; rights UNVERIFIED and founder approval NONE.",
+      "focus": "Hold on the sheepish central figure in the purple tunic surrounded by costumed participants.",
+      "sourceEvidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hawkeye_(miniseries)#Episodes",
+          "scope": "Hawkeye Episode 2 supports: Clint joins a role-playing event."
+        }
+      ],
+      "sourceDetailSha256": "6ee8559f4f3af18d018e243433bf39f4782980320e56df52561568b9f8425742"
+    },
+    {
+      "eventId": "w42.3-2",
+      "path": "docs/preproduction/cinematic-art/series/diorama/w42.3-2.png",
+      "sha256": "6e67975a5608f0198051b964dbda8aa1582108209a8dc2d0cef9266d8091cdd9",
+      "visuallyInspected": true,
+      "observation": "A young dark-haired woman sits across a bare metal table gesturing firmly while questioning a serious older man opposite in a dim storage room. No flags, logos, readable text or weapons observed.",
+      "limits": "Room fixtures, wardrobe and stylized appearances are interpretive; rights UNVERIFIED and founder approval NONE.",
+      "focus": "Hold symmetrically across the metal questioning table.",
+      "sourceEvidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hawkeye_(miniseries)#Episodes",
+          "scope": "Hawkeye Episode 3 supports: Maya questions Clint."
+        }
+      ],
+      "sourceDetailSha256": "ad0c4831b9c4cda00b6b41aadf95970283b7de7a1a666a5917ddd9f889334e8a"
+    },
+    {
+      "eventId": "w42.4-3",
+      "path": "docs/preproduction/cinematic-art/series/diorama/w42.4-3.png",
+      "sha256": "c3e103f8bf25d878d9c52cbda666b0aa0c5b3910c32efb02bd5fc80e756b55d0",
+      "visuallyInspected": true,
+      "observation": "Alone in a dim night apartment, an older man leans over a wooden box of scattered photographs inspecting them closely under a brass desk lamp. No flags, logos, readable text or weapons observed.",
+      "limits": "Apartment furnishings, photos and stylized appearance are interpretive; rights UNVERIFIED and founder approval NONE.",
+      "focus": "Focus on the man examining the scattered photographs under the desk lamp.",
+      "sourceEvidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hawkeye_(miniseries)#Episodes",
+          "scope": "Hawkeye Episode 4 supports: Clint searches Maya's home."
+        }
+      ],
+      "sourceDetailSha256": "d349940a3827574a7cc3b4641bfe33452ee6798d4e18cb104a7d6b671a50f797"
+    },
+    {
+      "eventId": "w42.4-6",
+      "path": "docs/preproduction/cinematic-art/series/diorama/w42.4-6.png",
+      "sha256": "469b7bee476c9e2f0ea0b72dc37aa74bb496d737bafc800196619f49f72339b1",
+      "visuallyInspected": true,
+      "observation": "In a snowy-evening apartment, an older man on a sofa gestures earnestly as a downcast young woman sits with arms crossed beside the coat rack and front door, turning away. No flags, logos, readable text or weapons observed.",
+      "limits": "Apartment layout, winter skyline and stylized appearances are interpretive; rights UNVERIFIED and founder approval NONE.",
+      "focus": "Contrast the pleading man on the sofa with the departing woman near the door.",
+      "sourceEvidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hawkeye_(miniseries)#Episodes",
+          "scope": "Hawkeye Episode 4 supports: Clint sends Kate away."
+        }
+      ],
+      "sourceDetailSha256": "285a78ba7efdf28cf50e561794cbf50403a77268359ea98c74800712e03eceb8"
+    }
+  ],
+  "rights": "UNVERIFIED",
+  "approval": "NONE"
+}
