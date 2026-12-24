@@ -1043,3 +1043,14 @@ A two-prompt parallel generation call for `w23-8` and `w49.4-5` returned an outp
   - Built-in Antigravity `image-generator` subagent (Nano Banana) is declared, but marginal cost, quota/credit drawdown, and commercial-use terms cannot be verified inside this environment. Not invoked.
 - Slot policy audit (`10` slots): `8/10` `CLEAR`, `2/10` carry prior art-reject history only (`w41.1-6` batch 100, `w44.6-3` batch 104); `0` safety holds or `generation-holds.json` conflicts.
 - Evidence recorded in `LOREVERSE_RELEASE_01/pilot-preflight-stop-r16.json`. Exact counts unchanged: `815` anchors, `2,742` panels, `60` independent shot panels / `35` events, `2,139` events, `205` paths, `rights: UNVERIFIED`, `approval: NONE`.
+
+
+## R16 built-in image-generation pilot (`PILOT_REVIEW_REQUIRED`) · 2026-12-24T21:18:00Z
+
+- Executed bounded 10-slot reference-first visual continuity pilot using Antigravity's built-in `image-generator` (`generate_image` / Nano Banana) — **zero** external paid API calls, **zero** `OPENAI_API_KEY` usage, **zero** model installs.
+- **Result: `9 / 10` ACCEPTED (`>= 8/10`, zero hard fails), `1 / 10` HELD (`w44.6-2/shot2`: `6/10`, `INCOHERENT_GEOGRAPHY` — detached freestanding door inside classroom).**
+  - Anchors accepted (`6/6`): `w41.1-1` (`10/10`), `w41.1-6` (`10/10`), `w44.6-1` (`10/10`), `w44.6-3` (`10/10`), `w44.6-4` (`10/10`), `w44.6-5` (`10/10`).
+  - Independent shots accepted (`3/4`): `w41.1-4/shot2` (`10/10`), `w41.1-7/shot2` (`9/10`), `w44.6-5/shot2` (`10/10`); held (`1/4`): `w44.6-2/shot2` (`6/10`).
+- Quota note: Nano Banana returned `HTTP 429 RESOURCE_EXHAUSTED` (reset ~5h) on secondary refinement attempts (not retried). Three subagents wrote internal v1 drafts in artifact dir (`13` total JPEGs); only the `10` final candidate outputs were copied to `LOREVERSE_RELEASE_01/pilot-generated-r16/`.
+- Status: **`PILOT_REVIEW_REQUIRED`**. All 10 candidates remain isolated review assets pending founder visual inspection and approval before integration into canonical release manifests (`815` anchors, `2,742` panels, `60` independent shot panels / `35` events unchanged). `rights: UNVERIFIED`, `approval: NONE`.
+- Report: `LOREVERSE_RELEASE_01/pilot-execution-report-r16.json`; side-by-side HTML review: `LOREVERSE_RELEASE_01/pilot-storyboard-w41.1-w44.6.html`.

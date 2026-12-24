@@ -1,0 +1,202 @@
+{
+  "reportId": "R16-BUILTIN-PILOT-EXECUTION-W41.1-W44.6",
+  "executedAtUtc": "2026-12-24T21:18:00Z",
+  "status": "PILOT_REVIEW_REQUIRED",
+  "branch": "preprod/visual-wave-09-20261217",
+  "sourceRevision": "3041e9b5c5044af571bf69ba56d8f9e2633432bc",
+  "generator": {
+    "mechanism": "Antigravity built-in image-generator subagent (generate_image / Nano Banana)",
+    "externalPaidApiUsed": false,
+    "openaiApiKeyAccessed": false,
+    "referenceConditioningMethod": "Actual reference image paths passed to built-in generator (pixel-grounded visual continuity observed across TVA screening room, TVA office, Ms. Marvel science lab, and brick neighborhood street).",
+    "quotaNotes": "Nano Banana returned HTTP 429 RESOURCE_EXHAUSTED (reset ~5h) on secondary refinement attempts for w41.1-6, w41.1-7/shot2, w44.6-2/shot2, w44.6-4, and w44.6-5/shot2. Not retried. Three subagents (w41.1-1, w41.1-4/shot2, w44.6-1) saved an internal v1 draft before producing their final candidate (13 total artifact JPEGs; 10 selected candidates copied to LOREVERSE_RELEASE_01/pilot-generated-r16/)."
+  },
+  "rights": "UNVERIFIED",
+  "approval": "NONE",
+  "publicReleaseAuthorized": false,
+  "integrationStatus": "ISOLATED_REVIEW_CANDIDATES_NOT_YET_PROMOTED_TO_CANONICAL_MANIFESTS",
+  "canonicalCountsUnchanged": {
+    "sourceEvents": 2139,
+    "paths": 205,
+    "provisionalVerifiedAnchors": 815,
+    "distinctAnchorImages": 815,
+    "panelAssociations": 2742,
+    "independentShotPanels": 60,
+    "independentShotEvents": 35
+  },
+  "pilotSummary": {
+    "totalCandidates": 10,
+    "acceptedCandidates": 9,
+    "heldCandidates": 1,
+    "anchorsAccepted": 6,
+    "anchorsHeld": 0,
+    "independentShotsAccepted": 3,
+    "independentShotsHeld": 1,
+    "passRule": "score >= 8/10 AND zero hard failures"
+  },
+  "candidates": [
+    {
+      "slotId": "w41.1-1",
+      "kind": "anchor",
+      "sourceDetail": "Loki escapes New York",
+      "sourceDetailSha256": "047f7d857fc552614808a0a4a1f5f110e612d694e135799e4f3d230d2cec10a7",
+      "references": ["LOREVERSE_RELEASE_01/artwork/w41.1-2-reviewed-anchor-r1.png"],
+      "path": "LOREVERSE_RELEASE_01/pilot-generated-r16/w41.1-1.jpg",
+      "dimensions": "1344x756",
+      "bytes": 593130,
+      "sha256": "592b866c5ca5003d8be5ad346a69b7b6dee56393b7c349cbef925e4a78275a8b",
+      "scores": {"sourceAction": 3, "identityContinuity": 2, "environmentProps": 2, "clarityAnatomy": 2, "independentFrame": 1, "total": 10},
+      "hardFail": null,
+      "decision": "ACCEPT_CANDIDATE",
+      "notes": "Dark-haired man in charcoal coat mid-stride clutching glowing blue cube running into crackling spatial portal in marble lobby; zero text/logos; clean circular diorama."
+    },
+    {
+      "slotId": "w41.1-6",
+      "kind": "anchor",
+      "sourceDetail": "Loki reconsiders control",
+      "sourceDetailSha256": "b29d0ae23e6d3ad4e6847fd2ced109d7e1cad7be7a6f6381a582e4273cd4450f",
+      "references": [
+        "docs/preproduction/cinematic-art/worlds/diorama/tva-screening.png",
+        "docs/preproduction/cinematic-art/worlds/diorama/tva-file-review.png",
+        "docs/preproduction/cinematic-art/generated-20261215/diorama/w41.1-5.png"
+      ],
+      "path": "LOREVERSE_RELEASE_01/pilot-generated-r16/w41.1-6.jpg",
+      "dimensions": "1344x756",
+      "bytes": 630876,
+      "sha256": "29c351df173c0e0790697e96f33a584578a7a71048fd03707651749a09be5eec",
+      "scores": {"sourceAction": 3, "identityContinuity": 2, "environmentProps": 2, "clarityAnatomy": 2, "independentFrame": 1, "total": 10},
+      "hardFail": null,
+      "decision": "ACCEPT_CANDIDATE",
+      "notes": "Exact teal-and-wood TVA screening room continuity; darkened projector, blank screen, slumped dark-suited Loki with bowed head and open empty hands. Replaces rejected desk-globe study."
+    },
+    {
+      "slotId": "w41.1-4/shot2",
+      "kind": "independent_shot",
+      "sourceDetail": "Reverse reaction MCU: Loki's face lit by ending projection reel",
+      "sourceDetailSha256": "8ab76a94ebf6f3b0d112c7d8d93e85b0a72f340c95868e3e32d84b1e3d7ef75c",
+      "references": ["docs/preproduction/cinematic-art/worlds/diorama/tva-screening.png"],
+      "path": "LOREVERSE_RELEASE_01/pilot-generated-r16/w41.1-4-shot2.jpg",
+      "dimensions": "1344x756",
+      "bytes": 442235,
+      "sha256": "12138010c9722c361b56e6a4e5c644cbb425d3805879f4f4220f2abd7c0aa472",
+      "scores": {"sourceAction": 3, "identityContinuity": 2, "environmentProps": 2, "clarityAnatomy": 2, "independentFrame": 1, "total": 10},
+      "hardFail": null,
+      "decision": "ACCEPT_CANDIDATE",
+      "notes": "True 180-degree reverse angle MCU inside exact screening room; stunned grief lit by warm off-screen amber screen with projector beam behind head. Not a crop."
+    },
+    {
+      "slotId": "w41.1-7/shot2",
+      "kind": "independent_shot",
+      "sourceDetail": "Over-Mobius-shoulder tension beat with Loki and blank folder",
+      "sourceDetailSha256": "a58dfe885485b3fe16526c7f9174da3a9e06e8f07f0c9d51421b818e2546ac3a",
+      "references": ["docs/preproduction/cinematic-art/worlds/diorama/mobius-requests-help.png"],
+      "path": "LOREVERSE_RELEASE_01/pilot-generated-r16/w41.1-7-shot2.jpg",
+      "dimensions": "1344x756",
+      "bytes": 736004,
+      "sha256": "222f1e2780ad90341797ad075820d2d9a86f655c11b73e7430aff2c8702e1a3a",
+      "scores": {"sourceAction": 3, "identityContinuity": 2, "environmentProps": 2, "clarityAnatomy": 1, "independentFrame": 1, "total": 9},
+      "hardFail": null,
+      "decision": "ACCEPT_CANDIDATE",
+      "notes": "True OTS angle matching room, skyline, lamp, suits, and blank folder centered. Minor caveat: bottom diorama rim slightly cropped and rim skews cyan."
+    },
+    {
+      "slotId": "w44.6-1",
+      "kind": "anchor",
+      "sourceDetail": "Agents pursue Kamran",
+      "sourceDetailSha256": "41f7463634c16526f83ce6c7341262c425c41ef269831d8863a4751df8fd9bf5",
+      "references": ["docs/preproduction/cinematic-art/worlds/diorama/friends-shelter-school.png"],
+      "path": "LOREVERSE_RELEASE_01/pilot-generated-r16/w44.6-1.jpg",
+      "dimensions": "1344x756",
+      "bytes": 631402,
+      "sha256": "f3e822c4c9ce980719af8f9770b138e3e2935ef779b3c3e9d49a60e2e829cb8c",
+      "scores": {"sourceAction": 3, "identityContinuity": 2, "environmentProps": 2, "clarityAnatomy": 2, "independentFrame": 1, "total": 10},
+      "hardFail": null,
+      "decision": "ACCEPT_CANDIDATE",
+      "notes": "Clear night urban street pursuit geometry; hooded South Asian teen sprinting left past blank storefronts while two tactical figures sweep flashlights from right."
+    },
+    {
+      "slotId": "w44.6-2/shot2",
+      "kind": "independent_shot",
+      "sourceDetail": "Deep-focus doorway two-shot toward corridor flashlights",
+      "sourceDetailSha256": "7d10665ff2e6d1c6e85db2d8f936a488fd749312171b2467c46a3ea96387e90a",
+      "references": ["docs/preproduction/cinematic-art/worlds/diorama/friends-shelter-school.png"],
+      "path": "LOREVERSE_RELEASE_01/pilot-generated-r16/w44.6-2-shot2.jpg",
+      "dimensions": "1344x756",
+      "bytes": 619662,
+      "sha256": "bd8726ab84e15cd9bc6ef2dcbb67493940e57dd2412ffe669b822de7f94f0acf",
+      "scores": {"sourceAction": 2, "identityContinuity": 2, "environmentProps": 1, "clarityAnatomy": 1, "independentFrame": 0, "total": 6},
+      "hardFail": "INCOHERENT_GEOGRAPHY",
+      "decision": "HOLD_CANDIDATE",
+      "notes": "Retained back-wall chalkboard/window layout from w44.6-2 and placed a freestanding detached wooden door inside the room instead of rotating the camera toward a solid corridor doorway wall."
+    },
+    {
+      "slotId": "w44.6-3",
+      "kind": "anchor",
+      "sourceDetail": "Kamran learns of Najma’s death",
+      "sourceDetailSha256": "fc6cdf166d79019038a41c3c4ce59b1b732385684daf7e070f2eeffe45bc523a",
+      "references": ["docs/preproduction/cinematic-art/worlds/diorama/friends-shelter-school.png"],
+      "path": "LOREVERSE_RELEASE_01/pilot-generated-r16/w44.6-3.jpg",
+      "dimensions": "1344x756",
+      "bytes": 724250,
+      "sha256": "16b33b9e31870031b32a41de2f0415d8730f4e521a6e0022233aacad5aad159e",
+      "scores": {"sourceAction": 3, "identityContinuity": 2, "environmentProps": 2, "clarityAnatomy": 2, "independentFrame": 1, "total": 10},
+      "hardFail": null,
+      "decision": "ACCEPT_CANDIDATE",
+      "notes": "Exact dusk lab and casual wardrobe match with w44.6-2 (zero uniforms); Kamran kneeling clutching chest beside fallen plaid blanket, faint cyan cracks under fingertips, friends recoiling in alarm."
+    },
+    {
+      "slotId": "w44.6-4",
+      "kind": "anchor",
+      "sourceDetail": "His powers surge",
+      "sourceDetailSha256": "bfbab900539d5d3401627bf7c136eaa516fde72815639517ef0dc64423ad2aa8",
+      "references": [
+        "docs/preproduction/cinematic-art/worlds/diorama/friends-shelter-school.png",
+        "LOREVERSE_RELEASE_01/artwork/w44.6-s1-reviewed-anchor-r1.png"
+      ],
+      "path": "LOREVERSE_RELEASE_01/pilot-generated-r16/w44.6-4.jpg",
+      "dimensions": "1344x756",
+      "bytes": 857276,
+      "sha256": "1431d8e14466295d7d958b567b63800a2f7dd0a2230ebe70dbce42b235510984",
+      "scores": {"sourceAction": 3, "identityContinuity": 2, "environmentProps": 2, "clarityAnatomy": 2, "independentFrame": 1, "total": 10},
+      "hardFail": null,
+      "decision": "ACCEPT_CANDIDATE",
+      "notes": "Exact Kamran styling outside open school double doors onto wet night brick street; cyan-violet crystalline surge erupts radially between metal barricades; non-graphic."
+    },
+    {
+      "slotId": "w44.6-5",
+      "kind": "anchor",
+      "sourceDetail": "Kamala shields the crowd",
+      "sourceDetailSha256": "56cef0b9b2f1b39e71a37e3bab2db69e95f788170218ae61a7c9dae867c2e53d",
+      "references": [
+        "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w44.6-6.png",
+        "LOREVERSE_RELEASE_01/artwork/w44.6-s1-reviewed-anchor-r1.png"
+      ],
+      "path": "LOREVERSE_RELEASE_01/pilot-generated-r16/w44.6-5.jpg",
+      "dimensions": "1344x756",
+      "bytes": 886345,
+      "sha256": "9a240c32c46454d48d1696e2f4a0f5e2d8a50f52df00ec7e22ad28bb2d5dff36",
+      "scores": {"sourceAction": 3, "identityContinuity": 2, "environmentProps": 2, "clarityAnatomy": 2, "independentFrame": 1, "total": 10},
+      "hardFail": null,
+      "decision": "ACCEPT_CANDIDATE",
+      "notes": "Exact Kamala star hoodie and exact diverse neighbors from w44.6-s1 protected inside translucent purple-blue hexagonal barrier dome deflecting shards from right silhouette."
+    },
+    {
+      "slotId": "w44.6-5/shot2",
+      "kind": "independent_shot",
+      "sourceDetail": "Low over-the-shoulder crowd-scale angle behind sheltered neighbors facing barrier",
+      "sourceDetailSha256": "56cef0b9b2f1b39e71a37e3bab2db69e95f788170218ae61a7c9dae867c2e53d",
+      "references": [
+        "LOREVERSE_RELEASE_01/artwork/w44.6-s1-reviewed-anchor-r1.png",
+        "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w44.6-6.png"
+      ],
+      "path": "LOREVERSE_RELEASE_01/pilot-generated-r16/w44.6-5-shot2.jpg",
+      "dimensions": "1344x756",
+      "bytes": 1059376,
+      "sha256": "866308b6170ff9279605cccd5479063306fcc74124658c485eccf9ba9e889ccd",
+      "scores": {"sourceAction": 3, "identityContinuity": 2, "environmentProps": 2, "clarityAnatomy": 2, "independentFrame": 1, "total": 10},
+      "hardFail": null,
+      "decision": "ACCEPT_CANDIDATE",
+      "notes": "True rear crowd-POV angle matching exact cutaway house, bakery storefront, and neighbors from w44.6-s1; Kamala overhead dome catches bright energy arcs above street."
+    }
+  ]
+}

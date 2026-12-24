@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Loreverse R16 — Read-Only Cinematic Pilot Storyboard (w41.1 &amp; w44.6)</title>
+  <title>Loreverse R16 — Built-In Pilot Side-by-Side Storyboard (w41.1 &amp; w44.6)</title>
   <style>
     :root {
       color-scheme: dark;
@@ -14,204 +14,94 @@
       --muted: #93a4b8;
       --cyan: #38bdf8;
       --gold: #f59e0b;
-      --danger: #f87171;
       --ok: #34d399;
+      --bad: #f87171;
     }
     * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      padding: 24px;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.45;
-    }
-    header {
-      max-width: 1320px;
-      margin: 0 auto 24px;
-      padding: 18px 22px;
-      background: var(--panel);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-    }
+    body { margin: 0; padding: 24px; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.45; }
+    header, h2, .row-list { max-width: 1360px; margin-left: auto; margin-right: auto; }
+    header { padding: 18px 22px; background: var(--panel); border: 1px solid var(--border); border-radius: 10px; margin-bottom: 22px; }
     h1 { margin: 0 0 8px; font-size: 1.35rem; }
-    h2 {
-      max-width: 1320px;
-      margin: 30px auto 12px;
-      font-size: 1.15rem;
-      border-bottom: 1px solid var(--border);
-      padding-bottom: 6px;
-    }
-    .banner {
-      margin-top: 10px;
-      padding: 10px 12px;
-      border-left: 3px solid var(--gold);
-      background: rgba(245, 158, 11, 0.08);
-      font-size: 0.9rem;
-    }
+    h2 { margin: 28px 0 12px; font-size: 1.15rem; border-bottom: 1px solid var(--border); padding-bottom: 6px; }
     .meta { color: var(--muted); font-size: 0.85rem; }
-    .grid {
-      max-width: 1320px;
-      margin: 0 auto;
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
-      gap: 16px;
-    }
-    .card {
-      background: var(--panel);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      overflow: hidden;
-      display: flex;
-      flex-direction: column;
-    }
-    .card.missing { border: 1px dashed var(--gold); }
-    .card.shot { border: 1px dashed var(--cyan); }
-    .frame {
-      aspect-ratio: 16 / 9;
-      background: #06090d;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      overflow: hidden;
-    }
-    .frame img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
-    }
-    .placeholder {
-      padding: 16px;
-      text-align: center;
-      color: var(--muted);
-      font-size: 0.85rem;
-    }
-    .placeholder strong { display: block; color: var(--gold); margin-bottom: 6px; font-size: 0.8rem; letter-spacing: 0.04em; }
-    .card.shot .placeholder strong { color: var(--cyan); }
-    .body { padding: 12px 14px; font-size: 0.84rem; }
-    .top { display: flex; justify-content: space-between; gap: 8px; align-items: baseline; margin-bottom: 6px; }
+    .banner { margin-top: 10px; padding: 10px 12px; border-left: 3px solid var(--ok); background: rgba(52, 211, 153, 0.08); font-size: 0.9rem; }
+    .row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; background: var(--panel); border: 1px solid var(--border); border-radius: 10px; padding: 12px; margin-bottom: 14px; }
+    .row.hold { border-color: var(--bad); }
+    .card-col { display: flex; flex-direction: column; gap: 6px; }
+    .col-label { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); font-weight: 700; }
+    .frame { aspect-ratio: 16 / 9; background: #05080c; border-radius: 6px; overflow: hidden; display: flex; align-items: center; justify-content: center; }
+    .frame img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .head { display: flex; justify-content: space-between; align-items: center; gap: 8px; font-size: 0.86rem; }
     .id { font-weight: 700; font-family: ui-monospace, SFMono-Regular, monospace; }
-    .badge {
-      font-size: 0.7rem;
-      padding: 2px 7px;
-      border-radius: 999px;
-      font-weight: 600;
-      white-space: nowrap;
-    }
-    .badge.ok { background: rgba(52, 211, 153, 0.14); color: var(--ok); }
-    .badge.miss { background: rgba(245, 158, 11, 0.16); color: var(--gold); }
-    .badge.indep { background: rgba(56, 189, 248, 0.16); color: var(--cyan); }
-    .detail { margin: 0 0 6px; font-weight: 600; }
-    .note { margin: 0; color: var(--muted); font-size: 0.8rem; }
-    .caveat { margin: 6px 0 0; color: #fbbf24; font-size: 0.76rem; }
+    .badge { font-size: 0.7rem; padding: 2px 8px; border-radius: 999px; font-weight: 700; }
+    .ok { background: rgba(52, 211, 153, 0.16); color: var(--ok); }
+    .bad { background: rgba(248, 113, 113, 0.18); color: var(--bad); }
+    .note { color: var(--muted); font-size: 0.8rem; margin: 0; }
   </style>
 </head>
 <body>
   <header>
-    <h1>Loreverse R16 — Read-Only Cinematic Pilot Storyboard (<code>w41.1</code> &amp; <code>w44.6</code>)</h1>
+    <h1>Loreverse R16 — Built-In Pilot Side-by-Side Review (<code>w41.1</code> &amp; <code>w44.6</code>)</h1>
     <div class="meta">
-      Branch: <code>preprod/visual-wave-09-20261217</code> &nbsp;|&nbsp;
-      Base commit: <code>b0917009d18b599bea12edea325ea406fe29698d</code> &nbsp;|&nbsp;
-      Anchors: <strong>815 / 2,139</strong> &nbsp;|&nbsp;
-      Panel associations: <strong>2,742</strong> &nbsp;|&nbsp;
-      Independent shots: <strong>60 / 35 events</strong> &nbsp;|&nbsp;
-      Rights: <strong>UNVERIFIED</strong> &nbsp;|&nbsp;
-      Approval: <strong>NONE</strong>
+      Status: <strong>PILOT_REVIEW_REQUIRED</strong> &nbsp;|&nbsp;
+      Candidates: <strong>9 ACCEPTED / 1 HELD</strong> (6/6 anchors, 3/4 independent shots) &nbsp;|&nbsp;
+      Generator: <strong>Antigravity built-in <code>generate_image</code> (Nano Banana)</strong> &nbsp;|&nbsp;
+      External Paid API: <strong>NONE</strong> &nbsp;|&nbsp;
+      Canonical anchors unchanged: <strong>815 / 2,139</strong> &nbsp;|&nbsp;
+      Rights: <strong>UNVERIFIED</strong> | Approval: <strong>NONE</strong>
     </div>
     <div class="banner">
-      <strong>Read-only preproduction review — NOT finished cinema.</strong>
-      Dashed cards are neutral placeholders for missing anchors (<code>6</code>) and proposed truly independent shots (<code>4</code>).
-      All proposed new shots are marked <code>generationAuthorized: false</code>; zero images were generated for this pilot.
+      All 10 generated images remain isolated review candidates under <code>pilot-generated-r16/</code> pending founder inspection.
+      Left column = existing reference anchor; right column = new built-in generated candidate with 10-point QA score.
     </div>
   </header>
 
   <h2>Sequence A — <code>w41.1</code> (Loki • S1 E01 / Glorious Purpose)</h2>
-  <section class="grid">
-    <article class="card missing">
-      <div class="frame"><div class="placeholder"><strong>MISSING ANCHOR PLACEHOLDER</strong>Proposed: lobby escape with glowing blue cube &amp; smoke-edged portal.<br/><code>generationAuthorized: false</code></div></div>
-      <div class="body"><div class="top"><span class="id">1. w41.1-1</span><span class="badge miss">MISSING ANCHOR</span></div><p class="detail">Loki escapes New York</p><p class="note">Opening action. Cut on portal flare → w41.1-2.</p></div>
-    </article>
-    <article class="card">
-      <div class="frame"><img src="artwork/w41.1-2-reviewed-anchor-r1.png" alt="w41.1-2 provisional anchor" loading="lazy" /></div>
-      <div class="body"><div class="top"><span class="id">2. w41.1-2</span><span class="badge ok">EXISTING ANCHOR</span></div><p class="detail">The TVA arrests him</p><p class="note">Rear-view intake hallway diorama (<code>64862297f8a3</code>).</p><p class="caveat">Caveat: stale template cameraFocus metadata noted.</p></div>
-    </article>
-    <article class="card">
-      <div class="frame"><img src="artwork/w41.1-s1-reviewed-anchor-r1.png" alt="w41.1-s1 provisional anchor" loading="lazy" /></div>
-      <div class="body"><div class="top"><span class="id">3. w41.1-s1</span><span class="badge ok">EXISTING ANCHOR</span></div><p class="detail">Loki attempts to use magic</p><p class="note">Courtroom palm spark before 5 judges (<code>eb873c2e5213</code>).</p><p class="caveat">Caveat: olive shirt &amp; faint spark drift vs. dark suit in w41.1-3/4/7.</p></div>
-    </article>
-    <article class="card">
-      <div class="frame"><img src="../docs/preproduction/cinematic-art/worlds/diorama/tva-file-review.png" alt="w41.1-3 provisional anchor" loading="lazy" /></div>
-      <div class="body"><div class="top"><span class="id">4. w41.1-3</span><span class="badge ok">EXISTING ANCHOR</span></div><p class="detail">Loki sees his file</p><p class="note">Locks dark suit Loki &amp; tweed Mobius (<code>ad6d1a8dfa46</code>).</p></div>
-    </article>
-    <article class="card">
-      <div class="frame"><img src="../docs/preproduction/cinematic-art/worlds/diorama/tva-screening.png" alt="w41.1-4 provisional anchor" loading="lazy" /></div>
-      <div class="body"><div class="top"><span class="id">5. w41.1-4</span><span class="badge ok">EXISTING ANCHOR</span></div><p class="detail">Loki learns his family’s fate</p><p class="note">Wide profile screening room (<code>9d97348c9f3c</code>).</p></div>
-    </article>
-    <article class="card shot">
-      <div class="frame"><div class="placeholder"><strong>PROPOSED INDEPENDENT SHOT</strong>New reverse MCU angle: Loki’s face lit by ending amber projection reel (NOT a crop).<br/><code>generationAuthorized: false</code></div></div>
-      <div class="body"><div class="top"><span class="id">6. w41.1-4/shot2</span><span class="badge indep">NEW SHOT SPEC</span></div><p class="detail">Reverse reaction beat</p><p class="note">Emotional pivot bridge between w41.1-4 and w41.1-5.</p></div>
-    </article>
-    <article class="card">
-      <div class="frame"><img src="../docs/preproduction/cinematic-art/generated-20261215/diorama/w41.1-5.png" alt="w41.1-5 provisional anchor" loading="lazy" /></div>
-      <div class="body"><div class="top"><span class="id">7. w41.1-5</span><span class="badge ok">EXISTING ANCHOR</span></div><p class="detail">Stones sit powerless in a drawer</p><p class="note">Matte pebbles insert (<code>696ccd9b4f04</code>).</p></div>
-    </article>
-    <article class="card missing">
-      <div class="frame"><div class="placeholder"><strong>MISSING ANCHOR (REPLACES HELD)</strong>Prior globe-study art held (<code>a28a95f6efbe</code>). Proposed: empty-handed realization in dimmed TVA screening room.<br/><code>generationAuthorized: false</code></div></div>
-      <div class="body"><div class="top"><span class="id">8. w41.1-6</span><span class="badge miss">MISSING ANCHOR</span></div><p class="detail">Loki reconsiders control</p><p class="note">Emotional turning point; matches w41.1-4 suit &amp; room.</p></div>
-    </article>
-    <article class="card">
-      <div class="frame"><img src="../docs/preproduction/cinematic-art/worlds/diorama/mobius-requests-help.png" alt="w41.1-7 provisional anchor" loading="lazy" /></div>
-      <div class="body"><div class="top"><span class="id">9. w41.1-7</span><span class="badge ok">EXISTING ANCHOR</span></div><p class="detail">Mobius asks for help</p><p class="note">Wide desk two-shot against TVA skyline (<code>6c8c57a6a04f</code>).</p></div>
-    </article>
-    <article class="card shot">
-      <div class="frame"><div class="placeholder"><strong>PROPOSED INDEPENDENT SHOT</strong>New OTS angle over Mobius’s shoulder toward guarded Loki; blank folder centered (NOT a crop).<br/><code>generationAuthorized: false</code></div></div>
-      <div class="body"><div class="top"><span class="id">10. w41.1-7/shot2</span><span class="badge indep">NEW SHOT SPEC</span></div><p class="detail">Decision button beat</p><p class="note">Closes w41.1 tension before explicit Next → w41.2.</p></div>
-    </article>
+  <section class="row-list">
+    <div class="row">
+      <div class="card-col"><span class="col-label">Reference (w41.1-2)</span><div class="frame"><img src="artwork/w41.1-2-reviewed-anchor-r1.png" alt="ref w41.1-2" /></div><p class="note">Adjacent TVA arrest chronology &amp; rear hair/coat silhouette.</p></div>
+      <div class="card-col"><span class="col-label">Generated Candidate — Anchor</span><div class="frame"><img src="pilot-generated-r16/w41.1-1.jpg" alt="w41.1-1" /></div><div class="head"><span class="id">w41.1-1 — Loki escapes New York</span><span class="badge ok">ACCEPT 10/10</span></div><p class="note">Mid-stride clutching glowing blue cube toward portal in sunlit marble lobby. Zero text/logos.</p></div>
+    </div>
+    <div class="row">
+      <div class="card-col"><span class="col-label">Reference (w41.1-4)</span><div class="frame"><img src="../docs/preproduction/cinematic-art/worlds/diorama/tva-screening.png" alt="ref w41.1-4" /></div><p class="note">Teal-and-wood TVA screening room, vintage projector, dark suit.</p></div>
+      <div class="card-col"><span class="col-label">Generated Candidate — Independent Shot</span><div class="frame"><img src="pilot-generated-r16/w41.1-4-shot2.jpg" alt="w41.1-4/shot2" /></div><div class="head"><span class="id">w41.1-4/shot2 — Reverse reaction MCU</span><span class="badge ok">ACCEPT 10/10</span></div><p class="note">True 180° reverse angle; shocked grief lit by off-screen amber projection. Not a crop.</p></div>
+    </div>
+    <div class="row">
+      <div class="card-col"><span class="col-label">Reference (w41.1-4, replaces held desk-globe)</span><div class="frame"><img src="../docs/preproduction/cinematic-art/worlds/diorama/tva-screening.png" alt="ref w41.1-4" /></div><p class="note">Same screening chamber replaces rejected green-study globe image.</p></div>
+      <div class="card-col"><span class="col-label">Generated Candidate — Anchor</span><div class="frame"><img src="pilot-generated-r16/w41.1-6.jpg" alt="w41.1-6" /></div><div class="head"><span class="id">w41.1-6 — Loki reconsiders control</span><span class="badge ok">ACCEPT 10/10</span></div><p class="note">Darkened projector, blank screen, slumped Loki with open empty hands in exact TVA room.</p></div>
+    </div>
+    <div class="row">
+      <div class="card-col"><span class="col-label">Reference (w41.1-7)</span><div class="frame"><img src="../docs/preproduction/cinematic-art/worlds/diorama/mobius-requests-help.png" alt="ref w41.1-7" /></div><p class="note">Profile desk two-shot against Art-Deco TVA skyline.</p></div>
+      <div class="card-col"><span class="col-label">Generated Candidate — Independent Shot</span><div class="frame"><img src="pilot-generated-r16/w41.1-7-shot2.jpg" alt="w41.1-7/shot2" /></div><div class="head"><span class="id">w41.1-7/shot2 — OTS tension beat</span><span class="badge ok">ACCEPT 9/10</span></div><p class="note">True OTS perspective with blank folder centered. Minor caveat: bottom rim slightly cropped.</p></div>
+    </div>
   </section>
 
   <h2>Sequence B — <code>w44.6</code> (Ms. Marvel • S1 E06 / No Normal)</h2>
-  <section class="grid">
-    <article class="card missing">
-      <div class="frame"><div class="placeholder"><strong>MISSING ANCHOR PLACEHOLDER</strong>Proposed: night Jersey City street pursuit with non-lethal containment flashlights.<br/><code>generationAuthorized: false</code></div></div>
-      <div class="body"><div class="top"><span class="id">1. w44.6-1</span><span class="badge miss">MISSING ANCHOR</span></div><p class="detail">Agents pursue Kamran</p><p class="note">Opening pursuit vector left → right.</p></div>
-    </article>
-    <article class="card">
-      <div class="frame"><img src="../docs/preproduction/cinematic-art/worlds/diorama/friends-shelter-school.png" alt="w44.6-2 provisional anchor" loading="lazy" /></div>
-      <div class="body"><div class="top"><span class="id">2. w44.6-2</span><span class="badge ok">EXISTING ANCHOR</span></div><p class="detail">The friends shelter him at school</p><p class="note">Locks casual evening wardrobe &amp; dusk lab (<code>f5aa46792f0b</code>).</p></div>
-    </article>
-    <article class="card shot">
-      <div class="frame"><div class="placeholder"><strong>PROPOSED INDEPENDENT SHOT</strong>New doorway angle looking out into dark blue locker hall as flashlights sweep past (NOT a crop).<br/><code>generationAuthorized: false</code></div></div>
-      <div class="body"><div class="top"><span class="id">3. w44.6-2/shot2</span><span class="badge indep">NEW SHOT SPEC</span></div><p class="detail">Encroaching threat tension</p><p class="note">Spatial continuity tying w44.6-1 pursuit to lab shelter.</p></div>
-    </article>
-    <article class="card">
-      <div class="frame"><img src="artwork/w44.6-s1-reviewed-anchor-r1.png" alt="w44.6-s1 provisional anchor" loading="lazy" /></div>
-      <div class="body"><div class="top"><span class="id">4. w44.6-s1</span><span class="badge ok">EXISTING ANCHOR</span></div><p class="detail">Neighbours form a barrier</p><p class="note">Community arms-linked line at night (<code>5b201cfe1e78</code>).</p><p class="caveat">Caveat: brick rowhouses read slightly British; stale cameraFocus text.</p></div>
-    </article>
-    <article class="card missing">
-      <div class="frame"><div class="placeholder"><strong>MISSING ANCHOR (REPLACES HELD)</strong>Prior uniform/daylight art held (<code>96ab6919d174</code>). Proposed: Kamran kneeling in grief, faint crystal glow, night lab.<br/><code>generationAuthorized: false</code></div></div>
-      <div class="body"><div class="top"><span class="id">5. w44.6-3</span><span class="badge miss">MISSING ANCHOR</span></div><p class="detail">Kamran learns of Najma’s death</p><p class="note">Strict casual wardrobe match with w44.6-2.</p></div>
-    </article>
-    <article class="card missing">
-      <div class="frame"><div class="placeholder"><strong>MISSING ANCHOR PLACEHOLDER</strong>Proposed: radial cyan-violet crystal surge scattering barricades in night courtyard.<br/><code>generationAuthorized: false</code></div></div>
-      <div class="body"><div class="top"><span class="id">6. w44.6-4</span><span class="badge miss">MISSING ANCHOR</span></div><p class="detail">His powers surge</p><p class="note">Non-graphic kinetic escalation → w44.6-5.</p></div>
-    </article>
-    <article class="card missing">
-      <div class="frame"><div class="placeholder"><strong>MISSING ANCHOR PLACEHOLDER</strong>Proposed: Kamala raising iridescent purple-blue barrier dome shielding civilians.<br/><code>generationAuthorized: false</code></div></div>
-      <div class="body"><div class="top"><span class="id">7. w44.6-5</span><span class="badge miss">MISSING ANCHOR</span></div><p class="detail">Kamala shields the crowd</p><p class="note">Climax heroic protection beat.</p></div>
-    </article>
-    <article class="card shot">
-      <div class="frame"><div class="placeholder"><strong>PROPOSED INDEPENDENT SHOT</strong>New low OTS crowd angle looking up at towering glowing barrier dome (NOT a crop).<br/><code>generationAuthorized: false</code></div></div>
-      <div class="body"><div class="top"><span class="id">8. w44.6-5/shot2</span><span class="badge indep">NEW SHOT SPEC</span></div><p class="detail">Crowd scale &amp; stakes</p><p class="note">Bridges climax into late-night calm of w44.6-6.</p></div>
-    </article>
-    <article class="card">
-      <div class="frame"><img src="../docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w44.6-6.png" alt="w44.6-6 provisional anchor" loading="lazy" /></div>
-      <div class="body"><div class="top"><span class="id">9. w44.6-6</span><span class="badge ok">EXISTING ANCHOR</span></div><p class="detail">Bruno identifies a mutation</p><p class="note">Star hoodie Kamala &amp; plaid Bruno over helix laptop (<code>9c91739af14f</code>).</p></div>
-    </article>
-    <article class="card">
-      <div class="frame"><img src="../docs/preproduction/cinematic-art/series/diorama/w44.6-7.png" alt="w44.6-7 provisional anchor" loading="lazy" /></div>
-      <div class="body"><div class="top"><span class="id">10. w44.6-7</span><span class="badge ok">EXISTING ANCHOR</span></div><p class="detail">Carol appears in Kamala’s room</p><p class="note">Bedroom reveal (<code>ee7dc121deb2</code>).</p><p class="caveat">Caveat: Carol depicted in casual red top/jeans.</p></div>
-    </article>
+  <section class="row-list">
+    <div class="row">
+      <div class="card-col"><span class="col-label">Reference (w44.6-2)</span><div class="frame"><img src="../docs/preproduction/cinematic-art/worlds/diorama/friends-shelter-school.png" alt="ref w44.6-2" /></div><p class="note">Kamran casual dark styling &amp; twilight urban mood.</p></div>
+      <div class="card-col"><span class="col-label">Generated Candidate — Anchor</span><div class="frame"><img src="pilot-generated-r16/w44.6-1.jpg" alt="w44.6-1" /></div><div class="head"><span class="id">w44.6-1 — Agents pursue Kamran</span><span class="badge ok">ACCEPT 10/10</span></div><p class="note">Hooded teen sprinting left past blank storefronts; two tactical figures sweep flashlights right.</p></div>
+    </div>
+    <div class="row hold">
+      <div class="card-col"><span class="col-label">Reference (w44.6-2)</span><div class="frame"><img src="../docs/preproduction/cinematic-art/worlds/diorama/friends-shelter-school.png" alt="ref w44.6-2" /></div><p class="note">Dusk high-school science lab back wall &amp; casual teen wardrobe.</p></div>
+      <div class="card-col"><span class="col-label">Generated Candidate — Independent Shot (HELD)</span><div class="frame"><img src="pilot-generated-r16/w44.6-2-shot2.jpg" alt="w44.6-2/shot2" /></div><div class="head"><span class="id">w44.6-2/shot2 — Doorway tension</span><span class="badge bad">HOLD 6/10</span></div><p class="note">Hard fail: <code>INCOHERENT_GEOGRAPHY</code> — detached freestanding door placed inside room instead of solid corridor wall.</p></div>
+    </div>
+    <div class="row">
+      <div class="card-col"><span class="col-label">Reference (w44.6-2, replaces held uniform/daylight)</span><div class="frame"><img src="../docs/preproduction/cinematic-art/worlds/diorama/friends-shelter-school.png" alt="ref w44.6-2" /></div><p class="note">Exact dusk lab &amp; casual evening wardrobe (zero uniforms).</p></div>
+      <div class="card-col"><span class="col-label">Generated Candidate — Anchor</span><div class="frame"><img src="pilot-generated-r16/w44.6-3.jpg" alt="w44.6-3" /></div><div class="head"><span class="id">w44.6-3 — Kamran learns of Najma’s death</span><span class="badge ok">ACCEPT 10/10</span></div><p class="note">Kneeling in grief beside plaid blanket; cyan fingertip cracks foreshadow surge.</p></div>
+    </div>
+    <div class="row">
+      <div class="card-col"><span class="col-label">Reference (w44.6-2 &amp; w44.6-s1)</span><div class="frame"><img src="artwork/w44.6-s1-reviewed-anchor-r1.png" alt="ref w44.6-s1" /></div><p class="note">Night brick street lighting &amp; neighborhood scale.</p></div>
+      <div class="card-col"><span class="col-label">Generated Candidate — Anchor</span><div class="frame"><img src="pilot-generated-r16/w44.6-4.jpg" alt="w44.6-4" /></div><div class="head"><span class="id">w44.6-4 — His powers surge</span><span class="badge ok">ACCEPT 10/10</span></div><p class="note">Radial cyan-violet crystal surge outside school doors between barricades; non-graphic.</p></div>
+    </div>
+    <div class="row">
+      <div class="card-col"><span class="col-label">Reference (w44.6-6 &amp; w44.6-s1)</span><div class="frame"><img src="../docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w44.6-6.png" alt="ref w44.6-6" /></div><p class="note">Kamala navy/red/gold star hoodie &amp; dark wavy hair.</p></div>
+      <div class="card-col"><span class="col-label">Generated Candidate — Anchor</span><div class="frame"><img src="pilot-generated-r16/w44.6-5.jpg" alt="w44.6-5" /></div><div class="head"><span class="id">w44.6-5 — Kamala shields the crowd</span><span class="badge ok">ACCEPT 10/10</span></div><p class="note">Sweeping purple-blue hexagonal hard-light dome shields exact neighbors from right shards.</p></div>
+    </div>
+    <div class="row">
+      <div class="card-col"><span class="col-label">Reference (w44.6-s1)</span><div class="frame"><img src="artwork/w44.6-s1-reviewed-anchor-r1.png" alt="ref w44.6-s1" /></div><p class="note">Exact cutaway house, bakery storefront &amp; linked neighbors.</p></div>
+      <div class="card-col"><span class="col-label">Generated Candidate — Independent Shot</span><div class="frame"><img src="pilot-generated-r16/w44.6-5-shot2.jpg" alt="w44.6-5/shot2" /></div><div class="head"><span class="id">w44.6-5/shot2 — Crowd-scale POV</span><span class="badge ok">ACCEPT 10/10</span></div><p class="note">True rear crowd-POV angle looking up through glowing hexagonal dome catching arcs overhead.</p></div>
+    </div>
   </section>
 </body>
 </html>
