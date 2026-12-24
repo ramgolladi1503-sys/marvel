@@ -1073,3 +1073,12 @@ A two-prompt parallel generation call for `w23-8` and `w49.4-5` returned an outp
 - **Interactive Story Atlas prototype built** (`LOREVERSE_RELEASE_01/story-atlas-prototype.html` + `LOREVERSE_RELEASE_01/story-atlas-data.json`): `7` units (`w1`, `w41.1`, `w44.6`, `w45.1`, `w49.1`, `w82.6`, `future-doomsday`), `57` nodes, `0` missing image links, click/tap contextual overlay, keyboard navigation, spoiler toggle, controllable text-length auto-advance timer with `prefers-reduced-motion` support.
 - **Governance status:** `9` pilot candidates remain `AWAITING_FOUNDER_VISUAL_APPROVAL` (`pilot-promotion-manifest-r16.json`), `w44.6-2/shot2` remains `HOLD_REJECTED (INCOHERENT_GEOGRAPHY)`. Proposed delegated batched provisional approval policy for `CLEAR` unheld slots (`>= 8/10`, zero hard fails) recorded in `universe-reconciliation-r16.json`.
 - **Disk free:** `11 GiB` (`/System/Volumes/Data`). Rights `UNVERIFIED`, release approval `NONE`.
+
+
+## R16 Full 205-Unit Interactive Story Atlas & Quota Audit · 2026-12-24T22:16:00Z
+
+- Upgraded `LOREVERSE_RELEASE_01/story-atlas-data.json` (`1.21 MB`) and `LOREVERSE_RELEASE_01/story-atlas-prototype.html` from a 7-unit demo to the **full 205-unit / 2,139-event / 6,417-`panelSlots` corpus** + `1` honest `UNRELEASED_UNVERIFIED` *Avengers: Doomsday* placeholder.
+  - Wired all `1,383` causal/story links (`1,588` events connected) as clickable cross-unit navigation buttons, 3-slot (`establish`/`approach`/`hold`) status chips, unit search filter, visual observations (`815`), location continuity, spoiler toggle, and controllable text-length auto-advance timer (`prefers-reduced-motion` aware).
+  - Verified `0` missing image references.
+- Quota probe (`w49.1-1`) via built-in `generate_image` (Nano Banana) returned `HTTP 429 RESOURCE_EXHAUSTED` (reset `3h59m54s` from `2026-12-24T22:14:52Z`). Not retried.
+- Added `MASTER_CONTINUITY_HANDOFF.md` at repo root with exact metrics, local serve command, quota reset window, and next autonomous actions.

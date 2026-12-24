@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Loreverse R16 — Interactive Story Atlas Prototype</title>
+  <title>Loreverse R16 — Full 205-Unit Interactive Story Atlas</title>
   <style>
     :root {
       color-scheme: dark;
@@ -19,70 +19,78 @@
     }
     * { box-sizing: border-box; }
     body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); min-height: 100vh; display: flex; flex-direction: column; }
-    header { padding: 14px 20px; background: var(--surface); border-bottom: 1px solid var(--border); display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; }
-    header h1 { margin: 0; font-size: 1.05rem; letter-spacing: 0.01em; }
-    .controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
-    select, button, label.toggle {
+    header { padding: 12px 18px; background: var(--surface); border-bottom: 1px solid var(--border); display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between; }
+    header h1 { margin: 0; font-size: 1rem; }
+    .controls { display: flex; flex-wrap: wrap; gap: 7px; align-items: center; }
+    input[type="search"], select, button, label.toggle {
       background: #182334; color: var(--text); border: 1px solid var(--border); border-radius: 7px;
-      padding: 7px 11px; font-size: 0.84rem; cursor: pointer;
+      padding: 6px 10px; font-size: 0.82rem;
     }
-    button:hover, select:hover { border-color: var(--cyan); }
+    select, button, label.toggle { cursor: pointer; }
+    button:hover, select:hover, input[type="search"]:focus { border-color: var(--cyan); outline: none; }
     button:disabled { opacity: 0.45; cursor: not-allowed; }
     button.primary { border-color: var(--cyan); background: rgba(56, 189, 248, 0.14); }
     label.toggle { display: inline-flex; align-items: center; gap: 6px; user-select: none; }
-    main { flex: 1; max-width: 1120px; width: 100%; margin: 0 auto; padding: 18px 20px 28px; display: flex; flex-direction: column; gap: 14px; }
+    main { flex: 1; max-width: 1180px; width: 100%; margin: 0 auto; padding: 16px 18px 26px; display: flex; flex-direction: column; gap: 12px; }
+    .stats { display: flex; flex-wrap: wrap; gap: 8px; font-size: 0.76rem; color: var(--muted); }
+    .stats span { background: var(--surface); border: 1px solid var(--border); border-radius: 999px; padding: 3px 10px; }
+    .progress-wrap { height: 4px; background: #1c2635; border-radius: 999px; overflow: hidden; }
+    .progress-bar { height: 100%; width: 0%; background: linear-gradient(90deg, var(--cyan), var(--gold)); transition: width 0.2s linear; }
     .stage {
       position: relative; aspect-ratio: 16 / 9; background: #030508; border: 1px solid var(--border);
-      border-radius: 12px; overflow: hidden; display: flex; align-items: center; justify-content: center;
-      cursor: pointer;
+      border-radius: 12px; overflow: hidden; display: flex; align-items: center; justify-content: center; cursor: pointer;
     }
     .stage img { width: 100%; height: 100%; object-fit: contain; display: block; }
     .stage.blurred img { filter: blur(18px) brightness(0.6); }
-    .placeholder { text-align: center; padding: 28px; color: var(--muted); max-width: 560px; }
-    .placeholder strong { display: block; color: var(--gold); margin-bottom: 8px; font-size: 0.9rem; letter-spacing: 0.05em; }
-    .hint { position: absolute; bottom: 12px; right: 12px; background: rgba(8, 12, 18, 0.82); border: 1px solid var(--border); border-radius: 999px; padding: 4px 10px; font-size: 0.72rem; color: var(--muted); }
-    .badge { font-size: 0.7rem; padding: 2px 8px; border-radius: 999px; font-weight: 700; display: inline-block; }
+    .placeholder { text-align: center; padding: 28px; color: var(--muted); max-width: 560px; font-size: 0.9rem; }
+    .placeholder strong { display: block; color: var(--gold); margin-bottom: 8px; font-size: 0.85rem; letter-spacing: 0.05em; }
+    .hint { position: absolute; bottom: 10px; right: 10px; background: rgba(8, 12, 18, 0.84); border: 1px solid var(--border); border-radius: 999px; padding: 4px 10px; font-size: 0.72rem; color: var(--muted); }
+    .badge { font-size: 0.69rem; padding: 2px 8px; border-radius: 999px; font-weight: 700; display: inline-block; }
     .badge.ok { background: rgba(52, 211, 153, 0.16); color: var(--ok); }
     .badge.wait { background: rgba(245, 158, 11, 0.16); color: var(--gold); }
     .badge.miss { background: rgba(248, 113, 113, 0.16); color: var(--bad); }
-    .meta-bar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 12px 16px; }
-    .title-group h2 { margin: 4px 0 0; font-size: 1.05rem; }
-    .sub { color: var(--muted); font-size: 0.8rem; }
-    .progress-wrap { height: 4px; background: #1c2635; border-radius: 999px; overflow: hidden; }
-    .progress-bar { height: 100%; width: 0%; background: linear-gradient(90deg, var(--cyan), var(--gold)); transition: width 0.2s linear; }
+    .meta-bar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 11px 15px; }
+    .title-group h2 { margin: 3px 0 0; font-size: 1.02rem; }
+    .sub { color: var(--muted); font-size: 0.79rem; }
+    .slots { display: flex; flex-wrap: wrap; gap: 6px; font-size: 0.72rem; }
+    .slot { padding: 3px 8px; border-radius: 6px; border: 1px solid var(--border); background: #141e2c; color: var(--muted); }
+    .slot.filled { border-color: rgba(52, 211, 153, 0.45); color: #a7f3d0; }
+    .links-row { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; font-size: 0.76rem; }
     .nav-bar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; }
     .strip { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 4px; }
-    .pill { font-size: 0.75rem; white-space: nowrap; }
+    .pill { font-size: 0.74rem; white-space: nowrap; }
     .pill.active { border-color: var(--cyan); background: rgba(56, 189, 248, 0.18); }
     dialog {
-      max-width: 640px; width: calc(100% - 32px); background: var(--surface); color: var(--text);
+      max-width: 680px; width: calc(100% - 28px); background: var(--surface); color: var(--text);
       border: 1px solid var(--cyan); border-radius: 12px; padding: 20px; box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65);
     }
     dialog::backdrop { background: rgba(0, 0, 0, 0.72); }
     dialog h3 { margin: 0 0 8px; }
-    dialog p { margin: 8px 0; font-size: 0.9rem; color: #cbd5e1; }
-    dialog .kv { font-size: 0.78rem; color: var(--muted); font-family: ui-monospace, SFMono-Regular, monospace; word-break: break-all; }
+    dialog p { margin: 8px 0; font-size: 0.89rem; color: #cbd5e1; }
+    dialog .kv { font-size: 0.76rem; color: var(--muted); font-family: ui-monospace, SFMono-Regular, monospace; word-break: break-all; }
     dialog a { color: var(--cyan); }
-    footer { padding: 10px 20px; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.76rem; text-align: center; }
+    footer { padding: 10px 18px; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.75rem; text-align: center; }
     @media (prefers-reduced-motion: reduce) { .progress-bar { transition: none; } }
   </style>
 </head>
 <body>
   <header>
-    <h1>Loreverse R16 — Interactive Story Atlas Prototype <span class="badge wait">PREPRODUCTION · NOT PUBLIC</span></h1>
+    <h1>Loreverse R16 — Full Interactive Story Atlas <span class="badge wait">PREPRODUCTION · PRIVATE</span></h1>
     <div class="controls">
-      <select id="unitSelect" aria-label="Select storyline"></select>
+      <input id="unitSearch" type="search" placeholder="Filter 205 units…" aria-label="Filter story units" />
+      <select id="unitSelect" aria-label="Select story unit" style="max-width: 310px;"></select>
       <label class="toggle"><input id="spoilerToggle" type="checkbox" /> Hide spoilers</label>
-      <button id="autoBtn" type="button" aria-pressed="false">Auto-advance: Off</button>
+      <button id="autoBtn" type="button" aria-pressed="false">Auto: Off</button>
     </div>
   </header>
 
   <main>
+    <div id="corpusStats" class="stats"></div>
     <div class="progress-wrap" aria-hidden="true"><div id="progressBar" class="progress-bar"></div></div>
 
     <div id="stage" class="stage" tabindex="0" role="button" aria-label="Open scene context overlay">
-      <div class="placeholder"><strong>LOADING ATLAS…</strong>Please serve locally or open alongside <code>story-atlas-data.json</code>.</div>
-      <span class="hint">Click/Tap or press Enter for context overlay</span>
+      <div class="placeholder"><strong>LOADING FULL 205-UNIT ATLAS…</strong></div>
+      <span class="hint">Click/Tap or Enter for context overlay</span>
     </div>
 
     <div class="meta-bar">
@@ -93,6 +101,9 @@
       <div id="nodeBadge"></div>
     </div>
 
+    <div id="slotRow" class="slots" aria-label="Three-panel visual slots"></div>
+    <div id="linksRow" class="links-row" aria-label="Causal story links"></div>
+
     <div class="nav-bar">
       <div class="controls">
         <button id="prevBtn" type="button">← Previous</button>
@@ -102,13 +113,14 @@
       <div id="counter" class="sub">0 / 0</div>
     </div>
 
-    <div id="strip" class="strip" aria-label="Beat timeline"></div>
+    <div id="strip" class="strip" aria-label="Event strip"></div>
   </main>
 
   <dialog id="overlay" aria-labelledby="ovTitle">
     <h3 id="ovTitle"></h3>
     <div id="ovBadges"></div>
-    <p id="ovSummary"></p>
+    <p id="ovObs"></p>
+    <p id="ovLoc" class="sub"></p>
     <p class="kv" id="ovMeta"></p>
     <p class="sub" id="ovLink"></p>
     <div class="controls" style="justify-content: flex-end; margin-top: 14px;">
@@ -118,7 +130,7 @@
   </dialog>
 
   <footer>
-    Canonical baseline: 2,139 events (205 paths) · 6,417 target panelSlots · 815 provisional anchors · 2,742 active panels · 60/35 independent shots · rights: UNVERIFIED · approval: NONE.
+    Traverses all 205 sourced units (2,139 canonical events, 6,417 target panelSlots, 1,383 causal links) + 1 UNRELEASED Doomsday placeholder. Rights: UNVERIFIED · Approval: NONE.
   </footer>
 
   <script>
@@ -130,15 +142,33 @@
         atlas = await res.json();
       } catch (err) {
         document.getElementById('stage').innerHTML =
-          '<div class="placeholder"><strong>LOAD ERROR (FILE:// CORS)</strong>Start a local server from repo root:<br/><code>python3 -m http.server 8767 --bind 127.0.0.1</code><br/>then open <code>http://127.0.0.1:8767/LOREVERSE_RELEASE_01/story-atlas-prototype.html</code>.</div>';
+          '<div class="placeholder"><strong>LOAD ERROR</strong>Run <code>python3 -m http.server 8767 --bind 127.0.0.1</code> from repo root and open <code>http://127.0.0.1:8767/LOREVERSE_RELEASE_01/story-atlas-prototype.html</code>.</div>';
         return;
       }
 
+      const sum = atlas.summary;
+      document.getElementById('corpusStats').innerHTML = [
+        `<span>${sum.sourcedUnits} sourced units + ${sum.unreleasedPlaceholders} unreleased</span>`,
+        `<span>${sum.canonicalEvents} events</span>`,
+        `<span>${sum.targetPanelSlots} panelSlots</span>`,
+        `<span>${sum.imageKinds.PROVISIONAL_ANCHOR || 0} anchors</span>`,
+        `<span>${sum.imageKinds.STAGED_PILOT_AWAITING_APPROVAL || 0} staged pilot</span>`,
+        `<span>${sum.imageKinds.HOLD_OR_BLOCKED || 0} holds/blocks</span>`,
+        `<span>${sum.causalLinksTotal} causal links</span>`
+      ].join('');
+
+      // Fast lookup eventId -> { unitIndex, nodeIndex }
+      const eventLoc = new Map();
+      atlas.units.forEach((u, ui) => u.n.forEach((n, ni) => eventLoc.set(n.id, { ui, ni })));
+
+      const unitSearch = document.getElementById('unitSearch');
       const unitSelect = document.getElementById('unitSelect');
       const stage = document.getElementById('stage');
       const nodeMeta = document.getElementById('nodeMeta');
       const nodeTitle = document.getElementById('nodeTitle');
       const nodeBadge = document.getElementById('nodeBadge');
+      const slotRow = document.getElementById('slotRow');
+      const linksRow = document.getElementById('linksRow');
       const counter = document.getElementById('counter');
       const strip = document.getElementById('strip');
       const prevBtn = document.getElementById('prevBtn');
@@ -149,25 +179,34 @@
       const progressBar = document.getElementById('progressBar');
       const overlay = document.getElementById('overlay');
 
-      let unitIdx = 0;
+      let unitIdx = atlas.units.findIndex(u => u.id === 'w41.1');
+      if (unitIdx < 0) unitIdx = 0;
       let nodeIdx = 0;
       let autoOn = false;
       let timer = null;
       let tickStart = 0;
       let tickDuration = 6000;
 
-      atlas.units.forEach((u, i) => {
-        const opt = document.createElement('option');
-        opt.value = i;
-        opt.textContent = `${u.unitId} — ${u.title} (${u.nodes.length})`;
-        unitSelect.appendChild(opt);
-      });
+      function populateUnits(filter) {
+        const q = (filter || '').trim().toLowerCase();
+        const curId = atlas.units[unitIdx]?.id;
+        unitSelect.innerHTML = '';
+        atlas.units.forEach((u, i) => {
+          if (q && !(`${u.id} ${u.title} ${u.date}`.toLowerCase().includes(q))) return;
+          const opt = document.createElement('option');
+          opt.value = i;
+          opt.textContent = `${u.id} — ${u.title} (${u.anc}/${u.tot}${u.stg ? '+' + u.stg + 'p' : ''})`;
+          if (u.id === curId) opt.selected = true;
+          unitSelect.appendChild(opt);
+        });
+      }
 
       function badgeHtml(kind) {
         if (kind === 'PROVISIONAL_ANCHOR') return '<span class="badge ok">PROVISIONAL ANCHOR</span>';
         if (kind === 'STAGED_PILOT_AWAITING_APPROVAL') return '<span class="badge wait">STAGED PILOT · AWAITING APPROVAL</span>';
         if (kind === 'UNRELEASED_PLACEHOLDER') return '<span class="badge miss">UNRELEASED / UNVERIFIED</span>';
-        return '<span class="badge miss">MISSING ART PLACEHOLDER</span>';
+        if (kind === 'HOLD_OR_BLOCKED') return '<span class="badge miss">HOLD / BLOCKED</span>';
+        return '<span class="badge wait">MISSING ART PLACEHOLDER</span>';
       }
 
       function stopTimer() {
@@ -185,31 +224,54 @@
           progressBar.style.width = pct + '%';
           if (pct >= 100) {
             const u = atlas.units[unitIdx];
-            if (nodeIdx < u.nodes.length - 1) { nodeIdx++; render(); }
-            else { autoOn = false; autoBtn.textContent = 'Auto-advance: Off'; autoBtn.setAttribute('aria-pressed', 'false'); stopTimer(); }
+            if (nodeIdx < u.n.length - 1) { nodeIdx++; render(); }
+            else { autoOn = false; autoBtn.textContent = 'Auto: Off'; autoBtn.setAttribute('aria-pressed', 'false'); stopTimer(); }
           }
         }, 120);
       }
 
+      function jumpTo(eid) {
+        const loc = eventLoc.get(eid);
+        if (!loc) return;
+        unitIdx = loc.ui;
+        nodeIdx = loc.ni;
+        populateUnits(unitSearch.value);
+        render();
+      }
+
       function render() {
         const u = atlas.units[unitIdx];
-        const n = u.nodes[nodeIdx];
-        nodeMeta.textContent = `${u.unitId} · ${n.id} · ${n.state} · auto-read ${n.readSeconds}s`;
-        nodeTitle.textContent = (spoilerToggle.checked && n.spoilerWarning) ? '[Spoiler hidden — click Open Context]' : n.title;
-        nodeBadge.innerHTML = badgeHtml(n.imageKind);
-        counter.textContent = `${nodeIdx + 1} / ${u.nodes.length}`;
+        const n = u.n[nodeIdx];
+        nodeMeta.textContent = `${u.id} (${u.date || 'TBD'}) · ${n.id} · ${n.s} · auto-read ${n.rs}s`;
+        nodeTitle.textContent = (spoilerToggle.checked && n.sp) ? '[Spoiler hidden — click Open Context]' : n.t;
+        nodeBadge.innerHTML = badgeHtml(n.ik);
+        counter.textContent = `${nodeIdx + 1} / ${u.n.length}`;
         prevBtn.disabled = nodeIdx === 0;
-        nextBtn.disabled = nodeIdx >= u.nodes.length - 1;
-        stage.classList.toggle('blurred', spoilerToggle.checked && n.spoilerWarning && Boolean(n.image));
+        nextBtn.disabled = nodeIdx >= u.n.length - 1;
+        stage.classList.toggle('blurred', spoilerToggle.checked && n.sp && Boolean(n.img));
 
-        if (n.image) {
-          stage.innerHTML = `<img src="${n.image}" alt="${n.id}: ${n.title}" /><span class="hint">Click/Tap or Enter for context overlay</span>`;
+        if (n.img) {
+          stage.innerHTML = `<img src="${n.img}" alt="${n.id}: ${n.t}" /><span class="hint">Click/Tap or Enter for context overlay</span>`;
         } else {
-          stage.innerHTML = `<div class="placeholder"><strong>${n.imageKind.replace(/_/g, ' ')}</strong>${n.title}<br/><br/>No canonical artwork promoted yet. Rights: UNVERIFIED · Approval: NONE.</div><span class="hint">Click/Tap or Enter for context overlay</span>`;
+          stage.innerHTML = `<div class="placeholder"><strong>${n.ik.replace(/_/g, ' ')}</strong>${n.t}<br/><br/>Queue: ${n.s} · Rights: UNVERIFIED · Approval: NONE.</div><span class="hint">Click/Tap or Enter for context overlay</span>`;
         }
 
+        // 3-panel slots
+        slotRow.innerHTML = n.ps.map(([ph, st]) => {
+          const filled = st !== 'UNBUILT_OR_RESTRICTED';
+          return `<span class="slot ${filled ? 'filled' : ''}">${ph}: ${st}</span>`;
+        }).join('');
+
+        // Causal links
+        const linkParts = [];
+        n.in.slice(0, 4).forEach(l => linkParts.push(`<button type="button" class="pill" data-jump="${l.from}">← ${l.from} (${l.rel})</button>`));
+        n.out.slice(0, 4).forEach(l => linkParts.push(`<button type="button" class="pill" data-jump="${l.to}">${l.to} (${l.rel}) →</button>`));
+        linksRow.innerHTML = linkParts.length ? `<span class="sub">Links:</span> ${linkParts.join('')}` : '<span class="sub">Links: none recorded</span>';
+        linksRow.querySelectorAll('[data-jump]').forEach(btn => { btn.onclick = () => jumpTo(btn.dataset.jump); });
+
+        // Event strip
         strip.innerHTML = '';
-        u.nodes.forEach((item, i) => {
+        u.n.forEach((item, i) => {
           const b = document.createElement('button');
           b.type = 'button';
           b.className = 'pill' + (i === nodeIdx ? ' active' : '');
@@ -218,50 +280,51 @@
           strip.appendChild(b);
         });
 
-        startTimer(n.readSeconds);
+        startTimer(n.rs);
       }
 
       function openContext() {
         stopTimer();
         const u = atlas.units[unitIdx];
-        const n = u.nodes[nodeIdx];
-        document.getElementById('ovTitle').textContent = `${n.id} — ${n.title}`;
-        document.getElementById('ovBadges').innerHTML = badgeHtml(n.imageKind);
-        document.getElementById('ovSummary').textContent = n.contextSummary;
-        document.getElementById('ovMeta').textContent = `unit=${u.unitId} | certainty=${n.certainty} | sourceDetailSha256=${n.sourceDetailSha256 || 'NONE'}`;
-        document.getElementById('ovLink').innerHTML = n.sourceUrl ? `Source: <a href="${n.sourceUrl}" target="_blank" rel="noreferrer">${n.sourceUrl}</a>` : 'Source: UNRELEASED / UNVERIFIED';
+        const n = u.n[nodeIdx];
+        document.getElementById('ovTitle').textContent = `${n.id} — ${n.t}`;
+        document.getElementById('ovBadges').innerHTML = badgeHtml(n.ik);
+        document.getElementById('ovObs').textContent = n.obs || `${u.title} (${u.date || 'TBD'}) — ${n.t}. Queue state: ${n.s}.`;
+        document.getElementById('ovLoc').textContent = n.loc ? `Location (${n.ls || 'UNKNOWN'}): ${n.loc}` : '';
+        document.getElementById('ovMeta').textContent = `unit=${u.id} | state=${n.s} | indepShots=${n.ind} | sourceSha=${n.h || 'NONE'} | rights=UNVERIFIED | approval=NONE`;
+        document.getElementById('ovLink').innerHTML = n.u ? `Source: <a href="${n.u}" target="_blank" rel="noreferrer">${n.u}</a>` : 'Source: UNRELEASED / UNVERIFIED';
         overlay.showModal();
       }
 
+      unitSearch.oninput = () => populateUnits(unitSearch.value);
       unitSelect.onchange = () => { unitIdx = Number(unitSelect.value); nodeIdx = 0; render(); };
       prevBtn.onclick = () => { if (nodeIdx > 0) { nodeIdx--; render(); } };
-      nextBtn.onclick = () => { const u = atlas.units[unitIdx]; if (nodeIdx < u.nodes.length - 1) { nodeIdx++; render(); } };
+      nextBtn.onclick = () => { const u = atlas.units[unitIdx]; if (nodeIdx < u.n.length - 1) { nodeIdx++; render(); } };
       stage.onclick = openContext;
       contextBtn.onclick = openContext;
       document.getElementById('ovClose').onclick = () => { overlay.close(); render(); };
       document.getElementById('ovNext').onclick = () => {
         overlay.close();
         const u = atlas.units[unitIdx];
-        if (nodeIdx < u.nodes.length - 1) nodeIdx++;
+        if (nodeIdx < u.n.length - 1) nodeIdx++;
         render();
       };
       spoilerToggle.onchange = render;
       autoBtn.onclick = () => {
         autoOn = !autoOn;
-        autoBtn.textContent = reducedMotion ? 'Auto-advance: Reduced Motion' : `Auto-advance: ${autoOn ? 'On' : 'Off'}`;
+        autoBtn.textContent = reducedMotion ? 'Auto: Reduced Motion' : `Auto: ${autoOn ? 'On' : 'Off'}`;
         autoBtn.setAttribute('aria-pressed', String(autoOn));
         render();
       };
       document.addEventListener('keydown', (e) => {
-        if (overlay.open) {
-          if (e.key === 'Escape') { overlay.close(); render(); }
-          return;
-        }
+        if (overlay.open) { if (e.key === 'Escape') { overlay.close(); render(); } return; }
+        if (e.target === unitSearch) return;
         if (e.key === 'ArrowRight') nextBtn.click();
         else if (e.key === 'ArrowLeft') prevBtn.click();
         else if (e.key === 'Enter' && document.activeElement === stage) openContext();
       });
 
+      populateUnits('');
       render();
     })();
   </script>

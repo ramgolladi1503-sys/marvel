@@ -1,0 +1,41 @@
+# Loreverse R16 — Master Continuity Handoff
+
+- **Repository:** `ramgolladi1503-sys/marvel`
+- **Branch:** `preprod/visual-wave-09-20261217`
+- **Product North Star:** Complete, source-grounded, visually coherent interactive Marvel story atlas (*Iron Man* → verified published canon, with honest `UNRELEASED_UNVERIFIED` placeholder for *Avengers: Doomsday*). Not a film production.
+- **Rights / Release Status:** `rights: UNVERIFIED` | `approval: NONE` | No public deployment.
+
+## Current Verified Corpus Metrics
+- **Sourced story/title units:** `205` (+ `1` `UNRELEASED_UNVERIFIED` *Avengers: Doomsday* placeholder)
+- **Canonical events / scenes:** `2,139`
+- **Target 3-slot `panelSlots`:** `6,417` (`2,139 × 3`: `establish` / `approach` / `hold`)
+  - `HELD_CROP`: `2,635` | `HELD_STILL`: `47` | `HELD_DISTINCT_SHOT`: `60` | `UNBUILT_OR_RESTRICTED`: `3,675`
+- **Verified provisional event anchors:** `815 / 2,139` (`1,324` unanchored; `0` eligible unheld existing-art remaining)
+- **Active panel associations:** `2,742`
+- **Independent shot panels / events:** `60 / 35` (`70` records in `shot-studies.json`)
+- **Causal / story links:** `1,383` (`1,588` events connected)
+- **Visual observations:** `815`
+- **Current image-generator quota state:** `HTTP 429 RESOURCE_EXHAUSTED` on built-in `generate_image` (Nano Banana) — resets **`3h59m54s` from `2026-12-24T22:14:52Z` (~`2026-12-25T02:15Z`)**. Do not retry or bypass before reset.
+- **Unresolved holds / blocks:** `49` `GENERATION_HOLD` + `39` `GENERATION_OR_EDITORIAL_HOLD` + `46` `EDITORIAL_REPAIR_REQUIRED` + `1` `SOURCE_CLARIFICATION_HOLD` (`w33-s3`)
+- **Staged pilot candidates awaiting founder visual approval:** `9` (`6` anchors + `3` independent shots in `LOREVERSE_RELEASE_01/pilot-promotion-manifest-r16.json`); `1` rejected (`w44.6-2/shot2`, `INCOHERENT_GEOGRAPHY`).
+
+## Working Local Previews
+- **Full 205-unit Interactive Story Atlas:** `LOREVERSE_RELEASE_01/story-atlas-prototype.html` (powered by `LOREVERSE_RELEASE_01/story-atlas-data.json`, `0` missing images)
+- **Pilot Side-by-Side Approval Surface:** `LOREVERSE_RELEASE_01/pilot-storyboard-w41.1-w44.6.html`
+- **Reconciliation Ledger:** `LOREVERSE_RELEASE_01/universe-reconciliation-r16.json`
+
+## Local Serve Command
+```bash
+python3 -m http.server 8767 --bind 127.0.0.1
+```
+Open: `http://127.0.0.1:8767/LOREVERSE_RELEASE_01/story-atlas-prototype.html`
+
+## Exact Next Autonomous Actions
+1. **Founder approval gate (consolidated):** Approve or exclude the `9` staged pilot candidates at `pilot-storyboard-w41.1-w44.6.html`, and decide whether to adopt the delegated batched provisional approval policy in `universe-reconciliation-r16.json`.
+2. **Next generation wave (when built-in Nano Banana quota is clear):** Work through `w49.1` (*Loki S2E01*: `w49.1-1`, `w49.1-5`, `w49.1-6`, `w49.1-7`), `w45.1` (*She-Hulk S1E01*: `w45.1-1`, `w45.1-2`, `w45.1-6`), and `w44.6-2/shot2` corrected doorway retry.
+3. **Zero-cost non-generation work (always available even during 429):** Editorial/source repair on the `46` `EDITORIAL_REPAIR_REQUIRED` events + `w33-s3`, and enriching `contextSummary` / location continuity (`1,486` unresolved events in `data/R7_geography.json`).
+
+## Resume Verification Command
+```bash
+git status -sb && git rev-parse HEAD && git ls-remote origin refs/heads/preprod/visual-wave-09-20261217 && df -h /System/Volumes/Data
+```
