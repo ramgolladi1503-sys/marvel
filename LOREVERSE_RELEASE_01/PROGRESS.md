@@ -1082,3 +1082,14 @@ A two-prompt parallel generation call for `w23-8` and `w49.4-5` returned an outp
   - Verified `0` missing image references.
 - Quota probe (`w49.1-1`) via built-in `generate_image` (Nano Banana) returned `HTTP 429 RESOURCE_EXHAUSTED` (reset `3h59m54s` from `2026-12-24T22:14:52Z`). Not retried.
 - Added `MASTER_CONTINUITY_HANDOFF.md` at repo root with exact metrics, local serve command, quota reset window, and next autonomous actions.
+
+
+## R16 Editorial Repair Audit & Full 2,139-Event Enrichment · 2026-12-24T22:19:00Z
+
+- Created `LOREVERSE_RELEASE_01/editorial-repair-audit-r16.json` auditing all **`47`** editorial/source repair items (`46` `EDITORIAL_REPAIR_REQUIRED` + `1` `SOURCE_CLARIFICATION_HOLD` `w33-s3`).
+- Enriched all **`2,139`** events in `LOREVERSE_RELEASE_01/story-atlas-data.json` (`1.47 MB`):
+  - Canonical unit roles/characters: **`2,139 / 2,139`** events (no actor names/likenesses).
+  - Before/After causal chain context (`pt`/`nt`) and explicit `certainty` tag on every event.
+  - Explicit `panelSlotPlans` classifying all **`6,417`** `panelSlots` (`HELD_CROP: 2,635`, `HELD_STILL: 47`, `HELD_DISTINCT_SHOT: 60`, `NEEDS_NEW_ANCHOR_ART: 923`, `BLOCKED_HOLD_OR_EDITORIAL: 257`, `OPTIONAL_COMPLEMENT_OR_REUSE: 2,495`) — zero silent blank slots.
+- Updated `LOREVERSE_RELEASE_01/story-atlas-prototype.html` overlay to display Before → After chain, canonical unit roles, hold/editorial notes, and certainty tag.
+- Zero image generations attempted during active `HTTP 429` cooldown (resets ~`2026-12-25T02:15Z`).

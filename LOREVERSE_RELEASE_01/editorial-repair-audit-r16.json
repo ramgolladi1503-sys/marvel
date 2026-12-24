@@ -1,0 +1,644 @@
+{
+  "reportId": "R16-EDITORIAL-REPAIR-AND-SOURCE-AUDIT",
+  "generatedAtUtc": "2026-12-24T22:17:38Z",
+  "sourceRevision": "0ffa28a8d61a26311ef36650c8dd014c889f8b87",
+  "totalItems": 47,
+  "byState": {
+    "EDITORIAL_REPAIR_REQUIRED": 46,
+    "SOURCE_CLARIFICATION_HOLD": 1
+  },
+  "items": [
+    {
+      "eventId": "w10-6",
+      "state": "EDITORIAL_REPAIR_REQUIRED",
+      "sourceDetail": "The Stone devastates his collection",
+      "sourceDetailSha256": "6d434853c2ed863c5b39c5def865b79e9ef3a04277c4179ba766d9e6591afc7d",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_(film)#Plot",
+      "linkedArtworkCount": 1,
+      "blockers": [
+        "SOURCE_AND_RIGHTS_REVIEW"
+      ],
+      "holdReason": "The existing candidate has a final recorded visual hold. Do not reopen it or generate an alternate without new evidence or an explicit editorial decision; this state is a hold, not generation authorization.",
+      "recommendedAction": "Review event-level source/editorial phrasing and confirm safe, visually depictable non-generic staging before clearing hold."
+    },
+    {
+      "eventId": "w14-s3",
+      "state": "EDITORIAL_REPAIR_REQUIRED",
+      "sourceDetail": "Wong guards restricted books",
+      "sourceDetailSha256": "35f06e5a715e19d1aa631ee2209bc260bcda44c61d1bf61b2eae5a5a3612fe61",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Doctor_Strange_(2016_film)#Plot",
+      "linkedArtworkCount": 1,
+      "blockers": [
+        "SOURCE_AND_RIGHTS_REVIEW"
+      ],
+      "holdReason": "A reader in the library does not visibly guard restricted books.",
+      "recommendedAction": "Review event-level source/editorial phrasing and confirm safe, visually depictable non-generic staging before clearing hold."
+    },
+    {
+      "eventId": "w18-11",
+      "state": "EDITORIAL_REPAIR_REQUIRED",
+      "sourceDetail": "Wakanda opens outreach",
+      "sourceDetailSha256": "b944709d3f1e7898a961657091667620db13c9582314590fed42bd37d80b068a",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Black_Panther_(film)#Plot",
+      "linkedArtworkCount": 1,
+      "blockers": [
+        "SOURCE_AND_RIGHTS_REVIEW"
+      ],
+      "holdReason": "A meeting is depicted; the opening of outreach is not visually established.",
+      "recommendedAction": "Review event-level source/editorial phrasing and confirm safe, visually depictable non-generic staging before clearing hold."
+    },
+    {
+      "eventId": "w19-6",
+      "state": "EDITORIAL_REPAIR_REQUIRED",
+      "sourceDetail": "Thanos sacrifices her",
+      "sourceDetailSha256": "8e27c723ae210e71c52d8accbb6c110619b430616f634cc953c0c8be2fac57f1",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Avengers:_Infinity_War#Plot",
+      "linkedArtworkCount": 1,
+      "blockers": [
+        "SOURCE_AND_RIGHTS_REVIEW"
+      ],
+      "holdReason": "The existing candidate has a final recorded visual hold. Do not reopen it or generate an alternate without new evidence or an explicit editorial decision; this state is a hold, not generation authorization.",
+      "recommendedAction": "Review event-level source/editorial phrasing and confirm safe, visually depictable non-generic staging before clearing hold."
+    },
+    {
+      "eventId": "w20-3",
+      "state": "EDITORIAL_REPAIR_REQUIRED",
+      "sourceDetail": "Ava steals the lab",
+      "sourceDetailSha256": "3b77ffc8c505ef7a0290943b7febd0bbaa05c492aa316650231f74004fd6b1ee",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ant-Man_and_the_Wasp#Plot",
+      "linkedArtworkCount": 1,
+      "blockers": [
+        "EXCLUDED_OR_UNVERIFIED_ART",
+        "SOURCE_AND_RIGHTS_REVIEW"
+      ],
+      "holdReason": "The existing candidate has a final recorded visual hold. Do not reopen it or generate an alternate without new evidence or an explicit editorial decision; this state is a hold, not generation authorization.",
+      "recommendedAction": "Review event-level source/editorial phrasing and confirm safe, visually depictable non-generic staging before clearing hold."
+    },
+    {
+      "eventId": "w21-s6",
+      "state": "EDITORIAL_REPAIR_REQUIRED",
+      "sourceDetail": "Goose swallows the cube",
+      "sourceDetailSha256": "04159f878f2b2562f8446d487c28974d8c6f1a0ade19c4c063fb666015cc5f71",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Captain_Marvel_(film)#Plot",
+      "linkedArtworkCount": 1,
+      "blockers": [
+        "EXCLUDED_OR_UNVERIFIED_ART",
+        "SOURCE_AND_RIGHTS_REVIEW"
+      ],
+      "holdReason": "The existing candidate has a final recorded visual hold. Do not reopen it or generate an alternate without new evidence or an explicit editorial decision; this state is a hold, not generation authorization.",
+      "recommendedAction": "Review event-level source/editorial phrasing and confirm safe, visually depictable non-generic staging before clearing hold."
+    },
+    {
+      "eventId": "w22-s1",
+      "state": "EDITORIAL_REPAIR_REQUIRED",
+      "sourceDetail": "Clint loses his family",
+      "sourceDetailSha256": "e8ced03553aa446f58132393d3d8527bd507e5e6a5408ad240a358ff071739a3",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Avengers:_Endgame#Plot",
+      "linkedArtworkCount": 1,
+      "blockers": [
+        "EXCLUDED_OR_UNVERIFIED_ART",
+        "VISUAL_REVIEW_SKIPPED",
+        "SOURCE_AND_RIGHTS_REVIEW"
+      ],
+      "holdReason": "The empty picnic table suggests aftermath; the family loss is not distinctly shown.",
+      "recommendedAction": "Review event-level source/editorial phrasing and confirm safe, visually depictable non-generic staging before clearing hold."
+    },
+    {
+      "eventId": "w23-s1",
+      "state": "EDITORIAL_REPAIR_REQUIRED",
+      "sourceDetail": "A memorial video marks the Blip",
+      "sourceDetailSha256": "0ffc019742ddb9c3956192df2e2a108b73b40a902f4a30945b7291286022ab7a",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Spider-Man:_Far_From_Home#Plot",
+      "linkedArtworkCount": 1,
+      "blockers": [
+        "SOURCE_AND_RIGHTS_REVIEW"
+      ],
+      "holdReason": "The screen shows an abstract sky. The memorial content is not established.",
+      "recommendedAction": "Review event-level source/editorial phrasing and confirm safe, visually depictable non-generic staging before clearing hold."
+    },
+    {
+      "eventId": "w23-s4",
+      "state": "EDITORIAL_REPAIR_REQUIRED",
+      "sourceDetail": "Beck drops his performance",
+      "sourceDetailSha256": "6e3c993c11911aab2248133b5ecbf263dec80695a7f21fe3c387ace40fa69e5f",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Spider-Man:_Far_From_Home#Plot",
+      "linkedArtworkCount": 1,
+      "blockers": [
+        "SOURCE_AND_RIGHTS_REVIEW"
+      ],
+      "holdReason": "The existing candidate has a final recorded visual hold. Do not reopen it or generate an alternate without new evidence or an explicit editorial decision; this state is a hold, not generation authorization.",
+      "recommendedAction": "Review event-level source/editorial phrasing and confirm safe, visually depictable non-generic staging before clearing hold."
+    },
+    {
+      "eventId": "w24-s2",
+      "state": "EDITORIAL_REPAIR_REQUIRED",
+      "sourceDetail": "Natasha repeats a film\u2019s dialogue",
+      "sourceDetailSha256": "93aaf4d6dd0597587424fd4ba0635915dc2b1c82c7fe023a2d397a0fe04e24d3",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Black_Widow_(2021_film)#Plot",
+      "linkedArtworkCount": 1,
+      "blockers": [
+        "SOURCE_AND_RIGHTS_REVIEW"
+      ],
+      "holdReason": "The image shows conversation but no visible cue supports the repeated film dialogue.",
+      "recommendedAction": "Review event-level source/editorial phrasing and confirm safe, visually depictable non-generic staging before clearing hold."
+    },
+    {
+      "eventId": "w25-s3",
+      "state": "EDITORIAL_REPAIR_REQUIRED",
+      "sourceDetail": "Wong helps his opponent recover",
+      "sourceDetailSha256": "be4c9f38ab0ef7cb64035fdcf277181f239f525e8497d6f7e0df02fa8dfbabc6",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Shang-Chi_and_the_Legend_of_the_Ten_Rings#Plot",
+      "linkedArtworkCount": 1,
+      "blockers": [
+        "EXCLUDED_OR_UNVERIFIED_ART",
+        "SOURCE_AND_RIGHTS_REVIEW"
+      ],
+      "holdReason": "The existing candidate has a final recorded visual hold. Do not reopen it or generate an alternate without new evidence or an explicit editorial decision; this state is a hold, not generation authorization.",
+      "recommendedAction": "Review event-level source/editorial phrasing and confirm safe, visually depictable non-generic staging before clearing hold."
+    },
+    {
+      "eventId": "w27-s3",
+      "state": "EDITORIAL_REPAIR_REQUIRED",
+      "sourceDetail": "The visitors compare histories",
+      "sourceDetailSha256": "cb6323bea4213146d74868f7601ce8e5b899fbbebc4d94344f6a2e41f63ef45c",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Spider-Man:_No_Way_Home#Plot",
+      "linkedArtworkCount": 1,
+      "blockers": [
+        "EXCLUDED_OR_UNVERIFIED_ART",
+        "VISUAL_REVIEW_SKIPPED",
+        "SOURCE_AND_RIGHTS_REVIEW"
+      ],
+      "holdReason": "The lab conversation is visible, but the comparison of histories has no distinct visual evidence.",
+      "recommendedAction": "Review event-level source/editorial phrasing and confirm safe, visually depictable non-generic staging before clearing hold."
+    },
+    {
+      "eventId": "w27-s7",
+      "state": "EDITORIAL_REPAIR_REQUIRED",
+      "sourceDetail": "Peter puts away his prepared introduction",
+      "sourceDetailSha256": "83229c4156625bf1ee1256b949a03ed12e3a1fd4db04bd3155b395b7f0377ac6",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Spider-Man:_No_Way_Home#Plot",
+      "linkedArtworkCount": 1,
+      "blockers": [
+        "EXCLUDED_OR_UNVERIFIED_ART",
+        "SOURCE_AND_RIGHTS_REVIEW"
+      ],
+      "holdReason": "A note is visible, but putting it away is not depicted.",
+      "recommendedAction": "Review event-level source/editorial phrasing and confirm safe, visually depictable non-generic staging before clearing hold."
+    },
+    {
+      "eventId": "w28-5",
+      "state": "EDITORIAL_REPAIR_REQUIRED",
+      "sourceDetail": "Wanda attacks",
+      "sourceDetailSha256": "150731621e4a77390621d2935f5052e28426c9f3870facc9d09316c91761b673",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Doctor_Strange_in_the_Multiverse_of_Madness#Plot",
+      "linkedArtworkCount": 1,
+      "blockers": [
+        "SOURCE_AND_RIGHTS_REVIEW"
+      ],
+      "holdReason": "The existing candidate has a final recorded visual hold. Do not reopen it or generate an alternate without new evidence or an explicit editorial decision; this state is a hold, not generation authorization.",
+      "recommendedAction": "Review event-level source/editorial phrasing and confirm safe, visually depictable non-generic staging before clearing hold."
+    },
+    {
+      "eventId": "w28-s5",
+      "state": "EDITORIAL_REPAIR_REQUIRED",
+      "sourceDetail": "Black Bolt loses his mouth",
+      "sourceDetailSha256": "fc4cecceb72bf2fb4774dad44de9f0e5cc9b739cadb6e7a57e81917f17967735",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Doctor_Strange_in_the_Multiverse_of_Madness#Plot",
+      "linkedArtworkCount": 1,
+      "blockers": [
+        "SOURCE_AND_RIGHTS_REVIEW"
+      ],
+      "holdReason": "The existing candidate has a final recorded visual hold. Do not reopen it or generate an alternate without new evidence or an explicit editorial decision; this state is a hold, not generation authorization.",
+      "recommendedAction": "Review event-level source/editorial phrasing and confirm safe, visually depictable non-generic staging before clearing hold."
+    },
+    {
+      "eventId": "w31-s3",
+      "state": "EDITORIAL_REPAIR_REQUIRED",
+      "sourceDetail": "Scott understands local speech",
+      "sourceDetailSha256": "775a3280f63b93a78bd5f497264c6fe0c32e57c18122c482027b794830522088",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ant-Man_and_the_Wasp:_Quantumania#Plot",
+      "linkedArtworkCount": 1,
+      "blockers": [
+        "SOURCE_AND_RIGHTS_REVIEW"
+      ],
+      "holdReason": "A gathering is visible, but the image does not establish Scott understanding local speech.",
+      "recommendedAction": "Review event-level source/editorial phrasing and confirm safe, visually depictable non-generic staging before clearing hold."
+    },
+    {
+      "eventId": "w31-s7",
+      "state": "EDITORIAL_REPAIR_REQUIRED",
+      "sourceDetail": "Scott questions the victory",
+      "sourceDetailSha256": "cb48d90c0c3b773f50161488fec46599d7225a8c6c9a045274008d98ab43149a",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ant-Man_and_the_Wasp:_Quantumania#Plot",
+      "linkedArtworkCount": 1,
+      "blockers": [
+        "SOURCE_AND_RIGHTS_REVIEW"
+      ],
+      "holdReason": "The existing candidate has a final recorded visual hold. Do not reopen it or generate an alternate without new evidence or an explicit editorial decision; this state is a hold, not generation authorization.",
+      "recommendedAction": "Review event-level source/editorial phrasing and confirm safe, visually depictable non-generic staging before clearing hold."
+    },
+    {
+      "eventId": "w32-1",
+      "state": "EDITORIAL_REPAIR_REQUIRED",
+      "sourceDetail": "Adam attacks Knowhere",
+      "sourceDetailSha256": "b944578c33829076fedf80ff3d23f309fde4190c57e3d31cd1a064679a642267",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_Vol._3#Plot",
+      "linkedArtworkCount": 1,
+      "blockers": [
+        "SOURCE_AND_RIGHTS_REVIEW"
+      ],
+      "holdReason": "The existing candidate has a final recorded visual hold. Do not reopen it or generate an alternate without new evidence or an explicit editorial decision; this state is a hold, not generation authorization.",
+      "recommendedAction": "Review event-level source/editorial phrasing and confirm safe, visually depictable non-generic staging before clearing hold."
+    },
+    {
+      "eventId": "w33-s3",
+      "state": "SOURCE_CLARIFICATION_HOLD",
+      "sourceDetail": "The Khans confront intruders",
+      "sourceDetailSha256": "afb3d7a6483d4a0ec8c90711228328e2ad459aedd42d1a2591da182e74b0068a",
+      "sourceUrl": "https://en.wikipedia.org/wiki/The_Marvels#Plot",
+      "linkedArtworkCount": 0,
+      "blockers": [
+        "SOURCE_CLARIFICATION",
+        "EXCLUDED_OR_UNVERIFIED_ART",
+        "NO_ELIGIBLE_SCENE_ART"
+      ],
+      "holdReason": null,
+      "recommendedAction": "Clarify canonical source beat wording/reference before any art generation."
+    },
+    {
+      "eventId": "w39.5-s1",
+      "state": "EDITORIAL_REPAIR_REQUIRED",
+      "sourceDetail": "Agnes requests another take",
+      "sourceDetailSha256": "ecac1cf7194d24a6229d21548a41442f6951c592c701de77a0c9604299882e6e",
+      "sourceUrl": "https://en.wikipedia.org/wiki/WandaVision#Episodes",
+      "linkedArtworkCount": 1,
+      "blockers": [
+        "SOURCE_AND_RIGHTS_REVIEW"
+      ],
+      "holdReason": "The existing candidate has a final recorded visual hold. Do not reopen it or generate an alternate without new evidence or an explicit editorial decision; this state is a hold, not generation authorization.",
+      "recommendedAction": "Review event-level source/editorial phrasing and confirm safe, visually depictable non-generic staging before clearing hold."
+    },
+    {
+      "eventId": "w39.9-s1",
+      "state": "EDITORIAL_REPAIR_REQUIRED",
+      "sourceDetail": "Wanda reveals runes on the boundary",
+      "sourceDetailSha256": "a6e4db712e0c35fb027c82cb7af5236d19260126ea5666e41a8df321105a3bd6",
+      "sourceUrl": "https://en.wikipedia.org/wiki/WandaVision#Episodes",
+      "linkedArtworkCount": 1,
+      "blockers": [
+        "SOURCE_AND_RIGHTS_REVIEW"
+      ],
+      "holdReason": "The existing candidate has a final recorded visual hold. Do not reopen it or generate an alternate without new evidence or an explicit editorial decision; this state is a hold, not generation authorization.",
+      "recommendedAction": "Review event-level source/editorial phrasing and confirm safe, visually depictable non-generic staging before clearing hold."
+    },
+    {
+      "eventId": "w40.3-s1",
+      "state": "EDITORIAL_REPAIR_REQUIRED",
+      "sourceDetail": "A phone call breaks Sam\u2019s cover",
+      "sourceDetailSha256": "892850b146e2fa11889691688f08f98b3efc356226319b71cbb3e6ebe3e48bbd",
+      "sourceUrl": "https://en.wikipedia.org/wiki/The_Falcon_and_the_Winter_Soldier#Episodes",
+      "linkedArtworkCount": 1,
+      "blockers": [
+        "SOURCE_AND_RIGHTS_REVIEW"
+      ],
+      "holdReason": "The existing candidate has a final recorded visual hold. Do not reopen it or generate an alternate without new evidence or an explicit editorial decision; this state is a hold, not generation authorization.",
+      "recommendedAction": "Review event-level source/editorial phrasing and confirm safe, visually depictable non-generic staging before clearing hold."
+    },
+    {
+      "eventId": "w42.2-s1",
+      "state": "EDITORIAL_REPAIR_REQUIRED",
+      "sourceDetail": "Kate names the dog",
+      "sourceDetailSha256": "bb42cf54a5937bbb087b52b7b5590bd8353d39817c0a7fc5a6d62dbd5e4b5dc1",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Hawkeye_(miniseries)#Episodes",
+      "linkedArtworkCount": 1,
+      "blockers": [
+        "SOURCE_AND_RIGHTS_REVIEW"
+      ],
+      "holdReason": "Dog interaction is shown in an apartment; source location is a street.",
+      "recommendedAction": "Review event-level source/editorial phrasing and confirm safe, visually depictable non-generic staging before clearing hold."
+    },
+    {
+      "eventId": "w43.2-s1",
+      "state": "EDITORIAL_REPAIR_REQUIRED",
+      "sourceDetail": "Steven talks to his reflection",
+      "sourceDetailSha256": "1163add80b5f842e7ff8cccc58c373d4763ddd2dc7bf4ed01f55f650aecc47dc",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Moon_Knight_(miniseries)#Episodes",
+      "linkedArtworkCount": 1,
+      "blockers": [
+        "SOURCE_AND_RIGHTS_REVIEW"
+      ],
+      "holdReason": "Image shows a bathroom mirror, but the source cue is storage. Episode recap distinguishes the unanswered bathroom attempt from the later conversation in the storage sequence. https://www.laughingplace.com/w/articles/2022/04/06/tv-recap-steven-tries-to-summon-the-suit-in-second-episode-of-marvels-moon-knight-on-disney/",
+      "recommendedAction": "Review event-level source/editorial phrasing and confirm safe, visually depictable non-generic staging before clearing hold."
+    },
+    {
+      "eventId": "w44.1-s1",
+      "state": "EDITORIAL_REPAIR_REQUIRED",
+      "sourceDetail": "Kamala finds the bracelet",
+      "sourceDetailSha256": "5326b15a3e8d13900a17b668c3d1d77dfd2b0a2cbe0c469e2678a7bae153a10c",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ms._Marvel_(miniseries)#Episodes",
+      "linkedArtworkCount": 1,
+      "blockers": [
+        "SOURCE_AND_RIGHTS_REVIEW"
+      ],
+      "holdReason": "The bracelet box is visible, but the image does not establish the required attic.",
+      "recommendedAction": "Review event-level source/editorial phrasing and confirm safe, visually depictable non-generic staging before clearing hold."
+    },
+    {
+      "eventId": "w44.2-s1",
+      "state": "EDITORIAL_REPAIR_REQUIRED",
+      "sourceDetail": "Kamala speaks with Kamran",
+      "sourceDetailSha256": "6e7412d25b84c048dfb2f890841fde53214871ff8ac869494da137bb5e87bae2",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ms._Marvel_(miniseries)#Episodes",
+      "linkedArtworkCount": 1,
+      "blockers": [
+        "SOURCE_AND_RIGHTS_REVIEW"
+      ],
+      "holdReason": "The conversation is outdoors at a school; source location is a party.",
+      "recommendedAction": "Review event-level source/editorial phrasing and confirm safe, visually depictable non-generic staging before clearing hold."
+    },
+    {
+      "eventId": "w45.4-s1",
+      "state": "EDITORIAL_REPAIR_REQUIRED",
+      "sourceDetail": "Madisynn spoils a show",
+      "sourceDetailSha256": "530f7138733c3d2dae3352c8405d77e7fb987e47c801166a9c77eb2942fb5104",
+      "sourceUrl": "https://en.wikipedia.org/wiki/She-Hulk:_Attorney_at_Law#Episodes",
+      "linkedArtworkCount": 2,
+      "blockers": [
+        "SOURCE_AND_RIGHTS_REVIEW"
+      ],
+      "holdReason": "The existing candidate has a final recorded visual hold. Do not reopen it or generate an alternate without new evidence or an explicit editorial decision; this state is a hold, not generation authorization.",
+      "recommendedAction": "Review event-level source/editorial phrasing and confirm safe, visually depictable non-generic staging before clearing hold."
+    },
+    {
+      "eventId": "w5-s7",
+      "state": "EDITORIAL_REPAIR_REQUIRED",
+      "sourceDetail": "The radio broadcast gives away the deception",
+      "sourceDetailSha256": "f04aaa0253a6efc3073f75ba5ea3de0d3d43a872d44f15252def0feb524619a1",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Captain_America:_The_First_Avenger#Plot",
+      "linkedArtworkCount": 1,
+      "blockers": [
+        "SOURCE_AND_RIGHTS_REVIEW"
+      ],
+      "holdReason": "The existing candidate has a final recorded visual hold. Do not reopen it or generate an alternate without new evidence or an explicit editorial decision; this state is a hold, not generation authorization.",
+      "recommendedAction": "Review event-level source/editorial phrasing and confirm safe, visually depictable non-generic staging before clearing hold."
+    },
+    {
+      "eventId": "w51.1-s1",
+      "state": "EDITORIAL_REPAIR_REQUIRED",
+      "sourceDetail": "Young Maya loses her mother",
+      "sourceDetailSha256": "33ce05fc07e1ae36e5b957dc420d7273a0415e4c86c8e0c7703f570b1afad525",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Echo_(miniseries)#Episodes",
+      "linkedArtworkCount": 1,
+      "blockers": [
+        "SOURCE_AND_RIGHTS_REVIEW"
+      ],
+      "holdReason": "The existing candidate has a final recorded visual hold. Do not reopen it or generate an alternate without new evidence or an explicit editorial decision; this state is a hold, not generation authorization.",
+      "recommendedAction": "Review event-level source/editorial phrasing and confirm safe, visually depictable non-generic staging before clearing hold."
+    },
+    {
+      "eventId": "w51.3-s1",
+      "state": "EDITORIAL_REPAIR_REQUIRED",
+      "sourceDetail": "Bonnie discovers her cousin",
+      "sourceDetailSha256": "7395b68032d02b8409c936b44474ae1a39a04f653f3e76210f752e7583209bf8",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Echo_(miniseries)#Episodes",
+      "linkedArtworkCount": 1,
+      "blockers": [
+        "SOURCE_AND_RIGHTS_REVIEW"
+      ],
+      "holdReason": "The existing candidate has a final recorded visual hold. Do not reopen it or generate an alternate without new evidence or an explicit editorial decision; this state is a hold, not generation authorization.",
+      "recommendedAction": "Review event-level source/editorial phrasing and confirm safe, visually depictable non-generic staging before clearing hold."
+    },
+    {
+      "eventId": "w52.5-s1",
+      "state": "EDITORIAL_REPAIR_REQUIRED",
+      "sourceDetail": "The board spells a name",
+      "sourceDetailSha256": "96bb7d2d4bb5e291b7c8d5e2b1c9119906842ca14711a1c175456829a63b3e51",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Agatha_All_Along_(miniseries)#Episodes",
+      "linkedArtworkCount": 1,
+      "blockers": [
+        "SOURCE_AND_RIGHTS_REVIEW"
+      ],
+      "holdReason": "The existing candidate has a final recorded visual hold. Do not reopen it or generate an alternate without new evidence or an explicit editorial decision; this state is a hold, not generation authorization.",
+      "recommendedAction": "Review event-level source/editorial phrasing and confirm safe, visually depictable non-generic staging before clearing hold."
+    },
+    {
+      "eventId": "w52.8-s1",
+      "state": "EDITORIAL_REPAIR_REQUIRED",
+      "sourceDetail": "Agatha plants a seed",
+      "sourceDetailSha256": "143480f667fa48cc87da75a41d0a4e75b77787eaba33c0be2fac28dd42ccd7b8",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Agatha_All_Along_(miniseries)#Episodes",
+      "linkedArtworkCount": 1,
+      "blockers": [
+        "EXCLUDED_OR_UNVERIFIED_ART",
+        "VISUAL_REVIEW_SKIPPED",
+        "SOURCE_AND_RIGHTS_REVIEW"
+      ],
+      "holdReason": "The seed is held in a locket beside soil; planting is absent.",
+      "recommendedAction": "Review event-level source/editorial phrasing and confirm safe, visually depictable non-generic staging before clearing hold."
+    },
+    {
+      "eventId": "w54.6-s1",
+      "state": "EDITORIAL_REPAIR_REQUIRED",
+      "sourceDetail": "Parker asks for a stronger spell",
+      "sourceDetailSha256": "ab7c921b03ecf089d4f444da1cc0ba972b73bb86ee0616bae53cbb5f9f558fde",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ironheart_(miniseries)#Episodes",
+      "linkedArtworkCount": 1,
+      "blockers": [
+        "SOURCE_AND_RIGHTS_REVIEW"
+      ],
+      "holdReason": "The existing candidate has a final recorded visual hold. Do not reopen it or generate an alternate without new evidence or an explicit editorial decision; this state is a hold, not generation authorization.",
+      "recommendedAction": "Review event-level source/editorial phrasing and confirm safe, visually depictable non-generic staging before clearing hold."
+    },
+    {
+      "eventId": "w60-s5",
+      "state": "EDITORIAL_REPAIR_REQUIRED",
+      "sourceDetail": "A chess piece trembles",
+      "sourceDetailSha256": "cd8f0d87d62733b1e70a9ca1d3f7444f5872faf8cfaa0ef07e316d8a0d6ed74f",
+      "sourceUrl": "https://en.wikipedia.org/wiki/X-Men:_The_Last_Stand#Plot",
+      "linkedArtworkCount": 1,
+      "blockers": [
+        "EXCLUDED_OR_UNVERIFIED_ART",
+        "VISUAL_REVIEW_SKIPPED",
+        "SOURCE_AND_RIGHTS_REVIEW"
+      ],
+      "holdReason": "The chess pieces are static; the tremble is not visible.",
+      "recommendedAction": "Review event-level source/editorial phrasing and confirm safe, visually depictable non-generic staging before clearing hold."
+    },
+    {
+      "eventId": "w65-s2",
+      "state": "EDITORIAL_REPAIR_REQUIRED",
+      "sourceDetail": "Peter breaks a backboard",
+      "sourceDetailSha256": "fce3fc250ca953b8577280fc4fc77a654ecf47e67d671ec7366f30fcb85b5bd5",
+      "sourceUrl": "https://en.wikipedia.org/wiki/The_Amazing_Spider-Man_(film)#Plot",
+      "linkedArtworkCount": 1,
+      "blockers": [
+        "EXCLUDED_OR_UNVERIFIED_ART",
+        "VISUAL_REVIEW_SKIPPED",
+        "SOURCE_AND_RIGHTS_REVIEW"
+      ],
+      "holdReason": "The hoop and backboard remain intact; the break is absent.",
+      "recommendedAction": "Review event-level source/editorial phrasing and confirm safe, visually depictable non-generic staging before clearing hold."
+    },
+    {
+      "eventId": "w69-s2",
+      "state": "EDITORIAL_REPAIR_REQUIRED",
+      "sourceDetail": "Franklin notices Reed\u2019s work",
+      "sourceDetailSha256": "daf07d0744fb9e89f117240fb1e681758f57c62992d8cecf5109020895cc618d",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Fantastic_Four_(2015_film)#Plot",
+      "linkedArtworkCount": 1,
+      "blockers": [
+        "SOURCE_AND_RIGHTS_REVIEW"
+      ],
+      "holdReason": "The existing candidate has a final recorded visual hold. Do not reopen it or generate an alternate without new evidence or an explicit editorial decision; this state is a hold, not generation authorization.",
+      "recommendedAction": "Review event-level source/editorial phrasing and confirm safe, visually depictable non-generic staging before clearing hold."
+    },
+    {
+      "eventId": "w72-s3",
+      "state": "EDITORIAL_REPAIR_REQUIRED",
+      "sourceDetail": "Logan fights through a seizure",
+      "sourceDetailSha256": "440a6a1c4240713c0b25da0e672ef327a2415ce82ba9ed4622cb4b87d0d3c559",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Logan_(film)#Plot",
+      "linkedArtworkCount": 1,
+      "blockers": [
+        "SOURCE_AND_RIGHTS_REVIEW"
+      ],
+      "holdReason": "The existing candidate has a final recorded visual hold. Do not reopen it or generate an alternate without new evidence or an explicit editorial decision; this state is a hold, not generation authorization.",
+      "recommendedAction": "Review event-level source/editorial phrasing and confirm safe, visually depictable non-generic staging before clearing hold."
+    },
+    {
+      "eventId": "w72-s5",
+      "state": "EDITORIAL_REPAIR_REQUIRED",
+      "sourceDetail": "Laura turns the cross",
+      "sourceDetailSha256": "1f6d3c94d366e5b619be867713392f62f817195b3018ff8c24aca7f6c6c68ce3",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Logan_(film)#Plot",
+      "linkedArtworkCount": 1,
+      "blockers": [
+        "EXCLUDED_OR_UNVERIFIED_ART",
+        "VISUAL_REVIEW_SKIPPED",
+        "SOURCE_AND_RIGHTS_REVIEW",
+        "PANEL_ASSOCIATION_GAP"
+      ],
+      "holdReason": "The marker lies flat on the mound. The intended turning of the grave marker into an X needs editorial review.",
+      "recommendedAction": "Review event-level source/editorial phrasing and confirm safe, visually depictable non-generic staging before clearing hold."
+    },
+    {
+      "eventId": "w73-s1",
+      "state": "EDITORIAL_REPAIR_REQUIRED",
+      "sourceDetail": "Vanessa discusses children",
+      "sourceDetailSha256": "9e05d01ed75d862be1c922976cb9272adfb53ee6e0661e3f6e95b347a39f1f29",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Deadpool_2#Plot",
+      "linkedArtworkCount": 1,
+      "blockers": [
+        "SOURCE_AND_RIGHTS_REVIEW"
+      ],
+      "holdReason": "The couple talk, but no visual cue establishes the subject of children.",
+      "recommendedAction": "Review event-level source/editorial phrasing and confirm safe, visually depictable non-generic staging before clearing hold."
+    },
+    {
+      "eventId": "w78-s3",
+      "state": "EDITORIAL_REPAIR_REQUIRED",
+      "sourceDetail": "Olivia reveals her identity",
+      "sourceDetailSha256": "0e7e83c68186c29b11188c785d9e1bb816e08eaa93d8f8848cf36770f2d727d8",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Spider-Man:_Into_the_Spider-Verse#Plot",
+      "linkedArtworkCount": 1,
+      "blockers": [
+        "SOURCE_AND_RIGHTS_REVIEW"
+      ],
+      "holdReason": "The existing candidate has a final recorded visual hold. Do not reopen it or generate an alternate without new evidence or an explicit editorial decision; this state is a hold, not generation authorization.",
+      "recommendedAction": "Review event-level source/editorial phrasing and confirm safe, visually depictable non-generic staging before clearing hold."
+    },
+    {
+      "eventId": "w81-s5",
+      "state": "EDITORIAL_REPAIR_REQUIRED",
+      "sourceDetail": "Frank remembers Lisa",
+      "sourceDetailSha256": "0b0c40c440a3437f8a16dbb69b67b4c3abe65f3fbb03d14da2b566be50693807",
+      "sourceUrl": "https://en.wikipedia.org/wiki/The_Punisher:_One_Last_Kill#Plot",
+      "linkedArtworkCount": 1,
+      "blockers": [
+        "EXCLUDED_OR_UNVERIFIED_ART",
+        "VISUAL_REVIEW_SKIPPED",
+        "SOURCE_AND_RIGHTS_REVIEW"
+      ],
+      "holdReason": "The grave and rose do not establish the source-specific memory.",
+      "recommendedAction": "Review event-level source/editorial phrasing and confirm safe, visually depictable non-generic staging before clearing hold."
+    },
+    {
+      "eventId": "w82.3-s1",
+      "state": "EDITORIAL_REPAIR_REQUIRED",
+      "sourceDetail": "The programs remember JARVIS",
+      "sourceDetailSha256": "c1d2358504fd9091164f25852fd02193de8e3ec74912befc9a1855d288d782dc",
+      "sourceUrl": "https://en.wikipedia.org/wiki/VisionQuest#Episodes",
+      "linkedArtworkCount": 1,
+      "blockers": [
+        "SOURCE_AND_RIGHTS_REVIEW"
+      ],
+      "holdReason": "The existing candidate has a final recorded visual hold. Do not reopen it or generate an alternate without new evidence or an explicit editorial decision; this state is a hold, not generation authorization.",
+      "recommendedAction": "Review event-level source/editorial phrasing and confirm safe, visually depictable non-generic staging before clearing hold."
+    },
+    {
+      "eventId": "w82.4-s1",
+      "state": "EDITORIAL_REPAIR_REQUIRED",
+      "sourceDetail": "Vision tells Tommy about JIM",
+      "sourceDetailSha256": "1a8a6be74522ac51b938d372611f4f6fec1c793a617783551744bd29aab678c1",
+      "sourceUrl": "https://en.wikipedia.org/wiki/VisionQuest#Episodes",
+      "linkedArtworkCount": 1,
+      "blockers": [
+        "SOURCE_AND_RIGHTS_REVIEW"
+      ],
+      "holdReason": "The existing candidate has a final recorded visual hold. Do not reopen it or generate an alternate without new evidence or an explicit editorial decision; this state is a hold, not generation authorization.",
+      "recommendedAction": "Review event-level source/editorial phrasing and confirm safe, visually depictable non-generic staging before clearing hold."
+    },
+    {
+      "eventId": "w9-s6",
+      "state": "EDITORIAL_REPAIR_REQUIRED",
+      "sourceDetail": "Technicians erase Bucky\u2019s memories",
+      "sourceDetailSha256": "b82f4949ed449f7ab422cc5559f6db10e6cfd6170d7ecc2281bbdb0048f3230a",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Captain_America:_The_Winter_Soldier#Plot",
+      "linkedArtworkCount": 1,
+      "blockers": [
+        "SOURCE_AND_RIGHTS_REVIEW"
+      ],
+      "holdReason": "The existing candidate has a final recorded visual hold. Do not reopen it or generate an alternate without new evidence or an explicit editorial decision; this state is a hold, not generation authorization.",
+      "recommendedAction": "Review event-level source/editorial phrasing and confirm safe, visually depictable non-generic staging before clearing hold."
+    },
+    {
+      "eventId": "what1.3-s1",
+      "state": "EDITORIAL_REPAIR_REQUIRED",
+      "sourceDetail": "Clint fails to respond",
+      "sourceDetailSha256": "f906e25b60b582518f5e304be07da09429fc73bb127c5cd779a26e45289c5a10",
+      "sourceUrl": "https://en.wikipedia.org/wiki/What_If...%3F_season_1#Episodes",
+      "linkedArtworkCount": 1,
+      "blockers": [
+        "SOURCE_AND_RIGHTS_REVIEW"
+      ],
+      "holdReason": "The existing candidate has a final recorded visual hold. Do not reopen it or generate an alternate without new evidence or an explicit editorial decision; this state is a hold, not generation authorization.",
+      "recommendedAction": "Review event-level source/editorial phrasing and confirm safe, visually depictable non-generic staging before clearing hold."
+    },
+    {
+      "eventId": "what1.5-s1",
+      "state": "EDITORIAL_REPAIR_REQUIRED",
+      "sourceDetail": "Scott survives as a head",
+      "sourceDetailSha256": "951af60204258a7332dacef5d947ab41070e12419e40440b2fb416ed4d9c386b",
+      "sourceUrl": "https://en.wikipedia.org/wiki/What_If...%3F_season_1#Episodes",
+      "linkedArtworkCount": 1,
+      "blockers": [
+        "SOURCE_AND_RIGHTS_REVIEW"
+      ],
+      "holdReason": "The existing candidate has a final recorded visual hold. Do not reopen it or generate an alternate without new evidence or an explicit editorial decision; this state is a hold, not generation authorization.",
+      "recommendedAction": "Review event-level source/editorial phrasing and confirm safe, visually depictable non-generic staging before clearing hold."
+    },
+    {
+      "eventId": "what3.5-s1",
+      "state": "EDITORIAL_REPAIR_REQUIRED",
+      "sourceDetail": "Riri hears encouragement",
+      "sourceDetailSha256": "b0ad500835e7f4e46ee53514d0de07862ce7a8ea2df3dbb8b069b953c7be42c3",
+      "sourceUrl": "https://en.wikipedia.org/wiki/What_If...%3F_season_3#Episodes",
+      "linkedArtworkCount": 1,
+      "blockers": [
+        "SOURCE_AND_RIGHTS_REVIEW"
+      ],
+      "holdReason": "The existing candidate has a final recorded visual hold. Do not reopen it or generate an alternate without new evidence or an explicit editorial decision; this state is a hold, not generation authorization.",
+      "recommendedAction": "Review event-level source/editorial phrasing and confirm safe, visually depictable non-generic staging before clearing hold."
+    }
+  ]
+}

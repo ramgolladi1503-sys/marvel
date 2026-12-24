@@ -120,6 +120,9 @@
     <h3 id="ovTitle"></h3>
     <div id="ovBadges"></div>
     <p id="ovObs"></p>
+    <p id="ovChain" class="sub"></p>
+    <p id="ovChars" class="sub"></p>
+    <p id="ovHold" class="sub" style="color: #fca5a5;"></p>
     <p id="ovLoc" class="sub"></p>
     <p class="kv" id="ovMeta"></p>
     <p class="sub" id="ovLink"></p>
@@ -258,7 +261,7 @@
 
         // 3-panel slots
         slotRow.innerHTML = n.ps.map(([ph, st]) => {
-          const filled = st !== 'UNBUILT_OR_RESTRICTED';
+          const filled = st === 'HELD_CROP' || st === 'HELD_STILL' || st === 'HELD_DISTINCT_SHOT';
           return `<span class="slot ${filled ? 'filled' : ''}">${ph}: ${st}</span>`;
         }).join('');
 
@@ -290,8 +293,14 @@
         document.getElementById('ovTitle').textContent = `${n.id} — ${n.t}`;
         document.getElementById('ovBadges').innerHTML = badgeHtml(n.ik);
         document.getElementById('ovObs').textContent = n.obs || `${u.title} (${u.date || 'TBD'}) — ${n.t}. Queue state: ${n.s}.`;
+        const chain = [];
+        if (n.pt) chain.push(`Before: ${n.pt}`);
+        if (n.nt) chain.push(`After: ${n.nt}`);
+        document.getElementById('ovChain').textContent = chain.join('  →  ');
+        document.getElementById('ovChars').textContent = (u.ch && u.ch.length) ? `Unit cast (canonical roles): ${u.ch.join(', ')}` : '';
+        document.getElementById('ovHold').textContent = n.hn ? `Hold/Editorial note: ${n.hn}` : '';
         document.getElementById('ovLoc').textContent = n.loc ? `Location (${n.ls || 'UNKNOWN'}): ${n.loc}` : '';
-        document.getElementById('ovMeta').textContent = `unit=${u.id} | state=${n.s} | indepShots=${n.ind} | sourceSha=${n.h || 'NONE'} | rights=UNVERIFIED | approval=NONE`;
+        document.getElementById('ovMeta').textContent = `unit=${u.id} | state=${n.s} | certainty=${n.c} | indepShots=${n.ind} | sourceSha=${n.h || 'NONE'} | rights=UNVERIFIED | approval=NONE`;
         document.getElementById('ovLink').innerHTML = n.u ? `Source: <a href="${n.u}" target="_blank" rel="noreferrer">${n.u}</a>` : 'Source: UNRELEASED / UNVERIFIED';
         overlay.showModal();
       }
