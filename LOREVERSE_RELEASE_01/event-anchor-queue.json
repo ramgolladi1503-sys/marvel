@@ -1,18 +1,18 @@
 {
-  "indexSha256": "6d0ce8a65b685980b91b044db68f97cf5428a7901f87e36381baf4e5227807aa",
-  "sourceRevision": "998048c3d83c109c128b9486b63c934e0080231c",
+  "indexSha256": "843f1c954eb26eee923717057371457cabaa288b7cdb40cd41808ec6283bc389",
+  "sourceRevision": "161ff80b4e8c1c62f12e37e587cfca7e7f758903",
   "totalEvents": 2139,
-  "anchoredEvents": 633,
-  "distinctAnchorImages": 633,
+  "anchoredEvents": 648,
+  "distinctAnchorImages": 648,
   "approval": "NONE",
   "rights": "UNVERIFIED",
   "counts": {
-    "ANCHORED": 633,
+    "ANCHORED": 648,
     "GENERATION_HOLD": 49,
     "PREFLIGHT_REQUIRED": 119,
     "EDITORIAL_REPAIR_REQUIRED": 46,
     "GENERATION_OR_EDITORIAL_HOLD": 39,
-    "INDIVIDUAL_PREFLIGHT_REQUIRED": 1252,
+    "INDIVIDUAL_PREFLIGHT_REQUIRED": 1237,
     "SOURCE_CLARIFICATION_HOLD": 1
   },
   "policy": "One primary state per event. Preflight is required before generation. Existing imagery is reviewed first.",
@@ -23082,12 +23082,12 @@
     },
     {
       "eventId": "w42.5-1",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Yelena returns from the Blip",
       "sourceDetailSha256": "de77f3e28f1d23bbb91587c28d17715f72789a3084ec96a7b6cf99583546b034",
       "sourceUrl": "https://en.wikipedia.org/wiki/Hawkeye_(miniseries)#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "A startled blonde woman grips a sunlit bathroom sink staring at her reflection in sudden disorientation. No flags, logos, readable text or weapons observed. Apartment layout and stylized appearance are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w42.5-1/1",
@@ -23105,17 +23105,17 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
       "eventId": "w42.5-2",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Yelena learns Natasha died",
       "sourceDetailSha256": "01b52f644bedac7f98215a9c49240b744c5b4147fd96c7c5a6f8658c57f1621e",
       "sourceUrl": "https://en.wikipedia.org/wiki/Hawkeye_(miniseries)#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "At an evening kitchen table, the blonde woman stares at her phone with hand over mouth in shock and grief. No flags, logos, readable text or weapons observed. Apartment interior, phone and stylized appearance are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w42.5-2/1",
@@ -23133,7 +23133,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -23217,12 +23217,12 @@
     },
     {
       "eventId": "w42.5-6",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Yelena tracks Eleanor",
       "sourceDetailSha256": "65cdb0f409211c10e6cfa9dcf676a0a0dd2e7c1a5e84cdf42c889db75d1353a0",
       "sourceUrl": "https://en.wikipedia.org/wiki/Hawkeye_(miniseries)#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "At a night desk overlooking the skyline, a blonde woman compares a printed photo against a spread city map beside her laptop. No flags, logos, readable text or weapons observed. Desk props, skyline and stylized appearance are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w42.5-6/1",
@@ -23240,17 +23240,17 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
       "eventId": "w42.5-7",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "A photograph identifies Fisk",
       "sourceDetailSha256": "08de725e027fc7c9ffb181c205ec67aad6d96d368b560f558b4686fca285a7fb",
       "sourceUrl": "https://en.wikipedia.org/wiki/Hawkeye_(miniseries)#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "A blonde woman at a desk studies a printed portrait photograph of a heavy-set gray-haired suited man. No flags, logos, readable text or weapons observed. Desk layout, portrait depiction and stylized appearances are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w42.5-7/1",
@@ -23268,17 +23268,17 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
       "eventId": "w42.5-s1",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Yelena watches five years vanish",
       "sourceDetailSha256": "9a6730e89c6aab31a8d07f8464f1ecd3861fd4a92c547da2d0e701290204c981",
       "sourceUrl": "https://en.wikipedia.org/wiki/Hawkeye_(miniseries)#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Split-era bathroom diorama: modern cool-lit vanity left transforms through swirling golden time wisps into a warm vintage wallpapered bathroom right around a shocked woman. No flags, logos, readable text or weapons observed. Split-room time metaphor and stylized appearance are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w42.5-s1/1",
@@ -23296,7 +23296,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -23441,12 +23441,12 @@
     },
     {
       "eventId": "w42.6-6",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Kate turns Eleanor in",
       "sourceDetailSha256": "8d4cd79ad252da209adaa99b19c9ee3cb9c15879a68cb24121ec90ca90051974",
       "sourceUrl": "https://en.wikipedia.org/wiki/Hawkeye_(miniseries)#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "In a residential hallway, a young woman in a purple parka speaks earnestly to a uniformed police officer while an older woman stands quietly beside her. No flags, logos, readable text or weapons observed. Hallway layout, uniform badge details and stylized appearances are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w42.6-6/1",
@@ -23464,7 +23464,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -23767,12 +23767,12 @@
     },
     {
       "eventId": "w43.2-1",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Security footage isolates Steven",
       "sourceDetailSha256": "af3c30cadd70887f7b599c61e6d6afa813e17c626c1efe6b770390974ddc4832",
       "sourceUrl": "https://en.wikipedia.org/wiki/Moon_Knight_(miniseries)#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "A man and supervisor lean over a monochrome CCTV monitor showing a lone figure standing in a museum gallery. No flags, logos, readable text or weapons observed. Office interior, monitor imagery and stylized appearances are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w43.2-1/1",
@@ -23790,17 +23790,17 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
       "eventId": "w43.2-2",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Steven loses his job",
       "sourceDetailSha256": "b78cfa20e42b8a2ac444e9198a9daefa8696c9a762b995c9db61b883666218f4",
       "sourceUrl": "https://en.wikipedia.org/wiki/Moon_Knight_(miniseries)#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "A distressed man holds his head standing before a stern museum manager gesturing dismissal across her office desk. No flags, logos, readable text or weapons observed. Office layout, artifacts and stylized appearances are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w43.2-2/1",
@@ -23818,7 +23818,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -23986,12 +23986,12 @@
     },
     {
       "eventId": "w43.3-1",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Marc searches Cairo",
       "sourceDetailSha256": "b8193690e919296b4cac374b464f874d87367f2ac9eb980aa31e5f0fa6243263",
       "sourceUrl": "https://en.wikipedia.org/wiki/Moon_Knight_(miniseries)#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "A man leans over a carved wooden balcony scanning sunlit domes and cobblestone lanes across Cairo. No flags, logos, readable text or weapons observed. Cityscape architecture, balcony and stylized appearance are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w43.3-1/1",
@@ -24009,7 +24009,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -24042,12 +24042,12 @@
     },
     {
       "eventId": "w43.3-3",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "The council questions Harrow",
       "sourceDetailSha256": "2fd9173a9d2dc1ca32a6463a6614e3b0566efe17a087240a5bd1d4494f84cc99",
       "sourceUrl": "https://en.wikipedia.org/wiki/Moon_Knight_(miniseries)#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "A back-facing white-suited man stands before a semicircular council of eight seated judges beneath monumental sunlit Egyptian temple columns. No flags, logos, readable text or weapons observed. Chamber architecture, council count and attire are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w43.3-3/1",
@@ -24065,17 +24065,17 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 2,
-      "associatedPanelCount": 3
+      "existingCandidateCount": 3,
+      "associatedPanelCount": 1
     },
     {
       "eventId": "w43.3-4",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "The council rejects the accusation",
       "sourceDetailSha256": "ca2d4543c73b0d42e7d81147aa52c39eab87e79119489dd4b09fc5512cd3c5af",
       "sourceUrl": "https://en.wikipedia.org/wiki/Moon_Knight_(miniseries)#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "A back-facing speaker in pale robes stands before five stern, skeptical seated council elders in a carved Egyptian temple hall. No flags, logos, readable text or weapons observed. Temple relief art, council attire and staging are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w43.3-4/1",
@@ -24093,17 +24093,17 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
       "eventId": "w43.3-5",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Steven reconstructs a map",
       "sourceDetailSha256": "dba2e53413a28db8db8c3584b7de67fec37067c4ccea4a47ccb107c3c71af338",
       "sourceUrl": "https://en.wikipedia.org/wiki/Moon_Knight_(miniseries)#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "A man in a linen shirt hunched over a carved wooden desk carefully fits together torn parchment map fragments under a brass lamp. No flags, logos, readable text or weapons observed. Study furnishings, map details and stylized appearance are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w43.3-5/1",
@@ -24121,7 +24121,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -24182,12 +24182,12 @@
     },
     {
       "eventId": "w43.3-s1",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Steven assembles fragments of cloth",
       "sourceDetailSha256": "01643f1969c22cdece59447d49780658c9eb9e853d2111c4765351c75a176cbc",
       "sourceUrl": "https://en.wikipedia.org/wiki/Moon_Knight_(miniseries)#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "By a sunlit Cairo window table, a man thoughtfully arranges six torn patterned woven cloth fragments side by side. No flags, logos, readable text or weapons observed. Window skyline, cloth patterns and stylized appearance are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w43.3-s1/1",
@@ -24205,17 +24205,17 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
       "eventId": "w43.4-1",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Layla and Steven enter the tomb",
       "sourceDetailSha256": "ea02e38ac38241cb37685fea32c12fbf93b2d1425378b706db573aaab7559e93",
       "sourceUrl": "https://en.wikipedia.org/wiki/Moon_Knight_(miniseries)#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Two backpacked explorers step through a carved winged-sunstone doorway into a torchlit painted Egyptian tomb corridor. No flags, logos, readable text or weapons observed. Tomb carvings, lighting and stylized appearances are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w43.4-1/1",
@@ -24233,7 +24233,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -24401,12 +24401,12 @@
     },
     {
       "eventId": "w43.5-1",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Taweret weighs two hearts",
       "sourceDetailSha256": "c97f50778c49599af617d6936f177421ec8ec847c1aee95dbe508c1085c14ca3",
       "sourceUrl": "https://en.wikipedia.org/wiki/Moon_Knight_(miniseries)#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "A hippo-headed deity aboard a starry Duat solar barque adjusts golden balance scales holding two glowing hearts (blue and gold) as two men watch from the deck. No flags, logos, readable text or weapons observed. Barque carving, starfield and stylized depictions are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w43.5-1/1",
@@ -24424,8 +24424,8 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 2,
-      "associatedPanelCount": 3
+      "existingCandidateCount": 3,
+      "associatedPanelCount": 1
     },
     {
       "eventId": "w43.5-2",
