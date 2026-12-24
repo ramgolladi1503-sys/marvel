@@ -1,18 +1,18 @@
 {
-  "indexSha256": "3655e2568726a77081f8c7fa9c356741ec6cf529aeafe046b04daa9818bfb997",
-  "sourceRevision": "64b7746b8ef0623dac021bee47d8ffceef032bf4",
+  "indexSha256": "6c02abea9f1d2d49cb4fe3901645b345f1c7b12f9ab51deac4cbcb8e2e107b62",
+  "sourceRevision": "8fa24c5e4a78c1e389858e407d3bfa839c5cc1e3",
   "totalEvents": 2139,
-  "anchoredEvents": 601,
-  "distinctAnchorImages": 601,
+  "anchoredEvents": 607,
+  "distinctAnchorImages": 607,
   "approval": "NONE",
   "rights": "UNVERIFIED",
   "counts": {
-    "ANCHORED": 601,
+    "ANCHORED": 607,
     "GENERATION_HOLD": 49,
     "PREFLIGHT_REQUIRED": 119,
     "EDITORIAL_REPAIR_REQUIRED": 46,
     "GENERATION_OR_EDITORIAL_HOLD": 39,
-    "INDIVIDUAL_PREFLIGHT_REQUIRED": 1284,
+    "INDIVIDUAL_PREFLIGHT_REQUIRED": 1278,
     "SOURCE_CLARIFICATION_HOLD": 1
   },
   "policy": "One primary state per event. Preflight is required before generation. Existing imagery is reviewed first.",
@@ -19155,12 +19155,12 @@
     },
     {
       "eventId": "w39.8-3",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "The Stone amplifies Wanda’s gift",
       "sourceDetailSha256": "9432d9114cbc21ae1a7867be4a3f4bd5789fe9d82ee28a2cad8374bdf394e57a",
       "sourceUrl": "https://en.wikipedia.org/wiki/WandaVision#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Inside a dim cottage, a red-haired woman raises her hands around a glowing golden orb radiating concentric energy rings. No flags, logos, readable text or weapons observed. Cottage interior, stylized appearance and golden energy depiction are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w39.8-3/1",
@@ -19178,7 +19178,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -19239,12 +19239,12 @@
     },
     {
       "eventId": "w39.8-6",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Grief creates the Hex",
       "sourceDetailSha256": "c14581076283ddd69a43f3357b6be6f3f8cda7cfe02aa8629a3aaa7a566fa81d",
       "sourceUrl": "https://en.wikipedia.org/wiki/WandaVision#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "A grieving red-haired woman stands in an open twilight field while a translucent glowing red wireframe house materializes behind her. No flags, logos, readable text or weapons observed. Landscape, wireframe house visualization and stylized appearance are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w39.8-6/1",
@@ -19262,7 +19262,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -19346,12 +19346,12 @@
     },
     {
       "eventId": "w39.9-2",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Wanda hears their suffering",
       "sourceDetailSha256": "8a5b6609059513eaf80d65dcd7ea394f90ff967f0dc52e2e65afe739b9679963",
       "sourceUrl": "https://en.wikipedia.org/wiki/WandaVision#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "A red-haired woman stands facing a semicircle of somber, distressed townspeople in a brick town square. No flags, logos, readable text or weapons observed. Town-square layout, crowd clothing and stylized appearances are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w39.9-2/1",
@@ -19369,17 +19369,17 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
       "eventId": "w39.9-3",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Vision debates his counterpart",
       "sourceDetailSha256": "119988f75b91d0d3eab1ff572363574afc9b764dfe15a247b7522bb6d0e3c0bf",
       "sourceUrl": "https://en.wikipedia.org/wiki/WandaVision#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "A red-and-gold synthetic figure gestures in philosophical debate across a minimal table opposite an identical silver-white synthetic counterpart sitting in contemplation. No flags, logos, readable text or weapons observed. Table staging, costume styling and room geometry are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w39.9-3/1",
@@ -19397,7 +19397,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -19514,12 +19514,12 @@
     },
     {
       "eventId": "w39.9-8",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Her family disappears",
       "sourceDetailSha256": "849334d26c66d1bfef558668a4ab05b04c32aea2ef11c8b7d54883d6d23140a6",
       "sourceUrl": "https://en.wikipedia.org/wiki/WandaVision#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "A red-haired woman stands at the open doorway of an empty two-bed children's room while a framed family portrait hangs on the wall. No flags, logos, readable text or weapons observed. Bedroom furnishings, framed portrait and stylized appearance are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w39.9-8/1",
@@ -19537,7 +19537,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -19621,12 +19621,12 @@
     },
     {
       "eventId": "w40.1-3",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Bucky conceals his connection to Yori’s loss",
       "sourceDetailSha256": "7e3b96a0da4618d9fa5eb273ab422e6266225ac823dcae0576bc61aadc34b827",
       "sourceUrl": "https://en.wikipedia.org/wiki/The_Falcon_and_the_Winter_Soldier#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "In a small neighborhood diner booth, a younger man sits with head bowed and eyes averted across a meal from an older man eating peacefully. No flags, logos, readable text or weapons observed. Diner layout, wardrobe and stylized appearances are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w40.1-3/1",
@@ -19644,7 +19644,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {

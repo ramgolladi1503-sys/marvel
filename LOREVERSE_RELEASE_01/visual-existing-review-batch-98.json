@@ -1,0 +1,136 @@
+{
+  "batchId": "R16-EXISTING-ART-REVIEW-98",
+  "reviewedAtUtc": "2026-12-24T11:25:07.961661+00:00",
+  "sourceRevision": "8fa24c5e4a78c1e389858e407d3bfa839c5cc1e3",
+  "reviewScope": "Local visual inspection of existing candidates.",
+  "heldCandidates": [
+    {
+      "eventId": "w39.8-7",
+      "path": "docs/preproduction/cinematic-art/series/diorama/w39.8-7.png",
+      "sha256": "ceabb932e1b9de46b6696a4fb0cf24dba34152c95e0bf7e041716b2a3609b4e7",
+      "decision": "HOLD_VISUAL_MISMATCH_OR_AMBIGUITY",
+      "reason": "Two women conversing at a library table (very similar staging to w39.8-1); does not visually establish identifying the Scarlet Witch as a distinct beat."
+    },
+    {
+      "eventId": "w39.9-1",
+      "path": "docs/preproduction/cinematic-art/generated-20261215/diorama/w39.9-1.png",
+      "sha256": "e9acd09de36f6d1dcddf145867dadac394bd3ba2bcf3edca0074a5270218ecdb",
+      "decision": "HOLD_VISUAL_MISMATCH_OR_AMBIGUITY",
+      "reason": "Six smiling residents stand in a sunlit town square looking upward; Agatha is absent and the release action is not depicted."
+    },
+    {
+      "eventId": "w39.9-7",
+      "path": "docs/preproduction/cinematic-art/series/diorama/w39.9-7.png",
+      "sha256": "0beb66a470d611ae90581787ab93cea8d266985179d1ed6a9c2ec5e3172a5fa5",
+      "decision": "HOLD_VISUAL_MISMATCH_OR_AMBIGUITY",
+      "reason": "Woman stands calmly in a town square beneath faint red sky wisps; closing or collapsing of the Hex boundary is not clearly visible."
+    },
+    {
+      "eventId": "w40.2-6",
+      "path": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w40.2-6.png",
+      "sha256": "7c5caa728e0364e119133b29ab19d9d526db5e9367f409bcb8422e9a29601fda",
+      "decision": "HOLD_VISUAL_MISMATCH_OR_AMBIGUITY",
+      "reason": "Two men conversing across a living-room coffee table; the specific subject of the experiments is not visually depicted."
+    }
+  ],
+  "acceptedAsProvisionalAnchors": [
+    {
+      "eventId": "w39.8-3",
+      "path": "docs/preproduction/cinematic-art/generated-20261215/diorama/w39.8-3.png",
+      "sha256": "9117a9e226b136de186200c0a58b03f0a4e9f6b123257d9aa9c1864e4a7733cf",
+      "visuallyInspected": true,
+      "observation": "Inside a dim cottage, a red-haired woman raises her hands around a glowing golden orb radiating concentric energy rings. No flags, logos, readable text or weapons observed.",
+      "limits": "Cottage interior, stylized appearance and golden energy depiction are interpretive; rights UNVERIFIED and founder approval NONE.",
+      "focus": "Hold on the glowing orb and concentric rings above her hands.",
+      "sourceEvidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/WandaVision#Episodes",
+          "scope": "WandaVision Episode 8 supports the central beat: the Stone amplifies Wanda's gift."
+        }
+      ],
+      "sourceDetailSha256": "9432d9114cbc21ae1a7867be4a3f4bd5789fe9d82ee28a2cad8374bdf394e57a"
+    },
+    {
+      "eventId": "w39.8-6",
+      "path": "docs/preproduction/cinematic-art/series/diorama/w39.8-6.png",
+      "sha256": "ed4227f87a0345cc94963ae57eee6cd0c637fd8d6b2140a0969965905a453519",
+      "visuallyInspected": true,
+      "observation": "A grieving red-haired woman stands in an open twilight field while a translucent glowing red wireframe house materializes behind her. No flags, logos, readable text or weapons observed.",
+      "limits": "Landscape, wireframe house visualization and stylized appearance are interpretive; rights UNVERIFIED and founder approval NONE.",
+      "focus": "Frame both the woman and the glowing wireframe house materializing behind her.",
+      "sourceEvidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/WandaVision#Episodes",
+          "scope": "WandaVision Episode 8 supports the central beat: grief creates the Hex."
+        }
+      ],
+      "sourceDetailSha256": "c14581076283ddd69a43f3357b6be6f3f8cda7cfe02aa8629a3aaa7a566fa81d"
+    },
+    {
+      "eventId": "w39.9-2",
+      "path": "docs/preproduction/cinematic-art/series/diorama/w39.9-2.png",
+      "sha256": "4c44cb5bde28f4a2c6860a68c188db39828d24817269e7dbbad0b236ca9d4dbf",
+      "visuallyInspected": true,
+      "observation": "A red-haired woman stands facing a semicircle of somber, distressed townspeople in a brick town square. No flags, logos, readable text or weapons observed.",
+      "limits": "Town-square layout, crowd clothing and stylized appearances are interpretive; rights UNVERIFIED and founder approval NONE.",
+      "focus": "Frame the standoff between the woman and the distressed residents.",
+      "sourceEvidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/WandaVision#Episodes",
+          "scope": "WandaVision Episode 9 supports the central beat: Wanda hears their suffering."
+        }
+      ],
+      "sourceDetailSha256": "8a5b6609059513eaf80d65dcd7ea394f90ff967f0dc52e2e65afe739b9679963"
+    },
+    {
+      "eventId": "w39.9-3",
+      "path": "docs/preproduction/cinematic-art/series/diorama/w39.9-3.png",
+      "sha256": "a967ea713e97e83dd0fc2d00e9e096c5ae5a2c4d4b86277c5eea5306f022a1f7",
+      "visuallyInspected": true,
+      "observation": "A red-and-gold synthetic figure gestures in philosophical debate across a minimal table opposite an identical silver-white synthetic counterpart sitting in contemplation. No flags, logos, readable text or weapons observed.",
+      "limits": "Table staging, costume styling and room geometry are interpretive; rights UNVERIFIED and founder approval NONE.",
+      "focus": "Hold symmetrically on both synthetic figures debating across the table.",
+      "sourceEvidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/WandaVision#Episodes",
+          "scope": "WandaVision Episode 9 supports the central beat: Vision debates his counterpart."
+        }
+      ],
+      "sourceDetailSha256": "119988f75b91d0d3eab1ff572363574afc9b764dfe15a247b7522bb6d0e3c0bf"
+    },
+    {
+      "eventId": "w39.9-8",
+      "path": "docs/preproduction/cinematic-art/series/diorama/w39.9-8.png",
+      "sha256": "bdce10381f2a31764ea2fb2b6cd4457539e21bc778e0d3679374e17f29c6cd9d",
+      "visuallyInspected": true,
+      "observation": "A red-haired woman stands at the open doorway of an empty two-bed children's room while a framed family portrait hangs on the wall. No flags, logos, readable text or weapons observed.",
+      "limits": "Bedroom furnishings, framed portrait and stylized appearance are interpretive; rights UNVERIFIED and founder approval NONE.",
+      "focus": "Hold on the empty beds and framed portrait from the doorway.",
+      "sourceEvidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/WandaVision#Episodes",
+          "scope": "WandaVision Episode 9 supports the central beat: her family disappears."
+        }
+      ],
+      "sourceDetailSha256": "849334d26c66d1bfef558668a4ab05b04c32aea2ef11c8b7d54883d6d23140a6"
+    },
+    {
+      "eventId": "w40.1-3",
+      "path": "docs/preproduction/cinematic-art/worlds/diorama/bucky-yori-diner.png",
+      "sha256": "d4c7429e028ef88eb36b4e32b59ba97ff921938d6001b49fbba41897ca8bf23c",
+      "visuallyInspected": true,
+      "observation": "In a small neighborhood diner booth, a younger man sits with head bowed and eyes averted across a meal from an older man eating peacefully. No flags, logos, readable text or weapons observed.",
+      "limits": "Diner layout, wardrobe and stylized appearances are interpretive; rights UNVERIFIED and founder approval NONE.",
+      "focus": "Focus on the quiet tension between the bowed younger man and older companion.",
+      "sourceEvidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Falcon_and_the_Winter_Soldier#Episodes",
+          "scope": "The Falcon and the Winter Soldier Episode 1 supports the central beat: Bucky conceals his connection to Yori's loss."
+        }
+      ],
+      "sourceDetailSha256": "7e3b96a0da4618d9fa5eb273ab422e6266225ac823dcae0576bc61aadc34b827"
+    }
+  ],
+  "rights": "UNVERIFIED",
+  "approval": "NONE"
+}
