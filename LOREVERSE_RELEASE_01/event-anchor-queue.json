@@ -1,18 +1,18 @@
 {
-  "indexSha256": "ec73acc8c3f4c8816484f0fabc8829991ac9a8e6a8a051f1487e96538094741c",
-  "sourceRevision": "dc3c7bd3c13b78dd15ebcaa47fe4bc5dc1cb5f24",
+  "indexSha256": "3655e2568726a77081f8c7fa9c356741ec6cf529aeafe046b04daa9818bfb997",
+  "sourceRevision": "64b7746b8ef0623dac021bee47d8ffceef032bf4",
   "totalEvents": 2139,
-  "anchoredEvents": 595,
-  "distinctAnchorImages": 595,
+  "anchoredEvents": 601,
+  "distinctAnchorImages": 601,
   "approval": "NONE",
   "rights": "UNVERIFIED",
   "counts": {
-    "ANCHORED": 595,
+    "ANCHORED": 601,
     "GENERATION_HOLD": 49,
     "PREFLIGHT_REQUIRED": 119,
     "EDITORIAL_REPAIR_REQUIRED": 46,
     "GENERATION_OR_EDITORIAL_HOLD": 39,
-    "INDIVIDUAL_PREFLIGHT_REQUIRED": 1290,
+    "INDIVIDUAL_PREFLIGHT_REQUIRED": 1284,
     "SOURCE_CLARIFICATION_HOLD": 1
   },
   "policy": "One primary state per event. Preflight is required before generation. Existing imagery is reviewed first.",
@@ -17963,12 +17963,12 @@
     },
     {
       "eventId": "w39.2-5",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "A beekeeper emerges",
       "sourceDetailSha256": "30e1417794e50b084da1ef3b81e9b0c9e1cee997669754de6bf7be58f93be9e4",
       "sourceUrl": "https://en.wikipedia.org/wiki/WandaVision#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "A figure in a white mesh beekeeper suit lifts a manhole cover and emerges onto a quiet suburban street. No flags, logos, readable text, wounds or weapons observed. Suburban houses, vehicle, suit design and appearance behind mesh are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w39.2-5/1",
@@ -17986,17 +17986,17 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
       "eventId": "w39.2-6",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Wanda rewinds the scene",
       "sourceDetailSha256": "0f8b73cd1b65bede5cde54432b8036301c891d1de8309f76a1aed27914eec720",
       "sourceUrl": "https://en.wikipedia.org/wiki/WandaVision#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "In a retro living room, a red-haired woman in a yellow dress steps backward through translucent echoing rewind figures fading into the room. No flags, logos, readable text or weapons observed. Interior styling, stylized appearance and rewind visual metaphor are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w39.2-6/1",
@@ -18014,7 +18014,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -18801,12 +18801,12 @@
     },
     {
       "eventId": "w39.6-5",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Billy warns Wanda",
       "sourceDetailSha256": "df33367bd1e187641680b0a454e93d904bd69d75adefdfe1ec719c9127faa2a6",
       "sourceUrl": "https://en.wikipedia.org/wiki/WandaVision#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "A boy in a pumpkin shirt and purple cape gestures urgently while speaking to an alarmed red-haired woman seated in a living room. No flags, logos, readable text or weapons observed. Costume details, room layout and stylized character appearances are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w39.6-5/1",
@@ -18824,7 +18824,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -18992,12 +18992,12 @@
     },
     {
       "eventId": "w39.7-5",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Monica perceives energy",
       "sourceDetailSha256": "6709dd146174effcca57f998723320a2e8132d3047ee036c5eb50583bd8812bb",
       "sourceUrl": "https://en.wikipedia.org/wiki/WandaVision#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "A woman seated by a wide lab window gazes intently at glowing golden energy waves radiating through the glass outside, with waveform displays behind her. No flags, logos, readable text or weapons observed. Lab instrumentation, energy visualization and character appearance are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w39.7-5/1",
@@ -19015,7 +19015,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -19099,12 +19099,12 @@
     },
     {
       "eventId": "w39.8-1",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Agatha demands an explanation",
       "sourceDetailSha256": "c263de975e4677601313614b6803b35e440eb165201bb7b5d7ca265753f78bea",
       "sourceUrl": "https://en.wikipedia.org/wiki/WandaVision#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "A woman in a purple period dress leans across a library table with an outstretched demanding gesture confronting a wary red-haired woman opposite. No flags, logos, readable text or weapons observed. Library setting, period wardrobe and stylized appearances are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w39.8-1/1",
@@ -19122,17 +19122,17 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
       "eventId": "w39.8-2",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Wanda revisits Sokovia",
       "sourceDetailSha256": "f906054656aeaa08a474364bdfe8c8a498b9a18bb04e1b6d9f1024cd2a29cd60",
       "sourceUrl": "https://en.wikipedia.org/wiki/WandaVision#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "A back-facing red-haired woman in a dark coat stands inside an Eastern European apartment overlooking a twilight historic town square through an open window. No recognizable face, flags, logos, readable text or weapons observed. Apartment furnishings and town-square architecture are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w39.8-2/1",
@@ -19150,8 +19150,8 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 2,
-      "associatedPanelCount": 3
+      "existingCandidateCount": 3,
+      "associatedPanelCount": 1
     },
     {
       "eventId": "w39.8-3",
