@@ -1032,3 +1032,14 @@ A two-prompt parallel generation call for `w23-8` and `w49.4-5` returned an outp
 - Bounded proposal: `6` new event anchors (`w41.1-1`, `w41.1-6`, `w44.6-1`, `w44.6-3`, `w44.6-4`, `w44.6-5`) + `4` truly independent complementary shots (`w41.1-4/shot2`, `w41.1-7/shot2`, `w44.6-2/shot2`, `w44.6-5/shot2`). All marked `generationAuthorized: false`. Zero generation calls executed.
 - Validators: `validate_event_anchors.py` `PASS_VERIFIED` (`815` anchors), `validate_release.py` `PASS` (`3,834` files, `0` errors), `build_contact_sheets.py --check` `PASS` (`202` sheets). `validate_browser.mjs` remains `ENV_BLOCKED` (Chrome debugging endpoint unavailable). Historical `shot-contact-sheets/` left unregenerated (`Lavc62.2` vs `Lavc63.2` byte drift).
 - Rights `UNVERIFIED`, approval `NONE`. Disk free `7.6 GiB`. Next decision: approve or reject the bounded 10-image pilot after confirming provider, per-image cost/credits, and rights terms.
+
+
+## R16 free-only pilot preflight STOP (`FREE_GENERATION_UNVERIFIED`) · 2026-12-24T20:59:00Z
+
+- Executed Phase 0 hard preflight on `preprod/visual-wave-09-20261217` at `331679770ec52a264a5c66cd017a7648c9bfe0ef` (`7.5 GiB` disk free).
+- **STOP: `FREE_GENERATION_UNVERIFIED`.** Zero generations executed; zero billable calls made.
+  - No local image-gen binaries (`mflux`, `sd`, `comfy`, `diffusers`, `mlx`) or directories; `ollama list` is empty.
+  - `OPENAI_API_KEY` is set (value never read/printed) — **not used** (paid API prohibited). `GEMINI_API_KEY`, `GOOGLE_API_KEY`, `REPLICATE_API_TOKEN`, `STABILITY_API_KEY`, `HF_TOKEN` are all `UNSET`.
+  - Built-in Antigravity `image-generator` subagent (Nano Banana) is declared, but marginal cost, quota/credit drawdown, and commercial-use terms cannot be verified inside this environment. Not invoked.
+- Slot policy audit (`10` slots): `8/10` `CLEAR`, `2/10` carry prior art-reject history only (`w41.1-6` batch 100, `w44.6-3` batch 104); `0` safety holds or `generation-holds.json` conflicts.
+- Evidence recorded in `LOREVERSE_RELEASE_01/pilot-preflight-stop-r16.json`. Exact counts unchanged: `815` anchors, `2,742` panels, `60` independent shot panels / `35` events, `2,139` events, `205` paths, `rights: UNVERIFIED`, `approval: NONE`.

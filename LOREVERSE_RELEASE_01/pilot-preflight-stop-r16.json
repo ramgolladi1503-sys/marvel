@@ -1,0 +1,62 @@
+{
+  "reportId": "R16-PILOT-PREFLIGHT-FREE-CHECK",
+  "checkedAtUtc": "2026-12-24T20:59:00Z",
+  "status": "FREE_GENERATION_UNVERIFIED",
+  "branch": "preprod/visual-wave-09-20261217",
+  "sourceRevision": "331679770ec52a264a5c66cd017a7648c9bfe0ef",
+  "diskFreeGiB": 7.5,
+  "generationsExecuted": 0,
+  "billableCallsMade": 0,
+  "rights": "UNVERIFIED",
+  "approval": "NONE",
+  "generationAuthorized": false,
+  "environmentEvidence": {
+    "localImageGenBinariesInPath": [],
+    "localStableDiffusionDirs": [],
+    "ollamaInstalledModels": [],
+    "pythonPackages": {
+      "torch": true,
+      "diffusers": false,
+      "mlx": false,
+      "mflux": false,
+      "google.genai": false,
+      "openai": false
+    },
+    "envVarPresenceOnly": {
+      "GEMINI_API_KEY": "UNSET",
+      "GOOGLE_API_KEY": "UNSET",
+      "OPENAI_API_KEY": "SET (NOT USED - paid/billable API prohibited)",
+      "REPLICATE_API_TOKEN": "UNSET",
+      "STABILITY_API_KEY": "UNSET",
+      "HF_TOKEN": "UNSET"
+    },
+    "builtInSubagents": {
+      "image-generator": {
+        "declared": true,
+        "provider": "Nano Banana (via Antigravity built-in subagent)",
+        "marginalCostVerifiedZero": false,
+        "quotaOrCreditDrawdownVerified": false,
+        "commercialUseTermsVerified": false,
+        "reasonNotInvoked": "Environment exposes no verifiable billing, free-quota, credit-drawdown, or licensing proof confirming zero marginal cost for this account/session."
+      }
+    }
+  },
+  "slotPolicyAudit": [
+    {"kind": "anchor", "eventId": "w41.1-1", "queueState": "PREFLIGHT_REQUIRED", "flags": ["CLEAR"]},
+    {"kind": "anchor", "eventId": "w41.1-6", "queueState": "INDIVIDUAL_PREFLIGHT_REQUIRED", "flags": ["HIST_HELD(1: batch-100 a28a95f6efbe desk-globe reject; no safety hold)"]},
+    {"kind": "anchor", "eventId": "w44.6-1", "queueState": "INDIVIDUAL_PREFLIGHT_REQUIRED", "flags": ["CLEAR"]},
+    {"kind": "anchor", "eventId": "w44.6-3", "queueState": "INDIVIDUAL_PREFLIGHT_REQUIRED", "flags": ["HIST_HELD(1: batch-104 96ab6919d174 daylight/uniform reject; no safety hold)"]},
+    {"kind": "anchor", "eventId": "w44.6-4", "queueState": "INDIVIDUAL_PREFLIGHT_REQUIRED", "flags": ["CLEAR"]},
+    {"kind": "anchor", "eventId": "w44.6-5", "queueState": "INDIVIDUAL_PREFLIGHT_REQUIRED", "flags": ["CLEAR"]},
+    {"kind": "shot",   "eventId": "w41.1-4/shot2", "queueState": "ANCHORED", "flags": ["CLEAR"]},
+    {"kind": "shot",   "eventId": "w41.1-7/shot2", "queueState": "ANCHORED", "flags": ["CLEAR"]},
+    {"kind": "shot",   "eventId": "w44.6-2/shot2", "queueState": "ANCHORED", "flags": ["CLEAR"]},
+    {"kind": "shot",   "eventId": "w44.6-5/shot2", "queueState": "INDIVIDUAL_PREFLIGHT_REQUIRED", "flags": ["CLEAR"]}
+  ],
+  "requiredUserDecision": [
+    "Option A: Explicitly confirm that the built-in Antigravity image-generator subagent (Nano Banana) is covered by your existing plan at zero marginal cost / acceptable quota drawdown and authorize up to 10 first-pass generations (0 retries).",
+    "Option B: Explicitly authorize a bounded paid API run (e.g., existing OPENAI_API_KEY) with a hard spend cap for these 10 slots.",
+    "Option C: Install/configure a verified zero-cost local generator (note: only 7.5 GiB disk free; model downloads would risk dropping below the 3 GiB safety floor)."
+  ],
+  "exactResumeCommand": "git status -sb && git rev-parse HEAD && git ls-remote origin refs/heads/preprod/visual-wave-09-20261217"
+}
