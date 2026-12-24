@@ -1,18 +1,18 @@
 {
-  "indexSha256": "8e0be8b3211b077f07fce9c9e7aa00055435d9e6a58e641d6d1df35bb3d6d1b0",
-  "sourceRevision": "6d653e1a9748a15f4043e860c3482ae3d7aa4ee8",
+  "indexSha256": "2abbd209e88f1e2ef32adc004b952eba6812a86ca2f63c60c2928e8f2526d89f",
+  "sourceRevision": "63929841dfdc3ed63fb2470549e222a1c98aeb73",
   "totalEvents": 2139,
-  "anchoredEvents": 691,
-  "distinctAnchorImages": 691,
+  "anchoredEvents": 713,
+  "distinctAnchorImages": 713,
   "approval": "NONE",
   "rights": "UNVERIFIED",
   "counts": {
-    "ANCHORED": 691,
+    "ANCHORED": 713,
     "GENERATION_HOLD": 49,
     "PREFLIGHT_REQUIRED": 119,
     "EDITORIAL_REPAIR_REQUIRED": 46,
     "GENERATION_OR_EDITORIAL_HOLD": 39,
-    "INDIVIDUAL_PREFLIGHT_REQUIRED": 1194,
+    "INDIVIDUAL_PREFLIGHT_REQUIRED": 1172,
     "SOURCE_CLARIFICATION_HOLD": 1
   },
   "policy": "One primary state per event. Preflight is required before generation. Existing imagery is reviewed first.",
@@ -28850,12 +28850,12 @@
     },
     {
       "eventId": "w48.1-4",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Fury searches the square",
       "sourceDetailSha256": "4cfbef84f9ac950e205d79fa91d3e1f3797a83d5bff70c7e14079531cc2254dd",
       "sourceUrl": "https://en.wikipedia.org/wiki/Secret_Invasion_(miniseries)#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "A dark-coated man raises his hand shading his eyes while scanning across a sweeping European stone plaza filled with pedestrians. No flags, logos, readable text or weapons observed. Plaza architecture, crowd and stylized appearance are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w48.1-4/1",
@@ -28873,7 +28873,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -28962,12 +28962,12 @@
     },
     {
       "eventId": "w48.1-s1",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Fury notices a child’s ball",
       "sourceDetailSha256": "de9a88a69746a2292c6095d8edb405f6b9d03789322e5b2facd6eef5575f5f66",
       "sourceUrl": "https://en.wikipedia.org/wiki/Secret_Invasion_(miniseries)#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "A bald man in a long dark trench coat pauses in an empty evening historic square staring down at a colorful child's ball on the cobblestones. No flags, logos, readable text or weapons observed. Square architecture, missing eyepatch detail and stylized appearance are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w48.1-s1/1",
@@ -28985,8 +28985,8 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
-      "associatedPanelCount": 0
+      "existingCandidateCount": 2,
+      "associatedPanelCount": 1
     },
     {
       "eventId": "w48.2-1",
@@ -29986,12 +29986,12 @@
     },
     {
       "eventId": "w49.1-2",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Mobius seeks OB",
       "sourceDetailSha256": "5fd61b707f51ddd56c3e818025044e358efa81c04fdd876178487888de1c97a2",
       "sourceUrl": "https://en.wikipedia.org/wiki/Loki_season_2#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "A brown-suited man with a satchel descends workshop stairs greeting a smiling repair technician surrounded by clocks and retro diagnostic instruments. No flags, logos, readable text or weapons observed. Workshop props, clocks and stylized appearances are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w49.1-2/1",
@@ -30009,17 +30009,17 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
       "eventId": "w49.1-3",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Past OB builds an extractor",
       "sourceDetailSha256": "21935d9bd97562adb8135b078d6d8dbbf8ad8c14f5cec01babdfba9717616fd8",
       "sourceUrl": "https://en.wikipedia.org/wiki/Loki_season_2#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "A bespectacled technician in a retro patterned shirt uses tweezers to assemble a glowing brass gear extractor above hand-drawn blueprints. No flags, logos, readable text or weapons observed. Workshop styling, extractor design and skyline are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w49.1-3/1",
@@ -30037,17 +30037,17 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
       "eventId": "w49.1-4",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Present Mobius enters the chamber",
       "sourceDetailSha256": "7e4554973a0b6ae9d6508945500acc2f50b08ce52aa0d4d7595c263f71404b87",
       "sourceUrl": "https://en.wikipedia.org/wiki/Loki_season_2#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "A back-facing gray-haired man in a brown suit walks across a marble rotunda through a tall arched doorway overlooking luminous golden spires. No recognizable face, flags, logos, readable text or weapons observed. Chamber architecture, skyline and rear view are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w49.1-4/1",
@@ -30065,7 +30065,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -30154,12 +30154,12 @@
     },
     {
       "eventId": "w49.1-s1",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "A ringing telephone distracts Loki",
       "sourceDetailSha256": "41947bf5e787d00de7b365721e84f38cd0c48ff4b8dcd44b98c2b1c89b403e55",
       "sourceUrl": "https://en.wikipedia.org/wiki/Loki_season_2#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Inside a brass-and-wood elevator, a startled green-suited man spins around toward a vintage rotary telephone vibrating with golden ringing arcs on a pedestal. No flags, logos, readable text or weapons observed. Elevator design, phone styling and stylized appearance are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w49.1-s1/1",
@@ -30177,7 +30177,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -30238,12 +30238,12 @@
     },
     {
       "eventId": "w49.2-3",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Sylvie reads Brad",
       "sourceDetailSha256": "4551484e64e443ee246fdba6336c6a90350b75d373a994208728569b4d8b7b2e",
       "sourceUrl": "https://en.wikipedia.org/wiki/Loki_season_2#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "A blonde woman sits across a wooden desk keenly studying a tense, clasped-hands suited man sitting opposite under a brass lamp. No flags, logos, readable text or weapons observed. Office interior, wardrobe and stylized appearances are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w49.2-3/1",
@@ -30261,7 +30261,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -30373,12 +30373,12 @@
     },
     {
       "eventId": "w49.3-1",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Miss Minutes leaves a handbook",
       "sourceDetailSha256": "9b5d4a0c524e3a565bfcda0e97055c419d933de380936cb0f2e3c2f638e420cc",
       "sourceUrl": "https://en.wikipedia.org/wiki/Loki_season_2#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "An animated smiling orange clock mascot sits atop a grand empty library desk beside a thick closed brown leather handbook. No flags, logos, readable text or weapons observed. Library architecture, mascot design and book cover are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w49.3-1/1",
@@ -30396,17 +30396,17 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
-      "associatedPanelCount": 0
+      "existingCandidateCount": 2,
+      "associatedPanelCount": 1
     },
     {
       "eventId": "w49.3-2",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Victor Timely grows into an inventor",
       "sourceDetailSha256": "97997773dcc21bca387ddba440a8382124011c572f9c50560fbc92e29fdf193f",
       "sourceUrl": "https://en.wikipedia.org/wiki/Loki_season_2#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Inside a gas-lit Victorian workshop, a bespectacled inventor leans intently adjusting an intricate brass gear mechanism beside scrolls, astrolabe and blueprints. No flags, logos, readable text or weapons observed. Period workshop props, inventions and stylized appearance are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w49.3-2/1",
@@ -30424,7 +30424,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -30806,12 +30806,12 @@
     },
     {
       "eventId": "w49.5-1",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Loki finds friends living other lives",
       "sourceDetailSha256": "6954d60d0f47f4b226f706113acc611594fb9ad8698ca97a9a0d3a46e7f48594",
       "sourceUrl": "https://en.wikipedia.org/wiki/Loki_season_2#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "A back-facing dark-coated traveler inside a vintage record shop watches through a large window as two friends laugh joyfully over coffee outside. No flags, logos, readable text or weapons observed. Shop records, street view and stylized appearances are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w49.5-1/1",
@@ -30829,17 +30829,17 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
       "eventId": "w49.5-2",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "OB builds a device",
       "sourceDetailSha256": "595f6d9bf551e81f76267cb01e624ffbc295247360e4e7ce91928e7f6df4ccf5",
       "sourceUrl": "https://en.wikipedia.org/wiki/Loki_season_2#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "The bespectacled technician uses tweezers to carefully assemble a glowing cyan-and-gold spherical clockwork device on his workshop desk. No flags, logos, readable text or weapons observed. Device geometry, workshop clocks and skyline are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w49.5-2/1",
@@ -30857,17 +30857,17 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
       "eventId": "w49.5-3",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Sylvie questions Loki’s motive",
       "sourceDetailSha256": "b93d60e144fb68a1f45d79936e91873fbcd1c126e0097d7b1b30abdc1a0f19b4",
       "sourceUrl": "https://en.wikipedia.org/wiki/Loki_season_2#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "In a rain-lit night diner booth, a skeptical blonde woman leans forward questioning a guarded dark-coated man resting his chin on his hand. No flags, logos, readable text or weapons observed. Diner interior, wardrobe and stylized appearances are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w49.5-3/1",
@@ -30885,7 +30885,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -30946,12 +30946,12 @@
     },
     {
       "eventId": "w49.5-6",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Loki learns to steer his jumps",
       "sourceDetailSha256": "0f57f6d111660af6fd85ca42b94b46c7394ed51e9ca60a90b3a84c9a8b5f0669",
       "sourceUrl": "https://en.wikipedia.org/wiki/Loki_season_2#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Five glowing stepping-circle echoes track a dark-coated figure deliberately steering his time-slip jumps across a circular hall toward a glowing brass temporal device. No flags, logos, readable text or weapons observed. Echo motion visualization, device geometry and stylized figure are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w49.5-6/1",
@@ -30969,17 +30969,17 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
       "eventId": "w49.5-s1",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Don tries to sell a vehicle",
       "sourceDetailSha256": "0eec4a3846c3286d610a8dabc4a84d3215b79d652c80680215e7a458bfa4634b",
       "sourceUrl": "https://en.wikipedia.org/wiki/Loki_season_2#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Inside a 1970s wood-paneled showroom, a smiling brown-suited salesman gestures proudly at a vintage golden sedan beside a pondering customer. No flags, logos, readable text or weapons observed. Showroom architecture, car design and stylized appearances are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w49.5-s1/1",
@@ -30997,8 +30997,8 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
-      "associatedPanelCount": 0
+      "existingCandidateCount": 2,
+      "associatedPanelCount": 1
     },
     {
       "eventId": "w49.6-1",
@@ -31420,12 +31420,12 @@
     },
     {
       "eventId": "w51.2-1",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Maya recruits Biscuits",
       "sourceDetailSha256": "14976f1a8911f362d0df30c74a7d96ab3f1cec3571e391d1db00b9cb90a40cf1",
       "sourceUrl": "https://en.wikipedia.org/wiki/Echo_(miniseries)#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Inside a rustic electronics repair shed, a braided woman pitches eagerly across a workbench full of radios and tools to a smiling young man listening closely. No flags, logos, readable text or weapons observed. Shed tools, landscape and stylized appearances are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w51.2-1/1",
@@ -31443,7 +31443,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -31560,12 +31560,12 @@
     },
     {
       "eventId": "w51.2-6",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "She seeks Skully",
       "sourceDetailSha256": "7f69391011b4b1f08f8387b935f47adb11dd776ed3ee5ed2368ab99f5dda3d71",
       "sourceUrl": "https://en.wikipedia.org/wiki/Echo_(miniseries)#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "A braided woman carrying a satchel steps through the open doorway of a sunlit desert workshop greeting a smiling older craftsman behind a wooden counter. No flags, logos, readable text or weapons observed. Workshop textiles, pottery and stylized appearances are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w51.2-6/1",
@@ -31583,7 +31583,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -31616,12 +31616,12 @@
     },
     {
       "eventId": "w51.2-s1",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Biscuits drives beside the train",
       "sourceDetailSha256": "6df9729e72d35ff66e09a9946afddd04dba2ead5ea1aab90b1e035f85f178efc",
       "sourceUrl": "https://en.wikipedia.org/wiki/Echo_(miniseries)#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "A young man drives a weathered vintage van along a sunset country road racing right alongside a speeding passenger train. No flags, logos, readable text or weapons observed. Van model, prairie scenery and train styling are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w51.2-s1/1",
@@ -31639,7 +31639,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -31975,12 +31975,12 @@
     },
     {
       "eventId": "w51.4-6",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Maya leaves without him",
       "sourceDetailSha256": "e08e2b3c2d0c93236e7dcba3a7db21e0a3c56dc41572c684aa98f7f87134e65c",
       "sourceUrl": "https://en.wikipedia.org/wiki/Echo_(miniseries)#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "A back-facing braided woman carrying a leather duffel bag walks alone down a sunset rural road away from a lit wooden house. No recognizable face, flags, logos, readable text or weapons observed. House architecture, prairie sunset and rear view are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w51.4-6/1",
@@ -31998,7 +31998,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -32273,12 +32273,12 @@
     },
     {
       "eventId": "w52.1-2",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "A teenager interrupts the investigation",
       "sourceDetailSha256": "b5161dc019b844acfd03d50a07c3bd5819ddbe3aa521dd4fc0da497f1ec0b696",
       "sourceUrl": "https://en.wikipedia.org/wiki/Agatha_All_Along_(miniseries)#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "A woman holding a magnifying glass over desk papers turns startled toward a smiling backpacked teenager standing in the open study doorway. No flags, logos, readable text or weapons observed. Study furnishings, wardrobe and stylized appearances are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w52.1-2/1",
@@ -32296,17 +32296,17 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
       "eventId": "w52.1-3",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Agatha escapes Wanda’s spell",
       "sourceDetailSha256": "8e48c3b085ce63c5802867383aaaf489216f5598d7d7b25a476a51305567d0ab",
       "sourceUrl": "https://en.wikipedia.org/wiki/Agatha_All_Along_(miniseries)#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "A back-facing woman in a purple robe stares into an antique bedroom mirror framed by glowing violet sparks breaking away. No flags, logos, readable text or weapons observed. Bedroom styling, violet spark effect and stylized reflection are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w52.1-3/1",
@@ -32324,17 +32324,17 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
       "eventId": "w52.1-4",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Rio arrives",
       "sourceDetailSha256": "620fc2233b5171ddc80d8b9699adf36d4554780185a44d6e49fc31f58dabdb15",
       "sourceUrl": "https://en.wikipedia.org/wiki/Agatha_All_Along_(miniseries)#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "A back-facing cloaked woman arrives outside the glowing open doorway of an antique curiosity shop as a smiling woman gestures warmly from within. No flags, logos, readable text or weapons observed. Shop interior, wardrobe and stylized appearances are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w52.1-4/1",
@@ -32352,8 +32352,8 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
-      "associatedPanelCount": 0
+      "existingCandidateCount": 2,
+      "associatedPanelCount": 1
     },
     {
       "eventId": "w52.1-5",
@@ -32464,12 +32464,12 @@
     },
     {
       "eventId": "w52.2-2",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Agatha recruits a coven",
       "sourceDetailSha256": "a62850fa894ee80785f45da3457778484981a56fb3ee0ee2fcd56e09b47bfefd",
       "sourceUrl": "https://en.wikipedia.org/wiki/Agatha_All_Along_(miniseries)#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "A commanding woman in a dark ornate coat stands welcoming five attentive women seated around a candlelit parlor table at twilight. No flags, logos, readable text or weapons observed. Parlor interior, attendees and stylized appearances are interpretive; rights UNVERIFIED and founder approval NONE.",
       "panelStates": [
         {
           "panelId": "w52.2-2/1",
@@ -32487,7 +32487,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {

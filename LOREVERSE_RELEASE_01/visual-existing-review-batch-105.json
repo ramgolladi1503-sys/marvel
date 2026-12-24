@@ -1,0 +1,490 @@
+{
+  "batchId": "R16-EXISTING-ART-REVIEW-105",
+  "reviewedAtUtc": "2026-12-24T14:42:57.554848+00:00",
+  "sourceRevision": "63929841dfdc3ed63fb2470549e222a1c98aeb73",
+  "reviewScope": "Local visual inspection of existing candidates.",
+  "heldCandidates": [
+    {
+      "eventId": "w47-7",
+      "path": "docs/preproduction/cinematic-art/series/diorama/w47-7.png",
+      "sha256": "eef0942888f342efd05827a7cd92aeea4ab221ba59d83bbecfbedf2613db6c1e",
+      "decision": "HOLD_VISUAL_MISMATCH_OR_AMBIGUITY",
+      "reason": "Character styling mismatch (Mantis drawn green-skinned) consistent with w47-4/w47-5 holds."
+    },
+    {
+      "eventId": "w47-s2",
+      "path": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w47-s2.png",
+      "sha256": "77fd5daa6befb6561ccb6156657ac88fc59f9b8569e4bb524316a9b676c02d42",
+      "decision": "HOLD_VISUAL_MISMATCH_OR_AMBIGUITY",
+      "reason": "Contains large readable marquee text ('HOLLYWOOD'); held under no-readable-text policy."
+    },
+    {
+      "eventId": "w48.1-2",
+      "path": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w48.1-2.png",
+      "sha256": "5a04b44ae6ce8c52906b90c457c6ab09205e95e816b80bf968349fa053c31f45",
+      "decision": "HOLD_VISUAL_MISMATCH_OR_AMBIGUITY",
+      "reason": "Generic tea-table conversation; explaining the rebellion is not visually established."
+    },
+    {
+      "eventId": "w48.2-1",
+      "path": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w48.2-1.png",
+      "sha256": "be6de35f6d66169b774d8ca2896fa1c49a35289340d13af5e75e55a633e473f0",
+      "decision": "HOLD_VISUAL_MISMATCH_OR_AMBIGUITY",
+      "reason": "Near-duplicate framing of w48.1-2 tea-table dialogue; refugee numbers not visually depicted."
+    },
+    {
+      "eventId": "w48.6-2",
+      "path": "docs/preproduction/cinematic-art/reviewed-20261218-art-wave-9/diorama/w48.6-2-3bea3f5646.png",
+      "sha256": "3bea3f564663fec6c0157bd0ea639bb05b6d8165cf84d5ecdb80a997defbfcc5",
+      "decision": "HOLD_VISUAL_MISMATCH_OR_AMBIGUITY",
+      "reason": "Empty glowing machine apparatus with no Gravik or activating action depicted."
+    },
+    {
+      "eventId": "w49.2-2",
+      "path": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w49.2-2.png",
+      "sha256": "1dd147c2d3c82a15f30afa4d9722e991dd4c20ceb571a442029bc0c629776bc3",
+      "decision": "HOLD_VISUAL_MISMATCH_OR_AMBIGUITY",
+      "reason": "Two retro diner coworkers chatting behind fry counter; Brad revealing Sylvie's workplace is not depicted."
+    },
+    {
+      "eventId": "w49.4-1",
+      "path": "docs/preproduction/cinematic-art/reviewed-20261218-art-wave-5/diorama/w49.4-1-e7b9286323.png",
+      "sha256": "e7b9286323b7cbde6d92c8631d4ffd33055e9c7d1cc63d91818043924830826f",
+      "decision": "HOLD_VISUAL_MISMATCH_OR_AMBIGUITY",
+      "reason": "Empty mechanical iris apparatus with no Victor opening the system."
+    },
+    {
+      "eventId": "w49.5-4",
+      "path": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w49.5-4.png",
+      "sha256": "6931e028836d08c2be0dab2eda55ee0c8676106324aedb9a156cbb9c2ed2279c",
+      "decision": "HOLD_LIKENESS_OR_SOURCE_AMBIGUITY",
+      "reason": "Detailed recognizable actor-likeness profile in dialogue scene; held conservatively under likeness caution."
+    },
+    {
+      "eventId": "w49.6-2",
+      "path": "docs/preproduction/cinematic-art/reviewed-20261218-art-wave-6/diorama/w49.6-2-40901025ba.png",
+      "sha256": "40901025badc0ee818d7d5e93e4874739b0bbef6c9855eafc77303e1eeb86b92",
+      "decision": "HOLD_VISUAL_MISMATCH_OR_AMBIGUITY",
+      "reason": "Empty energy apparatus emitting a beam; Victor launching the device is not shown."
+    },
+    {
+      "eventId": "w51.1-7",
+      "path": "docs/preproduction/cinematic-art/series/diorama/w51.1-7.png",
+      "sha256": "682dbea0f53998944252d03f022c8b2baeab1b7651c83d02920f08595447903f",
+      "decision": "HOLD_VISUAL_MISMATCH_OR_AMBIGUITY",
+      "reason": "Generic diner-booth conversation; refusal of her plan is not visually distinct."
+    },
+    {
+      "eventId": "w51.2-7",
+      "path": "docs/preproduction/cinematic-art/series/diorama/w51.2-7.png",
+      "sha256": "bcbe6c133ced3816ec8799e091878a59140e6f36302c6945335e29c6e1af89e9",
+      "decision": "HOLD_VISUAL_MISMATCH_OR_AMBIGUITY",
+      "reason": "Generic diner conversation near-duplicate to w51.1-7; hearing about Maya is not visually established."
+    },
+    {
+      "eventId": "w51.3-6",
+      "path": "docs/preproduction/cinematic-art/series/diorama/w51.3-6.png",
+      "sha256": "66f6546a34e5d574d210a5e94f2bf7e152690c3529cb8dc17e5c96de6bfc42af",
+      "decision": "HOLD_VISUAL_MISMATCH_OR_AMBIGUITY",
+      "reason": "Character build mismatch: depicts a slender gray-haired man rather than Fisk."
+    },
+    {
+      "eventId": "w51.4-1",
+      "path": "docs/preproduction/cinematic-art/series/diorama/w51.4-1.png",
+      "sha256": "b965e41b88a8d186cc2469c1c09cef43f634ec74624928ce9f1933e4c3d369d",
+      "decision": "HOLD_VISUAL_MISMATCH_OR_AMBIGUITY",
+      "reason": "Character build mismatch for Fisk and generic table dialogue."
+    },
+    {
+      "eventId": "w51.4-2",
+      "path": "docs/preproduction/cinematic-art/series/diorama/w51.4-2.png",
+      "sha256": "9579c9ebf1c78d4de282bfaa69f2063f45597940c5eecf7add748f25ba2559e2",
+      "decision": "HOLD_VISUAL_MISMATCH_OR_AMBIGUITY",
+      "reason": "Generic rocking-chair sunset scene; weighing a return is not visually distinct."
+    },
+    {
+      "eventId": "w51.4-4",
+      "path": "docs/preproduction/cinematic-art/series/diorama/w51.4-4.png",
+      "sha256": "60d9582cb7a26a24cac85a8cec1039188253c3969a5f134cd9edb15a2d0101a6",
+      "decision": "HOLD_VISUAL_MISMATCH_OR_AMBIGUITY",
+      "reason": "Warm joyful photo-sharing smile does not convey questioning her inheritance."
+    },
+    {
+      "eventId": "w51.4-5",
+      "path": "docs/preproduction/cinematic-art/series/diorama/w51.4-5.png",
+      "sha256": "94d97cceac2546c6917fd47982b25f736440e9ad621f876cfdb0c2a581eb84e8",
+      "decision": "HOLD_VISUAL_MISMATCH_OR_AMBIGUITY",
+      "reason": "Character build mismatch for Fisk and generic table conversation."
+    },
+    {
+      "eventId": "w51.5-7",
+      "path": "docs/preproduction/cinematic-art/series/diorama/w51.5-7.png",
+      "sha256": "b27dc9f4e99a407f0ea2c27931797aa06a152f85a3092812e0f7c5b2230e11b3",
+      "decision": "HOLD_VISUAL_MISMATCH_OR_AMBIGUITY",
+      "reason": "Character build mismatch: slender gray-haired man watching TV instead of Fisk."
+    },
+    {
+      "eventId": "w52.2-1",
+      "path": "docs/preproduction/cinematic-art/reviewed-20261217-altwaveab/diorama/w52.2-1-bab6f7ec32.png",
+      "sha256": "bab6f7ec32134f47eeab97fb5de63edf468ad8aa35b9e3c3caad6d4f5bebc09b",
+      "decision": "HOLD_VISUAL_MISMATCH_OR_AMBIGUITY",
+      "reason": "Styling mismatch for Agatha (elderly gray-haired cottage woman) and Road request not visually clear."
+    }
+  ],
+  "acceptedAsProvisionalAnchors": [
+    {
+      "eventId": "w48.1-4",
+      "path": "docs/preproduction/cinematic-art/generated-20261215/diorama/w48.1-4.png",
+      "sha256": "ad25ee8e268d85ea5cfc79f23efb78054a557b52a47599444be06d6d0408df6f",
+      "visuallyInspected": true,
+      "observation": "A dark-coated man raises his hand shading his eyes while scanning across a sweeping European stone plaza filled with pedestrians. No flags, logos, readable text or weapons observed.",
+      "limits": "Plaza architecture, crowd and stylized appearance are interpretive; rights UNVERIFIED and founder approval NONE.",
+      "focus": "Follow his searching gaze across the crowded stone plaza.",
+      "sourceEvidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Secret_Invasion_(TV_series)#Episodes",
+          "scope": "Secret Invasion Episode 1 supports: Fury searches the square."
+        }
+      ],
+      "sourceDetailSha256": "4cfbef84f9ac950e205d79fa91d3e1f3797a83d5bff70c7e14079531cc2254dd"
+    },
+    {
+      "eventId": "w48.1-s1",
+      "path": "docs/preproduction/cinematic-art/generated-20261215/diorama/w48.1-s1.png",
+      "sha256": "000ce9407aad4683bdbdb5a7efa5e26e235e77b9c92ad79404c19722840973aa",
+      "visuallyInspected": true,
+      "observation": "A bald man in a long dark trench coat pauses in an empty evening historic square staring down at a colorful child's ball on the cobblestones. No flags, logos, readable text or weapons observed.",
+      "limits": "Square architecture, missing eyepatch detail and stylized appearance are interpretive; rights UNVERIFIED and founder approval NONE.",
+      "focus": "Connect his tense gaze downward to the colorful ball on the pavement.",
+      "sourceEvidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Secret_Invasion_(TV_series)#Episodes",
+          "scope": "Secret Invasion Episode 1 supports: Fury notices a child's ball."
+        }
+      ],
+      "sourceDetailSha256": "de9a88a69746a2292c6095d8edb405f6b9d03789322e5b2facd6eef5575f5f66"
+    },
+    {
+      "eventId": "w49.1-2",
+      "path": "docs/preproduction/cinematic-art/worlds/diorama/mobius-seeks-ob.png",
+      "sha256": "af7f438dbfa579f039047157afa7d943773f56f034996c15dc3e62bb5e068434",
+      "visuallyInspected": true,
+      "observation": "A brown-suited man with a satchel descends workshop stairs greeting a smiling repair technician surrounded by clocks and retro diagnostic instruments. No flags, logos, readable text or weapons observed.",
+      "limits": "Workshop props, clocks and stylized appearances are interpretive; rights UNVERIFIED and founder approval NONE.",
+      "focus": "Frame both figures meeting across the cluttered repair desk.",
+      "sourceEvidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Loki_season_2#Episodes",
+          "scope": "Loki S2E01 supports: Mobius seeks OB."
+        }
+      ],
+      "sourceDetailSha256": "5fd61b707f51ddd56c3e818025044e358efa81c04fdd876178487888de1c97a2"
+    },
+    {
+      "eventId": "w49.1-3",
+      "path": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w49.1-3.png",
+      "sha256": "af4806b23e81fc08809a0e108ecd8c8b9401bed8fbf6800ee72de767c17097dc",
+      "visuallyInspected": true,
+      "observation": "A bespectacled technician in a retro patterned shirt uses tweezers to assemble a glowing brass gear extractor above hand-drawn blueprints. No flags, logos, readable text or weapons observed.",
+      "limits": "Workshop styling, extractor design and skyline are interpretive; rights UNVERIFIED and founder approval NONE.",
+      "focus": "Center on the technician's hands tuning the glowing brass extractor.",
+      "sourceEvidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Loki_season_2#Episodes",
+          "scope": "Loki S2E01 supports: Past OB builds an extractor."
+        }
+      ],
+      "sourceDetailSha256": "21935d9bd97562adb8135b078d6d8dbbf8ad8c14f5cec01babdfba9717616fd8"
+    },
+    {
+      "eventId": "w49.1-4",
+      "path": "docs/preproduction/cinematic-art/generated-20261215/diorama/w49.1-4.png",
+      "sha256": "debee8d42a0f489c0733f9789cf569fe2ad0e96bf7f96480211319ed4d6fdcd8",
+      "visuallyInspected": true,
+      "observation": "A back-facing gray-haired man in a brown suit walks across a marble rotunda through a tall arched doorway overlooking luminous golden spires. No recognizable face, flags, logos, readable text or weapons observed.",
+      "limits": "Chamber architecture, skyline and rear view are interpretive; rights UNVERIFIED and founder approval NONE.",
+      "focus": "Follow the lone back-facing figure entering the sunlit arched doorway.",
+      "sourceEvidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Loki_season_2#Episodes",
+          "scope": "Loki S2E01 supports: Present Mobius enters the chamber."
+        }
+      ],
+      "sourceDetailSha256": "7e4554973a0b6ae9d6508945500acc2f50b08ce52aa0d4d7595c263f71404b87"
+    },
+    {
+      "eventId": "w49.1-s1",
+      "path": "docs/preproduction/cinematic-art/reviewed-20261217-navb/diorama/w49.1-s1-ceea4c38b2.png",
+      "sha256": "ceea4c38b29f52c8edd2b2d6a6cf9a9abb9cbc96d5d48150ef1827ba060d27ae",
+      "visuallyInspected": true,
+      "observation": "Inside a brass-and-wood elevator, a startled green-suited man spins around toward a vintage rotary telephone vibrating with golden ringing arcs on a pedestal. No flags, logos, readable text or weapons observed.",
+      "limits": "Elevator design, phone styling and stylized appearance are interpretive; rights UNVERIFIED and founder approval NONE.",
+      "focus": "Connect his startled glance to the vibrating ringing telephone.",
+      "sourceEvidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Loki_season_2#Episodes",
+          "scope": "Loki S2E01 supports: A ringing telephone distracts Loki."
+        }
+      ],
+      "sourceDetailSha256": "41947bf5e787d00de7b365721e84f38cd0c48ff4b8dcd44b98c2b1c89b403e55"
+    },
+    {
+      "eventId": "w49.2-3",
+      "path": "docs/preproduction/cinematic-art/generated-20261215/diorama/w49.2-3.png",
+      "sha256": "4e811095e1a9a7e49675b62d0a6572951fdd332486af8ebe44d7f3eae4b6038b",
+      "visuallyInspected": true,
+      "observation": "A blonde woman sits across a wooden desk keenly studying a tense, clasped-hands suited man sitting opposite under a brass lamp. No flags, logos, readable text or weapons observed.",
+      "limits": "Office interior, wardrobe and stylized appearances are interpretive; rights UNVERIFIED and founder approval NONE.",
+      "focus": "Hold on the observant woman studying the guarded man.",
+      "sourceEvidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Loki_season_2#Episodes",
+          "scope": "Loki S2E02 supports: Sylvie reads Brad."
+        }
+      ],
+      "sourceDetailSha256": "4551484e64e443ee246fdba6336c6a90350b75d373a994208728569b4d8b7b2e"
+    },
+    {
+      "eventId": "w49.3-1",
+      "path": "docs/preproduction/cinematic-art/generated-20261215/diorama/w49.3-1.png",
+      "sha256": "ecb377100752919299a4d78960dde338ff20a593b5d4f4691a5921e9351d4c22",
+      "visuallyInspected": true,
+      "observation": "An animated smiling orange clock mascot sits atop a grand empty library desk beside a thick closed brown leather handbook. No flags, logos, readable text or weapons observed.",
+      "limits": "Library architecture, mascot design and book cover are interpretive; rights UNVERIFIED and founder approval NONE.",
+      "focus": "Hold on the leather handbook beside the smiling clock mascot.",
+      "sourceEvidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Loki_season_2#Episodes",
+          "scope": "Loki S2E03 supports: Miss Minutes leaves a handbook."
+        }
+      ],
+      "sourceDetailSha256": "9b5d4a0c524e3a565bfcda0e97055c419d933de380936cb0f2e3c2f638e420cc"
+    },
+    {
+      "eventId": "w49.3-2",
+      "path": "docs/preproduction/cinematic-art/generated-20261215/diorama/w49.3-2.png",
+      "sha256": "2a236ad4ede0a938b62973b28e71d21089f30d14eb969ea6e8c0e5b24059a6bb",
+      "visuallyInspected": true,
+      "observation": "Inside a gas-lit Victorian workshop, a bespectacled inventor leans intently adjusting an intricate brass gear mechanism beside scrolls, astrolabe and blueprints. No flags, logos, readable text or weapons observed.",
+      "limits": "Period workshop props, inventions and stylized appearance are interpretive; rights UNVERIFIED and founder approval NONE.",
+      "focus": "Center on the inventor adjusting the brass clockwork prototype.",
+      "sourceEvidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Loki_season_2#Episodes",
+          "scope": "Loki S2E03 supports: Victor Timely grows into an inventor."
+        }
+      ],
+      "sourceDetailSha256": "97997773dcc21bca387ddba440a8382124011c572f9c50560fbc92e29fdf193f"
+    },
+    {
+      "eventId": "w49.5-1",
+      "path": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w49.5-1.png",
+      "sha256": "fb1b624953f6c955e223ac7d4b2491bc3d0e0849c314036ae8ba6d2697cf8cd8",
+      "visuallyInspected": true,
+      "observation": "A back-facing dark-coated traveler inside a vintage record shop watches through a large window as two friends laugh joyfully over coffee outside. No flags, logos, readable text or weapons observed.",
+      "limits": "Shop records, street view and stylized appearances are interpretive; rights UNVERIFIED and founder approval NONE.",
+      "focus": "Contrast the lone foreground watcher against the laughing pair outside.",
+      "sourceEvidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Loki_season_2#Episodes",
+          "scope": "Loki S2E05 supports: Loki finds friends living other lives."
+        }
+      ],
+      "sourceDetailSha256": "6954d60d0f47f4b226f706113acc611594fb9ad8698ca97a9a0d3a46e7f48594"
+    },
+    {
+      "eventId": "w49.5-2",
+      "path": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w49.5-2.png",
+      "sha256": "611408ec4e9a04804dadd7f7d14962aae8b00b4217599223bf83ae75cec91435",
+      "visuallyInspected": true,
+      "observation": "The bespectacled technician uses tweezers to carefully assemble a glowing cyan-and-gold spherical clockwork device on his workshop desk. No flags, logos, readable text or weapons observed.",
+      "limits": "Device geometry, workshop clocks and skyline are interpretive; rights UNVERIFIED and founder approval NONE.",
+      "focus": "Hold on the glowing spherical device under the desk lamp.",
+      "sourceEvidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Loki_season_2#Episodes",
+          "scope": "Loki S2E05 supports: OB builds a device."
+        }
+      ],
+      "sourceDetailSha256": "595f6d9bf551e81f76267cb01e624ffbc295247360e4e7ce91928e7f6df4ccf5"
+    },
+    {
+      "eventId": "w49.5-3",
+      "path": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w49.5-3.png",
+      "sha256": "fc57df1d32d4638dd51ab823342fb057147f349c060871b08f7b00726ad7044d",
+      "visuallyInspected": true,
+      "observation": "In a rain-lit night diner booth, a skeptical blonde woman leans forward questioning a guarded dark-coated man resting his chin on his hand. No flags, logos, readable text or weapons observed.",
+      "limits": "Diner interior, wardrobe and stylized appearances are interpretive; rights UNVERIFIED and founder approval NONE.",
+      "focus": "Frame the tense questioning exchange across the diner booth.",
+      "sourceEvidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Loki_season_2#Episodes",
+          "scope": "Loki S2E05 supports: Sylvie questions Loki's motive."
+        }
+      ],
+      "sourceDetailSha256": "b93d60e144fb68a1f45d79936e91873fbcd1c126e0097d7b1b30abdc1a0f19b4"
+    },
+    {
+      "eventId": "w49.5-6",
+      "path": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w49.5-6.png",
+      "sha256": "34b54034511b06d8dc0d375a8db67e8a1c54982ae0f8cc0fa0d3a02d88b228a7",
+      "visuallyInspected": true,
+      "observation": "Five glowing stepping-circle echoes track a dark-coated figure deliberately steering his time-slip jumps across a circular hall toward a glowing brass temporal device. No flags, logos, readable text or weapons observed.",
+      "limits": "Echo motion visualization, device geometry and stylized figure are interpretive; rights UNVERIFIED and founder approval NONE.",
+      "focus": "Track the progression of glowing echoes steering toward the device.",
+      "sourceEvidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Loki_season_2#Episodes",
+          "scope": "Loki S2E05 supports: Loki learns to steer his jumps."
+        }
+      ],
+      "sourceDetailSha256": "0f57f6d111660af6fd85ca42b94b46c7394ed51e9ca60a90b3a84c9a8b5f0669"
+    },
+    {
+      "eventId": "w49.5-s1",
+      "path": "docs/preproduction/cinematic-art/reviewed-20261217-navc/diorama/w49.5-s1-51b29662bd.png",
+      "sha256": "51b29662bdf75418b345075422dcac361b5fd1653b6c5408d0895b76641ebdec",
+      "visuallyInspected": true,
+      "observation": "Inside a 1970s wood-paneled showroom, a smiling brown-suited salesman gestures proudly at a vintage golden sedan beside a pondering customer. No flags, logos, readable text or weapons observed.",
+      "limits": "Showroom architecture, car design and stylized appearances are interpretive; rights UNVERIFIED and founder approval NONE.",
+      "focus": "Frame the salesman presenting the golden sedan to the customer.",
+      "sourceEvidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Loki_season_2#Episodes",
+          "scope": "Loki S2E05 supports: Don tries to sell a vehicle."
+        }
+      ],
+      "sourceDetailSha256": "0eec4a3846c3286d610a8dabc4a84d3215b79d652c80680215e7a458bfa4634b"
+    },
+    {
+      "eventId": "w51.2-1",
+      "path": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w51.2-1.png",
+      "sha256": "19b98a64a2d5d9e4711d5cac451f2a51e9402e84d492a176b10f844829244f32",
+      "visuallyInspected": true,
+      "observation": "Inside a rustic electronics repair shed, a braided woman pitches eagerly across a workbench full of radios and tools to a smiling young man listening closely. No flags, logos, readable text or weapons observed.",
+      "limits": "Shed tools, landscape and stylized appearances are interpretive; rights UNVERIFIED and founder approval NONE.",
+      "focus": "Frame both figures collaborating across the electronics workbench.",
+      "sourceEvidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Echo_(miniseries)#Episodes",
+          "scope": "Echo Episode 2 supports: Maya recruits Biscuits."
+        }
+      ],
+      "sourceDetailSha256": "14976f1a8911f362d0df30c74a7d96ab3f1cec3571e391d1db00b9cb90a40cf1"
+    },
+    {
+      "eventId": "w51.2-6",
+      "path": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w51.2-6.png",
+      "sha256": "aeba205c9313d2619956a2ab714c11ef2552041184a23b31c8deef4360500a13",
+      "visuallyInspected": true,
+      "observation": "A braided woman carrying a satchel steps through the open doorway of a sunlit desert workshop greeting a smiling older craftsman behind a wooden counter. No flags, logos, readable text or weapons observed.",
+      "limits": "Workshop textiles, pottery and stylized appearances are interpretive; rights UNVERIFIED and founder approval NONE.",
+      "focus": "Follow her entering the doorway toward the craftsman.",
+      "sourceEvidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Echo_(miniseries)#Episodes",
+          "scope": "Echo Episode 2 supports: She seeks Skully."
+        }
+      ],
+      "sourceDetailSha256": "7f69391011b4b1f08f8387b935f47adb11dd776ed3ee5ed2368ab99f5dda3d71"
+    },
+    {
+      "eventId": "w51.2-s1",
+      "path": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w51.2-s1.png",
+      "sha256": "a73af7c87cc7e715165b10ebd92b8e38bd980147ca1d88c80dc67714371a1a83",
+      "visuallyInspected": true,
+      "observation": "A young man drives a weathered vintage van along a sunset country road racing right alongside a speeding passenger train. No flags, logos, readable text or weapons observed.",
+      "limits": "Van model, prairie scenery and train styling are interpretive; rights UNVERIFIED and founder approval NONE.",
+      "focus": "Hold wide showing both the van and speeding train side-by-side.",
+      "sourceEvidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Echo_(miniseries)#Episodes",
+          "scope": "Echo Episode 2 supports: Biscuits drives beside the train."
+        }
+      ],
+      "sourceDetailSha256": "6df9729e72d35ff66e09a9946afddd04dba2ead5ea1aab90b1e035f85f178efc"
+    },
+    {
+      "eventId": "w51.4-6",
+      "path": "docs/preproduction/cinematic-art/series/diorama/w51.4-6.png",
+      "sha256": "dacd7fb0101c8020dee5f21db68ab0372c290b64363a4170862a363d2b7864cb",
+      "visuallyInspected": true,
+      "observation": "A back-facing braided woman carrying a leather duffel bag walks alone down a sunset rural road away from a lit wooden house. No recognizable face, flags, logos, readable text or weapons observed.",
+      "limits": "House architecture, prairie sunset and rear view are interpretive; rights UNVERIFIED and founder approval NONE.",
+      "focus": "Follow her departing silhouette down the open sunset road.",
+      "sourceEvidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Echo_(miniseries)#Episodes",
+          "scope": "Echo Episode 4 supports: Maya leaves without him."
+        }
+      ],
+      "sourceDetailSha256": "e08e2b3c2d0c93236e7dcba3a7db21e0a3c56dc41572c684aa98f7f87134e65c"
+    },
+    {
+      "eventId": "w52.1-2",
+      "path": "docs/preproduction/cinematic-art/worlds/diorama/agatha-teen-interruption.png",
+      "sha256": "182ab7d6232ba8c9f9d9b71123134957faf4be68f48239b4e049cbede8a82e83",
+      "visuallyInspected": true,
+      "observation": "A woman holding a magnifying glass over desk papers turns startled toward a smiling backpacked teenager standing in the open study doorway. No flags, logos, readable text or weapons observed.",
+      "limits": "Study furnishings, wardrobe and stylized appearances are interpretive; rights UNVERIFIED and founder approval NONE.",
+      "focus": "Connect the startled investigator to the teenager at the doorway.",
+      "sourceEvidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Agatha_All_Along_(miniseries)#Episodes",
+          "scope": "Agatha All Along Episode 1 supports: A teenager interrupts the investigation."
+        }
+      ],
+      "sourceDetailSha256": "b5161dc019b844acfd03d50a07c3bd5819ddbe3aa521dd4fc0da497f1ec0b696"
+    },
+    {
+      "eventId": "w52.1-3",
+      "path": "docs/preproduction/cinematic-art/worlds/diorama/agatha-awakens.png",
+      "sha256": "a6fc0605de409e273d4eb0c39af9225e07919e3a14b22d6212e863e3f8602f81",
+      "visuallyInspected": true,
+      "observation": "A back-facing woman in a purple robe stares into an antique bedroom mirror framed by glowing violet sparks breaking away. No flags, logos, readable text or weapons observed.",
+      "limits": "Bedroom styling, violet spark effect and stylized reflection are interpretive; rights UNVERIFIED and founder approval NONE.",
+      "focus": "Center on the awakened reflection framed by violet sparks.",
+      "sourceEvidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Agatha_All_Along_(miniseries)#Episodes",
+          "scope": "Agatha All Along Episode 1 supports: Agatha escapes Wanda's spell."
+        }
+      ],
+      "sourceDetailSha256": "8e48c3b085ce63c5802867383aaaf489216f5598d7d7b25a476a51305567d0ab"
+    },
+    {
+      "eventId": "w52.1-4",
+      "path": "docs/preproduction/cinematic-art/generated-20261215/diorama/w52.1-4.png",
+      "sha256": "51ad415089f0ee32037adf4e49ba6fb70816230f693cf0caca9a1757bd01a9da",
+      "visuallyInspected": true,
+      "observation": "A back-facing cloaked woman arrives outside the glowing open doorway of an antique curiosity shop as a smiling woman gestures warmly from within. No flags, logos, readable text or weapons observed.",
+      "limits": "Shop interior, wardrobe and stylized appearances are interpretive; rights UNVERIFIED and founder approval NONE.",
+      "focus": "Frame the arriving visitor crossing toward the lit shop doorway.",
+      "sourceEvidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Agatha_All_Along_(miniseries)#Episodes",
+          "scope": "Agatha All Along Episode 1 supports: Rio arrives."
+        }
+      ],
+      "sourceDetailSha256": "620fc2233b5171ddc80d8b9699adf36d4554780185a44d6e49fc31f58dabdb15"
+    },
+    {
+      "eventId": "w52.2-2",
+      "path": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w52.2-2.png",
+      "sha256": "308d03883e51df4dd3943d2ee1867a58f6174e93ab0763c225783b2a83157f4a",
+      "visuallyInspected": true,
+      "observation": "A commanding woman in a dark ornate coat stands welcoming five attentive women seated around a candlelit parlor table at twilight. No flags, logos, readable text or weapons observed.",
+      "limits": "Parlor interior, attendees and stylized appearances are interpretive; rights UNVERIFIED and founder approval NONE.",
+      "focus": "Hold symmetrically on the standing recruiter addressing the seated circle.",
+      "sourceEvidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Agatha_All_Along_(miniseries)#Episodes",
+          "scope": "Agatha All Along Episode 2 supports: Agatha recruits a coven."
+        }
+      ],
+      "sourceDetailSha256": "a62850fa894ee80785f45da3457778484981a56fb3ee0ee2fcd56e09b47bfefd"
+    }
+  ],
+  "rights": "UNVERIFIED",
+  "approval": "NONE"
+}
