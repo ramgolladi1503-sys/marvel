@@ -19,9 +19,13 @@
 - **Unresolved holds / blocks:** `49` `GENERATION_HOLD` + `39` `GENERATION_OR_EDITORIAL_HOLD` + `46` `EDITORIAL_REPAIR_REQUIRED` + `1` `SOURCE_CLARIFICATION_HOLD` (`w33-s3`)
 - **Staged pilot candidates awaiting founder visual approval:** `9` (`6` anchors + `3` independent shots in `LOREVERSE_RELEASE_01/pilot-promotion-manifest-r16.json`); `1` rejected (`w44.6-2/shot2`, `INCOHERENT_GEOGRAPHY`).
 
-## Working Local Previews
-- **Full 205-unit Interactive Story Atlas:** `LOREVERSE_RELEASE_01/story-atlas-prototype.html` (powered by `LOREVERSE_RELEASE_01/story-atlas-data.json`, `0` missing images)
-- **Pilot Side-by-Side Approval Surface:** `LOREVERSE_RELEASE_01/pilot-storyboard-w41.1-w44.6.html`
+## Working Local Previews & Batch Tooling
+- **Full 205-unit Interactive Story Atlas:** `LOREVERSE_RELEASE_01/story-atlas-prototype.html` (powered by `LOREVERSE_RELEASE_01/story-atlas-data.json`, `0` missing images, `0` dangling links)
+- **Pilot Side-by-Side Approval Surface:** `LOREVERSE_RELEASE_01/pilot-storyboard-w41.1-w44.6.html` (`9` staged candidates awaiting approval)
+- **Batch Prompt Manifest (`1,183` eligible unheld events):** `LOREVERSE_RELEASE_01/batch-generation-prompts-r16.jsonl`
+- **Safe Dry-Run Batch Generator:** `LOREVERSE_RELEASE_01/run_batch_diorama_gen.py` (`--dry-run` default; supports `--provider openai|gemini`, `--unit`, `--limit N`, `--execute`)
+- **205-Unit Readiness Matrix:** `LOREVERSE_RELEASE_01/corpus-completion-audit-r16.json`
+- **47 Editorial/Source Repair Audit:** `LOREVERSE_RELEASE_01/editorial-repair-audit-r16.json`
 - **Reconciliation Ledger:** `LOREVERSE_RELEASE_01/universe-reconciliation-r16.json`
 
 ## Local Serve Command
