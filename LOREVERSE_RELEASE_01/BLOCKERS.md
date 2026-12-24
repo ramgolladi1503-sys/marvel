@@ -5853,6 +5853,7 @@ Source page 78 · Khonshu summons the gods
 Source page 78 · The council questions Harrow
 - INDIVIDUAL_PREFLIGHT_REQUIRED — R16 permits interpretive staging; this event still requires individual source, safety, rights and editorial preflight. Generation is not authorized by this classification.
 - SOURCE_AND_RIGHTS_REVIEW — Held image. Source fidelity, likeness and rights require review.
+- PANEL_ASSOCIATION_GAP — Not all three slots have an eligible image.
 - Next action — Confirm the central beat from the cited source, check safety, rights and exact-asset exclusions, then document creative staging as interpretive before generation or mapping.
 
 ## w43.3-4 · PARTIAL
@@ -5931,6 +5932,7 @@ Source page 79 · Steven identifies Alexander
 Source page 80 · Taweret weighs two hearts
 - INDIVIDUAL_PREFLIGHT_REQUIRED — R16 permits interpretive staging; this event still requires individual source, safety, rights and editorial preflight. Generation is not authorized by this classification.
 - SOURCE_AND_RIGHTS_REVIEW — Held image. Source fidelity, likeness and rights require review.
+- PANEL_ASSOCIATION_GAP — Not all three slots have an eligible image.
 - Next action — Confirm the central beat from the cited source, check safety, rights and exact-asset exclusions, then document creative staging as interpretive before generation or mapping.
 
 ## w43.5-2 · PARTIAL
@@ -6050,6 +6052,7 @@ Source page 82 · Bruno helps her escape
 Source page 82 · Kamala wears the bangle
 - INDIVIDUAL_PREFLIGHT_REQUIRED — R16 permits interpretive staging; this event still requires individual source, safety, rights and editorial preflight. Generation is not authorized by this classification.
 - SOURCE_AND_RIGHTS_REVIEW — Held image. Source fidelity, likeness and rights require review.
+- PANEL_ASSOCIATION_GAP — Not all three slots have an eligible image.
 - Next action — Confirm the central beat from the cited source, check safety, rights and exact-asset exclusions, then document creative staging as interpretive before generation or mapping.
 
 ## w44.1-5 · PARTIAL
