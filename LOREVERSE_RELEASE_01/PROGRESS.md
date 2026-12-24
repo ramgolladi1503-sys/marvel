@@ -1054,3 +1054,11 @@ A two-prompt parallel generation call for `w23-8` and `w49.4-5` returned an outp
 - Quota note: Nano Banana returned `HTTP 429 RESOURCE_EXHAUSTED` (reset ~5h) on secondary refinement attempts (not retried). Three subagents wrote internal v1 drafts in artifact dir (`13` total JPEGs); only the `10` final candidate outputs were copied to `LOREVERSE_RELEASE_01/pilot-generated-r16/`.
 - Status: **`PILOT_REVIEW_REQUIRED`**. All 10 candidates remain isolated review assets pending founder visual inspection and approval before integration into canonical release manifests (`815` anchors, `2,742` panels, `60` independent shot panels / `35` events unchanged). `rights: UNVERIFIED`, `approval: NONE`.
 - Report: `LOREVERSE_RELEASE_01/pilot-execution-report-r16.json`; side-by-side HTML review: `LOREVERSE_RELEASE_01/pilot-storyboard-w41.1-w44.6.html`.
+
+
+## R16 pilot promotion-readiness review (`AWAITING_FOUNDER_VISUAL_APPROVAL`) · 2026-12-24T21:28:00Z
+
+- Verified all `10/10` pilot candidates and `8/8` unique reference files on disk with matching SHA-256 hashes (`7.6 GiB` free). Zero new generation calls or retries executed.
+- Created `LOREVERSE_RELEASE_01/pilot-promotion-manifest-r16.json` marking `9` candidates (`6` anchors + `3` independent shots) as `AWAITING_FOUNDER_VISUAL_APPROVAL`, keeping `w44.6-2/shot2` as `HOLD_REJECTED (INCOHERENT_GEOGRAPHY)` with corrected room-plan prompt, and proposing a ranked 10-shot next wave (`generationAuthorized: false`).
+- Upgraded `LOREVERSE_RELEASE_01/pilot-storyboard-w41.1-w44.6.html` with compact per-slot review table, full-size links, and explicit category badges.
+- Canonical counts remain unchanged pending explicit founder visual approval: `815` anchors, `2,742` panel associations, `60` independent shot panels / `35` events, `rights: UNVERIFIED`, `approval: NONE`.

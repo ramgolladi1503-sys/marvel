@@ -1,0 +1,233 @@
+{
+  "manifestId": "R16-PILOT-PROMOTION-MANIFEST-W41.1-W44.6",
+  "createdAtUtc": "2026-12-24T21:28:00Z",
+  "branch": "preprod/visual-wave-09-20261217",
+  "baseCommit": "853b807738253283213d930c59731d779f4b594e",
+  "status": "AWAITING_FOUNDER_VISUAL_APPROVAL",
+  "canonicalCountsCurrent": {
+    "sourceEvents": 2139,
+    "paths": 205,
+    "provisionalVerifiedAnchors": 815,
+    "distinctAnchorImages": 815,
+    "panelAssociations": 2742,
+    "independentShotPanels": 60,
+    "independentShotEvents": 35
+  },
+  "anticipatedCanonicalCountsIfAllNineApproved": {
+    "sourceEvents": 2139,
+    "paths": 205,
+    "provisionalVerifiedAnchors": 821,
+    "distinctAnchorImages": 821,
+    "panelAssociations": "2742 + up to 6 new primary anchor associations (exact count computed upon authorized integration)",
+    "independentShotPanels": 63,
+    "independentShotEvents": 38,
+    "deltaAnchors": "+6",
+    "deltaIndependentShotPanels": "+3",
+    "deltaIndependentShotEvents": "+3 (w41.1-4, w41.1-7, w44.6-5 are not currently in shot-studies.json)"
+  },
+  "rights": "UNVERIFIED",
+  "releaseApproval": "NONE",
+  "governanceNotes": [
+    "No candidate has been added to canonical manifests (release-index.json, event-anchor-index.json, shot-studies.json) yet.",
+    "w41.1-6 (batch-100 rejected a28a95f6efbe desk-globe) and w44.6-3 (batch-104 rejected 96ab6919d174 daylight/uniform) retain historical heldCandidates records. Explicit founder approval is required to supersede those rejected candidates with the new pilot images without erasing historical holds.",
+    "Approving pilot images for internal preproduction does NOT clear commercial rights or public release."
+  ],
+  "candidatesAwaitingApproval": [
+    {
+      "targetId": "w41.1-1",
+      "kind": "EVENT_ANCHOR",
+      "sourceDetail": "Loki escapes New York",
+      "sourceDetailSha256": "047f7d857fc552614808a0a4a1f5f110e612d694e135799e4f3d230d2cec10a7",
+      "path": "LOREVERSE_RELEASE_01/pilot-generated-r16/w41.1-1.jpg",
+      "sha256": "592b866c5ca5003d8be5ad346a69b7b6dee56393b7c349cbef925e4a78275a8b",
+      "dimensions": "1344x756",
+      "bytes": 593130,
+      "provenance": "Antigravity built-in generate_image (Nano Banana), internal preproduction pilot, no paid API",
+      "references": [
+        {"path": "LOREVERSE_RELEASE_01/artwork/w41.1-2-reviewed-anchor-r1.png", "sha256": "64862297f8a333423da92d17583a1e824e29e3e3c0dcb5f632d6434c43262b4c"}
+      ],
+      "qaScore": "10/10",
+      "hardFail": null,
+      "historicalHeldSupersessionRequired": false,
+      "status": "AWAITING_FOUNDER_VISUAL_APPROVAL"
+    },
+    {
+      "targetId": "w41.1-6",
+      "kind": "EVENT_ANCHOR",
+      "sourceDetail": "Loki reconsiders control",
+      "sourceDetailSha256": "b29d0ae23e6d3ad4e6847fd2ced109d7e1cad7be7a6f6381a582e4273cd4450f",
+      "path": "LOREVERSE_RELEASE_01/pilot-generated-r16/w41.1-6.jpg",
+      "sha256": "29c351df173c0e0790697e96f33a584578a7a71048fd03707651749a09be5eec",
+      "dimensions": "1344x756",
+      "bytes": 630876,
+      "provenance": "Antigravity built-in generate_image (Nano Banana), internal preproduction pilot, no paid API",
+      "references": [
+        {"path": "docs/preproduction/cinematic-art/worlds/diorama/tva-screening.png", "sha256": "9d97348c9f3cc9a077224d44feddde5cc52a936439d9a45e2af063c77398ec97"},
+        {"path": "docs/preproduction/cinematic-art/worlds/diorama/tva-file-review.png", "sha256": "ad6d1a8dfa467570cd460a5b9903b5d9e5d73b31f2d70b8a03e3a4df5d9b3560"},
+        {"path": "docs/preproduction/cinematic-art/generated-20261215/diorama/w41.1-5.png", "sha256": "696ccd9b4f04c4033f5b59a250238e971a892b154fbf61ad3ea7b4dc7d05fe7e"}
+      ],
+      "qaScore": "10/10",
+      "hardFail": null,
+      "historicalHeldSupersessionRequired": true,
+      "priorRejectedSha256Prefix": "a28a95f6efbe",
+      "status": "AWAITING_FOUNDER_VISUAL_APPROVAL"
+    },
+    {
+      "targetId": "w44.6-1",
+      "kind": "EVENT_ANCHOR",
+      "sourceDetail": "Agents pursue Kamran",
+      "sourceDetailSha256": "41f7463634c16526f83ce6c7341262c425c41ef269831d8863a4751df8fd9bf5",
+      "path": "LOREVERSE_RELEASE_01/pilot-generated-r16/w44.6-1.jpg",
+      "sha256": "f3e822c4c9ce980719af8f9770b138e3e2935ef779b3c3e9d49a60e2e829cb8c",
+      "dimensions": "1344x756",
+      "bytes": 631402,
+      "provenance": "Antigravity built-in generate_image (Nano Banana), internal preproduction pilot, no paid API",
+      "references": [
+        {"path": "docs/preproduction/cinematic-art/worlds/diorama/friends-shelter-school.png", "sha256": "f5aa46792f0bca97614294f42b15ff8c66c13e6b4e846e2302452ea8d8e0ec34"}
+      ],
+      "qaScore": "10/10",
+      "hardFail": null,
+      "historicalHeldSupersessionRequired": false,
+      "status": "AWAITING_FOUNDER_VISUAL_APPROVAL"
+    },
+    {
+      "targetId": "w44.6-3",
+      "kind": "EVENT_ANCHOR",
+      "sourceDetail": "Kamran learns of Najma’s death",
+      "sourceDetailSha256": "fc6cdf166d79019038a41c3c4ce59b1b732385684daf7e070f2eeffe45bc523a",
+      "path": "LOREVERSE_RELEASE_01/pilot-generated-r16/w44.6-3.jpg",
+      "sha256": "16b33b9e31870031b32a41de2f0415d8730f4e521a6e0022233aacad5aad159e",
+      "dimensions": "1344x756",
+      "bytes": 724250,
+      "provenance": "Antigravity built-in generate_image (Nano Banana), internal preproduction pilot, no paid API",
+      "references": [
+        {"path": "docs/preproduction/cinematic-art/worlds/diorama/friends-shelter-school.png", "sha256": "f5aa46792f0bca97614294f42b15ff8c66c13e6b4e846e2302452ea8d8e0ec34"}
+      ],
+      "qaScore": "10/10",
+      "hardFail": null,
+      "historicalHeldSupersessionRequired": true,
+      "priorRejectedSha256Prefix": "96ab6919d174",
+      "status": "AWAITING_FOUNDER_VISUAL_APPROVAL"
+    },
+    {
+      "targetId": "w44.6-4",
+      "kind": "EVENT_ANCHOR",
+      "sourceDetail": "His powers surge",
+      "sourceDetailSha256": "bfbab900539d5d3401627bf7c136eaa516fde72815639517ef0dc64423ad2aa8",
+      "path": "LOREVERSE_RELEASE_01/pilot-generated-r16/w44.6-4.jpg",
+      "sha256": "1431d8e14466295d7d958b567b63800a2f7dd0a2230ebe70dbce42b235510984",
+      "dimensions": "1344x756",
+      "bytes": 857276,
+      "provenance": "Antigravity built-in generate_image (Nano Banana), internal preproduction pilot, no paid API",
+      "references": [
+        {"path": "docs/preproduction/cinematic-art/worlds/diorama/friends-shelter-school.png", "sha256": "f5aa46792f0bca97614294f42b15ff8c66c13e6b4e846e2302452ea8d8e0ec34"},
+        {"path": "LOREVERSE_RELEASE_01/artwork/w44.6-s1-reviewed-anchor-r1.png", "sha256": "5b201cfe1e781c6bffa26463123329dba585b0ef0a58318d06536862628acd59"}
+      ],
+      "qaScore": "10/10",
+      "hardFail": null,
+      "historicalHeldSupersessionRequired": false,
+      "status": "AWAITING_FOUNDER_VISUAL_APPROVAL"
+    },
+    {
+      "targetId": "w44.6-5",
+      "kind": "EVENT_ANCHOR",
+      "sourceDetail": "Kamala shields the crowd",
+      "sourceDetailSha256": "56cef0b9b2f1b39e71a37e3bab2db69e95f788170218ae61a7c9dae867c2e53d",
+      "path": "LOREVERSE_RELEASE_01/pilot-generated-r16/w44.6-5.jpg",
+      "sha256": "9a240c32c46454d48d1696e2f4a0f5e2d8a50f52df00ec7e22ad28bb2d5dff36",
+      "dimensions": "1344x756",
+      "bytes": 886345,
+      "provenance": "Antigravity built-in generate_image (Nano Banana), internal preproduction pilot, no paid API",
+      "references": [
+        {"path": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w44.6-6.png", "sha256": "9c91739af14f8a89c2dc7c22f92436523da54424ecec66d26f48099429cf7426"},
+        {"path": "LOREVERSE_RELEASE_01/artwork/w44.6-s1-reviewed-anchor-r1.png", "sha256": "5b201cfe1e781c6bffa26463123329dba585b0ef0a58318d06536862628acd59"}
+      ],
+      "qaScore": "10/10",
+      "hardFail": null,
+      "historicalHeldSupersessionRequired": false,
+      "status": "AWAITING_FOUNDER_VISUAL_APPROVAL"
+    },
+    {
+      "targetId": "w41.1-4/shot2",
+      "kind": "INDEPENDENT_SHOT",
+      "parentEventId": "w41.1-4",
+      "sourceDetail": "Reverse reaction MCU: Loki's face lit by ending projection reel",
+      "sourceDetailSha256": "8ab76a94ebf6f3b0d112c7d8d93e85b0a72f340c95868e3e32d84b1e3d7ef75c",
+      "path": "LOREVERSE_RELEASE_01/pilot-generated-r16/w41.1-4-shot2.jpg",
+      "sha256": "12138010c9722c361b56e6a4e5c644cbb425d3805879f4f4220f2abd7c0aa472",
+      "dimensions": "1344x756",
+      "bytes": 442235,
+      "provenance": "Antigravity built-in generate_image (Nano Banana), internal preproduction pilot, no paid API",
+      "references": [
+        {"path": "docs/preproduction/cinematic-art/worlds/diorama/tva-screening.png", "sha256": "9d97348c9f3cc9a077224d44feddde5cc52a936439d9a45e2af063c77398ec97"}
+      ],
+      "qaScore": "10/10",
+      "hardFail": null,
+      "status": "AWAITING_FOUNDER_VISUAL_APPROVAL"
+    },
+    {
+      "targetId": "w41.1-7/shot2",
+      "kind": "INDEPENDENT_SHOT",
+      "parentEventId": "w41.1-7",
+      "sourceDetail": "Over-Mobius-shoulder tension beat with Loki and blank folder",
+      "sourceDetailSha256": "a58dfe885485b3fe16526c7f9174da3a9e06e8f07f0c9d51421b818e2546ac3a",
+      "path": "LOREVERSE_RELEASE_01/pilot-generated-r16/w41.1-7-shot2.jpg",
+      "sha256": "222f1e2780ad90341797ad075820d2d9a86f655c11b73e7430aff2c8702e1a3a",
+      "dimensions": "1344x756",
+      "bytes": 736004,
+      "provenance": "Antigravity built-in generate_image (Nano Banana), internal preproduction pilot, no paid API",
+      "references": [
+        {"path": "docs/preproduction/cinematic-art/worlds/diorama/mobius-requests-help.png", "sha256": "6c8c57a6a04f3db303d348b026eb49df187e1e53264f5428295f2edac41436c1"}
+      ],
+      "qaScore": "9/10",
+      "hardFail": null,
+      "caveat": "Bottom diorama rim slightly cropped and rim skews cyan; recommend visual inspection at full size.",
+      "status": "AWAITING_FOUNDER_VISUAL_APPROVAL"
+    },
+    {
+      "targetId": "w44.6-5/shot2",
+      "kind": "INDEPENDENT_SHOT",
+      "parentEventId": "w44.6-5",
+      "sourceDetail": "Low over-the-shoulder crowd-scale angle behind sheltered neighbors facing barrier",
+      "sourceDetailSha256": "56cef0b9b2f1b39e71a37e3bab2db69e95f788170218ae61a7c9dae867c2e53d",
+      "path": "LOREVERSE_RELEASE_01/pilot-generated-r16/w44.6-5-shot2.jpg",
+      "sha256": "866308b6170ff9279605cccd5479063306fcc74124658c485eccf9ba9e889ccd",
+      "dimensions": "1344x756",
+      "bytes": 1059376,
+      "provenance": "Antigravity built-in generate_image (Nano Banana), internal preproduction pilot, no paid API",
+      "references": [
+        {"path": "LOREVERSE_RELEASE_01/artwork/w44.6-s1-reviewed-anchor-r1.png", "sha256": "5b201cfe1e781c6bffa26463123329dba585b0ef0a58318d06536862628acd59"},
+        {"path": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w44.6-6.png", "sha256": "9c91739af14f8a89c2dc7c22f92436523da54424ecec66d26f48099429cf7426"}
+      ],
+      "qaScore": "10/10",
+      "hardFail": null,
+      "status": "AWAITING_FOUNDER_VISUAL_APPROVAL"
+    }
+  ],
+  "heldRejectedShot": {
+    "targetId": "w44.6-2/shot2",
+    "path": "LOREVERSE_RELEASE_01/pilot-generated-r16/w44.6-2-shot2.jpg",
+    "sha256": "bd8726ab84e15cd9bc6ef2dcbb67493940e57dd2412ffe669b822de7f94f0acf",
+    "decision": "HOLD_REJECTED",
+    "hardFail": "INCOHERENT_GEOGRAPHY",
+    "reason": "Retained back-wall chalkboard/window layout from w44.6-2 and placed a freestanding detached wooden door inside the room instead of rotating camera toward a solid corridor doorway wall.",
+    "futureSingleRetryAuthorized": false,
+    "correctedRoomPlanPrompt": "16:9 stylized circular cutaway diorama on pure #000000 black with cyan-left to gold-right glowing rim. Rotate camera 180 degrees from w44.6-2! Show a CONTINUOUS SOLID interior drywall classroom exit wall across the entire back half of the circular stage (NO chalkboard, NO exterior skyline window behind the door). Built flush into the center of that solid wall is ONE wooden classroom exit door with a narrow vertical frosted/clear glass pane showing blue metal school lockers and mist in the hallway beyond. Two teens crouched low beside the solid wall left of the doorframe (girl in blue denim jacket and red scarf, boy in plaid flannel over tee, exact match to friends-shelter-school.png). Cool white flashlight beams slice sharply through the narrow door window from the corridor outside. Zero detached doors, zero school uniforms, zero text."
+  },
+  "rankedNextWaveProposal": {
+    "generationAuthorized": false,
+    "note": "Proposal ONLY — zero generation calls authorized until after pilot promotion review and built-in quota reset.",
+    "items": [
+      {"rank": 1, "targetId": "w44.6-2/shot2", "kind": "INDEPENDENT_SHOT_RETRY", "sourceDetail": "Doorway tension toward corridor flashlights", "styleRef": "docs/preproduction/cinematic-art/worlds/diorama/friends-shelter-school.png", "priorityReason": "Completes w44.6 continuity once quota resets."},
+      {"rank": 2, "targetId": "w49.1-1", "kind": "EVENT_ANCHOR", "sourceDetail": "Loki slips between times", "sourceDetailSha256": "e7959755b3dd89d3c97bf3d7b8c662a0f1fc740a57fc75a70f6a9f74b0d8bf6d", "styleRef": "docs/preproduction/cinematic-art/worlds/diorama/mobius-seeks-ob.png", "priorityReason": "Missing opening hook of Loki S2E01."},
+      {"rank": 3, "targetId": "w49.1-5", "kind": "EVENT_ANCHOR", "sourceDetail": "Loki encounters Sylvie", "sourceDetailSha256": "7a136eef9b527dd3c61de53ea1d63fb5da1c5091146f6eaec732322f1f97188e", "styleRef": "docs/preproduction/cinematic-art/generated-20261215/diorama/w49.1-4.png", "priorityReason": "Core future-TVA elevator climax setup."},
+      {"rank": 4, "targetId": "w49.1-6", "kind": "EVENT_ANCHOR", "sourceDetail": "An unseen figure prunes Loki", "sourceDetailSha256": "f79a797f08bd34fee182e3e534aaebaa5ee4b9af5261a65194e273c9f53f3a0e", "styleRef": "docs/preproduction/cinematic-art/generated-20261215/diorama/w49.1-4.png", "priorityReason": "Episode climax turning point."},
+      {"rank": 5, "targetId": "w49.1-7", "kind": "EVENT_ANCHOR", "sourceDetail": "Mobius pulls Loki back", "sourceDetailSha256": "5f0a2c96e79347e069b3b9147ec878405e7df339bc603f4c871b0268c85617de", "styleRef": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/w49.1-3.png", "priorityReason": "Loom resolution payoff."},
+      {"rank": 6, "targetId": "w45.1-1", "kind": "EVENT_ANCHOR", "sourceDetail": "A spacecraft interrupts a drive", "sourceDetailSha256": "f2f1dcdc524532e9947e5f7208d3ad2be48411d57534af308bd0c114e3d74949", "styleRef": "docs/preproduction/cinematic-art/series/diorama/w45.1-3.png", "priorityReason": "Missing inciting crash of She-Hulk S1E01."},
+      {"rank": 7, "targetId": "w45.1-2", "kind": "EVENT_ANCHOR", "sourceDetail": "Bruce’s blood enters Jen", "sourceDetailSha256": "39eedf38116e2dd732e9947e96e8b8765328472e009755ff483f0cabf997d880a", "styleRef": "docs/preproduction/cinematic-art/series/diorama/w45.1-3.png", "priorityReason": "Origin link into anchored w45.1-3 (non-graphic)."},
+      {"rank": 8, "targetId": "w45.1-6", "kind": "EVENT_ANCHOR", "sourceDetail": "Titania disrupts court", "sourceDetailSha256": "196279d34ad93538612845dd092638c0dba87961c617ca990bcc3bfdf52d9314", "styleRef": "docs/preproduction/cinematic-art/series/diorama/w45.1-7.png", "priorityReason": "Courtroom climax setup into anchored w45.1-7."},
+      {"rank": 9, "targetId": "w49.1-5/shot2", "kind": "INDEPENDENT_SHOT", "sourceDetail": "Tight elevator-door closing beat before pruning", "sourceDetailSha256": "7a136eef9b527dd3c61de53ea1d63fb5da1c5091146f6eaec732322f1f97188e", "styleRef": "docs/preproduction/cinematic-art/generated-20261215/diorama/w49.1-4.png", "priorityReason": "Heightens suspense between w49.1-5 and w49.1-6."},
+      {"rank": 10, "targetId": "w45.1-7/shot2", "kind": "INDEPENDENT_SHOT", "sourceDetail": "Wide courtroom gallery reaction shot after public transformation", "sourceDetailSha256": "3a4c673aac19b38b9815abe572ec9baa7834a8f2dcf2796928366863c82823d9", "styleRef": "docs/preproduction/cinematic-art/series/diorama/w45.1-7.png", "priorityReason": "Establishes scale and payoff of public reveal."}
+    ]
+  }
+}
