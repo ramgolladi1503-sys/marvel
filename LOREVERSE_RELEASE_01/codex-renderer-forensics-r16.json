@@ -1,0 +1,70 @@
+{
+  "reportId": "R16-CODEX-RENDERER-FORENSICS",
+  "checkedAtUtc": "2026-12-24T22:28:00Z",
+  "branch": "preprod/visual-wave-09-20261217",
+  "sourceRevision": "5b5a23b3238d1f3d5d8a53d528200ea3aaa278af",
+  "finding": "NO_PROCEDURAL_DIORAMA_ILLUSTRATION_ENGINE_EXISTS",
+  "summary": "All 1,265 artwork-provenance.json records and all 70 shot-studies.json records are AI-generated raster images (primarily from Codex's built-in 'OpenAI image_gen built-in' tool), NOT procedurally drawn by code. Earlier code-based tooling in the repository performs only: (1) text-only SVG placeholder slates, (2) deterministic 2D Pillow crop/scaling of existing images, and (3) historical R5 WebGL2 rendering of 86 GLB 3D prop/environment assets.",
+  "provenanceBreakdown": {
+    "artworkProvenanceEntries": 1265,
+    "shotStudiesEntries": 70,
+    "shotStudiesTool": "OpenAI image_gen built-in (70/70)",
+    "tools": {
+      "UNKNOWN": 805,
+      "OpenAI image_gen built-in": 272,
+      "Existing sealed artwork; original provenance retained": 74,
+      "See original provenance": 53,
+      "Previously generated local candidate; reused without regeneration.": 43,
+      "OpenAI image generation": 8,
+      "Pre-existing generated image; no new generation or asset copy in this review.": 5,
+      "OpenAI image generation via delegated Codex agent": 3,
+      "Existing locally generated artwork; no new generation in this batch.": 1,
+      "Pre-existing generated image; no new generation in this review.": 1
+    },
+    "origins": {
+      "AI-generated": 531,
+      "EXISTING_AI_GENERATED_HELD_STUDY": 410,
+      "AI_GENERATED_PROVISIONAL_STUDY": 271,
+      "EXISTING_PROVISIONAL_STUDY": 41,
+      "AI_GENERATED": 11,
+      "AI_GENERATED_PROVISIONAL_STUDY_EDIT": 1
+    }
+  },
+  "codeBasedToolsActuallyPresent": [
+    {
+      "path": "cinematic/build_neutral_slates.py",
+      "output": "docs/preproduction/neutral-slates/*.svg (1,590 SVGs)",
+      "capability": "Text-only cyan/gold-rimmed SVG placeholder slates ('No location, staging, action, or camera path depicted'). Cannot draw characters or narrative dioramas."
+    },
+    {
+      "path": "cinematic/panel_renderer.py",
+      "output": "docs/preproduction/cinematic-panels/*/{establish,approach,hold}.webp",
+      "capability": "Deterministic 2D Pillow crop/resize of existing raster images. Docstring explicitly notes: 'This does not synthesize new viewpoints.'"
+    },
+    {
+      "path": "renderer.js + models/*.glb",
+      "output": "86 GLB 3D assets (e.g. afghanistan_cave.glb, arc_reactor.glb, asgard.glb)",
+      "capability": "Historical R5 native WebGL2 renderer for 3D environment/prop models. Not circular cutaway character-action diorama illustrations."
+    }
+  ],
+  "twoVerifiedSourceToOutputTraces": [
+    {
+      "eventId": "w1-1",
+      "sourceDetail": "Convoy ambush wounds Tony",
+      "outputPath": "LOREVERSE_RELEASE_01/artwork/w1-1-convoy-ambush-aftermath-r1.png",
+      "sha256": "43fdcfdf54c5e68e91e7c0a5d9ce482112e2cfcac15b92692e5395c13f2c973f",
+      "recordedTool": "OpenAI image_gen built-in",
+      "recordedOrigin": "AI_GENERATED_PROVISIONAL_STUDY",
+      "visualInspection": "Painterly circular cutaway diorama of a damaged desert SUV with men assisting wounded Tony before mountains and trailing SUV; AI-generated raster artwork, not procedural SVG/Pillow."
+    },
+    {
+      "eventId": "w41.1-5",
+      "sourceDetail": "Stones sit powerless in a drawer",
+      "outputPath": "docs/preproduction/cinematic-art/generated-20261215/diorama/w41.1-5.png",
+      "sha256": "696ccd9b4f04c4033f5b59a250238e971a892b154fbf61ad3ea7b4dc7d05fe7e",
+      "recordedOrigin": "AI-generated",
+      "visualInspection": "Detailed circular cutaway diorama of a wooden desk with open drawer holding five matte pebbled stones, hourglass, brass lamp, globe, and hanging plant; AI-generated raster artwork."
+    }
+  ],
+  "leastCostFallback": "Zero-cost immediate path: reuse the 1,590 existing neutral SVG slates for honest text-only placeholders inside the Story Atlas (never labeled as narrative dioramas) and optionally link the 86 historical R5 GLB prop/environment models where applicable. For real narrative diorama artwork matching w1-1 and w41.1-5, continue using built-in Antigravity Nano Banana after its HTTP 429 cooldown (~2026-12-25T02:15Z)."
+}
