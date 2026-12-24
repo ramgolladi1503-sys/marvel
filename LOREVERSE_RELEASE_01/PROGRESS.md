@@ -1062,3 +1062,14 @@ A two-prompt parallel generation call for `w23-8` and `w49.4-5` returned an outp
 - Created `LOREVERSE_RELEASE_01/pilot-promotion-manifest-r16.json` marking `9` candidates (`6` anchors + `3` independent shots) as `AWAITING_FOUNDER_VISUAL_APPROVAL`, keeping `w44.6-2/shot2` as `HOLD_REJECTED (INCOHERENT_GEOGRAPHY)` with corrected room-plan prompt, and proposing a ranked 10-shot next wave (`generationAuthorized: false`).
 - Upgraded `LOREVERSE_RELEASE_01/pilot-storyboard-w41.1-w44.6.html` with compact per-slot review table, full-size links, and explicit category badges.
 - Canonical counts remain unchanged pending explicit founder visual approval: `815` anchors, `2,742` panel associations, `60` independent shot panels / `35` events, `rights: UNVERIFIED`, `approval: NONE`.
+
+
+## R16 Master Execution Mission — reconciliation & Story Atlas prototype · 2026-12-24T22:08:00Z
+
+- **~6,000–6,800 vs. 2,139 reconciliation complete** (`LOREVERSE_RELEASE_01/universe-reconciliation-r16.json`):
+  - Across ALL authoritative datasets (`source_atlas`, `r6_shooting_registry`, `R7_geography`, `R8_storyboards`, `R9_camera_registry`, `R10_interactions`, `R15_scene_contracts`, `release-index`), the canonical event count is **2,139 events across 205 story/title units**.
+  - The recalled ~6,000–6,800 figure maps directly to **`6,417` `panelSlots`** (`2,139 × 3` target beats/event: `establish`/`approach`/`hold`) and/or `7,849` character credits in `R10_characters.json`. Zero events were dropped or shrunk.
+  - `Avengers: Doomsday`: **`0`** events in repository — flagged honestly as `UNRELEASED_UNVERIFIED` placeholder only (zero invented plot).
+- **Interactive Story Atlas prototype built** (`LOREVERSE_RELEASE_01/story-atlas-prototype.html` + `LOREVERSE_RELEASE_01/story-atlas-data.json`): `7` units (`w1`, `w41.1`, `w44.6`, `w45.1`, `w49.1`, `w82.6`, `future-doomsday`), `57` nodes, `0` missing image links, click/tap contextual overlay, keyboard navigation, spoiler toggle, controllable text-length auto-advance timer with `prefers-reduced-motion` support.
+- **Governance status:** `9` pilot candidates remain `AWAITING_FOUNDER_VISUAL_APPROVAL` (`pilot-promotion-manifest-r16.json`), `w44.6-2/shot2` remains `HOLD_REJECTED (INCOHERENT_GEOGRAPHY)`. Proposed delegated batched provisional approval policy for `CLEAR` unheld slots (`>= 8/10`, zero hard fails) recorded in `universe-reconciliation-r16.json`.
+- **Disk free:** `11 GiB` (`/System/Volumes/Data`). Rights `UNVERIFIED`, release approval `NONE`.

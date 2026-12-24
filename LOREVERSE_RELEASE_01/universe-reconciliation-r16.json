@@ -1,0 +1,138 @@
+{
+  "reportId": "R16-UNIVERSE-RECONCILIATION-LEDGER",
+  "generatedAtUtc": "2026-12-24T22:07:13Z",
+  "sourceRevision": "855093074ca9a2c3201c647e89e5f370311a5e31",
+  "branch": "preprod/visual-wave-09-20261217",
+  "explanationOf6000To6800Recall": "The canonical event/scene population across ALL authoritative datasets (source_atlas, r6_shooting_registry, R7_geography, R8_storyboards, R9_camera_registry, R10_interactions, R15_scene_contracts, release-index) is EXACTLY 2,139 events across 205 story/title units. The recalled ~6,000-6,800 figure maps directly to 6,417 panelSlots (2,139 events x 3 target storyboard beats per event: establish/approach/hold), and/or 7,849 character credits in R10_characters.json. No events were silently dropped or shrunk.",
+  "grainDefinitionsAndExactCounts": {
+    "units_chapters_paths": {
+      "count": 205,
+      "definition": "Ordered film/episode/title units from Iron Man (2008) through What If...? S3E08."
+    },
+    "canonical_events_scenes": {
+      "count": 2139,
+      "definition": "Distinct source-backed narrative beats/scenes."
+    },
+    "panelSlots_target": {
+      "count": 6417,
+      "definition": "Target 3-slot storyboard structure per event (2,139 x 3)."
+    },
+    "panel_associations_filled": {
+      "count": 2742,
+      "definition": "Currently linked panel slots (3,675 unfilled)."
+    },
+    "artwork_associations": {
+      "count": 1566,
+      "definition": "Total artwork-to-event links including comparison/held alternatives."
+    },
+    "unique_artwork_hashes": {
+      "count": 1200,
+      "definition": "Distinct SHA-256 image files referenced in release-index.json."
+    },
+    "provisional_verified_anchors": {
+      "count": 815,
+      "definition": "Source-faithful single-diorama provisional anchors."
+    },
+    "new_artwork_records": {
+      "count": 669,
+      "definition": "Integrated R16 reviewed study records."
+    },
+    "independent_shot_records": {
+      "count": 70,
+      "activePanels": 60,
+      "activeEvents": 35,
+      "definition": "Genuinely distinct multi-shot compositions (not crops)."
+    },
+    "causal_story_links": {
+      "count": 1383,
+      "definition": "Cross-event causal/branch links in data/source_atlas.json."
+    },
+    "characters_people": {
+      "count": 731,
+      "versions": 300,
+      "credits": 7849
+    },
+    "places": {
+      "count": 582,
+      "unresolvedEvents": 1486,
+      "source": "data/R7_geography.json"
+    },
+    "queue_breakdown": {
+      "ANCHORED": 815,
+      "GENERATION_HOLD": 49,
+      "PREFLIGHT_REQUIRED": 119,
+      "EDITORIAL_REPAIR_REQUIRED": 46,
+      "GENERATION_OR_EDITORIAL_HOLD": 39,
+      "INDIVIDUAL_PREFLIGHT_REQUIRED": 1070,
+      "SOURCE_CLARIFICATION_HOLD": 1
+    },
+    "staged_pilot_awaiting_approval": {
+      "count": 9,
+      "held": 1,
+      "manifest": "LOREVERSE_RELEASE_01/pilot-promotion-manifest-r16.json"
+    }
+  },
+  "unreleasedFutureScope": {
+    "avengersDoomsdayEventsInRepo": 0,
+    "status": "UNRELEASED_UNVERIFIED_PLACEHOLDER_ONLY",
+    "note": "Zero plot details fabricated. Prototype includes a single honest UNRELEASED placeholder node."
+  },
+  "authoritativeDatasetHashes": [
+    {
+      "path": "data/source_atlas.json",
+      "bytes": 3273686,
+      "sha256": "0fd87e363cf4fa979a91b217783dd84f76c14e4e3deab9a96b0dddecbc072f45"
+    },
+    {
+      "path": "data/r6_shooting_registry.json",
+      "bytes": 10203797,
+      "sha256": "ebdffae1d55ddb08d574bfb5fb4973a38152f855afb6747e07c757f99b5d29f0"
+    },
+    {
+      "path": "data/R7_geography.json",
+      "bytes": 698735,
+      "sha256": "b99b0435c3a2a268df190089869910671137add67dabf0d62986651699ddb1d0"
+    },
+    {
+      "path": "data/R8_storyboards.json",
+      "bytes": 2214395,
+      "sha256": "a8ea6c6a0b698f473eaa0980fe8fe33b873de1b167a2992005aeb796bac118f4"
+    },
+    {
+      "path": "data/R9_camera_registry.json",
+      "bytes": 2654721,
+      "sha256": "1b9936ded78422190bc4395679608142413fc1b7ff411a9a79ac524b2d5d5607"
+    },
+    {
+      "path": "data/R10_characters.json",
+      "bytes": 3139859,
+      "sha256": "f2e7628a4b515758e547eb3ed7119553f6f65d0b0be45104e141ef6916ae078d"
+    },
+    {
+      "path": "data/R10_interactions.json",
+      "bytes": 1315323,
+      "sha256": "3db40e2853b7ce750c54126565bb41a485fd3a01f71621c48691047d1070554a"
+    },
+    {
+      "path": "data/R10_sound_cues.json",
+      "bytes": 497694,
+      "sha256": "0bb176f649578503886f27d4e379065f7995a1400702400f1ecb6b735ea21470"
+    },
+    {
+      "path": "data/R15_scene_contracts.json",
+      "bytes": 15337661,
+      "sha256": "fc720a899f5af9b02560a5c980d8ee314e7e271931b19e1f16c804b65aae6ed0"
+    },
+    {
+      "path": "data/R16_scene_contracts.json",
+      "bytes": 495087,
+      "sha256": "65500b7ce39faec9f2908e0e7e9e5c05a95b296c2b727a78004b6168fa32c812"
+    }
+  ],
+  "governanceProposal": {
+    "currentConstraint": "Individual founder approval is enforced for staged pilot outputs and superseding historical heldCandidates (e.g., w41.1-6, w44.6-3).",
+    "proposedPolicyChange": "Authorize delegated batched provisional integration for CLEAR unheld slots scoring >= 8/10 with zero hard fails under the established 10-point QA rubric, while retaining explicit founder review for (a) superseding historical holds, (b) likeness/rights edge cases, and (c) any public/commercial release.",
+    "rights": "UNVERIFIED",
+    "releaseApproval": "NONE"
+  }
+}
