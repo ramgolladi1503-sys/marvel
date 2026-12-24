@@ -1,0 +1,135 @@
+{
+  "batchId": "R16-EXISTING-ART-REVIEW-110",
+  "reviewedAtUtc": "2026-12-24T17:10:08.720965+00:00",
+  "sourceRevision": "cee0ebee39cc2fce608a88864b79f8eee2cf2dcd",
+  "reviewScope": "Local visual inspection of existing candidates.",
+  "heldCandidates": [
+    {
+      "eventId": "what3.4-5",
+      "path": "docs/preproduction/cinematic-art/generated-20261215/diorama/what3.4-5.png",
+      "sha256": "da899e51307e285dad6ff1d62c2cb24ab1fbdfa2d3e2b38ec0fdf24821733854",
+      "decision": "HOLD_VISUAL_MISMATCH_OR_AMBIGUITY",
+      "reason": "Character continuity mismatch: renders Darcy as an elderly duck instead of human Darcy Lewis (inconsistent with what3.4-1)."
+    },
+    {
+      "eventId": "what3.4-6",
+      "path": "docs/preproduction/cinematic-art/generated-20261215/diorama/what3.4-6.png",
+      "sha256": "c5d159c178a51bc74b814179c47d5ad9dc0a5471d7e3034d847f01544d6c66bb",
+      "decision": "HOLD_VISUAL_MISMATCH_OR_AMBIGUITY",
+      "reason": "Character continuity mismatch: renders Darcy as a duck and shows two ducklings instead of a single Byrdie hatchling."
+    },
+    {
+      "eventId": "what3.4-7",
+      "path": "docs/preproduction/cinematic-art/generated-20261215/diorama/what3.4-7.png",
+      "sha256": "ff3dadcdd1df20b023b35feec5db4b8cef4ca37084e600c7619ccf8e1cfd42eb",
+      "decision": "HOLD_VISUAL_MISMATCH_OR_AMBIGUITY",
+      "reason": "Character mismatch: depicts generic realistic mallard ducks holding hands walking into a cottage rather than Howard, human Darcy, and Byrdie."
+    },
+    {
+      "eventId": "what3.4-s1",
+      "path": "docs/preproduction/cinematic-art/generated-20261215/diorama/what3.4-s1.png",
+      "sha256": "7b7004aa001e09dec480cb0d7b6fb339bfe0d209b85292a19a388a41a1b8a16c",
+      "decision": "HOLD_VISUAL_MISMATCH_OR_AMBIGUITY",
+      "reason": "Character and setting mismatch: depicts medieval duck parents pleading at an innkeeper duck's door rather than Howard and human Darcy."
+    },
+    {
+      "eventId": "what3.6-3",
+      "path": "docs/preproduction/cinematic-art/generated-20261218-scenes/diorama/what3.6-3.png",
+      "sha256": "e6b1eb332427602dc7f56b076a68f19fa72db586075b8282b536767a4827ab6e",
+      "decision": "HOLD_VISUAL_MISMATCH_OR_AMBIGUITY",
+      "reason": "Setting and costume mismatch: shows an imperial Chinese courtyard with hanfu robes rather than the 1872 Old West setting of What If...? S3E06."
+    }
+  ],
+  "acceptedAsProvisionalAnchors": [
+    {
+      "eventId": "what3.5-2",
+      "path": "docs/preproduction/cinematic-art/worlds/diorama/fragmented-earth-habitats.png",
+      "sha256": "e152476c209f69fd92fe013fc8062f3440a2f54390d058b2917af46481eae937",
+      "visuallyInspected": true,
+      "observation": "Floating rocky Earth fragments connected by bridges with lit apartment habitats, waterfalls, and drifting rubble; clean, zero text.",
+      "limits": "Single circular-diorama interpretive study; character likenesses remain generic preproduction representations.",
+      "focus": "Survivors' apartment habitats built across floating Earth fragments.",
+      "sourceEvidence": "Survivors live on fragments",
+      "sourceDetailSha256": "b0386a17684007c1659b1e4bd98c3eadda4a5e66a232de21335b6e53801c1350"
+    },
+    {
+      "eventId": "what3.6-1",
+      "path": "docs/preproduction/cinematic-art/generated-20261215/diorama/what3.6-1.png",
+      "sha256": "1e3c31b700a41a5942488958055a0bebb39999102865829700eac477fabf6af1",
+      "visuallyInspected": true,
+      "observation": "East Asian man and dark-haired woman in ponytail studying a folded map together beneath a rain-slicked streetlamp at night; clean, zero readable text.",
+      "limits": "Single circular-diorama interpretive study; character likenesses remain generic preproduction representations.",
+      "focus": "Two investigators examining a folded map under night streetlamp.",
+      "sourceEvidence": "Shang-Chi and Kate investigate disappearances",
+      "sourceDetailSha256": "19c47ab71b547c2603079036a970b53f6dc6966d6e9abafb4178308d687a85cc"
+    },
+    {
+      "eventId": "what3.7-1",
+      "path": "docs/preproduction/cinematic-art/generated-20261215/diorama/what3.7-1.png",
+      "sha256": "a192ca3c10c9e302edd769119fa1219a7e7975317c8e932c50a13f412cc7a7c9",
+      "visuallyInspected": true,
+      "observation": "Five women gathered intently around glowing crystalline shards on a circular cosmic observatory table with brass telescope; clean, zero text.",
+      "limits": "Single circular-diorama interpretive study; character likenesses remain generic preproduction representations.",
+      "focus": "Five-woman team inspecting glowing cosmic shards at observatory.",
+      "sourceEvidence": "Fragments reach Peggy’s team",
+      "sourceDetailSha256": "38919d1323579e9d0ba05f0406ae932a3c1b963a2db7d3acb3eb2d0a8f7c7150"
+    },
+    {
+      "eventId": "what3.7-2",
+      "path": "docs/preproduction/cinematic-art/generated-20261215/diorama/what3.7-2.png",
+      "sha256": "96e4fa851fc4342e66bc3c38276ea23b85dfb040a1909f66db2afe31e86df2c3",
+      "visuallyInspected": true,
+      "observation": "Five women leaning around a celestial table displaying a glowing empty humanoid silhouette amidst star maps; clean, zero text.",
+      "limits": "Single circular-diorama interpretive study; character likenesses remain generic preproduction representations.",
+      "focus": "Team studying empty Watcher silhouette on celestial table.",
+      "sourceEvidence": "The women investigate the Watcher’s absence",
+      "sourceDetailSha256": "12cfaa700321effe072b463de47c073ea2a95c7c3558536906b5eb3de7c879f9"
+    },
+    {
+      "eventId": "what3.7-5",
+      "path": "docs/preproduction/cinematic-art/generated-20261215/diorama/what3.7-5.png",
+      "sha256": "c2bcaa040e7ec0287bae35cfedf4ab036ca784f4382453a366c1c747e9ea0da2",
+      "visuallyInspected": true,
+      "observation": "Metallic red-eyed android bowing head with hand to chest in contrition before three watching survivors in ruined stone arches; clean, zero text.",
+      "limits": "Single circular-diorama interpretive study; character likenesses remain generic preproduction representations.",
+      "focus": "Metallic android gesturing contrition before three survivors.",
+      "sourceEvidence": "Ultron accepts responsibility",
+      "sourceDetailSha256": "5d0b75db18cbb73e3e18a1afdc8722868fa69ee910c666a14ac09806b1438f17"
+    },
+    {
+      "eventId": "what3.7-6",
+      "path": "docs/preproduction/cinematic-art/generated-20261215/diorama/what3.7-6.png",
+      "sha256": "64c329e19943d0da99caf23624cd4caff23bfd0eeaffd06155d01f5500b8c08f",
+      "visuallyInspected": true,
+      "observation": "Metallic android gesturing forward along a glowing golden stone path as three backpacked travelers prepare to follow; clean, zero text.",
+      "limits": "Single circular-diorama interpretive study; character likenesses remain generic preproduction representations.",
+      "focus": "Metallic android leading travelers along glowing stone path.",
+      "sourceEvidence": "Ultron agrees to guide them",
+      "sourceDetailSha256": "54b7848f713462de544c32ccb720e0c346dbe29780bcc268144114679d7c9809"
+    },
+    {
+      "eventId": "what3.7-s1",
+      "path": "docs/preproduction/cinematic-art/generated-20261215/diorama/what3.7-s1.png",
+      "sha256": "0710f5d2e488b2fe1600f52ed853965a0670c098d71106ab27343b6ba676a59b",
+      "visuallyInspected": true,
+      "observation": "Team of five examining a large glowing crystalline shard on an observatory plinth under a starry sky and brass telescope; clean, zero text.",
+      "limits": "Single circular-diorama interpretive study; character likenesses remain generic preproduction representations.",
+      "focus": "Five-member team examining glowing shard in observatory.",
+      "sourceEvidence": "The team examines a shard",
+      "sourceDetailSha256": "6a059657320da272fc351e1dc20e553bb3b9208044eb8d7c31db12974283df52"
+    },
+    {
+      "eventId": "what3.8-7",
+      "path": "docs/preproduction/cinematic-art/generated-20261215/diorama/what3.8-7.png",
+      "sha256": "b6568d4ca66ed923ed0ff3dc00c9dee94eb938e84246901dad22d7f9697d731f",
+      "visuallyInspected": true,
+      "observation": "Towering bald blue-skinned cosmic observer in pale robes gesturing toward the galaxy as two cloaked observers stand beside a brass armillary sphere; clean.",
+      "limits": "Single circular-diorama interpretive study; character likenesses remain generic preproduction representations.",
+      "focus": "Cosmic observer welcoming two cloaked observers beneath galaxy.",
+      "sourceEvidence": "The Watcher invites new observers",
+      "sourceDetailSha256": "5ef032fce337641acc45bebc00fc4af2112c18c75d3851bec9b5b1562ca5cf77"
+    }
+  ],
+  "rights": "UNVERIFIED",
+  "approval": "NONE"
+}

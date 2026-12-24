@@ -1,18 +1,18 @@
 {
-  "indexSha256": "632843f62b4d18b1e7ef86f031ee8863a30b716bceeae8b36233564717dd83e2",
-  "sourceRevision": "404d91459b58991471a6367ba25654749f3d4ce7",
+  "indexSha256": "3c97440da33887da79966fc5e78be5e21958b6fa67cf0cb9bce9987f4ca4de4c",
+  "sourceRevision": "cee0ebee39cc2fce608a88864b79f8eee2cf2dcd",
   "totalEvents": 2139,
-  "anchoredEvents": 807,
-  "distinctAnchorImages": 807,
+  "anchoredEvents": 815,
+  "distinctAnchorImages": 815,
   "approval": "NONE",
   "rights": "UNVERIFIED",
   "counts": {
-    "ANCHORED": 807,
+    "ANCHORED": 815,
     "GENERATION_HOLD": 49,
     "PREFLIGHT_REQUIRED": 119,
     "EDITORIAL_REPAIR_REQUIRED": 46,
     "GENERATION_OR_EDITORIAL_HOLD": 39,
-    "INDIVIDUAL_PREFLIGHT_REQUIRED": 1078,
+    "INDIVIDUAL_PREFLIGHT_REQUIRED": 1070,
     "SOURCE_CLARIFICATION_HOLD": 1
   },
   "policy": "One primary state per event. Preflight is required before generation. Existing imagery is reviewed first.",
@@ -56176,12 +56176,12 @@
     },
     {
       "eventId": "what3.5-2",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Survivors live on fragments",
       "sourceDetailSha256": "b0386a17684007c1659b1e4bd98c3eadda4a5e66a232de21335b6e53801c1350",
       "sourceUrl": "https://en.wikipedia.org/wiki/What_If...%3F_season_3#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Floating rocky Earth fragments connected by bridges with lit apartment habitats, waterfalls, and drifting rubble; clean, zero text. Single circular-diorama interpretive study; character likenesses remain generic preproduction representations.",
       "panelStates": [
         {
           "panelId": "what3.5-2/1",
@@ -56199,7 +56199,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -56395,12 +56395,12 @@
     },
     {
       "eventId": "what3.6-1",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Shang-Chi and Kate investigate disappearances",
       "sourceDetailSha256": "19c47ab71b547c2603079036a970b53f6dc6966d6e9abafb4178308d687a85cc",
       "sourceUrl": "https://en.wikipedia.org/wiki/What_If...%3F_season_3#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "East Asian man and dark-haired woman in ponytail studying a folded map together beneath a rain-slicked streetlamp at night; clean, zero readable text. Single circular-diorama interpretive study; character likenesses remain generic preproduction representations.",
       "panelStates": [
         {
           "panelId": "what3.6-1/1",
@@ -56418,7 +56418,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -56586,12 +56586,12 @@
     },
     {
       "eventId": "what3.7-1",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Fragments reach Peggy’s team",
       "sourceDetailSha256": "38919d1323579e9d0ba05f0406ae932a3c1b963a2db7d3acb3eb2d0a8f7c7150",
       "sourceUrl": "https://en.wikipedia.org/wiki/What_If...%3F_season_3#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Five women gathered intently around glowing crystalline shards on a circular cosmic observatory table with brass telescope; clean, zero text. Single circular-diorama interpretive study; character likenesses remain generic preproduction representations.",
       "panelStates": [
         {
           "panelId": "what3.7-1/1",
@@ -56609,17 +56609,17 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
       "eventId": "what3.7-2",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "The women investigate the Watcher’s absence",
       "sourceDetailSha256": "12cfaa700321effe072b463de47c073ea2a95c7c3558536906b5eb3de7c879f9",
       "sourceUrl": "https://en.wikipedia.org/wiki/What_If...%3F_season_3#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Five women leaning around a celestial table displaying a glowing empty humanoid silhouette amidst star maps; clean, zero text. Single circular-diorama interpretive study; character likenesses remain generic preproduction representations.",
       "panelStates": [
         {
           "panelId": "what3.7-2/1",
@@ -56637,7 +56637,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -56698,12 +56698,12 @@
     },
     {
       "eventId": "what3.7-5",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Ultron accepts responsibility",
       "sourceDetailSha256": "5d0b75db18cbb73e3e18a1afdc8722868fa69ee910c666a14ac09806b1438f17",
       "sourceUrl": "https://en.wikipedia.org/wiki/What_If...%3F_season_3#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Metallic red-eyed android bowing head with hand to chest in contrition before three watching survivors in ruined stone arches; clean, zero text. Single circular-diorama interpretive study; character likenesses remain generic preproduction representations.",
       "panelStates": [
         {
           "panelId": "what3.7-5/1",
@@ -56721,17 +56721,17 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
       "eventId": "what3.7-6",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Ultron agrees to guide them",
       "sourceDetailSha256": "54b7848f713462de544c32ccb720e0c346dbe29780bcc268144114679d7c9809",
       "sourceUrl": "https://en.wikipedia.org/wiki/What_If...%3F_season_3#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Metallic android gesturing forward along a glowing golden stone path as three backpacked travelers prepare to follow; clean, zero text. Single circular-diorama interpretive study; character likenesses remain generic preproduction representations.",
       "panelStates": [
         {
           "panelId": "what3.7-6/1",
@@ -56749,17 +56749,17 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
       "eventId": "what3.7-s1",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "The team examines a shard",
       "sourceDetailSha256": "6a059657320da272fc351e1dc20e553bb3b9208044eb8d7c31db12974283df52",
       "sourceUrl": "https://en.wikipedia.org/wiki/What_If...%3F_season_3#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Team of five examining a large glowing crystalline shard on an observatory plinth under a starry sky and brass telescope; clean, zero text. Single circular-diorama interpretive study; character likenesses remain generic preproduction representations.",
       "panelStates": [
         {
           "panelId": "what3.7-s1/1",
@@ -56777,7 +56777,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
@@ -56950,12 +56950,12 @@
     },
     {
       "eventId": "what3.8-7",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "The Watcher invites new observers",
       "sourceDetailSha256": "5ef032fce337641acc45bebc00fc4af2112c18c75d3851bec9b5b1562ca5cf77",
       "sourceUrl": "https://en.wikipedia.org/wiki/What_If...%3F_season_3#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Towering bald blue-skinned cosmic observer in pale robes gesturing toward the galaxy as two cloaked observers stand beside a brass armillary sphere; clean. Single circular-diorama interpretive study; character likenesses remain generic preproduction representations.",
       "panelStates": [
         {
           "panelId": "what3.8-7/1",
@@ -56973,7 +56973,7 @@
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
       "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
-      "existingCandidateCount": 1,
+      "existingCandidateCount": 2,
       "associatedPanelCount": 3
     },
     {
