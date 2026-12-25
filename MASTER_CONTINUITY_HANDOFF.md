@@ -22,7 +22,7 @@
 
 ## Working Local Previews & Batch Tooling
 - **Codex Built-In `image_gen` Handoff (recommended for high-throughput art):** `LOREVERSE_RELEASE_01/CODEX_HANDOFF_PROMPT.md` + `LOREVERSE_RELEASE_01/codex-wave1-manifest-r16.json` (`19` events across `11` near-complete/priority units)
-- **Geography & Fallback Audit:** `LOREVERSE_RELEASE_01/geography-audit-r16.json` (`1,486` unresolved locations; `1,920/2,139` events render a local file with neutral slates wired)
+- **Geography & Fallback Audit:** `LOREVERSE_RELEASE_01/geography-audit-r16.json` + `data/R7_geography_enrichments_r17.json` (`83` events resolved from explicit source/observation cues; `1,397` remain unresolved; `1,920/2,139` events render a local file with neutral slates wired)
 - **Full 205-unit Interactive Story Atlas:** `LOREVERSE_RELEASE_01/story-atlas-prototype.html` (powered by `LOREVERSE_RELEASE_01/story-atlas-data.json`, `0` missing images, `0` dangling links, character/location/unit search, completion-tier filter, unit progress bar, mobile responsive, real-browser `PASS` via `LOREVERSE_RELEASE_01/validate_story_atlas_browser.mjs`)
 - **R17 Machine-Readable Completion Queue:** `LOREVERSE_RELEASE_01/completion-queue-r17.json` (`1,314` unanchored events prioritized across Lanes A/B/E; `w10-3` & `w45.1-6` explicitly classified `EMPTY_IMAGE_RESPONSE_UNCLASSIFIED`)
 - **Pilot Side-by-Side Approval Surface:** `LOREVERSE_RELEASE_01/pilot-storyboard-w41.1-w44.6.html` (`9` staged candidates awaiting approval)

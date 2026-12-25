@@ -122,7 +122,7 @@
       <span class="hint">Click/Tap or Enter for context overlay</span>
     </div>
 
-    <div class="meta-bar">
+    <div class="meta-bar" aria-live="polite">
       <div class="title-group">
         <div id="nodeMeta" class="sub"></div>
         <h2 id="nodeTitle">—</h2>
@@ -342,8 +342,10 @@
         startTimer(n.rs);
       }
 
+      let lastFocused = null;
       function openContext() {
         stopTimer();
+        lastFocused = document.activeElement;
         const u = atlas.units[unitIdx];
         const n = u.n[nodeIdx];
         document.getElementById('ovTitle').textContent = `${n.id} — ${n.t}`;
@@ -353,13 +355,56 @@
         if (n.pt) chain.push(`Before: ${n.pt}`);
         if (n.nt) chain.push(`After: ${n.nt}`);
         document.getElementById('ovChain').textContent = chain.join('  →  ');
-        document.getElementById('ovChars').textContent = (u.ch && u.ch.length) ? `Unit cast (canonical roles): ${u.ch.join(', ')}` : '';
+        const ovChars = document.getElementById('ovChars');
+        if (u.ch && u.ch.length) {
+          ovChars.innerHTML = 'Unit cast (click to cross-filter): ' + u.ch.map(c =>
+            `<button type="button" class="pill" data-filter="${c.replace(/"/g, '&quot;')}">${c}</button>`
+          ).join(' ');
+          ovChars.querySelectorAll('[data-filter]').forEach(btn => {
+            btn.onclick = () => {
+              unitSearch.value = btn.dataset.filter;
+              unitTierFilter.value = 'ALL';
+              populateUnits(unitSearch.value);
+              overlay.close();
+              if (unitSelect.options.length > 0) {
+                unitIdx = Number(unitSelect.options[0].value);
+                nodeIdx = 0;
+                render();
+              }
+            };
+          });
+        } else {
+          ovChars.textContent = '';
+        }
         document.getElementById('ovHold').textContent = n.hn ? `Hold/Editorial note: ${n.hn}` : '';
-        document.getElementById('ovLoc').textContent = n.loc ? `Location (${n.ls || 'UNKNOWN'}): ${n.loc}` : '';
+        const ovLoc = document.getElementById('ovLoc');
+        if (n.loc) {
+          const isSpecific = !n.loc.toLowerCase().includes('not supplied');
+          ovLoc.innerHTML = isSpecific
+            ? `Location (${n.ls || 'UNKNOWN'}): <button type="button" class="pill" data-loc="${n.loc.replace(/"/g, '&quot;')}">${n.loc}</button>`
+            : `Location (${n.ls || 'UNKNOWN'}): ${n.loc}`;
+          const locBtn = ovLoc.querySelector('[data-loc]');
+          if (locBtn) {
+            locBtn.onclick = () => {
+              unitSearch.value = locBtn.dataset.loc;
+              unitTierFilter.value = 'ALL';
+              populateUnits(unitSearch.value);
+              overlay.close();
+              if (unitSelect.options.length > 0) {
+                unitIdx = Number(unitSelect.options[0].value);
+                nodeIdx = 0;
+                render();
+              }
+            };
+          }
+        } else {
+          ovLoc.textContent = '';
+        }
         document.getElementById('ovMeta').textContent = `unit=${u.id} | state=${n.s} | certainty=${n.c} | indepShots=${n.ind} | sourceSha=${n.h || 'NONE'} | rights=UNVERIFIED | approval=NONE`;
         document.getElementById('ovLink').innerHTML = n.u ? `Source: <a href="${n.u}" target="_blank" rel="noreferrer">${n.u}</a>` : 'Source: UNRELEASED / UNVERIFIED';
         overlay.showModal();
       }
+      overlay.addEventListener('close', () => { if (lastFocused && typeof lastFocused.focus === 'function') lastFocused.focus(); });
 
       unitSearch.oninput = () => populateUnits(unitSearch.value);
       unitTierFilter.onchange = () => {

@@ -94,13 +94,23 @@ try {
   checks.initialMeta = await evaluate("document.querySelector('#nodeMeta').textContent");
   checks.initialProgress = await evaluate("document.querySelector('#unitProgText').textContent");
 
-  // Desktop: context overlay & keyboard close
+  // Desktop: context overlay, character cross-filter pill, and aria-live check
+  checks.ariaLivePolite = await evaluate("document.querySelector('.meta-bar')?.getAttribute('aria-live') === 'polite'");
   await evaluate("document.querySelector('#contextBtn').click()");
   await until("document.querySelector('#overlay').open === true");
   checks.overlayOpened = true;
+  checks.characterFilterPillCount = await evaluate("document.querySelectorAll('#ovChars button[data-filter]').length");
+  if (checks.characterFilterPillCount < 1) throw Error('Expected clickable character filter pills in overlay');
   await evaluate("document.querySelector('#ovClose').click()");
   await until("document.querySelector('#overlay').open === false");
   checks.overlayClosed = true;
+
+  // Verify enriched geography location appears on a resolved event (e.g., w45.1-1 or w49.5-5)
+  await evaluate("(() => { const q = document.querySelector('#unitSearch'); q.value = 'Courtroom'; q.dispatchEvent(new Event('input')); })()");
+  checks.enrichedLocationSearchCount = await evaluate("document.querySelector('#unitSelect').options.length");
+  if (checks.enrichedLocationSearchCount < 1) throw Error('Expected enriched location search matches for Courtroom');
+  await evaluate("(() => { const q = document.querySelector('#unitSearch'); q.value = 'w41.1'; q.dispatchEvent(new Event('input')); const s = document.querySelector('#unitSelect'); s.selectedIndex = 0; s.dispatchEvent(new Event('change')); })()");
+  await until("document.querySelector('#nodeMeta').textContent.includes('w41.1-1')");
 
   // Navigate to next beat and verify anchored image loads
   await evaluate("document.querySelector('#nextBtn').click()");
@@ -113,8 +123,8 @@ try {
   checks.spoilerToggleActive = await evaluate("document.querySelector('#spoilerToggle').checked");
   await evaluate("document.querySelector('#spoilerToggle').click()");
 
-  // Filter: 100% complete units
-  await evaluate("(() => { const s = document.querySelector('#unitTierFilter'); s.value = 'COMPLETE'; s.dispatchEvent(new Event('change')); })()");
+  // Filter: 100% complete units (clear search first)
+  await evaluate("(() => { const q = document.querySelector('#unitSearch'); q.value = ''; q.dispatchEvent(new Event('input')); const s = document.querySelector('#unitTierFilter'); s.value = 'COMPLETE'; s.dispatchEvent(new Event('change')); })()");
   checks.completeUnitsFilter = await evaluate("document.querySelector('#unitSelect').options.length");
   if (checks.completeUnitsFilter !== 3) throw Error('Expected 3 complete units, got ' + checks.completeUnitsFilter);
 

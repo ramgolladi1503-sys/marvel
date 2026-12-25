@@ -1,0 +1,763 @@
+{
+  "reportId": "R17-GEOGRAPHY-ENRICHMENTS",
+  "generatedAtUtc": "2026-12-25T00:16:42.647579+00:00",
+  "baseFile": "data/R7_geography.json",
+  "resolvedCount": 83,
+  "remainingUnresolvedCount": 1397,
+  "byBasis": {
+    "SOURCE_DETAIL_EXPLICIT": 45,
+    "VERIFIED_OBSERVATION_CUE": 38
+  },
+  "enrichments": {
+    "w10-3": {
+      "place": "Prison / cell",
+      "allPlaces": [
+        "Prison / cell"
+      ],
+      "basis": "SOURCE_DETAIL_EXPLICIT",
+      "evidence": "A street fight sends four strangers to prison",
+      "previousStatus": "UNRESOLVED_LOCATION"
+    },
+    "w10-4": {
+      "place": "Kyln",
+      "allPlaces": [
+        "Kyln",
+        "Prison / cell"
+      ],
+      "basis": "VERIFIED_OBSERVATION_CUE",
+      "evidence": "A small raccoon-like engineer points out an escape route on an unbranded control display while three fellow inmates listen. The image communicates planning, not",
+      "previousStatus": "UNRESOLVED_LOCATION"
+    },
+    "w13-1": {
+      "place": "Lagos",
+      "allPlaces": [
+        "Lagos"
+      ],
+      "basis": "SOURCE_DETAIL_EXPLICIT",
+      "evidence": "Lagos blast kills civilians",
+      "previousStatus": "UNRESOLVED_LOCATION"
+    },
+    "w16-8": {
+      "place": "School",
+      "allPlaces": [
+        "School"
+      ],
+      "basis": "VERIFIED_OBSERVATION_CUE",
+      "evidence": "R16 local visual review: a generalized teenage boy exits the decorated school dance, representing only Peter leaving the dance. Exact likeness and staging remai",
+      "previousStatus": "UNRESOLVED_LOCATION"
+    },
+    "w2-8": {
+      "place": "Laboratory",
+      "allPlaces": [
+        "Laboratory"
+      ],
+      "basis": "VERIFIED_OBSERVATION_CUE",
+      "evidence": "An anonymous broad-shouldered figure leans toward a lab table and reaches toward a sealed vial while a featureless scientist raises open hands. A capped syringe",
+      "previousStatus": "UNRESOLVED_LOCATION"
+    },
+    "w2-9": {
+      "place": "New York",
+      "allPlaces": [
+        "New York"
+      ],
+      "basis": "SOURCE_DETAIL_EXPLICIT",
+      "evidence": "Abomination attacks Harlem",
+      "previousStatus": "UNRESOLVED_LOCATION"
+    },
+    "w20-4": {
+      "place": "Laboratory",
+      "allPlaces": [
+        "Laboratory"
+      ],
+      "basis": "VERIFIED_OBSERVATION_CUE",
+      "evidence": "Three anonymous visitors enter a generic lecture laboratory and address a featureless scientist beside a chalkboard and lab bench. One visitor gestures as if as",
+      "previousStatus": "UNRESOLVED_LOCATION"
+    },
+    "w3-3": {
+      "place": "Monaco",
+      "allPlaces": [
+        "Monaco"
+      ],
+      "basis": "SOURCE_DETAIL_EXPLICIT",
+      "evidence": "Vanko attacks in Monaco",
+      "previousStatus": "UNRESOLVED_LOCATION"
+    },
+    "w32-6": {
+      "place": "Counter-Earth",
+      "allPlaces": [
+        "Counter-Earth"
+      ],
+      "basis": "SOURCE_DETAIL_EXPLICIT",
+      "evidence": "The High Evolutionary destroys Counter-Earth",
+      "previousStatus": "UNRESOLVED_LOCATION"
+    },
+    "w32-7": {
+      "place": "Spacecraft / ship",
+      "allPlaces": [
+        "Spacecraft / ship"
+      ],
+      "basis": "VERIFIED_OBSERVATION_CUE",
+      "evidence": "Locally reviewed R16 diorama depicts a faceless traveler retrieving an unmarked data wafer. Identity, armor, spacecraft and code representation are interpretive",
+      "previousStatus": "UNRESOLVED_LOCATION"
+    },
+    "w34-3": {
+      "place": "TVA",
+      "allPlaces": [
+        "TVA"
+      ],
+      "basis": "VERIFIED_OBSERVATION_CUE",
+      "evidence": "Locally inspected provisional diorama shows Wade receiving news of his universe’s deterioration. Planet display and TVA staging are interpretive; the representa",
+      "previousStatus": "UNRESOLVED_LOCATION"
+    },
+    "w36-8": {
+      "place": "Void",
+      "allPlaces": [
+        "Void"
+      ],
+      "basis": "SOURCE_DETAIL_EXPLICIT",
+      "evidence": "A kill switch activates the Void",
+      "previousStatus": "UNRESOLVED_LOCATION"
+    },
+    "w39.4-1": {
+      "place": "Hospital",
+      "allPlaces": [
+        "Hospital"
+      ],
+      "basis": "SOURCE_DETAIL_EXPLICIT",
+      "evidence": "Monica returns to a changed hospital",
+      "previousStatus": "UNRESOLVED_LOCATION"
+    },
+    "w39.4-4": {
+      "place": "Westview",
+      "allPlaces": [
+        "Westview"
+      ],
+      "basis": "VERIFIED_OBSERVATION_CUE",
+      "evidence": "Episode 4 recap describes Monica being pulled into the field around Westview. The image shows a woman crossing a luminous boundary. The exact effect, location, ",
+      "previousStatus": "UNRESOLVED_LOCATION"
+    },
+    "w39.7-5": {
+      "place": "Laboratory",
+      "allPlaces": [
+        "Laboratory"
+      ],
+      "basis": "VERIFIED_OBSERVATION_CUE",
+      "evidence": "A woman seated by a wide lab window gazes intently at glowing golden energy waves radiating through the glass outside, with waveform displays behind her. No fla",
+      "previousStatus": "UNRESOLVED_LOCATION"
+    },
+    "w39.8-2": {
+      "place": "Sokovia",
+      "allPlaces": [
+        "Sokovia"
+      ],
+      "basis": "SOURCE_DETAIL_EXPLICIT",
+      "evidence": "Wanda revisits Sokovia",
+      "previousStatus": "UNRESOLVED_LOCATION"
+    },
+    "w39.8-6": {
+      "place": "Hex",
+      "allPlaces": [
+        "Hex"
+      ],
+      "basis": "SOURCE_DETAIL_EXPLICIT",
+      "evidence": "Grief creates the Hex",
+      "previousStatus": "UNRESOLVED_LOCATION"
+    },
+    "w39.9-7": {
+      "place": "Hex",
+      "allPlaces": [
+        "Hex"
+      ],
+      "basis": "SOURCE_DETAIL_EXPLICIT",
+      "evidence": "Wanda closes the Hex",
+      "previousStatus": "UNRESOLVED_LOCATION"
+    },
+    "w40.3-1": {
+      "place": "Prison / cell",
+      "allPlaces": [
+        "Prison / cell"
+      ],
+      "basis": "SOURCE_DETAIL_EXPLICIT",
+      "evidence": "Bucky engineers a prison escape",
+      "previousStatus": "UNRESOLVED_LOCATION"
+    },
+    "w40.3-2": {
+      "place": "Madripoor",
+      "allPlaces": [
+        "Madripoor"
+      ],
+      "basis": "SOURCE_DETAIL_EXPLICIT",
+      "evidence": "Zemo guides them into Madripoor",
+      "previousStatus": "UNRESOLVED_LOCATION"
+    },
+    "w41.3-2": {
+      "place": "Lamentis",
+      "allPlaces": [
+        "Lamentis"
+      ],
+      "basis": "SOURCE_DETAIL_EXPLICIT",
+      "evidence": "Loki diverts her to Lamentis",
+      "previousStatus": "UNRESOLVED_LOCATION"
+    },
+    "w41.4-2": {
+      "place": "TVA",
+      "allPlaces": [
+        "TVA"
+      ],
+      "basis": "SOURCE_DETAIL_EXPLICIT",
+      "evidence": "A branch alerts the TVA",
+      "previousStatus": "UNRESOLVED_LOCATION"
+    },
+    "w41.5-4": {
+      "place": "Asgard",
+      "allPlaces": [
+        "Asgard"
+      ],
+      "basis": "SOURCE_DETAIL_EXPLICIT",
+      "evidence": "Classic Loki projects Asgard",
+      "previousStatus": "UNRESOLVED_LOCATION"
+    },
+    "w41.5-7": {
+      "place": "Citadel",
+      "allPlaces": [
+        "Citadel"
+      ],
+      "basis": "SOURCE_DETAIL_EXPLICIT",
+      "evidence": "The Citadel appears",
+      "previousStatus": "UNRESOLVED_LOCATION"
+    },
+    "w43.3-1": {
+      "place": "Cairo",
+      "allPlaces": [
+        "Cairo"
+      ],
+      "basis": "SOURCE_DETAIL_EXPLICIT",
+      "evidence": "Marc searches Cairo",
+      "previousStatus": "UNRESOLVED_LOCATION"
+    },
+    "w43.4-5": {
+      "place": "Hospital",
+      "allPlaces": [
+        "Hospital"
+      ],
+      "basis": "SOURCE_DETAIL_EXPLICIT",
+      "evidence": "Marc wakes in a hospital",
+      "previousStatus": "UNRESOLVED_LOCATION"
+    },
+    "w43.5-1": {
+      "place": "Duat",
+      "allPlaces": [
+        "Duat"
+      ],
+      "basis": "VERIFIED_OBSERVATION_CUE",
+      "evidence": "A hippo-headed deity aboard a starry Duat solar barque adjusts golden balance scales holding two glowing hearts (blue and gold) as two men watch from the deck. ",
+      "previousStatus": "UNRESOLVED_LOCATION"
+    },
+    "w43.5-5": {
+      "place": "Duat",
+      "allPlaces": [
+        "Duat"
+      ],
+      "basis": "VERIFIED_OBSERVATION_CUE",
+      "evidence": "Exact Marc/Steven wardrobe continuity with w43.5-4.png (navy sweater/khakis & cream shirt/olive pants) bracing defensively on Duat ship rail against two spectra",
+      "previousStatus": "UNRESOLVED_LOCATION"
+    },
+    "w44.2-2": {
+      "place": "School",
+      "allPlaces": [
+        "School"
+      ],
+      "basis": "VERIFIED_OBSERVATION_CUE",
+      "evidence": "Two students visibly meet in a school hallway, matching the source-supported encounter. Likeness and rights remain unverified.",
+      "previousStatus": "UNRESOLVED_LOCATION"
+    },
+    "w44.4-1": {
+      "place": "Karachi",
+      "allPlaces": [
+        "Karachi"
+      ],
+      "basis": "SOURCE_DETAIL_EXPLICIT",
+      "evidence": "Kamala travels to Karachi",
+      "previousStatus": "UNRESOLVED_LOCATION"
+    },
+    "w44.6-2": {
+      "place": "School",
+      "allPlaces": [
+        "School"
+      ],
+      "basis": "SOURCE_DETAIL_EXPLICIT",
+      "evidence": "The friends shelter him at school",
+      "previousStatus": "UNRESOLVED_LOCATION"
+    },
+    "w45.1-1": {
+      "place": "Spacecraft / ship",
+      "allPlaces": [
+        "Spacecraft / ship"
+      ],
+      "basis": "SOURCE_DETAIL_EXPLICIT",
+      "evidence": "A spacecraft interrupts a drive",
+      "previousStatus": "UNRESOLVED_LOCATION"
+    },
+    "w45.1-3": {
+      "place": "Laboratory",
+      "allPlaces": [
+        "Laboratory"
+      ],
+      "basis": "VERIFIED_OBSERVATION_CUE",
+      "evidence": "An astonished green-skinned woman inspects her transformed hands beside a coastal terrace laboratory bench at sunset. No flags, logos, readable text or weapons ",
+      "previousStatus": "UNRESOLVED_LOCATION"
+    },
+    "w45.1-4": {
+      "place": "Laboratory",
+      "allPlaces": [
+        "Laboratory"
+      ],
+      "basis": "VERIFIED_OBSERVATION_CUE",
+      "evidence": "A lab-coated man coaches a woman through a balanced training stance on a sunlit stone circular terrace beside a small waterfall. No flags, logos, readable text ",
+      "previousStatus": "UNRESOLVED_LOCATION"
+    },
+    "w45.1-5": {
+      "place": "Laboratory",
+      "allPlaces": [
+        "Laboratory"
+      ],
+      "basis": "VERIFIED_OBSERVATION_CUE",
+      "evidence": "A green-skinned woman gestures emphatically across a coastal lab table disputing a thoughtful green-skinned bespectacled man in a lab coat. No flags, logos, rea",
+      "previousStatus": "UNRESOLVED_LOCATION"
+    },
+    "w45.1-6": {
+      "place": "Courtroom",
+      "allPlaces": [
+        "Courtroom"
+      ],
+      "basis": "SOURCE_DETAIL_EXPLICIT",
+      "evidence": "Titania disrupts court",
+      "previousStatus": "UNRESOLVED_LOCATION"
+    },
+    "w45.1-7": {
+      "place": "Courtroom",
+      "allPlaces": [
+        "Courtroom"
+      ],
+      "basis": "VERIFIED_OBSERVATION_CUE",
+      "evidence": "A tall green-skinned woman in a navy business suit addresses a visibly stunned judge, clerk and attorneys inside a wood-paneled courtroom. No flags, logos, read",
+      "previousStatus": "UNRESOLVED_LOCATION"
+    },
+    "w45.2-1": {
+      "place": "Courtroom",
+      "allPlaces": [
+        "Courtroom"
+      ],
+      "basis": "SOURCE_DETAIL_EXPLICIT",
+      "evidence": "The courtroom rescue costs Jen her job",
+      "previousStatus": "UNRESOLVED_LOCATION"
+    },
+    "w45.2-4": {
+      "place": "Prison / cell",
+      "allPlaces": [
+        "Prison / cell"
+      ],
+      "basis": "SOURCE_DETAIL_EXPLICIT",
+      "evidence": "Jen visits prison",
+      "previousStatus": "UNRESOLVED_LOCATION"
+    },
+    "w45.3-2": {
+      "place": "Prison / cell",
+      "allPlaces": [
+        "Prison / cell"
+      ],
+      "basis": "SOURCE_DETAIL_EXPLICIT",
+      "evidence": "Wong explains the prison escape",
+      "previousStatus": "UNRESOLVED_LOCATION"
+    },
+    "w45.3-3": {
+      "place": "Courtroom",
+      "allPlaces": [
+        "Courtroom"
+      ],
+      "basis": "VERIFIED_OBSERVATION_CUE",
+      "evidence": "A relieved beaming man clasps both hands to his chest in a classical courtroom as a smiling judge reviews release papers. No flags, logos, readable text or weap",
+      "previousStatus": "UNRESOLVED_LOCATION"
+    },
+    "w45.3-5": {
+      "place": "Courtroom",
+      "allPlaces": [
+        "Courtroom"
+      ],
+      "basis": "VERIFIED_OBSERVATION_CUE",
+      "evidence": "A green-skinned woman in a dark suit testifies from the witness box beside a judge, court stenographer and listening attorneys. No flags, logos, readable text o",
+      "previousStatus": "UNRESOLVED_LOCATION"
+    },
+    "w45.5-3": {
+      "place": "Courtroom",
+      "allPlaces": [
+        "Courtroom"
+      ],
+      "basis": "VERIFIED_OBSERVATION_CUE",
+      "evidence": "Jen listens while a former date testifies from the witness stand. Her past dates testify. The courtroom layout and witness appearance are interpretive.",
+      "previousStatus": "UNRESOLVED_LOCATION"
+    },
+    "w45.5-4": {
+      "place": "Courtroom",
+      "allPlaces": [
+        "Courtroom"
+      ],
+      "basis": "VERIFIED_OBSERVATION_CUE",
+      "evidence": "A smiling relieved green-skinned lawyer stands at a courtroom table as a bearded judge gestures favorably from the bench. No flags, logos, readable text or weap",
+      "previousStatus": "UNRESOLVED_LOCATION"
+    },
+    "w48.1-1": {
+      "place": "Spacecraft / ship",
+      "allPlaces": [
+        "Spacecraft / ship"
+      ],
+      "basis": "VERIFIED_OBSERVATION_CUE",
+      "evidence": "Locally reviewed existing artwork shows Fury beside an open spacecraft on a terrestrial landscape, matching the source-supported return to Earth after his work ",
+      "previousStatus": "UNRESOLVED_LOCATION"
+    },
+    "w48.2-6": {
+      "place": "Laboratory",
+      "allPlaces": [
+        "Laboratory"
+      ],
+      "basis": "VERIFIED_OBSERVATION_CUE",
+      "evidence": "Locally inspected provisional diorama depicts G’iah discovering powered-DNA experiment samples. The lab and interface are interpretive; later events are omitted",
+      "previousStatus": "UNRESOLVED_LOCATION"
+    },
+    "w49.1-1": {
+      "place": "TVA",
+      "allPlaces": [
+        "TVA"
+      ],
+      "basis": "VERIFIED_OBSERVATION_CUE",
+      "evidence": "Exact TVA teal-and-amber pipe/sconce/underside continuity with mobius-seeks-ob.png; three staggered translucent silhouettes convey uncontrolled time-slipping cl",
+      "previousStatus": "UNRESOLVED_LOCATION"
+    },
+    "w49.2-6": {
+      "place": "TVA",
+      "allPlaces": [
+        "TVA"
+      ],
+      "basis": "SOURCE_DETAIL_EXPLICIT",
+      "evidence": "Sylvie rejects the TVA’s assurances",
+      "previousStatus": "UNRESOLVED_LOCATION"
+    },
+    "w49.3-7": {
+      "place": "Citadel",
+      "allPlaces": [
+        "Citadel"
+      ],
+      "basis": "SOURCE_DETAIL_EXPLICIT",
+      "evidence": "Renslayer reaches the Citadel",
+      "previousStatus": "UNRESOLVED_LOCATION"
+    },
+    "w49.4-7": {
+      "place": "Loom",
+      "allPlaces": [
+        "Loom"
+      ],
+      "basis": "SOURCE_DETAIL_EXPLICIT",
+      "evidence": "The Loom bursts",
+      "previousStatus": "UNRESOLVED_LOCATION"
+    },
+    "w51.1-2": {
+      "place": "New York",
+      "allPlaces": [
+        "New York"
+      ],
+      "basis": "SOURCE_DETAIL_EXPLICIT",
+      "evidence": "Her father takes her to New York",
+      "previousStatus": "UNRESOLVED_LOCATION"
+    },
+    "w52.6-4": {
+      "place": "Westview",
+      "allPlaces": [
+        "Westview"
+      ],
+      "basis": "SOURCE_DETAIL_EXPLICIT",
+      "evidence": "Billy researches Westview",
+      "previousStatus": "UNRESOLVED_LOCATION"
+    },
+    "w53.2-3": {
+      "place": "Courtroom",
+      "allPlaces": [
+        "Courtroom"
+      ],
+      "basis": "VERIFIED_OBSERVATION_CUE",
+      "evidence": "A back-facing defendant stands at a wooden courtroom podium before a presiding judge flanked by opposing counsel tables. No flags, logos, readable text or weapo",
+      "previousStatus": "UNRESOLVED_LOCATION"
+    },
+    "w53.3-4": {
+      "place": "Courtroom",
+      "allPlaces": [
+        "Courtroom"
+      ],
+      "basis": "VERIFIED_OBSERVATION_CUE",
+      "evidence": "A relieved man celebrates with a companion in a courtroom. The source supports Hector’s acquittal; the gestures and courtroom layout are interpretive.",
+      "previousStatus": "UNRESOLVED_LOCATION"
+    },
+    "w54.1-2": {
+      "place": "Chicago",
+      "allPlaces": [
+        "Chicago"
+      ],
+      "basis": "SOURCE_DETAIL_EXPLICIT",
+      "evidence": "Riri returns to Chicago",
+      "previousStatus": "UNRESOLVED_LOCATION"
+    },
+    "w54.1-5": {
+      "place": "Laboratory",
+      "allPlaces": [
+        "Laboratory"
+      ],
+      "basis": "VERIFIED_OBSERVATION_CUE",
+      "evidence": "A young Black woman sits intently at a curved holographic lab console reviewing floating glowing memory/image panels arcing around her. No flags, logos, readabl",
+      "previousStatus": "UNRESOLVED_LOCATION"
+    },
+    "w54.4-2": {
+      "place": "Laboratory",
+      "allPlaces": [
+        "Laboratory"
+      ],
+      "basis": "VERIFIED_OBSERVATION_CUE",
+      "evidence": "A young Black woman sits thoughtfully at her engineering workbench studying a glowing golden arcane sigil hovering above the desk emitter. No flags, logos, read",
+      "previousStatus": "UNRESOLVED_LOCATION"
+    },
+    "w54.5-6": {
+      "place": "Laboratory",
+      "allPlaces": [
+        "Laboratory"
+      ],
+      "basis": "VERIFIED_OBSERVATION_CUE",
+      "evidence": "A young Black woman sits solemnly at her workshop console as a cyan holographic portrait dissolves upward into dispersing particles. No flags, logos, readable t",
+      "previousStatus": "UNRESOLVED_LOCATION"
+    },
+    "w57-3": {
+      "place": "School",
+      "allPlaces": [
+        "School"
+      ],
+      "basis": "SOURCE_DETAIL_EXPLICIT",
+      "evidence": "Troops raid the school",
+      "previousStatus": "UNRESOLVED_LOCATION"
+    },
+    "w59-4": {
+      "place": "Laboratory",
+      "allPlaces": [
+        "Laboratory"
+      ],
+      "basis": "VERIFIED_OBSERVATION_CUE",
+      "evidence": "Two scientists in a curved glass lab intently assemble a glowing concentric brass-and-cyan gyroscopic machine on the workbench. No flags, logos, readable text o",
+      "previousStatus": "UNRESOLVED_LOCATION"
+    },
+    "w59-7": {
+      "place": "Laboratory",
+      "allPlaces": [
+        "Laboratory"
+      ],
+      "basis": "VERIFIED_OBSERVATION_CUE",
+      "evidence": "A man inside a lab stares resolutely down at both arms and hands cracking back into textured stone. No flags, logos, readable text or weapons observed. Lab fixt",
+      "previousStatus": "UNRESOLVED_LOCATION"
+    },
+    "w60-1": {
+      "place": "Prison / cell",
+      "allPlaces": [
+        "Prison / cell",
+        "Laboratory"
+      ],
+      "basis": "VERIFIED_OBSERVATION_CUE",
+      "evidence": "A lab-coated presenter gestures toward a glowing holographic DNA and cell display before an attentive amphitheater of seated scientists. No flags, logos, readab",
+      "previousStatus": "UNRESOLVED_LOCATION"
+    },
+    "w73-4": {
+      "place": "Prison / cell",
+      "allPlaces": [
+        "Prison / cell"
+      ],
+      "basis": "SOURCE_DETAIL_EXPLICIT",
+      "evidence": "Both enter prison",
+      "previousStatus": "UNRESOLVED_LOCATION"
+    },
+    "w8-8": {
+      "place": "Spacecraft / ship",
+      "allPlaces": [
+        "Spacecraft / ship"
+      ],
+      "basis": "VERIFIED_OBSERVATION_CUE",
+      "evidence": "Exactly one unmarked spacecraft crosses a luminous circular portal between two rocky environments, with a single light trail indicating its direction. The trans",
+      "previousStatus": "UNRESOLVED_LOCATION"
+    },
+    "w80.2-1": {
+      "place": "Hospital",
+      "allPlaces": [
+        "Hospital"
+      ],
+      "basis": "SOURCE_DETAIL_EXPLICIT",
+      "evidence": "Dex visits the hospital",
+      "previousStatus": "UNRESOLVED_LOCATION"
+    },
+    "w80.5-1": {
+      "place": "Hospital",
+      "allPlaces": [
+        "Hospital"
+      ],
+      "basis": "VERIFIED_OBSERVATION_CUE",
+      "evidence": "Woman recovering in a sunlit hospital bed while a nurse adjusts her vitals monitor; clean, no readable text or logos. Single circular-diorama interpretive study",
+      "previousStatus": "UNRESOLVED_LOCATION"
+    },
+    "w80.7-1": {
+      "place": "Courtroom",
+      "allPlaces": [
+        "Courtroom"
+      ],
+      "basis": "VERIFIED_OBSERVATION_CUE",
+      "evidence": "Back-turned blonde woman standing before a judge at the bench in a wood-paneled courtroom flanked by attorneys; clean. Single circular-diorama interpretive stud",
+      "previousStatus": "UNRESOLVED_LOCATION"
+    },
+    "w81-4": {
+      "place": "New York",
+      "allPlaces": [
+        "New York"
+      ],
+      "basis": "VERIFIED_OBSERVATION_CUE",
+      "evidence": "Warm Brooklyn apartment diorama of a surviving family embracing on a couch with the bridge visible outside; clean, heartfelt. Single circular-diorama interpreti",
+      "previousStatus": "UNRESOLVED_LOCATION"
+    },
+    "w82.4-1": {
+      "place": "Prison / cell",
+      "allPlaces": [
+        "Prison / cell",
+        "Laboratory"
+      ],
+      "basis": "VERIFIED_OBSERVATION_CUE",
+      "evidence": "Scientist in lab coat at a sleek glass lab desk studying a glowing biological cell biomarker diagram on monitor; clean. Single circular-diorama interpretive stu",
+      "previousStatus": "UNRESOLVED_LOCATION"
+    },
+    "w82.5-6": {
+      "place": "Madripoor",
+      "allPlaces": [
+        "Madripoor"
+      ],
+      "basis": "SOURCE_DETAIL_EXPLICIT",
+      "evidence": "The journey shifts to Madripoor",
+      "previousStatus": "UNRESOLVED_LOCATION"
+    },
+    "what1.2-8": {
+      "place": "Wakanda",
+      "allPlaces": [
+        "Wakanda"
+      ],
+      "basis": "SOURCE_DETAIL_EXPLICIT",
+      "evidence": "The crew visits Wakanda",
+      "previousStatus": "UNRESOLVED_LOCATION"
+    },
+    "what1.4-7": {
+      "place": "Hospital",
+      "allPlaces": [
+        "Hospital"
+      ],
+      "basis": "VERIFIED_OBSERVATION_CUE",
+      "evidence": "Female doctor in white coat standing gently in a quiet hospital corridor facing a seated dark-haired man; clean, zero text. Single circular-diorama interpretive",
+      "previousStatus": "UNRESOLVED_LOCATION"
+    },
+    "what1.5-8": {
+      "place": "Wakanda",
+      "allPlaces": [
+        "Wakanda"
+      ],
+      "basis": "SOURCE_DETAIL_EXPLICIT",
+      "evidence": "Peter carries the Stone toward Wakanda",
+      "previousStatus": "UNRESOLVED_LOCATION"
+    },
+    "what1.6-7": {
+      "place": "Wakanda",
+      "allPlaces": [
+        "Wakanda"
+      ],
+      "basis": "SOURCE_DETAIL_EXPLICIT",
+      "evidence": "Wakanda rewards him",
+      "previousStatus": "UNRESOLVED_LOCATION"
+    },
+    "what1.6-8": {
+      "place": "Laboratory",
+      "allPlaces": [
+        "Laboratory"
+      ],
+      "basis": "VERIFIED_OBSERVATION_CUE",
+      "evidence": "Young Black woman in purple-and-gold Wakandan attire greeting a blonde woman in cream pantsuit inside a futuristic lab; clean. Single circular-diorama interpret",
+      "previousStatus": "UNRESOLVED_LOCATION"
+    },
+    "what2.1-8": {
+      "place": "Xandar",
+      "allPlaces": [
+        "Xandar"
+      ],
+      "basis": "SOURCE_DETAIL_EXPLICIT",
+      "evidence": "Xandar reopens",
+      "previousStatus": "UNRESOLVED_LOCATION"
+    },
+    "what2.2-4": {
+      "place": "Ego's planet",
+      "allPlaces": [
+        "Ego's planet"
+      ],
+      "basis": "SOURCE_DETAIL_EXPLICIT",
+      "evidence": "Peter questions Ego’s purpose",
+      "previousStatus": "UNRESOLVED_LOCATION"
+    },
+    "what2.2-5": {
+      "place": "Ego's planet",
+      "allPlaces": [
+        "Ego's planet"
+      ],
+      "basis": "SOURCE_DETAIL_EXPLICIT",
+      "evidence": "Ego attacks",
+      "previousStatus": "UNRESOLVED_LOCATION"
+    },
+    "what2.2-7": {
+      "place": "Ego's planet",
+      "allPlaces": [
+        "Ego's planet"
+      ],
+      "basis": "SOURCE_DETAIL_EXPLICIT",
+      "evidence": "The team prepares to pursue Ego",
+      "previousStatus": "UNRESOLVED_LOCATION"
+    },
+    "what2.4-2": {
+      "place": "Sakaar",
+      "allPlaces": [
+        "Sakaar"
+      ],
+      "basis": "SOURCE_DETAIL_EXPLICIT",
+      "evidence": "Tony lands on Sakaar",
+      "previousStatus": "UNRESOLVED_LOCATION"
+    },
+    "what2.6-8": {
+      "place": "Sanctum",
+      "allPlaces": [
+        "Sanctum"
+      ],
+      "basis": "VERIFIED_OBSERVATION_CUE",
+      "evidence": "Sorcerer in red cloak stepping dramatically through a golden portal into a candlelit gothic Sanctum overlooking the NYC skyline; clean. Single circular-diorama ",
+      "previousStatus": "UNRESOLVED_LOCATION"
+    },
+    "what2.7-3": {
+      "place": "Ta Lo",
+      "allPlaces": [
+        "Ta Lo"
+      ],
+      "basis": "SOURCE_DETAIL_EXPLICIT",
+      "evidence": "Hela seeks training in Ta Lo",
+      "previousStatus": "UNRESOLVED_LOCATION"
+    },
+    "what2.8-1": {
+      "place": "Courtroom",
+      "allPlaces": [
+        "Courtroom"
+      ],
+      "basis": "SOURCE_DETAIL_EXPLICIT",
+      "evidence": "Storms threaten the court",
+      "previousStatus": "UNRESOLVED_LOCATION"
+    }
+  }
+}
