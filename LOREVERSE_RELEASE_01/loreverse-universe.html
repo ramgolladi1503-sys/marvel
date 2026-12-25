@@ -1,0 +1,697 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Loreverse — Interactive Marvel Story Universe</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #06090f;
+      --surface: #0d1420;
+      --surface-2: #141f31;
+      --border: #233147;
+      --text: #e6edf3;
+      --muted: #93a4b8;
+      --cyan: #38bdf8;
+      --gold: #f59e0b;
+      --ok: #34d399;
+      --bad: #f87171;
+      --violet: #a78bfa;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at 20% 0%, #0d1a2e 0%, var(--bg) 52%);
+      color: var(--text); min-height: 100vh; display: flex; flex-direction: column;
+    }
+    header {
+      position: sticky; top: 0; z-index: 20;
+      background: rgba(13, 20, 32, 0.94); backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+      padding: 10px 16px; display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; }
+    .brand h1 { margin: 0; font-size: 1rem; letter-spacing: 0.03em; }
+    .mode-tabs { display: flex; flex-wrap: wrap; gap: 6px; }
+    .mode-tab {
+      background: var(--surface-2); color: var(--muted); border: 1px solid var(--border);
+      border-radius: 8px; padding: 6px 12px; font-size: 0.82rem; font-weight: 600; cursor: pointer;
+    }
+    .mode-tab[aria-selected="true"] {
+      color: var(--text); border-color: var(--cyan); background: rgba(56, 189, 248, 0.16);
+    }
+    .global-controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+    input[type="search"], select, button, label.toggle {
+      background: var(--surface-2); color: var(--text); border: 1px solid var(--border);
+      border-radius: 7px; padding: 6px 10px; font-size: 0.81rem;
+    }
+    select, button, label.toggle { cursor: pointer; }
+    button:hover, select:hover, input[type="search"]:focus { border-color: var(--cyan); outline: none; }
+    button:disabled { opacity: 0.45; cursor: not-allowed; }
+    button.primary { border-color: var(--cyan); background: rgba(56, 189, 248, 0.16); }
+    button.pill { border-radius: 999px; font-size: 0.74rem; padding: 4px 10px; white-space: nowrap; }
+    button.pill.active { border-color: var(--cyan); background: rgba(56, 189, 248, 0.2); }
+    label.toggle { display: inline-flex; align-items: center; gap: 6px; user-select: none; }
+    .badge { font-size: 0.68rem; padding: 2px 8px; border-radius: 999px; font-weight: 700; display: inline-block; letter-spacing: 0.02em; }
+    .badge.ok { background: rgba(52, 211, 153, 0.16); color: var(--ok); }
+    .badge.wait { background: rgba(245, 158, 11, 0.16); color: var(--gold); }
+    .badge.miss { background: rgba(248, 113, 113, 0.16); color: var(--bad); }
+    .badge.info { background: rgba(167, 139, 250, 0.16); color: var(--violet); }
+    main { flex: 1; width: 100%; max-width: 1320px; margin: 0 auto; padding: 14px 16px 28px; display: flex; flex-direction: column; gap: 12px; }
+    .sub-bar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: space-between; font-size: 0.78rem; color: var(--muted); }
+    .journeys { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+    .panel-card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 14px; }
+    .atlas-grid { display: grid; grid-template-columns: 1fr 310px; gap: 12px; }
+    .svg-viewport { position: relative; background: #03060c; border: 1px solid var(--border); border-radius: 10px; overflow: hidden; min-height: 440px; }
+    .svg-viewport svg { width: 100%; height: 460px; display: block; cursor: grab; }
+    .svg-viewport svg:active { cursor: grabbing; }
+    .svg-tools { position: absolute; top: 10px; right: 10px; display: flex; gap: 6px; }
+    .atlas-list { max-height: 460px; overflow-y: auto; display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 8px; }
+    .list-item { text-align: left; display: flex; flex-direction: column; gap: 4px; padding: 10px; background: var(--surface-2); border: 1px solid var(--border); border-radius: 8px; }
+    .list-item:hover { border-color: var(--cyan); }
+    .timeline-track { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 10px; }
+    .timeline-card { background: var(--surface-2); border: 1px solid var(--border); border-radius: 10px; padding: 12px; display: flex; flex-direction: column; gap: 6px; }
+    .meter { height: 6px; background: #1c2635; border-radius: 999px; overflow: hidden; }
+    .meter > div { height: 100%; background: linear-gradient(90deg, var(--cyan), var(--ok)); }
+    .stage {
+      position: relative; aspect-ratio: 16 / 9; background: #030508; border: 1px solid var(--border);
+      border-radius: 12px; overflow: hidden; display: flex; align-items: center; justify-content: center; cursor: pointer;
+    }
+    .stage img { width: 100%; height: 100%; object-fit: contain; display: block; }
+    .stage.blurred img { filter: blur(18px) brightness(0.55); }
+    .fallback-card { max-width: 600px; text-align: center; padding: 26px; color: var(--muted); }
+    .fallback-card h3 { margin: 8px 0; color: var(--text); font-size: 1.15rem; }
+    .hint { position: absolute; bottom: 10px; right: 10px; background: rgba(6, 9, 15, 0.85); border: 1px solid var(--border); border-radius: 999px; padding: 4px 10px; font-size: 0.72rem; color: var(--muted); }
+    .meta-bar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; }
+    .breadcrumbs { font-size: 0.76rem; color: var(--muted); display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+    .strip { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 4px; }
+    .slots { display: flex; flex-wrap: wrap; gap: 6px; font-size: 0.72rem; }
+    .slot { padding: 3px 8px; border-radius: 6px; border: 1px solid var(--border); background: #141e2c; color: var(--muted); }
+    .slot.filled { border-color: rgba(52, 211, 153, 0.45); color: #a7f3d0; }
+    .progress-wrap { height: 4px; background: #1c2635; border-radius: 999px; overflow: hidden; }
+    .progress-bar { height: 100%; width: 0%; background: linear-gradient(90deg, var(--cyan), var(--gold)); }
+    dialog {
+      max-width: 700px; width: calc(100% - 28px); background: var(--surface); color: var(--text);
+      border: 1px solid var(--cyan); border-radius: 12px; padding: 20px; box-shadow: 0 24px 60px rgba(0,0,0,0.72);
+    }
+    dialog::backdrop { background: rgba(0, 0, 0, 0.74); }
+    dialog .kv { font-size: 0.75rem; color: var(--muted); font-family: ui-monospace, SFMono-Regular, monospace; word-break: break-all; }
+    dialog a { color: var(--cyan); }
+    .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0); }
+    .hidden { display: none !important; }
+    footer { padding: 10px 16px; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.75rem; text-align: center; }
+    @media (max-width: 900px) { .atlas-grid { grid-template-columns: 1fr; } }
+    @media (max-width: 680px) {
+      header { padding: 8px 10px; }
+      main { padding: 10px 10px 22px; }
+      .global-controls { width: 100%; }
+      .global-controls input[type="search"] { flex: 1; min-width: 140px; }
+      .svg-viewport svg { height: 340px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <h1>LOREVERSE</h1>
+      <span class="badge wait">PREPRODUCTION · PRIVATE</span>
+    </div>
+    <nav class="mode-tabs" role="tablist" aria-label="Universe exploration modes">
+      <button class="mode-tab" role="tab" data-mode="atlas" aria-selected="true">Universe Atlas</button>
+      <button class="mode-tab" role="tab" data-mode="timeline" aria-selected="false">Story Timeline</button>
+      <button class="mode-tab" role="tab" data-mode="network" aria-selected="false">Causality Network</button>
+      <button class="mode-tab" role="tab" data-mode="explorer" aria-selected="false">Story Explorer</button>
+    </nav>
+    <div class="global-controls">
+      <input id="globalSearch" type="search" placeholder="Search unit, event, character, place…" aria-label="Global search" />
+      <label class="toggle"><input id="spoilerToggle" type="checkbox" /> Hide spoilers</label>
+    </div>
+  </header>
+
+  <main>
+    <div class="sub-bar">
+      <div id="corpusSummary">Loading canonical universe graph…</div>
+      <div class="journeys" aria-label="Example journeys">
+        <span>Journeys:</span>
+        <button type="button" class="pill" data-journey="tony">Tony Stark Arc</button>
+        <button type="button" class="pill" data-journey="endgame">Endgame Sequence</button>
+        <button type="button" class="pill" data-journey="newyork">Battle of New York</button>
+        <button type="button" class="pill" data-journey="tva">TVA (Loki)</button>
+        <button type="button" class="pill" data-journey="tesseract">Tesseract Chain</button>
+      </div>
+    </div>
+
+    <div id="liveStatus" class="sr-only" aria-live="polite"></div>
+
+    <!-- MODE 1: UNIVERSE ATLAS -->
+    <section id="view-atlas" class="panel-card" aria-label="Universe Atlas">
+      <div class="sub-bar" style="margin-bottom: 10px;">
+        <div><strong>Universe Atlas</strong> — Editorial era constellation (spatial layout is for navigation, not physical geography).</div>
+        <div class="global-controls">
+          <select id="atlasTier" aria-label="Filter units by completion">
+            <option value="ALL">All 206 entries</option>
+            <option value="SOURCED">205 sourced units</option>
+            <option value="COMPLETE">100% anchored</option>
+            <option value="ONE_AWAY">1 beat away</option>
+            <option value="STAGED">Has staged pilot</option>
+          </select>
+          <button id="atlasListToggle" type="button">Accessible List View</button>
+        </div>
+      </div>
+      <div class="atlas-grid">
+        <div id="atlasCanvasWrap" class="svg-viewport">
+          <svg id="atlasSvg" viewBox="0 0 920 460" role="img" aria-label="Interactive Loreverse constellation map"></svg>
+          <div class="svg-tools">
+            <button id="zoomIn" type="button" aria-label="Zoom in">+</button>
+            <button id="zoomOut" type="button" aria-label="Zoom out">−</button>
+            <button id="zoomReset" type="button" aria-label="Reset zoom">Reset</button>
+          </div>
+        </div>
+        <div id="atlasListWrap" class="atlas-list hidden" aria-label="Accessible list of universe units"></div>
+        <aside id="atlasDetail" class="panel-card" style="background: var(--surface-2);">
+          <div class="badge info">SELECT A UNIT</div>
+          <h3 style="margin: 8px 0 4px;">Explore the Corpus</h3>
+          <p style="font-size: 0.84rem; color: var(--muted);">Click any constellation node (or switch to Accessible List View) to inspect sourced events, cast, anchor status, and launch Timeline, Network, or Story Explorer.</p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- MODE 2: STORY TIMELINE -->
+    <section id="view-timeline" class="panel-card hidden" aria-label="Story Timeline">
+      <div class="sub-bar" style="margin-bottom: 10px;">
+        <div><strong>Story Timeline</strong> — Ordered by verified release dates (in-universe timestamps remain unresolved where not explicitly sourced).</div>
+        <div class="global-controls">
+          <select id="timelineOrder" aria-label="Timeline ordering">
+            <option value="release">Release Order (Verified Dates)</option>
+            <option value="chronological">Chronological (Editorial · Dates TBD Flagged)</option>
+          </select>
+          <span id="timelineCount">0 units</span>
+        </div>
+      </div>
+      <div id="timelineTrack" class="timeline-track"></div>
+    </section>
+
+    <!-- MODE 3: CHARACTER / CAUSALITY NETWORK -->
+    <section id="view-network" class="panel-card hidden" aria-label="Character and Causality Network">
+      <div class="sub-bar" style="margin-bottom: 10px;">
+        <div><strong>Character &amp; Causality Network</strong> — Cycle-safe upstream/downstream links with source-backed evidence.</div>
+        <div class="global-controls">
+          <input id="netEventInput" type="search" placeholder="Focal event ID (e.g. w41.1-2)" aria-label="Focal event ID" style="width: 190px;" />
+          <button id="netFocusBtn" type="button" class="primary">Focus Event</button>
+          <button id="netListToggle" type="button">Accessible List View</button>
+        </div>
+      </div>
+      <div id="netCanvasWrap" class="svg-viewport">
+        <svg id="netSvg" viewBox="0 0 960 400" role="img" aria-label="Causal neighborhood graph"></svg>
+      </div>
+      <div id="netListWrap" class="hidden" style="margin-top: 10px;"></div>
+      <div id="netDetail" class="sub-bar" style="margin-top: 10px;"></div>
+    </section>
+
+    <!-- MODE 4: IMMERSIVE STORY EXPLORER -->
+    <section id="view-explorer" class="panel-card hidden" aria-label="Immersive Story Explorer">
+      <div class="sub-bar" style="margin-bottom: 8px;">
+        <div id="breadcrumbs" class="breadcrumbs"></div>
+        <div class="global-controls">
+          <button id="autoBtn" type="button" aria-pressed="false">Auto: Off</button>
+          <button id="expNetBtn" type="button">Open in Network</button>
+        </div>
+      </div>
+      <div class="progress-wrap" aria-hidden="true"><div id="progressBar" class="progress-bar"></div></div>
+      <div id="stage" class="stage" tabindex="0" role="button" aria-label="Open scene context overlay" style="margin-top: 10px;"></div>
+      <div class="meta-bar" style="margin-top: 10px;">
+        <div>
+          <div id="expMeta" style="font-size: 0.78rem; color: var(--muted);"></div>
+          <h2 id="expTitle" style="margin: 4px 0 0; font-size: 1.12rem;">—</h2>
+        </div>
+        <div id="expBadge"></div>
+      </div>
+      <div id="expSlots" class="slots" style="margin-top: 8px;" aria-label="Three-panel visual roles"></div>
+      <div id="expLinks" class="journeys" style="margin-top: 8px;" aria-label="Causal event links"></div>
+      <div class="sub-bar" style="margin-top: 12px;">
+        <div class="global-controls">
+          <button id="prevUnitBtn" type="button">« Prev Unit</button>
+          <button id="prevEvtBtn" type="button">← Previous</button>
+          <button id="contextBtn" type="button" class="primary">Open Context</button>
+          <button id="nextEvtBtn" type="button">Next →</button>
+          <button id="nextUnitBtn" type="button">Next Unit »</button>
+        </div>
+        <div id="expCounter">0 / 0</div>
+      </div>
+      <div id="expStrip" class="strip" style="margin-top: 10px;" aria-label="Unit event strip"></div>
+    </section>
+  </main>
+
+  <dialog id="overlay" aria-labelledby="ovTitle">
+    <h3 id="ovTitle" style="margin: 0 0 8px;"></h3>
+    <div id="ovBadges"></div>
+    <p id="ovObs" style="font-size: 0.9rem; color: #cbd5e1;"></p>
+    <p id="ovChain" style="font-size: 0.8rem; color: var(--muted);"></p>
+    <div id="ovChars" style="font-size: 0.8rem; color: var(--muted); margin: 8px 0;"></div>
+    <p id="ovLoc" style="font-size: 0.8rem; color: var(--muted);"></p>
+    <p id="ovHold" style="font-size: 0.8rem; color: #fca5a5;"></p>
+    <p id="ovMeta" class="kv"></p>
+    <p id="ovLink" style="font-size: 0.8rem;"></p>
+    <div class="global-controls" style="justify-content: flex-end; margin-top: 14px;">
+      <button id="ovClose" type="button">Close (Esc)</button>
+      <button id="ovNext" type="button" class="primary">Next Beat →</button>
+    </div>
+  </dialog>
+
+  <footer>
+    Loreverse Decoupled Universe App · 205 sourced units, 2,139 canonical events, 6,417 panel slots + 1 UNRELEASED Doomsday placeholder · Rights: UNVERIFIED · Approval: NONE · Visuals optional &amp; versioned.
+  </footer>
+
+  <script type="module">
+    import { createLoreverseGraph, parseHash, buildHash } from './loreverse-graph.js';
+
+    const reducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const res = await fetch('./story-atlas-data.json');
+    const graph = createLoreverseGraph(await res.json());
+    const integrity = graph.runIntegrityChecks();
+
+    // App state synced with URL hash for shareable deep links & Back/Forward
+    const state = {
+      mode: 'atlas',
+      unitId: 'w41.1',
+      eventId: 'w41.1-2',
+      query: '',
+      tier: 'ALL',
+      order: 'release',
+      atlasList: false,
+      netList: false,
+      auto: false,
+    };
+
+    const zoom = { x: 0, y: 0, w: 920, h: 460 };
+    let autoTimer = null;
+    let tickStart = 0;
+    let lastFocused = null;
+
+    const $ = id => document.getElementById(id);
+    const live = msg => { $('liveStatus').textContent = msg; };
+
+    $('corpusSummary').textContent =
+      `${integrity.sourcedUnits} sourced units + ${integrity.unreleasedUnits} unreleased · ${integrity.canonicalEvents} events · ` +
+      `${graph.summary.imageKinds.PROVISIONAL_ANCHOR} provisional anchors · ${graph.summary.causalLinksTotal} causal links · ` +
+      `${integrity.namedLocationsTracked} named locations · ${integrity.ok ? 'Graph OK' : 'Graph Check Issue'}`;
+
+    function badge(kind, text) {
+      const cls = kind === 'PROVISIONAL_ANCHOR' ? 'ok'
+        : (kind === 'HOLD_OR_BLOCKED' || kind === 'UNRELEASED_PLACEHOLDER') ? 'miss'
+        : 'wait';
+      return `<span class="badge ${cls}">${text}</span>`;
+    }
+
+    function syncHash(replace = false) {
+      const h = buildHash({ mode: state.mode, unit: state.unitId, event: state.eventId, q: state.query, order: state.order });
+      if (replace) history.replaceState(null, '', h);
+      else if (location.hash !== h) history.pushState(null, '', h);
+    }
+
+    function applyHash() {
+      const h = parseHash();
+      if (['atlas', 'timeline', 'network', 'explorer'].includes(h.mode)) state.mode = h.mode;
+      if (h.unit && graph.unitsById.has(h.unit)) state.unitId = h.unit;
+      if (h.event && graph.eventsById.has(h.event)) {
+        state.eventId = h.event;
+        state.unitId = graph.unitOfEvent.get(h.event).id;
+      } else {
+        const u = graph.unitsById.get(state.unitId);
+        if (u && u.n.length) state.eventId = u.n[0].id;
+      }
+      if (h.q) { state.query = h.q; $('globalSearch').value = h.q; }
+      if (h.order) state.order = h.order;
+    }
+
+    function setMode(mode, { push = true } = {}) {
+      state.mode = mode;
+      document.querySelectorAll('.mode-tab').forEach(btn => {
+        btn.setAttribute('aria-selected', String(btn.dataset.mode === mode));
+      });
+      ['atlas', 'timeline', 'network', 'explorer'].forEach(m => {
+        $('view-' + m).classList.toggle('hidden', m !== mode);
+      });
+      stopAuto();
+      if (push) syncHash();
+      renderCurrent();
+    }
+
+    function stopAuto() {
+      if (autoTimer) { clearInterval(autoTimer); autoTimer = null; }
+      $('progressBar').style.width = '0%';
+    }
+
+    // ---- MODE 1: UNIVERSE ATLAS ----
+    function renderAtlas() {
+      const units = graph.search({ query: state.query, tier: state.tier });
+      const svg = $('atlasSvg');
+      const list = $('atlasListWrap');
+      $('atlasCanvasWrap').classList.toggle('hidden', state.atlasList);
+      list.classList.toggle('hidden', !state.atlasList);
+      $('atlasListToggle').textContent = state.atlasList ? 'Constellation View' : 'Accessible List View';
+
+      // Group units by editorial era bands
+      const buckets = new Map();
+      for (const u of units) {
+        const era = graph.eraForUnit(u);
+        if (!buckets.has(era.order)) buckets.set(era.order, { label: era.label, items: [] });
+        buckets.get(era.order).items.push(u);
+      }
+      const ordered = [...buckets.entries()].sort((a, b) => a[0] - b[0]);
+
+      const parts = [];
+      let yBase = 48;
+      const bandGap = ordered.length ? Math.max(66, Math.floor(390 / ordered.length)) : 70;
+      for (const [ord, grp] of ordered) {
+        parts.push(`<line x1="20" y1="${yBase}" x2="900" y2="${yBase}" stroke="#1c2a40" stroke-dasharray="3 5" />`);
+        parts.push(`<text x="20" y="${yBase - 12}" fill="#93a4b8" font-size="11" font-weight="600">${grp.label} (${grp.items.length})</text>`);
+        const cols = Math.min(26, Math.max(8, grp.items.length));
+        grp.items.forEach((u, idx) => {
+          const col = idx % cols;
+          const row = Math.floor(idx / cols);
+          const x = 36 + col * ((850) / Math.max(cols, 1));
+          const y = yBase + 16 + row * 16;
+          const pct = u.tot ? u.anc / u.tot : 0;
+          const color = u.id === 'future-doomsday' ? '#f87171'
+            : pct === 1 ? '#34d399'
+            : pct > 0 ? '#38bdf8'
+            : '#64748b';
+          const selected = u.id === state.unitId;
+          parts.push(
+            `<g class="atlas-node" data-uid="${u.id}" tabindex="0" role="button" aria-label="${u.id}: ${u.title} (${u.anc}/${u.tot} anchored)">` +
+            `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${selected ? 7 : 5}" fill="${color}" stroke="${selected ? '#fff' : '#06090f'}" stroke-width="${selected ? 2 : 1}" />` +
+            `<title>${u.id} — ${u.title} (${u.anc}/${u.tot} anchored)</title></g>`
+          );
+        });
+        yBase += bandGap;
+      }
+      svg.setAttribute('viewBox', `${zoom.x} ${zoom.y} ${zoom.w} ${zoom.h}`);
+      svg.innerHTML = parts.join('');
+      svg.querySelectorAll('.atlas-node').forEach(el => {
+        const pick = () => { state.unitId = el.dataset.uid; state.eventId = graph.unitsById.get(state.unitId).n[0].id; renderAtlasDetail(); renderAtlas(); };
+        el.onclick = pick;
+        el.onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); pick(); } };
+      });
+
+      // Accessible list view
+      list.innerHTML = units.map(u =>
+        `<button type="button" class="list-item" data-uid="${u.id}">` +
+        `<strong>${u.id} — ${u.title}</strong>` +
+        `<span style="font-size:0.75rem;color:var(--muted);">${u.date || 'TBD'} · ${u.anc}/${u.tot} anchored</span></button>`
+      ).join('');
+      list.querySelectorAll('[data-uid]').forEach(btn => {
+        btn.onclick = () => { state.unitId = btn.dataset.uid; state.eventId = graph.unitsById.get(state.unitId).n[0].id; renderAtlasDetail(); };
+      });
+
+      renderAtlasDetail();
+    }
+
+    function renderAtlasDetail() {
+      const u = graph.unitsById.get(state.unitId);
+      if (!u) return;
+      const pct = u.tot ? Math.round((u.anc / u.tot) * 100) : 0;
+      const chars = (u.ch || []).slice(0, 8).join(', ') || 'None recorded';
+      $('atlasDetail').innerHTML =
+        `<div class="badge ${u.id === 'future-doomsday' ? 'miss' : pct === 100 ? 'ok' : 'info'}">${u.st}</div>` +
+        `<h3 style="margin:8px 0 4px;">${u.id} — ${u.title}</h3>` +
+        `<div style="font-size:0.8rem;color:var(--muted);margin-bottom:8px;">Date: ${u.date || 'TBD'} · ${u.anc}/${u.tot} provisional anchors (${pct}%)</div>` +
+        `<div class="meter" style="margin-bottom:10px;"><div style="width:${pct}%"></div></div>` +
+        `<p style="font-size:0.8rem;color:var(--muted);"><strong>Cast:</strong> ${chars}</p>` +
+        `<div class="global-controls" style="margin-top:12px;">` +
+        `<button type="button" class="primary" id="openExpFromAtlas">Open Story Explorer</button>` +
+        `<button type="button" id="openNetFromAtlas">Causality Network</button></div>`;
+      $('openExpFromAtlas').onclick = () => { state.eventId = u.n[0].id; setMode('explorer'); };
+      $('openNetFromAtlas').onclick = () => { state.eventId = u.n[0].id; setMode('network'); };
+    }
+
+    // ---- MODE 2: STORY TIMELINE ----
+    function renderTimeline() {
+      $('timelineOrder').value = state.order;
+      const units = graph.search({ query: state.query, tier: 'SOURCED' }).sort((a, b) => {
+        const da = a.date && a.date !== 'TBD' ? a.date : '9999-99-99';
+        const db = b.date && b.date !== 'TBD' ? b.date : '9999-99-99';
+        return da.localeCompare(db) || a.id.localeCompare(b.id);
+      });
+      $('timelineCount').textContent = `${units.length} sourced units`;
+      $('timelineTrack').innerHTML = units.map(u => {
+        const pct = u.tot ? Math.round((u.anc / u.tot) * 100) : 0;
+        const firstEvt = u.n[0]?.id || '';
+        return `<article class="timeline-card">` +
+          `<div class="sub-bar"><span><strong>${u.id}</strong> · ${u.date || 'TBD'}</span><span class="badge ${pct === 100 ? 'ok' : 'wait'}">${u.anc}/${u.tot}</span></div>` +
+          `<div style="font-weight:600;font-size:0.9rem;">${u.title}</div>` +
+          `<div class="meter"><div style="width:${pct}%"></div></div>` +
+          `<div class="global-controls" style="margin-top:4px;">` +
+          `<button type="button" class="pill" data-open="${u.id}|${firstEvt}">Explore →</button>` +
+          `<button type="button" class="pill" data-net="${firstEvt}">Network</button></div></article>`;
+      }).join('');
+      $('timelineTrack').querySelectorAll('[data-open]').forEach(btn => {
+        btn.onclick = () => {
+          const [uid, eid] = btn.dataset.open.split('|');
+          state.unitId = uid; state.eventId = eid; setMode('explorer');
+        };
+      });
+      $('timelineTrack').querySelectorAll('[data-net]').forEach(btn => {
+        btn.onclick = () => { state.eventId = btn.dataset.net; state.unitId = graph.unitOfEvent.get(state.eventId).id; setMode('network'); };
+      });
+    }
+
+    // ---- MODE 3: CHARACTER / CAUSALITY NETWORK ----
+    function renderNetwork() {
+      const focalId = graph.eventsById.has(state.eventId) ? state.eventId : 'w41.1-2';
+      state.eventId = focalId;
+      $('netEventInput').value = focalId;
+      const hood = graph.getCausalNeighborhood(focalId, 2);
+      const svg = $('netSvg');
+      const listWrap = $('netListWrap');
+      $('netCanvasWrap').classList.toggle('hidden', state.netList);
+      listWrap.classList.toggle('hidden', !state.netList);
+      $('netListToggle').textContent = state.netList ? 'Graph View' : 'Accessible List View';
+
+      const cols = [-2, -1, 0, 1, 2];
+      const pos = new Map();
+      const parts = [];
+      cols.forEach((d, ci) => {
+        const group = hood.nodes.filter(n => n.depth === d);
+        const x = 90 + ci * 195;
+        group.forEach((n, idx) => {
+          const y = (400 / (group.length + 1)) * (idx + 1);
+          pos.set(n.id, { x, y });
+        });
+      });
+      for (const e of hood.edges) {
+        const a = pos.get(e.from), b = pos.get(e.to);
+        if (!a || !b) continue;
+        parts.push(`<line x1="${a.x}" y1="${a.y}" x2="${b.x}" y2="${b.y}" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1.6" />`);
+      }
+      for (const n of hood.nodes) {
+        const p = pos.get(n.id);
+        const isFocus = n.id === focalId;
+        const fill = isFocus ? '#f59e0b' : n.asset.isProvisionalVisual ? '#34d399' : '#38bdf8';
+        parts.push(
+          `<g class="net-node" data-eid="${n.id}" tabindex="0" role="button" aria-label="${n.id}: ${n.event.t}">` +
+          `<rect x="${p.x - 66}" y="${p.y - 22}" width="132" height="44" rx="8" fill="#0d1420" stroke="${fill}" stroke-width="${isFocus ? 2.5 : 1.4}" />` +
+          `<text x="${p.x}" y="${p.y - 4}" text-anchor="middle" fill="#e6edf3" font-size="11" font-weight="700">${n.id}</text>` +
+          `<text x="${p.x}" y="${p.y + 12}" text-anchor="middle" fill="#93a4b8" font-size="9">${(n.event.t || '').slice(0, 22)}</text></g>`
+        );
+      }
+      svg.innerHTML = parts.join('');
+      svg.querySelectorAll('.net-node').forEach(el => {
+        const pick = () => { state.eventId = el.dataset.eid; state.unitId = graph.unitOfEvent.get(state.eventId).id; syncHash(); renderNetwork(); };
+        el.onclick = pick;
+        el.onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); pick(); } };
+      });
+
+      listWrap.innerHTML = `<div class="atlas-list">` + hood.nodes.map(n =>
+        `<button type="button" class="list-item" data-eid="${n.id}"><strong>${n.id} (depth ${n.depth})</strong><span style="font-size:0.78rem;color:var(--muted);">${n.event.t}</span></button>`
+      ).join('') + `</div>`;
+      listWrap.querySelectorAll('[data-eid]').forEach(btn => {
+        btn.onclick = () => { state.eventId = btn.dataset.eid; state.unitId = graph.unitOfEvent.get(state.eventId).id; syncHash(); renderNetwork(); };
+      });
+
+      const focal = graph.eventsById.get(focalId);
+      $('netDetail').innerHTML =
+        `<span>Focal: <strong>${focalId}</strong> — ${focal.t} (${hood.nodes.length} nodes, ${hood.edges.length} edges${hood.hasCycle ? ', cycle detected & safely handled' : ''})</span>` +
+        `<button type="button" class="primary" id="netToExp">Open in Story Explorer</button>`;
+      $('netToExp').onclick = () => setMode('explorer');
+    }
+
+    // ---- MODE 4: IMMERSIVE STORY EXPLORER ----
+    function renderExplorer() {
+      const u = graph.unitsById.get(state.unitId) || graph.sourcedUnits[0];
+      state.unitId = u.id;
+      let idx = u.n.findIndex(n => n.id === state.eventId);
+      if (idx < 0) idx = 0;
+      const n = u.n[idx];
+      state.eventId = n.id;
+      const asset = graph.getAssetState(n);
+      const hideSpoilers = $('spoilerToggle').checked && n.sp;
+
+      $('breadcrumbs').innerHTML = `<button type="button" class="pill" id="bcAtlas">Universe Atlas</button> / <span>${u.id} — ${u.title}</span> / <strong>${n.id}</strong>`;
+      $('bcAtlas').onclick = () => setMode('atlas');
+      $('expMeta').textContent = `${u.date || 'TBD'} · ${n.s} · certainty: ${n.c} · ${asset.label}`;
+      $('expTitle').textContent = hideSpoilers ? '[Spoiler hidden — click Open Context]' : n.t;
+      $('expBadge').innerHTML = badge(asset.kind, asset.label);
+      $('expCounter').textContent = `${idx + 1} / ${u.n.length}`;
+
+      const stage = $('stage');
+      stage.classList.toggle('blurred', hideSpoilers && asset.isDisplayEligible);
+      if (asset.isDisplayEligible) {
+        stage.innerHTML = `<img src="${asset.path}" alt="${n.id}: ${n.t}" /><span class="hint">Click/Tap or Enter for context</span>`;
+      } else {
+        stage.innerHTML = `<div class="fallback-card">${badge(asset.kind, asset.label)}<h3>${hideSpoilers ? 'Spoiler Hidden' : n.t}</h3><p>${asset.isBlockedOrHeld ? 'Artwork is currently held or restricted. Source narrative remains accessible.' : 'No verified scene artwork yet. Placeholder is intentionally non-deceptive; story text and navigation remain complete.'}</p><p style="font-size:0.75rem;">Rights: UNVERIFIED · Approval: NONE</p></div><span class="hint">Click/Tap or Enter for context</span>`;
+      }
+
+      $('expSlots').innerHTML = asset.roles.map(r => {
+        const filled = r.status === 'HELD_CROP' || r.status === 'HELD_STILL' || r.status === 'HELD_DISTINCT_SHOT';
+        return `<span class="slot ${filled ? 'filled' : ''}">${r.role}: ${r.status}</span>`;
+      }).join('');
+
+      const linkButtons = [
+        ...(n.in || []).slice(0, 4).map(l => `<button type="button" class="pill" data-jump="${l.from}">← ${l.from} (${l.rel})</button>`),
+        ...(n.out || []).slice(0, 4).map(l => `<button type="button" class="pill" data-jump="${l.to}">${l.to} (${l.rel}) →</button>`),
+      ];
+      $('expLinks').innerHTML = linkButtons.length ? `<span>Links:</span>${linkButtons.join('')}` : '<span>Links: none recorded</span>';
+      $('expLinks').querySelectorAll('[data-jump]').forEach(btn => {
+        btn.onclick = () => {
+          const target = graph.unitOfEvent.get(btn.dataset.jump);
+          if (target) { state.unitId = target.id; state.eventId = btn.dataset.jump; syncHash(); renderExplorer(); }
+        };
+      });
+
+      const uIndex = graph.raw.units.findIndex(x => x.id === u.id);
+      $('prevUnitBtn').disabled = uIndex <= 0;
+      $('nextUnitBtn').disabled = uIndex >= graph.raw.units.length - 1;
+      $('prevEvtBtn').disabled = idx === 0;
+      $('nextEvtBtn').disabled = idx >= u.n.length - 1;
+
+      $('expStrip').innerHTML = u.n.map((item, i) =>
+        `<button type="button" class="pill ${i === idx ? 'active' : ''}" data-sevt="${item.id}">${item.id}</button>`
+      ).join('');
+      $('expStrip').querySelectorAll('[data-sevt]').forEach(btn => {
+        btn.onclick = () => { state.eventId = btn.dataset.sevt; syncHash(); renderExplorer(); };
+      });
+
+      live(`${u.id} ${n.id}: ${n.t}`);
+      stopAuto();
+      if (state.auto && !reducedMotion && !$('overlay').open) {
+        const dur = (n.rs || 6) * 1000;
+        tickStart = Date.now();
+        autoTimer = setInterval(() => {
+          const pct = Math.min(100, ((Date.now() - tickStart) / dur) * 100);
+          $('progressBar').style.width = pct + '%';
+          if (pct >= 100) {
+            if (idx < u.n.length - 1) { state.eventId = u.n[idx + 1].id; syncHash(); renderExplorer(); }
+            else { state.auto = false; $('autoBtn').textContent = 'Auto: Off'; $('autoBtn').setAttribute('aria-pressed', 'false'); stopAuto(); }
+          }
+        }, 120);
+      }
+    }
+
+    function openContext() {
+      stopAuto();
+      lastFocused = document.activeElement;
+      const u = graph.unitsById.get(state.unitId);
+      const n = graph.eventsById.get(state.eventId);
+      if (!u || !n) return;
+      const asset = graph.getAssetState(n);
+      $('ovTitle').textContent = `${n.id} — ${n.t}`;
+      $('ovBadges').innerHTML = badge(asset.kind, asset.label);
+      $('ovObs').textContent = n.obs || `${u.title} (${u.date || 'TBD'}) — ${n.t}. Queue: ${n.s}.`;
+      $('ovChain').textContent = [n.pt ? `Before: ${n.pt}` : '', n.nt ? `After: ${n.nt}` : ''].filter(Boolean).join('  →  ');
+      $('ovChars').innerHTML = (u.ch && u.ch.length)
+        ? 'Cast: ' + u.ch.map(c => `<button type="button" class="pill" data-ch="${c.replace(/"/g, '&quot;')}">${c}</button>`).join(' ')
+        : '';
+      $('ovChars').querySelectorAll('[data-ch]').forEach(btn => {
+        btn.onclick = () => { $('globalSearch').value = btn.dataset.ch; state.query = btn.dataset.ch; $('overlay').close(); setMode('timeline'); };
+      });
+      $('ovLoc').textContent = n.loc ? `Location (${n.ls || 'UNKNOWN'}): ${n.loc}` : '';
+      $('ovHold').textContent = n.hn ? `Hold/Editorial note: ${n.hn}` : '';
+      $('ovMeta').textContent = `unit=${u.id} | state=${n.s} | certainty=${n.c} | sourceSha=${n.h || 'NONE'} | rights=UNVERIFIED | approval=NONE`;
+      $('ovLink').innerHTML = n.u ? `Source: <a href="${n.u}" target="_blank" rel="noreferrer">${n.u}</a>` : 'Source: UNRELEASED / UNVERIFIED';
+      $('overlay').showModal();
+    }
+
+    $('overlay').addEventListener('close', () => { if (lastFocused && typeof lastFocused.focus === 'function') lastFocused.focus(); });
+
+    function renderCurrent() {
+      if (state.mode === 'atlas') renderAtlas();
+      else if (state.mode === 'timeline') renderTimeline();
+      else if (state.mode === 'network') renderNetwork();
+      else renderExplorer();
+    }
+
+    // Event bindings
+    document.querySelectorAll('.mode-tab').forEach(btn => btn.onclick = () => setMode(btn.dataset.mode));
+    $('globalSearch').oninput = () => { state.query = $('globalSearch').value; syncHash(true); renderCurrent(); };
+    $('spoilerToggle').onchange = renderCurrent;
+    $('atlasTier').onchange = () => { state.tier = $('atlasTier').value; renderAtlas(); };
+    $('atlasListToggle').onclick = () => { state.atlasList = !state.atlasList; renderAtlas(); };
+    $('zoomIn').onclick = () => { zoom.w = Math.max(300, zoom.w * 0.8); zoom.h = Math.max(180, zoom.h * 0.8); renderAtlas(); };
+    $('zoomOut').onclick = () => { zoom.w = Math.min(1800, zoom.w * 1.25); zoom.h = Math.min(900, zoom.h * 1.25); renderAtlas(); };
+    $('zoomReset').onclick = () => { zoom.x = 0; zoom.y = 0; zoom.w = 920; zoom.h = 460; renderAtlas(); };
+    $('timelineOrder').onchange = () => { state.order = $('timelineOrder').value; syncHash(true); renderTimeline(); };
+    $('netFocusBtn').onclick = () => {
+      const id = $('netEventInput').value.trim();
+      if (graph.eventsById.has(id)) { state.eventId = id; state.unitId = graph.unitOfEvent.get(id).id; syncHash(); renderNetwork(); }
+    };
+    $('netListToggle').onclick = () => { state.netList = !state.netList; renderNetwork(); };
+    $('expNetBtn').onclick = () => setMode('network');
+    $('stage').onclick = openContext;
+    $('contextBtn').onclick = openContext;
+    $('ovClose').onclick = () => { $('overlay').close(); renderExplorer(); };
+    $('ovNext').onclick = () => { $('overlay').close(); $('nextEvtBtn').click(); };
+    $('prevEvtBtn').onclick = () => {
+      const u = graph.unitsById.get(state.unitId);
+      const i = u.n.findIndex(n => n.id === state.eventId);
+      if (i > 0) { state.eventId = u.n[i - 1].id; syncHash(); renderExplorer(); }
+    };
+    $('nextEvtBtn').onclick = () => {
+      const u = graph.unitsById.get(state.unitId);
+      const i = u.n.findIndex(n => n.id === state.eventId);
+      if (i < u.n.length - 1) { state.eventId = u.n[i + 1].id; syncHash(); renderExplorer(); }
+    };
+    $('prevUnitBtn').onclick = () => {
+      const i = graph.raw.units.findIndex(x => x.id === state.unitId);
+      if (i > 0) { state.unitId = graph.raw.units[i - 1].id; state.eventId = graph.raw.units[i - 1].n[0].id; syncHash(); renderExplorer(); }
+    };
+    $('nextUnitBtn').onclick = () => {
+      const i = graph.raw.units.findIndex(x => x.id === state.unitId);
+      if (i < graph.raw.units.length - 1) { state.unitId = graph.raw.units[i + 1].id; state.eventId = graph.raw.units[i + 1].n[0].id; syncHash(); renderExplorer(); }
+    };
+    $('autoBtn').onclick = () => {
+      state.auto = !state.auto;
+      $('autoBtn').textContent = reducedMotion ? 'Auto: Reduced Motion' : `Auto: ${state.auto ? 'On' : 'Off'}`;
+      $('autoBtn').setAttribute('aria-pressed', String(state.auto));
+      renderExplorer();
+    };
+
+    // Curated journey buttons
+    const journeys = {
+      tony: () => { state.query = 'Tony Stark'; $('globalSearch').value = state.query; setMode('timeline'); },
+      endgame: () => { state.query = 'Endgame'; $('globalSearch').value = state.query; setMode('timeline'); },
+      newyork: () => { state.unitId = 'w6'; state.eventId = 'w6-1'; setMode('explorer'); },
+      tva: () => { state.unitId = 'w41.1'; state.eventId = 'w41.1-2'; setMode('explorer'); },
+      tesseract: () => { state.query = 'Tesseract'; $('globalSearch').value = state.query; state.eventId = 'w6-1'; setMode('network'); },
+    };
+    document.querySelectorAll('[data-journey]').forEach(btn => btn.onclick = () => journeys[btn.dataset.journey]?.());
+
+    // Keyboard shortcuts
+    document.addEventListener('keydown', e => {
+      if ($('overlay').open) { if (e.key === 'Escape') { $('overlay').close(); renderExplorer(); } return; }
+      if (e.target.tagName === 'INPUT' || e.target.tagName === 'SELECT') return;
+      if (state.mode === 'explorer') {
+        if (e.key === 'ArrowRight') $('nextEvtBtn').click();
+        else if (e.key === 'ArrowLeft') $('prevEvtBtn').click();
+        else if (e.key === 'c' || e.key === 'C') openContext();
+      }
+    });
+
+    window.addEventListener('hashchange', () => { applyHash(); setMode(state.mode, { push: false }); });
+
+    applyHash();
+    setMode(state.mode, { push: false });
+  </script>
+</body>
+</html>

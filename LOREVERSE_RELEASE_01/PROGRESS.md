@@ -1148,3 +1148,19 @@ A two-prompt parallel generation call for `w23-8` and `w49.4-5` returned an outp
 - **Lane B (Eligibility audit of 3 one-beat-away units):** Verified `w3-s4`, `w43.5-3`, and `w49.5-4` are all absent from `generation-holds.json`, `blocked-scenes.json`, and `source_audit_policy.json`. `w3-s4` has `0` existing panels/artwork (cleanest target after quota reset); `w43.5-3` and `w49.5-4` retain held legacy artwork (`3` panels, `1` artwork each) requiring explicit supersession review when replacing.
 - **Lane D (Atlas cross-filtering & a11y):** Added clickable character & location cross-filter pills inside the context overlay, `aria-live="polite"` status announcements, and dialog focus restoration in `story-atlas-prototype.html`. Expanded `validate_story_atlas_browser.mjs` → **`PASS`** (`ariaLivePolite: true`, `characterFilterPillCount: 6`, `enrichedLocationSearchCount: 8` for `Courtroom`, `mobileScrollWidth: 390`, `consoleErrorCount: 0`).
 - **Lane E:** Rights remain `UNVERIFIED`; approval remains `NONE`. Untracked `LOREVERSE_CODEX_IMAGE_WORKFLOW_FORENSICS.md` preserved untouched.
+
+## R17 decoupled 4-mode Loreverse Universe product checkpoint · 2026-12-25
+
+- **Fixed stale summary rollups** in `LOREVERSE_RELEASE_01/story-atlas-data.json` (`SOURCE_SUPPORTED_PROVISIONAL: 822`, `HELD_CROP: 2,642`, `HELD_STILL: 50`, `HELD_DISTINCT_SHOT: 60`, `UNANCHORED_NEEDS_ART: 1,176`, `eventsWithVisualObservation: 831`).
+- **Canonical Graph Adapter & Decoupled Image Registry:** Built `LOREVERSE_RELEASE_01/loreverse-graph.js` (zero-dependency ES module wrapping `story-atlas-data.json`, O(1) lookups, cycle-safe BFS causal traversal, `getAssetState()`, `parseHash()`/`buildHash()`, `runIntegrityChecks()`).
+- **4-Mode Integrated Interactive App:** Built `LOREVERSE_RELEASE_01/loreverse-universe.html`:
+  1. **Universe Atlas** — Interactive 2D era constellation (pan/zoom, explicitly labeled non-geographic), Accessible List View, unit inspector side panel.
+  2. **Story Timeline** — Release-order track (honest date disclosure), search/filter, *Tony Stark Arc* & *Endgame Sequence* journeys.
+  3. **Character / Causality Network** — Interactive layered SVG causal graph with cycle-safe traversal, Accessible List View, *Loki* / *Tesseract Chain* journeys.
+  4. **Immersive Story Explorer** — Breadcrumbs, deep-linked URL hash (`#mode=explorer&unit=...&event=...`), context overlay with focus restoration, auto-advance (`prefers-reduced-motion`), spoiler blur, honest missing-art fallback cards, *Battle of New York* & *TVA (Loki)* journeys.
+- **Decoupled Asset Importer/Validator:** Built `LOREVERSE_RELEASE_01/import_asset.py` (dry-run by default: validates event eligibility, holds, SHA-256, dimensions, aspect ratio, and supersession safety without deleting originals).
+- **Verification (all `PASS`, `0` console errors):**
+  - `validate_universe_app.mjs`: **`PASS`** (`206` Atlas nodes, `13` Tony Stark timeline cards, `3` network nodes, TVA artwork loaded, `doomsdayDeepLinkVerified: true`, mobile `390×844` zero overflow).
+  - `import_asset.py` dry-run on `w45.1-1`: **`PASS_ELIGIBLE_DRY_RUN`** (`1344×756`, `1.778`, `supersessionRequired: true`).
+  - `validate_story_atlas_browser.mjs`: **`PASS`** (regression green).
+- **Classification:** Functional product `PASS_VERIFIED` (visuals decoupled); editorial completion `PARTIAL` (`1,397` unresolved locations, `47` editorial/source items); visual completion `PARTIAL` (`825 / 2,139` provisional anchors); release authorized `BLOCKED` (`rights: UNVERIFIED`, `approval: NONE`, `9` staged pilots awaiting founder review).
