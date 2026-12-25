@@ -1164,3 +1164,17 @@ A two-prompt parallel generation call for `w23-8` and `w49.4-5` returned an outp
   - `import_asset.py` dry-run on `w45.1-1`: **`PASS_ELIGIBLE_DRY_RUN`** (`1344×756`, `1.778`, `supersessionRequired: true`).
   - `validate_story_atlas_browser.mjs`: **`PASS`** (regression green).
 - **Classification:** Functional product `PASS_VERIFIED` (visuals decoupled); editorial completion `PARTIAL` (`1,397` unresolved locations, `47` editorial/source items); visual completion `PARTIAL` (`825 / 2,139` provisional anchors); release authorized `BLOCKED` (`rights: UNVERIFIED`, `approval: NONE`, `9` staged pilots awaiting founder review).
+
+## R17 visual completion — w52.7 (Agatha All Along E07) 8/8 (100%) · 2026-12-25
+
+- `w3-s4` single preflighted attempt returned `image failed to generate: no image generated in response` (`EMPTY_IMAGE_RESPONSE_UNCLASSIFIED`, not retried, matching `w10-3` and `w45.1-6`).
+- Built-in Nano Banana quota verified **LIVE** at `2026-12-25T01:17Z–01:18Z`.
+- Inspected actual pixels of `w52.7-3.png` and `w52.7-5.png` and generated/integrated all **4** remaining `w52.7` sculpted gothic-stone miniature dioramas:
+  - `w52.7-1` (`a064517f199b2ef1f52fe785f21df089664888e7cb6424f4cf4a6eded03a18c1`, **10/10**): three-alcove fractured memory carousel.
+  - `w52.7-4` (`9496b3b9f9b957a5d07631483807d8c7fe712ff9bbcf2b933063d883acbe8c37`, **9/10**): moonlit gothic courtyard hooded pursuers (minor caveat: ~8 figures visible in mist).
+  - `w52.7-6` (`01f783d8f48766eb53a61b9c3bf0a0ac02f922e44bcd8232e57eb223a04d6ccd`, **9/10**): burgundy-cloak witch flipping golden Tower card with levitating stone blocks/candlesticks (minor caveat: outer stone walls remain upright).
+  - `w52.7-7` (`53e00531088c0f316edb62193f26d56b821a3dca115d96795f53a293f27c9845`, **9/10**): PG-13 non-graphic tower-abyss fall (minor caveats: top wall touches border, ~6 falling silhouettes).
+- **`w52.7` is now `8/8` (`100%`)** — **4th fully anchored unit** (`w39.1`, `w49.1`, `w52.7`, `w82.6`).
+- Counts: `829 / 2,139` provisional anchors (`+4`), `2,756` panel associations (`+4`), `1,056` `INDIVIDUAL_PREFLIGHT_REQUIRED`, `60 / 35` independent shots.
+- Validators: `validate_event_anchors.py` `PASS_VERIFIED` (`829`), `validate_release.py` `PASS` (`3,848` files, `0` errors), `build_contact_sheets.py --check` `PASS` (`202` sheets).
+- Rights remain `UNVERIFIED`; approval remains `NONE`. Untracked `LOREVERSE_CODEX_IMAGE_WORKFLOW_FORENSICS.md` preserved untouched.

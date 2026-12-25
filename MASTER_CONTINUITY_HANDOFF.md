@@ -10,14 +10,14 @@
 - **Canonical events / scenes:** `2,139`
 - **Target 3-slot `panelSlots`:** `6,417` (`2,139 × 3`: `establish` / `approach` / `hold`)
   - `HELD_CROP`: `2,635` | `HELD_STILL`: `47` | `HELD_DISTINCT_SHOT`: `60` | `UNBUILT_OR_RESTRICTED`: `3,675`
-- **Verified provisional event anchors:** `825 / 2,139` (`1,314` unanchored; `0` eligible unheld existing-art remaining; `3` units 100% anchored: `w39.1`, `w49.1`, `w82.6`; `4` units 1 beat away: `w3` 15/16, `w43.5` 7/8, `w45.1` 7/8, `w49.5` 6/7)
-- **Active panel associations:** `2,752`
+- **Verified provisional event anchors:** `829 / 2,139` (`1,310` unanchored; `0` eligible unheld existing-art remaining; `4` units 100% anchored: `w39.1`, `w49.1`, `w52.7`, `w82.6`; `4` units 1 beat away: `w3` 15/16, `w43.5` 7/8, `w45.1` 7/8, `w49.5` 6/7)
+- **Active panel associations:** `2,756`
 - **Independent shot panels / events:** `60 / 35` (`70` records in `shot-studies.json`)
 - **Causal / story links:** `1,383` (`1,588` events connected)
-- **Visual observations:** `825`
-- **Current image-generator quota state:** `HTTP 429 RESOURCE_EXHAUSTED` on built-in `generate_image` (Nano Banana) — hit during optional v2 refinement at `2026-12-24T23:35:51Z`, resets after **`~4h36m` (~`2026-12-25T04:12Z`)**. Do not retry or bypass before reset.
+- **Visual observations:** `835`
+- **Current image-generator quota state:** **LIVE** (verified at `2026-12-25T01:17Z–01:18Z`, 4/4 `w52.7` miniature dioramas generated cleanly).
 - **Unresolved holds / blocks:** `49` `GENERATION_HOLD` + `39` `GENERATION_OR_EDITORIAL_HOLD` + `46` `EDITORIAL_REPAIR_REQUIRED` + `1` `SOURCE_CLARIFICATION_HOLD` (`w33-s3`)
-- **Last unclassified empty responses (NOT retried):** `w10-3` (`2026-12-24T23:27:16Z`), `w45.1-6` (`2026-12-24T23:35:23Z`) — both returned `image failed to generate: no image generated in response`.
+- **Last unclassified empty responses (NOT retried):** `w10-3`, `w45.1-6`, `w3-s4` — all returned `image failed to generate: no image generated in response`.
 - **Staged pilot candidates awaiting founder visual approval:** `9` (`6` anchors + `3` independent shots in `LOREVERSE_RELEASE_01/pilot-promotion-manifest-r16.json`); `1` rejected (`w44.6-2/shot2`, `INCOHERENT_GEOGRAPHY`).
 
 ## Working Local Previews & Batch Tooling

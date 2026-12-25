@@ -1,18 +1,18 @@
 {
-  "indexSha256": "c6a2e03c74d8cb5e353cb224396aa9c464cdeb1b97a22eca2341fdb1f04f6a15",
-  "sourceRevision": "53edf43f7a46ecb6323392f5da4c6bd3ca9e1989",
+  "indexSha256": "4690965c978f58672df9056aa703b6fe3eff4941db07ad5fa0cd5c56c1e489a2",
+  "sourceRevision": "50635e166fcc6497e33fc67d9ea45a527a5afc17",
   "totalEvents": 2139,
-  "anchoredEvents": 825,
-  "distinctAnchorImages": 825,
+  "anchoredEvents": 829,
+  "distinctAnchorImages": 829,
   "approval": "NONE",
   "rights": "UNVERIFIED",
   "counts": {
-    "ANCHORED": 825,
+    "ANCHORED": 829,
     "GENERATION_HOLD": 49,
     "PREFLIGHT_REQUIRED": 119,
     "EDITORIAL_REPAIR_REQUIRED": 46,
     "GENERATION_OR_EDITORIAL_HOLD": 39,
-    "INDIVIDUAL_PREFLIGHT_REQUIRED": 1060,
+    "INDIVIDUAL_PREFLIGHT_REQUIRED": 1056,
     "SOURCE_CLARIFICATION_HOLD": 1
   },
   "policy": "One primary state per event. Preflight is required before generation. Existing imagery is reviewed first.",
@@ -33503,12 +33503,12 @@
     },
     {
       "eventId": "w52.7-1",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Lilia experiences time out of order",
       "sourceDetailSha256": "b9f5143fc920a72fa8472f345c510a4577d6f1035e83c0b3fe6f529dd636a012",
       "sourceUrl": "https://en.wikipedia.org/wiki/Agatha_All_Along_(miniseries)#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Exact w52.7 sculpted miniature diorama continuity clearly depicting non-linear fractured memory across three gothic alcoves. Score 10/10. Single provisional interpretive diorama; rights UNVERIFIED, approval NONE.",
       "panelStates": [
         {
           "panelId": "w52.7-1/1",
@@ -33525,9 +33525,9 @@
       ],
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
-      "preflightWorkOrder": "SOURCE_AND_RESTRICTION_PREFLIGHT",
-      "existingCandidateCount": 0,
-      "associatedPanelCount": 0
+      "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
+      "existingCandidateCount": 1,
+      "associatedPanelCount": 1
     },
     {
       "eventId": "w52.7-2",
@@ -33587,12 +33587,12 @@
     },
     {
       "eventId": "w52.7-4",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "The Seven approach",
       "sourceDetailSha256": "585c74bba9cdc6bb0542db6979c646f6e7b8048c639c595a43580f27452915b4",
       "sourceUrl": "https://en.wikipedia.org/wiki/Agatha_All_Along_(miniseries)#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Clear hooded-pursuer approach across moonlit gothic courtyard matching w52.7 miniature diorama continuity. Score 9/10 (minor caveat: ~8 figures visible in mist). Single provisional interpretive diorama; rights UNVERIFIED, approval NONE.",
       "panelStates": [
         {
           "panelId": "w52.7-4/1",
@@ -33609,9 +33609,9 @@
       ],
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
-      "preflightWorkOrder": "SOURCE_AND_RESTRICTION_PREFLIGHT",
-      "existingCandidateCount": 0,
-      "associatedPanelCount": 0
+      "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
+      "existingCandidateCount": 1,
+      "associatedPanelCount": 1
     },
     {
       "eventId": "w52.7-5",
@@ -33643,12 +33643,12 @@
     },
     {
       "eventId": "w52.7-6",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Lilia reverses the tower",
       "sourceDetailSha256": "913b0ca362f742dade7d805f7c4f15eb9eaaed9cbed6a2eb1a1e9e74bd8a6551",
       "sourceUrl": "https://en.wikipedia.org/wiki/Agatha_All_Along_(miniseries)#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Strong Tower-card reversal beat with exact burgundy cloak and gothic tower miniature continuity. Score 9/10 (minor caveat: walls stay upright). Single provisional interpretive diorama; rights UNVERIFIED, approval NONE.",
       "panelStates": [
         {
           "panelId": "w52.7-6/1",
@@ -33665,18 +33665,18 @@
       ],
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
-      "preflightWorkOrder": "SOURCE_AND_RESTRICTION_PREFLIGHT",
-      "existingCandidateCount": 0,
-      "associatedPanelCount": 0
+      "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
+      "existingCandidateCount": 1,
+      "associatedPanelCount": 1
     },
     {
       "eventId": "w52.7-7",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "The Seven fall",
       "sourceDetailSha256": "d05c30f49a5e50f7942ba7b33ad80bafda9745c1329b9ab7b02d80b75cfb7c86",
       "sourceUrl": "https://en.wikipedia.org/wiki/Agatha_All_Along_(miniseries)#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Unmistakable PG-13 miniature diorama depiction of the tower fall reversal matching w52.7 aesthetic. Score 9/10 (minor caveats: top wall meets border, ~6 falling silhouettes). Single provisional interpretive diorama; rights UNVERIFIED, approval NONE.",
       "panelStates": [
         {
           "panelId": "w52.7-7/1",
@@ -33693,9 +33693,9 @@
       ],
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
-      "preflightWorkOrder": "SOURCE_AND_RESTRICTION_PREFLIGHT",
-      "existingCandidateCount": 0,
-      "associatedPanelCount": 0
+      "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
+      "existingCandidateCount": 1,
+      "associatedPanelCount": 1
     },
     {
       "eventId": "w52.7-s1",

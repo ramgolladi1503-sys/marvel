@@ -126,7 +126,7 @@ try {
   // Filter: 100% complete units (clear search first)
   await evaluate("(() => { const q = document.querySelector('#unitSearch'); q.value = ''; q.dispatchEvent(new Event('input')); const s = document.querySelector('#unitTierFilter'); s.value = 'COMPLETE'; s.dispatchEvent(new Event('change')); })()");
   checks.completeUnitsFilter = await evaluate("document.querySelector('#unitSelect').options.length");
-  if (checks.completeUnitsFilter !== 3) throw Error('Expected 3 complete units, got ' + checks.completeUnitsFilter);
+  if (checks.completeUnitsFilter !== 4) throw Error('Expected 4 complete units, got ' + checks.completeUnitsFilter);
 
   // Filter: 1 beat away units
   await evaluate("(() => { const s = document.querySelector('#unitTierFilter'); s.value = 'ONE_AWAY'; s.dispatchEvent(new Event('change')); })()");
