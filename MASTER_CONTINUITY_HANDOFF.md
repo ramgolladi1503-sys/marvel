@@ -10,12 +10,12 @@
 - **Canonical events / scenes:** `2,139`
 - **Target 3-slot `panelSlots`:** `6,417` (`2,139 × 3`: `establish` / `approach` / `hold`)
   - `HELD_CROP`: `2,635` | `HELD_STILL`: `47` | `HELD_DISTINCT_SHOT`: `60` | `UNBUILT_OR_RESTRICTED`: `3,675`
-- **Verified provisional event anchors:** `839 / 2,139` (`1,300` unanchored; `0` eligible unheld existing-art remaining; `6` units 100% anchored: `w39.1`, `w43.3`, `w49.1`, `w52.7`, `w79.2`, `w82.6`; `8` units 1 beat away: `w3`, `w4`, `w8`, `w41.5`, `w43.5`, `w45.1`, `w49.5`, `what3.7`)
-- **Active panel associations:** `2,766`
+- **Verified provisional event anchors:** `841 / 2,139` (`1,298` unanchored; `0` eligible unheld existing-art remaining; `6` units 100% anchored: `w39.1`, `w43.3`, `w49.1`, `w52.7`, `w79.2`, `w82.6`; `8` units 1 beat away)
+- **Active panel associations:** `2,768`
 - **Independent shot panels / events:** `60 / 35` (`70` records in `shot-studies.json`)
 - **Causal / story links:** `1,383` (`1,588` events connected)
-- **Visual observations:** `845`
-- **Current image-generator quota state:** **LIVE** (verified at `2026-12-25T12:45Z–12:46Z`, 6/8 R19 Priority A dioramas generated cleanly; `what3.7-3` hit transient `HTTP 503 UNAVAILABLE`, `w41.5-6` hit `EMPTY_IMAGE_RESPONSE_UNCLASSIFIED`).
+- **Visual observations:** `847`
+- **Current image-generator quota state:** **`HTTP 429 RESOURCE_EXHAUSTED`** hit at `2026-12-25T12:56:37Z` — resets in **`~3h17m53s` (~`2026-12-25T16:14Z` / `21:44 IST`)**. Do not retry or bypass before reset.
 - **Unresolved holds / blocks:** `49` `GENERATION_HOLD` + `39` `GENERATION_OR_EDITORIAL_HOLD` + `46` `EDITORIAL_REPAIR_REQUIRED` + `1` `SOURCE_CLARIFICATION_HOLD` (`w33-s3`)
 - **Last unclassified empty responses (NOT retried):** `w10-3`, `w45.1-6`, `w3-s4` — all returned `image failed to generate: no image generated in response`.
 - **Staged pilot candidates awaiting founder visual approval:** `9` (`6` anchors + `3` independent shots in `LOREVERSE_RELEASE_01/pilot-promotion-manifest-r16.json`); `1` rejected (`w44.6-2/shot2`, `INCOHERENT_GEOGRAPHY`).

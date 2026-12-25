@@ -1207,3 +1207,13 @@ A two-prompt parallel generation call for `w23-8` and `w49.4-5` returned an outp
 - **`w43.3` (*Moon Knight* S1E03) is now `8/8` (`100%`) — 6th fully anchored unit** (`w39.1`, `w43.3`, `w49.1`, `w52.7`, `w79.2`, `w82.6`). `what3.7` and `w41.5` are now each `7/8` (1 beat away).
 - Counts: `839 / 2,139` provisional anchors (`+6`), `1,300` unanchored (`INDIVIDUAL_PREFLIGHT_REQUIRED: 1,048`), `2,766` panel associations (`+6`), `60 / 35` independent shots.
 - Rights remain `UNVERIFIED`; approval remains `NONE`. Untracked `LOREVERSE_CODEX_IMAGE_WORKFLOW_FORENSICS.md` preserved untouched.
+
+## R20 reference-conditioned diorama production & 429 cooldown checkpoint · 2026-12-25
+
+- Attempted **5** zero-hold Batch 1 candidates (`what3.7-3`, `w39.8-4`, `w41.6-5`, `w41.6-6`, `w42.5-4`):
+  - **`w39.8-4`** (`1293fb306184cfd4398827835542866620e6d5fb5525fe7c7459fc3946dae76c`, **9/10**, refs `w39.8-5.png`, `w39.8-3.png`): integrated provisionally — minor caveat: disassembled android chassis appear across all 5 tables rather than 1 android split across 5 tables.
+  - **`w41.6-6`** (`ec904fe0581787c163ba334446ab29fc2d7d4b4b6f82485e3133647bf7ad31ac`, **10/10**, refs `w41.6-4.png`, `w41.6-7.png`): integrated provisionally — exact dark-marble-and-gold rim & crystal underside, clean PG-13 golden-ripple dissolution, multiverse branches erupting outside dome.
+  - **`what3.7-3`**, **`w41.6-5`**, **`w42.5-4`**: **`HTTP 429 RESOURCE_EXHAUSTED`** at `2026-12-25T12:56:37Z` (verbatim reset: `3h17m53s`, ~`2026-12-25T16:14Z`). Generation stopped immediately; Batch 2 (`w44.3-5`, `w44.5-2`, `w44.5-6`) held for post-reset resume (references already inspected).
+- Counts: **`841 / 2,139`** provisional anchors (`+2`), **`1,298`** unanchored (`INDIVIDUAL_PREFLIGHT_REQUIRED: 1,046`), **`2,768`** panel associations (`+2`), `60 / 35` independent shots, `6` fully anchored units (`w39.1`, `w43.3`, `w49.1`, `w52.7`, `w79.2`, `w82.6`).
+- Preserved untouched: `w3-s4`, `w10-3`, `w45.1-6`, `w41.5-6` (`EMPTY_IMAGE_RESPONSE_UNCLASSIFIED`), `w43.5-3` & `w49.5-4` (supersession gates), `9` staged pilot candidates, untracked `LOREVERSE_CODEX_IMAGE_WORKFLOW_FORENSICS.md`.
+- Rights remain `UNVERIFIED`; approval remains `NONE`.

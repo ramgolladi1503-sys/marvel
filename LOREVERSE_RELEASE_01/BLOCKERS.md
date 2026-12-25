@@ -4772,10 +4772,11 @@ Source page 56 · The Stone amplifies Wanda’s gift
 - SOURCE_AND_RIGHTS_REVIEW — Held image. Source fidelity, likeness and rights require review.
 - Next action — Confirm the central beat from the cited source, check safety, rights and exact-asset exclusions, then document creative staging as interpretive before generation or mapping.
 
-## w39.8-4 · BLOCKED
+## w39.8-4 · PARTIAL
 Source page 56 · Wanda sees Vision dismantled
 - INDIVIDUAL_PREFLIGHT_REQUIRED — R16 permits interpretive staging; this event still requires individual source, safety, rights and editorial preflight. Generation is not authorized by this classification.
-- NO_ELIGIBLE_SCENE_ART — R16 individual preflight required; no artwork has been generated or accepted.
+- SOURCE_AND_RIGHTS_REVIEW — Held image. Source fidelity, likeness and rights require review.
+- PANEL_ASSOCIATION_GAP — Not all three slots have an eligible image.
 - Next action — Confirm the central beat from the cited source, check safety, rights and exact-asset exclusions, then document creative staging as interpretive before generation or mapping.
 
 ## w39.8-5 · PARTIAL
@@ -5435,10 +5436,11 @@ Source page 69 · Sylvie sends Loki away
 - NO_ELIGIBLE_SCENE_ART — R16 individual preflight required; no artwork has been generated or accepted.
 - Next action — Confirm the central beat from the cited source, check safety, rights and exact-asset exclusions, then document creative staging as interpretive before generation or mapping.
 
-## w41.6-6 · BLOCKED
+## w41.6-6 · PARTIAL
 Source page 69 · Sylvie kills the founder
 - INDIVIDUAL_PREFLIGHT_REQUIRED — R16 permits interpretive staging; this event still requires individual source, safety, rights and editorial preflight. Generation is not authorized by this classification.
-- NO_ELIGIBLE_SCENE_ART — R16 individual preflight required; no artwork has been generated or accepted.
+- SOURCE_AND_RIGHTS_REVIEW — Held image. Source fidelity, likeness and rights require review.
+- PANEL_ASSOCIATION_GAP — Not all three slots have an eligible image.
 - Next action — Confirm the central beat from the cited source, check safety, rights and exact-asset exclusions, then document creative staging as interpretive before generation or mapping.
 
 ## w41.6-7 · PARTIAL

@@ -1,18 +1,18 @@
 {
-  "indexSha256": "31c9390b394b1f99cf19bf603bd485f8eb3fb3c636995f9b975dc64f8b69de3e",
-  "sourceRevision": "920220c95de0ed5f6bd486e2af43ef4bf8107a91",
+  "indexSha256": "bc431803ce5d25e6cc0c449fb68ec70339ed5d04fd5f7d7539098a04d720ec49",
+  "sourceRevision": "9437b7cb7d6d7d4043d6f12200446736d620edfc",
   "totalEvents": 2139,
-  "anchoredEvents": 839,
-  "distinctAnchorImages": 839,
+  "anchoredEvents": 841,
+  "distinctAnchorImages": 841,
   "approval": "NONE",
   "rights": "UNVERIFIED",
   "counts": {
-    "ANCHORED": 839,
+    "ANCHORED": 841,
     "GENERATION_HOLD": 49,
     "PREFLIGHT_REQUIRED": 117,
     "EDITORIAL_REPAIR_REQUIRED": 46,
     "GENERATION_OR_EDITORIAL_HOLD": 39,
-    "INDIVIDUAL_PREFLIGHT_REQUIRED": 1048,
+    "INDIVIDUAL_PREFLIGHT_REQUIRED": 1046,
     "SOURCE_CLARIFICATION_HOLD": 1
   },
   "policy": "One primary state per event. Preflight is required before generation. Existing imagery is reviewed first.",
@@ -19183,12 +19183,12 @@
     },
     {
       "eventId": "w39.8-4",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Wanda sees Vision dismantled",
       "sourceDetailSha256": "ad62bbc82039e123ec84f946b795e4ae994b808c6a56d186a7c97979bc6b9992",
       "sourceUrl": "https://en.wikipedia.org/wiki/WandaVision#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Clean PG-13 cutaway diorama depicting stunned observation of dismantled synthetic android with exact w39.8 coat/character continuity. Score 9/10 (minor caveat: chassis parts across all 5 tables). Single provisional interpretive diorama; rights UNVERIFIED, approval NONE.",
       "panelStates": [
         {
           "panelId": "w39.8-4/1",
@@ -19205,9 +19205,9 @@
       ],
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
-      "preflightWorkOrder": "SOURCE_AND_RESTRICTION_PREFLIGHT",
-      "existingCandidateCount": 0,
-      "associatedPanelCount": 0
+      "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
+      "existingCandidateCount": 1,
+      "associatedPanelCount": 1
     },
     {
       "eventId": "w39.8-5",
@@ -22122,12 +22122,12 @@
     },
     {
       "eventId": "w41.6-6",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Sylvie kills the founder",
       "sourceDetailSha256": "95c7504230d31aed55a4b3566d7c626ec10847c6f7006c4cfdb77d5c04be69de",
       "sourceUrl": "https://en.wikipedia.org/wiki/Loki_season_1#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Exact w41.6 observatory and rim continuity depicting the founder's end and multiverse timeline fracture in clean PG-13 miniature staging. Score 10/10. Single provisional interpretive diorama; rights UNVERIFIED, approval NONE.",
       "panelStates": [
         {
           "panelId": "w41.6-6/1",
@@ -22144,9 +22144,9 @@
       ],
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
-      "preflightWorkOrder": "SOURCE_AND_RESTRICTION_PREFLIGHT",
-      "existingCandidateCount": 0,
-      "associatedPanelCount": 0
+      "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
+      "existingCandidateCount": 1,
+      "associatedPanelCount": 1
     },
     {
       "eventId": "w41.6-7",
