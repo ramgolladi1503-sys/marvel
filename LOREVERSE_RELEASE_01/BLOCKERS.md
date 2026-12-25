@@ -348,12 +348,13 @@ Source page 14 · Frost Giants enter the vault
 - PANEL_ASSOCIATION_GAP — Not all three slots have an eligible image.
 - Next action — Confirm the central beat from the cited source, check safety, rights and exact-asset exclusions, then document creative staging as interpretive before generation or mapping.
 
-## w4-2 · BLOCKED
+## w4-2 · PARTIAL
 Source page 14 · Thor invades Jotunheim
 - EXCLUDED_OR_UNVERIFIED_ART — Existing candidate excluded by source, review, safety or seal policy.
-- VISUAL_REVIEW_SKIPPED — Independent review withheld this scene. Preserve the hold.
-- NO_ELIGIBLE_SCENE_ART — No eligible sealed image linked.
-- Next action — Retain the review hold. Resolve the recorded review restriction before showing any candidate.
+- VISUAL_REVIEW_SKIPPED — Legacy artwork review was skipped. The selected study has separate provisional evidence; other legacy holds remain.
+- SOURCE_AND_RIGHTS_REVIEW — Held image. Source fidelity, likeness and rights require review.
+- PANEL_ASSOCIATION_GAP — Not all three slots have an eligible image.
+- Next action — Review the held image against the source requirements and clear rights before approval.
 
 ## w4-3 · PARTIAL
 Source page 14 · Odin strips Thor’s powers
@@ -923,12 +924,13 @@ Source page 18 · Frigga hides Jane with an illusion
 - SOURCE_AND_RIGHTS_REVIEW — Held image. Source fidelity, likeness and rights require review.
 - Next action — Review the held image against the source requirements and clear rights before approval.
 
-## w8-s4 · BLOCKED
+## w8-s4 · PARTIAL
 Source page 18 · Loki conceals the damage around him
 - EXCLUDED_OR_UNVERIFIED_ART — Existing candidate excluded by source, review, safety or seal policy.
-- VISUAL_REVIEW_SKIPPED — Independent review withheld this scene. Preserve the hold.
-- NO_ELIGIBLE_SCENE_ART — No eligible sealed image linked.
-- Next action — Retain the review hold. Resolve the recorded review restriction before showing any candidate.
+- VISUAL_REVIEW_SKIPPED — Legacy artwork review was skipped. The selected study has separate provisional evidence; other legacy holds remain.
+- SOURCE_AND_RIGHTS_REVIEW — Held image. Source fidelity, likeness and rights require review.
+- PANEL_ASSOCIATION_GAP — Not all three slots have an eligible image.
+- Next action — Review the held image against the source requirements and clear rights before approval.
 
 ## w8-s5 · PARTIAL
 Source page 18 · Loki stages a betrayal
@@ -10870,16 +10872,18 @@ Source page 165 · The partners finish a take
 - SOURCE_AND_RIGHTS_REVIEW — Held image. Source fidelity, likeness and rights require review.
 - Next action — Confirm the central beat from the cited source, check safety, rights and exact-asset exclusions, then document creative staging as interpretive before generation or mapping.
 
-## w79.2-4 · BLOCKED
+## w79.2-4 · PARTIAL
 Source page 165 · Trevor searches the computer
 - INDIVIDUAL_PREFLIGHT_REQUIRED — R16 permits interpretive staging; this event still requires individual source, safety, rights and editorial preflight. Generation is not authorized by this classification.
-- NO_ELIGIBLE_SCENE_ART — R16 individual preflight required; no artwork has been generated or accepted.
+- SOURCE_AND_RIGHTS_REVIEW — Held image. Source fidelity, likeness and rights require review.
+- PANEL_ASSOCIATION_GAP — Not all three slots have an eligible image.
 - Next action — Confirm the central beat from the cited source, check safety, rights and exact-asset exclusions, then document creative staging as interpretive before generation or mapping.
 
-## w79.2-5 · BLOCKED
+## w79.2-5 · PARTIAL
 Source page 165 · Evidence of damage raises suspicion
 - INDIVIDUAL_PREFLIGHT_REQUIRED — R16 permits interpretive staging; this event still requires individual source, safety, rights and editorial preflight. Generation is not authorized by this classification.
-- NO_ELIGIBLE_SCENE_ART — R16 individual preflight required; no artwork has been generated or accepted.
+- SOURCE_AND_RIGHTS_REVIEW — Held image. Source fidelity, likeness and rights require review.
+- PANEL_ASSOCIATION_GAP — Not all three slots have an eligible image.
 - Next action — Confirm the central beat from the cited source, check safety, rights and exact-asset exclusions, then document creative staging as interpretive before generation or mapping.
 
 ## w79.2-s1 · COMPLETE_FOR_REVIEW

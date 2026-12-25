@@ -1,18 +1,18 @@
 {
-  "indexSha256": "4690965c978f58672df9056aa703b6fe3eff4941db07ad5fa0cd5c56c1e489a2",
-  "sourceRevision": "50635e166fcc6497e33fc67d9ea45a527a5afc17",
+  "indexSha256": "7e184a029e3b52059774f2bf87b4bb830383d5e09ceffaa116b1ed79cf21513e",
+  "sourceRevision": "bc7de94b42759b39bef7520f02689cd27cf60d8a",
   "totalEvents": 2139,
-  "anchoredEvents": 829,
-  "distinctAnchorImages": 829,
+  "anchoredEvents": 833,
+  "distinctAnchorImages": 833,
   "approval": "NONE",
   "rights": "UNVERIFIED",
   "counts": {
-    "ANCHORED": 829,
+    "ANCHORED": 833,
     "GENERATION_HOLD": 49,
-    "PREFLIGHT_REQUIRED": 119,
+    "PREFLIGHT_REQUIRED": 117,
     "EDITORIAL_REPAIR_REQUIRED": 46,
     "GENERATION_OR_EDITORIAL_HOLD": 39,
-    "INDIVIDUAL_PREFLIGHT_REQUIRED": 1056,
+    "INDIVIDUAL_PREFLIGHT_REQUIRED": 1054,
     "SOURCE_CLARIFICATION_HOLD": 1
   },
   "policy": "One primary state per event. Preflight is required before generation. Existing imagery is reviewed first.",
@@ -1325,12 +1325,12 @@
     },
     {
       "eventId": "w4-2",
-      "state": "PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Thor invades Jotunheim",
       "sourceDetailSha256": "0993a5482affc2fff81f2862c3ce7201ddf504177b211e62c0ba74e45ca3c898",
       "sourceUrl": "https://en.wikipedia.org/wiki/Thor_(film)#Plot",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Exact w4 sculpted icy-stone miniature diorama continuity depicting the Jotunheim incursion clearly (4 vs 4 legible staging). Score 10/10. Single provisional interpretive diorama; rights UNVERIFIED, approval NONE.",
       "panelStates": [
         {
           "panelId": "w4-2/1",
@@ -3454,12 +3454,12 @@
     },
     {
       "eventId": "w8-s4",
-      "state": "PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Loki conceals the damage around him",
       "sourceDetailSha256": "9eecc94416806bc75079ce86652c339ea3c568708fbfa08168f93f47e059459c",
       "sourceUrl": "https://en.wikipedia.org/wiki/Thor:_The_Dark_World#Plot",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Unmistakable split-veil miniature diorama showing illusion concealing cell destruction with exact w8 base/character continuity. Score 10/10. Single provisional interpretive diorama; rights UNVERIFIED, approval NONE.",
       "panelStates": [
         {
           "panelId": "w8-s4/1",
@@ -46092,12 +46092,12 @@
     },
     {
       "eventId": "w79.2-4",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Trevor searches the computer",
       "sourceDetailSha256": "69d55ebb0dcb5f75d1fcc58736ba99c91d10830e56922069a7a19853368a7cf9",
       "sourceUrl": "https://en.wikipedia.org/wiki/Wonder_Man_(miniseries)#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Exact w79.2 apartment and character continuity depicting secretive laptop search clearly with zero readable text. Score 10/10. Single provisional interpretive diorama; rights UNVERIFIED, approval NONE.",
       "panelStates": [
         {
           "panelId": "w79.2-4/1",
@@ -46114,18 +46114,18 @@
       ],
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
-      "preflightWorkOrder": "SOURCE_AND_RESTRICTION_PREFLIGHT",
-      "existingCandidateCount": 0,
-      "associatedPanelCount": 0
+      "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
+      "existingCandidateCount": 1,
+      "associatedPanelCount": 1
     },
     {
       "eventId": "w79.2-5",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Evidence of damage raises suspicion",
       "sourceDetailSha256": "150372d12db04ac8d15d90db05e3b798908d22abb4b83d55be00a95552d7d100",
       "sourceUrl": "https://en.wikipedia.org/wiki/Wonder_Man_(miniseries)#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Exact w79.2 apartment and character continuity clearly depicting impact damage raising suspicion. Score 10/10. Single provisional interpretive diorama; rights UNVERIFIED, approval NONE.",
       "panelStates": [
         {
           "panelId": "w79.2-5/1",
@@ -46142,9 +46142,9 @@
       ],
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
-      "preflightWorkOrder": "SOURCE_AND_RESTRICTION_PREFLIGHT",
-      "existingCandidateCount": 0,
-      "associatedPanelCount": 0
+      "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
+      "existingCandidateCount": 1,
+      "associatedPanelCount": 1
     },
     {
       "eventId": "w79.2-s1",

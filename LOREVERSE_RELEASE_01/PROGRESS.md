@@ -1178,3 +1178,15 @@ A two-prompt parallel generation call for `w23-8` and `w49.4-5` returned an outp
 - Counts: `829 / 2,139` provisional anchors (`+4`), `2,756` panel associations (`+4`), `1,056` `INDIVIDUAL_PREFLIGHT_REQUIRED`, `60 / 35` independent shots.
 - Validators: `validate_event_anchors.py` `PASS_VERIFIED` (`829`), `validate_release.py` `PASS` (`3,848` files, `0` errors), `build_contact_sheets.py --check` `PASS` (`202` sheets).
 - Rights remain `UNVERIFIED`; approval remains `NONE`. Untracked `LOREVERSE_CODEX_IMAGE_WORKFLOW_FORENSICS.md` preserved untouched.
+
+## R18 continuous production checkpoint — w4-2, w8-s4 & w79.2 (6/6, 100%) · 2026-12-25
+
+- Generated, visually inspected, and integrated **4** new reference-conditioned miniature dioramas (`10/10` each) via Antigravity built-in `generate_image` (Nano Banana):
+  - `w4-2` (`00b860d6b921373fd9f3f1a0e16d24bd6ec259ce3680ff5130a085ead7d9c2b4`, refs `w4-s1-r16-provisional.png`, `w4-10-loki-falls-r1.png`, legacy skip `reviews-w2-w4.json`): sculpted icy-stone/gold crystal base, Bifrost rift, 4 vs 4 Jotunheim incursion.
+  - `w8-s4` (`e089274cfb0338c181fb7c821bfe9b296573984d78ea9c6546a1c77a84348e6c`, refs `w8-s5-loki-stages-betrayal-r1.png`, `w8-s2-spatial-loop-r1.png`, legacy skip `reviews-round3-part1.json`): cracked dark-slate cell split by emerald-gold illusion veil contrasting calm order against wreckage.
+  - `w79.2-4` (`d9be885a12e2953688974bfaa502fc582c6d5bb7284b613a113e574f16a864a7`, refs `w79.2-2.png`, `w79.2-3.png`): exact LA apartment & mentor continuity checking abstract-screen laptop cautiously.
+  - `w79.2-5` (`970a969ec207f00c8a4568c59cc291fe0e049f17739977818d93fc4d6e4213f8`, refs `w79.2-2.png`, `w79.2-3.png`): exact LA apartment & mentor continuity inspecting fist-shaped radial plaster wall dent & bent bracket.
+- Left `w41.1-1` untouched to honor its staged pilot candidate gate.
+- **`w79.2` (*Wonder Man* S1E02) is now `6/6` (`100%`) — 5th fully anchored unit** (`w39.1`, `w49.1`, `w52.7`, `w79.2`, `w82.6`). `w4` is now `16/17`, `w8` is now `15/16`.
+- Counts: `833 / 2,139` provisional anchors (`+4`), `1,306` unanchored (`PREFLIGHT_REQUIRED: 117`, `INDIVIDUAL_PREFLIGHT_REQUIRED: 1,054`), `2,760` panel associations (`+4`), `60 / 35` independent shots.
+- Rights remain `UNVERIFIED`; approval remains `NONE`. Untracked `LOREVERSE_CODEX_IMAGE_WORKFLOW_FORENSICS.md` preserved untouched.
