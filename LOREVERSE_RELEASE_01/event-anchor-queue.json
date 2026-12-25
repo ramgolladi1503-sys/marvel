@@ -1,18 +1,18 @@
 {
-  "indexSha256": "7e184a029e3b52059774f2bf87b4bb830383d5e09ceffaa116b1ed79cf21513e",
-  "sourceRevision": "bc7de94b42759b39bef7520f02689cd27cf60d8a",
+  "indexSha256": "31c9390b394b1f99cf19bf603bd485f8eb3fb3c636995f9b975dc64f8b69de3e",
+  "sourceRevision": "920220c95de0ed5f6bd486e2af43ef4bf8107a91",
   "totalEvents": 2139,
-  "anchoredEvents": 833,
-  "distinctAnchorImages": 833,
+  "anchoredEvents": 839,
+  "distinctAnchorImages": 839,
   "approval": "NONE",
   "rights": "UNVERIFIED",
   "counts": {
-    "ANCHORED": 833,
+    "ANCHORED": 839,
     "GENERATION_HOLD": 49,
     "PREFLIGHT_REQUIRED": 117,
     "EDITORIAL_REPAIR_REQUIRED": 46,
     "GENERATION_OR_EDITORIAL_HOLD": 39,
-    "INDIVIDUAL_PREFLIGHT_REQUIRED": 1054,
+    "INDIVIDUAL_PREFLIGHT_REQUIRED": 1048,
     "SOURCE_CLARIFICATION_HOLD": 1
   },
   "policy": "One primary state per event. Preflight is required before generation. Existing imagery is reviewed first.",
@@ -21786,12 +21786,12 @@
     },
     {
       "eventId": "w41.5-2",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Sylvie prunes herself",
       "sourceDetailSha256": "18d161fcac069a72bcd57673a6476e01ccc893da57c0a783472b005abdd847ec",
       "sourceUrl": "https://en.wikipedia.org/wiki/Loki_season_1#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Clear PG-13 self-pruning beat with exact w41.5 brass-and-marble rim continuity. Score 10/10. Single provisional interpretive diorama; rights UNVERIFIED, approval NONE.",
       "panelStates": [
         {
           "panelId": "w41.5-2/1",
@@ -21808,9 +21808,9 @@
       ],
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
-      "preflightWorkOrder": "SOURCE_AND_RESTRICTION_PREFLIGHT",
-      "existingCandidateCount": 0,
-      "associatedPanelCount": 0
+      "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
+      "existingCandidateCount": 1,
+      "associatedPanelCount": 1
     },
     {
       "eventId": "w41.5-3",
@@ -21870,12 +21870,12 @@
     },
     {
       "eventId": "w41.5-5",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Alioth turns away",
       "sourceDetailSha256": "620642665433119fd22d170564ceea5e9ccfd84d9f697b23cb3474c712ce7e48",
       "sourceUrl": "https://en.wikipedia.org/wiki/Loki_season_1#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Exact w41.5 base continuity with clear decoy distraction and escaping pair in foreground crevice. Score 10/10. Single provisional interpretive diorama; rights UNVERIFIED, approval NONE.",
       "panelStates": [
         {
           "panelId": "w41.5-5/1",
@@ -21892,9 +21892,9 @@
       ],
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
-      "preflightWorkOrder": "SOURCE_AND_RESTRICTION_PREFLIGHT",
-      "existingCandidateCount": 0,
-      "associatedPanelCount": 0
+      "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
+      "existingCandidateCount": 1,
+      "associatedPanelCount": 1
     },
     {
       "eventId": "w41.5-6",
@@ -24014,12 +24014,12 @@
     },
     {
       "eventId": "w43.3-2",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Khonshu summons the gods",
       "sourceDetailSha256": "dcb83a344442868c7c2f05fde9a26bd7e8b5e6083867bea2549c2ce32c66fd78",
       "sourceUrl": "https://en.wikipedia.org/wiki/Moon_Knight_(miniseries)#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Strong summoning diorama matching w43.3 brass-filigree rim continuity. Score 9/10 (minor caveat: curved horns on skull). Single provisional interpretive diorama; rights UNVERIFIED, approval NONE.",
       "panelStates": [
         {
           "panelId": "w43.3-2/1",
@@ -24036,9 +24036,9 @@
       ],
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
-      "preflightWorkOrder": "SOURCE_AND_RESTRICTION_PREFLIGHT",
-      "existingCandidateCount": 0,
-      "associatedPanelCount": 0
+      "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
+      "existingCandidateCount": 1,
+      "associatedPanelCount": 1
     },
     {
       "eventId": "w43.3-3",
@@ -24126,12 +24126,12 @@
     },
     {
       "eventId": "w43.3-6",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "Khonshu moves the sky",
       "sourceDetailSha256": "9861095dd609da739d477bd1a02e7ccc3d6bf3c87567fb6bc74b982f03c5edfd",
       "sourceUrl": "https://en.wikipedia.org/wiki/Moon_Knight_(miniseries)#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Museum-grade dome diorama matching w43.3 brass-filigree rim continuity and clearly depicting the turning sky. Score 10/10. Single provisional interpretive diorama; rights UNVERIFIED, approval NONE.",
       "panelStates": [
         {
           "panelId": "w43.3-6/1",
@@ -24148,18 +24148,18 @@
       ],
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
-      "preflightWorkOrder": "SOURCE_AND_RESTRICTION_PREFLIGHT",
-      "existingCandidateCount": 0,
-      "associatedPanelCount": 0
+      "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
+      "existingCandidateCount": 1,
+      "associatedPanelCount": 1
     },
     {
       "eventId": "w43.3-7",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "The gods imprison him",
       "sourceDetailSha256": "da4e3d1b7cff546b455f55d6698d635a64a53e3675e8cd45f15fa4b3fa8463c5",
       "sourceUrl": "https://en.wikipedia.org/wiki/Moon_Knight_(miniseries)#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Exact w43.3 council chamber and rim continuity depicting ritual ushabti imprisonment clearly. Score 10/10. Single provisional interpretive diorama; rights UNVERIFIED, approval NONE.",
       "panelStates": [
         {
           "panelId": "w43.3-7/1",
@@ -24176,9 +24176,9 @@
       ],
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
-      "preflightWorkOrder": "SOURCE_AND_RESTRICTION_PREFLIGHT",
-      "existingCandidateCount": 0,
-      "associatedPanelCount": 0
+      "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
+      "existingCandidateCount": 1,
+      "associatedPanelCount": 1
     },
     {
       "eventId": "w43.3-s1",
@@ -56670,12 +56670,12 @@
     },
     {
       "eventId": "what3.7-4",
-      "state": "INDIVIDUAL_PREFLIGHT_REQUIRED",
+      "state": "ANCHORED",
       "sourceDetail": "The survivors approach another Ultron",
       "sourceDetailSha256": "76dea381a3852dd8f89564a0d1eb063c3b7881770a392ea8a69e60ea53cb14cb",
       "sourceUrl": "https://en.wikipedia.org/wiki/What_If...%3F_season_3#Episodes",
-      "decision": null,
-      "reason": null,
+      "decision": "ANCHOR_VERIFIED_INTERPRETIVE",
+      "reason": "Exact what3.7 miniature diorama and 3-survivor/android continuity depicting cautious approach clearly. Score 10/10. Single provisional interpretive diorama; rights UNVERIFIED, approval NONE.",
       "panelStates": [
         {
           "panelId": "what3.7-4/1",
@@ -56692,9 +56692,9 @@
       ],
       "visualPolicyVersion": "R16",
       "generationAuthorized": false,
-      "preflightWorkOrder": "SOURCE_AND_RESTRICTION_PREFLIGHT",
-      "existingCandidateCount": 0,
-      "associatedPanelCount": 0
+      "preflightWorkOrder": "REVIEW_EXISTING_ART_FIRST",
+      "existingCandidateCount": 1,
+      "associatedPanelCount": 1
     },
     {
       "eventId": "what3.7-5",

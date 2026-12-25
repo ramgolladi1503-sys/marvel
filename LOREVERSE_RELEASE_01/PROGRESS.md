@@ -1190,3 +1190,20 @@ A two-prompt parallel generation call for `w23-8` and `w49.4-5` returned an outp
 - **`w79.2` (*Wonder Man* S1E02) is now `6/6` (`100%`) — 5th fully anchored unit** (`w39.1`, `w49.1`, `w52.7`, `w79.2`, `w82.6`). `w4` is now `16/17`, `w8` is now `15/16`.
 - Counts: `833 / 2,139` provisional anchors (`+4`), `1,306` unanchored (`PREFLIGHT_REQUIRED: 117`, `INDIVIDUAL_PREFLIGHT_REQUIRED: 1,054`), `2,760` panel associations (`+4`), `60 / 35` independent shots.
 - Rights remain `UNVERIFIED`; approval remains `NONE`. Untracked `LOREVERSE_CODEX_IMAGE_WORKFLOW_FORENSICS.md` preserved untouched.
+
+## R19 complete-unit diorama production checkpoint — w43.3 (8/8, 100%) · 2026-12-25
+
+- Generated, visually inspected, and integrated **6 / 8** Priority A reference-conditioned miniature dioramas via Antigravity built-in `generate_image` (Nano Banana):
+  - `what3.7-4` (`b71ea69d80003e7c921775b501ea29cf0ad085bc6c9093ba4edabcc1c5ab3fea`, **10/10**, refs `what3.7-5.png`, `what3.7-2.png`): exact stone-arch base, android, and 3-survivor continuity.
+  - `w41.5-2` (`3706732f2dda9e08d6d02750ad90cce6df31ccbd1dd60ab5a8f61a19f7511c88`, **10/10**, refs `w41.5-4.png`, `w41.5-7.png`): exact brass-and-marble arc rim continuity, clean PG-13 self-pruning beat.
+  - `w41.5-5` (`3506c016f241f48473d60eccf2b667ba13294f1f6775e155414c133d083fce48`, **10/10**, refs `w41.5-4.png`, `w41.5-7.png`): exact mossy-stone fissure base continuity, decoy distraction and escaping pair in foreground crevice.
+  - `w43.3-2` (`49fa133f5072e3c113b395faf858b23e333104ff7c304211eb2bc9bdb7647a67`, **9/10**, refs `w43.3-3.png`, `w43.3-5.png`): exact brass-filigree rim continuity (minor caveat: curved horns on skull).
+  - `w43.3-6` (`b1a7c29cb38150f5cc4f16fc23fe9f73cd21fc0094efe66c54d8897b75a5fd12`, **10/10**, refs `w43.3-3.png`, `w43.3-5.png`): museum-grade dome diorama with spinning golden celestial starfields above pyramids.
+  - `w43.3-7` (`6e1c94bc6e39b70ba920f62425b50853e27b34db7dc6c196bb0e3119a6b7348f`, **10/10**, refs `w43.3-3.png`, `w43.3-5.png`): exact council chamber & mosaic floor continuity, 5 avatars sealing bird-skulled statuette into alabaster ushabti jar.
+- Unretried Priority A failures:
+  - `what3.7-3`: transient `HTTP 503 UNAVAILABLE` (`No capacity available for model gemini-nano-banana-3 on the server`).
+  - `w41.5-6`: `EMPTY_IMAGE_RESPONSE_UNCLASSIFIED` (`image failed to generate: no image generated in response`).
+- Read-only transcript diagnostics confirmed `w10-3`, `w45.1-6`, and `w3-s4` all completed in 12–15s with zero HTTP 429 and identical `no image generated in response` errors (`w52.7-1` succeeded 55s after `w3-s4`).
+- **`w43.3` (*Moon Knight* S1E03) is now `8/8` (`100%`) — 6th fully anchored unit** (`w39.1`, `w43.3`, `w49.1`, `w52.7`, `w79.2`, `w82.6`). `what3.7` and `w41.5` are now each `7/8` (1 beat away).
+- Counts: `839 / 2,139` provisional anchors (`+6`), `1,300` unanchored (`INDIVIDUAL_PREFLIGHT_REQUIRED: 1,048`), `2,766` panel associations (`+6`), `60 / 35` independent shots.
+- Rights remain `UNVERIFIED`; approval remains `NONE`. Untracked `LOREVERSE_CODEX_IMAGE_WORKFLOW_FORENSICS.md` preserved untouched.
