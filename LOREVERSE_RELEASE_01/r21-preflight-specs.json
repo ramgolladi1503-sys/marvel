@@ -1,0 +1,181 @@
+{
+  "manifestId": "R21-PRIORITY-A-PREFLIGHT-SPECS",
+  "sourceRevision": "bfbacddfded4a367fb3ac95884058fdb90f1a315",
+  "quotaGate": {
+    "state": "HTTP_429_COOLDOWN_ACTIVE",
+    "observedAtUtc": "2026-12-25T12:56:37Z",
+    "estimatedResetUtc": "2026-12-25T16:14:30Z",
+    "earliestSupportedResumeIst": "2026-12-25T21:44:30+05:30",
+    "generationCallsSentThisTurn": 0
+  },
+  "items": [
+    {
+      "eventId": "what3.7-3",
+      "unitId": "what3.7",
+      "sourceDetail": "Peggy risks capture",
+      "sourceDetailSha256": "b2911d607376f7d8c7f20b5be9fb81c5a042622eb9bd22e448e4ab30815ed8f4",
+      "sourceUrl": "https://en.wikipedia.org/wiki/What_If...%3F_season_3#Episodes",
+      "priorState": "BLOCKED_429_COOLDOWN_AFTER_503",
+      "inGenerationHolds": false,
+      "inBlockedScenes": false,
+      "inSourceAuditExceptions": false,
+      "existingArtworkCount": 0,
+      "existingPanelCount": 0,
+      "legacyReviewSkip": null,
+      "references": [
+        {
+          "path": "docs/preproduction/cinematic-art/generated-20261215/diorama/what3.7-2.png",
+          "exists": true,
+          "sha256": "96e4fa851fc4342e66bc3c38276ea23b85dfb040a1909f66db2afe31e86df2c3"
+        },
+        {
+          "path": "docs/preproduction/cinematic-art/generated-20261215/diorama/what3.7-5.png",
+          "exists": true,
+          "sha256": "c2bcaa040e7ec0287bae35cfedf4ab036ca784f4382453a366c1c747e9ea0da2"
+        }
+      ],
+      "eligiblePostReset": true,
+      "generationAuthorized": false
+    },
+    {
+      "eventId": "w41.6-5",
+      "unitId": "w41.6",
+      "sourceDetail": "Sylvie sends Loki away",
+      "sourceDetailSha256": "a2812df392085051ca3b1a7f0ce79d0eb442cf484bcaa63117635001b489598e",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Loki_season_1#Episodes",
+      "priorState": "BLOCKED_429_COOLDOWN",
+      "inGenerationHolds": false,
+      "inBlockedScenes": false,
+      "inSourceAuditExceptions": false,
+      "existingArtworkCount": 0,
+      "existingPanelCount": 0,
+      "legacyReviewSkip": null,
+      "references": [
+        {
+          "path": "docs/preproduction/cinematic-art/generated-20261215/diorama/w41.6-4.png",
+          "exists": true,
+          "sha256": "0b422d7bdee34cd5d648485a96716e709333b1183fe1c11acb0a5496012738e9"
+        },
+        {
+          "path": "docs/preproduction/cinematic-art/generated-20261215/diorama/w41.6-7.png",
+          "exists": true,
+          "sha256": "ebd898590da4297d3321781f612df2a7e7d4a093e32e275b91f50b3e38580484"
+        }
+      ],
+      "eligiblePostReset": true,
+      "generationAuthorized": false
+    },
+    {
+      "eventId": "w42.5-4",
+      "unitId": "w42.5",
+      "sourceDetail": "Clint confronts Maya",
+      "sourceDetailSha256": "60667a5cde72d0f84f4088c4ce4c4f6ea76638eaff9d097f10ae983ecbf88350",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Hawkeye_(miniseries)#Episodes",
+      "priorState": "BLOCKED_429_COOLDOWN",
+      "inGenerationHolds": false,
+      "inBlockedScenes": false,
+      "inSourceAuditExceptions": false,
+      "existingArtworkCount": 0,
+      "existingPanelCount": 0,
+      "legacyReviewSkip": null,
+      "references": [
+        {
+          "path": "docs/preproduction/cinematic-art/series/diorama/w42.5-2.png",
+          "exists": true,
+          "sha256": "a248bc22929c6081a46b9364070d5c2b62bb839c8d44d5f66520c57bb9e1e676"
+        },
+        {
+          "path": "docs/preproduction/cinematic-art/series/diorama/w42.5-5.png",
+          "exists": true,
+          "sha256": "0029ee756ca98f1eca339159d9890ed53b5c0a75c5e7ba77d630c9c03fcfc7a0"
+        }
+      ],
+      "eligiblePostReset": true,
+      "generationAuthorized": false
+    },
+    {
+      "eventId": "w44.3-5",
+      "unitId": "w44.3",
+      "sourceDetail": "Najma attacks the wedding",
+      "sourceDetailSha256": "59647a6428f9472651aa6698131c3d6764129b4d66c0fcfd7115217b6a4c1990",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ms._Marvel_(miniseries)#Episodes",
+      "priorState": "PREFLIGHT_PASS_READY_POST_429",
+      "inGenerationHolds": false,
+      "inBlockedScenes": false,
+      "inSourceAuditExceptions": false,
+      "existingArtworkCount": 0,
+      "existingPanelCount": 0,
+      "legacyReviewSkip": null,
+      "references": [
+        {
+          "path": "docs/preproduction/cinematic-art/series/diorama/w44.3-2.png",
+          "exists": true,
+          "sha256": "7952465b2d168932a94d8f12afb8f894bed2d29fb6cc61400898f14a717b21da"
+        },
+        {
+          "path": "docs/preproduction/cinematic-art/series/diorama/w44.3-4.png",
+          "exists": true,
+          "sha256": "8f4e91131d853d79a2c5189c31fb7ead1dbe1f9a2d73226e0f58a3b8a828162a"
+        }
+      ],
+      "eligiblePostReset": true,
+      "generationAuthorized": false
+    },
+    {
+      "eventId": "w44.5-2",
+      "unitId": "w44.5",
+      "sourceDetail": "Najma wounds Aisha",
+      "sourceDetailSha256": "08ce90a35d15ae4b0f810c6f9a2d195536af5876f9faaea0de8900ee1f61e508",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ms._Marvel_(miniseries)#Episodes",
+      "priorState": "PREFLIGHT_PASS_READY_POST_429",
+      "inGenerationHolds": false,
+      "inBlockedScenes": false,
+      "inSourceAuditExceptions": false,
+      "existingArtworkCount": 0,
+      "existingPanelCount": 0,
+      "legacyReviewSkip": null,
+      "references": [
+        {
+          "path": "LOREVERSE_RELEASE_01/artwork/w44.5-7-r16-provisional.png",
+          "exists": true,
+          "sha256": "c7cbdc963771f5bcbf00b9c5ebc75f335c648ff15f4ec889360a115d2db11261"
+        },
+        {
+          "path": "docs/preproduction/cinematic-art/generated-20261215/diorama/w44.5-4.png",
+          "exists": true,
+          "sha256": "dedf0878ba86ef16443bf542d2fb697028b52056caf5d72c835dfad714b2a5db"
+        }
+      ],
+      "eligiblePostReset": true,
+      "generationAuthorized": false
+    },
+    {
+      "eventId": "w44.5-6",
+      "unitId": "w44.5",
+      "sourceDetail": "Najma closes it",
+      "sourceDetailSha256": "0d6804179c31ce8910bae362c3f4c3d4e635b2a9e1cf6fb0cfcd9784e236b69f",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ms._Marvel_(miniseries)#Episodes",
+      "priorState": "PREFLIGHT_PASS_READY_POST_429",
+      "inGenerationHolds": false,
+      "inBlockedScenes": false,
+      "inSourceAuditExceptions": false,
+      "existingArtworkCount": 0,
+      "existingPanelCount": 0,
+      "legacyReviewSkip": null,
+      "references": [
+        {
+          "path": "LOREVERSE_RELEASE_01/artwork/w44.5-7-r16-provisional.png",
+          "exists": true,
+          "sha256": "c7cbdc963771f5bcbf00b9c5ebc75f335c648ff15f4ec889360a115d2db11261"
+        },
+        {
+          "path": "docs/preproduction/cinematic-art/generated-20261215/diorama/w44.5-4.png",
+          "exists": true,
+          "sha256": "dedf0878ba86ef16443bf542d2fb697028b52056caf5d72c835dfad714b2a5db"
+        }
+      ],
+      "eligiblePostReset": true,
+      "generationAuthorized": false
+    }
+  ]
+}
