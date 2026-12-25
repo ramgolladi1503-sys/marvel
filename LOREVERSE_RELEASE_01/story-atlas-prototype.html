@@ -70,7 +70,22 @@
     dialog .kv { font-size: 0.76rem; color: var(--muted); font-family: ui-monospace, SFMono-Regular, monospace; word-break: break-all; }
     dialog a { color: var(--cyan); }
     footer { padding: 10px 18px; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.75rem; text-align: center; }
-    @media (prefers-reduced-motion: reduce) { .progress-bar { transition: none; } }
+    .unit-progress { display: flex; align-items: center; gap: 8px; font-size: 0.76rem; color: var(--muted); }
+    .unit-meter { width: 110px; height: 6px; background: #1c2635; border-radius: 999px; overflow: hidden; }
+    .unit-meter > div { height: 100%; background: var(--ok); transition: width 0.2s ease; }
+    @media (max-width: 720px) {
+      header { padding: 10px 12px; }
+      header h1 { font-size: 0.92rem; }
+      main { padding: 10px 12px 20px; }
+      .controls { width: 100%; }
+      input[type="search"], select { flex: 1; min-width: 140px; max-width: none !important; }
+      .meta-bar { padding: 10px 12px; }
+      .nav-bar { flex-direction: column; align-items: stretch; }
+      .nav-bar .controls { justify-content: space-between; }
+      .nav-bar button { flex: 1; padding: 8px 6px; font-size: 0.78rem; }
+      .unit-meter { width: 70px; }
+    }
+    @media (prefers-reduced-motion: reduce) { .progress-bar, .unit-meter > div { transition: none; } }
   </style>
 </head>
 <body>
@@ -85,6 +100,12 @@
         <option value="NEUTRAL_SLATE_ONLY">Neutral slates</option>
         <option value="HOLD_OR_BLOCKED">Holds/blocked</option>
         <option value="MISSING_ART_PLACEHOLDER">Missing art</option>
+      </select>
+      <select id="unitTierFilter" aria-label="Filter units by completion">
+        <option value="ALL">All units</option>
+        <option value="COMPLETE">100% anchored</option>
+        <option value="ONE_AWAY">1 beat away</option>
+        <option value="STAGED">Has staged pilot</option>
       </select>
       <select id="unitSelect" aria-label="Select story unit" style="max-width: 290px;"></select>
       <label class="toggle"><input id="spoilerToggle" type="checkbox" /> Hide spoilers</label>
@@ -107,6 +128,10 @@
         <h2 id="nodeTitle">—</h2>
       </div>
       <div id="nodeBadge"></div>
+      <div class="unit-progress" aria-label="Unit anchor completion">
+        <span id="unitProgText">0/0</span>
+        <div class="unit-meter"><div id="unitProgBar"></div></div>
+      </div>
     </div>
 
     <div id="slotRow" class="slots" aria-label="Three-panel visual slots"></div>
@@ -176,7 +201,10 @@
 
       const unitSearch = document.getElementById('unitSearch');
       const statusFilter = document.getElementById('statusFilter');
+      const unitTierFilter = document.getElementById('unitTierFilter');
       const unitSelect = document.getElementById('unitSelect');
+      const unitProgText = document.getElementById('unitProgText');
+      const unitProgBar = document.getElementById('unitProgBar');
       const stage = document.getElementById('stage');
       const nodeMeta = document.getElementById('nodeMeta');
       const nodeTitle = document.getElementById('nodeTitle');
@@ -206,9 +234,14 @@
       function populateUnits(filter) {
         const q = (filter || '').trim().toLowerCase();
         const st = statusFilter.value || 'ALL';
+        const tier = unitTierFilter.value || 'ALL';
         const curId = atlas.units[unitIdx]?.id;
         unitSelect.innerHTML = '';
         atlas.units.forEach((u, i) => {
+          const rem = u.tot - u.anc;
+          if (tier === 'COMPLETE' && (u.id === 'future-doomsday' || rem !== 0)) return;
+          if (tier === 'ONE_AWAY' && (u.id === 'future-doomsday' || rem !== 1)) return;
+          if (tier === 'STAGED' && !u.stg) return;
           const unitChars = (u.ch || []).join(' ');
           const unitLocs = u.n.map(n => n.loc || '').join(' ');
           if (q && !(`${u.id} ${u.title} ${u.date} ${unitChars} ${unitLocs}`.toLowerCase().includes(q))) return;
@@ -263,9 +296,12 @@
       function render() {
         const u = atlas.units[unitIdx];
         const n = u.n[nodeIdx];
-        nodeMeta.textContent = `${u.id} (${u.date || 'TBD'}) · ${n.id} · ${n.s} · auto-read ${n.rs}s`;
+        nodeMeta.textContent = `${u.id} (${u.date || 'TBD'}) · ${n.id} · ${n.s} · certainty: ${n.c} · auto-read ${n.rs}s`;
         nodeTitle.textContent = (spoilerToggle.checked && n.sp) ? '[Spoiler hidden — click Open Context]' : n.t;
         nodeBadge.innerHTML = badgeHtml(n.ik);
+        const pct = u.tot ? Math.round((u.anc / u.tot) * 100) : 0;
+        unitProgText.textContent = `${u.anc}/${u.tot} (${pct}%)`;
+        unitProgBar.style.width = `${pct}%`;
         counter.textContent = `${nodeIdx + 1} / ${u.n.length}`;
         prevBtn.disabled = nodeIdx === 0;
         nextBtn.disabled = nodeIdx >= u.n.length - 1;
@@ -326,6 +362,14 @@
       }
 
       unitSearch.oninput = () => populateUnits(unitSearch.value);
+      unitTierFilter.onchange = () => {
+        populateUnits(unitSearch.value);
+        if (unitSelect.options.length > 0) {
+          unitIdx = Number(unitSelect.options[0].value);
+          nodeIdx = 0;
+          render();
+        }
+      };
       statusFilter.onchange = () => {
         populateUnits(unitSearch.value);
         if (unitSelect.options.length > 0) {
@@ -362,6 +406,9 @@
         if (e.target === unitSearch) return;
         if (e.key === 'ArrowRight') nextBtn.click();
         else if (e.key === 'ArrowLeft') prevBtn.click();
+        else if (e.key === 'ArrowDown') nextUnitBtn.click();
+        else if (e.key === 'ArrowUp') prevUnitBtn.click();
+        else if (e.key === 'c' || e.key === 'C') openContext();
         else if (e.key === 'Enter' && document.activeElement === stage) openContext();
       });
 

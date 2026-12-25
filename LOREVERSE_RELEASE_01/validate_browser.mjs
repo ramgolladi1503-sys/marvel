@@ -224,4 +224,4 @@ try{
   if(!checks.consentGate||!checks.newPathConsent)throw Error('Consent gate failed');
   console.log(JSON.stringify({status:'PASS',checks},null,2));
 }catch(e){console.log(JSON.stringify({status:'FAIL',checks,error:String(e)},null,2));process.exitCode=1}
-finally{if(ws)ws.close();if(child){child.kill();await new Promise(r=>{if(child.exitCode!==null)return r();child.once('exit',r);setTimeout(r,3000).unref()})}await new Promise(r=>server.close(r));rmSync(profile,{recursive:true,force:true,maxRetries:3,retryDelay:200})}
+finally{if(ws)ws.close();if(child){child.kill();await new Promise(r=>{if(child.exitCode!==null)return r();child.once('exit',r);setTimeout(r,3000).unref()})}server.closeAllConnections?.();await new Promise(r=>server.close(r));rmSync(profile,{recursive:true,force:true,maxRetries:3,retryDelay:200})}
